@@ -114,6 +114,12 @@
    "run_id": "2026-11-25-overnight",
    "slot_date": "2026-11-25"
   },
+  "0jz1weB-w68": {
+   "at": "2026-11-28T21:43:58Z",
+   "quote": "he makes it super easy for me and a lot of other guys he passes like a point guard and i think we are on the same page early i haven t played with him in a while because he s been out but i think the ",
+   "run_id": "2026-11-28T2142Z-14utc",
+   "slot_date": "2026-11-28"
+  },
   "0l_ayQ84hLM": {
    "at": "2026-11-17T18:39:34Z",
    "quote": "mullin again first quarter league we ve seen this in back to back nights against san antonio they were down 18 nothing before we could blink tonight it was 23 to 2 before the warriors could make a fie",
@@ -184,6 +190,12 @@
    "at": "2026-11-28T09:34:15Z",
    "quote": "i think it was a case where everyone tried to do too much offensively we put our head down went to the crowd and we missed a lot of easy baskets we are not going to have a centralized playmaker with k",
    "run_id": "2026-11-28-overnight",
+   "slot_date": "2026-11-28"
+  },
+  "2FHUMIrUm6k": {
+   "at": "2026-11-28T21:43:58Z",
+   "quote": "possession game one overall defensive mentality two and three still figuring out what fits where guys lineups and all that and that s on the coaches",
+   "run_id": "2026-11-28T2142Z-14utc",
    "slot_date": "2026-11-28"
   },
   "2NM6XMC1aWo": {
@@ -2145,6 +2157,12 @@
    "run_id": "2026-11-17T2218Z-14utc",
    "slot_date": "2026-11-17"
   },
+  "fy1i3toImp0": {
+   "at": "2026-11-28T21:43:58Z",
+   "quote": "how do you guys come in with as mark would say this competitive empathy to understand where your opponent is right now i think every game we have the same mindset we want to go in win the game play fo",
+   "run_id": "2026-11-28T2142Z-14utc",
+   "slot_date": "2026-11-28"
+  },
   "g1-WmM-mEvc": {
    "at": "2026-11-19T18:24:05Z",
    "quote": "the biggest thing is we got to continue to keep chopping wood and continuing to grow and get better the steph injury is unfortunate we re missing bodies but at the end of the day we have good spirit i",
@@ -2621,6 +2639,12 @@
    "quote": "regardless of who they have or don t have it s a really well coached team they make you beat them we got a lot better against the switching the switching in the first half bothered us when they went t",
    "run_id": "2026-11-26-overnight",
    "slot_date": "2026-11-26"
+  },
+  "p8zyBK29jJ8": {
+   "at": "2026-11-28T21:43:58Z",
+   "quote": "they have that want factor they want to be better they want to improve they want to be key parts of this team you see it day in and day out whether it is film work practice or in the games they are al",
+   "run_id": "2026-11-28T2142Z-14utc",
+   "slot_date": "2026-11-28"
   },
   "pCt83AUyip4": {
    "at": "2026-11-28T09:34:15Z",
@@ -3108,6 +3132,12 @@
    "run_id": "2026-11-17-overnight",
    "slot_date": "2026-11-17"
   },
+  "znZKXHGHATs": {
+   "at": "2026-11-28T21:43:58Z",
+   "quote": "we see each other every single day teammates we see each other more than our families at this point it s just good to finally sit down reset take a breather get away from all the basketball get away f",
+   "run_id": "2026-11-28T2142Z-14utc",
+   "slot_date": "2026-11-28"
+  },
   "zsTXehmwp80": {
    "at": "2026-11-19T18:24:05Z",
    "quote": "there are a lot of reasons you can come up with a lot of excuses a lot of this and a lot of that the reality is we got to compete better together and i got to do a better job of getting these guys rea",
@@ -3116,38 +3146,6 @@
   }
  },
  "pending": {
-  "0jz1weB-w68": {
-   "channel": "Utah Jazz",
-   "clip_count": 8,
-   "content_type": "presser",
-   "date": "2026-11-28",
-   "is_one_off": false,
-   "queued_at": "2026-11-28T21:43:58Z",
-   "run_id": "2026-11-28T2142Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": true,
-   "slot_date": "2026-11-28",
-   "speaker": "Darryn Peterson",
-   "title": "Darryn Peterson talks about playing with Nurkić for the first time, defense, and staying focused",
-   "top_quote": "He makes it super easy for me and a lot of other guys. He passes like a point guard and I think we are on the same page early. I haven't played with him in a while because he's been out, but I think the connection is already starting and he knows where we like the ball and gets it to us.",
-   "video_id": "0jz1weB-w68"
-  },
-  "2FHUMIrUm6k": {
-   "channel": "Cleveland Cavaliers",
-   "clip_count": 7,
-   "content_type": "presser",
-   "date": "2026-11-28",
-   "is_one_off": false,
-   "queued_at": "2026-11-28T21:43:58Z",
-   "run_id": "2026-11-28T2142Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": true,
-   "slot_date": "2026-11-28",
-   "speaker": "Kenny Atkinson",
-   "title": "Cavs Practice | Kenny Atkinson Media Availability | 11.28.2026",
-   "top_quote": "Possession game one, overall defensive mentality two, and three, still figuring out what fits, where guys, lineups and all that, and that's on the coaches.",
-   "video_id": "2FHUMIrUm6k"
-  },
   "7SUOs8HLfUo": {
    "channel": "Minnesota Timberwolves",
    "clip_count": 7,
@@ -3276,38 +3274,6 @@
    "top_quote": "He's become much more consistent as a player, not nearly the number of highs and lows. Just a lot of highs. And when something does happen that isn't the greatest thing, he recovers very quickly. It's a maturity thing. He's a great kid. I know his family, I know his dad, and he really wants it bad. By wanting it, he wants to be as good a player as he can be to help his team. He's gained the trust of our veteran players because of how hard he goes, he plays to his strengths, they know what they can expect from him, and they know that he will be there for them.",
    "video_id": "ecLl-7vJcjY"
   },
-  "fy1i3toImp0": {
-   "channel": "Oklahoma City Thunder",
-   "clip_count": 9,
-   "content_type": "presser",
-   "date": "2026-11-28",
-   "is_one_off": false,
-   "queued_at": "2026-11-28T21:43:58Z",
-   "run_id": "2026-11-28T2142Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": false,
-   "slot_date": "2026-11-28",
-   "speaker": "Ajay Mitchell",
-   "title": "Shootaround Media Availability with Bennett Stirtz & Ajay Mitchell | November 28, 2026 | OKC Thunder",
-   "top_quote": "How do you guys come in with, as Mark would say, this competitive empathy to understand where your opponent is right now? I think every game we have the same mindset. We want to go in, win the game, play for 48 minutes, and so we take everybody serious. Milwaukee has a lot of good players and we just got to be ready for tonight. What aspects of the game stand out to you right now as those little building blocks here early in the season that can set you guys up for success moving forward? Like you said, I think details on offense and defense. We know our margin of error is very thin and so I think being locked in on that, knowing personnel, but then also just knowing how we play and make sure we are on top of everything.",
-   "video_id": "fy1i3toImp0"
-  },
-  "p8zyBK29jJ8": {
-   "channel": "Cleveland Cavaliers",
-   "clip_count": 7,
-   "content_type": "presser",
-   "date": "2026-11-28",
-   "is_one_off": false,
-   "queued_at": "2026-11-28T21:43:58Z",
-   "run_id": "2026-11-28T2142Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": true,
-   "slot_date": "2026-11-28",
-   "speaker": "Thomas Bryant",
-   "title": "Cavs Practice | Thomas Bryant Media Availability | 11.28.2026",
-   "top_quote": "They have that want factor. They want to be better, they want to improve, they want to be key parts of this team. You see it day in and day out, whether it is film work, practice, or in the games. They are always locked in and they are always continuing to just try and get better each and every day. That is something you do not get every day from young kids, especially.",
-   "video_id": "p8zyBK29jJ8"
-  },
   "rbN1OSgh3vo": {
    "channel": "Milwaukee Bucks",
    "clip_count": 5,
@@ -3371,22 +3337,6 @@
    "title": "Tyler Herro Postgame Media Availability | 11.23.26",
    "top_quote": "It feels good. This is a hard league. Anytime you can win in this league it feels good. Even the good teams, I feel like, not saying we are bad, but the teams that do win a lot of games, each game is meaningful and it is not easy to get wins in this league. The team we played over there is really good and they are still clawing and aching for wins. It is tough and it feels good to get out of there with a win. I feel like we can build on this, take this energy into Wednesday, enjoy tonight and try to get Wednesday.",
    "video_id": "yepXbE4K5gA"
-  },
-  "znZKXHGHATs": {
-   "channel": "Cleveland Cavaliers",
-   "clip_count": 11,
-   "content_type": "presser",
-   "date": "2026-11-28",
-   "is_one_off": false,
-   "queued_at": "2026-11-28T21:43:58Z",
-   "run_id": "2026-11-28T2142Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": true,
-   "slot_date": "2026-11-28",
-   "speaker": "Jarrett Allen",
-   "title": "Cavs Practice | Jarrett Allen Media Availability | 11.28.2026",
-   "top_quote": "We see each other every single day. Teammates, we see each other more than our families at this point. It's just good to finally sit down, reset, take a breather, get away from all the basketball, get away from traveling, and just be with what matters: the family and just being happy around the table together.",
-   "video_id": "znZKXHGHATs"
   }
  }
 }
