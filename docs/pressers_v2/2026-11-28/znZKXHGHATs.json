@@ -1,0 +1,354 @@
+{
+  "video_title": "Cavs Practice | Jarrett Allen Media Availability | 11.28.2026",
+  "speakers_seen": [
+    "Jarrett Allen",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jarrett Allen",
+      "timestamp": "00:24",
+      "summary_phrase": "Jarrett Allen on the importance of team resets during the season",
+      "names_mentioned": [],
+      "excerpt": "It's just good to finally sit down, reset, take a breather, get away from all the basketball.",
+      "quote": "We see each other every single day. Teammates, we see each other more than our families at this point. It's just good to finally sit down, reset, take a breather, get away from all the basketball, get away from traveling, and just be with what matters: the family and just being happy around the table together.",
+      "text_blocks": [],
+      "start_seconds": 24,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Jarrett Allen on the importance of the team taking a breather and resetting during the long season: We see each other more than our families at this point. It is just good to finally sit down and take a breather.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen discusses the importance of teammates spending time together outside of basketball to reset during the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jarrett Allen",
+      "timestamp": "00:54",
+      "summary_phrase": "Jarrett Allen on the team's recent deep dive into performance",
+      "names_mentioned": [
+        "Kenny Atkinson"
+      ],
+      "excerpt": "Kenny said it best, he took a step back and he was able to dive deep.",
+      "quote": "Kenny said it best, he took a step back and he was able to dive deep into what the team needs. We had a thing where we just look at the past 20 games or so and just zone in on what is happening, what is important to us, how we are improving over these games, and where we can improve.",
+      "text_blocks": [],
+      "start_seconds": 54,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jarrett Allen says the Cavs are doing a deep dive into the last 20 games to identify what is important and where they can improve as a team.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kenny Atkinson"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jarrett Allen explains how head coach Kenny Atkinson analyzed the team's performance over the last 20 games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jarrett Allen",
+      "timestamp": "01:27",
+      "summary_phrase": "Jarrett Allen on the team's positive trends in recent games",
+      "names_mentioned": [],
+      "excerpt": "Looking at our last five games, you can just tell we're trending in the right direction.",
+      "quote": "Looking at our last five games, you can just tell we're trending in the right direction in terms of everything that we find important: forcing off-the-dribble threes, attacking the rim for us, protecting our paint on defense. At the end of the day, it's for us to double down on what we find important and those things that I mentioned.",
+      "text_blocks": [],
+      "start_seconds": 87,
+      "end_seconds": 110,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jarrett Allen sees the Cavs trending in the right direction: We are forcing off the dribble threes, attacking the rim, and protecting our paint on defense.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen reflects on positive defensive and offensive trends observed in the team's last five games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jarrett Allen",
+      "timestamp": "01:53",
+      "summary_phrase": "Jarrett Allen on the strategic importance of driving to the paint",
+      "names_mentioned": [
+        "Donovan Mitchell"
+      ],
+      "excerpt": "When you drive to the paint, it opens it up for everybody else.",
+      "quote": "When you drive to the paint, it opens it up for everybody else. If Donovan Mitchell drives to the paint, teams normally collapse and that opens everything up for the outside. Teams have to start to scramble on defense, teams have to start making unsure decisions which will cause them to be late. When you drive to the rim, it opens it up for everybody else.",
+      "text_blocks": [],
+      "start_seconds": 113,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jarrett Allen on the Cavs offensive strategy: When Donovan Mitchell drives to the paint, teams normally collapse and that opens everything up for the outside.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Donovan Mitchell"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen explains how Donovan Mitchell driving to the paint creates offensive opportunities for the rest of the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jarrett Allen",
+      "timestamp": "02:19",
+      "summary_phrase": "Jarrett Allen on trusting the process during inconsistent stretches",
+      "names_mentioned": [],
+      "excerpt": "We just have to trust the process and understand that things are going to be rocky.",
+      "quote": "It's a real thing. This happened last year for us. We were in the similar position and it felt like we weren't going anywhere. Things weren't looking as high as we wanted them to be, but we kept trusting the process. You can see in some of the metrics, things just started to trend up after that last year. I think we just have to trust the process and understand that things are going to be rocky, things are going to undulate, and things might not be as straightforward as we want, but we just have to trust it and make sure things get better.",
+      "text_blocks": [],
+      "start_seconds": 139,
+      "end_seconds": 179,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jarrett Allen on the Cavs recent struggles: We just have to trust the process and understand that things are going to be rocky and things might not be as straightforward as we want.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen discusses the importance of trusting the team's process during inconsistent stretches of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jarrett Allen",
+      "timestamp": "02:50",
+      "summary_phrase": "Jarrett Allen on maintaining locker room belief during tough times",
+      "names_mentioned": [],
+      "excerpt": "We all have a trust and belief in each other that we're going to make it.",
+      "quote": "Just focusing on what we know. Things can be bleak a little bit, but I think we all have a trust and belief in each other that we're going to make it through these tough times.",
+      "text_blocks": [],
+      "start_seconds": 170,
+      "end_seconds": 184,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Jarrett Allen on the locker room atmosphere: Things can be bleak a little bit, but I think we all have a trust and belief in each other that we are going to make it through these tough times.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen talks about maintaining belief in teammates during difficult periods.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jarrett Allen",
+      "timestamp": "03:14",
+      "summary_phrase": "Jarrett Allen on how talent reliance can lead to defensive inconsistency",
+      "names_mentioned": [],
+      "excerpt": "We rely on our talent a lot, and I think that's where you can fall into.",
+      "quote": "We rely on our talent a lot, and I think that's where you can fall into a lot of inconsistencies. When you know that you're going to go on offense and you're going to score the ball that well, that can lead to inconsistencies on the defensive end. And as things like that happen more and more, things start to compound and you start to get even more inconsistencies. You start relying on your talent, the effort starts to drop, and I think that's the main area that's causing those inconsistencies.",
+      "text_blocks": [],
+      "start_seconds": 194,
+      "end_seconds": 229,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jarrett Allen admits the Cavs rely too much on talent, which leads to defensive inconsistencies: You start relying on your talent, the effort starts to drop, and that is the main area causing those inconsistencies.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen explains how over-reliance on offensive talent can lead to defensive inconsistencies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jarrett Allen",
+      "timestamp": "03:55",
+      "summary_phrase": "Jarrett Allen on the extra step needed for consistent play",
+      "names_mentioned": [],
+      "excerpt": "You can see that extra step. You're one step quicker, one step earlier, one step ahead.",
+      "quote": "I think when you watch us the times that we're playing well, you can see that extra step. You're one step quicker, one step earlier, one step ahead of the other team. I think when we start to get those inconsistencies, we're trying to be more reactive rather than put our foot forward. Proactive.",
+      "text_blocks": [],
+      "start_seconds": 235,
+      "end_seconds": 256,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jarrett Allen on the difference in the Cavs play: When we start to get those inconsistencies, we are trying to be more reactive rather than put our foot forward. Proactive.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen contrasts playing proactively versus reactively as a key factor in team consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jarrett Allen",
+      "timestamp": "04:25",
+      "summary_phrase": "Jarrett Allen on the need for increased defensive activity",
+      "names_mentioned": [],
+      "excerpt": "We need to get our activity, we need to be more proactive rather than reactive.",
+      "quote": "Just our activity, I would say that. You've heard a lot of players say, we need to get our activity, we need to be more proactive rather than reactive. We were talking in the film room today about just letting our guards free to pick up full court. I think once we start to get more tempo, more upbeat about our defense and not wait for them to come to us, things are going to start getting better.",
+      "text_blocks": [],
+      "start_seconds": 265,
+      "end_seconds": 295,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jarrett Allen says the Cavs are looking to increase defensive pressure: We were talking in the film room today about just letting our guards free to pick up full court.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jarrett Allen discusses the team's focus on increasing defensive activity and pressure on the ball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jarrett Allen",
+      "timestamp": "05:20",
+      "summary_phrase": "Jarrett Allen on Thomas Bryant's work ethic and passion",
+      "names_mentioned": [
+        "Thomas Bryant"
+      ],
+      "excerpt": "He is one of the most passionate guys out there about every single play.",
+      "quote": "Fans know about the passion. It's easy to see on the court. He is one of the most passionate guys out there about every single play. But people don't know how hard he works. He comes in here before shootaround, gets a full sweat in trying to work on his craft. Then after, he's still working on his game. He's always working on his game, and then on the court he lets his passion take control and it just allows him to soar.",
+      "text_blocks": [],
+      "start_seconds": 320,
+      "end_seconds": 352,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Jarrett Allen praises Thomas Bryant: People see the passion on the court, but they do not know how hard he works. He comes in here before shootaround, gets a full sweat in trying to work on his craft.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Thomas Bryant"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jarrett Allen praises the work ethic and passion of his teammate Thomas Bryant.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Jarrett Allen",
+      "timestamp": "06:00",
+      "summary_phrase": "Jarrett Allen on the level of respect for Thomas Bryant",
+      "names_mentioned": [
+        "Thomas Bryant"
+      ],
+      "excerpt": "That is like the pinnacle of NBA success.",
+      "quote": "Huge respect. That is like the pinnacle of NBA success. You don't know when your name is going to be called, your number is going to be called, but at the same time he's working every single day to be the best player that he can be.",
+      "text_blocks": [],
+      "start_seconds": 360,
+      "end_seconds": 376,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Jarrett Allen on Thomas Bryant: That is like the pinnacle of NBA success. You do not know when your name is going to be called, but at the same time he is working every single day to be the best player that he can be.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Thomas Bryant"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jarrett Allen expresses his respect for Thomas Bryant's professional approach to being ready for his opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "znZKXHGHATs",
+  "url": "https://www.youtube.com/watch?v=znZKXHGHATs",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-11-28T21:36:01Z",
+  "duration_seconds": 376,
+  "processed_at": "2026-11-28T21:43:36Z",
+  "run_id": "2026-11-28T2142Z-14utc",
+  "is_one_off": false
+}

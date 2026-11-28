@@ -1,0 +1,238 @@
+{
+  "video_title": "Cavs Practice | Thomas Bryant Media Availability | 11.28.2026",
+  "speakers_seen": [
+    "Thomas Bryant"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Thomas Bryant",
+      "timestamp": "00:12",
+      "summary_phrase": "Thomas Bryant on the growth and work ethic of Tyrese and Malik",
+      "names_mentioned": [
+        "Tyrese",
+        "Malik"
+      ],
+      "excerpt": "They have that want factor. They want to be better, they want to improve.",
+      "quote": "They have that want factor. They want to be better, they want to improve, they want to be key parts of this team. You see it day in and day out, whether it is film work, practice, or in the games. They are always locked in and they are always continuing to just try and get better each and every day. That is something you do not get every day from young kids, especially.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Thomas Bryant praises the work ethic of his younger teammates, noting that Tyrese and Malik have that want factor and are always locked in during film and practice.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Haliburton",
+          "Malik Monk"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Thomas Bryant discusses the work ethic and growth of his teammates Tyrese Haliburton and Malik Monk during media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Thomas Bryant",
+      "timestamp": "00:35",
+      "summary_phrase": "Thomas Bryant on Tyrese's significant defensive and offensive development",
+      "names_mentioned": [
+        "Tyrese"
+      ],
+      "excerpt": "He has made a significant jump that I have seen, both defensively and offensively.",
+      "quote": "From Tyrese being here for a while, from last year going into this year, he has made a significant jump that I have seen, both defensively and offensively. Being able to carry the load, know when to score, when not to score, when to get other teammates involved, he has such a great eye of the game. He is not being scared of anything, he is taking every challenge and taking it head-on.",
+      "text_blocks": [],
+      "start_seconds": 35,
+      "end_seconds": 63,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Thomas Bryant says Tyrese has made a significant jump this season, noting his improved ability to carry the load and his willingness to take every challenge head on.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Haliburton"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Thomas Bryant highlights the significant offensive and defensive development he has observed in Tyrese Haliburton.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Thomas Bryant",
+      "timestamp": "01:13",
+      "summary_phrase": "Thomas Bryant on the team using the break to reset and improve",
+      "names_mentioned": [],
+      "excerpt": "It almost feels like a reset, man, that we can get back to our foundation.",
+      "quote": "It almost feels like a reset, man, that we can get back to our foundation and just talk about what we want to get to and then just keep accomplishing and keep getting on the trajectory of just keeping improving as a team as we did last year. It feels good to have guys at least rest up, get the kinks out, and everything and come back and rejoin the team and try and get a win on this next one.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Thomas Bryant views the recent break as a reset for the Cavs, allowing the team to get back to their foundation and focus on their trajectory for the remainder of the season.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Thomas Bryant describes how the team is using a break in the schedule to reset and focus on their foundation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Thomas Bryant",
+      "timestamp": "01:52",
+      "summary_phrase": "Thomas Bryant on the Miami Heat's aggressive transition play",
+      "names_mentioned": [
+        "Spo"
+      ],
+      "excerpt": "Spo is a really great coach and I know for their team they are really aggressive.",
+      "quote": "Spo is a really great coach and I know for their team they are really aggressive in trying to play in transition. That has always been a big thing for the Miami Heat teams right there. A lot of us we just have to match their energy. I feel like we have a great amount of teammates that can do that. We have the skill set to do it, we have the brain speed, the IQ to do it out there, man. We just have to go out there and do it for a full 48-minute game.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 149,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Thomas Bryant on facing the Heat, saying the team must match the energy of Miami's transition play for a full 48 minutes to be successful.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Erik Spoelstra"
+        ],
+        "teams": [
+          "CLE",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Thomas Bryant discusses the transition play of the Miami Heat and the coaching style of Erik Spoelstra.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Thomas Bryant",
+      "timestamp": "02:37",
+      "summary_phrase": "Thomas Bryant on the mental benefits of practice during the season",
+      "names_mentioned": [],
+      "excerpt": "It is a lot more of mental than physical during these times right here.",
+      "quote": "It is very beneficial because you still want to key in on your details. Practice is a real big step of what we key in on our details back when we had in training camp and the first few games going into the season. It is a lot more of mental than physical during these times right here, but it is just as good as just playing in the games.",
+      "text_blocks": [],
+      "start_seconds": 157,
+      "end_seconds": 184,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Thomas Bryant emphasizes the importance of practice during the season, noting that these sessions are more mental than physical as the team keys in on their details.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Thomas Bryant explains the mental benefits of maintaining practice sessions during the NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Thomas Bryant",
+      "timestamp": "03:19",
+      "summary_phrase": "Thomas Bryant on the team's progress despite recent losses",
+      "names_mentioned": [
+        "Kenny"
+      ],
+      "excerpt": "I do feel like we have made improvements and we are getting there.",
+      "quote": "I do feel like we have made improvements and we are getting there. We are on the right trajectory. For us, we looked at the film, we saw key things that we can for sure get improved. If you look at what our foundation is and if you are in the locker room with us, you see that we are improving in different steps that we feel like is going to help us in the long run for our basketball team.",
+      "text_blocks": [],
+      "start_seconds": 199,
+      "end_seconds": 230,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Despite recent losses, Thomas Bryant insists the Cavs are on the right trajectory and are making improvements that will help the team in the long run.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Thomas Bryant reflects on the team's progress and trajectory despite recent losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Thomas Bryant",
+      "timestamp": "03:57",
+      "summary_phrase": "Thomas Bryant on the need for consistency over 48 minutes",
+      "names_mentioned": [],
+      "excerpt": "Also doing it for a 48-minute game, going it for the whole time.",
+      "quote": "Also doing it for a 48-minute game, going it for the whole time and then just building a consistency off of that. We have been in really key games, we have been in close games, and just feel like we have not gotten over that hump right now. But I feel like we have in certain ways and little key things here and there, but it is just a matter of just building that consistency and we will see the wins start to pile up.",
+      "text_blocks": [],
+      "start_seconds": 237,
+      "end_seconds": 268,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Thomas Bryant says the Cavs are close to turning things around but need to build consistency over the full 48 minutes to start piling up wins.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Thomas Bryant discusses the team's need to build consistency over the course of a full 48-minute game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "p8zyBK29jJ8",
+  "url": "https://www.youtube.com/watch?v=p8zyBK29jJ8",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-11-28T21:33:49Z",
+  "duration_seconds": 268,
+  "processed_at": "2026-11-28T21:43:30Z",
+  "run_id": "2026-11-28T2142Z-14utc",
+  "is_one_off": false
+}

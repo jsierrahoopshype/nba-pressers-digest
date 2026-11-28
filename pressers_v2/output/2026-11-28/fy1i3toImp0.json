@@ -1,0 +1,309 @@
+{
+  "video_title": "Shootaround Media Availability with Bennett Stirtz & Ajay Mitchell | November 28, 2026 | OKC Thunder",
+  "speakers_seen": [
+    "Bennett Stirtz",
+    "Ajay Mitchell"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ajay Mitchell",
+      "speakers": [
+        "Unidentified reporter",
+        "Ajay Mitchell",
+        "Unidentified reporter",
+        "Ajay Mitchell"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Ajay Mitchell on the Thunder's defensive fundamentals and team mindset",
+      "names_mentioned": [
+        "Mark Daigneault"
+      ],
+      "excerpt": "We know our margin of error is very thin and so I think being locked in on that.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How do you guys come in with, as Mark would say, this competitive empathy to understand where your opponent is right now?"
+        },
+        {
+          "speaker": "Ajay Mitchell",
+          "text": "I think every game we have the same mindset. We want to go in, win the game, play for 48 minutes, and so we take everybody serious. Milwaukee has a lot of good players and we just got to be ready for tonight."
+        },
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What aspects of the game stand out to you right now as those little building blocks here early in the season that can set you guys up for success moving forward?"
+        },
+        {
+          "speaker": "Ajay Mitchell",
+          "text": "Like you said, I think details on offense and defense. We know our margin of error is very thin and so I think being locked in on that, knowing personnel, but then also just knowing how we play and make sure we are on top of everything."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell on the Thunder mindset heading into the matchup against Milwaukee: We want to go in, win the game, play for 48 minutes, and so we take everybody serious.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell discusses the team mindset and defensive preparation ahead of a game against the Milwaukee Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "01:28",
+      "summary_phrase": "Ajay Mitchell on defensive energy and paint protection",
+      "names_mentioned": [],
+      "excerpt": "Obviously we got to be all five on the board but then also just all five on defense.",
+      "quote": "It is just us bringing energy, being aggressive on the ball, and be ready to move. Obviously we got to be all five on the board but then also just all five on defense. Being ready to move, ready to take defensive assignment, and be ready to roll.",
+      "start_seconds": 88,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Ajay Mitchell on the defensive focus for the Thunder: It is just us bringing energy, being aggressive on the ball, and be ready to move. Obviously we got to be all five on the board but then also just all five on defense.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell explains the importance of collective defensive energy and movement on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "01:54",
+      "summary_phrase": "Ajay Mitchell on taking on a larger role this season",
+      "names_mentioned": [],
+      "excerpt": "It is a lot of responsibilities and it is fun. It is fun just to learn.",
+      "quote": "It has been fun. Being able to guard a lot of great players, obviously you know you are not going to stop them every time, but just get to learn that and be able to guard those guys. On the offensive end, just being aggressive, trying to find my teammates, find shots for myself. I have been enjoying a lot. It is a lot of responsibilities and it is fun. It is fun just to learn. I feel like learning is even faster now.",
+      "start_seconds": 114,
+      "end_seconds": 146,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ajay Mitchell on his growing role with the Thunder: It is a lot of responsibilities and it is fun. I feel like learning is even faster now.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell reflects on his increased responsibilities and the learning process during his current season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "02:48",
+      "summary_phrase": "Ajay Mitchell on the importance of off-season conditioning",
+      "names_mentioned": [],
+      "excerpt": "Very important. Without that, I do not think I would be in this position.",
+      "quote": "Very important. Without that, I do not think I would be in this position. So, really grateful and happy that I put that work in and you know I am in this position. There is still a lot of work to be done, but I think I am in a good spot.",
+      "start_seconds": 168,
+      "end_seconds": 188,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell credits his off-season conditioning for his current role with the Thunder: Without that, I do not think I would be in this position.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell credits his off-season conditioning for his current position on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "03:12",
+      "summary_phrase": "Ajay Mitchell on his leadership role with younger teammates",
+      "names_mentioned": [
+        "Micah Peavy",
+        "Nee Clifford"
+      ],
+      "excerpt": "When I got here, it was AC being able to learn from AC, Shai, all those older guys.",
+      "quote": "Definitely leading by example, but then also getting those new guys, help them learn what we do here and just be there for them. Obviously we got great leaders on this team. When I got here, it was AC being able to learn from AC, Shai, all those older guys, and then now I am kind of in this position too where I am able to help those guys. So it is fun, it is fun to see that and be able to do that.",
+      "start_seconds": 192,
+      "end_seconds": 225,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ajay Mitchell on stepping into a leadership role: When I got here, it was AC being able to learn from AC, Shai, all those older guys, and then now I am kind of in this position too where I am able to help those guys.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Alex Caruso",
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ajay Mitchell discusses his leadership role and learning from veteran teammates like Alex Caruso and Shai Gilgeous-Alexander.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "04:10",
+      "summary_phrase": "Ajay Mitchell on bouncing back and learning from mistakes",
+      "names_mentioned": [
+        "Mark Daigneault"
+      ],
+      "excerpt": "We got to learn from our mistakes, but it is a new game and a new road trip.",
+      "quote": "We got to learn from our mistakes, but it is a new game and a new road trip, so we are looking forward to it. Any NBA team can win any game in any season, so we got to be ready to play, especially on road games. They shoot a lot of threes, so we got to get out and get tests, but we also got to rebound because we are a little smaller. We just got to do the little things right. As Mark says, they are just showing up in a bigger way, we got to do those little things better.",
+      "start_seconds": 250,
+      "end_seconds": 290,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell on the keys to road success: Any NBA team can win any game in any season, so we got to be ready to play, especially on road games. We just got to do the little things right.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mark Daigneault"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell discusses the need for defensive discipline and rebounding while referencing coaching advice from Mark Daigneault.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "05:05",
+      "summary_phrase": "Ajay Mitchell on the importance of every possession",
+      "names_mentioned": [
+        "Kenrich Williams",
+        "Alex Caruso"
+      ],
+      "excerpt": "Every possession matters. I think Kenrich, Caruso, they have been talking about it.",
+      "quote": "Every possession matters. I think Kenrich, Caruso, they have been talking about it, like those mean something. So if you do not correct a scout or anything like that, or do not contest a three, those things add up throughout the game and we are losing games by a couple possessions, so they add up.",
+      "start_seconds": 305,
+      "end_seconds": 326,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell highlights the importance of defensive details: Every possession matters. If you do not correct a scout or anything like that, or do not contest a three, those things add up throughout the game.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kenrich Williams",
+          "Alex Caruso"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell highlights the importance of individual possessions as emphasized by teammates Kenrich Williams and Alex Caruso.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "05:47",
+      "summary_phrase": "Ajay Mitchell on the team's positive locker room culture",
+      "names_mentioned": [],
+      "excerpt": "The guys like really have short-term memories and like they are already on to the next.",
+      "quote": "All the guys are so joyful. That is the thing I have realized about it, like there are so many games in NBA season and it is so long. The guys like really have short-term memories and like they are already on to the next and it just feels like they are blessed to play in the NBA and like they are super joyful, smile a lot, laugh a lot, so it is pretty easy to be happy on this team.",
+      "start_seconds": 347,
+      "end_seconds": 378,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Ajay Mitchell on the Thunder locker room culture: The guys like really have short-term memories and they are already on to the next. It just feels like they are blessed to play in the NBA and they are super joyful.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell describes the positive and resilient locker room culture within the Thunder organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "06:25",
+      "summary_phrase": "Ajay Mitchell on his growth as a shooter",
+      "names_mentioned": [],
+      "excerpt": "Every time I shoot it, I can see like the space and how the easier the game gets.",
+      "quote": "I am still trying to learn that, but every time I shoot it, I can see like the space and how the easier the game gets for the other players. So I am still trying to get there, but it is going to be just one game at a time trying to learn, but I think it just comes with repetition.",
+      "start_seconds": 385,
+      "end_seconds": 405,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell on his development as a shooter: Every time I shoot it, I can see the space and how the easier the game gets for the other players. It is going to be just one game at a time.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell discusses his ongoing development as a shooter through repetition and game experience.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "fy1i3toImp0",
+  "url": "https://www.youtube.com/watch?v=fy1i3toImp0",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-11-28T18:45:24Z",
+  "duration_seconds": 405,
+  "processed_at": "2026-11-28T21:43:48Z",
+  "run_id": "2026-11-28T2142Z-14utc",
+  "is_one_off": false
+}

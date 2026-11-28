@@ -1,0 +1,267 @@
+{
+  "video_title": "Darryn Peterson talks about playing with Nurkić for the first time, defense, and staying focused",
+  "speakers_seen": [
+    "Darryn Peterson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darryn Peterson",
+      "timestamp": "00:16",
+      "summary_phrase": "Darryn Peterson on the impact of playing with Jusuf Nurkić",
+      "names_mentioned": [
+        "Jusuf Nurkić"
+      ],
+      "excerpt": "He makes it super easy for me and a lot of other guys. He passes like a point guard.",
+      "quote": "He makes it super easy for me and a lot of other guys. He passes like a point guard and I think we are on the same page early. I haven't played with him in a while because he's been out, but I think the connection is already starting and he knows where we like the ball and gets it to us.",
+      "verbatim_original_language": "",
+      "start_seconds": 16,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darryn Peterson on playing with Jusuf Nurkic: He makes it super easy for me and a lot of other guys. He passes like a point guard and I think we are on the same page early.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jusuf Nurkić"
+        ],
+        "teams": [
+          "UTA",
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darryn Peterson discusses his experience playing alongside Jusuf Nurkić for the first time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darryn Peterson",
+      "timestamp": "01:00",
+      "summary_phrase": "Darryn Peterson on maintaining focus during close games",
+      "names_mentioned": [],
+      "excerpt": "Just do our best to maintain the focus that we have early.",
+      "quote": "Just do our best to maintain the focus that we have early. It is easier said than done, but just trying to, like he said, small executions, so trying to really tone in on it. That's our biggest thing, trying to stay focused and tone in on whatever we are trying to execute.",
+      "verbatim_original_language": "",
+      "start_seconds": 60,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Darryn Peterson on maintaining focus: Just do our best to maintain the focus that we have early. It is easier said than done, but just trying to, like he said, small executions.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Darryn Peterson explains the team's approach to maintaining focus during game execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darryn Peterson",
+      "timestamp": "01:23",
+      "summary_phrase": "Darryn Peterson on his adjustment to scoring inside the arc",
+      "names_mentioned": [],
+      "excerpt": "I don't have a choice right now, I am not really making the threes, so I got to make a way.",
+      "quote": "I don't have a choice right now, I am not really making the threes, so I got to make a way. Just trying to be aggressive and trying to get to the rim more.",
+      "verbatim_original_language": "",
+      "start_seconds": 83,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Darryn Peterson on his shooting slump: I do not have a choice right now, I am not really making the threes, so I got to make a way. Just trying to be aggressive and trying to get to the rim more.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Darryn Peterson discusses his decision to focus on scoring inside the arc due to his recent shooting struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darryn Peterson",
+      "timestamp": "01:52",
+      "summary_phrase": "Darryn Peterson on Jusuf Nurkić's role as a veteran leader",
+      "names_mentioned": [
+        "Jusuf Nurkić"
+      ],
+      "excerpt": "He's been one of my vets as well, always on me about my defense.",
+      "quote": "He's been one of my vets as well, always on me about my defense. He wants me to be better on defense, about our pace, about moving the ball. So he's like just another player-coach that we have. On court, I think he represents all the stuff that he was telling us, he plays hard, he's making all the right plays, he's moving the ball, so it's great to have him back.",
+      "verbatim_original_language": "",
+      "start_seconds": 112,
+      "end_seconds": 140,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Darryn Peterson calls Jusuf Nurkic a player coach: He is always on me about my defense. He wants me to be better on defense, about our pace, about moving the ball. So he is like just another player coach that we have.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jusuf Nurkić"
+        ],
+        "teams": [
+          "UTA",
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darryn Peterson describes the veteran leadership and defensive guidance provided by Jusuf Nurkić.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darryn Peterson",
+      "timestamp": "02:30",
+      "summary_phrase": "Darryn Peterson on veteran support during shooting slumps",
+      "names_mentioned": [],
+      "excerpt": "They are doing a great job of keeping all, not even just me, but all of us confident.",
+      "quote": "They are doing a great job of keeping all, not even just me, but all of us confident. Building up to these recent games, a lot of us weren't really shooting well, but they were all telling us to keep shooting, they are all good shots. So I think they are building confidence in all of us.",
+      "verbatim_original_language": "",
+      "start_seconds": 150,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Darryn Peterson on veteran support: A lot of us were not really shooting well, but they were all telling us to keep shooting, they are all good shots. So I think they are building confidence in all of us.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Darryn Peterson talks about how veteran players are supporting the team's confidence during a shooting slump.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Darryn Peterson",
+      "timestamp": "03:06",
+      "summary_phrase": "Darryn Peterson on areas for defensive improvement",
+      "names_mentioned": [],
+      "excerpt": "I think we can even be better executing scouting reports and knowing our personnel.",
+      "quote": "I think we can even be better executing scouting reports and knowing our personnel. I know I got to be better individually and just being in the right spots and not gambling, so I think we are growing.",
+      "verbatim_original_language": "",
+      "start_seconds": 186,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darryn Peterson on defensive growth: I think we can even be better executing scouting reports and knowing our personnel. I know I got to be better individually and just being in the right spots and not gambling.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Darryn Peterson identifies areas where the team needs to improve their defensive execution and scouting report discipline.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Darryn Peterson",
+      "timestamp": "03:28",
+      "summary_phrase": "Darryn Peterson on his personal defensive development goals",
+      "names_mentioned": [],
+      "excerpt": "Main thing right now for me is the defensive side of the ball.",
+      "quote": "Main thing right now for me is the defensive side of the ball. Just trying to compete at a higher level and also just crashing, we focus a lot on crashing on offensive rebounds, so trying to do that at a higher level too.",
+      "verbatim_original_language": "",
+      "start_seconds": 208,
+      "end_seconds": 225,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darryn Peterson on his defensive goals: Main thing right now for me is the defensive side of the ball. Just trying to compete at a higher level and also just crashing, we focus a lot on crashing on offensive rebounds.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Darryn Peterson outlines his personal goals for defensive improvement and offensive rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Darryn Peterson",
+      "timestamp": "03:54",
+      "summary_phrase": "Darryn Peterson on the different offensive styles of Jusuf Nurkić and Jackson",
+      "names_mentioned": [
+        "Jusuf Nurkić",
+        "Jackson"
+      ],
+      "excerpt": "When Nurkić is out there, he is more on ball than Jackson.",
+      "quote": "When Nurkić is out there, he is more on ball than Jackson and makes a ton of plays with the ball in his hands. Jackson is a great screener and fast enough to get behind the big that's guarding him. He is a lob threat all the time and it just opens up so much stuff for us on the offensive side of the ball.",
+      "verbatim_original_language": "",
+      "start_seconds": 234,
+      "end_seconds": 259,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darryn Peterson breaks down the difference between Nurkic and Jackson: When Nurkic is out there, he is more on ball than Jackson and makes a ton of plays with the ball in his hands.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jusuf Nurkić",
+          "Jackson"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darryn Peterson compares the different offensive roles and styles of teammates Jusuf Nurkić and Jackson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "0jz1weB-w68",
+  "url": "https://www.youtube.com/watch?v=0jz1weB-w68",
+  "channel_team": "Utah Jazz",
+  "published": "2026-11-28T20:57:19Z",
+  "duration_seconds": 307,
+  "processed_at": "2026-11-28T21:43:44Z",
+  "run_id": "2026-11-28T2142Z-14utc",
+  "is_one_off": false
+}

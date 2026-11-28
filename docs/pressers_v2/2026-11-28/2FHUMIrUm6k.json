@@ -1,0 +1,235 @@
+{
+  "video_title": "Cavs Practice | Kenny Atkinson Media Availability | 11.28.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:31",
+      "summary_phrase": "Kenny Atkinson on necessary improvements for the Cavaliers",
+      "names_mentioned": [],
+      "excerpt": "possession game one, overall defensive mentality two, and three, still figuring out what fits",
+      "quote": "Possession game one, overall defensive mentality two, and three, still figuring out what fits, where guys, lineups and all that, and that's on the coaches.",
+      "text_blocks": [],
+      "start_seconds": 31,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavs are still figuring out their rotations and lineups, noting that the responsibility for finding what fits falls on the coaching staff.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson discusses the areas where the Cavaliers need to improve their overall performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:18",
+      "summary_phrase": "Kenny Atkinson on balancing offensive rebounding and transition defense",
+      "names_mentioned": [],
+      "excerpt": "Ideally you get the offensive rebound. That's ideally, but you can do both",
+      "quote": "Ideally you get the offensive rebound. That's ideally, but you can do both, I think we've proven that. There are specific rules for what each guy is doing, so we had a few breakdowns there. When you are so aggressive on the offensive boards, you will give up a few, you are going to give a few over the top. Just part of the, you hope the trade-off is worth it.",
+      "text_blocks": [],
+      "start_seconds": 78,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson on the balance between offensive rebounding and transition defense: You hope the trade off is worth it.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson explains the team's strategy regarding offensive rebounding and transition defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:02",
+      "summary_phrase": "Kenny Atkinson on the need for increased defensive aggressiveness",
+      "names_mentioned": [],
+      "excerpt": "we got to pick up our aggressiveness. I think we started out pretty conservative",
+      "quote": "We got to pick up our aggressiveness. I think we started out pretty conservative, packed the paint, packed the, but we weren't forcing any turnovers, low deflections, all that. So we have to up our, up our intensity, our pickup points higher, get back to doing that, get a basket. So that's a tactical shift we have to make.",
+      "text_blocks": [],
+      "start_seconds": 122,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavs need to shift their defensive strategy: We have to up our intensity and our pickup points higher.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson outlines a tactical shift to increase defensive aggressiveness and force more turnovers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:49",
+      "summary_phrase": "Kenny Atkinson on Evan Mobley's injury recovery progress",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "definitely incremental gains. Still hasn't gone live yet, live against player opponent yet",
+      "quote": "Definitely incremental gains. Still hasn't gone live yet, live against player opponent yet.",
+      "text_blocks": [],
+      "start_seconds": 169,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Update on Evan Mobley from Kenny Atkinson: He is making incremental gains but has not gone live against an opponent yet.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Kenny Atkinson provides an update on Evan Mobley's recovery status and his current limitations in practice.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:19",
+      "summary_phrase": "Kenny Atkinson on the value of practice time",
+      "names_mentioned": [],
+      "excerpt": "It's like a reset. Sometimes you can really hone in on on your improvement areas",
+      "quote": "It's like a reset. Sometimes you can really hone in on on your improvement areas on what you got to do, so that was film, film and practice. And I think, really, my job is to simplify it, you know, zoom out, simplify what what we need to do to get better.",
+      "text_blocks": [],
+      "start_seconds": 199,
+      "end_seconds": 219,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson views the recent practice time as a reset for the team, saying his job right now is to zoom out and simplify what the Cavs need to do to get better.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the importance of using practice time to reset and focus on areas for improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "04:42",
+      "summary_phrase": "Kenny Atkinson on trusting the team's depth",
+      "names_mentioned": [],
+      "excerpt": "I think it's a good, like a good problem to have. I think it's important",
+      "quote": "I think it's a good, like a good problem to have. I think it's important that we keep trusting our bench, keep playing the amount of guys we are. I think it it it will help in the long run. So yeah, probably, you know, when you obviously play eight or nine, it's it's a little bit simpler, but I think that's where big picture, I think in the long run it'll help us be a a better team.",
+      "text_blocks": [],
+      "start_seconds": 282,
+      "end_seconds": 312,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says he remains committed to playing a deep rotation, believing that trusting the bench will help the Cavs be a better team in the long run.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson talks about his philosophy regarding bench depth and playing a larger rotation of players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "05:13",
+      "summary_phrase": "Kenny Atkinson on Thomas Bryant's recent performance",
+      "names_mentioned": [
+        "Thomas Bryant"
+      ],
+      "excerpt": "enthusiasm, plays hard, vocal, joyful. Like he adds like an energetic kind of push",
+      "quote": "Enthusiasm, plays hard, vocal, joyful. Like he adds like an energetic kind of push to our team that we need. So I agree with you, he's played he's played really well, really well for us.",
+      "text_blocks": [],
+      "start_seconds": 313,
+      "end_seconds": 326,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Kenny Atkinson praises Thomas Bryant for the energy he brings to the Cavs, describing him as vocal and joyful.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Thomas Bryant"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kenny Atkinson praises Thomas Bryant for the energy and enthusiasm he brings to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "2FHUMIrUm6k",
+  "url": "https://www.youtube.com/watch?v=2FHUMIrUm6k",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-11-28T21:30:00Z",
+  "duration_seconds": 345,
+  "processed_at": "2026-11-28T21:43:32Z",
+  "run_id": "2026-11-28T2142Z-14utc",
+  "is_one_off": false
+}
