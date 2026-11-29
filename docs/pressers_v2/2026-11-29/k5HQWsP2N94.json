@@ -1,0 +1,571 @@
+{
+  "video_title": "INSIDE THE LOCKER ROOM: Matas Buzelis & Tre Jones on Bulls' 3-Game Win Streak!",
+  "speakers_seen": [
+    "Matas Buzelis",
+    "Tre Jones"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Matas Buzelis",
+      "timestamp": "00:07",
+      "summary_phrase": "Matas Buzelis on the Bulls' recent resilience and character",
+      "names_mentioned": [],
+      "excerpt": "That just shows our character. We're going to play, we're going to fight.",
+      "quote": "Those are two ugly games in a row that we won, and that just shows our character. We're going to play, we're going to fight. It was tough. They were also on a back-to-back, so we tried to push in transition, try to get them a little more tired, but I'm very proud of how we executed.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Matas Buzelis on the Bulls recent win streak: Those are two ugly games in a row that we won and that just shows our character. We are going to play, we are going to fight.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Matas Buzelis reflects on the team's recent resilience and character during a two-game winning streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Matas Buzelis",
+      "timestamp": "00:41",
+      "summary_phrase": "Matas Buzelis on his offensive growth and patience",
+      "names_mentioned": [],
+      "excerpt": "The game changes all the time, so you have to be ready.",
+      "quote": "The game changes all the time, so you have to be ready when it's time to attack. There were some plays that I missed guys on. I was trying to be ultra-aggressive, but I'm just reading the game out there. Sometimes it's not going to be all in the first quarter, so you have to be patient and practice patience, being ready at all times.",
+      "text_blocks": [],
+      "start_seconds": 41,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Matas Buzelis on his offensive development: The game changes all the time, so you have to be ready when it is time to attack. I am just reading the game out there and practicing patience.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Matas Buzelis discusses his offensive development and the importance of maintaining patience during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Matas Buzelis",
+      "timestamp": "01:22",
+      "summary_phrase": "Matas Buzelis on his teammate's development and tenacity",
+      "names_mentioned": [],
+      "excerpt": "He's a dog. He plays so hard, man. He attacks, he plays defense.",
+      "quote": "He's a dog. He plays so hard, man. He attacks, he plays defense. For a guy at his height, you have to be able to be a dog, or else you won't be in the league. He mastered that. He's an animal out there once it's time to play.",
+      "text_blocks": [],
+      "start_seconds": 82,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Matas Buzelis on a teammate: He is a dog. He plays so hard, man. For a guy at his height, you have to be able to be a dog, or else you won't be in the league. He mastered that.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Matas Buzelis praises the tenacity and defensive effort of an unnamed teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Matas Buzelis",
+      "timestamp": "02:04",
+      "summary_phrase": "Matas Buzelis on his second quarter mindset and patience",
+      "names_mentioned": [
+        "Kelly Oubre"
+      ],
+      "excerpt": "My mentality is always to get stuff in the flow of the game.",
+      "quote": "I got a couple buckets, then we started running that elbow action, just staying ready. My mentality is always to get stuff in the flow of the game. My points can just add up quickly when the time comes, but you have to be patient. You can't just attack, attack, attack. Guys are going to make reads, defenses are going to change, so I just wait for my turns, pass a little bit, get off the ball, then attack.",
+      "text_blocks": [],
+      "start_seconds": 124,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Matas Buzelis on his mindset: My mentality is always to get stuff in the flow of the game. My points can just add up quickly when the time comes, but you have to be patient.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Matas Buzelis explains his mindset during the second quarter and his approach to finding rhythm within the flow of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Matas Buzelis",
+      "timestamp": "03:01",
+      "summary_phrase": "Matas Buzelis on his focus on driving and mid-range",
+      "names_mentioned": [
+        "Kelly Oubre"
+      ],
+      "excerpt": "I've been trying to focus on just getting downhill more, lowering my shoulder.",
+      "quote": "I've been trying to focus on just getting downhill more, lowering my shoulder, trying not to settle for the three. As good of a shooter as I am, I'm trying to get downhill, get to the mid-range, make the defense respect the mid-range game. I missed the mid-range in the second half, and Kelly Oubre, same thing, I got him off me, pump fake, now he's expecting the mid-range to come, go step-through layup.",
+      "text_blocks": [],
+      "start_seconds": 181,
+      "end_seconds": 209,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Matas Buzelis on his shot selection: I have been trying to focus on just getting downhill more, lowering my shoulder, trying not to settle for the three. I am trying to make the defense respect the mid-range game.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kelly Oubre Jr."
+        ],
+        "teams": [
+          "CHI",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Matas Buzelis details his focus on driving to the rim and utilizing mid-range moves against defenders like Kelly Oubre Jr.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Matas Buzelis",
+      "timestamp": "03:47",
+      "summary_phrase": "Matas Buzelis on the importance of team communication",
+      "names_mentioned": [],
+      "excerpt": "Communication is very, very important in winning basketball games.",
+      "quote": "It's all reads and what coach sees because we're playing. We don't really see what's on the outside, so he's making in-game adjustments all the time. The communication is very, very important in winning basketball games. Sometimes you go to the bench and everyone's quiet, so you have to pick everybody up.",
+      "text_blocks": [],
+      "start_seconds": 227,
+      "end_seconds": 247,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Matas Buzelis on team communication: The communication is very, very important in winning basketball games. Sometimes you go to the bench and everyone is quiet, so you have to pick everybody up.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Matas Buzelis highlights the importance of team communication and following the coach's in-game adjustments.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Matas Buzelis",
+      "timestamp": "06:12",
+      "summary_phrase": "Matas Buzelis on the team's chemistry and growth",
+      "names_mentioned": [],
+      "excerpt": "We had to gel as a team. We're a brand new team.",
+      "quote": "We had to gel as a team. We're a brand new team, and it's difficult to all come in, new coaching staff, it's different. I really don't care about the schedule, I really don't.",
+      "text_blocks": [],
+      "start_seconds": 372,
+      "end_seconds": 385,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Matas Buzelis on the Bulls chemistry: We had to gel as a team. We are a brand new team, and it is difficult to all come in, new coaching staff, it is different.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Matas Buzelis discusses the challenges of building chemistry with a new team and coaching staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Tre Jones",
+      "timestamp": "06:57",
+      "summary_phrase": "Tre Jones on his mindset after finding out he was starting",
+      "names_mentioned": [
+        "Josh"
+      ],
+      "excerpt": "I still approach the game the same as I approach any other game.",
+      "quote": "Josh texted me after shootaround when he found out he wasn't going to play tonight, so I kind of knew what to expect after that. I still approach the game the same as I approach any other game. Obviously, knowing I'm going to start, I got a little more butterflies having started this year, and anytime I get a chance to start, I don't take it lightly. It's still the NBA, still a dream come true.",
+      "text_blocks": [],
+      "start_seconds": 417,
+      "end_seconds": 446,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Tre Jones on finding out he was starting: I got a little more butterflies having started this year, and anytime I get a chance to start, I do not take it lightly. It is still the NBA, still a dream come true.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Josh Giddey"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tre Jones describes his reaction to learning he would start after receiving a text from Josh Giddey regarding his unavailability.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Tre Jones",
+      "timestamp": "07:54",
+      "summary_phrase": "Tre Jones on the added responsibility of starting",
+      "names_mentioned": [
+        "Josh"
+      ],
+      "excerpt": "It definitely brings more responsibility on our plates.",
+      "quote": "It definitely brings more responsibility on our plates, just making sure the table is set, making sure we have things in the right spots on the offensive end, trying to organize things, get guys involved. It's definitely more responsibility, but it's never too much, and I think we're both taking the challenge head-on and trying to continue to grow in that area.",
+      "text_blocks": [],
+      "start_seconds": 474,
+      "end_seconds": 498,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tre Jones on his role: It definitely brings more responsibility on our plates, just making sure the table is set, making sure we have things in the right spots on the offensive end.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tre Jones discusses the increased responsibilities that come with being a starter and organizing the offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Tre Jones",
+      "timestamp": "08:35",
+      "summary_phrase": "Tre Jones on his preparation and approach to the game",
+      "names_mentioned": [],
+      "excerpt": "A lot of it is just watching film, watching obviously tendencies with other guys.",
+      "quote": "A lot of it is just watching film, watching obviously tendencies with other guys who we're going against, and then watching their defensive coverages, kind of what to expect when we're going through our offensive sets and maybe coming off a ball screen. Preparing that way, but then also making sure that we're just focused on the things that we can control. It's not really about making a miss a shot, it's about making sure that we're in the right spots.",
+      "text_blocks": [],
+      "start_seconds": 515,
+      "end_seconds": 546,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tre Jones on his prep: A lot of it is just watching film, watching obviously tendencies with other guys who we are going against, and then watching their defensive coverages.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tre Jones explains his preparation process, including watching film and studying opponent defensive coverages.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Tre Jones",
+      "timestamp": "09:17",
+      "summary_phrase": "Tre Jones on his commitment to team expectations",
+      "names_mentioned": [],
+      "excerpt": "Every single night, that should be a given. I think that's what's gotten me to this point.",
+      "quote": "Every single night, that should be a given. I think that's what's gotten me to this point. If I'm not doing that, you probably won't even notice me out there, so I got to make sure I'm doing those things every single night because that's what my team expects from me.",
+      "text_blocks": [],
+      "start_seconds": 557,
+      "end_seconds": 577,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tre Jones on his consistency: If I am not doing that, you probably won't even notice me out there, so I got to make sure I am doing those things every single night because that is what my team expects from me.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tre Jones emphasizes his commitment to consistent effort and meeting the expectations of his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Tre Jones",
+      "timestamp": "09:57",
+      "summary_phrase": "Tre Jones on the team's improved chemistry and fight",
+      "names_mentioned": [],
+      "excerpt": "Early in the year we would implode, we'd go our separate ways at that moment.",
+      "quote": "I think just how together we're playing right now, I think is the biggest thing. Tonight we found ourselves down big in the first half, and it's the NBA. If you turn on our game tomorrow, there'll be another team down 15. It's a long game, a lot of runs, so teams fight their way back. Early in the year we would implode, we'd go our separate ways at that moment, and now we continue to grow, continue to build off of each other.",
+      "text_blocks": [],
+      "start_seconds": 597,
+      "end_seconds": 629,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Tre Jones on the Bulls growth: Early in the year we would implode, we would go our separate ways at that moment, and now we continue to grow, continue to build off of each other.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tre Jones discusses how the team has improved at staying together and fighting back during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Tre Jones",
+      "timestamp": "10:41",
+      "summary_phrase": "Tre Jones on building trust and chemistry as a new team",
+      "names_mentioned": [],
+      "excerpt": "Trust building, just getting used to each other, and then I think just being around each other more.",
+      "quote": "I think just chemistry. We had a pretty new team, a lot of new faces, obviously coaching staff as well, and so trust building, just getting used to each other, and then I think just being around each other more. It's tough to just kind of roll the ball out there when you haven't been together a bunch and fight for one another, so now we've had some time together both on and off the court, and we have some better chemistry now.",
+      "text_blocks": [],
+      "start_seconds": 641,
+      "end_seconds": 673,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tre Jones on team chemistry: It is tough to just kind of roll the ball out there when you haven't been together a bunch and fight for one another, so now we have had some time together both on and off the court.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tre Jones reflects on the team's growth in chemistry and trust after spending more time together on and off the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Tre Jones",
+      "timestamp": "11:35",
+      "summary_phrase": "Tre Jones on the team's defensive strategy against Siakam",
+      "names_mentioned": [
+        "Siakam"
+      ],
+      "excerpt": "We knew that they're going to try to get the ball to Siakam.",
+      "quote": "We knew that they're going to try to get the ball to Siakam, and so try to just be physical with him and not let him catch. We were able to push that out, and then someone else got the ball, got downhill. A lot of times the winning play isn't on the shot, but it's on the rebound.",
+      "text_blocks": [],
+      "start_seconds": 695,
+      "end_seconds": 718,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tre Jones on defensive strategy: We knew that they were going to try to get the ball to Siakam, and so try to just be physical with him and not let him catch. A lot of times the winning play is on the rebound.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Pascal Siakam"
+        ],
+        "teams": [
+          "CHI",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Tre Jones explains the defensive strategy used to limit Pascal Siakam during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Tre Jones",
+      "timestamp": "12:07",
+      "summary_phrase": "Tre Jones on dealing with being targeted due to his size",
+      "names_mentioned": [
+        "Thiago",
+        "Matas"
+      ],
+      "excerpt": "They're naturally going to go at me just because of the size and what not.",
+      "quote": "They're naturally going to go at me just because of the size and what not. It's all right, I'm the younger brother growing up, so I've kind of always been picked on in a way, so I just got to continue to try to fight. Thiago and Matas both mentioned it, part of why I still live at the rim despite you don't shoot as many threes.",
+      "text_blocks": [],
+      "start_seconds": 727,
+      "end_seconds": 753,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Tre Jones on his size: They are naturally going to go at me just because of the size. It is all right, I am the younger brother growing up, so I have kind of always been picked on in a way, so I just got to fight.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Thiago Splitter",
+          "Matas Buzelis"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tre Jones addresses how he handles being targeted by opponents due to his size.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Tre Jones",
+      "timestamp": "12:50",
+      "summary_phrase": "Tre Jones on his strength in attacking angles",
+      "names_mentioned": [
+        "Matas",
+        "Buddy",
+        "Stix"
+      ],
+      "excerpt": "It's definitely been a strength of mine, and continue to just trying to focus on that.",
+      "quote": "I wouldn't say I've been this good, but it's definitely been a strength of mine, and continue to just trying to focus on that and try to get better and better at it. But I got to give a lot of my credit to my teammates, guys like Matas, Buddy, Stix, guys out there that are spacing the court, you know, creating a lot of attention for themselves, opening it up for me to get downhill then and then make a play at the rim.",
+      "text_blocks": [],
+      "start_seconds": 770,
+      "end_seconds": 803,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tre Jones on his playmaking: I got to give a lot of my credit to my teammates, guys like Matas, Buddy, Stix, guys out there that are spacing the court, creating a lot of attention for themselves, opening it up for me.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Matas Buzelis",
+          "Buddy Hield",
+          "Jalen Smith"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tre Jones credits his teammates for creating spacing that allows him to attack the rim effectively.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Tre Jones",
+      "timestamp": "13:35",
+      "summary_phrase": "Tre Jones on managing his minutes and energy",
+      "names_mentioned": [
+        "Josh"
+      ],
+      "excerpt": "There's definitely times throughout the game where I might have to pick spots.",
+      "quote": "I would say there's definitely times throughout the game where I might have to pick spots where I might not push as hard or I might not pick up full court and try to turn them as many times just to give my body a rest, knowing that the minutes are going up. In a game like tonight, I might need those legs the last couple minutes of the game. Just being smart in a couple of spots throughout the game is definitely something I focus on.",
+      "text_blocks": [],
+      "start_seconds": 815,
+      "end_seconds": 848,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tre Jones on managing minutes: There are times throughout the game where I might have to pick spots where I might not push as hard just to give my body a rest, knowing that the minutes are going up.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tre Jones explains how he manages his energy and minutes throughout the game to remain effective in the final minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Tre Jones",
+      "timestamp": "14:53",
+      "summary_phrase": "Tre Jones on Jalen Smith's impact after flying in",
+      "names_mentioned": [
+        "Swain"
+      ],
+      "excerpt": "Swain was big for us tonight. You could tell he got settled in there.",
+      "quote": "Swain was big for us tonight. You could tell he got settled in there as the game went on. Tough day for him, he flew in from Detroit last minute to make sure that he could be available for us, and then he gave us big minutes, so kudos to him for being a professional, coming in, being ready when his name is called. He had some big buckets, but he also had a huge skip pass to Matas for a three down the stretch, that's a winning play.",
+      "text_blocks": [],
+      "start_seconds": 893,
+      "end_seconds": 927,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Tre Jones on Jalen Smith: Tough day for him, he flew in from Detroit last minute to make sure that he could be available for us, and then he gave us big minutes, so kudos to him for being a professional.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Smith",
+          "Matas Buzelis"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tre Jones praises Jalen Smith for his professionalism and impact after flying in from Detroit to play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "k5HQWsP2N94",
+  "url": "https://www.youtube.com/watch?v=k5HQWsP2N94",
+  "channel_team": "Chicago Bulls",
+  "published": "2026-11-29T04:31:00Z",
+  "duration_seconds": 963,
+  "processed_at": "2026-11-29T04:40:29Z",
+  "run_id": "2026-11-29-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

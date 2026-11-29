@@ -1,0 +1,123 @@
+{
+  "video_title": "Taylor Jenkins Postgame Press Conference | 11.28.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:34",
+      "summary_phrase": "Taylor Jenkins on the team's approach to injured players",
+      "names_mentioned": [],
+      "excerpt": "when you're out of the rotation, what are you going to do to stay ready?",
+      "quote": "Obviously, unfortunate the injury that happened, just staying ready. As we've talked about, a lot of guys, when you're out of the rotation, what are you going to do to stay ready? It's the play groups, it's the extra practices. He came in, he just let the game come to him. He understood what he had to do on the defensive side with his physicality, length, and obviously corporate knowledge of a lot of those guys on the other side.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 125,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins on the team mindset when players go down: It is about staying ready. When you are out of the rotation, it is the play groups and extra practices that keep you prepared to step in and contribute.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Taylor Jenkins discusses how players on the roster prepare to step up when teammates are sidelined due to injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "02:26",
+      "summary_phrase": "Taylor Jenkins on Miles Turner's injury and team impact",
+      "names_mentioned": [
+        "Miles Turner"
+      ],
+      "excerpt": "very unfortunate for Miles. Still going under some more evaluation right now.",
+      "quote": "Very unfortunate for Miles. Still going under some more evaluation right now. We'll have more updates as we get more information later tonight. He's been making a big impact for us, but having both those guys that can make an impact for you on the defensive side, rim protection, rebounding, I think he's just continuing to find his groove within our system on both sides of the floor.",
+      "text_blocks": [],
+      "start_seconds": 146,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins says Miles Turner is still undergoing evaluation following his injury. The team expects to have more information later tonight.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Miles Turner"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Taylor Jenkins provides an update on the injury status of Miles Turner following the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "05:46",
+      "summary_phrase": "Taylor Jenkins on trusting Ryan to initiate the offense",
+      "names_mentioned": [
+        "Ryan",
+        "Tyler",
+        "Braden"
+      ],
+      "excerpt": "I've got trust in Ryan when he's going to be a lead creator for us out there.",
+      "quote": "He and I talked about this the other day. Obviously, we're going to play through Tyler, and it's great to see what Braden's growth has been so far this season. But I've got trust in Ryan when he's going to be a lead creator for us out there, the balance when he's out there, especially with Tyler a lot of times tonight, it was with Braden. But just him understanding where he can make his impact, he's going to be coming off the first ball screen a lot of times or the first space read, and then it's up to him to continue to make the scoring play or the passing play.",
+      "text_blocks": [],
+      "start_seconds": 346,
+      "end_seconds": 389,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins on the offensive rotation: We are going to play through Tyler, but I have trust in Ryan to be a lead creator for us. It is about him understanding where he can make his impact as a scorer and a passer.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ryan",
+          "Tyler",
+          "Braden"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Taylor Jenkins explains his trust in Ryan to initiate the offense and manage playmaking duties alongside Tyler and Braden.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "PWySyMJQM2w",
+  "url": "https://www.youtube.com/watch?v=PWySyMJQM2w",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-11-29T04:13:35Z",
+  "duration_seconds": 396,
+  "processed_at": "2026-11-29T04:40:54Z",
+  "run_id": "2026-11-29-overnight",
+  "is_one_off": false
+}

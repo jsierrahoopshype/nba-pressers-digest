@@ -1,0 +1,133 @@
+{
+  "video_title": "Ousmane Dieng Postgame Media Availability | 11.28.26",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Ousmane Dieng"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "",
+      "speakers": [
+        "Unidentified reporter",
+        "Ousmane Dieng"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Ousmane Dieng on Milwaukee's ball movement and defensive focus",
+      "names_mentioned": [],
+      "excerpt": "When we pass the ball, when we move the ball, we play great and we can beat any team.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "I would say probably one of the cleaner games you all have played in terms of lack of turnovers, not sending them to the line. What was the focus on both ends and how important was that for you all tonight?"
+        },
+        {
+          "speaker": "Ousmane Dieng",
+          "text": "Sometimes we make our life difficult by just keeping dribbling or not passing the ball. When we pass the ball, when we move the ball, we play great and we can beat any team. So, I think just moving the ball, passing to the open guy, that's it."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 34,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ousmane Dieng on the key to the offense tonight: When we pass the ball and move the ball we play great and we can beat any team. Sometimes we make our life difficult by just keeping dribbling.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ousmane Dieng explains the importance of ball movement and reducing turnovers in the team's performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ousmane Dieng",
+      "timestamp": "01:10",
+      "summary_phrase": "Ousmane Dieng on defending Shai Gilgeous-Alexander and rim protection",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander",
+        "Chet Holmgren",
+        "Miles Bridges"
+      ],
+      "excerpt": "We got Chet, Miles at the rim blocking shots. So, every time if somebody gets drive, they show you hands.",
+      "quote": "I think just showing our hands on every drive. We got Chet, Miles at the rim blocking shots. So, every time if somebody gets drive, they show you hands and we got them on the backside.",
+      "verbatim_original_language": "",
+      "start_seconds": 70,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ousmane Dieng on the defensive game plan: We focus on showing our hands on every drive. We have Chet and Miles at the rim blocking shots so we know we have help on the backside.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chet Holmgren",
+          "Miles Bridges"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ousmane Dieng discusses the team's defensive strategy regarding rim protection and the roles of Chet Holmgren and Miles Bridges.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ousmane Dieng",
+      "timestamp": "01:42",
+      "summary_phrase": "Ousmane Dieng on Chet Holmgren's impact and personality",
+      "names_mentioned": [
+        "Chet Holmgren"
+      ],
+      "excerpt": "I told him like every time he rolls, he going to get a lob and it's just easy basketball.",
+      "quote": "It was great. I told him like every time he rolls, if he rolls he going to get a lob and it's just easy basketball. He played really great. He helps us a lot, big rebounds, big dunks, and ones, blocks, so it gets everybody going and it's just easy after that.",
+      "verbatim_original_language": "",
+      "start_seconds": 102,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ousmane Dieng on playing with Chet Holmgren: I told him every time he rolls he is going to get a lob and it is just easy basketball. He helps us a lot with big rebounds and blocks and it gets everybody going.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chet Holmgren"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ousmane Dieng praises Chet Holmgren for his contributions on both ends of the floor during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "oII_LAeFS4Y",
+  "url": "https://www.youtube.com/watch?v=oII_LAeFS4Y",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-11-29T04:17:20Z",
+  "duration_seconds": 195,
+  "processed_at": "2026-11-29T04:40:36Z",
+  "run_id": "2026-11-29-overnight",
+  "is_one_off": false
+}

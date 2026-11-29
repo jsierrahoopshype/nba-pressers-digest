@@ -1,0 +1,140 @@
+{
+  "video_title": "Kel'el Ware Postgame Media Availability | 11.28.26",
+  "speakers_seen": [
+    "Kel'el Ware"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kel'el Ware",
+      "timestamp": "00:13",
+      "summary_phrase": "Kel'el Ware on the team's collective energy and happiness",
+      "names_mentioned": [],
+      "excerpt": "everybody was out there having fun, sharing the ball.",
+      "quote": "Just being able to play with them, I feel like more energy, more happiness of everybody on the court, playing with more happiness and just playing together. Everybody was out there having fun, sharing the ball.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Kel'el Ware says the Bucks are playing with more energy and happiness lately. He credits the team for sharing the ball and having fun on the court.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware discusses the team's positive energy and ball movement during the postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kel'el Ware",
+      "timestamp": "01:13",
+      "summary_phrase": "Kel'el Ware on the team's response to Myles Turner's injury",
+      "names_mentioned": [
+        "Myles Turner"
+      ],
+      "excerpt": "when you see one of your guys go down, it's never a good thing to see.",
+      "quote": "When you see one of your guys go down, it's never a good thing to see. It's never a good feeling, but you just have to go in and come together as a team and just play together, make sure we can get the win for him.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 4,
+      "social_post": "Kel'el Ware on the team's mindset after Myles Turner's injury: It is never a good feeling to see a teammate go down, but the team had to come together to get the win for him.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Myles Turner"
+        ],
+        "teams": [
+          "MIL",
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Kel'el Ware reacts to the injury sustained by Myles Turner during the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kel'el Ware",
+      "timestamp": "01:42",
+      "summary_phrase": "Kel'el Ware on how his lob threat opens up the floor",
+      "names_mentioned": [],
+      "excerpt": "not even just opens it up for me, but it opens it up for them.",
+      "quote": "I feel like it not even just opens it up for me, but it opens it up for them. After you throw maybe two or three lobs, now the big man is now second-guessing if he really wants to go help, and then now my guard he would be able to go down and get a free layup.",
+      "text_blocks": [],
+      "start_seconds": 102,
+      "end_seconds": 124,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kel'el Ware explains how his lob threat changes the game for the Bucks offense, forcing opposing bigs to second guess their help defense.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware explains how his ability to catch lobs creates scoring opportunities for his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kel'el Ware",
+      "timestamp": "01:56",
+      "summary_phrase": "Kel'el Ware on reaching his first 30-point game milestone",
+      "names_mentioned": [],
+      "excerpt": "I've gotten close so many times. I've had like 28, 27, I think I had 29 once.",
+      "quote": "It feels good. I've gotten close so many times. I've had like 28, 27, I think I had 29 once as well, but it would always just get to the edge of it and I could never get it. But now I finally got it. I was able to knock down the two free throws.",
+      "text_blocks": [],
+      "start_seconds": 116,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Kel'el Ware reflects on finally hitting his first 30 point game after coming close several times: It feels good to finally get over the edge.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware reflects on reaching the 30-point milestone for the first time in his career.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "s6YL2jWUJN0",
+  "url": "https://www.youtube.com/watch?v=s6YL2jWUJN0",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-11-29T04:18:46Z",
+  "duration_seconds": 165,
+  "processed_at": "2026-11-29T04:40:25Z",
+  "run_id": "2026-11-29-overnight",
+  "is_one_off": false
+}

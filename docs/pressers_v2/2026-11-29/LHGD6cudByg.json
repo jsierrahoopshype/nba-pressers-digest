@@ -1,0 +1,253 @@
+{
+  "video_title": "Postgame Media Availability with Coach Daigneault and SGA | OKC Thunder | November 28, 2026",
+  "speakers_seen": [
+    "Shai Gilgeous-Alexander",
+    "Mark Daigneault"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "00:17",
+      "summary_phrase": "Shai Gilgeous-Alexander on the team's need for improvement",
+      "names_mentioned": [],
+      "excerpt": "we have to be better, for sure.",
+      "quote": "It is hard when you are running around to try to pinpoint those things. But yeah, we have to be better, for sure.",
+      "text_blocks": [],
+      "start_seconds": 17,
+      "end_seconds": 26,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander says the Thunder have to be better after tonight's loss. We have to be better for sure.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander discusses the team's need for improvement following a loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "00:52",
+      "summary_phrase": "Shai Gilgeous-Alexander on the team's defensive identity",
+      "names_mentioned": [],
+      "excerpt": "this team has always been a team that hangs its hat on defense",
+      "quote": "This team has always been a team that hangs its hat on defense, and I think we got away from that tonight, and it is probably why we ended up in a loss.",
+      "text_blocks": [],
+      "start_seconds": 52,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Shai Gilgeous-Alexander says the Thunder got away from their defensive identity tonight. This team has always been a team that hangs its hat on defense.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander reflects on the team's defensive performance during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "01:43",
+      "summary_phrase": "Shai Gilgeous-Alexander on the urgency of the long season",
+      "names_mentioned": [],
+      "excerpt": "something needs to happen now, today.",
+      "quote": "It is a long season, but it is also that you cannot get these games and opportunities back. Something needs to happen now, today. You do not want to waste opportunity, you do not want to waste moments. You want to go and control the destiny right now.",
+      "text_blocks": [],
+      "start_seconds": 103,
+      "end_seconds": 121,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Shai Gilgeous-Alexander on the urgency for the Thunder to turn things around. Something needs to happen now today. You do not want to waste opportunity.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander emphasizes the urgency for the team to improve their performance immediately.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "02:53",
+      "summary_phrase": "Shai Gilgeous-Alexander on the team's current performance level",
+      "names_mentioned": [],
+      "excerpt": "we are just not as good as we have been as a basketball team in recent years",
+      "quote": "Quite frankly, we are just not as good as we have been as a basketball team in recent years, and calling it what it is. We are not firing on the same cylinder, and obviously it is a completely new basketball team, so those things are inevitable. But it is our job to figure it out. It is our job to figure out how this group is going to be as effective as previous groups.",
+      "text_blocks": [],
+      "start_seconds": 173,
+      "end_seconds": 202,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 6,
+      "social_post": "Shai Gilgeous-Alexander is being honest about the Thunder's current level. Quite frankly we are just not as good as we have been as a basketball team in recent years.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander assesses the current level of the team compared to previous seasons.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "03:52",
+      "summary_phrase": "Shai Gilgeous-Alexander on Ousmane Dieng's development",
+      "names_mentioned": [
+        "Ousmane Dieng"
+      ],
+      "excerpt": "obviously it is a learning curve when you make that jump as a player in the NBA",
+      "quote": "He is plugging away at it. Obviously it is a learning curve when you make that jump as a player in the NBA. Ousmane Dieng is talented enough, he will be just fine. He is a smart kid, works hard, and will only get better as the reps continue.",
+      "text_blocks": [],
+      "start_seconds": 232,
+      "end_seconds": 251,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on Ousmane Dieng's development. He is plugging away at it. Ousmane Dieng is talented enough he will be just fine.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ousmane Dieng"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Shai Gilgeous-Alexander comments on the development and progress of teammate Ousmane Dieng.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mark Daigneault",
+      "timestamp": "04:28",
+      "summary_phrase": "Mark Daigneault on the team's third quarter struggles",
+      "names_mentioned": [],
+      "excerpt": "we just got behind them in the third for sure.",
+      "quote": "We just got behind them in the third for sure. They caught a rhythm and I thought we got very reactive to them. And obviously there was some shot making involved in that, but we had a hard time turning the water off. I thought the intensity to start the fourth was the right reaction to that, and then they made some timely plays in the fourth, but obviously the third quarter was the difference in the game.",
+      "text_blocks": [],
+      "start_seconds": 268,
+      "end_seconds": 298,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on the third quarter struggles against the opponent. We had a hard time turning the water off.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault analyzes the team's struggles during the third quarter of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mark Daigneault",
+      "timestamp": "05:13",
+      "summary_phrase": "Mark Daigneault on the team's need for collective growth",
+      "names_mentioned": [],
+      "excerpt": "we just have to improve and learn the lessons and grow through the experiences collectively",
+      "quote": "We just have to improve and learn the lessons and grow through the experiences collectively and we got to do that individually. Tonight was a good example of a game that we had pretty firm control over in the first half, but then they just were a little sharper than us in the third quarter and the game got away from us enough that we had to kind of climb uphill in the fourth.",
+      "text_blocks": [],
+      "start_seconds": 313,
+      "end_seconds": 341,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mark Daigneault says the Thunder had firm control in the first half but the opponent was a little sharper in the third quarter.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault discusses the need for collective growth after losing control of the game in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Mark Daigneault",
+      "timestamp": "06:30",
+      "summary_phrase": "Mark Daigneault on the team's competitiveness during a difficult stretch",
+      "names_mentioned": [],
+      "excerpt": "that does test us, it tests our competitiveness and togetherness",
+      "quote": "We have obviously struggled to complete games. We have been in some close games and we have struggled to get the majority of them over this stretch of time. This is a difficult stretch for us. That does test us, it tests our competitiveness and togetherness, but those are things that I never really am concerned with with this particular team. So we got to learn the lessons, we got to band together, and throw the best punch we can at Brooklyn in two days.",
+      "text_blocks": [],
+      "start_seconds": 390,
+      "end_seconds": 421,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Mark Daigneault admits the Thunder have struggled to complete games during this difficult stretch. We have to band together and throw the best punch we can at Brooklyn in two days.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault addresses the team's recent struggles to close out games ahead of their upcoming matchup against Brooklyn.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "LHGD6cudByg",
+  "url": "https://www.youtube.com/watch?v=LHGD6cudByg",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-11-29T04:37:44Z",
+  "duration_seconds": 421,
+  "processed_at": "2026-11-29T04:40:17Z",
+  "run_id": "2026-11-29-overnight",
+  "is_one_off": false
+}

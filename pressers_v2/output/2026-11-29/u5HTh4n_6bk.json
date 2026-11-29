@@ -1,0 +1,249 @@
+{
+  "video_title": "Ryan Rollins Postgame Media Availability | 11.28.26",
+  "speakers_seen": [
+    "Ryan Rollins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ryan Rollins",
+      "timestamp": "00:12",
+      "summary_phrase": "Ryan Rollins on the importance of winning after recent struggles",
+      "names_mentioned": [],
+      "excerpt": "It always feels good to win, especially in a situation like this where there's been a lot of downs.",
+      "quote": "It always feels good to win, especially in a situation like this where there's been a lot of downs more than ups this year. Like I said, it's always good to win, so it's great for sure.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 26,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ryan Rollins on the win tonight: It always feels good to win, especially in a situation like this where there has been a lot of downs more than ups this year.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins discusses the importance of securing a win after the team experienced a difficult stretch of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ryan Rollins",
+      "timestamp": "00:38",
+      "summary_phrase": "Ryan Rollins on the team's disciplined execution and ball security",
+      "names_mentioned": [],
+      "excerpt": "I feel like we understood the game plan of how to earn the gaps, getting off it early.",
+      "quote": "I feel like we understood the game plan of how to earn the gaps, getting off it early. Sometimes the ball is going our way a couple times too, when it might have been a turnover. But just playing a clean game of knowing how they're defending, getting off it early, just playing the right way, not driving into too many crowds, making the extra pass when it's there, just playing the right way.",
+      "text_blocks": [],
+      "start_seconds": 38,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ryan Rollins on the Bucks offensive execution: We understood the game plan of how to earn the gaps, getting off it early, and just playing the right way.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins explains how the team executed their game plan by playing clean basketball and making the extra pass.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ryan Rollins",
+      "timestamp": "01:11",
+      "summary_phrase": "Ryan Rollins on the team's depth and talent despite injuries",
+      "names_mentioned": [],
+      "excerpt": "We have a talented group. People that stepped in tonight for the people that were out played great.",
+      "quote": "We have a talented group. People that stepped in tonight for the people that were out played great. They were empowered in their minutes, played confident, played the right way, and we have a talented group. We have a young group, but everybody is in the NBA for a reason, so they showed it tonight.",
+      "text_blocks": [],
+      "start_seconds": 71,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ryan Rollins on the Bucks depth: We have a young group, but everybody is in the NBA for a reason, so they showed it tonight.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Ryan Rollins praises the depth of the roster and the performance of players who stepped up to fill in for injured teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ryan Rollins",
+      "timestamp": "01:30",
+      "summary_phrase": "Ryan Rollins on maintaining positive energy and team spirit",
+      "names_mentioned": [],
+      "excerpt": "I think the energy was the main thing, the vibe, the good spirit.",
+      "quote": "I think the energy was the main thing, the vibe, the good spirit of, you know, even if we don't have the best record, we're not on the winning side of things, we just come out and appreciate the opportunity that we're given each and every night, which is to play basketball. So I think we had that right mindset, the right spirit, and a good vibe, and I mean it can carry over to the court like it did tonight.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 121,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ryan Rollins on the team mindset: Even if we do not have the best record, we just come out and appreciate the opportunity that we are given each and every night.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins reflects on how maintaining a positive mindset and team spirit helped the team perform well despite their record.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ryan Rollins",
+      "timestamp": "01:53",
+      "summary_phrase": "Ryan Rollins on the impact of teammate's performance",
+      "names_mentioned": [],
+      "excerpt": "He was huge, man. Just all the putbacks and just being around the rim for the oops.",
+      "quote": "He was huge, man. Just all the putbacks and just being around the rim for the oops and like I said the putbacks, and even the three balls and the free throws late, the blocks, just being a menace in the paint. He was great tonight for sure.",
+      "text_blocks": [],
+      "start_seconds": 113,
+      "end_seconds": 131,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Ryan Rollins on his teammate's performance: He was huge, man. Just all the putbacks and being around the rim for the oops, just being a menace in the paint.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ryan Rollins praises an unnamed teammate for their impactful performance in the paint and overall contribution to the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ryan Rollins",
+      "timestamp": "02:09",
+      "summary_phrase": "Ryan Rollins on building consistency for upcoming home games",
+      "names_mentioned": [],
+      "excerpt": "The biggest thing is just having the right spirit coming into these games.",
+      "quote": "Everything that we did well and clean up on the little things, look at the film and understand what those are. But the biggest thing is just having the right spirit coming into these games and just coming out and competing and appreciating the opportunity that we're given.",
+      "text_blocks": [],
+      "start_seconds": 129,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ryan Rollins on building consistency: The biggest thing is just having the right spirit coming into these games and just coming out and competing.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins discusses the team's focus on reviewing film and maintaining a competitive spirit for upcoming home games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Ryan Rollins",
+      "timestamp": "02:55",
+      "summary_phrase": "Ryan Rollins on his comfort level with the ball in his hands",
+      "names_mentioned": [],
+      "excerpt": "I think I'm better with the ball in my hands in most situations.",
+      "quote": "I think it's just the player I am. I think I'm better with the ball in my hands in most situations, so I think it helps me get into a rhythm a little bit earlier, helps me see the game, read the game, get into a flow, get the feel of the game.",
+      "text_blocks": [],
+      "start_seconds": 175,
+      "end_seconds": 195,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ryan Rollins on his role: I think I am better with the ball in my hands in most situations, so I think it helps me get into a rhythm a little bit earlier and get the feel of the game.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins explains why he feels more comfortable and effective when he has the ball in his hands.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Ryan Rollins",
+      "timestamp": "03:16",
+      "summary_phrase": "Ryan Rollins on maintaining an aggressive mindset",
+      "names_mentioned": [],
+      "excerpt": "It's the aggressive mindset. I think sometimes it's easy to let the game get to your head.",
+      "quote": "It's the aggressive mindset. I think sometimes it's easy to let the game get to your head in certain aspects, but I think when you just come out here like you said at the right attitude, the right spirit, and you know it was just a good thing for me to see the first couple ones go in and then I can see myself, got myself going when the first couple ones went in. So it's a two-fold thing, but I think that the human nature of basketball when you make shots, it boosts your spirit a little bit.",
+      "text_blocks": [],
+      "start_seconds": 196,
+      "end_seconds": 226,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ryan Rollins on his aggressive mindset: It is the human nature of basketball when you make shots, it boosts your spirit a little bit.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins describes how maintaining an aggressive mindset and making early shots helped him find his rhythm during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "u5HTh4n_6bk",
+  "url": "https://www.youtube.com/watch?v=u5HTh4n_6bk",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-11-29T04:15:37Z",
+  "duration_seconds": 226,
+  "processed_at": "2026-11-29T04:40:42Z",
+  "run_id": "2026-11-29-overnight",
+  "is_one_off": false
+}

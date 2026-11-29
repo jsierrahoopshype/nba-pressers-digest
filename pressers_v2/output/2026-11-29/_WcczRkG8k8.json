@@ -1,0 +1,252 @@
+{
+  "video_title": "Rick Carlisle Postgame Media Availability | November 28, 2026",
+  "speakers_seen": [
+    "Rick Carlisle"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:21",
+      "summary_phrase": "Rick Carlisle on the challenges of playing back-to-back games",
+      "names_mentioned": [],
+      "excerpt": "we're playing back-to-back and they weren't. That's a factor.",
+      "quote": "We're playing back-to-back and they weren't. That's a factor. It's a tough divisional game, it's a physical game. Both teams were playing very, very hard. I just thought our guys gave everything they had, and we were running out of gas. It just got more difficult as the game went on.",
+      "text_blocks": [],
+      "start_seconds": 21,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rick Carlisle on the Pacers loss tonight: We were running out of gas. It just got more difficult as the game went on.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle discusses the physical challenges of playing a back-to-back game against a divisional opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "01:16",
+      "summary_phrase": "Rick Carlisle on the team's inability to close out the game",
+      "names_mentioned": [],
+      "excerpt": "we needed to play a little faster down the stretch, and we were unable to do it.",
+      "quote": "We needed to play a little faster down the stretch, and we were unable to do it. I don't have the whole sequence of events, but we had some costly turnovers. We still hung in there and had a chance. So, very disappointed, but not disheartened.",
+      "text_blocks": [],
+      "start_seconds": 76,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rick Carlisle on the Pacers late game execution: We needed to play a little faster down the stretch and we were unable to do it. We had some costly turnovers.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle reflects on the team's late-game execution and turnovers during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rick Carlisle",
+      "timestamp": "01:52",
+      "summary_phrase": "Rick Carlisle on the final possession and execution",
+      "names_mentioned": [
+        "Drew",
+        "Pascal",
+        "Aaron"
+      ],
+      "excerpt": "Drew was trying to hit Pascal. He was unable to, because they were draped all over him.",
+      "quote": "Just involving the two best players. Drew was trying to hit Pascal. He was unable to, because they were draped all over him. So Aaron got it, and Aaron drove it, and it was a difficult attempt, and they did a pretty good job defensively on it.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rick Carlisle explains the final play: Drew was trying to hit Pascal but they were draped all over him. So Aaron got it and it was a difficult attempt.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Drew Timme",
+          "Pascal Siakam",
+          "Aaron Nesmith"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Rick Carlisle explains the decision-making process during the team's final offensive possession of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rick Carlisle",
+      "timestamp": "02:32",
+      "summary_phrase": "Rick Carlisle on team ball movement and Aaron Nesmith's impact",
+      "names_mentioned": [
+        "Aaron",
+        "Zoo"
+      ],
+      "excerpt": "I thought it was important that our team moved the ball better, look for each other more aggressively.",
+      "quote": "I thought it was important that our team moved the ball better, look for each other more aggressively. And Zoo had a really impactful game. Look, Aaron is going to make shots. I'm not worried about that at all. And he's taken some very good steps tonight and in the last few days with things he's doing with his approach. So that's not a concern.",
+      "text_blocks": [],
+      "start_seconds": 152,
+      "end_seconds": 177,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Rick Carlisle on Aaron Nesmith: Aaron is going to make shots. I am not worried about that at all. He has taken some very good steps tonight with his approach.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aaron Nesmith"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rick Carlisle discusses the importance of ball movement and praises Aaron Nesmith's recent approach and impact.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rick Carlisle",
+      "timestamp": "03:47",
+      "summary_phrase": "Rick Carlisle on TJ McConnell's injury status",
+      "names_mentioned": [
+        "TJ"
+      ],
+      "excerpt": "TJ was unable to return to the game. He had some Achilles soreness.",
+      "quote": "TJ was unable to return to the game. He had some Achilles soreness, which is typical with his return to play. He experienced it last year, too. This is just part of return to play, even though he hasn't been out that long. To sit out for a week, however long it was, and then you come back into it. Now he has practiced with the team a couple times, and that's good, but we couldn't take any chances.",
+      "text_blocks": [],
+      "start_seconds": 227,
+      "end_seconds": 257,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Rick Carlisle provides an update on TJ McConnell: He was unable to return to the game due to Achilles soreness. We could not take any chances.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "TJ McConnell"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rick Carlisle provides an update on TJ McConnell, who was unable to finish the game due to Achilles soreness.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Rick Carlisle",
+      "timestamp": "04:22",
+      "summary_phrase": "Rick Carlisle on not playing Braden Smith in the fourth quarter",
+      "names_mentioned": [
+        "Braden",
+        "Drew",
+        "Maxi",
+        "Jones"
+      ],
+      "excerpt": "I just didn't feel it was fair to Braden to throw him in there in the fourth quarter.",
+      "quote": "I just didn't feel it was fair to Braden to throw him in there in the fourth quarter. And I thought Drew had a good handle on the game. It's just a lot to ask of him to guard Maxi one night, and then run the team and guard Jones, who was getting downhill all night, the second night, and play 37 or 38 minutes to do it.",
+      "text_blocks": [],
+      "start_seconds": 262,
+      "end_seconds": 288,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rick Carlisle on why Braden Smith did not play in the fourth quarter: I just did not feel it was fair to Braden to throw him in there. It is a lot to ask of him.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Braden Smith",
+          "Drew Timme"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Rick Carlisle explains why he chose not to play Braden Smith in the fourth quarter of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Rick Carlisle",
+      "timestamp": "05:35",
+      "summary_phrase": "Rick Carlisle on why he didn't call a final timeout",
+      "names_mentioned": [],
+      "excerpt": "I had no thought of calling another timeout.",
+      "quote": "I had no thought of calling another timeout. Generally, you stop the clock, they get their best defenders in, they've already had them in. Now you have less time, and generally it becomes more difficult. A lot of games are won on broken plays. And my experience has been letting that stuff play out oftentimes can lead to a better shot than if you ran a different play. So no one will ever know, but the thought did not cross my mind.",
+      "text_blocks": [],
+      "start_seconds": 335,
+      "end_seconds": 367,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Rick Carlisle on why he did not call a final timeout: A lot of games are won on broken plays. Letting that stuff play out oftentimes can lead to a better shot than if you ran a different play.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Rick Carlisle explains his reasoning for not calling a timeout during the final possession of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "_WcczRkG8k8",
+  "url": "https://www.youtube.com/watch?v=_WcczRkG8k8",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-11-29T04:17:22Z",
+  "duration_seconds": 384,
+  "processed_at": "2026-11-29T04:40:30Z",
+  "run_id": "2026-11-29-overnight",
+  "is_one_off": false
+}

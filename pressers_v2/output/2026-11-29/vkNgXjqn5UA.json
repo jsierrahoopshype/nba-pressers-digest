@@ -1,0 +1,221 @@
+{
+  "video_title": "Houston Rockets Postgame: Ime Udoka Talks Alperen Sengun and Kevin Durant",
+  "speakers_seen": [
+    "Ime Udoka"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:13",
+      "summary_phrase": "Tari Eason's confidence and growth on the court",
+      "names_mentioned": [
+        "Tari Eason"
+      ],
+      "excerpt": "I think he's always confident, whether it goes in or not, but he works on it.",
+      "quote": "I think he's always confident, whether it goes in or not, but he works on it. Guys are making great passes. As you see with the numbers tonight, a lot of open looks. 36 assists on 51 buckets, he was a recipient of a lot of those and had four assists himself. Just shout out to him, he played a damn near perfect game. Plus 31, four assists, no turnovers, shot the ball well, made the right reads.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ime Udoka praised Tari Eason after a dominant performance tonight, saying he played a damn near perfect game with 4 assists and zero turnovers.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tari Eason"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ime Udoka praises Tari Eason for his performance and growth following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ime Udoka",
+      "timestamp": "01:16",
+      "summary_phrase": "Importance of resting starters during back-to-back games",
+      "names_mentioned": [],
+      "excerpt": "Great to get that extended rest going into the Laker-Toronto game.",
+      "quote": "All of our guys, especially the starters that have logged a lot of minutes at times, we got three and four nights, the back-to-back coming up, so it's great to get that extended rest going into the Laker-Toronto game. Credit to them and everybody that stepped up and played tonight, especially the third unit that came in ready and extended it.",
+      "text_blocks": [],
+      "start_seconds": 76,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Ime Udoka notes the importance of getting the starters extended rest tonight ahead of the upcoming back to back schedule.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU",
+          "LAL",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Ime Udoka discusses the benefit of resting starters during a stretch of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ime Udoka",
+      "timestamp": "02:10",
+      "summary_phrase": "Versatility as the key to the Rockets' offensive success",
+      "names_mentioned": [
+        "Jalen Green",
+        "Fred VanVleet",
+        "Alperen Sengun",
+        "Kevin Durant"
+      ],
+      "excerpt": "The versatility I'd say, do it multiple ways. We've encouraged trying to play faster.",
+      "quote": "The versatility I'd say, do it multiple ways. We've encouraged trying to play faster and turn defense into offense, and that's great. We got a lot of young athletes flying around, shooters, loading up in the center that can push and initiate. In the half court we're really good as well, execution-wise. Love the fact that we have one of the best post players in the league, one of the best isolation players, but multiple guys that can handle the pick-and-roll. You have to guard them somewhat differently with Reed and Fred and all these different guys, Kevin at times, so you got to be up on some, under on some, and then you can flip it with Alpi as well. The versatility is great, can do it a lot of different ways and don't have to rely on one guy.",
+      "text_blocks": [],
+      "start_seconds": 130,
+      "end_seconds": 184,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ime Udoka says the Rockets offensive success comes down to versatility, noting they do not have to rely on just one guy to initiate the offense.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Paul Reed",
+          "Fred VanVleet",
+          "Kevin Porter Jr.",
+          "Alperen Sengun"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka explains the offensive versatility of the Rockets roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ime Udoka",
+      "timestamp": "03:32",
+      "summary_phrase": "Alperen Sengun's growth into a multi-dimensional player",
+      "names_mentioned": [
+        "Alperen Sengun"
+      ],
+      "excerpt": "He's a more multi-dimensional player and not just relying on jump shots only.",
+      "quote": "He's a more multi-dimensional player and not just relying on jump shots only. He does all the dirty work, all the little things, crashing the glass, getting out in transition. But he's a matchup problem as well with some of the smaller defenders they put on him. Gets to his spots, post up, and just his handle is tighter getting to his spots and he's hunting his shots. Whether the play is called for him or not, he's relocating, finding those open spots, especially on offensive rebounds and being very aggressive letting the three fly.",
+      "text_blocks": [],
+      "start_seconds": 212,
+      "end_seconds": 249,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ime Udoka on Alperen Sengun becoming a matchup problem, highlighting his improved handle and aggression in hunting his shots.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alperen Sengun"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka evaluates the development of Alperen Sengun as a multi-dimensional player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ime Udoka",
+      "timestamp": "04:39",
+      "summary_phrase": "Fred VanVleet's physical conditioning and pace",
+      "names_mentioned": [
+        "Fred VanVleet"
+      ],
+      "excerpt": "Physically it looks like that, the way he plays regardless at his pace or not early on.",
+      "quote": "Physically it looks like that, the way he plays regardless at his pace or not early on. He found a rhythm pretty quickly and the experience and IQ doesn't go anywhere, but now you feel a little bit more, feel a little bit more, a little bit more pop in his step and cross-backs and those things. The shot's always going to be there, but he's getting downhill a little bit more and making the right play. Not saying he's playing above the rim or anything, but he's getting there and making the right play, being very crafty.",
+      "text_blocks": [],
+      "start_seconds": 279,
+      "end_seconds": 317,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ime Udoka says Fred VanVleet is looking more explosive lately, noting a bit more pop in his step and his ability to get downhill.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Fred VanVleet"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka comments on the physical conditioning and rhythm of Fred VanVleet.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ime Udoka",
+      "timestamp": "05:21",
+      "summary_phrase": "Alperen Sengun's skill set as a matchup problem for bigs",
+      "names_mentioned": [
+        "Alperen Sengun"
+      ],
+      "excerpt": "He's so crafty and skilled, that he's a matchup problem for bigs all over.",
+      "quote": "He's so crafty and skilled, that he's a matchup problem for bigs all over because we can put him on the perimeter, put him at the elbow or obviously his post-up game is great. Improved shooting as well, but that inverted pick-and-roll really works well. Bigs don't know how to navigate that, and so they're kind of spinning around looking for it and he rejects it and goes the other way. Not surprising his skill set allows him to do all those things and continue to grow.",
+      "text_blocks": [],
+      "start_seconds": 321,
+      "end_seconds": 354,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ime Udoka explains why Alperen Sengun is a nightmare for opposing bigs, specifically pointing to the effectiveness of their inverted pick and roll.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alperen Sengun"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka explains why Alperen Sengun is a difficult matchup for opposing big men.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "vkNgXjqn5UA",
+  "url": "https://www.youtube.com/watch?v=vkNgXjqn5UA",
+  "channel_team": "Houston Rockets",
+  "published": "2026-11-29T04:01:09Z",
+  "duration_seconds": 368,
+  "processed_at": "2026-11-29T04:40:57Z",
+  "run_id": "2026-11-29-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

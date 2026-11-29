@@ -1,0 +1,251 @@
+{
+  "video_title": "Houston Rockets Postgame: Amen Thompson talks win and Tari Easom",
+  "speakers_seen": [
+    "Amen Thompson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Amen Thompson",
+      "timestamp": "00:13",
+      "summary_phrase": "Amen Thompson on the Rockets' team-oriented offensive performance",
+      "names_mentioned": [],
+      "excerpt": "we were playing our solid basketball and it showed on the scoreboard",
+      "quote": "We were moving the ball. We started off slow, but after the slow start, we were playing our solid basketball and it showed on the scoreboard.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 23,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Amen Thompson on the Rockets offensive rhythm after a slow start: We were moving the ball and playing our solid basketball and it showed on the scoreboard",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Amen Thompson discusses the team's offensive performance and ball movement after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Amen Thompson",
+      "timestamp": "00:53",
+      "summary_phrase": "Amen Thompson on the impact of having multiple double-digit scorers",
+      "names_mentioned": [
+        "Alperen Sengun",
+        "Dillon Brooks",
+        "Kevin Porter Jr."
+      ],
+      "excerpt": "everybody's a threat, you know they're always giving up something",
+      "quote": "For sure. Everybody's a threat. They're always giving up something. We got so many great players that when we get in the paint, they got to give up something, whether that's Alperen Sengun being wide open, roll, me off the backside cutting, Dillon Brooks three, and then obviously Kevin Porter Jr., they're doing their thing too.",
+      "text_blocks": [],
+      "start_seconds": 53,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Amen Thompson on the Rockets offensive depth: Everybody is a threat. We have so many great players that when we get in the paint they have to give up something",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Alperen Sengun",
+          "Dillon Brooks",
+          "Kevin Porter Jr."
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Amen Thompson explains the offensive threat posed by his teammates when they get into the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Amen Thompson",
+      "timestamp": "01:25",
+      "summary_phrase": "Amen Thompson on Tari Eason's growth and confidence this season",
+      "names_mentioned": [
+        "Tari Eason"
+      ],
+      "excerpt": "he set the tone today, you know when he came in, that's when we really started taking the lead",
+      "quote": "He's been playing great. We got to work with him this summer and he was really locked in, great energy. He set the tone today. When he came in, that's when we really started taking the lead.",
+      "text_blocks": [],
+      "start_seconds": 85,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Amen Thompson credits Tari Eason for setting the tone in the Rockets win: He was really locked in and had great energy. When he came in that is when we really started taking the lead",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tari Eason"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Amen Thompson praises Tari Eason for his energy and impact on the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Amen Thompson",
+      "timestamp": "01:53",
+      "summary_phrase": "Amen Thompson on maintaining focus against an undermanned opponent",
+      "names_mentioned": [],
+      "excerpt": "keying in on them, locking in on them, making sure they don't get off",
+      "quote": "They're missing three great players, but they also got some great players. Just keying in on them, locking in on them, making sure they don't get off. They got a lot more opportunity with those guys out. I feel like the guys as a whole did a good job locking in on that.",
+      "text_blocks": [],
+      "start_seconds": 113,
+      "end_seconds": 133,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Amen Thompson on staying focused against an undermanned opponent: They have a lot more opportunity with those guys out. I feel like the guys as a whole did a good job locking in on that",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Amen Thompson reflects on the team's defensive focus against an opponent missing key players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Amen Thompson",
+      "timestamp": "02:22",
+      "summary_phrase": "Amen Thompson on his aggressive approach to drawing contact on fast breaks",
+      "names_mentioned": [],
+      "excerpt": "I'm looking for the contact, especially if we're close, if I see they're out of position",
+      "quote": "For sure. I'm looking for the contact, especially if we're close, if I see they're out of position. Just trying to put them in a position where they either got to get out the way or foul me.",
+      "text_blocks": [],
+      "start_seconds": 142,
+      "end_seconds": 157,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Amen Thompson on his aggressive play style: I am looking for the contact. Just trying to put them in a position where they either have to get out the way or foul me",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Amen Thompson describes his aggressive mindset when attacking the rim on fast breaks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Amen Thompson",
+      "timestamp": "02:45",
+      "summary_phrase": "Amen Thompson on the team's improved ball movement and unselfish play",
+      "names_mentioned": [
+        "Tari Eason",
+        "Dillon Brooks"
+      ],
+      "excerpt": "we keep playing unselfish, keep playing for each other, and I think good things will happen",
+      "quote": "Just so many great players. We're creating a lot of advantages and we're moving it. We're not shy to make the secondary pass and guys are ready. Tari Eason was ready, he was shooting great today. Dillon Brooks was ready today. So just keep playing unselfish, keep playing for each other, and I think good things will happen.",
+      "text_blocks": [],
+      "start_seconds": 165,
+      "end_seconds": 187,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Amen Thompson on the Rockets unselfish play: We are not shy to make the secondary pass and guys are ready. Just keep playing unselfish and keep playing for each other",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tari Eason",
+          "Dillon Brooks"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Amen Thompson highlights the importance of unselfish play and secondary passes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Amen Thompson",
+      "timestamp": "03:17",
+      "summary_phrase": "Amen Thompson on the tactical importance of Tari Eason's perimeter shooting",
+      "names_mentioned": [
+        "Tari Eason",
+        "Alperen Sengun"
+      ],
+      "excerpt": "if Tari's knocking down shots, you got to decide if you want him to keep knocking down",
+      "quote": "They have to respect it. Off the pick and roll, if Tari Eason is knocking down shots, you got to decide if you want him to keep knocking down those corner threes or just let Alperen Sengun or our bigs roll. If you don't tag them, we're going to get lobs, or Alperen Sengun is unstoppable going to the paint.",
+      "text_blocks": [],
+      "start_seconds": 197,
+      "end_seconds": 219,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Amen Thompson on the tactical impact of Tari Eason shooting well: They have to respect it. If you do not tag them we are going to get lobs or Alperen Sengun is unstoppable going to the paint",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tari Eason",
+          "Alperen Sengun"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Amen Thompson explains the tactical spacing benefits of Tari Eason's perimeter shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "U7P_VCpn_30",
+  "url": "https://www.youtube.com/watch?v=U7P_VCpn_30",
+  "channel_team": "Houston Rockets",
+  "published": "2026-11-29T04:17:05Z",
+  "duration_seconds": 219,
+  "processed_at": "2026-11-29T04:40:43Z",
+  "run_id": "2026-11-29-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

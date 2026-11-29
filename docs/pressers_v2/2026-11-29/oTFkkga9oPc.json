@@ -1,0 +1,237 @@
+{
+  "video_title": "Houston Rockets Postgame: Tari Eason Talks GTA 6 and Win",
+  "speakers_seen": [
+    "Tari Eason"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tari Eason",
+      "timestamp": "00:24",
+      "summary_phrase": "Tari Eason on the Houston Rockets' ball movement and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "the ball has energy to it, so when you get the ball moving and guys touch the ball, it's infectious",
+      "quote": "The ball has energy to it, so when you get the ball moving and guys touch the ball, it's infectious. It finds the right man, the good things happen. Everybody is in good spirits and the game will reward you.",
+      "text_blocks": [],
+      "start_seconds": 24,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tari Eason on the Rockets ball movement: The ball has energy to it, so when you get the ball moving and guys touch the ball, it is infectious. It finds the right man, the good things happen.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tari Eason discusses the team chemistry and ball movement following a Houston Rockets victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tari Eason",
+      "timestamp": "00:53",
+      "summary_phrase": "Tari Eason on his recent three-point shooting performance",
+      "names_mentioned": [],
+      "excerpt": "I put in a lot of work over the summer, so I knew shots would bound to fall",
+      "quote": "There is no difference. I have been playing GTA. Honestly, I put in a lot of work over the summer, so I knew shots would bound to fall at some point. I just got to figure it out. GTA is only been out about three or four games.",
+      "text_blocks": [],
+      "start_seconds": 53,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "Tari Eason credits his recent shooting success to playing GTA. He says he put in the work over the summer and knew the shots would fall eventually.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Tari Eason explains his recent shooting performance and mentions playing video games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tari Eason",
+      "timestamp": "01:23",
+      "summary_phrase": "Tari Eason on the impact of the Rockets' second unit",
+      "names_mentioned": [],
+      "excerpt": "we're just trying to do the best we can to help the starters, set the tone",
+      "quote": "We are just trying to do the best we can to help the starters, set the tone, bring a different type of energy to the game, either speed it up or just a change of pace. The second unit, I feel like we are as connected as we have ever been and just trying to compliment the starters as best as possible.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tari Eason on the Rockets second unit: We are just trying to do the best we can to help the starters, set the tone, bring a different type of energy to the game, either speed it up or just a change of pace.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tari Eason describes the role and energy provided by the Houston Rockets second unit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tari Eason",
+      "timestamp": "01:53",
+      "summary_phrase": "Tari Eason on Kevin Porter Jr.'s offensive gravity",
+      "names_mentioned": [
+        "Kevin Porter Jr."
+      ],
+      "excerpt": "he requires so much attention on offense, his gravity is really crazy",
+      "quote": "He requires so much attention on offense, his gravity is really crazy. Him being able to touch the ball and maybe two guys are running at him, leaves other guys open and we have to be there to knock down shots.",
+      "text_blocks": [],
+      "start_seconds": 113,
+      "end_seconds": 129,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tari Eason on the offensive impact of Kevin Porter Jr: He requires so much attention on offense, his gravity is really crazy. Him being able to touch the ball leaves other guys open and we have to be there to knock down shots.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevin Porter Jr."
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tari Eason discusses the offensive impact and gravity created by Kevin Porter Jr. on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tari Eason",
+      "timestamp": "02:27",
+      "summary_phrase": "Tari Eason on his hand-eye coordination and video games",
+      "names_mentioned": [],
+      "excerpt": "I think it's like hand-eye coordination. I don't really play video games",
+      "quote": "I think it's like hand-eye coordination. I don't really play video games. If you ask anybody, I'm not a video game player, but the last game came out 12 years old, so I've been waiting 13 years for this. I've been really active on it, but I'd say the only thing is hand-eye coordination.",
+      "text_blocks": [],
+      "start_seconds": 147,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Tari Eason clarifies his gaming habits: I do not really play video games, but I have been waiting 13 years for this one. I have been really active on it, but I would say the only thing is hand eye coordination.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Tari Eason clarifies his interest in video games and his perspective on hand-eye coordination.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tari Eason",
+      "timestamp": "03:04",
+      "summary_phrase": "Tari Eason on his improved health and mental approach",
+      "names_mentioned": [],
+      "excerpt": "the mental aspect of things, I've grown a lot. A lot of it has to do with my health",
+      "quote": "The mental aspect of things, I've grown a lot. A lot of it has to do with my health, my body feeling better. When you're not 100 percent and you're playing through pain and injury, it's hard for you to be able to focus on other things or be able to even take a breather. Whereas this year, I am healthy so I can get a reset on an off day.",
+      "text_blocks": [],
+      "start_seconds": 184,
+      "end_seconds": 211,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Tari Eason on his growth: When you are not 100 percent and you are playing through pain and injury, it is hard for you to be able to focus on other things. This year I am healthy so I can get a reset on an off day.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tari Eason reflects on his improved health and how it has positively impacted his mental approach to the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Tari Eason",
+      "timestamp": "03:51",
+      "summary_phrase": "Tari Eason on Alperen Sengun's passing and pace",
+      "names_mentioned": [
+        "Alperen Sengun"
+      ],
+      "excerpt": "his passing ability is one of the best I've ever seen. His pace is some of the best",
+      "quote": "His passing ability is one of the best I've ever seen. His pace is some of the best I've ever seen. He might be one of the slowest guys out there, but when it comes to his ability to play at his own pace, that's truly a gift. You can't speed him up, you can't slow him down. You are kind of at his mercy when he catches the ball. He is on the MVP ladder, he is number five right now for a reason.",
+      "text_blocks": [],
+      "start_seconds": 231,
+      "end_seconds": 264,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Tari Eason on Alperen Sengun: His passing ability is one of the best I have ever seen. You are kind of at his mercy when he catches the ball. He is on the MVP ladder for a reason.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Alperen Sengun"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tari Eason praises the passing ability and unique pace of teammate Alperen Sengun.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "oTFkkga9oPc",
+  "url": "https://www.youtube.com/watch?v=oTFkkga9oPc",
+  "channel_team": "Houston Rockets",
+  "published": "2026-11-29T04:31:15Z",
+  "duration_seconds": 298,
+  "processed_at": "2026-11-29T04:40:15Z",
+  "run_id": "2026-11-29-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
