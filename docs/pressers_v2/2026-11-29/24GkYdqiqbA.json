@@ -1,0 +1,557 @@
+{
+  "video_title": "POSTGAME SOUND: ORLANDO MAGIC VS. WASHINGTON WIZARDS | COACH SWEENEY, JEVON CARTER, & JALEN SUGGS",
+  "speakers_seen": [
+    "Coach Sweeney",
+    "Jevon Carter",
+    "Jalen Suggs"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Sweeney",
+      "speakers": [],
+      "timestamp": "00:07",
+      "summary_phrase": "Coach Sweeney on the team's high-intensity offensive performance",
+      "names_mentioned": [
+        "George"
+      ],
+      "excerpt": "I thought from start to finish our compete was really high.",
+      "quote": "I thought from start to finish our compete was really high. We did a great job of attacking the play. Even though zero fast-break points, we got into our offense with a lot of pace and the only way you can do that is by guarding to start it off. So I thought we did a great job there. Did a great job on George, excellent job making his life difficult from the three-point line, much better job there.",
+      "verbatim_original_language": "",
+      "start_seconds": 7,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on the Magic win: I thought from start to finish our compete was really high. We did a great job of attacking the play and getting into our offense with a lot of pace.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney discusses the team's high-intensity offensive performance and defensive effort against Washington.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Sweeney",
+      "speakers": [],
+      "timestamp": "00:27",
+      "summary_phrase": "Coach Sweeney on the team's defensive effort against DeBance",
+      "names_mentioned": [
+        "DeBance"
+      ],
+      "excerpt": "Did a great job with him, really trying to make him work.",
+      "quote": "In terms of DeBance, did a great job with him, really trying to make him work. Talented player, does a great job, but made it tough on him and then I thought our big guys collectively did a great job around the rim and on the perimeter.",
+      "verbatim_original_language": "",
+      "start_seconds": 27,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on the defensive effort: We did a great job with DeBance, really trying to make him work. He is a talented player, but we made it tough on him and our big guys did a great job around the rim.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "DeBance"
+        ],
+        "teams": [
+          "ORL",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney comments on the defensive strategy used to limit the impact of DeBance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Sweeney",
+      "speakers": [],
+      "timestamp": "01:06",
+      "summary_phrase": "Coach Sweeney praises the bench's impact in back-to-back game",
+      "names_mentioned": [
+        "Tristan",
+        "Vuch"
+      ],
+      "excerpt": "The bench was phenomenal. Tristan six of 11 from three, Vuch did a great job.",
+      "quote": "The bench was phenomenal. Tristan six of 11 from three, Vuch did a great job with his impact on both ends, had to guard a lot of pick-and-rolls and then offensively gave us a boost. So across the board the bench was phenomenal tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 66,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Coach Sweeney was impressed with the Magic bench tonight: The bench was phenomenal. Tristan was six of 11 from three and Vuch did a great job with his impact on both ends.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tristan da Silva",
+          "Nikola Vucevic"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Coach Sweeney praises the impact of the bench players during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Coach Sweeney",
+      "speakers": [],
+      "timestamp": "01:19",
+      "summary_phrase": "Coach Sweeney on Jalen Suggs' playmaking and patience",
+      "names_mentioned": [
+        "Jalen"
+      ],
+      "excerpt": "I thought he did a really good job with his patience.",
+      "quote": "11 assists, I think speaks to the passing, but I thought he did a really good job with his patience. We want to be aggressive but then play with balance. I thought he did a great job of that whether it was a pick-and-roll with the five, attacking off the dribble on a close-out, making a good decision with small-small pick-and-rolls, but in general, he really set the tone and gave us some structure to how we wanted to play.",
+      "verbatim_original_language": "",
+      "start_seconds": 79,
+      "end_seconds": 110,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on Jalen Suggs: 11 assists speaks to the passing, but I thought he did a really good job with his patience. We want to be aggressive but then play with balance.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Suggs"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Sweeney evaluates Jalen Suggs' playmaking performance and his ability to balance aggression with patience.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Coach Sweeney",
+      "speakers": [],
+      "timestamp": "01:45",
+      "summary_phrase": "Coach Sweeney on the importance of ball movement against Washington",
+      "names_mentioned": [],
+      "excerpt": "When the ball changes sides, you have a better chance to play and get a good look.",
+      "quote": "Just in general, with Washington because they're such a good defensive team, when the ball changes sides, you have a better chance to play and get a good look. And so for us, we want to look to attack but then if we don't have anything, get to the next action and I think that speaks to what you're talking about with the ball movement. We did a great job of getting to the next action and not letting the defense get reset.",
+      "verbatim_original_language": "",
+      "start_seconds": 105,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on the offensive strategy: With Washington being such a good defensive team, when the ball changes sides, you have a better chance to play and get a good look.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney explains the importance of ball movement when facing a strong defensive team like Washington.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Coach Sweeney",
+      "speakers": [],
+      "timestamp": "02:15",
+      "summary_phrase": "Coach Sweeney on the impact of Anthony Davis' absence",
+      "names_mentioned": [
+        "Anthony Davis"
+      ],
+      "excerpt": "Obviously Anthony Davis being out changes things a little bit for them.",
+      "quote": "Obviously Anthony Davis being out changes things a little bit for them. But I thought just in general the way we played, we came out ready to go, knowing what we had to do better and what we had to build on and we executed on both those.",
+      "verbatim_original_language": "",
+      "start_seconds": 135,
+      "end_seconds": 153,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on facing a Wizards team without Anthony Davis: Obviously Anthony Davis being out changes things a little bit for them. But we came out ready to go and executed on both ends.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anthony Davis"
+        ],
+        "teams": [
+          "ORL",
+          "LAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Coach Sweeney addresses how the absence of Anthony Davis impacted the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Coach Sweeney",
+      "speakers": [],
+      "timestamp": "02:36",
+      "summary_phrase": "Coach Sweeney on the key to facing the next opponent",
+      "names_mentioned": [],
+      "excerpt": "We have to do a better job with getting into our offense.",
+      "quote": "We have to do a better job with getting into our offense. Their physicality last game impacted us, we've got to do a better job there. And then defensively, because of all the off-ball screening actions that they run and the movement, we've got to do a better job of getting to the cutters' bodies and making sure we're alert behind the basketball.",
+      "verbatim_original_language": "",
+      "start_seconds": 156,
+      "end_seconds": 180,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on the next game: We have to do a better job with getting into our offense. Their physicality last game impacted us, we have to do a better job there.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney outlines the necessary improvements for the team's upcoming games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jevon Carter",
+      "speakers": [],
+      "timestamp": "03:01",
+      "summary_phrase": "Jevon Carter on the team's defensive focus and ball security",
+      "names_mentioned": [],
+      "excerpt": "We took care of the ball, that's always been a big emphasis for us.",
+      "quote": "We took care of the ball, that's always been a big emphasis for us. We played together, it always helps when you shoot it well. We defended well, we forced them into shots that we wanted them to shoot and it turned out good for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 181,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jevon Carter on the win: We took care of the ball, that has always been a big emphasis for us. We played together, it always helps when you shoot it well.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jevon Carter reflects on the team's defensive focus and ball security during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jevon Carter",
+      "speakers": [],
+      "timestamp": "03:24",
+      "summary_phrase": "Jevon Carter on the team's defensive pressure against Washington",
+      "names_mentioned": [],
+      "excerpt": "They didn't shoot it as well as they did last time, so they got off to a slow start.",
+      "quote": "They didn't shoot it as well as they did last time, so they got off to a slow start, that helped us. We were more talkative on the defensive end and we brought the pressure.",
+      "verbatim_original_language": "",
+      "start_seconds": 204,
+      "end_seconds": 217,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jevon Carter on the defensive pressure: They did not shoot it as well as they did last time, so they got off to a slow start. We were more talkative on the defensive end and we brought the pressure.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Jevon Carter discusses the defensive pressure applied to Washington.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jevon Carter",
+      "speakers": [],
+      "timestamp": "03:46",
+      "summary_phrase": "Jevon Carter on his role as a deep corner shooter",
+      "names_mentioned": [],
+      "excerpt": "That's just our offense, we're taught to be deep corner.",
+      "quote": "That's just our offense, we're taught to be deep corner and our ball handlers are taught to get in the paint and make the right play and tonight the ball found me and I made a few shots.",
+      "verbatim_original_language": "",
+      "start_seconds": 226,
+      "end_seconds": 241,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jevon Carter on his role: That is just our offense, we are taught to be deep corner and our ball handlers are taught to get in the paint and make the right play.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jevon Carter describes his role in the offense as a deep corner shooter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Jevon Carter",
+      "speakers": [],
+      "timestamp": "04:04",
+      "summary_phrase": "Jevon Carter on the importance of team involvement",
+      "names_mentioned": [],
+      "excerpt": "When you get everybody involved, everybody get a chance to feel good.",
+      "quote": "When you get everybody involved, everybody get a chance to feel good and when the ball goes in, that definitely gives us a boost as well.",
+      "verbatim_original_language": "",
+      "start_seconds": 244,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jevon Carter on team chemistry: When you get everybody involved, everybody gets a chance to feel good and when the ball goes in, that definitely gives us a boost.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jevon Carter emphasizes the importance of involving all teammates in the offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Jevon Carter",
+      "speakers": [],
+      "timestamp": "04:37",
+      "summary_phrase": "Jevon Carter on the importance of staying ready in the NBA",
+      "names_mentioned": [],
+      "excerpt": "That's just the name of the NBA, there's 15 guys on the roster.",
+      "quote": "That's just the name of the NBA, there's 15 guys on the roster. You never know when it could be your night. So if you prepare every day, you be consistent, you'll be ready when your name is called.",
+      "verbatim_original_language": "",
+      "start_seconds": 277,
+      "end_seconds": 292,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Jevon Carter on staying ready: That is just the name of the NBA, there are 15 guys on the roster. You never know when it could be your night. If you prepare every day, you will be ready when your name is called.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jevon Carter discusses the importance of staying ready for opportunities in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Jalen Suggs",
+      "speakers": [],
+      "timestamp": "04:57",
+      "summary_phrase": "Jalen Suggs on the team's aggressive approach and energy",
+      "names_mentioned": [],
+      "excerpt": "I thought our approach is really good, we put energy in the right spots.",
+      "quote": "I thought our approach is really good, we put energy in the right spots. We were very detailed and I think it was different from last week when we came out and we were reactive. I think tonight we were the aggressors and I think it showed as we sustained it throughout 48.",
+      "verbatim_original_language": "",
+      "start_seconds": 297,
+      "end_seconds": 317,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jalen Suggs on the Magic energy: I think it was different from last week when we came out and we were reactive. I think tonight we were the aggressors and I think it showed as we sustained it throughout 48.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs describes the team's aggressive approach and energy throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Jalen Suggs",
+      "speakers": [],
+      "timestamp": "05:23",
+      "summary_phrase": "Jalen Suggs on playing with simplicity and balance",
+      "names_mentioned": [],
+      "excerpt": "Simplicity, playing under control and staying on balance.",
+      "quote": "Simplicity, playing under control and staying on balance. A big thing that they've been telling me all week, so I guess I'm just trying to be aggressive, touch the paint and we got so many guys that can go get it and make plays that if I just give them the ball, I try to do my best to give them the ball in good positions and make me look pretty good.",
+      "verbatim_original_language": "",
+      "start_seconds": 323,
+      "end_seconds": 351,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jalen Suggs on his playmaking: Simplicity, playing under control and staying on balance. I am just trying to be aggressive, touch the paint and give my teammates the ball in good positions.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs explains his focus on playing with simplicity and balance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Jalen Suggs",
+      "speakers": [],
+      "timestamp": "05:55",
+      "summary_phrase": "Jalen Suggs on Tristan da Silva's consistent performance",
+      "names_mentioned": [
+        "Tristan da Silva"
+      ],
+      "excerpt": "Very reminiscent of his work, you see him every day and he's dialed.",
+      "quote": "Very reminiscent of his work, you see him every day and he's dialed. He takes his shooting very seriously, all his reps very seriously. So it's no shock to any of us when he comes out here and performs like this. We want to make sure that we're getting him the ball as much as possible when he's on the perimeter to get him good looks because it's an asset.",
+      "verbatim_original_language": "",
+      "start_seconds": 355,
+      "end_seconds": 382,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jalen Suggs on Tristan da Silva: It is no shock to any of us when he comes out here and performs like this. We want to make sure that we are getting him the ball as much as possible when he is on the perimeter.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tristan da Silva"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Suggs praises Tristan da Silva's work ethic and consistent performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Jalen Suggs",
+      "speakers": [],
+      "timestamp": "06:47",
+      "summary_phrase": "Jalen Suggs on DeBance's athleticism and potential",
+      "names_mentioned": [
+        "DeBance"
+      ],
+      "excerpt": "He's athletic, he has all the tools to be special.",
+      "quote": "He's athletic, he has all the tools to be special. You just got to stay with the process, continue to get better, not get lost in everything else and he'll be just fine. Great person, great competitor and wishing him the best.",
+      "verbatim_original_language": "",
+      "start_seconds": 407,
+      "end_seconds": 423,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Jalen Suggs on DeBance: He is athletic, he has all the tools to be special. You just have to stay with the process, continue to get better, not get lost in everything else and he will be just fine.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "DeBance"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs shares his thoughts on the athleticism and potential of DeBance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Jalen Suggs",
+      "speakers": [],
+      "timestamp": "07:12",
+      "summary_phrase": "Jalen Suggs on the importance of ball movement and rhythm",
+      "names_mentioned": [],
+      "excerpt": "When the ball is popping and everyone's touching it, that coincides with rhythm.",
+      "quote": "When the ball is popping and everyone's touching it, that coincides with rhythm and we had that today. Reason why everybody shot it pretty well in my opinion, so yeah, just got to continue to hunt it, that style of basketball and I think the things will follow.",
+      "verbatim_original_language": "",
+      "start_seconds": 432,
+      "end_seconds": 450,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jalen Suggs on ball movement: When the ball is popping and everyone is touching it, that coincides with rhythm. We had that today and I think things will follow.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs discusses the importance of ball movement and maintaining rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "24GkYdqiqbA",
+  "url": "https://www.youtube.com/watch?v=24GkYdqiqbA",
+  "channel_team": "Orlando Magic",
+  "published": "2026-11-29T01:48:23Z",
+  "duration_seconds": 454,
+  "processed_at": "2026-11-29T02:06:51Z",
+  "run_id": "2026-11-29-overnight",
+  "is_one_off": false
+}
