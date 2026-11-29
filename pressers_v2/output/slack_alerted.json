@@ -1158,12 +1158,6 @@
    "run_id": "2026-11-22-overnight",
    "slot_date": "2026-11-22"
   },
-  "N7YcanOUXqQ": {
-   "at": "2026-11-14T23:55:03Z",
-   "quote": "it sounds like eve missi is doing a lot better tonight too how are you planning to utilize him this evening as best as we can there would be a minutes restriction with him just to make sure it s more ",
-   "run_id": "2026-11-14T2354Z-20utc",
-   "slot_date": "2026-11-14"
-  },
   "NcajYh3N_Ew": {
    "at": "2026-11-24T09:24:46Z",
    "quote": "he was great both ends i think career high on the offensive end but did an outstanding job never let michael porter jr get even get into the game i think he had maybe two shots or something at halftim",
@@ -1915,12 +1909,6 @@
    "run_id": "2026-11-26-overnight",
    "slot_date": "2026-11-26"
   },
-  "bM6DdEimtro": {
-   "at": "2026-11-14T23:55:03Z",
-   "quote": "i think we re just gelling together a little more finding our strengths from the starting five to the backups to the bench higher intensity on defense more sound on offense being more physical as much",
-   "run_id": "2026-11-14T2354Z-20utc",
-   "slot_date": "2026-11-14"
-  },
   "bOwD4jXEoEY": {
    "at": "2026-11-21T16:14:45Z",
    "quote": "this year was for this these cup games are important for us playing these type of games to grow in these games to the level of intensity and the adjustments that are needed to sometimes winning games ",
@@ -2253,12 +2241,6 @@
    "run_id": "2026-11-23-overnight",
    "slot_date": "2026-11-23"
   },
-  "iJoY-PAM8W4": {
-   "at": "2026-11-14T23:55:03Z",
-   "quote": "i do i like the plus minus it lets you know how you re impacting the game if you re doing your thing out there i like the plus minus i do",
-   "run_id": "2026-11-14T2354Z-20utc",
-   "slot_date": "2026-11-14"
-  },
   "icElUOR1ryA": {
    "at": "2026-11-24T09:24:46Z",
    "quote": "i think victor wembanyama is just a little bit more general de aaron fox i believe happened on the play last game where he was running through the lane and from my perspective it looked like he got tr",
@@ -2428,12 +2410,6 @@
    "quote": "one of my favorite teams ever watched was the warriors in the early days when they had david lee and all those guys setting all those screens for draymond green those guys would create really good scr",
    "run_id": "2026-11-20T2147Z-14utc",
    "slot_date": "2026-11-20"
-  },
-  "lp2JBkYnxxY": {
-   "at": "2026-11-14T23:55:03Z",
-   "quote": "i do think the shift in his role and responsibility even with some of the roster changes not that he has the ball in his hands more but he is in a place where it is his ball when he has everything goi",
-   "run_id": "2026-11-14T2354Z-20utc",
-   "slot_date": "2026-11-14"
   },
   "lrUQLibIqNg": {
    "at": "2026-11-20T01:47:09Z",
@@ -3146,6 +3122,22 @@
   }
  },
  "pending": {
+  "1XHlMp_rjdo": {
+   "channel": "Houston Rockets",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-11-28",
+   "is_one_off": false,
+   "queued_at": "2026-11-29T01:15:24Z",
+   "run_id": "2026-11-29T0114Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-11-28",
+   "speaker": "Ime Udoka",
+   "title": "Houston Rockets Pregame: Ime Udoka gives Steven Adams Update",
+   "top_quote": "Overall, I think the balance is good. We are more well-rounded and then getting pieces back that were missing, adding some pieces that we need to touch on, and then our young guys growing. It is a combination of all the above. Health is always a big part, so I feel like it's the most well-rounded balanced team that we can play a lot of different styles, different lineups, with some variety.",
+   "video_id": "1XHlMp_rjdo"
+  },
   "7SUOs8HLfUo": {
    "channel": "Minnesota Timberwolves",
    "clip_count": 7,

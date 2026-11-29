@@ -2,7 +2,15 @@
 
 # Best of the best
 
-**1. Kenny Atkinson — "definitely incremental gains. Still hasn't gone live yet, live against player opponent yet" — Kenny Atkinson on Evan Mobley's injury recovery progress** [02:49](https://www.youtube.com/watch?v=2FHUMIrUm6k&t=169s)
+**1. Ime Udoka — "Hopefully just one. I don't think he took a bump or anything, just some soreness" — Ime Udoka provides update on Steven Adams' injury status** [02:34](https://www.youtube.com/watch?v=1XHlMp_rjdo&t=154s)
+
+Ime Udoka: "Hopefully just one. I don't think he took a bump or anything, just some soreness on the patella. Maybe it might be just the tendonitis, but hopefully it is just one. He is ready for the Lakers, so nothing specific against him that happened."
+
+[https://www.youtube.com/watch?v=1XHlMp_rjdo&t=154s](https://www.youtube.com/watch?v=1XHlMp_rjdo&t=154s)
+
+From: [Houston Rockets Pregame: Ime Udoka gives Steven Adams Update](https://www.youtube.com/watch?v=1XHlMp_rjdo) · *Houston Rockets*
+
+**2. Kenny Atkinson — "definitely incremental gains. Still hasn't gone live yet, live against player opponent yet" — Kenny Atkinson on Evan Mobley's injury recovery progress** [02:49](https://www.youtube.com/watch?v=2FHUMIrUm6k&t=169s)
 
 Kenny Atkinson: "Definitely incremental gains. Still hasn't gone live yet, live against player opponent yet."
 
@@ -12,7 +20,7 @@ From: [Cavs Practice \| Kenny Atkinson Media Availability \| 11.28.2026](https:/
 
 <small>[Clip it](presserclips://clip?v=2FHUMIrUm6k&t=169&q=4) · [Send to Slack](presserclips://clip?v=2FHUMIrUm6k&t=169&q=4&slack=1)</small>
 
-**2. Micha Nori — "He sprained his ankle playing five-on-five today, just in kind of our guys that we want to make sure." — Micha Nori provides an update on Hounson's ankle injury** [04:50](https://www.youtube.com/watch?v=Rq29vOodBlM&t=290s)
+**3. Micha Nori — "He sprained his ankle playing five-on-five today, just in kind of our guys that we want to make sure." — Micha Nori provides an update on Hounson's ankle injury** [04:50](https://www.youtube.com/watch?v=Rq29vOodBlM&t=290s)
 
 Micha Nori: "He sprained his ankle playing five-on-five today, just in kind of our guys that we want to make sure they stay sharp and get some extra minutes. So he just happened to come down on a guy's foot. I think that they'll look at it tomorrow, just get it settled down, and just precautionary right now. I don't know, I don't think it's, I don't know how bad it is. I don't want to comment on because I don't know, because it just happened at the end of shootaround."
 
@@ -22,7 +30,7 @@ From: [Micha Nori Postgame Interview \| Portland Trail Blazers 116, GS Warriors 
 
 <small>[Clip it](presserclips://clip?v=Rq29vOodBlM&t=290&q=4) · [Send to Slack](presserclips://clip?v=Rq29vOodBlM&t=290&q=4&slack=1)</small>
 
-**3. Steve Kerr — "he injured his right knee" — Steve Kerr provides update on Kevon Looney's knee injury** [01:44](https://www.youtube.com/watch?v=hdR05Q_aX0c&t=104s)
+**4. Steve Kerr — "he injured his right knee" — Steve Kerr provides update on Kevon Looney's knee injury** [01:44](https://www.youtube.com/watch?v=hdR05Q_aX0c&t=104s)
 
 Steve Kerr: "He injured his right knee."
 
@@ -30,7 +38,7 @@ Steve Kerr: "He injured his right knee."
 
 From: [Steve Kerr addresses Warriors’ continued first-quarter struggles \| NBC Sports Bay Area](https://www.youtube.com/watch?v=hdR05Q_aX0c) · *Golden State Warriors*
 
-**4. Christian Braun — "he rises to every occasion. It does not matter what it is" — Christian Braun on Jamal Murray's leadership and defensive intensity** [05:14](https://www.youtube.com/watch?v=3kEkEk23oEs&t=314s)
+**5. Christian Braun — "he rises to every occasion. It does not matter what it is" — Christian Braun on Jamal Murray's leadership and defensive intensity** [05:14](https://www.youtube.com/watch?v=3kEkEk23oEs&t=314s)
 
 Christian Braun: "he rises to every occasion. It does not matter what it is. You kind of know what he does on the offensive end, but I think on the defensive end this year, he is kind of pushing guys out of the way and wanting to guard. Maybe not the guy with the ball in his hand, but he wants to be involved in the defense. He is pushing guys, he is competing. Me and him are constantly talking, he is constantly challenging me to do something new, do more. He is playing at an All-Star level or even higher than that."
 
@@ -40,7 +48,7 @@ From: [Full Denver Nuggets Postgame Media Availability vs. UTA 🎙](https://www
 
 <small>[Clip it](presserclips://clip?v=3kEkEk23oEs&t=314&q=8) · [Send to Slack](presserclips://clip?v=3kEkEk23oEs&t=314&q=8&slack=1)</small>
 
-**5. Victor Wembanyama — "I think we have what it takes to beat them all the years." — Victor Wembanyama on the French national team's potential to beat Team USA** [07:08](https://www.youtube.com/watch?v=SCEjeXxqMaY&t=428s)
+**6. Victor Wembanyama — "I think we have what it takes to beat them all the years." — Victor Wembanyama on the French national team's potential to beat Team USA** [07:08](https://www.youtube.com/watch?v=SCEjeXxqMaY&t=428s)
 
 Victor Wembanyama: "I think we have what it takes to beat them all the years. And the seniors have already beaten them in a pool. But yeah, today the French team, there is no ambition that is not theirs in entering in a competition."
 
@@ -50,7 +58,7 @@ From: [Victor Wembanyama on Spurs Dominating in the Second Half](https://www.you
 
 <small>[Clip it](presserclips://clip?v=SCEjeXxqMaY&t=428&q=7) · [Send to Slack](presserclips://clip?v=SCEjeXxqMaY&t=428&q=7&slack=1)</small>
 
-**6. Robert Williams III — "obviously making it to the in-season tournament means a lot, but more so just winning for us" — Robert Williams III on the Blazers' motivation for the In-Season Tournament** [00:08](https://www.youtube.com/watch?v=dugAvJW_8cY&t=8s)
+**7. Robert Williams III — "obviously making it to the in-season tournament means a lot, but more so just winning for us" — Robert Williams III on the Blazers' motivation for the In-Season Tournament** [00:08](https://www.youtube.com/watch?v=dugAvJW_8cY&t=8s)
 
 Robert Williams III: "Obviously we are trying to get to that chicken, that money for sure. But we are just trying to keep winning. All jokes aside, winning the right way. Obviously making it to the in-season tournament means a lot, but more so just winning for us."
 
@@ -60,7 +68,7 @@ From: [Robert Williams III Postgame Interview \| Portland Trail Blazers 116, GS 
 
 <small>[Clip it](presserclips://clip?v=dugAvJW_8cY&t=8&q=1) · [Send to Slack](presserclips://clip?v=dugAvJW_8cY&t=8&q=1&slack=1)</small>
 
-**7. Darko Rajakovic — "Jakob Poeltl got hit in his quad, quad contusion, we will see how he feels in the morning" — Injury updates for Jakob Poeltl and Scottie Barnes** [03:06](https://www.youtube.com/watch?v=vNlsa9zuBRQ&t=186s)
+**8. Darko Rajakovic — "Jakob Poeltl got hit in his quad, quad contusion, we will see how he feels in the morning" — Injury updates for Jakob Poeltl and Scottie Barnes** [03:06](https://www.youtube.com/watch?v=vNlsa9zuBRQ&t=186s)
 
 Darko Rajakovic: "**Jakob Poeltl** got hit in his quad, quad contusion, we will see how he feels in the morning. **Scottie Barnes**, he was able to finish the game, he had a little bit of a sore neck, but he was able to finish the game. We will see tomorrow how they feel and they are there."
 
@@ -70,7 +78,7 @@ From: [Darko Rajakovic \| Post Game vs Brooklyn Nets \| November 27, 2026](https
 
 <small>[Clip it](presserclips://clip?v=vNlsa9zuBRQ&t=186&q=4) · [Send to Slack](presserclips://clip?v=vNlsa9zuBRQ&t=186&q=4&slack=1)</small>
 
-**8. Jonathan Kuminga — "We got tortured. And it's not like they were playing harder than us, we just wasn't going for it." — Jonathan Kuminga on the team's poor offensive rebounding performance** [01:12](https://www.youtube.com/watch?v=3b1vViNrGK0&t=72s)
+**9. Jonathan Kuminga — "We got tortured. And it's not like they were playing harder than us, we just wasn't going for it." — Jonathan Kuminga on the team's poor offensive rebounding performance** [01:12](https://www.youtube.com/watch?v=3b1vViNrGK0&t=72s)
 
 Jonathan Kuminga: "We got tortured. And it's not like they were playing harder than us, we just wasn't going for it, including me. Mostly, I got to be the one guy that does all the type of jobs. I'm not going to be the best out of there, but I feel like I got to be the motivation to the rest of the guys. I got to find it. I got to be there for everybody."
 
@@ -80,7 +88,7 @@ From: [“Tonight Was Not Our Brand Of Basketball.” \| Jonathan Kuminga Postga
 
 <small>[Clip it](presserclips://clip?v=3b1vViNrGK0&t=72&q=2) · [Send to Slack](presserclips://clip?v=3b1vViNrGK0&t=72&q=2&slack=1)</small>
 
-**9. Naji Marshall — "We're building a culture over here and the standard is the standard." — Naji Marshall on team resilience without Kyrie Irving and Luka Doncic** [00:31](https://www.youtube.com/watch?v=5UuQgnXh7Uo&t=31s)
+**10. Naji Marshall — "We're building a culture over here and the standard is the standard." — Naji Marshall on team resilience without Kyrie Irving and Luka Doncic** [00:31](https://www.youtube.com/watch?v=5UuQgnXh7Uo&t=31s)
 
 Naji Marshall: "We're just a good team, no matter who's playing. We're building a culture over here and the standard is the standard. Shout out to **Jason Kidd** for just trusting us and shout out to **Kyrie Irving** for trusting us. Rest him up, he's an old head now, so just to be able to get him back next game fresh after the three or four days off is a beautiful thing to see and we just look forward to winning the next game."
 
@@ -88,7 +96,7 @@ Naji Marshall: "We're just a good team, no matter who's playing. We're building 
 
 From: [Naji Marshall Postgame Interview \| Mavericks at Suns \| Nov. 27, 2026](https://www.youtube.com/watch?v=5UuQgnXh7Uo) · *Dallas Mavericks*
 
-**10. Immanuel Quickley — "I feel like he can just be honest with me and I can be honest with him" — Immanuel Quickley on the honest communication with Scottie Barnes** [00:38](https://www.youtube.com/watch?v=VrG9WkIZAxM&t=38s)
+**11. Immanuel Quickley — "I feel like he can just be honest with me and I can be honest with him" — Immanuel Quickley on the honest communication with Scottie Barnes** [00:38](https://www.youtube.com/watch?v=VrG9WkIZAxM&t=38s)
 
 Immanuel Quickley: "I feel like he can just be honest with me and I can be honest with him either way. If he needs me to do something, if he needs me to be better, if he needs me to pick it up, he gets on me a lot, and I appreciate that. So just the honesty, the honest communication, his leadership, what he is willing to do night in night out, I think it makes our team really elite."
 
@@ -98,7 +106,7 @@ From: [Immanuel Quickley \| Post Game vs Brooklyn Nets \| November 27, 2026](htt
 
 <small>[Clip it](presserclips://clip?v=VrG9WkIZAxM&t=38&q=2) · [Send to Slack](presserclips://clip?v=VrG9WkIZAxM&t=38&q=2&slack=1)</small>
 
-**11. Stephon Castle — "Vic just finds a counter for everything that teams send to him." — Stephon Castle on Victor Wembanyama's physical play and team impact** [02:39](https://www.youtube.com/watch?v=gi1XCB1ZYbM&t=159s)
+**12. Stephon Castle — "Vic just finds a counter for everything that teams send to him." — Stephon Castle on Victor Wembanyama's physical play and team impact** [02:39](https://www.youtube.com/watch?v=gi1XCB1ZYbM&t=159s)
 
 Stephon Castle: "Vic just finds a counter for everything that teams send to him. Teams guard him differently every night. I could say every quarter teams are switching up the schemes on him. And obviously one of those things is to be physical with him and try and take him off his spot, not let him roll. But for us, we need him to do that. So being able to fight through that and not get in his head, still play the right way, with how good he is, it means a lot to our team."
 
@@ -108,7 +116,7 @@ From: [Stephon Castle on Not Accepting Defeat In Comeback Win over Lakers](https
 
 <small>[Clip it](presserclips://clip?v=gi1XCB1ZYbM&t=159&q=5) · [Send to Slack](presserclips://clip?v=gi1XCB1ZYbM&t=159&q=5&slack=1)</small>
 
-**12. Darryn Peterson — "He makes it super easy for me and a lot of other guys. He passes like a point guard." — Darryn Peterson on the impact of playing with Jusuf Nurkić** [00:16](https://www.youtube.com/watch?v=0jz1weB-w68&t=16s)
+**13. Darryn Peterson — "He makes it super easy for me and a lot of other guys. He passes like a point guard." — Darryn Peterson on the impact of playing with Jusuf Nurkić** [00:16](https://www.youtube.com/watch?v=0jz1weB-w68&t=16s)
 
 Darryn Peterson: "He makes it super easy for me and a lot of other guys. He passes like a point guard and I think we are on the same page early. I haven't played with him in a while because he's been out, but I think the connection is already starting and he knows where we like the ball and gets it to us."
 
@@ -118,7 +126,7 @@ From: [Darryn Peterson talks about playing with Nurkić for the first time, defe
 
 <small>[Clip it](presserclips://clip?v=0jz1weB-w68&t=16&q=1) · [Send to Slack](presserclips://clip?v=0jz1weB-w68&t=16&q=1&slack=1)</small>
 
-**13. Scoot Henderson — "I missed the last shot I took, so I said, 'Nah, this got to, I got to.'" — Scoot Henderson explains his fourth-quarter dunk against the Warriors** [00:38](https://www.youtube.com/watch?v=2xMLKQvWXrI&t=38s)
+**14. Scoot Henderson — "I missed the last shot I took, so I said, 'Nah, this got to, I got to.'" — Scoot Henderson explains his fourth-quarter dunk against the Warriors** [00:38](https://www.youtube.com/watch?v=2xMLKQvWXrI&t=38s)
 
 **Unidentified speaker:** "The beginning of that fourth, one of my favorite dunks of yours I can remember. Can you take us through that one?"
 
@@ -130,7 +138,7 @@ From: [Scoot Henderson Postgame Interview \| Portland Trail Blazers 116, GS Warr
 
 <small>[Clip it](presserclips://clip?v=2xMLKQvWXrI&t=38&q=3) · [Send to Slack](presserclips://clip?v=2xMLKQvWXrI&t=38&q=3&slack=1)</small>
 
-**14. Isaiah Joe — "Everybody has that next man up mentality, and it's showing out there." — Isaiah Joe on the team's next-man-up mentality and player contributions** [01:52](https://www.youtube.com/watch?v=C1m25Rl8Jlw&t=112s)
+**15. Isaiah Joe — "Everybody has that next man up mentality, and it's showing out there." — Isaiah Joe on the team's next-man-up mentality and player contributions** [01:52](https://www.youtube.com/watch?v=C1m25Rl8Jlw&t=112s)
 
 Isaiah Joe: "Everybody has that next man up mentality, and it's showing out there. You got guys like **Elijah Harkless** coming out and playing big minutes, he's been a big lift for us. Chaz is doing amazing, even with spot minutes. Everybody is taking on the extra role that they've been given and playing free. Everybody is going out there playing free, playing selfless, and it shows. Nobody is going out there shying away, everybody is confident in what they do. We put a lot of work into our craft, and that next man up mentality is very dangerous. We use it to our advantage."
 
@@ -140,7 +148,7 @@ From: [Post Game Press Conference l Isaiah Joe l Pistons vs Bucks  l 11.27.26 #N
 
 <small>[Clip it](presserclips://clip?v=C1m25Rl8Jlw&t=112&q=3) · [Send to Slack](presserclips://clip?v=C1m25Rl8Jlw&t=112&q=3&slack=1)</small>
 
-**15. Neemias Queta — "can't recall the last time I had this many turnovers in the game" — Neemias Queta on the Celtics' turnover issues against the Hawks** [00:27](https://www.youtube.com/watch?v=Dd3mSaw_G28&t=27s)
+**16. Neemias Queta — "can't recall the last time I had this many turnovers in the game" — Neemias Queta on the Celtics' turnover issues against the Hawks** [00:27](https://www.youtube.com/watch?v=Dd3mSaw_G28&t=27s)
 
 Neemias Queta: "Not sure. Whether it is them speeding me up, whether it is me not being, not reading the game, not being patient. Not sure. I can't recall the last time I had this many turnovers in the game. Not worried, but definitely something to be concerned about and fix."
 
@@ -148,7 +156,7 @@ Neemias Queta: "Not sure. Whether it is them speeding me up, whether it is me no
 
 From: [Neemias Queta on Advancing in NBA Cup \| Celtics vs Hawks Postgame](https://www.youtube.com/watch?v=Dd3mSaw_G28) · *Boston Celtics*
 
-**16. Javon Small — "We trying to take it back to that old Memphis time" — Javon Small on the Grizzlies' grit and grind identity** [01:36](https://www.youtube.com/watch?v=LZkZLiz-XJg&t=96s)
+**17. Javon Small — "We trying to take it back to that old Memphis time" — Javon Small on the Grizzlies' grit and grind identity** [01:36](https://www.youtube.com/watch?v=LZkZLiz-XJg&t=96s)
 
 **Unidentified reporter:** "What is it about this team? I know **Tuomas Iisalo** always talks about finding a way. What is it about this team that you do manage to find a way?"
 
@@ -160,7 +168,7 @@ From: [Javon Small Court Side Interview \| Grizzlies vs. Timberwolves](https://w
 
 <small>[Clip it](presserclips://clip?v=LZkZLiz-XJg&t=96&q=5) · [Send to Slack](presserclips://clip?v=LZkZLiz-XJg&t=96&q=5&slack=1)</small>
 
-**17. Jayson Tatum — "I thought I got fouled. Didn't call it, turned the ball over." — Jayson Tatum on the controversial non-call during his late turnover** [00:07](https://www.youtube.com/watch?v=RvSUzo9xjI8&t=7s)
+**18. Jayson Tatum — "I thought I got fouled. Didn't call it, turned the ball over." — Jayson Tatum on the controversial non-call during his late turnover** [00:07](https://www.youtube.com/watch?v=RvSUzo9xjI8&t=7s)
 
 Jayson Tatum: "I thought I got fouled. Didn't call it, turned the ball over. It was a tough bang-bang play at the end."
 
@@ -168,7 +176,7 @@ Jayson Tatum: "I thought I got fouled. Didn't call it, turned the ball over. It 
 
 From: [Jayson Tatum EXPLAINS What Happened on Late Turnover vs Hawks \| Celtics vs Hawks Postgame](https://www.youtube.com/watch?v=RvSUzo9xjI8) · *Boston Celtics*
 
-**18. Ajay Mitchell — "The guys like really have short-term memories and like they are already on to the next." — Ajay Mitchell on the team's positive locker room culture** [05:47](https://www.youtube.com/watch?v=fy1i3toImp0&t=347s)
+**19. Ajay Mitchell — "The guys like really have short-term memories and like they are already on to the next." — Ajay Mitchell on the team's positive locker room culture** [05:47](https://www.youtube.com/watch?v=fy1i3toImp0&t=347s)
 
 Ajay Mitchell: "All the guys are so joyful. That is the thing I have realized about it, like there are so many games in NBA season and it is so long. The guys like really have short-term memories and like they are already on to the next and it just feels like they are blessed to play in the NBA and like they are super joyful, smile a lot, laugh a lot, so it is pretty easy to be happy on this team."
 
@@ -178,7 +186,7 @@ From: [Shootaround Media Availability with Bennett Stirtz & Ajay Mitchell \| Nov
 
 <small>[Clip it](presserclips://clip?v=fy1i3toImp0&t=347&q=8) · [Send to Slack](presserclips://clip?v=fy1i3toImp0&t=347&q=8&slack=1)</small>
 
-**19. Carter Bryant — "They always check up on me and I'm super grateful." — Carter Bryant on the support system within the Spurs organization** [04:37](https://www.youtube.com/watch?v=hqyPmwO79Y4&t=277s)
+**20. Carter Bryant — "They always check up on me and I'm super grateful." — Carter Bryant on the support system within the Spurs organization** [04:37](https://www.youtube.com/watch?v=hqyPmwO79Y4&t=277s)
 
 Carter Bryant: "Life is one of those things that never gets any easier, so just understanding that, just taking everything day by day, but I'm super grateful for all the guys on our team. They always check up on me and I'm super grateful. They care about me as a person, whether it's after the game, whether it's in the morning when they see me, whether it's just a text or a call. So I'm super grateful for those guys. One thing I started doing, I was talking to **Mike Noisy**, he talks about just recognizing and writing down what you're going through, and then when you look at it on paper, when I write down that I'm upset because I didn't play well or I didn't play too many minutes in an NBA game, you kind of look at it, you're like, this is a pretty good problem to have."
 
@@ -188,7 +196,7 @@ From: [Carter Bryant on His Impressive Performance On Defense and Offense Agains
 
 <small>[Clip it](presserclips://clip?v=hqyPmwO79Y4&t=277&q=6) · [Send to Slack](presserclips://clip?v=hqyPmwO79Y4&t=277&q=6&slack=1)</small>
 
-**20. Cedric Coward — "he is a killer. It is funny because when he was doing it, I know everybody at home" — Cedric Coward praises Javon Small's performance off the bench** [00:56](https://www.youtube.com/watch?v=l2dxyVcxPQc&t=56s)
+**21. Cedric Coward — "he is a killer. It is funny because when he was doing it, I know everybody at home" — Cedric Coward praises Javon Small's performance off the bench** [00:56](https://www.youtube.com/watch?v=l2dxyVcxPQc&t=56s)
 
 **Unidentified reporter:** "The bench was great again tonight. How about the night **Javon Small**, especially that first half putting you guys in the position you were in?"
 
@@ -200,7 +208,7 @@ From: [Cedric Coward Walk-Off Interview \| Grizzlies vs. Timberwolves](https://w
 
 <small>[Clip it](presserclips://clip?v=l2dxyVcxPQc&t=56&q=3) · [Send to Slack](presserclips://clip?v=l2dxyVcxPQc&t=56&q=3&slack=1)</small>
 
-**21. Ayo Dosunmu — "If you ask me did we miss him tonight, I would say yes." — Ayo Dosunmu on the impact of LaMelo Ball's absence** [00:13](https://www.youtube.com/watch?v=mNTT1PShusA&t=13s)
+**22. Ayo Dosunmu — "If you ask me did we miss him tonight, I would say yes." — Ayo Dosunmu on the impact of LaMelo Ball's absence** [00:13](https://www.youtube.com/watch?v=mNTT1PShusA&t=13s)
 
 Ayo Dosunmu: "I would not say it takes a toll, but of course, if you ask me did we miss him tonight, I would say yes. Just his ability for playmaking, another ball-handler, six, seven assists a night, just his presence out there definitely helps. But at the same time, we had a better job of just doing the simple things better. I do not necessarily think that Memphis made it hard on us; I think we actually made it hard on ourselves."
 
@@ -210,7 +218,7 @@ From: [“We Went On A Run, But Couldn't Keep The Pressure Up.” \| Ayo Dosunmu
 
 <small>[Clip it](presserclips://clip?v=mNTT1PShusA&t=13&q=1) · [Send to Slack](presserclips://clip?v=mNTT1PShusA&t=13&q=1&slack=1)</small>
 
-**22. Thomas Bryant — "He has made a significant jump that I have seen, both defensively and offensively." — Thomas Bryant on Tyrese's significant defensive and offensive development** [00:35](https://www.youtube.com/watch?v=p8zyBK29jJ8&t=35s)
+**23. Thomas Bryant — "He has made a significant jump that I have seen, both defensively and offensively." — Thomas Bryant on Tyrese's significant defensive and offensive development** [00:35](https://www.youtube.com/watch?v=p8zyBK29jJ8&t=35s)
 
 Thomas Bryant: "From **Tyrese** being here for a while, from last year going into this year, he has made a significant jump that I have seen, both defensively and offensively. Being able to carry the load, know when to score, when not to score, when to get other teammates involved, he has such a great eye of the game. He is not being scared of anything, he is taking every challenge and taking it head-on."
 
@@ -220,7 +228,7 @@ From: [Cavs Practice \| Thomas Bryant Media Availability \| 11.28.2026](https://
 
 <small>[Clip it](presserclips://clip?v=p8zyBK29jJ8&t=35&q=2) · [Send to Slack](presserclips://clip?v=p8zyBK29jJ8&t=35&q=2&slack=1)</small>
 
-**23. Rudy Gobert — "He makes the game easy for everyone. He sees the floor and he's able to create." — Rudy Gobert on the impact of Jimmy Butler's absence on team offense** [00:52](https://www.youtube.com/watch?v=svpFBn4KT6Y&t=52s)
+**24. Rudy Gobert — "He makes the game easy for everyone. He sees the floor and he's able to create." — Rudy Gobert on the impact of Jimmy Butler's absence on team offense** [00:52](https://www.youtube.com/watch?v=svpFBn4KT6Y&t=52s)
 
 Rudy Gobert: "He makes the game easy for everyone. He sees the floor and he's able to create. So when he's not out there, we have to work harder. I felt like the ball was sticky tonight and we got to create some movement. We got to find ways to, whether it's playing through the bigs more, whether it's just swinging the ball, having a little more flow. Every time we've done that tonight, we got some easy shots at the rim or we drew fouls or we got threes."
 
@@ -230,7 +238,7 @@ From: [“It Took Us Too Long To Get Into The Game.” \| Rudy Gobert Postgame S
 
 <small>[Clip it](presserclips://clip?v=svpFBn4KT6Y&t=52&q=2) · [Send to Slack](presserclips://clip?v=svpFBn4KT6Y&t=52&q=2&slack=1)</small>
 
-**24. Max Christie — "for him just to come in there and impact the game at such a high level" — Max Christie on his high-level impact in the fourth quarter** [01:11](https://www.youtube.com/watch?v=tXyepQ1bIgo&t=71s)
+**25. Max Christie — "for him just to come in there and impact the game at such a high level" — Max Christie on his high-level impact in the fourth quarter** [01:11](https://www.youtube.com/watch?v=tXyepQ1bIgo&t=71s)
 
 Max Christie: "Max just stayed ready all year long and for him just to come in there and impact the game at such a high level, obviously iced the game with the free throws down the stretch, knocked down three, the mid-range he hit. Just to come in and affect the game at such a high level, obviously showing that he's just going to stay ready and he was a really big part of that."
 
@@ -238,7 +246,7 @@ Max Christie: "Max just stayed ready all year long and for him just to come in t
 
 From: [Cooper Flagg & Max Christie Postgame \| Mavericks at Suns \| Nov. 27, 2026](https://www.youtube.com/watch?v=tXyepQ1bIgo) · *Dallas Mavericks*
 
-**25. Jusuf Nurkic — "I think we have to trust more down the stretch. Like what takes us to the game." — Jusuf Nurkic on the need for team trust during late-game situations** [01:10](https://www.youtube.com/watch?v=vovduguoI0Q&t=70s)
+**26. Jusuf Nurkic — "I think we have to trust more down the stretch. Like what takes us to the game." — Jusuf Nurkic on the need for team trust during late-game situations** [01:10](https://www.youtube.com/watch?v=vovduguoI0Q&t=70s)
 
 Jusuf Nurkic: "Obviously we not healthy as a group and no make excuse. We not doing that. We trying to man up and play basketball, but I think we have to trust more down the stretch. Like what takes us to the game or long period of time, we have to keep doing. We can't get bored. Keep doing what we doing and trusting what coach and game plan that is. And I think when we doing that, we put ourselves in position to win the game and we just got to trust it."
 
@@ -248,7 +256,7 @@ From: [Jusuf Nurkic talks about coming back, recovery, trusting more down the st
 
 <small>[Clip it](presserclips://clip?v=vovduguoI0Q&t=70&q=2) · [Send to Slack](presserclips://clip?v=vovduguoI0Q&t=70&q=2&slack=1)</small>
 
-**26. Jarrett Allen — "We rely on our talent a lot, and I think that's where you can fall into." — Jarrett Allen on how talent reliance can lead to defensive inconsistency** [03:14](https://www.youtube.com/watch?v=znZKXHGHATs&t=194s)
+**27. Jarrett Allen — "We rely on our talent a lot, and I think that's where you can fall into." — Jarrett Allen on how talent reliance can lead to defensive inconsistency** [03:14](https://www.youtube.com/watch?v=znZKXHGHATs&t=194s)
 
 Jarrett Allen: "We rely on our talent a lot, and I think that's where you can fall into a lot of inconsistencies. When you know that you're going to go on offense and you're going to score the ball that well, that can lead to inconsistencies on the defensive end. And as things like that happen more and more, things start to compound and you start to get even more inconsistencies. You start relying on your talent, the effort starts to drop, and I think that's the main area that's causing those inconsistencies."
 
@@ -258,7 +266,7 @@ From: [Cavs Practice \| Jarrett Allen Media Availability \| 11.28.2026](https://
 
 <small>[Clip it](presserclips://clip?v=znZKXHGHATs&t=194&q=7) · [Send to Slack](presserclips://clip?v=znZKXHGHATs&t=194&q=7&slack=1)</small>
 
-**27. Karl-Anthony Towns — "what got us in the deficit is what lost us the game which was execution" — Karl-Anthony Towns on the team's execution and deficit issues** [00:14](https://www.youtube.com/watch?v=KWoJuIpycnE&t=14s)
+**28. Karl-Anthony Towns — "what got us in the deficit is what lost us the game which was execution" — Karl-Anthony Towns on the team's execution and deficit issues** [00:14](https://www.youtube.com/watch?v=KWoJuIpycnE&t=14s)
 
 Karl-Anthony Towns: "We put ourselves in those positions that we shouldn't, and we didn't execute at a high level today. Again, we found ourselves fighting, fighting, fighting our way back into the game, but at the end of the day, what got us in the deficit is what lost us the game which was execution. It had nothing to do with the last two or three minutes of the game; it was a game-long lack of execution that hurt us."
 
@@ -268,7 +276,7 @@ From: [Karl-Anthony Towns, Landry Shamet, Jalen Brunson, James Wiseman Postgame 
 
 <small>[Clip it](presserclips://clip?v=KWoJuIpycnE&t=14&q=1) · [Send to Slack](presserclips://clip?v=KWoJuIpycnE&t=14&q=1&slack=1)</small>
 
-**28. Jalen Brunson — "it's frustrating obviously just the way we fought back and the poor decision making ahead" — Jalen Brunson on the frustration of losing the NBA Cup** [03:47](https://www.youtube.com/watch?v=KWoJuIpycnE&t=227s)
+**29. Jalen Brunson — "it's frustrating obviously just the way we fought back and the poor decision making ahead" — Jalen Brunson on the frustration of losing the NBA Cup** [03:47](https://www.youtube.com/watch?v=KWoJuIpycnE&t=227s)
 
 Jalen Brunson: "It's frustrating obviously just the way we fought back and the poor decision making ahead in the fourth quarter and honestly throughout the game. But I think that's the most frustrating part, just we get a chance to do so."
 
@@ -421,6 +429,44 @@ Darryn Peterson: "When Nurkić is out there, he is more on ball than **Jackson**
 [https://www.youtube.com/watch?v=0jz1weB-w68&t=234s](https://www.youtube.com/watch?v=0jz1weB-w68&t=234s)
 
 <small>[Clip it](presserclips://clip?v=0jz1weB-w68&t=234&q=8) · [Send to Slack](presserclips://clip?v=0jz1weB-w68&t=234&q=8&slack=1)</small>
+
+---
+
+## Houston Rockets Pregame: Ime Udoka gives Steven Adams Update — *Houston Rockets*
+
+Source: [https://www.youtube.com/watch?v=1XHlMp_rjdo](https://www.youtube.com/watch?v=1XHlMp_rjdo)
+
+_Speakers identified: Ime Udoka_
+
+**1. Ime Udoka — "I feel like it's the most well-rounded balanced team that we can play a lot of different styles" — Ime Udoka on the Rockets' improved roster balance and depth** [00:08](https://www.youtube.com/watch?v=1XHlMp_rjdo&t=8s)
+
+Ime Udoka: "Overall, I think the balance is good. We are more well-rounded and then getting pieces back that were missing, adding some pieces that we need to touch on, and then our young guys growing. It is a combination of all the above. Health is always a big part, so I feel like it's the most well-rounded balanced team that we can play a lot of different styles, different lineups, with some variety."
+
+[https://www.youtube.com/watch?v=1XHlMp_rjdo&t=8s](https://www.youtube.com/watch?v=1XHlMp_rjdo&t=8s)
+
+**2. Ime Udoka — "He is the second leading scorer against us in these four years, averaging 33 and a half" — Ime Udoka on Tyrese Maxey's development and scoring ability** [00:52](https://www.youtube.com/watch?v=1XHlMp_rjdo&t=52s)
+
+Ime Udoka: "It is a tough challenge. We have had a lot of success against us since I have been here. He is the second leading scorer against us in these four years, averaging 33 and a half behind **Luka Doncic** or whoever. So, a challenge for us all the time is speed, his shooting ability, three-level scorer, leads the league in transition baskets. He presents his own challenge, but not only that, you have other guys that are going to get opportunities, and some other guys. The scoring is there and it starts with Maxey regardless. Even when the other guys are there, he really pushes the tempo and does a lot of different things and presents a challenge."
+
+[https://www.youtube.com/watch?v=1XHlMp_rjdo&t=52s](https://www.youtube.com/watch?v=1XHlMp_rjdo&t=52s)
+
+**3. Ime Udoka — "His aggression is there, he understands the advantage he has on a night-to-night basis" — Ime Udoka on Alperen Sengun's improved aggression and playmaking** [01:47](https://www.youtube.com/watch?v=1XHlMp_rjdo&t=107s)
+
+Ime Udoka: "His aggression is there, he understands the advantage he has on a night-to-night basis. We feel he is a matchup problem with whoever they put on him, whether it is inside or outside. Shooting has improved obviously, and just his aggression as a playmaker, not having to really initiate as much as last year, so he picks his spots a little bit better there. A lot of what he did in the first three years is just improved overall. His moves are much more forceful and crisp inside. He is taking advantage there and the shooting has improved so it kind of stretches the defenders a little bit."
+
+[https://www.youtube.com/watch?v=1XHlMp_rjdo&t=107s](https://www.youtube.com/watch?v=1XHlMp_rjdo&t=107s)
+
+**4. Ime Udoka — "Hopefully just one. I don't think he took a bump or anything, just some soreness" — Ime Udoka provides update on Steven Adams' injury status** [02:34](https://www.youtube.com/watch?v=1XHlMp_rjdo&t=154s)
+
+Ime Udoka: "Hopefully just one. I don't think he took a bump or anything, just some soreness on the patella. Maybe it might be just the tendonitis, but hopefully it is just one. He is ready for the Lakers, so nothing specific against him that happened."
+
+[https://www.youtube.com/watch?v=1XHlMp_rjdo&t=154s](https://www.youtube.com/watch?v=1XHlMp_rjdo&t=154s)
+
+**5. Ime Udoka — "We are going to keep him out of back-to-backs, but this one wasn't a planned one" — Ime Udoka on managing Steven Adams' workload for upcoming games** [02:52](https://www.youtube.com/watch?v=1XHlMp_rjdo&t=172s)
+
+Ime Udoka: "We are going to keep him out of back-to-backs, but this one wasn't a planned one. You got Lakers and Toronto coming up, and so we are going to sit him out of one of those, but this one wasn't a planned one."
+
+[https://www.youtube.com/watch?v=1XHlMp_rjdo&t=172s](https://www.youtube.com/watch?v=1XHlMp_rjdo&t=172s)
 
 ---
 
