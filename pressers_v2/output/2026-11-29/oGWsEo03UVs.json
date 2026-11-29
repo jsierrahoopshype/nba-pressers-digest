@@ -1,0 +1,205 @@
+{
+  "video_title": "Hornets vs Nets: Coach Charles Lee Postgame Media Availability | 11/28/2026",
+  "speakers_seen": [
+    "Charles Lee"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Charles Lee",
+      "timestamp": "00:08",
+      "summary_phrase": "Charles Lee criticizes the Hornets' slow start against the Nets",
+      "names_mentioned": [],
+      "excerpt": "That was a terrible start to the game. I think that we all know that you have to come out with a better focus.",
+      "quote": "Definitely not a little bit of a slow start. That was a terrible start to the game. I think that we all know that you have to come out with a better focus, a better competitive joy, executing on both ends of the floor. I feel like I hadn't seen that from our group in a while, so I didn't like the first half at all.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Charles Lee did not mince words regarding the Hornets slow start against the Nets, calling it a terrible start to the game and noting he had not seen that lack of focus from his group in a while.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHA",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Head coach Charles Lee addresses the media following the Charlotte Hornets loss to the Brooklyn Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Charles Lee",
+      "timestamp": "00:32",
+      "summary_phrase": "Charles Lee praises Brandon Miller's performance and the team's second-half response",
+      "names_mentioned": [
+        "Brandon Miller"
+      ],
+      "excerpt": "Porter Jr. hits some tough shots and then the second half it seems like it reverted back in our direction.",
+      "quote": "You gave them a ton of confidence and they've played well at times and Brandon Miller hits some tough shots and then the second half it seems like it reverted back in our direction. Our physicality went up, more multiple actions to then get into something offensively which helped create some better shot quality for us, but you can't start games like that.",
+      "text_blocks": [],
+      "start_seconds": 32,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Charles Lee credited Brandon Miller for hitting tough shots to help the Hornets find their footing in the second half, though he emphasized that the team cannot afford to start games the way they did tonight.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Brandon Miller"
+        ],
+        "teams": [
+          "CHA",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Charles Lee discusses Brandon Miller's performance and the team's improved physicality in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Charles Lee",
+      "timestamp": "00:54",
+      "summary_phrase": "Charles Lee discusses the final sequence and the missed foul call",
+      "names_mentioned": [
+        "Kobe Bufkin",
+        "Ryan"
+      ],
+      "excerpt": "I thought I actually was able to call one maybe a little bit sooner before they took off.",
+      "quote": "I thought I actually was able to call one maybe a little bit sooner before they took off so that we could advance it, but unfortunately I didn't. And then wanted to put them in a position to throw it deep to Ryan to get a catch and then Ryan had his choice of guys, but didn't execute great, but that's probably on me as well. Love the hustle from Kobe Bufkin though on the block shot to come up with a stop.",
+      "text_blocks": [],
+      "start_seconds": 54,
+      "end_seconds": 86,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Charles Lee took responsibility for the final sequence against the Nets, admitting he failed to call a timeout in time to advance the ball and that the final play execution was on him.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ryan",
+          "Kobe Bufkin"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Charles Lee reflects on the final play execution and praises Kobe Bufkin for a defensive play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Charles Lee",
+      "timestamp": "01:38",
+      "summary_phrase": "Charles Lee reflects on the team's resilience despite injury challenges",
+      "names_mentioned": [],
+      "excerpt": "I love that I get to work with a resilient group that is really competitive.",
+      "quote": "The most rewarding thing is to work with a group that is so resilient. I do think that there's been a ton of injury stuff going on. There's been some things that haven't gone our way on the court from a shooting luck standpoint or next day two-minute reports, whatever it is. We've had a little bit of everything thrown at us, but I also kind of love that you have to deal with a little bit of adversity. You have to learn from those mistakes. I love that I get to work with a resilient group that is really competitive and wants to come in and try to focus on how do we get better every day.",
+      "text_blocks": [],
+      "start_seconds": 98,
+      "end_seconds": 143,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Despite a string of injuries and bad luck, Charles Lee says he loves working with this Hornets group because of their resilience and competitive nature in the face of adversity.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Charles Lee discusses the team's resilience while dealing with various injuries and adversity throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Charles Lee",
+      "timestamp": "02:22",
+      "summary_phrase": "Charles Lee identifies consistency as the main area for improvement",
+      "names_mentioned": [],
+      "excerpt": "The frustrating part is the inability right now where we just lack a little bit of consistency.",
+      "quote": "The frustrating part is the inability right now where we just lack a little bit of consistency in sustaining our efforts on both ends of the floor. I think once we can put together a complete game, a full game from everyone, we will be in a really good spot.",
+      "text_blocks": [],
+      "start_seconds": 142,
+      "end_seconds": 161,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Charles Lee identified consistency as the primary hurdle for the Hornets right now, stating that the team will be in a really good spot once they can sustain their effort on both ends for a full game.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Charles Lee identifies the lack of consistent effort across a full game as the primary area for improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Charles Lee",
+      "timestamp": "02:38",
+      "summary_phrase": "Charles Lee emphasizes internal accountability for team consistency",
+      "names_mentioned": [],
+      "excerpt": "It's all on us. It's our ability to focus, our ability to communicate properly.",
+      "quote": "It's all on us. It's our ability to focus, our ability to communicate properly, our ability to give the next effort that's asked of you from that game. And again, we're doing it in small doses. We got to do it for a whole game.",
+      "text_blocks": [],
+      "start_seconds": 158,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Charles Lee says the Hornets are currently only playing with focus and communication in small doses, stressing that the team needs to hold themselves accountable to sustain that effort for an entire game.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Charles Lee emphasizes that the team must take internal accountability to sustain effort for an entire game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "oGWsEo03UVs",
+  "url": "https://www.youtube.com/watch?v=oGWsEo03UVs",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-11-29T02:41:58Z",
+  "duration_seconds": 188,
+  "processed_at": "2026-11-29T02:57:57Z",
+  "run_id": "2026-11-29-overnight",
+  "is_one_off": false
+}

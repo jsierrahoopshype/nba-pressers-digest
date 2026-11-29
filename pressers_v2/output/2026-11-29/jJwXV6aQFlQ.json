@@ -1,0 +1,78 @@
+{
+  "video_title": "Hornets vs Nets: Coby White Postgame Media Availability | 11/28/2026",
+  "speakers_seen": [
+    "Coby White"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coby White",
+      "timestamp": "00:08",
+      "summary_phrase": "Coby White on Charlotte's slow start and lack of competitive play",
+      "names_mentioned": [],
+      "excerpt": "this is the first time this year that we didn't compete and play hard",
+      "quote": "I think playing together on both sides of the ball, being connected. First half, it seemed like they just beat us to every loose ball, they beat us to every offensive rebound, and basically every category that you could think of, they probably beat us in. For the most part the whole year, we played hard and we competed. Even when things aren't going our way, we still find a way to play hard and compete, and I think this is the first time this year that we didn't compete and play hard. So, I think that's what equated to that first half lapse and that 23-point lead going into the halftime.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Coby White says the Hornets failed to compete in the first half against the Nets. He noted this is the first time all year the team did not play hard, leading to a massive halftime deficit.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHO"
+        ],
+        "topics": [],
+        "context": "Coby White discusses the team's lack of effort and competitive play during the first half of the game against the Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coby White",
+      "timestamp": "01:11",
+      "summary_phrase": "Coby White on the final play and the non-call",
+      "names_mentioned": [],
+      "excerpt": "they didn't call the foul so it wasn't a foul I guess",
+      "quote": "I was the last option on the play, and it was tough just three seconds left. We wasn't able to get the timeout to where we could advance the ball, so it was in a weird area. But they didn't call the foul so it wasn't a foul I guess. We're not going to be like that's the reason we lost. The reason we lost is because the first half we played, we dug ourselves in a hole. We was fighting uphill the whole night.",
+      "text_blocks": [],
+      "start_seconds": 71,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coby White on the final play non-call: We are not going to say that is the reason we lost. We dug ourselves in a hole in the first half and were fighting uphill the whole night.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHO",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Coby White reflects on the final play of the game and the lack of a foul call while emphasizing that the first-half deficit caused the loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "jJwXV6aQFlQ",
+  "url": "https://www.youtube.com/watch?v=jJwXV6aQFlQ",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-11-29T02:32:21Z",
+  "duration_seconds": 143,
+  "processed_at": "2026-11-29T02:57:53Z",
+  "run_id": "2026-11-29-overnight",
+  "is_one_off": false
+}
