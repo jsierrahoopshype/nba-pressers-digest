@@ -132,6 +132,12 @@
    "run_id": "2026-11-19-overnight",
    "slot_date": "2026-11-19"
   },
+  "1XHlMp_rjdo": {
+   "at": "2026-11-29T01:15:24Z",
+   "quote": "overall i think the balance is good we are more well rounded and then getting pieces back that were missing adding some pieces that we need to touch on and then our young guys growing it is a combinat",
+   "run_id": "2026-11-29T0114Z-20utc",
+   "slot_date": "2026-11-28"
+  },
   "1az1dgHCL84": {
    "at": "2026-11-19T01:53:37Z",
    "quote": "they just beat us they played a good game they made shots we gave them different coverages they just had it going offensively tonight hats off to them they played a good game and we couldn t stop them",
@@ -3122,22 +3128,6 @@
   }
  },
  "pending": {
-  "1XHlMp_rjdo": {
-   "channel": "Houston Rockets",
-   "clip_count": 5,
-   "content_type": "presser",
-   "date": "2026-11-28",
-   "is_one_off": false,
-   "queued_at": "2026-11-29T01:15:24Z",
-   "run_id": "2026-11-29T0114Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-11-28",
-   "speaker": "Ime Udoka",
-   "title": "Houston Rockets Pregame: Ime Udoka gives Steven Adams Update",
-   "top_quote": "Overall, I think the balance is good. We are more well-rounded and then getting pieces back that were missing, adding some pieces that we need to touch on, and then our young guys growing. It is a combination of all the above. Health is always a big part, so I feel like it's the most well-rounded balanced team that we can play a lot of different styles, different lineups, with some variety.",
-   "video_id": "1XHlMp_rjdo"
-  },
   "7SUOs8HLfUo": {
    "channel": "Minnesota Timberwolves",
    "clip_count": 7,
