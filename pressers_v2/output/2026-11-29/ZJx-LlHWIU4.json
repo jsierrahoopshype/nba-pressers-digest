@@ -1,0 +1,252 @@
+{
+  "video_title": "Mitch Johnson on Preparing for Another Tough Matchup vs. Boston",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:00",
+      "summary_phrase": "Keldon Johnson's injury recovery status",
+      "names_mentioned": [
+        "Keldon Johnson"
+      ],
+      "excerpt": "Optimistic, not confirmed yet. He'll go through some pregame stuff but optimistic, yeah.",
+      "quote": "Optimistic, not confirmed yet. He'll go through some pregame stuff but optimistic, yeah.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 5,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Mitch Johnson says the team is optimistic about Keldon Johnson returning soon as he goes through pregame work.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keldon Johnson"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson provides an update on Keldon Johnson's injury status ahead of the game against Boston.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:18",
+      "summary_phrase": "Jeremy Sochan's recovery and intensity on the court",
+      "names_mentioned": [
+        "Jeremy Sochan"
+      ],
+      "excerpt": "He's doing very well, definitely ramping up the participation and the live-like intensity on the court.",
+      "quote": "He's doing very well, definitely ramping up the participation and the live-like intensity on the court. But yeah, he's doing well. I think he will be back soon, or start soon. I guess he's not back with us, but back on the court for him.",
+      "text_blocks": [],
+      "start_seconds": 18,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jeremy Sochan is ramping up his activity and intensity on the court as he works toward a return.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jeremy Sochan"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson discusses the recovery progress and intensity of Jeremy Sochan's on-court work.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:52",
+      "summary_phrase": "Dylan Windler's role and ramp-up process",
+      "names_mentioned": [
+        "Dylan Windler"
+      ],
+      "excerpt": "Dylan will come off the bench again today, just continuing to be mindful of that ramp up.",
+      "quote": "Dylan will come off the bench again today, just continuing to be mindful of that ramp up and not trying to, yeah, just be mindful. Don't need to add words to that.",
+      "text_blocks": [],
+      "start_seconds": 52,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dylan Windler will continue to come off the bench as the Spurs remain mindful of his ramp up process.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan Windler"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson explains that Dylan Windler will come off the bench as part of his injury ramp-up process.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:46",
+      "summary_phrase": "Developing young players like Devin Vassell",
+      "names_mentioned": [
+        "Devin Vassell"
+      ],
+      "excerpt": "It's a moving target constantly because young people are not all alike.",
+      "quote": "It's a moving target constantly because young people are not all alike. So I think the most close thing to it is probably parenting or teaching, and you don't treat every kid the same or young person the same. And so you have to hold them accountable, you have to educate them, you have to love and nurture and support them, and a lot of things in between those spectrums. And then you have to learn how they react to all those things and the styles of those things.",
+      "text_blocks": [],
+      "start_seconds": 106,
+      "end_seconds": 140,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Mitch Johnson compares coaching young players to parenting, saying you have to hold them accountable while also nurturing them.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Vassell"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson describes his philosophy on developing young players like Devin Vassell.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "04:04",
+      "summary_phrase": "Devin Vassell's reading habits and growth",
+      "names_mentioned": [
+        "Devin Vassell",
+        "Mike Nois"
+      ],
+      "excerpt": "I think reading is great perspective. I think it gives a lot of people different things.",
+      "quote": "I think reading is great perspective. I think it gives a lot of people different things to think about and different insight. And there's obviously some great authors and books out there with a ton of different topics and and knowledge, and I'm not a reader at all.",
+      "text_blocks": [],
+      "start_seconds": 244,
+      "end_seconds": 262,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Mitch Johnson on the value of reading for players: I think reading is great perspective, but I am not a reader at all.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Vassell"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson comments on the value of reading for players like Devin Vassell.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "04:52",
+      "summary_phrase": "Assessment of the Boston Celtics' recent performance",
+      "names_mentioned": [],
+      "excerpt": "They've lost some close games, they've missed some shots. They're playing high, high level basketball.",
+      "quote": "They've lost some close games, they've missed some shots. They're playing high, high level basketball. Quality team, ton of talent, a lot of continuity and corporate knowledge in that program. The staff's been there, does a great job. No, they've just lost some close games. It's a long season. They've played well all year. I expect them to play very well today. I hope Derrick White misses every shot.",
+      "text_blocks": [],
+      "start_seconds": 292,
+      "end_seconds": 319,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Mitch Johnson on facing the Celtics: They are playing high level basketball, but I hope Derrick White misses every shot.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Derrick White"
+        ],
+        "teams": [
+          "SAS",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson shares his assessment of the Boston Celtics and their player Derrick White.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mitch Johnson",
+      "timestamp": "05:31",
+      "summary_phrase": "Derrick White's impact and status as a superstar",
+      "names_mentioned": [
+        "Derrick White"
+      ],
+      "excerpt": "He's probably one of the players in the league that a lot of people publicly never call",
+      "quote": "He's probably one of the players in the league that a lot of people publicly never call a superstar and he's probably as meaningful as a superstar with people that really are in the league in terms of coaches, executives, some of the people that you guys in this room, in terms of how impactful he is and what he means to winning. He's still one of those guys who's a part of the fabric of what we're trying to do and continue to build here.",
+      "text_blocks": [],
+      "start_seconds": 331,
+      "end_seconds": 364,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Mitch Johnson calls Derrick White one of the most impactful players in the league, noting he is as meaningful as a superstar to those around the NBA.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Derrick White"
+        ],
+        "teams": [
+          "SAS",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the impact and value of Derrick White in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "ZJx-LlHWIU4",
+  "url": "https://www.youtube.com/watch?v=ZJx-LlHWIU4",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-11-29T20:27:07Z",
+  "duration_seconds": 389,
+  "processed_at": "2026-11-29T21:44:00Z",
+  "run_id": "2026-11-29T2143Z-14utc",
+  "is_one_off": false
+}
