@@ -1,0 +1,314 @@
+{
+  "video_title": "Grant Afseth on LiveNOW from FOX | Dallas Mavericks Postgame",
+  "speakers_seen": [
+    "J Russell",
+    "Grant Afseth"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Grant Afseth",
+      "speakers": [
+        "Unidentified reporter",
+        "Grant Afseth"
+      ],
+      "timestamp": "00:58",
+      "summary_phrase": "Mavericks' defensive adjustments and Kyrie Irving's absence in Phoenix",
+      "names_mentioned": [
+        "Kyrie Irving",
+        "Cooper Flagg"
+      ],
+      "excerpt": "the Mavericks had some success using a zone defense and they were down as many as 21 points",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What happened to the Phoenix Suns tonight and what happened to the actual Dallas Mavericks, how they were able to overcome this 21-point deficit, Grant?"
+        },
+        {
+          "speaker": "Grant Afseth",
+          "text": "The Mavericks had some success using a zone defense and they were down as many as 21 points before the fourth quarter started and just really tightened up defensively. Cooper Flagg took over down in the clutch with Kyrie Irving sidelined. They needed him to step in the closing role. He finished with a historic line of 34 points, seven rebounds, eight assists, five steals and four blocks and only two turnovers in just under 42 minutes. That was the first player with that stat line since at least the 73-74 season."
+        }
+      ],
+      "start_seconds": 58,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Cooper Flagg stepped up in the absence of Kyrie Irving to lead the Mavericks to a comeback win over the Suns. Flagg finished with 34 points, 7 rebounds, 8 assists, 5 steals, and 4 blocks in a historic performance.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Kyrie Irving",
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Grant Afseth discusses the Mavericks' comeback win against the Suns and Cooper Flagg's historic performance while Kyrie Irving was sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Grant Afseth",
+      "timestamp": "02:15",
+      "summary_phrase": "Cooper Flagg's emergence as a rising superstar for the Mavericks",
+      "names_mentioned": [
+        "Cooper Flagg",
+        "Kyrie Irving"
+      ],
+      "excerpt": "one of those historic performances where you feel like you're watching a rising superstar have a staple moment",
+      "quote": "It was one of those historic performances where you feel like you're watching a rising superstar have a staple moment. They were 0-3 before tonight's game in situations where Kyrie Irving doesn't play. The conversation before the game was not only do the Mavericks need to figure out how to win a game without Kyrie Irving, they also need to figure out how to win the minutes that Cooper Flagg doesn't play. With them going down by as many as 21, being able to really set the tone as a franchise cornerstone as he did as a big shot maker and as someone who made a lot of defensive plays, nine combined steals and blocks is a very rare feat that you see from a player. He just really showed everything in his arsenal for being able to make an impact on the court.",
+      "start_seconds": 135,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Grant Afseth on Cooper Flagg's massive night: It was one of those historic performances where you feel like you are watching a rising superstar have a staple moment.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Kyrie Irving",
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Grant Afseth analyzes Cooper Flagg's emergence as a franchise cornerstone during a game where Kyrie Irving did not play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Grant Afseth",
+      "timestamp": "03:20",
+      "summary_phrase": "Dallas's trust in their game plan and timely contributions from role players",
+      "names_mentioned": [
+        "Dusty May",
+        "Max Christie",
+        "Naji Marshall",
+        "Cooper Flagg"
+      ],
+      "excerpt": "Dallas just trusted their game plan throughout. There was quite a few threes that Phoenix was making",
+      "quote": "Dallas just trusted their game plan throughout. There was quite a few threes that Phoenix was making from some of their lesser efficient shooters that Dallas felt would not actually fall in the fourth quarter if they were just to stick with it. That's something that Dusty May had talked about. They also just got some really great timely contributions as well, like Max Christie who hasn't been in the rotation lately. He stepped in and had 14 points. Naji Marshall was doing a lot of assisting, not a lot of scoring. He had two very timely threes and made some huge plays as well offensively. So there was just a lot of all-around impact from the group outside of just Cooper Flagg, but he was able to be that driving force to really put them over the top.",
+      "start_seconds": 200,
+      "end_seconds": 253,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "The Mavericks relied on depth to overcome a 21-point deficit against Phoenix. Max Christie provided a spark with 14 points, while Naji Marshall contributed with timely plays and assists.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Dusty May",
+          "Max Christie",
+          "Naji Marshall",
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL",
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Grant Afseth explains how the Mavericks executed their game plan and relied on contributions from role players like Max Christie and Naji Marshall.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Grant Afseth",
+      "timestamp": "05:10",
+      "summary_phrase": "Kyrie Irving's value as a playmaker and the team's offensive efficiency",
+      "names_mentioned": [
+        "Kyrie Irving",
+        "Dusty May",
+        "Cooper Flagg"
+      ],
+      "excerpt": "Kyrie Irving's getting double-teamed more than the coaching staff expected this season",
+      "quote": "Kyrie Irving is somebody that's been drawing a lot of double-teams. When the team practiced yesterday in Phoenix, I had talked to Dusty May about it and he admitted that Kyrie Irving is getting double-teamed more than the coaching staff expected this season. I think you would expect more of some of that distributed to Cooper Flagg drawing attention as well too. That just tells you how valuable Kyrie Irving is where he's getting aggressively double-teamed very frequently. Teams have a high level of respect to take the ball out of his hands, which opens up things for everybody else. But when a player like that doesn't play, for example, they scored 104 points per 100 possessions without him on the court before tonight's game. They were able to really figure out a rhythm when it mattered most.",
+      "start_seconds": 310,
+      "end_seconds": 363,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Kyrie Irving is drawing double-teams at a higher rate than the Mavericks coaching staff expected this season. It speaks to the level of respect opposing teams have for his ability to control the game.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Kyrie Irving",
+          "Dusty May",
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Grant Afseth discusses how opposing teams double-team Kyrie Irving and the impact of his absence on the Mavericks' offensive efficiency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Grant Afseth",
+      "timestamp": "06:31",
+      "summary_phrase": "Phoenix's defensive pressure and the Mavericks' ability to secure steals",
+      "names_mentioned": [
+        "Devin Booker",
+        "Mark Williams"
+      ],
+      "excerpt": "Dallas managed to get more steals than turnovers, which is very hard for an NBA team",
+      "quote": "Devin Booker had 34 points, if I remember correctly, and they had a very strong defensive performance for much of the night. They're kind of a smaller team with Mark Williams sidelined right now and that's something that can really put a lot of pressure on an opposing team to turn the ball over. But Dallas managed to get more steals than turnovers, which is very hard for an NBA team to be able to do. So I think their identity going into this game has been really solid all around. They had a really successful four-and-one road trip before playing Dallas, but I think the Mavericks are just an unfortunate matchup for them with that style.",
+      "start_seconds": 391,
+      "end_seconds": 436,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Despite being a smaller team without Mark Williams, the Mavericks managed to win the turnover battle against Phoenix, securing more steals than turnovers in a solid defensive effort.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Devin Booker",
+          "Mark Williams"
+        ],
+        "teams": [
+          "PHX",
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Grant Afseth evaluates the defensive performance of both teams and notes the impact of Mark Williams being sidelined for Phoenix.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Grant Afseth",
+      "timestamp": "07:46",
+      "summary_phrase": "The Mavericks' shift in intensity and game-to-game discipline",
+      "names_mentioned": [
+        "Dusty May"
+      ],
+      "excerpt": "they played before this stretch in that three-game road trip that I talked about with low energy",
+      "quote": "They played before this stretch in that three-game road trip that I talked about with low energy. They talked about how they weren't following the game plan from the first game of that trip and that sustained throughout. And I think they're just doing the pure opposite of that. I think they played with a lot of intensity. They've really, after wins, talked about how you go to multiple players in the locker room how they're really focused on following the game plan. They felt that paid off and just seems like a game-to-game discipline where that was essentially, I guess you could say a wake-up call, if you will, those three straight losses and they feel like that's not the team that they are and they've used that as a reset point to hone in on their principles.",
+      "start_seconds": 466,
+      "end_seconds": 519,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "After a three-game losing streak, the Mavericks have shifted their focus back to team principles. The team is playing with more intensity and discipline, using that stretch as a reset point for the season.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Grant Afseth describes the Mavericks' shift in intensity and focus on game-to-game discipline following a three-game losing streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Grant Afseth",
+      "timestamp": "09:46",
+      "summary_phrase": "The challenge of hosting Victor Wembanyama and the Spurs",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "Derek Lively"
+      ],
+      "excerpt": "I think that's a very unlucky outcome for any team to have to host Victor Wembanyama",
+      "quote": "If they get past the first game, they have a very realistic chance because they're going to have to host the Spurs. I think that's a very unlucky outcome for any team to have to host Victor Wembanyama. That's a player that's given them a lot of problems. A couple weeks ago, he had shoot, I think it was like over 30 points and like 15 rebounds and like five blocks at halftime against the Mavericks. With Derek Lively still being sidelined and has yet to play this season, they don't necessarily have that seven-footer presence to match Wembanyama's size and athleticism. So I think that's going to be the biggest test for them and if they can get by the Spurs, then I think that is also a confidence booster in a sense.",
+      "start_seconds": 586,
+      "end_seconds": 638,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "The Mavericks face a major test ahead against Victor Wembanyama and the Spurs. With Derek Lively still sidelined, Dallas lacks the size to match Wembanyama's athleticism, making it a difficult matchup.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Victor Wembanyama",
+          "Derek Lively"
+        ],
+        "teams": [
+          "DAL",
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Grant Afseth discusses the upcoming challenge of facing Victor Wembanyama while Derek Lively remains sidelined for the Mavericks.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Grant Afseth",
+      "timestamp": "11:27",
+      "summary_phrase": "Cooper Flagg's versatility and growth as a team leader",
+      "names_mentioned": [
+        "Cooper Flagg",
+        "David Adelman"
+      ],
+      "excerpt": "he can check every box in the box score like as we saw tonight",
+      "quote": "There's moments in games where when you have your best player who's able to fly around, contest shots, come up with 50-50 balls and play really hard and do all of those things in addition to being like a tough shot maker. He really he can check every box in the box score like as we saw tonight we were talking about his stats. He was one away from having five in every single category and had a lot of points, rebounds and assists like he does on a typical nightly basis. But I think what we're starting to see is his ability to really set the tone for his team and as a unit, the team is more catered around his identity this season. It's something that actually David Adelman talked about in Denver, the Nuggets coach before last game. He said Cooper Flagg is a player that you can basically win a lot of different styles with as a building block.",
+      "start_seconds": 687,
+      "end_seconds": 750,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Cooper Flagg is proving he can be a franchise cornerstone. His ability to impact the game in every statistical category and set the tone for the team's identity is exactly what the Mavericks need.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Cooper Flagg",
+          "David Adelman"
+        ],
+        "teams": [
+          "DAL",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Grant Afseth highlights Cooper Flagg's versatility and leadership, referencing comments made by David Adelman about Flagg's potential.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "VzJyvtBXk_w",
+  "url": "https://www.youtube.com/watch?v=VzJyvtBXk_w",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-11-29T14:03:07Z",
+  "duration_seconds": 809,
+  "processed_at": "2026-11-29T17:57:34Z",
+  "run_id": "2026-11-29-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

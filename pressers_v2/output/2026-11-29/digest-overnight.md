@@ -60,7 +60,17 @@ From: [Postgame Media Availability with Coach Daigneault and SGA \| OKC Thunder 
 
 <small>[Clip it](presserclips://clip?v=LHGD6cudByg&t=173&q=4) · [Send to Slack](presserclips://clip?v=LHGD6cudByg&t=173&q=4&slack=1)</small>
 
-**7. Tre Jones — "I still approach the game the same as I approach any other game." — Tre Jones on his mindset after finding out he was starting** [06:57](https://www.youtube.com/watch?v=k5HQWsP2N94&t=417s)
+**7. Grant Afseth — "the Mavericks had some success using a zone defense and they were down as many as 21 points" — Mavericks' defensive adjustments and Kyrie Irving's absence in Phoenix** [00:58](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=58s)
+
+**Unidentified reporter:** "What happened to the Phoenix Suns tonight and what happened to the actual Dallas Mavericks, how they were able to overcome this 21-point deficit, Grant?"
+
+**Grant Afseth:** "The Mavericks had some success using a zone defense and they were down as many as 21 points before the fourth quarter started and just really tightened up defensively. **Cooper Flagg** took over down in the clutch with **Kyrie Irving** sidelined. They needed him to step in the closing role. He finished with a historic line of 34 points, seven rebounds, eight assists, five steals and four blocks and only two turnovers in just under 42 minutes. That was the first player with that stat line since at least the 73-74 season."
+
+[https://www.youtube.com/watch?v=VzJyvtBXk_w&t=58s](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=58s)
+
+From: [Grant Afseth on LiveNOW from FOX \| Dallas Mavericks Postgame](https://www.youtube.com/watch?v=VzJyvtBXk_w) · *Dallas Mavericks*
+
+**8. Tre Jones — "I still approach the game the same as I approach any other game." — Tre Jones on his mindset after finding out he was starting** [06:57](https://www.youtube.com/watch?v=k5HQWsP2N94&t=417s)
 
 Tre Jones: "**Josh** texted me after shootaround when he found out he wasn't going to play tonight, so I kind of knew what to expect after that. I still approach the game the same as I approach any other game. Obviously, knowing I'm going to start, I got a little more butterflies having started this year, and anytime I get a chance to start, I don't take it lightly. It's still the NBA, still a dream come true."
 
@@ -68,7 +78,7 @@ Tre Jones: "**Josh** texted me after shootaround when he found out he wasn't goi
 
 From: [INSIDE THE LOCKER ROOM: Matas Buzelis & Tre Jones on Bulls' 3-Game Win Streak!](https://www.youtube.com/watch?v=k5HQWsP2N94) · *Chicago Bulls*
 
-**8. Matas Buzelis — "He's a dog. He plays so hard, man. He attacks, he plays defense." — Matas Buzelis on his teammate's development and tenacity** [01:22](https://www.youtube.com/watch?v=k5HQWsP2N94&t=82s)
+**9. Matas Buzelis — "He's a dog. He plays so hard, man. He attacks, he plays defense." — Matas Buzelis on his teammate's development and tenacity** [01:22](https://www.youtube.com/watch?v=k5HQWsP2N94&t=82s)
 
 Matas Buzelis: "He's a dog. He plays so hard, man. He attacks, he plays defense. For a guy at his height, you have to be able to be a dog, or else you won't be in the league. He mastered that. He's an animal out there once it's time to play."
 
@@ -76,7 +86,7 @@ Matas Buzelis: "He's a dog. He plays so hard, man. He attacks, he plays defense.
 
 From: [INSIDE THE LOCKER ROOM: Matas Buzelis & Tre Jones on Bulls' 3-Game Win Streak!](https://www.youtube.com/watch?v=k5HQWsP2N94) · *Chicago Bulls*
 
-**9. Coby White — "this is the first time this year that we didn't compete and play hard" — Coby White on Charlotte's slow start and lack of competitive play** [00:08](https://www.youtube.com/watch?v=jJwXV6aQFlQ&t=8s)
+**10. Coby White — "this is the first time this year that we didn't compete and play hard" — Coby White on Charlotte's slow start and lack of competitive play** [00:08](https://www.youtube.com/watch?v=jJwXV6aQFlQ&t=8s)
 
 Coby White: "I think playing together on both sides of the ball, being connected. First half, it seemed like they just beat us to every loose ball, they beat us to every offensive rebound, and basically every category that you could think of, they probably beat us in. For the most part the whole year, we played hard and we competed. Even when things aren't going our way, we still find a way to play hard and compete, and I think this is the first time this year that we didn't compete and play hard. So, I think that's what equated to that first half lapse and that 23-point lead going into the halftime."
 
@@ -86,7 +96,7 @@ From: [Hornets vs Nets: Coby White Postgame Media Availability \| 11/28/2026](ht
 
 <small>[Clip it](presserclips://clip?v=jJwXV6aQFlQ&t=8&q=1) · [Send to Slack](presserclips://clip?v=jJwXV6aQFlQ&t=8&q=1&slack=1)</small>
 
-**10. Ryan Rollins — "He was huge, man. Just all the putbacks and just being around the rim for the oops." — Ryan Rollins on the impact of teammate's performance** [01:53](https://www.youtube.com/watch?v=u5HTh4n_6bk&t=113s)
+**11. Ryan Rollins — "He was huge, man. Just all the putbacks and just being around the rim for the oops." — Ryan Rollins on the impact of teammate's performance** [01:53](https://www.youtube.com/watch?v=u5HTh4n_6bk&t=113s)
 
 Ryan Rollins: "He was huge, man. Just all the putbacks and just being around the rim for the oops and like I said the putbacks, and even the three balls and the free throws late, the blocks, just being a menace in the paint. He was great tonight for sure."
 
@@ -96,7 +106,7 @@ From: [Ryan Rollins Postgame Media Availability \| 11.28.26](https://www.youtube
 
 <small>[Clip it](presserclips://clip?v=u5HTh4n_6bk&t=113&q=5) · [Send to Slack](presserclips://clip?v=u5HTh4n_6bk&t=113&q=5&slack=1)</small>
 
-**11. Ryan Kalkbrenner — "our timing was a little off running that last play" — Ryan Kalkbrenner on the Hornets' failed final play execution** [00:13](https://www.youtube.com/watch?v=OkDRMSaTKZA&t=13s)
+**12. Ryan Kalkbrenner — "our timing was a little off running that last play" — Ryan Kalkbrenner on the Hornets' failed final play execution** [00:13](https://www.youtube.com/watch?v=OkDRMSaTKZA&t=13s)
 
 Ryan Kalkbrenner: "Our timing was a little off running that last play. It is a weird situation to be in, you do not inbound the ball with three seconds left in the game from that spot. A lot of time we have to be sharper and execute in those moments because that is a chance for us to tie or go ahead. I did not see what happened to **Kobe White**. I was setting the screen and it happened behind me, so I do not know what happened there."
 
@@ -499,6 +509,64 @@ Amen Thompson: "Just so many great players. We're creating a lot of advantages a
 Amen Thompson: "They have to respect it. Off the pick and roll, if **Tari Eason** is knocking down shots, you got to decide if you want him to keep knocking down those corner threes or just let **Alperen Sengun** or our bigs roll. If you don't tag them, we're going to get lobs, or **Alperen Sengun** is unstoppable going to the paint."
 
 [https://www.youtube.com/watch?v=U7P_VCpn_30&t=197s](https://www.youtube.com/watch?v=U7P_VCpn_30&t=197s)
+
+---
+
+## Grant Afseth on LiveNOW from FOX | Dallas Mavericks Postgame — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=VzJyvtBXk_w](https://www.youtube.com/watch?v=VzJyvtBXk_w)
+
+_Speakers identified: J Russell, Grant Afseth_
+
+**1. Grant Afseth — "the Mavericks had some success using a zone defense and they were down as many as 21 points" — Mavericks' defensive adjustments and Kyrie Irving's absence in Phoenix** [00:58](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=58s)
+
+**Unidentified reporter:** "What happened to the Phoenix Suns tonight and what happened to the actual Dallas Mavericks, how they were able to overcome this 21-point deficit, Grant?"
+
+**Grant Afseth:** "The Mavericks had some success using a zone defense and they were down as many as 21 points before the fourth quarter started and just really tightened up defensively. **Cooper Flagg** took over down in the clutch with **Kyrie Irving** sidelined. They needed him to step in the closing role. He finished with a historic line of 34 points, seven rebounds, eight assists, five steals and four blocks and only two turnovers in just under 42 minutes. That was the first player with that stat line since at least the 73-74 season."
+
+[https://www.youtube.com/watch?v=VzJyvtBXk_w&t=58s](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=58s)
+
+**2. Grant Afseth — "one of those historic performances where you feel like you're watching a rising superstar have a staple moment" — Cooper Flagg's emergence as a rising superstar for the Mavericks** [02:15](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=135s)
+
+Grant Afseth: "It was one of those historic performances where you feel like you're watching a rising superstar have a staple moment. They were 0-3 before tonight's game in situations where **Kyrie Irving** doesn't play. The conversation before the game was not only do the Mavericks need to figure out how to win a game without **Kyrie Irving**, they also need to figure out how to win the minutes that **Cooper Flagg** doesn't play. With them going down by as many as 21, being able to really set the tone as a franchise cornerstone as he did as a big shot maker and as someone who made a lot of defensive plays, nine combined steals and blocks is a very rare feat that you see from a player. He just really showed everything in his arsenal for being able to make an impact on the court."
+
+[https://www.youtube.com/watch?v=VzJyvtBXk_w&t=135s](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=135s)
+
+**3. Grant Afseth — "Dallas just trusted their game plan throughout. There was quite a few threes that Phoenix was making" — Dallas's trust in their game plan and timely contributions from role players** [03:20](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=200s)
+
+Grant Afseth: "Dallas just trusted their game plan throughout. There was quite a few threes that Phoenix was making from some of their lesser efficient shooters that Dallas felt would not actually fall in the fourth quarter if they were just to stick with it. That's something that **Dusty May** had talked about. They also just got some really great timely contributions as well, like **Max Christie** who hasn't been in the rotation lately. He stepped in and had 14 points. **Naji Marshall** was doing a lot of assisting, not a lot of scoring. He had two very timely threes and made some huge plays as well offensively. So there was just a lot of all-around impact from the group outside of just **Cooper Flagg**, but he was able to be that driving force to really put them over the top."
+
+[https://www.youtube.com/watch?v=VzJyvtBXk_w&t=200s](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=200s)
+
+**4. Grant Afseth — "Kyrie Irving's getting double-teamed more than the coaching staff expected this season" — Kyrie Irving's value as a playmaker and the team's offensive efficiency** [05:10](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=310s)
+
+Grant Afseth: "**Kyrie Irving** is somebody that's been drawing a lot of double-teams. When the team practiced yesterday in Phoenix, I had talked to **Dusty May** about it and he admitted that **Kyrie Irving** is getting double-teamed more than the coaching staff expected this season. I think you would expect more of some of that distributed to **Cooper Flagg** drawing attention as well too. That just tells you how valuable **Kyrie Irving** is where he's getting aggressively double-teamed very frequently. Teams have a high level of respect to take the ball out of his hands, which opens up things for everybody else. But when a player like that doesn't play, for example, they scored 104 points per 100 possessions without him on the court before tonight's game. They were able to really figure out a rhythm when it mattered most."
+
+[https://www.youtube.com/watch?v=VzJyvtBXk_w&t=310s](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=310s)
+
+**5. Grant Afseth — "Dallas managed to get more steals than turnovers, which is very hard for an NBA team" — Phoenix's defensive pressure and the Mavericks' ability to secure steals** [06:31](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=391s)
+
+Grant Afseth: "**Devin Booker** had 34 points, if I remember correctly, and they had a very strong defensive performance for much of the night. They're kind of a smaller team with **Mark Williams** sidelined right now and that's something that can really put a lot of pressure on an opposing team to turn the ball over. But Dallas managed to get more steals than turnovers, which is very hard for an NBA team to be able to do. So I think their identity going into this game has been really solid all around. They had a really successful four-and-one road trip before playing Dallas, but I think the Mavericks are just an unfortunate matchup for them with that style."
+
+[https://www.youtube.com/watch?v=VzJyvtBXk_w&t=391s](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=391s)
+
+**6. Grant Afseth — "they played before this stretch in that three-game road trip that I talked about with low energy" — The Mavericks' shift in intensity and game-to-game discipline** [07:46](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=466s)
+
+Grant Afseth: "They played before this stretch in that three-game road trip that I talked about with low energy. They talked about how they weren't following the game plan from the first game of that trip and that sustained throughout. And I think they're just doing the pure opposite of that. I think they played with a lot of intensity. They've really, after wins, talked about how you go to multiple players in the locker room how they're really focused on following the game plan. They felt that paid off and just seems like a game-to-game discipline where that was essentially, I guess you could say a wake-up call, if you will, those three straight losses and they feel like that's not the team that they are and they've used that as a reset point to hone in on their principles."
+
+[https://www.youtube.com/watch?v=VzJyvtBXk_w&t=466s](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=466s)
+
+**7. Grant Afseth — "I think that's a very unlucky outcome for any team to have to host Victor Wembanyama" — The challenge of hosting Victor Wembanyama and the Spurs** [09:46](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=586s)
+
+Grant Afseth: "If they get past the first game, they have a very realistic chance because they're going to have to host the Spurs. I think that's a very unlucky outcome for any team to have to host **Victor Wembanyama**. That's a player that's given them a lot of problems. A couple weeks ago, he had shoot, I think it was like over 30 points and like 15 rebounds and like five blocks at halftime against the Mavericks. With **Derek Lively** still being sidelined and has yet to play this season, they don't necessarily have that seven-footer presence to match Wembanyama's size and athleticism. So I think that's going to be the biggest test for them and if they can get by the Spurs, then I think that is also a confidence booster in a sense."
+
+[https://www.youtube.com/watch?v=VzJyvtBXk_w&t=586s](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=586s)
+
+**8. Grant Afseth — "he can check every box in the box score like as we saw tonight" — Cooper Flagg's versatility and growth as a team leader** [11:27](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=687s)
+
+Grant Afseth: "There's moments in games where when you have your best player who's able to fly around, contest shots, come up with 50-50 balls and play really hard and do all of those things in addition to being like a tough shot maker. He really he can check every box in the box score like as we saw tonight we were talking about his stats. He was one away from having five in every single category and had a lot of points, rebounds and assists like he does on a typical nightly basis. But I think what we're starting to see is his ability to really set the tone for his team and as a unit, the team is more catered around his identity this season. It's something that actually **David Adelman** talked about in Denver, the Nuggets coach before last game. He said **Cooper Flagg** is a player that you can basically win a lot of different styles with as a building block."
+
+[https://www.youtube.com/watch?v=VzJyvtBXk_w&t=687s](https://www.youtube.com/watch?v=VzJyvtBXk_w&t=687s)
 
 ---
 
