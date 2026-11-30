@@ -1,0 +1,659 @@
+{
+  "video_title": "Steve Kerr, Warriors analyze buzzer-beater win over Clippers | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Steve Kerr",
+    "Vaxel Lendeborg",
+    "Brandin Podziemski",
+    "Gui Santos",
+    "Charles Bassey",
+    "Yaxel Lendeborg"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Steve Kerr",
+      "timestamp": "00:09",
+      "summary_phrase": "Steve Kerr explains the final play design for the buzzer-beater",
+      "names_mentioned": [
+        "Yaxel Lendeborg",
+        "Gui Santos",
+        "George"
+      ],
+      "excerpt": "That was just purely Yaxel Lendeborg reading the situation and Gui Santos making a great cut.",
+      "quote": "That was just purely Yaxel Lendeborg reading the situation and Gui Santos making a great cut. We were trying to get the ball to Yaxel Lendeborg. We were just trying to get him freed up. So we ran a couple screens or whatever, and then he read it. George made a good pass to him and they sent two at him and Gui Santos just made a great cut and what a pass, brilliant pass and obviously just barely enough time, I think point one when he released it. So that's all on Yaxel Lendeborg and Gui Santos and the guys executing, making a great read.",
+      "start_seconds": 9,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Steve Kerr breaks down the final play of the Warriors buzzer-beater win: It was all about Yaxel Lendeborg reading the defense and Gui Santos making a brilliant cut to the basket.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Yaxel Lendeborg",
+          "Gui Santos"
+        ],
+        "teams": [
+          "GSW",
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Steve Kerr explains the final play design that led to the team's buzzer-beater victory.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "HEyL37iy5rs",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Steve Kerr",
+      "timestamp": "02:06",
+      "summary_phrase": "Steve Kerr on the team's resilience during injury-plagued early season",
+      "names_mentioned": [
+        "Jimmy",
+        "Moses",
+        "Chris",
+        "Steph"
+      ],
+      "excerpt": "We knew we were short-handed already with Jimmy and Moses out, Chris's situation, and so when Steph went out.",
+      "quote": "What we've been telling the guys is just hang tough. Coming off that trip, 0-5, we just needed to write the ship, which we did with that win against Boston and then another one against SAC. I'm really proud of the guys because this early part of the season, we knew we were short-handed already with Jimmy and Moses out, Chris's situation, and so when Steph went out, obviously being severely short-handed, it was a matter of hanging in there. And that's what our guys are doing.",
+      "start_seconds": 126,
+      "end_seconds": 159,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Steve Kerr on the Warriors early season injury struggles: We knew we were short-handed with Jimmy and Moses out and Chris's situation, but the guys are just hanging in there.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jimmy",
+          "Moses",
+          "Chris",
+          "Steph"
+        ],
+        "teams": [
+          "GSW",
+          "BOS",
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Steve Kerr discusses the team's resilience while navigating early-season injuries to key players.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Steve Kerr",
+      "timestamp": "03:04",
+      "summary_phrase": "Steve Kerr praises the team's defensive intensity in the fourth quarter",
+      "names_mentioned": [
+        "Steph"
+      ],
+      "excerpt": "We found our intensity. NBA is a long game. The 48 minutes, man, the game takes forever.",
+      "quote": "We found our intensity. NBA is a long game. The 48 minutes, man, the game takes forever and it's not easy to have that type of defensive intensity for 48. But we were making some mistakes early coverage-wise and the Clippers came in, I think they had lost six in a row. We knew they were going to come in with some force and they took it right to us, but we hung in there and made some great stops and held them to 19 in the fourth.",
+      "start_seconds": 184,
+      "end_seconds": 218,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Steve Kerr on the defensive effort against the Clippers: The game takes forever and it is not easy to have that type of defensive intensity for 48 minutes, but we made some great stops in the fourth.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Steve Kerr praises the team's defensive intensity during the fourth quarter against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "HEyL37iy5rs",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Steve Kerr",
+      "timestamp": "03:50",
+      "summary_phrase": "Steve Kerr highlights Brandin Podziemski's consistent impact on both ends",
+      "names_mentioned": [
+        "Charles",
+        "Brandin Podziemski"
+      ],
+      "excerpt": "The consistency he's showing on both ends, I mean, how delighted are you to see his progression?",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Charles has been such a steadying influence for games now."
+        },
+        {
+          "speaker": "Steve Kerr",
+          "text": "The consistency he's showing on both ends, I mean, how delighted are you to see his progression? And it seems like he just keeps going. It's so fun watching Charles play. He's such a great young guy and he's bounced around the league, I think we're his fifth or sixth team, but he's really skilled. You see the touch he has around the basket, the ability to finish in the paint and block shots and I thought his defense tonight in pick and roll was really good in the second half."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Steve Kerr"
+      ],
+      "reporter_split": true,
+      "start_seconds": 230,
+      "end_seconds": 269,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Steve Kerr praises the progression of Charles Bassey: He has been such a steadying influence. You see the touch he has around the basket and his ability to finish in the paint.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Charles Bassey"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr highlights the consistent performance and defensive progression of Charles Bassey.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "HEyL37iy5rs",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Steve Kerr",
+      "timestamp": "07:05",
+      "summary_phrase": "Steve Kerr praises De'Anthony Melton's defensive effort and playmaking",
+      "names_mentioned": [
+        "De'Anthony Melton",
+        "Garland"
+      ],
+      "excerpt": "Great defense against Garland. Garland's a handful and I thought Melt distributed the ball beautifully.",
+      "quote": "Great defense against Garland. Garland's a handful and I thought Melt distributed the ball beautifully, took care of it, nine assists and no turnovers. That's a great game and I always preach to the guys, you don't have to shoot the ball well to impact the game in a positive manner. I thought that was a good example tonight. I thought Melt was fantastic.",
+      "start_seconds": 425,
+      "end_seconds": 450,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Steve Kerr on De'Anthony Melton: I always preach to the guys, you do not have to shoot the ball well to impact the game in a positive manner. Melt was fantastic tonight.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "De'Anthony Melton",
+          "Darius Garland"
+        ],
+        "teams": [
+          "GSW",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Steve Kerr praises De'Anthony Melton's defensive effort against Darius Garland and his playmaking.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "09:00",
+      "summary_phrase": "Yaxel Lendeborg discusses his decision-making on the final play",
+      "names_mentioned": [
+        "Chris",
+        "Gui"
+      ],
+      "excerpt": "Chris was a little bit too like eager to like try to take the shot away.",
+      "quote": "Chris was a little bit too like eager to like try to take the shot away. And you know I was trying to keep the mental clock going in my head. Knew I had extra seconds to spare so you know tried to throw this quickly as possible but on target and you know Gui made a great layup backwards so it was cool.",
+      "start_seconds": 540,
+      "end_seconds": 565,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Yaxel Lendeborg on the game-winning assist: I was trying to keep the mental clock going in my head. I knew I had extra seconds to spare, so I tried to throw it as quickly as possible.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Gui Santos"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg describes his decision-making process during the final game-winning play.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "pfgXUvi55a8",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 7,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "12:41",
+      "summary_phrase": "Yaxel Lendeborg on the biggest lesson from his first 20 NBA games",
+      "names_mentioned": [],
+      "excerpt": "Not falling into like the ups and downs of the the basketball game, trying to win the mental warfare.",
+      "quote": "Not falling into like the ups and downs of the the basketball game, trying to win the mental warfare. I've been losing it pretty much the entire time now and just trying to stick within my team. I've been kind of my brains has been all over the place and I just got to find a way to ease my system and you know just just just cool down.",
+      "start_seconds": 761,
+      "end_seconds": 788,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Yaxel Lendeborg on his biggest lesson as a rookie: Not falling into the ups and downs of the basketball game. I have been losing it pretty much the entire time and just trying to stick within my team.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg reflects on the mental adjustments required during his first 20 NBA games.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "pfgXUvi55a8",
+        "rank": 4
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 8,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "15:54",
+      "summary_phrase": "Brandin Podziemski analyzes the final sequence and the team's execution",
+      "names_mentioned": [
+        "Yaxel",
+        "Gui"
+      ],
+      "excerpt": "We messed it up and they messed it up on defense too and we were able to find a bucket.",
+      "quote": "We messed it up and they messed it up on defense too and we were able to find a bucket, so it worked out. We just didn't run the play right. A several of us didn't run it right, so we'll probably look at it tomorrow.",
+      "start_seconds": 954,
+      "end_seconds": 972,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Brandin Podziemski admits the Warriors botched the final play: We messed it up and they messed it up on defense too. We just did not run the play right.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski admits that the team did not execute the final play as it was drawn up.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Gui Santos",
+      "timestamp": "20:02",
+      "summary_phrase": "Gui Santos breaks down his game-winning cut and pass from Yaxel Lendeborg",
+      "names_mentioned": [
+        "Yaxel",
+        "Chris",
+        "Derek Jones Jr."
+      ],
+      "excerpt": "Yaxel supposed to be on the low post and when I saw he popping to get the ball.",
+      "quote": "So the beginning of the play, I saw Yaxel supposed to be on the low post and when I saw he popping to get the ball to trying to get, you know, trying to get the ball, I knew that I got to create some space and I just cut. But when I cut, he took the decision off double on Yaxel and I was wide open and that was a great dime by Yaxel. I saw he coming and I knew that he can jump and I got to get a get off the ball like quick, you know, I got I didn't got time to it, but I was surprised, you know, like not because he passed the ball, but you know that he took the decision because was like 1.5 seconds on the on the shot clock when he throw the pass, so it was a hell of a pass.",
+      "start_seconds": 1202,
+      "end_seconds": 1261,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Gui Santos on his game-winning bucket: I knew I had to create some space and I just cut. Yaxel took the decision to pass when they doubled him with 1.5 seconds left. It was a hell of a pass.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Yaxel Lendeborg"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Gui Santos explains his movement and decision to cut to the basket for the game-winning shot.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Vaxel Lendeborg",
+      "timestamp": "25:48",
+      "speakers": [
+        "Unidentified speaker",
+        "Vaxel Lendeborg"
+      ],
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Here's Yaxel. So Yaxel, what a huge play to pass the ball. Tell me about the internal clock in your head there."
+        },
+        {
+          "speaker": "Vaxel Lendeborg",
+          "text": "Oh wow, right before the the the game started he told me I had a lot more time than I thought. So you know I knew I had at least a dribble or two, maybe three. Um and I seen Dunk come up a little too aggressively and uh Gui is a a great slipper so you know I just know that he that's one of his best traits here so you know I found him and uh he made the play happen."
+        }
+      ],
+      "start_seconds": 1548,
+      "end_seconds": 1588,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Yaxel Lendeborg on the final sequence: I knew I had at least a dribble or two. I saw the defense come up aggressively and Gui is a great slipper, so I just found him and he made the play happen.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Gui Santos",
+          "Charles Bassey"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg explains his read of the defense and the pass to Gui Santos on the final play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Vaxel Lendeborg",
+      "timestamp": "26:16",
+      "speakers": [
+        "Unidentified speaker",
+        "Vaxel Lendeborg"
+      ],
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You guys were playing from behind a lot of the game and just trying to crest the hill. What was that like just staying in it knowing, okay guys, we just got to keep playing good basketball, eventually we'll walk them down and take them over, which you guys did?"
+        },
+        {
+          "speaker": "Vaxel Lendeborg",
+          "text": "Yeah, well I think that's the name of our game now. Like every, it seems like every game we start uh off really bad in the first quarter. Uh so I mean you know we always expect to be behind, so I feel like that experience kind of helped us out here. Um and it wasn't as big of a lead as you know it's been the past couple games, so we're able to with the the manage it, you know, just continue to eat at the lead, continue to eat at it, and then uh you know eventually everything else started clicking for us and we started connecting on defense."
+        }
+      ],
+      "start_seconds": 1576,
+      "end_seconds": 1638,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Yaxel Lendeborg on the Warriors slow starts: It seems like every game we start off really bad in the first quarter, so we always expect to be behind. That experience helped us out tonight.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg discusses the team's ability to overcome early deficits during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Vaxel Lendeborg",
+      "timestamp": "27:10",
+      "speakers": [
+        "Unidentified speaker",
+        "Vaxel Lendeborg"
+      ],
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You guys went a lot of pick and roll there. You were handling a lot there down the stretch of pick and rolls. What are you looking at? What's your decision making process? What are you thinking about when you're coming off of those pick and rolls? You made some really nice skip passes, really nice reads there."
+        },
+        {
+          "speaker": "Vaxel Lendeborg",
+          "text": "Uh well for me is uh first how how the big man is covering or whoever's coming off the screen or guarding off the screen. Uh and then that's where my first read will go if I get the attack or if you know if I got to wait for my big man to roll, which Bassie, me and him have a great connection on the lob, so I feel like the team is starting to take that away from me. Uh and then that's when the skip is uh ultimately getting open. It's like the the last minute read once they help out on Bassie. So I mean uh it's a lot of different things going on. It's become a lot more slow than uh than it has been, so I'm doing a lot better off this read now."
+        }
+      ],
+      "start_seconds": 1630,
+      "end_seconds": 1706,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Yaxel Lendeborg on his pick and roll decision making: It has become a lot more slow than it has been. I am doing a lot better off this read now.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Charles Bassey"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg details his decision-making process when running pick-and-roll plays down the stretch.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Vaxel Lendeborg",
+      "timestamp": "28:29",
+      "speakers": [
+        "Unidentified reporter",
+        "Vaxel Lendeborg"
+      ],
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How are you doing with it?"
+        },
+        {
+          "speaker": "Vaxel Lendeborg",
+          "text": "I'm doing I'm doing great. Uh it's obviously been a lot of ups and downs for me for the team. Uh you know I'm just figuring out how to not get too high or too low on everything that's going on. Uh and it's always been super super fun playing here. The energy in this building is amazing and I I truly enjoyed playing here with the with all of my heart."
+        }
+      ],
+      "start_seconds": 1709,
+      "end_seconds": 1739,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Yaxel Lendeborg on his NBA experience: I am just figuring out how to not get too high or too low on everything that is going on. It is always been super fun playing here.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg shares his experience adjusting to the NBA and playing in front of the home crowd.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "29:39",
+      "summary_phrase": "Brandin Podziemski on the team's execution and resilience in the comeback win",
+      "names_mentioned": [
+        "Gui Santos"
+      ],
+      "excerpt": "We ran it completely wrong, but unfortunately they put two on the ball and he was able to get free.",
+      "quote": "We actually ran it completely wrong. A bunch of us I think were confused out there. We ran it completely wrong, but unfortunately they put two on the ball and he was able to get free, so we found a way, that's all that matters.",
+      "start_seconds": 1779,
+      "end_seconds": 1796,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Brandin Podziemski on the game-winning play: We actually ran it completely wrong. A bunch of us were confused out there, but they put two on the ball and he was able to get free.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski reiterates that the team ran the final play incorrectly despite the successful outcome.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "4FXEo5SaHKU",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "30:32",
+      "summary_phrase": "Brandin Podziemski on the importance of young players fueling the team's success",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "The young guns got to push us forward until we get the older guys back.",
+      "quote": "The young guns got to push us forward until we get the older guys back. But no, it's just a glimpse of the future for Dub Nation. Uh you know me and Yaxel playing together, we're still trying to build the chemistry and camaraderie amongst each other and uh really trying to get to know each other and and uh what what we're about and so um I love playing with him, I hope he feels the same way, uh but it's a bright future for us.",
+      "start_seconds": 1832,
+      "end_seconds": 1865,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Brandin Podziemski on the Warriors youth movement: The young guns have to push us forward until we get the older guys back. It is just a glimpse of the future for Dub Nation.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Yaxel Lendeborg"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandin Podziemski discusses the importance of young players stepping up while veterans are injured.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "4FXEo5SaHKU",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Charles Bassey",
+      "timestamp": "31:46",
+      "summary_phrase": "Charles Bassey on the energy young players bring to the team",
+      "names_mentioned": [
+        "Yaxel Lendeborg",
+        "Brandin Podziemski"
+      ],
+      "excerpt": "Those guys we bring like you know just a different energy to the team, we young guys.",
+      "quote": "Those guys we bring like you know just a different energy to the team, we young guys. So it's like you know at that moment we felt like we had to take over the game. Uh even like Steve said in uh in our um in the huddle like our energy, you know we missing a couple guys and injuries and stuff but our energy just going to put us in the game every time.",
+      "start_seconds": 1906,
+      "end_seconds": 1935,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Charles Bassey on the young players energy: We bring a different energy to the team. Even with guys missing, our energy is going to put us in the game every time.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Steve Kerr"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Charles Bassey explains how the young players bring energy to the team while dealing with injuries.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "57TbV11w21g",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Charles Bassey",
+      "timestamp": "33:57",
+      "summary_phrase": "Charles Bassey explains the execution of the final game-winning play",
+      "names_mentioned": [
+        "Yaxel",
+        "Gui"
+      ],
+      "excerpt": "We knew they were going to like switch everything, and you know it actually worked out.",
+      "quote": "We knew they were going to like switch everything, um and you know it actually worked out because then everybody knew the play was going to go to Yaxel and I think two guys jumped out with Yaxel and then Gui was wide that's open, so and Yaxel made the right play.",
+      "start_seconds": 2037,
+      "end_seconds": 2056,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Charles Bassey on the final play: We knew they were going to switch everything. Everybody knew the play was going to go to Yaxel, two guys jumped out, and Gui was wide open.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Yaxel Lendeborg",
+          "Gui Santos"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Charles Bassey describes how the team anticipated the Clippers' defensive switch on the final play.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "57TbV11w21g",
+        "rank": 4
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "apwPGq1E0VA",
+  "url": "https://www.youtube.com/watch?v=apwPGq1E0VA",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-11-30T05:59:33Z",
+  "duration_seconds": 2056,
+  "processed_at": "2026-11-30T06:14:48Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

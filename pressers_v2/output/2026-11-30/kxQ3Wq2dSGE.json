@@ -1,0 +1,220 @@
+{
+  "video_title": "Gui Santos explains approach on buzzer-beater for Warriors’ win | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Gui Santos"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Gui Santos",
+      "timestamp": "00:12",
+      "summary_phrase": "Gui Santos on his game-winning cut against the Trail Blazers",
+      "names_mentioned": [
+        "Gui Santos"
+      ],
+      "excerpt": "I knew that I got to create some space and I just cut.",
+      "quote": "At the beginning of the play, I saw that Yex was supposed to be on the low post and when I saw him pop in to get the ball to try and get the ball, I knew that I got to create some space and I just cut. But when I cut, the defense took the decision of doubling on Yex and I was wide open and that was a great dime by Yex.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Gui Santos breaks down his game winning cut against the Blazers. He says he saw the defense double Yex and knew he had to cut to the basket to get open for the dime.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Yex"
+        ],
+        "teams": [
+          "GSW",
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Gui Santos describes his game-winning cut and the pass he received from his teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Gui Santos",
+      "timestamp": "00:56",
+      "summary_phrase": "Gui Santos on his reaction to the game-winning pass",
+      "names_mentioned": [
+        "Gui Santos",
+        "Derek Jones Jr."
+      ],
+      "excerpt": "I saw Derek Jones Jr. come to block the shot and I know he can jump.",
+      "quote": "When he threw me the pass, I was first looking at the clock to see how much time I had and I saw Derek Jones Jr. come to block the shot and I know he can jump and I got to get off the ball quick. I didn't got time to it, but I was surprised, not because he passed the ball, but he took the decision because it was 1.5 seconds on the shot clock when he threw the pass, so that was a hell of a pass.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Gui Santos on the game winning play from Yex. He says he was surprised by the decision to pass with only 1.5 seconds left on the clock but called it a hell of a pass.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Derrick Jones Jr."
+        ],
+        "teams": [
+          "GSW",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Gui Santos explains his thought process during the final seconds of the game while receiving a pass.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Gui Santos",
+      "timestamp": "01:55",
+      "summary_phrase": "Gui Santos on the impact of playing with Yex",
+      "names_mentioned": [
+        "Gui Santos"
+      ],
+      "excerpt": "Yex makes us play so much better. He draws attention.",
+      "quote": "Yex makes us play so much better. He draws attention. He's a guy that he drives to the basket, but he can finish, he can do whatever he wants under the basket, but he also can find passes and that's why he's playing in that high level right now.",
+      "text_blocks": [],
+      "start_seconds": 115,
+      "end_seconds": 134,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Gui Santos says Yex makes the Warriors play so much better because he draws so much attention and is capable of finishing or finding teammates at a high level.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Yex"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Gui Santos discusses the positive impact his teammate has on the team's overall performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Gui Santos",
+      "timestamp": "03:13",
+      "summary_phrase": "Gui Santos on the difficulty of finishing under pressure",
+      "names_mentioned": [
+        "Gui Santos"
+      ],
+      "excerpt": "I didn't have time enough to turn around and trying to finish the regular way.",
+      "quote": "It's super hard because first I was with my back turned to the basket and I didn't have time enough to turn around and trying to finish the regular way. So I work on that, that's the one thing that I do a lot, like finishes under the rim and I had to finish quick with the back to the basket and we work on that, so it worked out well.",
+      "text_blocks": [],
+      "start_seconds": 193,
+      "end_seconds": 220,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Gui Santos explains the difficulty of finishing with his back to the basket under pressure. He says he works on those specific finishes a lot in practice.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Gui Santos explains the technical difficulty of finishing a play with his back to the basket.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Gui Santos",
+      "timestamp": "04:07",
+      "summary_phrase": "Gui Santos on the team's medical clearance process",
+      "names_mentioned": [
+        "Gui Santos"
+      ],
+      "excerpt": "If I feel like I can play, if my body is ready to play, I would talk.",
+      "quote": "If I feel like I can play, if my body is ready to play, I would talk to the medical staff, with the coaching staff, and the strength coaches and everybody. And if we all agree that I can play, that my muscles are firing up, that I can support and be on the court with the guys ready to play 100%, I'm going to play. I did all the tests before the game, I was feeling good and we took the decision to play.",
+      "text_blocks": [],
+      "start_seconds": 247,
+      "end_seconds": 280,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Gui Santos details the Warriors medical clearance process. He says he only plays if he feels ready and the medical staff and coaches all agree he can perform at 100 percent.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Gui Santos explains the process he follows with the medical staff to determine if he is ready to play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Gui Santos",
+      "timestamp": "04:51",
+      "summary_phrase": "Gui Santos on the importance of Steph Curry's return",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "Just to know that Steph is almost back with us is a whole different confidence for everybody.",
+      "quote": "Just to know that Steph is almost back with us is a whole different confidence for everybody because we know the danger that he brings to the game. So for us, when we have a good three wins and one loss in the last four games and we have Steph coming back, that's a good direction for us.",
+      "text_blocks": [],
+      "start_seconds": 291,
+      "end_seconds": 313,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Gui Santos says having Steph Curry almost back gives the whole team a different level of confidence because of the danger he brings to the game.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Gui Santos discusses the confidence boost the team receives knowing Stephen Curry is close to returning.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "kxQ3Wq2dSGE",
+  "url": "https://www.youtube.com/watch?v=kxQ3Wq2dSGE",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-11-30T05:59:11Z",
+  "duration_seconds": 346,
+  "processed_at": "2026-11-30T06:14:27Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

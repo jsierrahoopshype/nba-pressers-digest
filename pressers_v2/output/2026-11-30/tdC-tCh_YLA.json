@@ -1,0 +1,221 @@
+{
+  "video_title": "“He [Ayo] Has Been A Lifesaver.” | Chris Finch Postgame Sound | 11.29.26",
+  "speakers_seen": [
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "timestamp": "00:00",
+      "summary_phrase": "Ayo Dosunmu's recent impact on the Timberwolves' success",
+      "names_mentioned": [
+        "Ayo"
+      ],
+      "excerpt": "He has been a lifesaver really these last couple games and so efficient and playing in such a rhythm",
+      "quote": "He has been a lifesaver really these last couple games and so efficient and playing in such a rhythm and a groove right now. Defensively too, I thought moving him over, taking the A-cup matchup was at least did a good job slowing him down a little bit and getting into him.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 20,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch says Ayo Dosunmu has been a lifesaver for the Timberwolves lately, praising his efficiency and defensive effort in recent games.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ayo Dosunmu"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch discusses the recent impact and defensive performance of Ayo Dosunmu following a Timberwolves game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "00:24",
+      "summary_phrase": "Kuminga's defensive physicality and playmaking growth",
+      "names_mentioned": [
+        "Kuminga"
+      ],
+      "excerpt": "He is super physical out there. I thought he did a really good job, made some momentum plays",
+      "quote": "He is super physical out there. I thought he did a really good job, made some momentum plays like we've asked him to be not just a good defender but a defensive playmaker. He makes the steals happen, gets some momentum plays there on defensively and I thought he did a good job, got to the floor a couple times, loose balls, all that.",
+      "text_blocks": [],
+      "start_seconds": 24,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch is looking for more than just defense from Kuminga, praising his ability to be a defensive playmaker and his hustle on loose balls.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jonathan Kuminga"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch evaluates the defensive physicality and playmaking growth of Jonathan Kuminga during a postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "01:14",
+      "summary_phrase": "Rudy Gobert's offensive efficiency and strong play around the basket",
+      "names_mentioned": [
+        "Rudy"
+      ],
+      "excerpt": "He was open in the roll. He was strong around the basket, he took his time and gathered",
+      "quote": "He was open in the roll. He was strong around the basket, he took his time and gathered and finished with the dunk which is how we prefer it.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch on Rudy Gobert's offensive performance tonight: He was strong around the basket and took his time to gather and finish with the dunk.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch comments on Rudy Gobert's offensive efficiency and finishing ability around the basket.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "01:31",
+      "summary_phrase": "Zion Williamson's aggressive play and defensive improvement",
+      "names_mentioned": [
+        "Zion"
+      ],
+      "excerpt": "Zion bounced back real well. We challenged him after the other night, he had to play with more pop",
+      "quote": "Zion bounced back real well. We challenged him after the other night, he had to play with more pop and certainty out there. I thought he did that real well, stayed a little bit more aggressive for himself. I still think there's opportunities for him to be even more aggressive for himself and the defense was better.",
+      "text_blocks": [],
+      "start_seconds": 91,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Chris Finch says the team challenged Zion Williamson to play with more pop and certainty, and he responded well with a more aggressive performance.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses Zion Williamson's response to a challenge regarding his aggression and defensive effort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "02:01",
+      "summary_phrase": "Defensive strategy against Keegan Murray, DeAndre Hunter, and Domantas Sabonis",
+      "names_mentioned": [
+        "Keegan Murray",
+        "DeAndre Hunter",
+        "Domantas Sabonis",
+        "Rudy"
+      ],
+      "excerpt": "We have guys who really take the challenge to guard well. We talk all the time about making people miss",
+      "quote": "We have guys who really take the challenge to guard well. We talk all the time about making people miss. It's not just there's really good players in this league, you got to try to make them miss at the end of it. We did a good job I think of contesting everything, challenging everything. They got a lot of offensive rebounds, but there was also a lot of missed shots there. But I thought Rudy was really good on Sabonis just kind of absorbing that physicality and being able to contest and make him finish over Rudy.",
+      "text_blocks": [],
+      "start_seconds": 121,
+      "end_seconds": 159,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch credits Rudy Gobert for his defensive work on Domantas Sabonis, noting his ability to absorb physicality and contest shots.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keegan Murray",
+          "DeAndre Hunter",
+          "Domantas Sabonis",
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch explains the defensive strategy used against several opponents and praises Rudy Gobert's performance against Domantas Sabonis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "03:12",
+      "summary_phrase": "Bones Hyland's role as a spark plug and shot maker",
+      "names_mentioned": [
+        "Bones Hyland"
+      ],
+      "excerpt": "He has done a great job for us all year just coming in and giving us another gear",
+      "quote": "He has done a great job for us all year just coming in and giving us another gear, another handler, another shot maker. When he puts the ball down and goes places and is really quick and decisive, he really opens up a lot of good offense for us and I thought he did that tonight.",
+      "text_blocks": [],
+      "start_seconds": 192,
+      "end_seconds": 214,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch praises Bones Hyland for his role as a spark plug, noting that his quick and decisive play opens up the offense for the team.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bones Hyland"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch describes the role of Bones Hyland as a spark plug and shot maker for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "tdC-tCh_YLA",
+  "url": "https://www.youtube.com/watch?v=tdC-tCh_YLA",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-11-30T05:52:15Z",
+  "duration_seconds": 283,
+  "processed_at": "2026-11-30T06:14:37Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}

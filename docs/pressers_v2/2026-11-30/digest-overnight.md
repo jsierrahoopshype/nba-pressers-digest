@@ -46,7 +46,15 @@ Steve Kerr: "We knew we were shorthanded already with **Jimmy** and **Moses** ou
 
 From: [Steve Kerr reveals Warriors messed up final play in late win \| NBC Sports Bay Area](https://www.youtube.com/watch?v=HEyL37iy5rs) · *Golden State Warriors*
 
-**6. Karl-Anthony Towns — "I think he's doing a great job of not looking out of place, looking like he belongs out there" — Karl-Anthony Towns on the development and confidence of Pacome Dadiet** [04:32](https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s)
+**6. Gui Santos — "Just to know that Steph is almost back with us is a whole different confidence for everybody." — Gui Santos on the importance of Steph Curry's return** [04:51](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=291s)
+
+Gui Santos: "Just to know that Steph is almost back with us is a whole different confidence for everybody because we know the danger that he brings to the game. So for us, when we have a good three wins and one loss in the last four games and we have Steph coming back, that's a good direction for us."
+
+[https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=291s](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=291s)
+
+From: [Gui Santos explains approach on buzzer-beater for Warriors’ win \| NBC Sports Bay Area](https://www.youtube.com/watch?v=kxQ3Wq2dSGE) · *Golden State Warriors*
+
+**7. Karl-Anthony Towns — "I think he's doing a great job of not looking out of place, looking like he belongs out there" — Karl-Anthony Towns on the development and confidence of Pacome Dadiet** [04:32](https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s)
 
 Karl-Anthony Towns: "I think he's doing a great job of not looking out of place, looking like he belongs out there and playing with the confidence that he belongs out there. And that's a testament to a young fellow. That's one of the hardest hurdles to get over first is to play like you know you're supposed to be out there, and that's what he does."
 
@@ -56,7 +64,7 @@ From: [Karl-Anthony Towns and OG Anunoby Postgame Media \| November 29, 2026](ht
 
 <small>[Clip it](presserclips://clip?v=JgzZS49GPMU&t=272&q=5) · [Send to Slack](presserclips://clip?v=JgzZS49GPMU&t=272&q=5&slack=1)</small>
 
-**7. Brandin Podziemski — "We actually ran it completely wrong. A bunch of us were confused out there." — Brandin Podziemski explains the execution of the final game-winning play** [00:15](https://www.youtube.com/watch?v=4FXEo5SaHKU&t=15s)
+**8. Brandin Podziemski — "We actually ran it completely wrong. A bunch of us were confused out there." — Brandin Podziemski explains the execution of the final game-winning play** [00:15](https://www.youtube.com/watch?v=4FXEo5SaHKU&t=15s)
 
 **Zena Keita:** "It came down to the last second. Break down that play where **Gui Santos** gets a wide open layup."
 
@@ -66,7 +74,7 @@ From: [Karl-Anthony Towns and OG Anunoby Postgame Media \| November 29, 2026](ht
 
 From: [Brandin Podziemski reveals Warriors' play call before game-winner \| NBC Sports Bay Area](https://www.youtube.com/watch?v=4FXEo5SaHKU) · *Golden State Warriors*
 
-**8. Charles Bassey — "those guys we bring a different energy to the team. We young guys, so it's like" — Charles Bassey on the energy of the Warriors' young core** [00:06](https://www.youtube.com/watch?v=57TbV11w21g&t=6s)
+**9. Charles Bassey — "those guys we bring a different energy to the team. We young guys, so it's like" — Charles Bassey on the energy of the Warriors' young core** [00:06](https://www.youtube.com/watch?v=57TbV11w21g&t=6s)
 
 **Unidentified reporter:** "The three double-double scores were you, **Jaxson Hayes**, and **Brandin Podziemski**. Young guys on the team, new guys on the team. What does it mean to you to have you all fueling this comeback win over the Clippers?"
 
@@ -76,7 +84,7 @@ From: [Brandin Podziemski reveals Warriors' play call before game-winner \| NBC 
 
 From: [Charles Bassey recaps double-double night in Warriors’ win \| NBC Sports Bay Area](https://www.youtube.com/watch?v=57TbV11w21g) · *Golden State Warriors*
 
-**9. Ja Morant — "we got a lot of questions about having the depth we had and now they see why" — Ja Morant on the depth of the Portland Trail Blazers roster** [00:57](https://www.youtube.com/watch?v=8scUNkycSPA&t=57s)
+**10. Ja Morant — "we got a lot of questions about having the depth we had and now they see why" — Ja Morant on the depth of the Portland Trail Blazers roster** [00:57](https://www.youtube.com/watch?v=8scUNkycSPA&t=57s)
 
 Ja Morant: "It's good. We got a lot of questions about having the depth we had and now they see why it's good for us. Guys can always step up and come deliver any night for us to go out and get a win. Those two played big time and I didn't feel right not having their back, so I had to pick it up a little bit as well."
 
@@ -86,7 +94,7 @@ From: [Ja Morant Postgame Interview \| Portland Trail Blazers 112,  New Orleans 
 
 <small>[Clip it](presserclips://clip?v=8scUNkycSPA&t=57&q=2) · [Send to Slack](presserclips://clip?v=8scUNkycSPA&t=57&q=2&slack=1)</small>
 
-**10. Wendell Carter Jr. — "I really like where our group's at and where we're turning." — Wendell Carter Jr. credits the team's defensive intensity and big men for the win** [03:28](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=208s)
+**11. Wendell Carter Jr. — "I really like where our group's at and where we're turning." — Wendell Carter Jr. credits the team's defensive intensity and big men for the win** [03:28](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=208s)
 
 Wendell Carter Jr.: "I think that we are finding something on the defensive end especially with our two bigs, **Wendell** and **Goga** giving us a lift, **Vucevic**, **Franz** obviously a killer. So I really like where our group's at and where we're turning."
 
@@ -96,7 +104,17 @@ From: [POSTGAME SOUND: ORLANDO MAGIC VS. DETROIT PISTONS \| COACH SWEENEY, BANE 
 
 <small>[Clip it](presserclips://clip?v=FaLmvL8yi9g&t=208&q=4) · [Send to Slack](presserclips://clip?v=FaLmvL8yi9g&t=208&q=4&slack=1)</small>
 
-**11. Collin Murray-Boyles — "he does a good job of drawing offensive fouls. He didn't draw one today, I don't think." — Murray-Boyles on the difficulty of defending Nikola Jokic** [01:00](https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s)
+**12. Rudy Gobert — "I think he got a little too much tonight" — Rudy Gobert on Zion Williamson's performance** [02:40](https://www.youtube.com/watch?v=I_U4zieGSQQ&t=160s)
+
+Rudy Gobert: "I think he got a little too much tonight. He obviously has the ball in his hands a lot, but I feel like we picked it up. First quarter, we let him get going. He got to the line a lot too early in the game. Definitely we can do a better job on him as a team."
+
+[https://www.youtube.com/watch?v=I_U4zieGSQQ&t=160s](https://www.youtube.com/watch?v=I_U4zieGSQQ&t=160s)
+
+From: [“Ball Movement Was Great & Defensive Rotations Were Key.” \| Rudy Gobert Postgame Sound \| 11.29.26](https://www.youtube.com/watch?v=I_U4zieGSQQ) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=I_U4zieGSQQ&t=160&q=5) · [Send to Slack](presserclips://clip?v=I_U4zieGSQQ&t=160&q=5&slack=1)</small>
+
+**13. Collin Murray-Boyles — "he does a good job of drawing offensive fouls. He didn't draw one today, I don't think." — Murray-Boyles on the difficulty of defending Nikola Jokic** [01:00](https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s)
 
 Collin Murray-Boyles: "He does a good job of drawing offensive fouls. He didn't draw one today, I don't think. So, we did a really good job of limiting him in that aspect, but it's very hard to do obviously. He's trying to get catches, really good screen setter. Him and **Jamal Murray**, that duo is crazy. So, I was having to protect the rim all across. He missed some shots late in the game, but it's hell for sure. He's a really, really good player, but we did a pretty good job tonight."
 
@@ -105,6 +123,28 @@ Collin Murray-Boyles: "He does a good job of drawing offensive fouls. He didn't 
 From: [Collin Murray-Boyles \| Post Game vs Denver Nuggets \| November 29, 2026](https://www.youtube.com/watch?v=hlJZjPHITKE) · *Toronto Raptors*
 
 <small>[Clip it](presserclips://clip?v=hlJZjPHITKE&t=60&q=3) · [Send to Slack](presserclips://clip?v=hlJZjPHITKE&t=60&q=3&slack=1)</small>
+
+**14. Alan Horton — "We needed him to be aggressive and also make the right play for his teammates." — Rudy Gobert praises I.O. for his aggressive season-high performance** [01:54](https://www.youtube.com/watch?v=iT4YoGYO_lE&t=114s)
+
+**Alan Horton:** "How about a thought on **I.O.** going for a season-high 34 tonight? He was excellent."
+
+**Rudy Gobert:** "It was great. We needed that. We needed him to be aggressive and also make the right play for his teammates, and he did that for the whole game."
+
+[https://www.youtube.com/watch?v=iT4YoGYO_lE&t=114s](https://www.youtube.com/watch?v=iT4YoGYO_lE&t=114s)
+
+From: [Rudy Gobert Postgame Interview With Alan Horton \| 11.25.26](https://www.youtube.com/watch?v=iT4YoGYO_lE) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=iT4YoGYO_lE&t=114&q=4) · [Send to Slack](presserclips://clip?v=iT4YoGYO_lE&t=114&q=4&slack=1)</small>
+
+**15. Franz Wagner — "We've obviously played the two-big lineup most of the game, that's been very effective for us." — Franz Wagner on the effectiveness of the two-big lineup** [05:08](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=308s)
+
+Franz Wagner: "We've obviously played the two-big lineup most of the game, that's been very effective for us and that's been a point of emphasis from the coaches, so I thought we did a good job executing."
+
+[https://www.youtube.com/watch?v=FaLmvL8yi9g&t=308s](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=308s)
+
+From: [POSTGAME SOUND: ORLANDO MAGIC VS. DETROIT PISTONS \| COACH SWEENEY, BANE & WAGNER](https://www.youtube.com/watch?v=FaLmvL8yi9g) · *Orlando Magic*
+
+<small>[Clip it](presserclips://clip?v=FaLmvL8yi9g&t=308&q=5) · [Send to Slack](presserclips://clip?v=FaLmvL8yi9g&t=308&q=5&slack=1)</small>
 
 ---
 
@@ -414,6 +454,100 @@ Steve Kerr: "I thought he hit the biggest shot of the game, you know, before the
 
 ---
 
+## “Ball Movement Was Great & Defensive Rotations Were Key.” | Rudy Gobert Postgame Sound | 11.29.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=I_U4zieGSQQ](https://www.youtube.com/watch?v=I_U4zieGSQQ)
+
+_Speakers identified: Rudy Gobert_
+
+**1. Rudy Gobert — "the way we move the ball and for me just being aggressive on the boards" — Rudy Gobert on team ball movement and aggressive play** [00:00](https://www.youtube.com/watch?v=I_U4zieGSQQ&t=0s)
+
+Rudy Gobert: "I think just the way we move the ball and for me just being aggressive on the boards or when I catch the ball just being poised and finishing strong."
+
+[https://www.youtube.com/watch?v=I_U4zieGSQQ&t=0s](https://www.youtube.com/watch?v=I_U4zieGSQQ&t=0s)
+
+<small>[Clip it](presserclips://clip?v=I_U4zieGSQQ&t=0&q=1) · [Send to Slack](presserclips://clip?v=I_U4zieGSQQ&t=0&q=1&slack=1)</small>
+
+**2. Rudy Gobert — "as an NBA player you can have a bad game, you have to trust in who you are" — Rudy Gobert on Zion Williamson's impact and resilience** [00:47](https://www.youtube.com/watch?v=I_U4zieGSQQ&t=47s)
+
+Rudy Gobert: "That's what we need from him. As an NBA player, you can have a bad game, you have to trust in who you are and come back the next game and be who you are on the floor. Zion has been someone that can really impact the game for us, so it's good to see him get that groove, get that confidence."
+
+[https://www.youtube.com/watch?v=I_U4zieGSQQ&t=47s](https://www.youtube.com/watch?v=I_U4zieGSQQ&t=47s)
+
+<small>[Clip it](presserclips://clip?v=I_U4zieGSQQ&t=47&q=2) · [Send to Slack](presserclips://clip?v=I_U4zieGSQQ&t=47&q=2&slack=1)</small>
+
+**3. Rudy Gobert — "he's been doing a lot of things behind closed doors, health, eating better, recovery" — Rudy Gobert praises teammate's professionalism and recovery** [01:18](https://www.youtube.com/watch?v=I_U4zieGSQQ&t=78s)
+
+Rudy Gobert: "He's been there every night. He's been putting a lot of work. He's been doing a lot of things behind closed doors, health, eating better, recovery, all that stuff. He's been very, very smart about that. We can see that already paying off, being a key player for us and being there every single night."
+
+[https://www.youtube.com/watch?v=I_U4zieGSQQ&t=78s](https://www.youtube.com/watch?v=I_U4zieGSQQ&t=78s)
+
+<small>[Clip it](presserclips://clip?v=I_U4zieGSQQ&t=78&q=3) · [Send to Slack](presserclips://clip?v=I_U4zieGSQQ&t=78&q=3&slack=1)</small>
+
+**4. Rudy Gobert — "our defense is to protect the paint and take away the threes" — Rudy Gobert on defensive strategy against the Kings** [01:49](https://www.youtube.com/watch?v=I_U4zieGSQQ&t=109s)
+
+Rudy Gobert: "We know they have obviously some weapons and they have some bigs that can finish, they have size. So our defense is to protect the paint and take away the threes. There was some really good things tonight. We did a good job controlling the boards, which we know Sabonis is really good at that."
+
+[https://www.youtube.com/watch?v=I_U4zieGSQQ&t=109s](https://www.youtube.com/watch?v=I_U4zieGSQQ&t=109s)
+
+<small>[Clip it](presserclips://clip?v=I_U4zieGSQQ&t=109&q=4) · [Send to Slack](presserclips://clip?v=I_U4zieGSQQ&t=109&q=4&slack=1)</small>
+
+**5. Rudy Gobert — "I think he got a little too much tonight" — Rudy Gobert on Zion Williamson's performance** [02:40](https://www.youtube.com/watch?v=I_U4zieGSQQ&t=160s)
+
+Rudy Gobert: "I think he got a little too much tonight. He obviously has the ball in his hands a lot, but I feel like we picked it up. First quarter, we let him get going. He got to the line a lot too early in the game. Definitely we can do a better job on him as a team."
+
+[https://www.youtube.com/watch?v=I_U4zieGSQQ&t=160s](https://www.youtube.com/watch?v=I_U4zieGSQQ&t=160s)
+
+<small>[Clip it](presserclips://clip?v=I_U4zieGSQQ&t=160&q=5) · [Send to Slack](presserclips://clip?v=I_U4zieGSQQ&t=160&q=5&slack=1)</small>
+
+---
+
+## Doug Christie addresses Kings’ cold shooting in loss to Wolves | NBC Sports California — *Sacramento Kings*
+
+Source: [https://www.youtube.com/watch?v=IubGbTkjvqk](https://www.youtube.com/watch?v=IubGbTkjvqk)
+
+_Speakers identified: Unidentified speaker, Doug Christie_
+
+**1. Doug Christie — "they set a lot of balls in practice" — Doug Christie on the Kings' poor shooting performance against the Timberwolves** [00:00](https://www.youtube.com/watch?v=IubGbTkjvqk&t=0s)
+
+**Unidentified speaker:** "Doug, you guys just had a day off and then two days of practice, and then you guys came out and most of your guys just couldn't shoot at all tonight. You shot 33.7% from the field."
+
+**Doug Christie:** "They set a lot of balls in practice."
+
+[https://www.youtube.com/watch?v=IubGbTkjvqk&t=0s](https://www.youtube.com/watch?v=IubGbTkjvqk&t=0s)
+
+**2. Doug Christie — "they only scored 16 field goals in the second quarter. 11 of them are in the paint" — Doug Christie critiques the Kings' defensive lapses in the paint** [00:14](https://www.youtube.com/watch?v=IubGbTkjvqk&t=14s)
+
+Doug Christie: "The first quarter, fantastic. They had 12 points in the paint, still a little much, that would be 48 for a game. And then you just allow 11 for 12 in the paint for 22 points in the second quarter and they only scored 16 field goals in the second quarter. 11 of them are in the paint. So, we worked one-on-one containing the basketball, two-on-two. So, it's just the ability to have the discipline and the fight to just say it's not happening. Sometimes it's just a foul, wrap them up before they get to shoot it, take it out on the side, or wrap them up and send them to the line as opposed to allowing them to build the confidence."
+
+[https://www.youtube.com/watch?v=IubGbTkjvqk&t=14s](https://www.youtube.com/watch?v=IubGbTkjvqk&t=14s)
+
+**3. Doug Christie — "what we can't do is allow not making shots to affect how we approach the game" — Doug Christie on maintaining offensive approach despite shooting struggles** [01:01](https://www.youtube.com/watch?v=IubGbTkjvqk&t=61s)
+
+Doug Christie: "What we can't do is allow not making shots to affect how we approach the game. That's the key. Three of our starters we get five for 33. It happens, but that should never affect the overall of the game."
+
+[https://www.youtube.com/watch?v=IubGbTkjvqk&t=61s](https://www.youtube.com/watch?v=IubGbTkjvqk&t=61s)
+
+**4. Doug Christie — "how do you get other people to start stepping up and figuring out their game?" — Doug Christie on the need for secondary scoring support** [01:19](https://www.youtube.com/watch?v=IubGbTkjvqk&t=79s)
+
+Doug Christie: "Part of it is playing with the pace and aggressiveness. That's a really good defensive team first and foremost. But we emphasize the fact that when we're splitting, two people are coming together, somebody has to put pressure on the rim. We'll go back and see how often that happened, but that's what you have to do when teams are that aggressive. You have to use their aggressiveness against them as opposed to fighting it. That's a lot of load for the kid to handle. He's fantastic, but against one of the top two or three defensive teams in the league, to put everything there, guys just have to find a game. Sometimes it's drive, get fouled, get to the free throw line, but what you can't do is you can't allow their pressure to back you up."
+
+[https://www.youtube.com/watch?v=IubGbTkjvqk&t=79s](https://www.youtube.com/watch?v=IubGbTkjvqk&t=79s)
+
+**5. Doug Christie — "you got to make sure that when you catch it, you are ready to let that thing go" — Doug Christie on Keegan Murray's offensive role and aggression** [02:21](https://www.youtube.com/watch?v=IubGbTkjvqk&t=141s)
+
+Doug Christie: "Sometimes they're going to have good defenders on you, you don't find your shot, but even when we're trying, you got to make sure that when you catch it, you are ready to let that thing go and especially with a beautiful jump shot like that. But I wasn't sure if he was dinged up or what, so setting him down for most of the second half to know that we're playing a back-to-back. He'll be back, he'll be fine, but those are the things that you just have to make sure that you're aggressive. Find jab step, get yourself downhill, create an angle, and then you're going to have to play through the contact a bit. Sometimes it's just going in there and it might not go well, you might not make it, but it's like I'm setting the precedence and the tone that I will be playing downhill and I'm going to create contact."
+
+[https://www.youtube.com/watch?v=IubGbTkjvqk&t=141s](https://www.youtube.com/watch?v=IubGbTkjvqk&t=141s)
+
+**6. Doug Christie — "this is what we have. So every night with what we have we're going to put it out there" — Doug Christie on managing roster limitations and injuries** [03:23](https://www.youtube.com/watch?v=IubGbTkjvqk&t=203s)
+
+Doug Christie: "I don't really worry about that. I'm just like, this is what we have. So every night with what we have we're going to put it out there and compete and play at the highest level that we can with what we have. So you don't really think about what it is you got, you just got to go out there and compete. And that's the same for them. This is a no excuses league. So teams aren't going to worry about whether you're injured, not injured, playing, not playing, they're going to come to smack you because it's tough to get wins in the league as you can see because these games are coming down to just one quarter, one four-minute stretch and all of a sudden the game is over."
+
+[https://www.youtube.com/watch?v=IubGbTkjvqk&t=203s](https://www.youtube.com/watch?v=IubGbTkjvqk&t=203s)
+
+---
+
 ## Karl-Anthony Towns and OG Anunoby Postgame Media | November 29, 2026 — *New York Knicks*
 
 Source: [https://www.youtube.com/watch?v=JgzZS49GPMU](https://www.youtube.com/watch?v=JgzZS49GPMU)
@@ -459,6 +593,32 @@ Karl-Anthony Towns: "I think he's doing a great job of not looking out of place,
 [https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s](https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s)
 
 <small>[Clip it](presserclips://clip?v=JgzZS49GPMU&t=272&q=5) · [Send to Slack](presserclips://clip?v=JgzZS49GPMU&t=272&q=5&slack=1)</small>
+
+---
+
+## Doug Christie, Darius Acuff Jr. react to Kings’ loss vs. Wolves | NBC Sports California — *Sacramento Kings*
+
+Source: [https://www.youtube.com/watch?v=QhPJ4rB8ajs](https://www.youtube.com/watch?v=QhPJ4rB8ajs)
+
+_Speakers identified: Darius Acuff Jr., Doug Christie_
+
+**1. Darius Acuff Jr. — "We didn't put enough stops together. I don't feel like it translated to our offense." — Darius Acuff Jr. on the Kings' offensive struggles against the Timberwolves** [00:12](https://www.youtube.com/watch?v=QhPJ4rB8ajs&t=12s)
+
+Darius Acuff Jr.: "We didn't put enough stops together. I don't feel like it translated to our offense a little bit. We just got to come together a little bit more on that end so we can get some more easy ones. I feel like we had a lot of tough ones that we had to make or take, and it's because we weren't getting stops, getting easy ones. So I think if we just get more stops on that end, it will translate a little bit more."
+
+[https://www.youtube.com/watch?v=QhPJ4rB8ajs&t=12s](https://www.youtube.com/watch?v=QhPJ4rB8ajs&t=12s)
+
+**2. Darius Acuff Jr. — "I think the most difficult part is just losing. I think that's the only difficult part." — Darius Acuff Jr. on the difficulty of maintaining consistency during the season** [01:15](https://www.youtube.com/watch?v=QhPJ4rB8ajs&t=75s)
+
+Darius Acuff Jr.: "I think the most difficult part is just losing. I think that's the only difficult part about all this. But like I said, everybody on our team is trying. We're coming in working hard, putting in the work. We just got to come together, like I said, string along some stops, string along some buckets, and some things will change."
+
+[https://www.youtube.com/watch?v=QhPJ4rB8ajs&t=75s](https://www.youtube.com/watch?v=QhPJ4rB8ajs&t=75s)
+
+**3. Darius Acuff Jr. — "I think it's kind of like a wave, like we're getting, we had like three good games." — Darius Acuff Jr. assesses the Kings' progress this season** [01:49](https://www.youtube.com/watch?v=QhPJ4rB8ajs&t=109s)
+
+Darius Acuff Jr.: "I think it's kind of like a wave, like we're getting, we had like three good games, and then we had like three bad games, and then, you know, a little bit inconsistent. But like I said, we're not coming out here just giving up, you know, we're trying, like I said, and you know, I'll say we're getting better. Some games we can bring it, we can tone it down, some games, something like, basically like this game a little bit, we brought it down a little bit, and the intensity level should have been way higher."
+
+[https://www.youtube.com/watch?v=QhPJ4rB8ajs&t=109s](https://www.youtube.com/watch?v=QhPJ4rB8ajs&t=109s)
 
 ---
 
@@ -649,6 +809,58 @@ Muggsy Bogues: "It started with the confidence and belief in myself. A lot of co
 Purvis Short: "I still would like to see a little bit more inside play, a little bit more sets being run, particularly in the crunch time. But the overall game, I think is in a good place. A lot of guys can't make that inside pass. You don't have a lot of guys posting up. And I really believe that a lot of the success in the game comes really from being able to consistently make that mid-range jumper. I think that is the key to sustained success."
 
 [https://www.youtube.com/watch?v=YgZ1DHQV1Ns&t=483s](https://www.youtube.com/watch?v=YgZ1DHQV1Ns&t=483s)
+
+---
+
+## Steve Kerr, Warriors analyze buzzer-beater win over Clippers | NBC Sports Bay Area — *Golden State Warriors*
+
+Source: [https://www.youtube.com/watch?v=apwPGq1E0VA](https://www.youtube.com/watch?v=apwPGq1E0VA)
+
+_Speakers identified: Steve Kerr, Vaxel Lendeborg, Brandin Podziemski, Gui Santos, Charles Bassey, Yaxel Lendeborg_
+
+**5. Steve Kerr — "Great defense against Garland. Garland's a handful and I thought Melt distributed the ball beautifully." — Steve Kerr praises De'Anthony Melton's defensive effort and playmaking** [07:05](https://www.youtube.com/watch?v=apwPGq1E0VA&t=425s)
+
+Steve Kerr: "Great defense against **Garland**. **Garland**'s a handful and I thought Melt distributed the ball beautifully, took care of it, nine assists and no turnovers. That's a great game and I always preach to the guys, you don't have to shoot the ball well to impact the game in a positive manner. I thought that was a good example tonight. I thought Melt was fantastic."
+
+[https://www.youtube.com/watch?v=apwPGq1E0VA&t=425s](https://www.youtube.com/watch?v=apwPGq1E0VA&t=425s)
+
+**8. Brandin Podziemski — "We messed it up and they messed it up on defense too and we were able to find a bucket." — Brandin Podziemski analyzes the final sequence and the team's execution** [15:54](https://www.youtube.com/watch?v=apwPGq1E0VA&t=954s)
+
+Brandin Podziemski: "We messed it up and they messed it up on defense too and we were able to find a bucket, so it worked out. We just didn't run the play right. A several of us didn't run it right, so we'll probably look at it tomorrow."
+
+[https://www.youtube.com/watch?v=apwPGq1E0VA&t=954s](https://www.youtube.com/watch?v=apwPGq1E0VA&t=954s)
+
+**10. Vaxel Lendeborg** [25:48](https://www.youtube.com/watch?v=apwPGq1E0VA&t=1548s)
+
+**Unidentified speaker:** "Here's Yaxel. So Yaxel, what a huge play to pass the ball. Tell me about the internal clock in your head there."
+
+**Vaxel Lendeborg:** "Oh wow, right before the the the game started he told me I had a lot more time than I thought. So you know I knew I had at least a dribble or two, maybe three. Um and I seen Dunk come up a little too aggressively and uh Gui is a a great slipper so you know I just know that he that's one of his best traits here so you know I found him and uh he made the play happen."
+
+[https://www.youtube.com/watch?v=apwPGq1E0VA&t=1548s](https://www.youtube.com/watch?v=apwPGq1E0VA&t=1548s)
+
+**11. Vaxel Lendeborg** [26:16](https://www.youtube.com/watch?v=apwPGq1E0VA&t=1576s)
+
+**Unidentified speaker:** "You guys were playing from behind a lot of the game and just trying to crest the hill. What was that like just staying in it knowing, okay guys, we just got to keep playing good basketball, eventually we'll walk them down and take them over, which you guys did?"
+
+**Vaxel Lendeborg:** "Yeah, well I think that's the name of our game now. Like every, it seems like every game we start uh off really bad in the first quarter. Uh so I mean you know we always expect to be behind, so I feel like that experience kind of helped us out here. Um and it wasn't as big of a lead as you know it's been the past couple games, so we're able to with the the manage it, you know, just continue to eat at the lead, continue to eat at it, and then uh you know eventually everything else started clicking for us and we started connecting on defense."
+
+[https://www.youtube.com/watch?v=apwPGq1E0VA&t=1576s](https://www.youtube.com/watch?v=apwPGq1E0VA&t=1576s)
+
+**12. Vaxel Lendeborg** [27:10](https://www.youtube.com/watch?v=apwPGq1E0VA&t=1630s)
+
+**Unidentified speaker:** "You guys went a lot of pick and roll there. You were handling a lot there down the stretch of pick and rolls. What are you looking at? What's your decision making process? What are you thinking about when you're coming off of those pick and rolls? You made some really nice skip passes, really nice reads there."
+
+**Vaxel Lendeborg:** "Uh well for me is uh first how how the big man is covering or whoever's coming off the screen or guarding off the screen. Uh and then that's where my first read will go if I get the attack or if you know if I got to wait for my big man to roll, which Bassie, me and him have a great connection on the lob, so I feel like the team is starting to take that away from me. Uh and then that's when the skip is uh ultimately getting open. It's like the the last minute read once they help out on Bassie. So I mean uh it's a lot of different things going on. It's become a lot more slow than uh than it has been, so I'm doing a lot better off this read now."
+
+[https://www.youtube.com/watch?v=apwPGq1E0VA&t=1630s](https://www.youtube.com/watch?v=apwPGq1E0VA&t=1630s)
+
+**13. Vaxel Lendeborg** [28:29](https://www.youtube.com/watch?v=apwPGq1E0VA&t=1709s)
+
+**Unidentified reporter:** "How are you doing with it?"
+
+**Vaxel Lendeborg:** "I'm doing I'm doing great. Uh it's obviously been a lot of ups and downs for me for the team. Uh you know I'm just figuring out how to not get too high or too low on everything that's going on. Uh and it's always been super super fun playing here. The energy in this building is amazing and I I truly enjoyed playing here with the with all of my heart."
+
+[https://www.youtube.com/watch?v=apwPGq1E0VA&t=1709s](https://www.youtube.com/watch?v=apwPGq1E0VA&t=1709s)
 
 ---
 
@@ -1002,6 +1214,50 @@ Darko Rajakovic: "Tonight in this game Serbia had to win. It would be or Ivo and
 
 ---
 
+## Gui Santos explains approach on buzzer-beater for Warriors’ win | NBC Sports Bay Area — *Golden State Warriors*
+
+Source: [https://www.youtube.com/watch?v=kxQ3Wq2dSGE](https://www.youtube.com/watch?v=kxQ3Wq2dSGE)
+
+_Speakers identified: Gui Santos_
+
+**1. Gui Santos — "I knew that I got to create some space and I just cut." — Gui Santos on his game-winning cut against the Trail Blazers** [00:12](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=12s)
+
+Gui Santos: "At the beginning of the play, I saw that Yex was supposed to be on the low post and when I saw him pop in to get the ball to try and get the ball, I knew that I got to create some space and I just cut. But when I cut, the defense took the decision of doubling on Yex and I was wide open and that was a great dime by Yex."
+
+[https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=12s](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=12s)
+
+**2. Gui Santos — "I saw Derek Jones Jr. come to block the shot and I know he can jump." — Gui Santos on his reaction to the game-winning pass** [00:56](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=56s)
+
+Gui Santos: "When he threw me the pass, I was first looking at the clock to see how much time I had and I saw **Derek Jones Jr.** come to block the shot and I know he can jump and I got to get off the ball quick. I didn't got time to it, but I was surprised, not because he passed the ball, but he took the decision because it was 1.5 seconds on the shot clock when he threw the pass, so that was a hell of a pass."
+
+[https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=56s](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=56s)
+
+**3. Gui Santos — "Yex makes us play so much better. He draws attention." — Gui Santos on the impact of playing with Yex** [01:55](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=115s)
+
+Gui Santos: "Yex makes us play so much better. He draws attention. He's a guy that he drives to the basket, but he can finish, he can do whatever he wants under the basket, but he also can find passes and that's why he's playing in that high level right now."
+
+[https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=115s](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=115s)
+
+**4. Gui Santos — "I didn't have time enough to turn around and trying to finish the regular way." — Gui Santos on the difficulty of finishing under pressure** [03:13](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=193s)
+
+Gui Santos: "It's super hard because first I was with my back turned to the basket and I didn't have time enough to turn around and trying to finish the regular way. So I work on that, that's the one thing that I do a lot, like finishes under the rim and I had to finish quick with the back to the basket and we work on that, so it worked out well."
+
+[https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=193s](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=193s)
+
+**5. Gui Santos — "If I feel like I can play, if my body is ready to play, I would talk." — Gui Santos on the team's medical clearance process** [04:07](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=247s)
+
+Gui Santos: "If I feel like I can play, if my body is ready to play, I would talk to the medical staff, with the coaching staff, and the strength coaches and everybody. And if we all agree that I can play, that my muscles are firing up, that I can support and be on the court with the guys ready to play 100%, I'm going to play. I did all the tests before the game, I was feeling good and we took the decision to play."
+
+[https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=247s](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=247s)
+
+**6. Gui Santos — "Just to know that Steph is almost back with us is a whole different confidence for everybody." — Gui Santos on the importance of Steph Curry's return** [04:51](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=291s)
+
+Gui Santos: "Just to know that Steph is almost back with us is a whole different confidence for everybody because we know the danger that he brings to the game. So for us, when we have a good three wins and one loss in the last four games and we have Steph coming back, that's a good direction for us."
+
+[https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=291s](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=291s)
+
+---
+
 ## Yaxel Lendeborg focused on mental game after Warriors' win | NBC Sports Bay Area — *Golden State Warriors*
 
 Source: [https://www.youtube.com/watch?v=pfgXUvi55a8](https://www.youtube.com/watch?v=pfgXUvi55a8)
@@ -1073,6 +1329,62 @@ _Speakers identified: Bob Fitzgerald, Kelenna Azubuike_
 **Kelenna Azubuike:** "Freeze it here. This is a long closeout so you're going to attack this man, make him help and then **Yaxel** is going to see **Pajimski** make one extra pass. This is the unselfishness here. **Yaxel** could have shot that one. Good shot to a great shot. But we like cutting. I like when the Warriors get inside and finish inside. Freeze it here. Look at Max Strus. He just gets caught on the wrong side, no one's in between GP2 and the basket. **Brandon Williams** sees it. **Brandon Williams** is a good passer. The weak side is late getting in there. Cut, go ahead and cut. They're going to make mistakes. There's going to be some openings. This is another good one. Freeze it here. You're going to see **Brandon Ingram** is not in between him and the basket. Little exchange, **Yaxel** comes up, **Gi Santos** goes backdoor, the pass is there, on time, on target."
 
 [https://www.youtube.com/watch?v=rT8ozEGeKU4&t=60s](https://www.youtube.com/watch?v=rT8ozEGeKU4&t=60s)
+
+---
+
+## “He [Ayo] Has Been A Lifesaver.” | Chris Finch Postgame Sound | 11.29.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=tdC-tCh_YLA](https://www.youtube.com/watch?v=tdC-tCh_YLA)
+
+_Speakers identified: Chris Finch_
+
+**1. Chris Finch — "He has been a lifesaver really these last couple games and so efficient and playing in such a rhythm" — Ayo Dosunmu's recent impact on the Timberwolves' success** [00:00](https://www.youtube.com/watch?v=tdC-tCh_YLA&t=0s)
+
+Chris Finch: "He has been a lifesaver really these last couple games and so efficient and playing in such a rhythm and a groove right now. Defensively too, I thought moving him over, taking the A-cup matchup was at least did a good job slowing him down a little bit and getting into him."
+
+[https://www.youtube.com/watch?v=tdC-tCh_YLA&t=0s](https://www.youtube.com/watch?v=tdC-tCh_YLA&t=0s)
+
+<small>[Clip it](presserclips://clip?v=tdC-tCh_YLA&t=0&q=1) · [Send to Slack](presserclips://clip?v=tdC-tCh_YLA&t=0&q=1&slack=1)</small>
+
+**2. Chris Finch — "He is super physical out there. I thought he did a really good job, made some momentum plays" — Kuminga's defensive physicality and playmaking growth** [00:24](https://www.youtube.com/watch?v=tdC-tCh_YLA&t=24s)
+
+Chris Finch: "He is super physical out there. I thought he did a really good job, made some momentum plays like we've asked him to be not just a good defender but a defensive playmaker. He makes the steals happen, gets some momentum plays there on defensively and I thought he did a good job, got to the floor a couple times, loose balls, all that."
+
+[https://www.youtube.com/watch?v=tdC-tCh_YLA&t=24s](https://www.youtube.com/watch?v=tdC-tCh_YLA&t=24s)
+
+<small>[Clip it](presserclips://clip?v=tdC-tCh_YLA&t=24&q=2) · [Send to Slack](presserclips://clip?v=tdC-tCh_YLA&t=24&q=2&slack=1)</small>
+
+**3. Chris Finch — "He was open in the roll. He was strong around the basket, he took his time and gathered" — Rudy Gobert's offensive efficiency and strong play around the basket** [01:14](https://www.youtube.com/watch?v=tdC-tCh_YLA&t=74s)
+
+Chris Finch: "He was open in the roll. He was strong around the basket, he took his time and gathered and finished with the dunk which is how we prefer it."
+
+[https://www.youtube.com/watch?v=tdC-tCh_YLA&t=74s](https://www.youtube.com/watch?v=tdC-tCh_YLA&t=74s)
+
+<small>[Clip it](presserclips://clip?v=tdC-tCh_YLA&t=74&q=3) · [Send to Slack](presserclips://clip?v=tdC-tCh_YLA&t=74&q=3&slack=1)</small>
+
+**4. Chris Finch — "Zion bounced back real well. We challenged him after the other night, he had to play with more pop" — Zion Williamson's aggressive play and defensive improvement** [01:31](https://www.youtube.com/watch?v=tdC-tCh_YLA&t=91s)
+
+Chris Finch: "**Zion** bounced back real well. We challenged him after the other night, he had to play with more pop and certainty out there. I thought he did that real well, stayed a little bit more aggressive for himself. I still think there's opportunities for him to be even more aggressive for himself and the defense was better."
+
+[https://www.youtube.com/watch?v=tdC-tCh_YLA&t=91s](https://www.youtube.com/watch?v=tdC-tCh_YLA&t=91s)
+
+<small>[Clip it](presserclips://clip?v=tdC-tCh_YLA&t=91&q=4) · [Send to Slack](presserclips://clip?v=tdC-tCh_YLA&t=91&q=4&slack=1)</small>
+
+**5. Chris Finch — "We have guys who really take the challenge to guard well. We talk all the time about making people miss" — Defensive strategy against Keegan Murray, DeAndre Hunter, and Domantas Sabonis** [02:01](https://www.youtube.com/watch?v=tdC-tCh_YLA&t=121s)
+
+Chris Finch: "We have guys who really take the challenge to guard well. We talk all the time about making people miss. It's not just there's really good players in this league, you got to try to make them miss at the end of it. We did a good job I think of contesting everything, challenging everything. They got a lot of offensive rebounds, but there was also a lot of missed shots there. But I thought **Rudy** was really good on Sabonis just kind of absorbing that physicality and being able to contest and make him finish over **Rudy**."
+
+[https://www.youtube.com/watch?v=tdC-tCh_YLA&t=121s](https://www.youtube.com/watch?v=tdC-tCh_YLA&t=121s)
+
+<small>[Clip it](presserclips://clip?v=tdC-tCh_YLA&t=121&q=5) · [Send to Slack](presserclips://clip?v=tdC-tCh_YLA&t=121&q=5&slack=1)</small>
+
+**6. Chris Finch — "He has done a great job for us all year just coming in and giving us another gear" — Bones Hyland's role as a spark plug and shot maker** [03:12](https://www.youtube.com/watch?v=tdC-tCh_YLA&t=192s)
+
+Chris Finch: "He has done a great job for us all year just coming in and giving us another gear, another handler, another shot maker. When he puts the ball down and goes places and is really quick and decisive, he really opens up a lot of good offense for us and I thought he did that tonight."
+
+[https://www.youtube.com/watch?v=tdC-tCh_YLA&t=192s](https://www.youtube.com/watch?v=tdC-tCh_YLA&t=192s)
+
+<small>[Clip it](presserclips://clip?v=tdC-tCh_YLA&t=192&q=6) · [Send to Slack](presserclips://clip?v=tdC-tCh_YLA&t=192&q=6&slack=1)</small>
 
 ---
 

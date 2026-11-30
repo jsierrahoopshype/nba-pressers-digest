@@ -1,0 +1,176 @@
+{
+  "video_title": "“Ball Movement Was Great & Defensive Rotations Were Key.” | Rudy Gobert Postgame Sound | 11.29.26",
+  "speakers_seen": [
+    "Rudy Gobert"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rudy Gobert",
+      "timestamp": "00:00",
+      "summary_phrase": "Rudy Gobert on team ball movement and aggressive play",
+      "names_mentioned": [],
+      "excerpt": "the way we move the ball and for me just being aggressive on the boards",
+      "quote": "I think just the way we move the ball and for me just being aggressive on the boards or when I catch the ball just being poised and finishing strong.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 12,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rudy Gobert credits the Timberwolves win to ball movement and poise on the boards. He says the key was being aggressive when catching the ball and finishing strong.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert discusses the importance of ball movement and aggressive play following the Timberwolves game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rudy Gobert",
+      "timestamp": "00:47",
+      "summary_phrase": "Rudy Gobert on Zion Williamson's impact and resilience",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "as an NBA player you can have a bad game, you have to trust in who you are",
+      "quote": "That's what we need from him. As an NBA player, you can have a bad game, you have to trust in who you are and come back the next game and be who you are on the floor. Zion has been someone that can really impact the game for us, so it's good to see him get that groove, get that confidence.",
+      "text_blocks": [],
+      "start_seconds": 47,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Rudy Gobert on Zion Williamson finding his rhythm. He says it is good to see Zion get his confidence back and that the team needs him to be who he is on the floor every night.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert comments on Zion Williamson's ability to impact the game and maintain confidence after a poor performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rudy Gobert",
+      "timestamp": "01:18",
+      "summary_phrase": "Rudy Gobert praises teammate's professionalism and recovery",
+      "names_mentioned": [],
+      "excerpt": "he's been doing a lot of things behind closed doors, health, eating better, recovery",
+      "quote": "He's been there every night. He's been putting a lot of work. He's been doing a lot of things behind closed doors, health, eating better, recovery, all that stuff. He's been very, very smart about that. We can see that already paying off, being a key player for us and being there every single night.",
+      "text_blocks": [],
+      "start_seconds": 78,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Rudy Gobert praises a teammate for their behind the scenes work on health and recovery. He says the dedication to eating better and smart recovery is paying off with consistent play.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert praises Zion Williamson for his dedication to health and recovery routines behind the scenes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rudy Gobert",
+      "timestamp": "01:49",
+      "summary_phrase": "Rudy Gobert on defensive strategy against the Kings",
+      "names_mentioned": [
+        "Domantas Sabonis"
+      ],
+      "excerpt": "our defense is to protect the paint and take away the threes",
+      "quote": "We know they have obviously some weapons and they have some bigs that can finish, they have size. So our defense is to protect the paint and take away the threes. There was some really good things tonight. We did a good job controlling the boards, which we know Sabonis is really good at that.",
+      "text_blocks": [],
+      "start_seconds": 109,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rudy Gobert explains the defensive game plan against the Kings. He says the focus was to protect the paint and take away the three point shot while controlling the boards against Sabonis.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Domantas Sabonis"
+        ],
+        "teams": [
+          "MIN",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert explains the defensive strategy used to contain the Kings and Domantas Sabonis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rudy Gobert",
+      "timestamp": "02:40",
+      "summary_phrase": "Rudy Gobert on Zion Williamson's performance",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "I think he got a little too much tonight",
+      "quote": "I think he got a little too much tonight. He obviously has the ball in his hands a lot, but I feel like we picked it up. First quarter, we let him get going. He got to the line a lot too early in the game. Definitely we can do a better job on him as a team.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 182,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Rudy Gobert says the team needs to do a better job defending Zion Williamson. He noted that Zion got to the line too early in the first quarter and the team allowed him to get going too easily.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert analyzes the team's defensive struggles against Zion Williamson during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "I_U4zieGSQQ",
+  "url": "https://www.youtube.com/watch?v=I_U4zieGSQQ",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-11-30T06:07:05Z",
+  "duration_seconds": 197,
+  "processed_at": "2026-11-30T06:14:26Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}

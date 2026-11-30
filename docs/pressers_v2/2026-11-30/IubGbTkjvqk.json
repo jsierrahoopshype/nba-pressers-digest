@@ -1,0 +1,219 @@
+{
+  "video_title": "Doug Christie addresses Kings’ cold shooting in loss to Wolves | NBC Sports California",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Doug Christie"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Doug Christie",
+      "speakers": [
+        "Unidentified speaker",
+        "Doug Christie"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Doug Christie on the Kings' poor shooting performance against the Timberwolves",
+      "names_mentioned": [],
+      "excerpt": "they set a lot of balls in practice",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Doug, you guys just had a day off and then two days of practice, and then you guys came out and most of your guys just couldn't shoot at all tonight. You shot 33.7% from the field."
+        },
+        {
+          "speaker": "Doug Christie",
+          "text": "They set a lot of balls in practice."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 17,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Doug Christie on the Kings shooting 33.7 percent against the Timberwolves after two days of practice: They set a lot of balls in practice.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Doug Christie discusses the Kings' poor shooting performance and offensive struggles in a loss against the Timberwolves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Doug Christie",
+      "timestamp": "00:14",
+      "summary_phrase": "Doug Christie critiques the Kings' defensive lapses in the paint",
+      "names_mentioned": [],
+      "excerpt": "they only scored 16 field goals in the second quarter. 11 of them are in the paint",
+      "quote": "The first quarter, fantastic. They had 12 points in the paint, still a little much, that would be 48 for a game. And then you just allow 11 for 12 in the paint for 22 points in the second quarter and they only scored 16 field goals in the second quarter. 11 of them are in the paint. So, we worked one-on-one containing the basketball, two-on-two. So, it's just the ability to have the discipline and the fight to just say it's not happening. Sometimes it's just a foul, wrap them up before they get to shoot it, take it out on the side, or wrap them up and send them to the line as opposed to allowing them to build the confidence.",
+      "verbatim_original_language": "",
+      "start_seconds": 14,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Doug Christie says the Kings lacked the discipline to stop the Timberwolves in the paint: Sometimes it is just a foul, wrap them up before they get to shoot it, take it out on the side, or wrap them up and send them to the line.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Doug Christie critiques the Kings' defensive lapses in the paint and emphasizes the need for better discipline.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Doug Christie",
+      "timestamp": "01:01",
+      "summary_phrase": "Doug Christie on maintaining offensive approach despite shooting struggles",
+      "names_mentioned": [],
+      "excerpt": "what we can't do is allow not making shots to affect how we approach the game",
+      "quote": "What we can't do is allow not making shots to affect how we approach the game. That's the key. Three of our starters we get five for 33. It happens, but that should never affect the overall of the game.",
+      "verbatim_original_language": "",
+      "start_seconds": 61,
+      "end_seconds": 76,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Doug Christie on the Kings shooting struggles: What we cannot do is allow not making shots to affect how we approach the game. Three of our starters went five for 33. It happens, but that should never affect the overall of the game.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Doug Christie explains that the team must maintain their offensive approach even when shots are not falling.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Doug Christie",
+      "timestamp": "01:19",
+      "summary_phrase": "Doug Christie on the need for secondary scoring support",
+      "names_mentioned": [
+        "De'Aaron Fox"
+      ],
+      "excerpt": "how do you get other people to start stepping up and figuring out their game?",
+      "quote": "Part of it is playing with the pace and aggressiveness. That's a really good defensive team first and foremost. But we emphasize the fact that when we're splitting, two people are coming together, somebody has to put pressure on the rim. We'll go back and see how often that happened, but that's what you have to do when teams are that aggressive. You have to use their aggressiveness against them as opposed to fighting it. That's a lot of load for the kid to handle. He's fantastic, but against one of the top two or three defensive teams in the league, to put everything there, guys just have to find a game. Sometimes it's drive, get fouled, get to the free throw line, but what you can't do is you can't allow their pressure to back you up.",
+      "verbatim_original_language": "",
+      "start_seconds": 79,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Doug Christie on the Kings offensive struggles against Minnesota: You have to use their aggressiveness against them as opposed to fighting it. You cannot allow their pressure to back you up.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Doug Christie discusses the need for secondary scoring and aggressive play against the Timberwolves' defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Doug Christie",
+      "timestamp": "02:21",
+      "summary_phrase": "Doug Christie on Keegan Murray's offensive role and aggression",
+      "names_mentioned": [
+        "Keegan Murray",
+        "Zach LaVine"
+      ],
+      "excerpt": "you got to make sure that when you catch it, you are ready to let that thing go",
+      "quote": "Sometimes they're going to have good defenders on you, you don't find your shot, but even when we're trying, you got to make sure that when you catch it, you are ready to let that thing go and especially with a beautiful jump shot like that. But I wasn't sure if he was dinged up or what, so setting him down for most of the second half to know that we're playing a back-to-back. He'll be back, he'll be fine, but those are the things that you just have to make sure that you're aggressive. Find jab step, get yourself downhill, create an angle, and then you're going to have to play through the contact a bit. Sometimes it's just going in there and it might not go well, you might not make it, but it's like I'm setting the precedence and the tone that I will be playing downhill and I'm going to create contact.",
+      "verbatim_original_language": "",
+      "start_seconds": 141,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Doug Christie on Keegan Murray: I was not sure if he was dinged up or what, so setting him down for most of the second half to know that we are playing a back to back. He will be back, he will be fine.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keegan Murray"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Doug Christie discusses Keegan Murray's offensive aggression and explains why he limited his minutes in the second half.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Doug Christie",
+      "timestamp": "03:23",
+      "summary_phrase": "Doug Christie on managing roster limitations and injuries",
+      "names_mentioned": [],
+      "excerpt": "this is what we have. So every night with what we have we're going to put it out there",
+      "quote": "I don't really worry about that. I'm just like, this is what we have. So every night with what we have we're going to put it out there and compete and play at the highest level that we can with what we have. So you don't really think about what it is you got, you just got to go out there and compete. And that's the same for them. This is a no excuses league. So teams aren't going to worry about whether you're injured, not injured, playing, not playing, they're going to come to smack you because it's tough to get wins in the league as you can see because these games are coming down to just one quarter, one four-minute stretch and all of a sudden the game is over.",
+      "verbatim_original_language": "",
+      "start_seconds": 203,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Doug Christie on managing roster injuries: This is a no excuses league. Teams are not going to worry about whether you are injured, not injured, playing, not playing, they are going to come to smack you.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Doug Christie addresses the team's mindset regarding roster availability and injuries in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "IubGbTkjvqk",
+  "url": "https://www.youtube.com/watch?v=IubGbTkjvqk",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-11-30T05:46:01Z",
+  "duration_seconds": 265,
+  "processed_at": "2026-11-30T06:14:49Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

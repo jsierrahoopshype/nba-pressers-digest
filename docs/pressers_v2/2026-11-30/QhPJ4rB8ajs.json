@@ -1,0 +1,279 @@
+{
+  "video_title": "Doug Christie, Darius Acuff Jr. react to Kings’ loss vs. Wolves | NBC Sports California",
+  "speakers_seen": [
+    "Darius Acuff Jr.",
+    "Doug Christie"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "00:12",
+      "summary_phrase": "Darius Acuff Jr. on the Kings' offensive struggles against the Timberwolves",
+      "names_mentioned": [],
+      "excerpt": "We didn't put enough stops together. I don't feel like it translated to our offense.",
+      "quote": "We didn't put enough stops together. I don't feel like it translated to our offense a little bit. We just got to come together a little bit more on that end so we can get some more easy ones. I feel like we had a lot of tough ones that we had to make or take, and it's because we weren't getting stops, getting easy ones. So I think if we just get more stops on that end, it will translate a little bit more.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darius Acuff Jr. says the Kings need to focus on getting stops to generate easy offense after their loss to the Timberwolves.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Darius Acuff Jr. discusses the Kings' offensive struggles and inability to generate easy scoring opportunities against the Timberwolves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "01:15",
+      "summary_phrase": "Darius Acuff Jr. on the difficulty of maintaining consistency during the season",
+      "names_mentioned": [],
+      "excerpt": "I think the most difficult part is just losing. I think that's the only difficult part.",
+      "quote": "I think the most difficult part is just losing. I think that's the only difficult part about all this. But like I said, everybody on our team is trying. We're coming in working hard, putting in the work. We just got to come together, like I said, string along some stops, string along some buckets, and some things will change.",
+      "text_blocks": [],
+      "start_seconds": 75,
+      "end_seconds": 98,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Darius Acuff Jr. on the Kings current struggles: The most difficult part is just losing.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Darius Acuff Jr. reflects on the difficulty of losing and the team's ongoing effort to improve their consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "01:49",
+      "summary_phrase": "Darius Acuff Jr. assesses the Kings' progress this season",
+      "names_mentioned": [],
+      "excerpt": "I think it's kind of like a wave, like we're getting, we had like three good games.",
+      "quote": "I think it's kind of like a wave, like we're getting, we had like three good games, and then we had like three bad games, and then, you know, a little bit inconsistent. But like I said, we're not coming out here just giving up, you know, we're trying, like I said, and you know, I'll say we're getting better. Some games we can bring it, we can tone it down, some games, something like, basically like this game a little bit, we brought it down a little bit, and the intensity level should have been way higher.",
+      "text_blocks": [],
+      "start_seconds": 109,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darius Acuff Jr. describes the Kings season so far as a wave of inconsistency, noting the team needs to maintain higher intensity levels.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Darius Acuff Jr. assesses the Kings' inconsistent performance and intensity levels throughout the current season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Doug Christie",
+      "timestamp": "02:57",
+      "summary_phrase": "Doug Christie on the Kings' defensive lapses in the second quarter",
+      "names_mentioned": [],
+      "excerpt": "You just allow 11 for 12 in the paint for 22 points in the second quarter.",
+      "quote": "The first quarter, fantastic. They 12 points in the paint, still a little much, that would be 48 for a game. And then you just allow 11 for 12 in the paint for 22 points in the second quarter, and they only scored 16 field goals in the second quarter, 11 of them are in the paint. So, you know, we worked one-on-one containing the basketball, two-on-two. So it's just the ability to have the discipline and the fight to just say it's not happening.",
+      "text_blocks": [],
+      "start_seconds": 177,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 1,
+      "social_post": "Doug Christie points to a lack of defensive discipline in the paint as a major factor in the Kings second quarter struggles against Minnesota.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Doug Christie analyzes the Kings' defensive failures in the paint during the second quarter against the Timberwolves.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "IubGbTkjvqk",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Doug Christie",
+      "timestamp": "03:45",
+      "summary_phrase": "Doug Christie on the importance of not letting missed shots affect defensive intensity",
+      "names_mentioned": [],
+      "excerpt": "What we can't do is allow not making shots to affect how we approach the game.",
+      "quote": "What we can't do is allow not making shots to affect how we approach the game. That's that's the key. You know, three of our starters, we get five for 33. It happens, but that should never affect just the overall, you know, of the game.",
+      "text_blocks": [],
+      "start_seconds": 225,
+      "end_seconds": 243,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Doug Christie emphasizes that the Kings cannot let cold shooting nights affect their defensive intensity.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Doug Christie emphasizes that the team must maintain defensive intensity regardless of their shooting struggles.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "IubGbTkjvqk",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Doug Christie",
+      "timestamp": "04:15",
+      "summary_phrase": "Doug Christie on the need for players to step up and attack the rim",
+      "names_mentioned": [
+        "Darius Acuff Jr."
+      ],
+      "excerpt": "When we're splitting, two people are coming together, somebody has to put pressure on the rim.",
+      "quote": "It's playing with the pace and aggressiveness. That's a really good defensive team first and foremost. But, you know, we emphasize the fact that when we're splitting, two people are coming together, somebody has to put pressure on the rim. We'll go back and see, you know, how often that happened, but that's what you have to do when teams are that aggressive. You have to use their aggressiveness against them as opposed to to fighting it.",
+      "text_blocks": [],
+      "start_seconds": 255,
+      "end_seconds": 285,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Doug Christie says the Kings must do a better job of putting pressure on the rim to counter aggressive defensive teams.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Doug Christie explains the need for players to play with pace and pressure the rim against aggressive defensive teams.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "IubGbTkjvqk",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Doug Christie",
+      "timestamp": "05:05",
+      "summary_phrase": "Doug Christie on Keegan Murray's limited shot attempts",
+      "names_mentioned": [
+        "Keegan Murray",
+        "Zach LaVine"
+      ],
+      "excerpt": "Sometimes they're going to have good defenders on you, you don't find your shot.",
+      "quote": "Sometimes they're going to have good defenders on you, you don't find your shot, but even when we're trying to, you got to make sure that when you catch it, you are ready to let that thing go and especially with a beautiful jump shot like that. But, you know, wasn't sure if if he was dinged up or or what, so just sat him down for for most of the second half to know that we're playing a back-to-back.",
+      "text_blocks": [],
+      "start_seconds": 305,
+      "end_seconds": 336,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Doug Christie explains that Keegan Murray was held out for most of the second half as a precaution due to the upcoming back to back schedule.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keegan Murray"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Doug Christie explains why he limited Keegan Murray's minutes in the second half due to potential injury concerns during a back-to-back.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "IubGbTkjvqk",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Doug Christie",
+      "timestamp": "06:25",
+      "summary_phrase": "Doug Christie on the team's approach despite injuries and personnel challenges",
+      "names_mentioned": [],
+      "excerpt": "I don't really worry about that. I mean, I'm just like, this is this is what we have.",
+      "quote": "I don't really worry about that. I mean, I'm just like, this is this is what we have. So every night with what we have, we're going to put it out there and compete and play at the highest level that that we can with what we have. So you know, you don't really think about what it is you got, you don't, you just you got to go out there and compete. And that's the same for them. Like this is a no excuses league.",
+      "text_blocks": [],
+      "start_seconds": 385,
+      "end_seconds": 418,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Doug Christie on the Kings injury situation: This is a no excuses league.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Doug Christie discusses the team's mindset regarding personnel challenges and the importance of competing regardless of available players.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "IubGbTkjvqk",
+        "rank": 6
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "QhPJ4rB8ajs",
+  "url": "https://www.youtube.com/watch?v=QhPJ4rB8ajs",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-11-30T05:48:41Z",
+  "duration_seconds": 429,
+  "processed_at": "2026-11-30T06:14:42Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
