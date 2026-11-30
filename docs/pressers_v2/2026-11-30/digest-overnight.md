@@ -30,7 +30,17 @@ From: [Scottie Barnes \| Post Game vs Denver Nuggets \| November 29, 2026](https
 
 <small>[Clip it](presserclips://clip?v=GjOZIGK1Rqo&t=191&q=5) · [Send to Slack](presserclips://clip?v=GjOZIGK1Rqo&t=191&q=5&slack=1)</small>
 
-**4. Ja Morant — "we got a lot of questions about having the depth we had and now they see why" — Ja Morant on the depth of the Portland Trail Blazers roster** [00:57](https://www.youtube.com/watch?v=8scUNkycSPA&t=57s)
+**4. Karl-Anthony Towns — "I think he's doing a great job of not looking out of place, looking like he belongs out there" — Karl-Anthony Towns on the development and confidence of Pacome Dadiet** [04:32](https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s)
+
+Karl-Anthony Towns: "I think he's doing a great job of not looking out of place, looking like he belongs out there and playing with the confidence that he belongs out there. And that's a testament to a young fellow. That's one of the hardest hurdles to get over first is to play like you know you're supposed to be out there, and that's what he does."
+
+[https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s](https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s)
+
+From: [Karl-Anthony Towns and OG Anunoby Postgame Media \| November 29, 2026](https://www.youtube.com/watch?v=JgzZS49GPMU) · *New York Knicks*
+
+<small>[Clip it](presserclips://clip?v=JgzZS49GPMU&t=272&q=5) · [Send to Slack](presserclips://clip?v=JgzZS49GPMU&t=272&q=5&slack=1)</small>
+
+**5. Ja Morant — "we got a lot of questions about having the depth we had and now they see why" — Ja Morant on the depth of the Portland Trail Blazers roster** [00:57](https://www.youtube.com/watch?v=8scUNkycSPA&t=57s)
 
 Ja Morant: "It's good. We got a lot of questions about having the depth we had and now they see why it's good for us. Guys can always step up and come deliver any night for us to go out and get a win. Those two played big time and I didn't feel right not having their back, so I had to pick it up a little bit as well."
 
@@ -40,7 +50,7 @@ From: [Ja Morant Postgame Interview \| Portland Trail Blazers 112,  New Orleans 
 
 <small>[Clip it](presserclips://clip?v=8scUNkycSPA&t=57&q=2) · [Send to Slack](presserclips://clip?v=8scUNkycSPA&t=57&q=2&slack=1)</small>
 
-**5. Wendell Carter Jr. — "I really like where our group's at and where we're turning." — Wendell Carter Jr. credits the team's defensive intensity and big men for the win** [03:28](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=208s)
+**6. Wendell Carter Jr. — "I really like where our group's at and where we're turning." — Wendell Carter Jr. credits the team's defensive intensity and big men for the win** [03:28](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=208s)
 
 Wendell Carter Jr.: "I think that we are finding something on the defensive end especially with our two bigs, **Wendell** and **Goga** giving us a lift, **Vucevic**, **Franz** obviously a killer. So I really like where our group's at and where we're turning."
 
@@ -50,7 +60,7 @@ From: [POSTGAME SOUND: ORLANDO MAGIC VS. DETROIT PISTONS \| COACH SWEENEY, BANE 
 
 <small>[Clip it](presserclips://clip?v=FaLmvL8yi9g&t=208&q=4) · [Send to Slack](presserclips://clip?v=FaLmvL8yi9g&t=208&q=4&slack=1)</small>
 
-**6. Collin Murray-Boyles — "he does a good job of drawing offensive fouls. He didn't draw one today, I don't think." — Murray-Boyles on the difficulty of defending Nikola Jokic** [01:00](https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s)
+**7. Collin Murray-Boyles — "he does a good job of drawing offensive fouls. He didn't draw one today, I don't think." — Murray-Boyles on the difficulty of defending Nikola Jokic** [01:00](https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s)
 
 Collin Murray-Boyles: "He does a good job of drawing offensive fouls. He didn't draw one today, I don't think. So, we did a really good job of limiting him in that aspect, but it's very hard to do obviously. He's trying to get catches, really good screen setter. Him and **Jamal Murray**, that duo is crazy. So, I was having to protect the rim all across. He missed some shots late in the game, but it's hell for sure. He's a really, really good player, but we did a pretty good job tonight."
 
@@ -60,7 +70,7 @@ From: [Collin Murray-Boyles \| Post Game vs Denver Nuggets \| November 29, 2026]
 
 <small>[Clip it](presserclips://clip?v=hlJZjPHITKE&t=60&q=3) · [Send to Slack](presserclips://clip?v=hlJZjPHITKE&t=60&q=3&slack=1)</small>
 
-**7. Franz Wagner — "We've obviously played the two-big lineup most of the game, that's been very effective for us." — Franz Wagner on the effectiveness of the two-big lineup** [05:08](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=308s)
+**8. Franz Wagner — "We've obviously played the two-big lineup most of the game, that's been very effective for us." — Franz Wagner on the effectiveness of the two-big lineup** [05:08](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=308s)
 
 Franz Wagner: "We've obviously played the two-big lineup most of the game, that's been very effective for us and that's been a point of emphasis from the coaches, so I thought we did a good job executing."
 
@@ -70,7 +80,7 @@ From: [POSTGAME SOUND: ORLANDO MAGIC VS. DETROIT PISTONS \| COACH SWEENEY, BANE 
 
 <small>[Clip it](presserclips://clip?v=FaLmvL8yi9g&t=308&q=5) · [Send to Slack](presserclips://clip?v=FaLmvL8yi9g&t=308&q=5&slack=1)</small>
 
-**8. Purvis Short — "Not only a phenomenal shooter, but really understood how to move without the ball." — Purvis Short on Chris Mullin's early development and shooting skills** [01:08](https://www.youtube.com/watch?v=YgZ1DHQV1Ns&t=68s)
+**9. Purvis Short — "Not only a phenomenal shooter, but really understood how to move without the ball." — Purvis Short on Chris Mullin's early development and shooting skills** [01:08](https://www.youtube.com/watch?v=YgZ1DHQV1Ns&t=68s)
 
 Purvis Short: "Not only a phenomenal shooter, but really understood how to move without the ball. And that's a skill that's really hard to teach. Very competitive, and none of us could beat him in one-on-one."
 
@@ -101,6 +111,62 @@ Ja Morant: "It's good. We got a lot of questions about having the depth we had a
 [https://www.youtube.com/watch?v=8scUNkycSPA&t=57s](https://www.youtube.com/watch?v=8scUNkycSPA&t=57s)
 
 <small>[Clip it](presserclips://clip?v=8scUNkycSPA&t=57&q=2) · [Send to Slack](presserclips://clip?v=8scUNkycSPA&t=57&q=2&slack=1)</small>
+
+---
+
+## Jamahl Mosley | Pelicans vs. Trail Blazers Postgame Interview 11/29/26 — *New Orleans Pelicans*
+
+Source: [https://www.youtube.com/watch?v=FTTbtdyKkGY](https://www.youtube.com/watch?v=FTTbtdyKkGY)
+
+_Speakers identified: Jamahl Mosley_
+
+**1. Jamahl Mosley — "quite a few miscommunications on our switching" — Jamahl Mosley on defensive breakdowns and communication errors** [00:00](https://www.youtube.com/watch?v=FTTbtdyKkGY&t=0s)
+
+Jamahl Mosley: "Defensively in the fourth, it allowed them to get downhill and get what they needed to get. There was quite a few miscommunications on our switching. They were able to get downhill on those. They cross-matched it a few times. **Ja** was able to get downhill quick with speed. Some of that came in the transition. We missed a couple at the rim and their long shot, long rebound, they were able to push to get downhill early in the clock."
+
+[https://www.youtube.com/watch?v=FTTbtdyKkGY&t=0s](https://www.youtube.com/watch?v=FTTbtdyKkGY&t=0s)
+
+<small>[Clip it](presserclips://clip?v=FTTbtdyKkGY&t=0&q=1) · [Send to Slack](presserclips://clip?v=FTTbtdyKkGY&t=0&q=1&slack=1)</small>
+
+**2. Jamahl Mosley — "we constantly talk about communication, how tied together we have to be in those moments" — Mosley emphasizes team communication and honoring defensive calls** [00:41](https://www.youtube.com/watch?v=FTTbtdyKkGY&t=41s)
+
+Jamahl Mosley: "We constantly talk about communication, how tied together we have to be in those moments, honoring calls in those moments. Again, but part of it is it was leading up to that, prior to those last three or four possessions. I think that's where we've got to make sure we tighten it up. As we continue to build it and grow and get guys understand what we need in these moments, we're seeing that. So our ability to communicate with one another is huge."
+
+[https://www.youtube.com/watch?v=FTTbtdyKkGY&t=41s](https://www.youtube.com/watch?v=FTTbtdyKkGY&t=41s)
+
+<small>[Clip it](presserclips://clip?v=FTTbtdyKkGY&t=41&q=2) · [Send to Slack](presserclips://clip?v=FTTbtdyKkGY&t=41&q=2&slack=1)</small>
+
+**3. Jamahl Mosley — "we gave ourselves an opportunity to win this game" — Mosley on missed opportunities and execution in close games** [01:20](https://www.youtube.com/watch?v=FTTbtdyKkGY&t=80s)
+
+Jamahl Mosley: "We gave ourselves an opportunity. We gave ourselves an opportunity to win this game. And obviously it comes down to the small things within the game. A rebound here, a communication level here, the shot quality we get on the other end depending on time and score of the game up 15. Now we've got to make sure we use the right time, right amount of clock, run our execution sets. Those are big pieces within the game."
+
+[https://www.youtube.com/watch?v=FTTbtdyKkGY&t=80s](https://www.youtube.com/watch?v=FTTbtdyKkGY&t=80s)
+
+<small>[Clip it](presserclips://clip?v=FTTbtdyKkGY&t=80&q=3) · [Send to Slack](presserclips://clip?v=FTTbtdyKkGY&t=80&q=3&slack=1)</small>
+
+**4. Jamahl Mosley — "I loved his aggression. I loved how he was attacking the basket, finishing around the basket" — Mosley praises Derrick's aggressive play and late-game impact** [01:56](https://www.youtube.com/watch?v=FTTbtdyKkGY&t=116s)
+
+Jamahl Mosley: "I loved his aggression. I loved how he was attacking the basket, finishing around the basket. Those big plays down the stretch ran the play for him at the end to get us a tie game. I think those are big keys for us and him moving forward, that what he's got to be able to continue to do both offensively and then when they challenge him defensively, being able to step up to that."
+
+[https://www.youtube.com/watch?v=FTTbtdyKkGY&t=116s](https://www.youtube.com/watch?v=FTTbtdyKkGY&t=116s)
+
+<small>[Clip it](presserclips://clip?v=FTTbtdyKkGY&t=116&q=4) · [Send to Slack](presserclips://clip?v=FTTbtdyKkGY&t=116&q=4&slack=1)</small>
+
+**5. Jamahl Mosley — "we call the timeout, we burn that last one, now we're able to get something sure fire" — Mosley explains the decision to call a timeout** [02:22](https://www.youtube.com/watch?v=FTTbtdyKkGY&t=142s)
+
+Jamahl Mosley: "What we had run, they go small, we call the timeout. **Jay Fears** was open in the backcourt, we could have got downhill, but we used the timeout. We burn that last one, now we're able to get something sure fire, which he had been doing, getting downhill all night long. And then his toughness, ability to get to the rim and then knock down the free throws."
+
+[https://www.youtube.com/watch?v=FTTbtdyKkGY&t=142s](https://www.youtube.com/watch?v=FTTbtdyKkGY&t=142s)
+
+<small>[Clip it](presserclips://clip?v=FTTbtdyKkGY&t=142&q=5) · [Send to Slack](presserclips://clip?v=FTTbtdyKkGY&t=142&q=5&slack=1)</small>
+
+**6. Jamahl Mosley — "being able to do that consistently, night in and night out, as well as on the defensive end" — Mosley on the importance of consistent player performance** [02:43](https://www.youtube.com/watch?v=FTTbtdyKkGY&t=163s)
+
+Jamahl Mosley: "It's what he's shown he's able to do in moments. And so being able to do that consistently is what we'll continue to ask of him. And he knows that. We had a conversation on the sideline talking about that. When he's got it going, you ride that wave. And that ability to do that consistently, night in and night out, as well as on the defensive end is continuing to be huge."
+
+[https://www.youtube.com/watch?v=FTTbtdyKkGY&t=163s](https://www.youtube.com/watch?v=FTTbtdyKkGY&t=163s)
+
+<small>[Clip it](presserclips://clip?v=FTTbtdyKkGY&t=163&q=6) · [Send to Slack](presserclips://clip?v=FTTbtdyKkGY&t=163&q=6&slack=1)</small>
 
 ---
 
@@ -221,6 +287,54 @@ Scottie Barnes: "It's really just a mental thing talking to myself, also talking
 [https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=311s](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=311s)
 
 <small>[Clip it](presserclips://clip?v=GjOZIGK1Rqo&t=311&q=7) · [Send to Slack](presserclips://clip?v=GjOZIGK1Rqo&t=311&q=7&slack=1)</small>
+
+---
+
+## Karl-Anthony Towns and OG Anunoby Postgame Media | November 29, 2026 — *New York Knicks*
+
+Source: [https://www.youtube.com/watch?v=JgzZS49GPMU](https://www.youtube.com/watch?v=JgzZS49GPMU)
+
+_Speakers identified: OG Anunoby, Karl-Anthony Towns_
+
+**1. OG Anunoby — "second chance opportunities, lot of offensive rebounds" — OG Anunoby on the Knicks' defensive struggles and rebounding** [00:10](https://www.youtube.com/watch?v=JgzZS49GPMU&t=10s)
+
+OG Anunoby: "Second chance opportunities, lot of offensive rebounds. Yeah."
+
+[https://www.youtube.com/watch?v=JgzZS49GPMU&t=10s](https://www.youtube.com/watch?v=JgzZS49GPMU&t=10s)
+
+<small>[Clip it](presserclips://clip?v=JgzZS49GPMU&t=10&q=1) · [Send to Slack](presserclips://clip?v=JgzZS49GPMU&t=10&q=1&slack=1)</small>
+
+**2. OG Anunoby — "never want to be down, but sometimes that happens. So just playing to the end" — OG Anunoby on the team's resilience and playing until the end** [00:27](https://www.youtube.com/watch?v=JgzZS49GPMU&t=27s)
+
+OG Anunoby: "Just knowing it's a game of runs. You never want to be down, but sometimes that happens. So just playing to the end, and that's what we've been doing. It didn't work out today, but that's what we've been doing."
+
+[https://www.youtube.com/watch?v=JgzZS49GPMU&t=27s](https://www.youtube.com/watch?v=JgzZS49GPMU&t=27s)
+
+<small>[Clip it](presserclips://clip?v=JgzZS49GPMU&t=27&q=2) · [Send to Slack](presserclips://clip?v=JgzZS49GPMU&t=27&q=2&slack=1)</small>
+
+**3. Karl-Anthony Towns — "we didn't make more difficult on them and we didn't execute" — Karl-Anthony Towns on the Knicks' slow starts and poor execution** [01:59](https://www.youtube.com/watch?v=JgzZS49GPMU&t=119s)
+
+Karl-Anthony Towns: "We didn't hit shots, we didn't make more difficult on them and we didn't execute. So, you know, you put ourselves in a position like that. We didn't get the stops needed the rest of the game to fight back. We showed effort and we picked up the intensity, but give credit where credit's due. They hit shots and they capitalize on opportunities, so they earned that one."
+
+[https://www.youtube.com/watch?v=JgzZS49GPMU&t=119s](https://www.youtube.com/watch?v=JgzZS49GPMU&t=119s)
+
+<small>[Clip it](presserclips://clip?v=JgzZS49GPMU&t=119&q=3) · [Send to Slack](presserclips://clip?v=JgzZS49GPMU&t=119&q=3&slack=1)</small>
+
+**4. Karl-Anthony Towns — "one thing this team is really good at is our resiliency and our ability to bounce back" — Karl-Anthony Towns on the team's resilience and ability to bounce back** [03:36](https://www.youtube.com/watch?v=JgzZS49GPMU&t=216s)
+
+Karl-Anthony Towns: "One thing this team is really good at is our resiliency and our ability to bounce back. We'll come back with a better mentality and get right for the next one."
+
+[https://www.youtube.com/watch?v=JgzZS49GPMU&t=216s](https://www.youtube.com/watch?v=JgzZS49GPMU&t=216s)
+
+<small>[Clip it](presserclips://clip?v=JgzZS49GPMU&t=216&q=4) · [Send to Slack](presserclips://clip?v=JgzZS49GPMU&t=216&q=4&slack=1)</small>
+
+**5. Karl-Anthony Towns — "I think he's doing a great job of not looking out of place, looking like he belongs out there" — Karl-Anthony Towns on the development and confidence of Pacome Dadiet** [04:32](https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s)
+
+Karl-Anthony Towns: "I think he's doing a great job of not looking out of place, looking like he belongs out there and playing with the confidence that he belongs out there. And that's a testament to a young fellow. That's one of the hardest hurdles to get over first is to play like you know you're supposed to be out there, and that's what he does."
+
+[https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s](https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s)
+
+<small>[Clip it](presserclips://clip?v=JgzZS49GPMU&t=272&q=5) · [Send to Slack](presserclips://clip?v=JgzZS49GPMU&t=272&q=5&slack=1)</small>
 
 ---
 
@@ -383,6 +497,28 @@ Muggsy Bogues: "It started with the confidence and belief in myself. A lot of co
 Purvis Short: "I still would like to see a little bit more inside play, a little bit more sets being run, particularly in the crunch time. But the overall game, I think is in a good place. A lot of guys can't make that inside pass. You don't have a lot of guys posting up. And I really believe that a lot of the success in the game comes really from being able to consistently make that mid-range jumper. I think that is the key to sustained success."
 
 [https://www.youtube.com/watch?v=YgZ1DHQV1Ns&t=483s](https://www.youtube.com/watch?v=YgZ1DHQV1Ns&t=483s)
+
+---
+
+## Darius Acuff’s best scoring half of season keeps Kings in game | NBC Sports California — *Sacramento Kings*
+
+Source: [https://www.youtube.com/watch?v=b8X88fhoK2k](https://www.youtube.com/watch?v=b8X88fhoK2k)
+
+_Speakers identified: Kayte Christensen, Mark Jones_
+
+**1. Kayte Christensen — "it really was a battle between the two point guards. Both of them played phenomenally" — Darius Acuff's impressive first-half performance against the Timberwolves** [00:13](https://www.youtube.com/watch?v=b8X88fhoK2k&t=13s)
+
+**Mark Jones:** "Speaking of ice and skates, Kayte Christensen, **Darius Acuff** had Minnesota on skates many times in that first half."
+
+**Kayte Christensen:** "The 23 points by Darius is the most he has scored in any half this season, and it really was a battle between the two point guards. Both of them played phenomenally. Darius was 23 points, edging over **Ayo Dosunmu** with 21."
+
+[https://www.youtube.com/watch?v=b8X88fhoK2k&t=13s](https://www.youtube.com/watch?v=b8X88fhoK2k&t=13s)
+
+**2. Kayte Christensen — "the Kings have to figure out some kind of an answer for Ayo Dosunmu" — Kings need to find an answer for Ayo Dosunmu** [00:41](https://www.youtube.com/watch?v=b8X88fhoK2k&t=41s)
+
+Kayte Christensen: "When you look at what Darius has been able to do, considering defensively how much attention he has garnered, he has been fantastic. But the Kings have to figure out some kind of an answer for **Ayo Dosunmu**, who has been absolutely phenomenal. He has knocked down three triples in this game, but he has done a good job putting the ball on the deck and really going for it. I think the biggest problem that the Kings have to figure out is that if you look at the numbers right now, **Darius Acuff** Jr. is seven of 11 from the field. The rest of the team is six of 31. It is about getting other guys involved offensively, opening some things up, so let's see what **Doug Christie** does with that first offensive possession."
+
+[https://www.youtube.com/watch?v=b8X88fhoK2k&t=41s](https://www.youtube.com/watch?v=b8X88fhoK2k&t=41s)
 
 ---
 

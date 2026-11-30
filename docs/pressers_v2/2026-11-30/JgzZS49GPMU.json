@@ -1,0 +1,168 @@
+{
+  "video_title": "Karl-Anthony Towns and OG Anunoby Postgame Media | November 29, 2026",
+  "speakers_seen": [
+    "OG Anunoby",
+    "Karl-Anthony Towns"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "OG Anunoby",
+      "timestamp": "00:10",
+      "summary_phrase": "OG Anunoby on the Knicks' defensive struggles and rebounding",
+      "names_mentioned": [],
+      "excerpt": "second chance opportunities, lot of offensive rebounds",
+      "quote": "Second chance opportunities, lot of offensive rebounds. Yeah.",
+      "verbatim_original_language": "",
+      "start_seconds": 10,
+      "end_seconds": 15,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "OG Anunoby points to second chance opportunities and offensive rebounds as the primary issues for the Knicks in tonight's loss.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "OG Anunoby discusses the Knicks' defensive issues and rebounding struggles following their game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "OG Anunoby",
+      "timestamp": "00:27",
+      "summary_phrase": "OG Anunoby on the team's resilience and playing until the end",
+      "names_mentioned": [],
+      "excerpt": "never want to be down, but sometimes that happens. So just playing to the end",
+      "quote": "Just knowing it's a game of runs. You never want to be down, but sometimes that happens. So just playing to the end, and that's what we've been doing. It didn't work out today, but that's what we've been doing.",
+      "verbatim_original_language": "",
+      "start_seconds": 27,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "OG Anunoby on the team's late effort: It is a game of runs and you never want to be down but sometimes that happens. We just keep playing to the end.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "OG Anunoby reflects on the team's mindset regarding game runs and playing until the final buzzer.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Karl-Anthony Towns",
+      "timestamp": "01:59",
+      "summary_phrase": "Karl-Anthony Towns on the Knicks' slow starts and poor execution",
+      "names_mentioned": [],
+      "excerpt": "we didn't make more difficult on them and we didn't execute",
+      "quote": "We didn't hit shots, we didn't make more difficult on them and we didn't execute. So, you know, you put ourselves in a position like that. We didn't get the stops needed the rest of the game to fight back. We showed effort and we picked up the intensity, but give credit where credit's due. They hit shots and they capitalize on opportunities, so they earned that one.",
+      "verbatim_original_language": "",
+      "start_seconds": 119,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Karl-Anthony Towns breaks down the loss: We did not hit shots, we did not execute, and we did not get the stops needed to fight back.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Karl-Anthony Towns explains the Knicks' loss by citing poor execution and the opponent's ability to capitalize on opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Karl-Anthony Towns",
+      "timestamp": "03:36",
+      "summary_phrase": "Karl-Anthony Towns on the team's resilience and ability to bounce back",
+      "names_mentioned": [],
+      "excerpt": "one thing this team is really good at is our resiliency and our ability to bounce back",
+      "quote": "One thing this team is really good at is our resiliency and our ability to bounce back. We'll come back with a better mentality and get right for the next one.",
+      "verbatim_original_language": "",
+      "start_seconds": 216,
+      "end_seconds": 228,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Karl-Anthony Towns remains confident in the group: One thing this team is really good at is our resiliency and our ability to bounce back.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Karl-Anthony Towns comments on the team's resilience and their focus on bouncing back for the next game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Karl-Anthony Towns",
+      "timestamp": "04:32",
+      "summary_phrase": "Karl-Anthony Towns on the development and confidence of Pacome Dadiet",
+      "names_mentioned": [
+        "Pacome Dadiet"
+      ],
+      "excerpt": "I think he's doing a great job of not looking out of place, looking like he belongs out there",
+      "quote": "I think he's doing a great job of not looking out of place, looking like he belongs out there and playing with the confidence that he belongs out there. And that's a testament to a young fellow. That's one of the hardest hurdles to get over first is to play like you know you're supposed to be out there, and that's what he does.",
+      "verbatim_original_language": "",
+      "start_seconds": 272,
+      "end_seconds": 297,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Karl-Anthony Towns praises rookie Pacome Dadiet for his poise: He is doing a great job of not looking out of place and playing with the confidence that he belongs out there.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Pacome Dadiet"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Karl-Anthony Towns praises rookie Pacome Dadiet for his confidence and ability to look like he belongs on the court.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "JgzZS49GPMU",
+  "url": "https://www.youtube.com/watch?v=JgzZS49GPMU",
+  "channel_team": "New York Knicks",
+  "published": "2026-11-30T04:00:05Z",
+  "duration_seconds": 324,
+  "processed_at": "2026-11-30T04:31:36Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}

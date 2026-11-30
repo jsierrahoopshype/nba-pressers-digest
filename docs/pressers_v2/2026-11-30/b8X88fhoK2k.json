@@ -1,0 +1,109 @@
+{
+  "video_title": "Darius Acuff’s best scoring half of season keeps Kings in game | NBC Sports California",
+  "speakers_seen": [
+    "Kayte Christensen",
+    "Mark Jones"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kayte Christensen",
+      "speakers": [
+        "Mark Jones",
+        "Kayte Christensen"
+      ],
+      "timestamp": "00:13",
+      "summary_phrase": "Darius Acuff's impressive first-half performance against the Timberwolves",
+      "names_mentioned": [
+        "Darius Acuff",
+        "Ayo Dosunmu"
+      ],
+      "excerpt": "it really was a battle between the two point guards. Both of them played phenomenally",
+      "text_blocks": [
+        {
+          "speaker": "Mark Jones",
+          "text": "Speaking of ice and skates, Kayte Christensen, Darius Acuff had Minnesota on skates many times in that first half."
+        },
+        {
+          "speaker": "Kayte Christensen",
+          "text": "The 23 points by Darius is the most he has scored in any half this season, and it really was a battle between the two point guards. Both of them played phenomenally. Darius was 23 points, edging over Ayo Dosunmu with 21."
+        }
+      ],
+      "start_seconds": 13,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darius Acuff is on fire tonight. Kayte Christensen notes that his 23 points in the first half is his highest scoring half of the season as he goes head to head with Ayo Dosunmu.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Acuff",
+          "Ayo Dosunmu"
+        ],
+        "teams": [
+          "SAC",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Kayte Christensen discusses Darius Acuff's high-scoring first half and his performance relative to Ayo Dosunmu during the broadcast.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kayte Christensen",
+      "timestamp": "00:41",
+      "summary_phrase": "Kings need to find an answer for Ayo Dosunmu",
+      "names_mentioned": [
+        "Darius Acuff",
+        "Ayo Dosunmu",
+        "Doug Christie"
+      ],
+      "excerpt": "the Kings have to figure out some kind of an answer for Ayo Dosunmu",
+      "quote": "When you look at what Darius has been able to do, considering defensively how much attention he has garnered, he has been fantastic. But the Kings have to figure out some kind of an answer for Ayo Dosunmu, who has been absolutely phenomenal. He has knocked down three triples in this game, but he has done a good job putting the ball on the deck and really going for it. I think the biggest problem that the Kings have to figure out is that if you look at the numbers right now, Darius Acuff Jr. is seven of 11 from the field. The rest of the team is six of 31. It is about getting other guys involved offensively, opening some things up, so let's see what Doug Christie does with that first offensive possession.",
+      "start_seconds": 41,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "The Kings are struggling to find secondary scoring. Kayte Christensen points out that outside of Darius Acuff Jr shooting 7 of 11, the rest of the team is a combined 6 of 31 from the field.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Acuff",
+          "Ayo Dosunmu",
+          "Doug Christie"
+        ],
+        "teams": [
+          "SAC",
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kayte Christensen analyzes the Kings' offensive struggles and the need for head coach Doug Christie to involve other players besides Darius Acuff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "b8X88fhoK2k",
+  "url": "https://www.youtube.com/watch?v=b8X88fhoK2k",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-11-30T04:07:10Z",
+  "duration_seconds": 84,
+  "processed_at": "2026-11-30T04:31:31Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

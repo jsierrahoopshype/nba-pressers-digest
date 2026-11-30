@@ -1,0 +1,202 @@
+{
+  "video_title": "Jamahl Mosley | Pelicans vs. Trail Blazers Postgame Interview 11/29/26",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:00",
+      "summary_phrase": "Jamahl Mosley on defensive breakdowns and communication errors",
+      "names_mentioned": [
+        "Ja"
+      ],
+      "excerpt": "quite a few miscommunications on our switching",
+      "quote": "Defensively in the fourth, it allowed them to get downhill and get what they needed to get. There was quite a few miscommunications on our switching. They were able to get downhill on those. They cross-matched it a few times. Ja was able to get downhill quick with speed. Some of that came in the transition. We missed a couple at the rim and their long shot, long rebound, they were able to push to get downhill early in the clock.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley points to defensive miscommunications and transition struggles as the key factors in the fourth quarter collapse against the Trail Blazers.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley discusses the defensive breakdowns and communication errors that occurred during the fourth quarter against the Trail Blazers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:41",
+      "summary_phrase": "Mosley emphasizes team communication and honoring defensive calls",
+      "names_mentioned": [],
+      "excerpt": "we constantly talk about communication, how tied together we have to be in those moments",
+      "quote": "We constantly talk about communication, how tied together we have to be in those moments, honoring calls in those moments. Again, but part of it is it was leading up to that, prior to those last three or four possessions. I think that's where we've got to make sure we tighten it up. As we continue to build it and grow and get guys understand what we need in these moments, we're seeing that. So our ability to communicate with one another is huge.",
+      "text_blocks": [],
+      "start_seconds": 41,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley says the team must tighten up their communication and honor defensive calls in high pressure moments to close out games.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the importance of team communication and defensive consistency during the final minutes of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:20",
+      "summary_phrase": "Mosley on missed opportunities and execution in close games",
+      "names_mentioned": [],
+      "excerpt": "we gave ourselves an opportunity to win this game",
+      "quote": "We gave ourselves an opportunity. We gave ourselves an opportunity to win this game. And obviously it comes down to the small things within the game. A rebound here, a communication level here, the shot quality we get on the other end depending on time and score of the game up 15. Now we've got to make sure we use the right time, right amount of clock, run our execution sets. Those are big pieces within the game.",
+      "text_blocks": [],
+      "start_seconds": 80,
+      "end_seconds": 110,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley reflects on the loss saying the team gave themselves a chance but failed to execute on the small details like rebounding and clock management.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley reflects on the team's missed execution and the small details that led to the loss in a close game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:56",
+      "summary_phrase": "Mosley praises Derrick's aggressive play and late-game impact",
+      "names_mentioned": [
+        "Derrick"
+      ],
+      "excerpt": "I loved his aggression. I loved how he was attacking the basket, finishing around the basket",
+      "quote": "I loved his aggression. I loved how he was attacking the basket, finishing around the basket. Those big plays down the stretch ran the play for him at the end to get us a tie game. I think those are big keys for us and him moving forward, that what he's got to be able to continue to do both offensively and then when they challenge him defensively, being able to step up to that.",
+      "text_blocks": [],
+      "start_seconds": 116,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley praised the aggression of Derrick tonight saying he loved how he was attacking the basket and finishing in the paint down the stretch.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Derrick"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley praises the aggressive offensive play of Derrick and his ability to make key plays down the stretch.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:22",
+      "summary_phrase": "Mosley explains the decision to call a timeout",
+      "names_mentioned": [
+        "Jay Fears"
+      ],
+      "excerpt": "we call the timeout, we burn that last one, now we're able to get something sure fire",
+      "quote": "What we had run, they go small, we call the timeout. Jay Fears was open in the backcourt, we could have got downhill, but we used the timeout. We burn that last one, now we're able to get something sure fire, which he had been doing, getting downhill all night long. And then his toughness, ability to get to the rim and then knock down the free throws.",
+      "text_blocks": [],
+      "start_seconds": 142,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley explains the late game timeout decision saying they wanted to ensure a sure fire play for a player who had been getting downhill all night.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jay Fears"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jamahl Mosley explains his decision to use a timeout to set up a final play for Jay Fears.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:43",
+      "summary_phrase": "Mosley on the importance of consistent player performance",
+      "names_mentioned": [],
+      "excerpt": "being able to do that consistently, night in and night out, as well as on the defensive end",
+      "quote": "It's what he's shown he's able to do in moments. And so being able to do that consistently is what we'll continue to ask of him. And he knows that. We had a conversation on the sideline talking about that. When he's got it going, you ride that wave. And that ability to do that consistently, night in and night out, as well as on the defensive end is continuing to be huge.",
+      "text_blocks": [],
+      "start_seconds": 163,
+      "end_seconds": 183,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the team is challenging their players to bring consistent performance on both ends of the floor night in and night out.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the need for consistent performance from his players on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "FTTbtdyKkGY",
+  "url": "https://www.youtube.com/watch?v=FTTbtdyKkGY",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-11-30T03:46:48Z",
+  "duration_seconds": 183,
+  "processed_at": "2026-11-30T04:31:37Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}
