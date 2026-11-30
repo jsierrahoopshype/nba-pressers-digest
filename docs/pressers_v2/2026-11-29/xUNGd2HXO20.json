@@ -1,0 +1,155 @@
+{
+  "video_title": "Cavs vs Heat | Kenny Atkinson Media Availability | 11.29.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:46",
+      "summary_phrase": "Kenny Atkinson on Donovan Mitchell's impact during the Heat game",
+      "names_mentioned": [
+        "Donovan Mitchell",
+        "Bobby Portis"
+      ],
+      "excerpt": "Donovan knows the moment our energy needed a boost and he got us going.",
+      "quote": "Donovan knows the moment our energy needed a boost and he got us going, got the crowd going, got everybody in. It felt pretty quiet and then that stoked our activity. Giannis was incredible tonight. We tried a bunch of things, tried to swarm him there at the end, makes a good kickout to Larson. They were two deep in our paint all night, led by Giannis and obviously Bam too.",
+      "text_blocks": [],
+      "start_seconds": 46,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson on Donovan Mitchell sparking the Cavs against Miami: Donovan knows the moment our energy needed a boost and he got us going, got the crowd going, got everybody in. It felt pretty quiet and then that stoked our activity.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Mitchell",
+          "Giannis Antetokounmpo",
+          "Larson",
+          "Bam Adebayo"
+        ],
+        "teams": [
+          "CLE",
+          "MIA",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses Donovan Mitchell's impact and the defensive challenges posed by Giannis Antetokounmpo and Bam Adebayo during the game against the Heat.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:33",
+      "summary_phrase": "Kenny Atkinson on why he played Tyrese Maxey in the fourth",
+      "names_mentioned": [
+        "Malik",
+        "Tyrese Maxey"
+      ],
+      "excerpt": "I felt like we needed another playmaker out there and switched him and Tyrese's minutes.",
+      "quote": "I felt like we needed another playmaker out there and switched him and Tyrese's minutes there in their rotation. Felt like we needed Tyrese's physicality out there and his strength and all that. But Malik gave us that great boost in the fourth, obviously his shot-making really helps us and obviously can handle the ball. Thought he was for a rookie, the guy's special in that environment, really good.",
+      "text_blocks": [],
+      "start_seconds": 93,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson explains his fourth quarter rotation strategy: I felt like we needed another playmaker out there. Felt like we needed Tyrese's physicality out there and his strength and all that.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyrese Maxey",
+          "Malik"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson explains his decision to adjust the rotation and play Tyrese Maxey and Malik in the fourth quarter.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:18",
+      "summary_phrase": "Kenny Atkinson on the final five-second play against the Heat",
+      "names_mentioned": [],
+      "excerpt": "They did a good job taking away. I thought it was a short five seconds.",
+      "quote": "They did a good job taking away. I thought it was a short five seconds. I don't know, I'd like to go back and look at that. I thought it was I thought it was really short, so unfortunate.",
+      "text_blocks": [],
+      "start_seconds": 138,
+      "end_seconds": 153,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson on the final five-second call against the Heat: They did a good job taking away. I thought it was a short five seconds. I don't know, I'd like to go back and look at that. I thought it was really short, so unfortunate.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "MIA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson expresses frustration regarding the officiating of the final five-second play against the Heat.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:39",
+      "summary_phrase": "Kenny Atkinson on matching Miami's physicality and intensity",
+      "names_mentioned": [],
+      "excerpt": "You got to fight more if the team's bigger than you and they're trying to get in.",
+      "quote": "You got to fight more if the team's bigger than you and they're trying to get in the paint all the time. I thought we picked up our activity. I thought the start we were a little bit slow, our energy wasn't great, but then as the game went on, I felt like we picked it up. It's great. Listen, these are playoff teams, they're playoff-type games, and so I think for the most part we met the physicality.",
+      "text_blocks": [],
+      "start_seconds": 159,
+      "end_seconds": 189,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson on matching Miami's physicality: You got to fight more if the team's bigger than you and they're trying to get in the paint all the time. These are playoff teams, they're playoff-type games, and so we met the physicality.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson evaluates his team's ability to match the physicality and intensity of the Heat throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "xUNGd2HXO20",
+  "url": "https://www.youtube.com/watch?v=xUNGd2HXO20",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-11-29T23:26:02Z",
+  "duration_seconds": 253,
+  "processed_at": "2026-11-30T01:56:47Z",
+  "run_id": "2026-11-30T0155Z-20utc",
+  "is_one_off": false
+}

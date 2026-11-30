@@ -1,0 +1,180 @@
+{
+  "video_title": "Dylan Harper on San Antonio's Collective Team Effort in Win vs. Boston",
+  "speakers_seen": [
+    "Dylan Harper"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dylan Harper",
+      "timestamp": "00:34",
+      "summary_phrase": "San Antonio's focus on strong second-half performances this season",
+      "names_mentioned": [],
+      "excerpt": "the main emphasis is just coming out at halftime strong",
+      "quote": "We understand and we are maturing into being able to have good third quarters and have good fourth quarters. Obviously, we felt that was somewhere we were lacking last year. This year, the main emphasis is just coming out at halftime strong. When we do that, we give ourselves the energy and chance to be who we are in the second half.",
+      "text_blocks": [],
+      "start_seconds": 34,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dylan Harper says the Spurs are maturing as a team by focusing on strong second half performances this season after struggling in those periods last year.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper discusses the team's focus on improving their performance in the second half of games this season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dylan Harper",
+      "timestamp": "01:09",
+      "summary_phrase": "Collective team effort driving the second unit's improved performance",
+      "names_mentioned": [],
+      "excerpt": "it's a collective group effort why the second group has gone better",
+      "quote": "No matter if I start or come off the bench, I go out there and I do my job. Whatever is called upon me, that's what I'm going to go do. I feel like everyone else has understood what we need to do in the second group, and I think it's a collective group effort why the second group has gone better.",
+      "text_blocks": [],
+      "start_seconds": 69,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dylan Harper credits a collective team effort for the improved performance of the Spurs second unit regardless of who is in the starting lineup.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dylan Harper explains the collective effort and mindset of the Spurs' second unit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dylan Harper",
+      "timestamp": "02:09",
+      "summary_phrase": "Victor Wembanyama's consistent aggression and dominance on the floor",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "quote": "When Victor Wembanyama is on a heater, we make sure that we put him in the right spots and be aggressive for him to be good. Victor is just Victor. I think he day in and day out dominates the game no matter what game it is, and no matter what he's doing on the floor, he's always aggressive.",
+      "text_blocks": [],
+      "start_seconds": 129,
+      "end_seconds": 152,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Dylan Harper on Victor Wembanyama: He is just Victor. I think he day in and day out dominates the game no matter what game it is.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dylan Harper comments on Victor Wembanyama's consistent aggression and impact on the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dylan Harper",
+      "timestamp": "04:29",
+      "summary_phrase": "Victor Wembanyama's high ceiling and continued development as a player",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I feel like there's a whole another level of Victor that we all haven't seen yet",
+      "quote": "Victor Wembanyama is unstoppable. He has everything at the rim, mid-range, the three-ball. When he picks his spots and when he's aggressive and when he's not thinking and just playing off his instincts, that's when he's at his best. As long as he continues to do that, I feel like there's a whole another level of Victor that we all haven't seen yet, and it's scary to see his trajectory.",
+      "text_blocks": [],
+      "start_seconds": 269,
+      "end_seconds": 296,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Dylan Harper says Victor Wembanyama is unstoppable and believes there is a whole another level of his game we have not even seen yet. He called the trajectory of his development scary.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dylan Harper praises Victor Wembanyama's versatility and potential for further development.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dylan Harper",
+      "timestamp": "05:21",
+      "summary_phrase": "Mitch Johnson's role in challenging and developing the team",
+      "names_mentioned": [
+        "Mitch Johnson"
+      ],
+      "excerpt": "he does a great job at challenging all of us",
+      "quote": "Mitch Johnson does a great job at challenging all of us and holding us all to that same standard and level. Some days we're down, he kind of knows what he has to do or what to say to kind of bring us back to that level. We're all learning together, so it's been great.",
+      "text_blocks": [],
+      "start_seconds": 321,
+      "end_seconds": 342,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dylan Harper praises coach Mitch Johnson for his ability to challenge the team and hold everyone to a high standard during their development process.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mitch Johnson"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dylan Harper discusses how head coach Mitch Johnson holds the team to a high standard.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "j0m5EyW534c",
+  "url": "https://www.youtube.com/watch?v=j0m5EyW534c",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-11-30T01:10:41Z",
+  "duration_seconds": 351,
+  "processed_at": "2026-11-30T01:56:09Z",
+  "run_id": "2026-11-30T0155Z-20utc",
+  "is_one_off": false
+}

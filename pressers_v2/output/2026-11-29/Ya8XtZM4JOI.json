@@ -1,0 +1,179 @@
+{
+  "video_title": "Lakers vs Grizzlies | Postgame Interviews x Highlights: November 29, 2026",
+  "speakers_seen": [
+    "Luka Doncic",
+    "JJ Redick",
+    "Austin Reaves",
+    "Quentin Grimes"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Luka Doncic",
+      "timestamp": "00:22",
+      "summary_phrase": "Luka Doncic on the team's defensive lapses against Memphis",
+      "names_mentioned": [],
+      "excerpt": "we kind of let it go a little bit once again, we just got to learn how not to do that",
+      "quote": "We kind of let it go a little bit once again, we just got to learn how not to do that. But to win against Memphis, they've been playing really good. They have a really good team. To win in an away game, it's pretty important for us.",
+      "text_blocks": [],
+      "start_seconds": 22,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Luka Doncic on the win over Memphis: We kind of let it go a little bit once again, we just got to learn how not to do that. But to win against Memphis, they have been playing really good. To win in an away game, it is pretty important for us.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Luka Doncic discusses the team's defensive lapses and the importance of securing a road win against Memphis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "03:19",
+      "summary_phrase": "JJ Redick on the Lakers' need for better offensive screening",
+      "names_mentioned": [],
+      "excerpt": "we've got to do a better job of screening when teams get more physical",
+      "quote": "We've got to do a better job of screening when teams get more physical. We've got to up our offensive physicality. I thought the guys responded well. They made some threes that maybe didn't go in the first half, but I thought Luka closing the game out for us was big time.",
+      "text_blocks": [],
+      "start_seconds": 199,
+      "end_seconds": 219,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JJ Redick on the Lakers offensive adjustments: We have got to do a better job of screening when teams get more physical. We have got to up our offensive physicality.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick evaluates the team's offensive physicality and praises Luka Doncic for his performance in closing the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "JJ Redick",
+      "timestamp": "05:22",
+      "summary_phrase": "JJ Redick explains the importance of stick screens",
+      "names_mentioned": [],
+      "excerpt": "sticking a screen means quite literally sticking your body to that player's body and forcing it over",
+      "quote": "We define each type of screen. One of the things we talk all the time about is stick screens. Sticking a screen means quite literally sticking your body to that player's body and forcing it over. We need a collision. We need physical contact.",
+      "text_blocks": [],
+      "start_seconds": 322,
+      "end_seconds": 339,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JJ Redick breaks down the importance of stick screens: Sticking a screen means quite literally sticking your body to that player body and forcing it over. We need a collision. We need physical contact.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick explains the technical requirements and importance of stick screens in the team's offensive scheme.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Austin Reaves",
+      "timestamp": "13:30",
+      "summary_phrase": "Austin Reaves on the team's third-quarter foul trouble",
+      "names_mentioned": [],
+      "excerpt": "we kind of got caught up in a fouling game in the third quarter",
+      "quote": "We kind of got caught up in a fouling game in the third quarter, made it a kind of a nasty game. We didn't have any rhythm and gave them an opportunity to get back in the game, so we just got to do a better job of that.",
+      "text_blocks": [],
+      "start_seconds": 810,
+      "end_seconds": 829,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Austin Reaves on the third quarter struggles: We kind of got caught up in a fouling game in the third quarter, made it a kind of a nasty game. We did not have any rhythm and gave them an opportunity to get back in the game.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves reflects on how foul trouble during the third quarter disrupted the team's rhythm against Memphis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Quentin Grimes",
+      "timestamp": "16:21",
+      "summary_phrase": "Quentin Grimes on Luka Doncic's role as the team's closer",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "he's our closer, he's our leader, and we're going to live and die with him taking those shots",
+      "quote": "He was great. That's what we expect out of him. He's our closer, he's our leader, and we're going to live and die with him taking those shots. He ran off like with that three or four in a row, also big buckets, so that's what he does.",
+      "text_blocks": [],
+      "start_seconds": 981,
+      "end_seconds": 999,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Quentin Grimes on Luka Doncic closing out games: He is our closer, he is our leader, and we are going to live and die with him taking those shots.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Quentin Grimes praises Luka Doncic for his leadership and ability to close out games for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "Ya8XtZM4JOI",
+  "url": "https://www.youtube.com/watch?v=Ya8XtZM4JOI",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-11-30T01:14:45Z",
+  "duration_seconds": 1006,
+  "processed_at": "2026-11-30T01:56:15Z",
+  "run_id": "2026-11-30T0155Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

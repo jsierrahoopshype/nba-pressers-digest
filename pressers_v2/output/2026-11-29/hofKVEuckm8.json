@@ -1,0 +1,244 @@
+{
+  "video_title": "Will Hardy talks about Jusuf Nurkić's triple-double, the Josh's on defense vs. Suns",
+  "speakers_seen": [
+    "Will Hardy"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Will Hardy",
+      "timestamp": "00:31",
+      "summary_phrase": "Will Hardy on Ochai Agbaji's performance against the Suns",
+      "names_mentioned": [
+        "Ochai Agbaji"
+      ],
+      "excerpt": "Ace had a great overall game, made some big plays late.",
+      "quote": "I thought Ace had a great overall game, made some big plays late. That pull-up in the middle of the paint is a shot that he's worked really hard on. It's a part of his natural ability, and those plays at the end of the clock are always huge. Obviously, he shot the ball well from three, but I thought his activity cutting, his defense, the way he contests was tremendous.",
+      "text_blocks": [],
+      "start_seconds": 31,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Will Hardy praised Ochai Agbaji for his performance against the Suns, highlighting his late-game shot making and defensive activity, saying he thought Ace had a great overall game.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ochai Agbaji"
+        ],
+        "teams": [
+          "UTA",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Will Hardy discusses the performance of Ochai Agbaji following the game against the Phoenix Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Will Hardy",
+      "timestamp": "01:23",
+      "summary_phrase": "Will Hardy on Jusuf Nurkić's impact and triple-double",
+      "names_mentioned": [
+        "Jusuf Nurkić"
+      ],
+      "excerpt": "It's who Nurk is, it's how he helps our group.",
+      "quote": "Triple-double in 21 minutes, it's who Nurk is, it's how he helps our group. I also think that our team is moving really well off the ball because of Nurk's presence. The defensive rebounding he brings is always huge. I also think that Jax provides a great change-up to Nurk in terms of his speed, his rolling, his athleticism. He's putting a lot of pressure on the rim. We definitely got some really good looks from three because of Jax's rolling.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Will Hardy on Jusuf Nurkic recording a triple double in 21 minutes: It is who Nurk is and how he helps our group. Hardy also noted how Nurkic's presence helps the team move better off the ball.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jusuf Nurkić"
+        ],
+        "teams": [
+          "UTA",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Will Hardy comments on the impact of Jusuf Nurkić and his triple-double performance against the Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Will Hardy",
+      "timestamp": "03:52",
+      "summary_phrase": "Will Hardy on the team's defensive growth this season",
+      "names_mentioned": [],
+      "excerpt": "I think our defense this season has grown. I think we're seeing growth on the individual level.",
+      "quote": "I think our defense this season has grown. I think we're seeing growth on the individual level. I think we're seeing growth in terms of the team's communication and execution. I talked about Josh and Josh, and I think that they've brought a presence on that side of the ball, but also it's lifted everybody else's level. I think Ace has improved a ton individually, but I think the team's executing pretty well. Everybody's really focused on that end. We understand that it's really important for our team to continue to compete on the defensive side of the ball, whether or not we're making shots.",
+      "text_blocks": [],
+      "start_seconds": 232,
+      "end_seconds": 272,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Will Hardy says the Jazz are seeing growth on the defensive end this season, crediting individual improvement and better team communication and execution.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Josh Green",
+          "Josh Hart",
+          "Ochai Agbaji"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy evaluates the defensive growth of his team and individual players during the current season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Will Hardy",
+      "timestamp": "05:35",
+      "summary_phrase": "Will Hardy on the team's mentality and winning as a relief",
+      "names_mentioned": [],
+      "excerpt": "In this league, winning feels like more of a relief than it does a big celebration.",
+      "quote": "In this league, winning feels like more of a relief than it does a big celebration. I'm sure there's some relief from them because again, it's the fourth quarter and we've been in a lot of these tight games and they showed a ton of resolve. You guys don't get to see how they communicate and their engagement in the timeouts, how they interact in the locker room and on the off days, but this is a really connected team.",
+      "text_blocks": [],
+      "start_seconds": 335,
+      "end_seconds": 366,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Will Hardy on the feeling of winning in the NBA: In this league, winning feels like more of a relief than it does a big celebration. He added that this is a really connected team.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy reflects on the team's mentality and the feeling of relief that comes with winning close games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Will Hardy",
+      "timestamp": "06:13",
+      "summary_phrase": "Will Hardy on Keyonte George's ability to play against closeouts",
+      "names_mentioned": [
+        "Keyonte George"
+      ],
+      "excerpt": "Key is a great player playing against a closeout. He's really hard to guard when he makes quick decisions.",
+      "quote": "Key is a great player playing against a closeout. He's really hard to guard when he makes quick decisions. The forgotten part when you're coaching quick decisions, usually quick decisions, people are thinking like passing, driving. One of the first reads is if you're open, you should shoot. We believe in Key's shooting and I thought he was able to find some catch and shoots tonight.",
+      "text_blocks": [],
+      "start_seconds": 373,
+      "end_seconds": 398,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Will Hardy on Keyonte George: He is a great player playing against a closeout. He is really hard to guard when he makes quick decisions.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keyonte George"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy explains his coaching philosophy regarding Keyonte George's decision-making against defensive closeouts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Will Hardy",
+      "timestamp": "06:50",
+      "summary_phrase": "Will Hardy on how Jusuf Nurkić helps the team's ball handlers",
+      "names_mentioned": [
+        "Jusuf Nurkić"
+      ],
+      "excerpt": "Nurk's really good at holding his man off, fighting for his space.",
+      "quote": "Especially when you have teams that, like Phoenix, does such a great job with their ball pressure. Nurk's really good at holding his man off, fighting for his space, and it provides some relief for the ball handlers to be able to hit Nurk and now we're moving off the ball where people can't grab and hold. I think it's a good way to combat ball pressure.",
+      "text_blocks": [],
+      "start_seconds": 410,
+      "end_seconds": 436,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Will Hardy explains how Jusuf Nurkic helps the Jazz combat ball pressure by fighting for space and providing relief for the ball handlers.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jusuf Nurkić"
+        ],
+        "teams": [
+          "UTA",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Will Hardy describes how Jusuf Nurkić helps the team's ball handlers manage defensive pressure from the Phoenix Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Will Hardy",
+      "timestamp": "07:59",
+      "summary_phrase": "Will Hardy on building trust and communication with Jusuf Nurkić",
+      "names_mentioned": [
+        "Jusuf Nurkić"
+      ],
+      "excerpt": "We've developed trust based on telling each other the truth.",
+      "quote": "We've developed trust based on telling each other the truth. I always do my best to dig in on the relationships with our players. These are all young men who are going through a certain part of their life, and I recognize that part of my responsibility is not just to coach them tactically, but to try to help them in any way that I can, to be there for them in any way that I can. Nurk and I have had conversations that have covered a wide variety of topics. The relationship continues to grow, mostly based on time spent. Everybody wants trust to happen quickly, it just doesn't work that way. But Nurk knows I'm not afraid to tell him the truth, and I know Nurk's not afraid to tell me the truth.",
+      "text_blocks": [],
+      "start_seconds": 479,
+      "end_seconds": 531,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Will Hardy on building trust with Jusuf Nurkic: We have developed trust based on telling each other the truth. He added that he recognizes his responsibility is not just to coach them tactically, but to help them in any way he can.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jusuf Nurkić"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy discusses the process of building a relationship and trust with Jusuf Nurkić through honest communication.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "hofKVEuckm8",
+  "url": "https://www.youtube.com/watch?v=hofKVEuckm8",
+  "channel_team": "Utah Jazz",
+  "published": "2026-11-30T01:15:38Z",
+  "duration_seconds": 540,
+  "processed_at": "2026-11-30T01:56:04Z",
+  "run_id": "2026-11-30T0155Z-20utc",
+  "is_one_off": false
+}

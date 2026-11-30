@@ -1,0 +1,208 @@
+{
+  "video_title": "Keyonte George talks about locking in, focusing on the process, impact the Josh's have vs. Suns",
+  "speakers_seen": [
+    "Keyonte George"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Keyonte George",
+      "timestamp": "00:17",
+      "summary_phrase": "Keyonte George on Will Hardy's emphasis on team ball movement",
+      "names_mentioned": [],
+      "excerpt": "in order for us to play good basketball we're a team that needs to move the ball",
+      "quote": "Will basically tells me every game to just take what's in front of me. He believes that's how the game should be played. He does a good job making sure that the team understands that in order for us to play good basketball we're a team that needs to move the ball. We're not a team that can just have the ball stagnant and rely on one person. Obviously we do have guys that can play one-on-one, at times they can go on a 20-0 run by their self, but at the end of the day, he wants us to play a brand of basketball that is sustainable for 48 minutes.",
+      "text_blocks": [],
+      "start_seconds": 17,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Keyonte George says Will Hardy is emphasizing team ball movement over isolation play, noting that the Jazz cannot rely on one person to carry the offense for 48 minutes.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Will Hardy"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Keyonte George discusses the offensive philosophy and ball movement expectations set by head coach Will Hardy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Keyonte George",
+      "timestamp": "01:10",
+      "summary_phrase": "Keyonte George on the team's defensive focus and communication",
+      "names_mentioned": [],
+      "excerpt": "we preach a lot about focusing for 48 minutes",
+      "quote": "It's the focus. We preach a lot about focusing for 48 minutes. He tells us that there's some schematic things that we can get better at but at the same time when we go through our scout, go through our personnel, everybody on the team is locked in. We get to the arena, we make sure we're locked in on the film and once we get out there, we constantly have to have dialogue when it comes to are you guarding a shooter, are you guarding a driver, are you trapping this ball screen or are we helping from a different spot than we usually do.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Keyonte George on the Jazz defensive focus: We constantly have to have dialogue when it comes to are you guarding a shooter, are you guarding a driver, are you trapping this ball screen.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Keyonte George explains the importance of defensive focus and communication during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Keyonte George",
+      "timestamp": "02:44",
+      "summary_phrase": "Keyonte George on the impact of Jusuf Nurkic's return",
+      "names_mentioned": [
+        "Jusuf Nurkic"
+      ],
+      "excerpt": "I can't express how happy I am that Nurk is back",
+      "quote": "Nurk is played with some of the best guards in our league and he understands the game at an ultra high level. He understands when we get him the ball we can move off of it. And at the end of the day if we don't have anything we know we can come back, get the handoff or whatever it is. He's a great screener, great passer as you know, and we just want to play off Nurk. For me, I can't express how happy I am that Nurk is back. Seeing the work that he's put in to get back, staying here in Utah making sure his body is right ready to go, so now when he came out these past two games, there hasn't been a drop off in my eyes.",
+      "text_blocks": [],
+      "start_seconds": 164,
+      "end_seconds": 215,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Keyonte George is happy to have Jusuf Nurkic back in the lineup, praising his high basketball IQ and screening ability: He is a great screener, great passer, and we just want to play off Nurk.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jusuf Nurkic"
+        ],
+        "teams": [
+          "UTA",
+          "PHX"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Keyonte George discusses the return of Jusuf Nurkic and his impact on the team's offensive flow.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Keyonte George",
+      "timestamp": "03:57",
+      "summary_phrase": "Keyonte George on the development of his decision-making",
+      "names_mentioned": [],
+      "excerpt": "since he's been here I think he's understood at times how he needs to play",
+      "quote": "Since he's been here I think he's understood at times how he needs to play. Maybe human nature maybe he doesn't want to play like that, but since we've started the year off he's crashing the glass at a higher rate. He's made quick decisions like you said, rip and drive. He's almost seven foot so he can shoot over anybody once he gets into the paint in my eyes. So when I seen him drive it right away off the swing and got middle and got right to his right hand pull up, I mean I see him work on that every single day.",
+      "text_blocks": [],
+      "start_seconds": 237,
+      "end_seconds": 277,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Keyonte George highlights the development of his teammate, noting his improved decision making and aggression on the glass: He is almost seven foot so he can shoot over anybody once he gets into the paint.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Keyonte George reflects on a teammate's improved decision-making and aggressive play style.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Keyonte George",
+      "timestamp": "05:43",
+      "summary_phrase": "Keyonte George on the team's mindset in close games",
+      "names_mentioned": [],
+      "excerpt": "no matter what's happened the last three quarters we put ourselves in a position to win",
+      "quote": "For us when we get to those moments, especially a tie game today, everybody was just saying win the quarter, win the game. We're going in tied at 0-0. No matter what's happened the last three quarters we put ourselves in a position to win the game. Throughout camp and throughout practices we go over those type of situations a lot. Three minute games, five minute games, playing a 12 minute game but a team is down four. We've put ourselves in those situations plenty of times.",
+      "text_blocks": [],
+      "start_seconds": 343,
+      "end_seconds": 376,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Keyonte George on the Jazz mindset during close games: Everybody was just saying win the quarter, win the game. We are going in tied at 0-0.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Keyonte George describes the team's mindset and preparation for executing in close game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Keyonte George",
+      "timestamp": "07:27",
+      "summary_phrase": "Keyonte George on the leadership of Josh Hart and Josh Green",
+      "names_mentioned": [
+        "Josh Hart",
+        "Josh Green"
+      ],
+      "excerpt": "Josh is doing everything that we need and start a group and then when the other Josh comes in",
+      "quote": "Josh is doing everything that we need and start a group and then when the other Josh comes in, I mean he does the exact same thing. I've watched basketball for a long time and Josh has a reputation. He sits down, guards the ball, he makes open shots and you've seen this year that he's able to get to the paint and finish a couple plays and same thing with Josh Green. You've seen the spin, you've seen the step back middy. Everybody on the team has game and we're all giving ourselves to the group.",
+      "text_blocks": [],
+      "start_seconds": 447,
+      "end_seconds": 484,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Keyonte George praises the impact of Josh Hart and Josh Green: Josh has a reputation. He sits down, guards the ball, he makes open shots and you have seen this year that he is able to get to the paint and finish.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Josh Hart",
+          "Josh Green"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Keyonte George praises the defensive effort and contributions of Josh Hart and Josh Green.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "6RFt7TfhPWs",
+  "url": "https://www.youtube.com/watch?v=6RFt7TfhPWs",
+  "channel_team": "Utah Jazz",
+  "published": "2026-11-30T01:19:55Z",
+  "duration_seconds": 537,
+  "processed_at": "2026-11-30T01:55:58Z",
+  "run_id": "2026-11-30T0155Z-20utc",
+  "is_one_off": false
+}

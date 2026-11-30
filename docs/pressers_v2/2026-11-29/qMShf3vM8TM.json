@@ -1,0 +1,252 @@
+{
+  "video_title": "Victor Wembanyama on Spurs Building Off Experience After Wins Against the Lakers and Celtics",
+  "speakers_seen": [
+    "Victor Wembanyama",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "00:05",
+      "summary_phrase": "Victor Wembanyama on the Spurs' recent growth and team experience",
+      "names_mentioned": [],
+      "excerpt": "We're getting more and more.",
+      "quote": "It's always going to be up and down throughout a season, but it's trending up always, and we're just building off experience. We're getting more and more.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 15,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama says the Spurs are trending in the right direction as the team continues to build off their recent experiences on the floor.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama discusses the team's progress and growth throughout the season during a media availability session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "00:40",
+      "summary_phrase": "Victor Wembanyama on the importance of situation recognition in shot selection",
+      "names_mentioned": [],
+      "excerpt": "The most important is situation recognition that comes with experience and film and watching other players.",
+      "quote": "The most important is situation recognition that comes with experience and film and watching other players as well. I got to know when to do it. The goal is always to get to the rim, of course, but if it were that easy, we would know. I'm always trying to get to the rim and the teams know that. The teams are saying, 'Do not let him get to the rim.' The good thing is I can also shoot threes and mid-range, but it's all shot selection and putting myself in situations to take good shots.",
+      "text_blocks": [],
+      "start_seconds": 40,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on his offensive approach: The goal is always to get to the rim, but teams are making it harder, so it comes down to situation recognition and shot selection.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama explains his approach to shot selection and the importance of recognizing game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "01:41",
+      "summary_phrase": "Victor Wembanyama on the trade-off between playing randomly and scoring efficiently",
+      "names_mentioned": [],
+      "excerpt": "It's definitely more fun to score 40 points.",
+      "quote": "I got this feeling of losing something because I'm not playing as randomly as I was maybe three years ago. So some of it is not as fun, but it's definitely more fun to score 40 points. The trade-off is worth it. Unfortunately, through the randomness I was playing with years ago as a rookie, some crazy stuff came out of it, but I'll still get my fair share of crazy stuff, so that's fine.",
+      "text_blocks": [],
+      "start_seconds": 101,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 8,
+      "social_post": "Victor Wembanyama admits he misses the randomness of his rookie playstyle but says the trade off for scoring 40 points is worth it. He says it is not as fun as it used to be, but he still finds ways to do crazy stuff on the court.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama reflects on the trade-off between playing with youthful randomness and prioritizing scoring efficiency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "02:34",
+      "summary_phrase": "Victor Wembanyama on the satisfaction of blocking three-pointers",
+      "names_mentioned": [],
+      "excerpt": "They don't see it coming, but I just keep coming, so I keep blocking them.",
+      "quote": "They don't see it coming, but I just keep coming, so I keep blocking them. Both are great, at the rim or threes, so I like all of them.",
+      "text_blocks": [],
+      "start_seconds": 154,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Victor Wembanyama on his defensive versatility: They do not see it coming, but I just keep coming, so I keep blocking them. I like all of them, at the rim or threes.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama comments on his defensive ability to block shots both at the rim and on the perimeter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "03:01",
+      "summary_phrase": "Victor Wembanyama on the team-first approach to scoring battles",
+      "names_mentioned": [
+        "Jason Tatum"
+      ],
+      "excerpt": "Ultimately, we score as a team and we get scored on as a team.",
+      "quote": "It's very fun, but ultimately, we score as a team and we get scored on as a team. It doesn't matter who puts the ball in the basket. We're just trying to put each other in the best situations, and sometimes it happens that it's the two main options of the team. It happens often because both him and me are taking probably the most shots out there. Yeah, we are. So it's going to happen.",
+      "text_blocks": [],
+      "start_seconds": 181,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on the Spurs team first scoring approach: It does not matter who puts the ball in the basket. We are just trying to put each other in the best situations.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama discusses the team-first mentality regarding scoring and shot distribution among the team's primary options.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "04:07",
+      "summary_phrase": "Victor Wembanyama on the symbiotic defensive relationship with his teammates",
+      "names_mentioned": [],
+      "excerpt": "I see a great relationship between us, you know, each other. Almost like a symbiotic relationship.",
+      "quote": "I see a great relationship between us, you know, each other. Almost like a symbiotic relationship. They're doing their job on the perimeter, trusting that I'm going to do mine near the rim and sometimes on the perimeter, like they tried today, and vice versa. I'm trusting them to do their job as well, and then everybody is rebounding. It falls apart if one party is not doing their job, but at the end of the day, we do it more than we don't do it, more often, but we can still get better.",
+      "text_blocks": [],
+      "start_seconds": 247,
+      "end_seconds": 283,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama describes the Spurs defense as a symbiotic relationship where everyone trusts each other to do their job on the perimeter and near the rim.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama describes the trust and defensive synergy between himself and his teammates on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "05:23",
+      "summary_phrase": "Victor Wembanyama on the mechanics of his alley-oop finish",
+      "names_mentioned": [],
+      "excerpt": "It's 100% proprioception and anticipation that the lob will be there.",
+      "quote": "It's 100% proprioception and anticipation that the lob will be there. Because in reality, when we don't see what's behind us, at the moment we see what's in front of us, we can imagine what's behind. It's for that reason that I protected the ball with the lob, and these are actions that can be potentially dangerous, that's why the guards don't throw it all the time. Sometimes they don't throw it in saying there was someone behind, in a way that it can be dangerous, there can be a risk of injury. But it's a lot, a lot of proprioception. In fact, it's natural, we've played so many matches, I've done so many lobs in my life that I know where the basket is.",
+      "text_blocks": [],
+      "start_seconds": 323,
+      "end_seconds": 371,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Victor Wembanyama explains the science behind his alley oops: It is 100 percent proprioception and anticipation. I have done so many lobs in my life that I know where the basket is.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama explains the physical awareness and anticipation required to successfully execute alley-oop plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "06:18",
+      "summary_phrase": "Victor Wembanyama on the importance of winning the NBA Cup",
+      "names_mentioned": [],
+      "excerpt": "There's no match where we enter in saying that we'll maybe lose or there's no match where the goal isn't to win.",
+      "quote": "Very important, very important. Already the matches to follow which are regular season, super important. And winning the cup in itself, it's this idea of being winners, of being winners. There's no match where we enter in saying that we'll maybe lose or there's no match where the goal isn't to win, so we want to win.",
+      "text_blocks": [],
+      "start_seconds": 378,
+      "end_seconds": 400,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama says the NBA Cup is very important to the Spurs because it is about building the idea of being winners. There is no match where the goal is not to win.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama emphasizes the importance of winning every game, including NBA Cup matchups, to build a winning culture.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "qMShf3vM8TM",
+  "url": "https://www.youtube.com/watch?v=qMShf3vM8TM",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-11-30T01:07:32Z",
+  "duration_seconds": 419,
+  "processed_at": "2026-11-30T01:56:19Z",
+  "run_id": "2026-11-30T0155Z-20utc",
+  "is_one_off": false
+}

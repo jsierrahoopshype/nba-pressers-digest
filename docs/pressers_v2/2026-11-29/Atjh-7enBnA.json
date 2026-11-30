@@ -1,0 +1,252 @@
+{
+  "video_title": "Tuomas Iisalo Press Conference | Grizzlies vs. Lakers",
+  "speakers_seen": [
+    "Tuomas Iisalo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "00:15",
+      "summary_phrase": "Tuomas Iisalo on the Grizzlies' poor first-half performance",
+      "names_mentioned": [],
+      "excerpt": "the first half was not a good representation of what how we want to carry ourselves.",
+      "quote": "Before that, I would say that the first half was not a good representation of what how we want to carry ourselves. It was low energy, mistake-ridden, and unfortunately, it put us in a big hole.",
+      "text_blocks": [],
+      "start_seconds": 15,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo was not happy with the Grizzlies effort in the first half against the Lakers calling it low energy and mistake ridden",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo discusses the poor first-half performance of his team during the post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "00:35",
+      "summary_phrase": "Tuomas Iisalo praises the team's second-half defensive effort",
+      "names_mentioned": [],
+      "excerpt": "couldn't be more proud. We're satisfied with our effort, tremendous point of attack defense.",
+      "quote": "During the second half, I couldn't be more proud. We're satisfied with our effort, tremendous point of attack defense, everybody on a string. And this is in a game where we're shooting 25% for three. So we are right there all the way to the wire.",
+      "text_blocks": [],
+      "start_seconds": 35,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Despite shooting 25 percent from three Tuomas Iisalo says he could not be more proud of the Grizzlies second half defensive effort",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo expresses pride in the defensive effort his team displayed during the second half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "01:17",
+      "summary_phrase": "Tuomas Iisalo on learning from close losses against elite teams",
+      "names_mentioned": [],
+      "excerpt": "got to find a way to win. That's the lesson. Can't put yourself in that type of hole.",
+      "quote": "Got to find a way to win. That's the lesson. Can't put yourself in that type of hole. It's just dumb. I don't think we've proven so far we can play at the level of any team in this league. It's not about who the other guys are or who they play for. We can compete with them when we do the things that we've agreed to do.",
+      "text_blocks": [],
+      "start_seconds": 77,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo on the Grizzlies recent close losses I do not think we have proven so far we can play at the level of any team in this league",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo reflects on the necessity of consistency and discipline following a close loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "02:22",
+      "summary_phrase": "Tuomas Iisalo on the volatility of three-point shooting",
+      "names_mentioned": [],
+      "excerpt": "the game is not played on the expected score. The game is played sometimes we know",
+      "quote": "Sure, we do have the expected scores and in those, I think it's a toss-up between the teams. But the game is not played on the expected score. The game is played sometimes we know that there's volatility involved with the three-point shooting. Sometimes it benefits us, other times it don't. That's why the whole idea is to win without making shots. Then when you do make shots, you win by a lot. It's that simple.",
+      "text_blocks": [],
+      "start_seconds": 142,
+      "end_seconds": 171,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo on the volatility of three point shooting The whole idea is to win without making shots Then when you do make shots you win by a lot",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo explains his philosophy on winning games regardless of three-point shooting volatility.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "03:40",
+      "summary_phrase": "Tuomas Iisalo evaluates Cedric Coward's performance",
+      "names_mentioned": [
+        "Cedric Coward",
+        "Drew"
+      ],
+      "excerpt": "I thought Cedric was very assertive. I especially loved it when he got the defensive rebounds.",
+      "quote": "I thought Cedric was very assertive. Just like you said, he did a good job. I especially loved it when he got the defensive rebounds, which he got nine of today, and then was pushing it and getting right into the teeth of the defense. That allowed us to create some of those three-point shots that Drew talked about, or him finishing at the rim and four offensive rebounds on top of this. That was exactly what we talked about, the difference between the first and the second half. He was a big part of that drive.",
+      "text_blocks": [],
+      "start_seconds": 220,
+      "end_seconds": 257,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo praised Cedric Coward for his assertive play and rebounding effort against the Lakers saying he was a big part of their second half drive",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cedric Coward"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo evaluates the performance of Cedric Coward, specifically highlighting his rebounding and aggressiveness.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "04:11",
+      "summary_phrase": "Tuomas Iisalo on Jamai Mashack's impact and versatility",
+      "names_mentioned": [
+        "Jamai Mashack",
+        "Reeves",
+        "Luka Doncic",
+        "Nikola Jokic",
+        "Lonzo Ball",
+        "Luka Dončić"
+      ],
+      "excerpt": "we know we have a guy on the bench that at the point of attack can be",
+      "quote": "About Mashack, we know we have a guy on the bench that at the point of attack can be a real issue for the other teams. And whether he was guarding today Reeves or Doncic, his presence really helped us. It gave us a way more physicality, aggressiveness on defense, and just a guy that you always feel a lot of trust putting on really anybody. Last season he guarded Jokic in the games for us and this season he's been matched up to several others, from Lonzo Ball to Luka Doncic. So he has that ability and I think the team feeds off that energy too.",
+      "text_blocks": [],
+      "start_seconds": 251,
+      "end_seconds": 292,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Tuomas Iisalo on Jamai Mashack We have a guy on the bench that at the point of attack can be a real issue for the other teams",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamai Mashack",
+          "Austin Reaves",
+          "Luka Doncic",
+          "Nikola Jokic",
+          "Lonzo Ball"
+        ],
+        "teams": [
+          "MEM",
+          "LAL",
+          "DAL",
+          "DEN",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo discusses the defensive versatility and impact of Jamai Mashack against various high-profile opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "05:32",
+      "summary_phrase": "Tuomas Iisalo on rotation adjustments and Jamai Mashack's value",
+      "names_mentioned": [
+        "Chris Murray",
+        "Doncic",
+        "Mashack"
+      ],
+      "excerpt": "it's a very good situation for us that we have a player like this that if we",
+      "quote": "I thought Chris started really well and then we didn't do a good job with Doncic at all for the rest of the first quarter and we decided to go in a different direction then. And that's what I was talking about with Mashack, that it's a very good situation for us that we have a player like this that if we're struggling at the point of attack, for example in those non-Jalen or non-Chris minutes, that we have one more ace up our sleeve on the bench.",
+      "text_blocks": [],
+      "start_seconds": 332,
+      "end_seconds": 365,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo explains his rotation adjustments against the Lakers noting that Jamai Mashack is an ace up our sleeve when the team struggles at the point of attack",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Chris Wells",
+          "Luka Doncic",
+          "Jamai Mashack",
+          "Jalen Wells"
+        ],
+        "teams": [
+          "MEM",
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tuomas Iisalo explains his rotation adjustments and the decision to use Jamai Mashack to defend Luka Doncic.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "Atjh-7enBnA",
+  "url": "https://www.youtube.com/watch?v=Atjh-7enBnA",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-11-29T23:48:29Z",
+  "duration_seconds": 365,
+  "processed_at": "2026-11-30T01:56:45Z",
+  "run_id": "2026-11-30T0155Z-20utc",
+  "is_one_off": false
+}

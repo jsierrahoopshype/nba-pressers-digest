@@ -1,0 +1,251 @@
+{
+  "video_title": "Doug Christie details how young Kings players making strides | NBC Sports California",
+  "speakers_seen": [
+    "Doug Christie"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Doug Christie",
+      "timestamp": "00:10",
+      "summary_phrase": "Doug Christie on the importance of physical and mental health for player development",
+      "names_mentioned": [],
+      "excerpt": "health is obviously a huge thing, but health also is dictated by the mental aspect of it",
+      "quote": "The foundation is always good, so ankle feels good, you're more upright, feeling good. Health is obviously a huge thing, but health also is dictated by the mental aspect of it and constantly being hurt and trying to figure out how to come back. I've been in that and it can get dark sometimes and trying to find your way, but to his credit, I think he's come through with flying colors. He's aggressive, he's confident, and he's playing both ends of the floor.",
+      "text_blocks": [],
+      "start_seconds": 10,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Doug Christie on the mental toll of injuries for young players: I have been in that and it can get dark sometimes, but he has come through with flying colors.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Assistant coach Doug Christie discusses the importance of physical and mental health for a young player's development.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Doug Christie",
+      "timestamp": "01:02",
+      "summary_phrase": "Doug Christie on the confidence and growth of a young point guard",
+      "names_mentioned": [],
+      "excerpt": "he's a young point guard that's 19 and he's learning, which is probably the most impressive part",
+      "quote": "I think more than anything is his confidence. He's a very confident kid. He understands the game, he knows what is needed of him, but when you say all of that at the same time, he's a young point guard that's 19 and he's learning, which is probably the most impressive part of speed of the game, time and score, running the team, calling a game. There's a lot of responsibility that's on him.",
+      "text_blocks": [],
+      "start_seconds": 62,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Doug Christie on the development of his young point guard: He is 19 and he is learning, which is probably the most impressive part of speed of the game, time and score, running the team, calling a game.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Doug Christie praises the confidence and growth of a young point guard on the roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Doug Christie",
+      "timestamp": "02:26",
+      "summary_phrase": "Doug Christie on the value of defensive experience for a young player",
+      "names_mentioned": [
+        "Jalen Brunson"
+      ],
+      "excerpt": "he has seen probably every defense that is known to man",
+      "quote": "He has seen probably every defense that is known to man and that's pretty impressive for a young player as well because it tells you what the opposition thinks of him. He's seen blue, which is running trap, he's seen blitzes, he's seen tilt in the floor. Everything that you can do and they're putting their primary defenders and they're putting multiple defenders on him. So you'll have a primary defender like Jalen Brunson, who is in my opinion as good as it gets in our league, but then you'd see IO and all you're going to see them all.",
+      "text_blocks": [],
+      "start_seconds": 146,
+      "end_seconds": 184,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Doug Christie says opposing teams are throwing everything at their young star: He has seen probably every defense that is known to man and that is pretty impressive for a young player.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "SAC",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Doug Christie discusses the defensive attention a young player receives from opponents like Jalen Brunson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Doug Christie",
+      "timestamp": "03:14",
+      "summary_phrase": "Doug Christie on the balance between scoring and physicality in the backcourt",
+      "names_mentioned": [],
+      "excerpt": "there's a balance there, also that Emmanuel gives our team, there's a physicality in the defense",
+      "quote": "There's a balance there, also that Emmanuel gives our team, there's a physicality in the defense. I think that his ability also to make shots, he hasn't made them at the clip that he would like to, but he can definitely shoot the ball especially when he's on balance. So it helps out, but the ability for him to switch on to multiple players and I'm talking about Emmanuel and his physicality. Now it's having conversations with him about how to manage the game and how to make sure that you play.",
+      "text_blocks": [],
+      "start_seconds": 194,
+      "end_seconds": 229,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Doug Christie on Emmanuel: His ability to switch on to multiple players and his physicality helps our team, but it is about having conversations with him about how to manage the game.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Emmanuel"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Doug Christie evaluates the defensive physicality and shooting balance provided by Emmanuel.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Doug Christie",
+      "timestamp": "04:04",
+      "summary_phrase": "Doug Christie on the learning process of managing fouls and gaining trust",
+      "names_mentioned": [],
+      "excerpt": "Okay, well you get that foul and now he looked at me when I was talking to him today and",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Can you play early without getting a early foul?"
+        },
+        {
+          "speaker": "Doug Christie",
+          "text": "Okay, well you get that foul and now he looked at me when I was talking to him today and he was like, and I said, no, no, no, that's a positive because now you got to learn how to gain my trust that you're not going to check get a second foul. There's something in there if you're just willing to see the positivity in it. Now you get it and we're not at the point where I say, do you trust me not to get a third? No, sit down."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Doug Christie"
+      ],
+      "reporter_split": true,
+      "start_seconds": 244,
+      "end_seconds": 283,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Doug Christie on coaching young players through foul trouble: You have to learn to gain my trust that you are not going to get a second foul. If you are willing to see the positivity in it, you can learn.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Doug Christie explains his coaching philosophy regarding foul trouble and building trust with young players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Doug Christie",
+      "timestamp": "05:07",
+      "summary_phrase": "Doug Christie on the importance of closing quarters for team success",
+      "names_mentioned": [],
+      "excerpt": "closing quarters is huge and he is our guy",
+      "quote": "He's got to figure out how to go about that. Is that totally what we want all the time? Maybe, but we have to we kind of have to play with it and see. I think the biggest thing is that closing quarters is huge and he is our guy. So playing the whole first quarter allow him to close the first quarter, sitting the second, first six minutes of the second quarter allow him to get his rest and then he's closing the half. Well, now I know that the ball is in his hands and as a coach it just makes you feel way more comfortable obviously.",
+      "text_blocks": [],
+      "start_seconds": 307,
+      "end_seconds": 349,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Doug Christie on rotation strategy: Closing quarters is huge and he is our guy. When the ball is in his hands, as a coach it just makes you feel way more comfortable.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Doug Christie details his rotation strategy for closing quarters with his primary ball handler.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Doug Christie",
+      "timestamp": "06:38",
+      "summary_phrase": "Doug Christie on the necessity of physical defense and learning through experience",
+      "names_mentioned": [
+        "Sean Elliott"
+      ],
+      "excerpt": "you have to learn to be physical, but you can't let off the physicality to try to figure it out",
+      "quote": "Early in in my career, I played preseason against Sean Elliott and he just beat the dog crap out of me and it was just foul after foul and I was trying to and that's what I use as a marker for him when I talk to him about it because you have to learn to be physical, but you can't let off the physicality to try to figure it out because if you do that, then you're going to find yourself in a worse place. You have to go through the fire and figure it out.",
+      "text_blocks": [],
+      "start_seconds": 398,
+      "end_seconds": 435,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Doug Christie recalls getting beat up by Sean Elliott early in his career: You have to learn to be physical, but you cannot let off the physicality to try to figure it out. You have to go through the fire and figure it out.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Sean Elliott"
+        ],
+        "teams": [
+          "SAC",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Doug Christie uses his own early career experience against Sean Elliott to explain the necessity of learning physical defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "Pe26HQincDs",
+  "url": "https://www.youtube.com/watch?v=Pe26HQincDs",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-11-30T01:05:43Z",
+  "duration_seconds": 492,
+  "processed_at": "2026-11-30T01:56:24Z",
+  "run_id": "2026-11-30T0155Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

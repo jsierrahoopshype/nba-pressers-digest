@@ -1,0 +1,210 @@
+{
+  "video_title": "Steve Kerr details how Warriors can organize offense vs. Clippers | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Steve Kerr"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Steve Kerr",
+      "timestamp": "00:42",
+      "summary_phrase": "Steve Kerr on defensive intensity and necessary team focus",
+      "names_mentioned": [],
+      "excerpt": "those are the tells",
+      "quote": "For pressuring the ball defensively and not just sitting back, 10-15 feet off our men, if we're making hard cuts, if we're crashing, those are the tells.",
+      "text_blocks": [],
+      "start_seconds": 42,
+      "end_seconds": 52,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Steve Kerr says the Warriors need to stop sitting back on defense and start pressuring the ball, noting that hard cuts and crashing the boards are the tells for their intensity.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Steve Kerr discusses the defensive intensity and focus required for the Warriors to compete against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Steve Kerr",
+      "timestamp": "01:05",
+      "summary_phrase": "Steve Kerr on the need for offensive organization and execution",
+      "names_mentioned": [],
+      "excerpt": "we have to get organized first",
+      "quote": "It's getting organized. I thought we got disorganized the other night, so we have to get organized first, get to our spots, and then hard cuts, good screens. The ball handler has to set up the pick and roll better. We've gone early a lot, which is causing some offensive fouls, so it's blocking and tackling stuff. It's basic stuff.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Steve Kerr says the Warriors were disorganized against the Clippers, noting they need to focus on basic execution like setting up the pick and roll better to avoid offensive fouls.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Steve Kerr explains the need for better offensive organization and execution following a disorganized performance in a previous game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Steve Kerr",
+      "timestamp": "02:38",
+      "summary_phrase": "Steve Kerr on utilizing Kevon Looney in the post",
+      "names_mentioned": [
+        "Kevon Looney"
+      ],
+      "excerpt": "he's able to get into the paint into the teeth of the defense",
+      "quote": "He's very strong down there. He's able to get into the paint into the teeth of the defense. When he's playing with certain lineups that have spacing, we can space and pull defenders out of the paint, he's really lethal with that. But we definitely need to get him the ball on the block more.",
+      "text_blocks": [],
+      "start_seconds": 158,
+      "end_seconds": 179,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Steve Kerr says Kevon Looney is lethal when the floor is spaced and the team needs to get him the ball on the block more often.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kevon Looney"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Steve Kerr discusses the team's plan to utilize Kevon Looney more effectively in the post.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Steve Kerr",
+      "timestamp": "03:18",
+      "summary_phrase": "Steve Kerr on the evolution of post-feed passing",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "the lost art of the post feed",
+      "quote": "One thing that I think of immediately is the lost art of the post feed. We used to have to feed the post constantly 25 years ago, and so you practice post feeds. Now you really don't practice that pass very often, so when you do get a potential post-up, you see some interesting passes made in there. I don't know that it will ever go away. We've used the post feed a lot over the years, not so much to score down there, but to set up the next action.",
+      "text_blocks": [],
+      "start_seconds": 198,
+      "end_seconds": 233,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Steve Kerr calls the post feed a lost art in the modern NBA, noting that teams do not practice the pass often enough anymore, leading to some interesting results when they do try to feed the post.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr reflects on the decline of post-feed passing in the modern NBA and how the Warriors use it to set up offensive actions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Steve Kerr",
+      "timestamp": "05:28",
+      "summary_phrase": "Steve Kerr on the importance of practice time for execution",
+      "names_mentioned": [
+        "Kevon Looney"
+      ],
+      "excerpt": "we need some practice time",
+      "quote": "We need some practice time. We had two great practices before the Sacramento game and that was undoubtedly our best execution that we've had in a couple of weeks. But Kevon Looney missed one of those practices because he was sick and he really needs that practice time. I'm really looking forward to after Tuesday's game, we have that break. We're going to have about three or four practices before the New Orleans game and we need that time.",
+      "text_blocks": [],
+      "start_seconds": 328,
+      "end_seconds": 358,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Steve Kerr says the Warriors are looking forward to a stretch of three or four practices before their game against New Orleans to help improve team execution.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kevon Looney"
+        ],
+        "teams": [
+          "GSW",
+          "SAC",
+          "NOP"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Steve Kerr emphasizes the importance of practice time for team execution and mentions Kevon Looney's recent absence due to illness.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Steve Kerr",
+      "timestamp": "07:26",
+      "summary_phrase": "Steve Kerr on the impact of practice on team performance",
+      "names_mentioned": [],
+      "excerpt": "it's dramatic how much better your execution is",
+      "quote": "When you do get a couple of practices, it's dramatic how much better your execution is and how much better your team looks. It strikes me every single time. If we could just have a little more practice time, whether that's stretching out the calendar season or chopping off a few games off the schedule, I think the product would be so much better. I think every coach feels that way honestly.",
+      "text_blocks": [],
+      "start_seconds": 446,
+      "end_seconds": 474,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Steve Kerr suggests the NBA product would be better if teams had more practice time, even if it meant stretching out the calendar or chopping a few games off the schedule.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr shares his perspective on how increased practice time would improve the overall quality of play in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "luFmGfqBLkE",
+  "url": "https://www.youtube.com/watch?v=luFmGfqBLkE",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-11-30T00:26:49Z",
+  "duration_seconds": 506,
+  "processed_at": "2026-11-30T01:56:42Z",
+  "run_id": "2026-11-30T0155Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

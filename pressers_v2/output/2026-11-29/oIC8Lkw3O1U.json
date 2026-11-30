@@ -1,0 +1,652 @@
+{
+  "video_title": "Cavs vs Heat | Donovan Mitchell, Jarrett Allen, & Meleek Thomas Post Game | 11.29.2026",
+  "speakers_seen": [
+    "Donovan Mitchell",
+    "Jarrett Allen",
+    "Meleek Thomas"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "00:07",
+      "summary_phrase": "Donovan Mitchell on the team's late-game execution and recent losses",
+      "names_mentioned": [
+        "James"
+      ],
+      "excerpt": "We just got to find a way to win that one.",
+      "quote": "Definitely should have found a way. A few things didn't go our way: the five-second call, the rebound, and then the foul that was on James. To your point, we did claw back, we fought back, but we just got to find a way to win that one.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Donovan Mitchell on the late game loss to the Heat: We did claw back, we fought back, but we just got to find a way to win that one.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell discusses the team's late-game execution and recent losses following a game against the Miami Heat.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "00:33",
+      "summary_phrase": "Donovan Mitchell on the team's improved spirit and energy",
+      "names_mentioned": [],
+      "excerpt": "I think we're playing with better spirit, better energy that we've spoken about since that Chicago loss.",
+      "quote": "I think we're playing with better spirit, better energy that we've spoken about since that Chicago loss. I think now it's just a matter of finishing the job. This one hurts because I feel like we were doing the things, we had a good group doing different things, but sometimes just because you do great things doesn't fall your way. We got to figure out how to continue to keep slugging, keep going, because the season's not over.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 63,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Donovan Mitchell says the Cavs are playing with better spirit and energy since the Chicago loss: I think now it is just a matter of finishing the job.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell reflects on the team's improved energy and spirit since their loss to Chicago.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "01:15",
+      "summary_phrase": "Donovan Mitchell praises Meleek Thomas's late-game confidence",
+      "names_mentioned": [
+        "Meleek Thomas",
+        "Tyreese"
+      ],
+      "excerpt": "Defensively, getting steals, deflections in the gaps, communicating.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "When you have a guy that, what did he miss, one shot, two shots?"
+        },
+        {
+          "speaker": "Donovan Mitchell",
+          "text": "Defensively, getting steals, deflections in the gaps, communicating. We've preached about him and Meleek Thomas all year and tonight was just another one of those nights where he's just consistently there, doing things that impact winning. It's impressive out of a young guy."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Donovan Mitchell"
+      ],
+      "reporter_split": true,
+      "start_seconds": 75,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Donovan Mitchell on rookie Meleek Thomas: He is consistently there, doing things that impact winning. It is impressive out of a young guy.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Meleek Thomas"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Donovan Mitchell praises rookie Meleek Thomas for his defensive impact and confidence during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "01:42",
+      "summary_phrase": "Donovan Mitchell on maintaining a positive mindset during losing streaks",
+      "names_mentioned": [],
+      "excerpt": "The minute you turn negative is the minute you kind of lose it mentally.",
+      "quote": "The minute you turn negative is the minute you kind of lose it mentally. You can let the losses feel what you feel, but the minute you start talking negative, thinking negative, it just starts to spiral. For us, continue to be positive, continue to take the little things and just got to find a way to get one, and then from there get two, and then from there get three.",
+      "text_blocks": [],
+      "start_seconds": 102,
+      "end_seconds": 129,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Donovan Mitchell on maintaining a positive mindset: The minute you turn negative is the minute you kind of lose it mentally. You can let the losses feel what you feel, but the minute you start talking negative it just starts to spiral.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell explains the importance of maintaining a positive mindset during the team's current losing streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "02:20",
+      "summary_phrase": "Donovan Mitchell on the team's leadership and need to find wins",
+      "names_mentioned": [
+        "James",
+        "Edwin"
+      ],
+      "excerpt": "It starts with myself, starts with James, Edwin, obviously Edwin when he gets back, we just got to find it.",
+      "quote": "You look at the energy on the bench, you look at the mood in the locker room, and I think you kind of feel like we're trending in the right way, but it just hasn't turned into wins. It starts with myself, starts with James, Edwin, obviously Edwin when he gets back, we just got to find it. That's why we're the leaders of this group and as a group we just got to find it and figure it out.",
+      "text_blocks": [],
+      "start_seconds": 140,
+      "end_seconds": 171,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Donovan Mitchell on the Cavs current struggles: I think you kind of feel like we are trending in the right way, but it just has not turned into wins. It starts with myself.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell discusses the responsibility of team leaders to turn the current losing trend into wins.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "03:02",
+      "summary_phrase": "Donovan Mitchell on the responsibility of the team's leaders",
+      "names_mentioned": [],
+      "excerpt": "No one cares. You just got to do your job, right?",
+      "quote": "No one cares. You just got to do your job, right? At the end of the day that's what I got to do, that's what we all got to do in this locker room. No one cares we lost three in a row. It's on us to figure it out on ourselves and that's what you want. There's an expectation of us to be something. At the end of the day, we got to start, like I said, starts from myself and carries on down to everybody and we know we have to continue to find a way to be better every single minute we're on the floor.",
+      "text_blocks": [],
+      "start_seconds": 182,
+      "end_seconds": 224,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Donovan Mitchell on the team's losing streak: No one cares. You just got to do your job, right? At the end of the day that is what I got to do, that is what we all got to do in this locker room.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell emphasizes that the players must take personal responsibility for their performance after three consecutive losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "03:36",
+      "summary_phrase": "Donovan Mitchell on the urgency of turning the season around",
+      "names_mentioned": [
+        "Jose",
+        "Romarado"
+      ],
+      "excerpt": "You got to find a way to get that to get that win.",
+      "quote": "You got to find a way to get that to get that win. You got to find a way, obviously Jose Romarado got going in the fourth, but you got to figure out whether it's shots, whether it's defensive situations, it's rebounding, it's diving on the floor. It's whatever that situation is. I can't really say for everybody it's the same thing. I think it's controlling what you can and we got to find a way to win.",
+      "text_blocks": [],
+      "start_seconds": 216,
+      "end_seconds": 246,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Donovan Mitchell on the need for urgency: You got to find a way to get that win. You got to figure out whether it is shots, whether it is defensive situations, it is rebounding, it is diving on the floor.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jose Romarado"
+        ],
+        "teams": [
+          "CLE",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell discusses the need for the team to find ways to win despite strong performances from opponents like Jose Romarado.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "04:15",
+      "summary_phrase": "Donovan Mitchell on the team's slow start to the season",
+      "names_mentioned": [],
+      "excerpt": "Every season I've been here it's been a different start.",
+      "quote": "Coming into camp we had a mindset and sometimes you fall short in the moment. We haven't really met the expectations that we have set on ourselves, but at the end of the day it's November 28th. We have opportunity to fix that. It's not always going to, every season I've been here it's been a different start. I wouldn't say this is the worst start, I think last year might have been. Maybe it is, I don't really remember to be honest.",
+      "text_blocks": [],
+      "start_seconds": 255,
+      "end_seconds": 287,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Donovan Mitchell on the Cavs slow start: We have not really met the expectations that we have set on ourselves, but at the end of the day it is November 28th. We have opportunity to fix that.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell reflects on the team's slow start to the season compared to previous years.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jarrett Allen",
+      "timestamp": "05:25",
+      "summary_phrase": "Jarrett Allen on the team's effort despite the loss",
+      "names_mentioned": [
+        "Erik Spoelstra"
+      ],
+      "excerpt": "They made a lot of good plays at the end there. Erik Spoelstra made a lot of good calls.",
+      "quote": "It was definitely frustrating, but they made a lot of good plays at the end there. Erik Spoelstra made a lot of good calls to try to get his team ahead. But at the end of the day you got to be happy with our effort out there.",
+      "text_blocks": [],
+      "start_seconds": 325,
+      "end_seconds": 343,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jarrett Allen on the loss to Miami: It was definitely frustrating, but they made a lot of good plays at the end there. Erik Spoelstra made a lot of good calls to try to get his team ahead.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Erik Spoelstra"
+        ],
+        "teams": [
+          "CLE",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen comments on the team's effort and the coaching decisions made by Erik Spoelstra in the final minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jarrett Allen",
+      "timestamp": "05:36",
+      "summary_phrase": "Jarrett Allen on the team's energy and improvement",
+      "names_mentioned": [],
+      "excerpt": "When things were looking bleak, we ended up going out there with a lot of energy and effort.",
+      "quote": "Try to find things where we can see that we're improving on. I feel like we got out there, when things were looking bleak, we ended up going out there with a lot of energy and effort. That's something that we can look upon, that's something that a lot of guys have talked about needing to be improved on the scene, and I think we stepped up in that area.",
+      "text_blocks": [],
+      "start_seconds": 336,
+      "end_seconds": 363,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jarrett Allen on the team's effort: When things were looking bleak, we ended up going out there with a lot of energy and effort. That is something that we can look upon.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen discusses the team's focus on improving their energy and effort during difficult stretches.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Jarrett Allen",
+      "timestamp": "05:55",
+      "summary_phrase": "Jarrett Allen on Meleek Thomas's confidence and vocal leadership",
+      "names_mentioned": [
+        "Meleek Thomas"
+      ],
+      "excerpt": "His confidence. When he was leaving today, I said, 'Don't lose that confidence,' and he told me I never will.",
+      "quote": "His confidence. When he was leaving today, I said, 'Don't lose that confidence,' and he told me I never will. You don't get that from a lot of people, but him, he's special. He's going to find a way to impact the game in a positive way.",
+      "text_blocks": [],
+      "start_seconds": 355,
+      "end_seconds": 373,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Jarrett Allen on rookie Meleek Thomas: I said, Don't lose that confidence, and he told me I never will. You don't get that from a lot of people, but him, he is special.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Meleek Thomas"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jarrett Allen shares his encouragement to rookie Meleek Thomas regarding his confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Jarrett Allen",
+      "timestamp": "06:43",
+      "summary_phrase": "Jarrett Allen on the team's adjustment to new players and injuries",
+      "names_mentioned": [
+        "Evan",
+        "Peyton"
+      ],
+      "excerpt": "We have a lot of new guys on this team, especially a lot of new guys in positions.",
+      "quote": "We have a lot of new guys on this team, especially a lot of new guys in positions where they're going to have to make a lot of decisions in the offense and defense that they're not accustomed to. And we're just trying to work through injuries as well. Evan's been out for a while, Peyton had a couple of injuries down the line, so we're just trying to make sure that people are adjusted to the new system.",
+      "text_blocks": [],
+      "start_seconds": 403,
+      "end_seconds": 433,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jarrett Allen on the Cavs roster adjustments: We have a lot of new guys in positions where they are going to have to make a lot of decisions in the offense and defense that they are not accustomed to.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Jarrett Allen explains the challenges of integrating new players while managing injuries to teammates like Evan Mobley.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Jarrett Allen",
+      "timestamp": "07:03",
+      "summary_phrase": "Jarrett Allen on his defensive impact against Miami",
+      "names_mentioned": [],
+      "excerpt": "They have two bigs out there, they have two strong bigs that like to attack the rim.",
+      "quote": "They have two bigs out there, they have two strong bigs that like to attack the rim, that like to go out down there and body our smaller defenders. I think I am definitely missed in terms of my rim protection. I was defensive player of the year for a reason and we could have used them tonight.",
+      "text_blocks": [],
+      "start_seconds": 423,
+      "end_seconds": 445,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jarrett Allen on his absence: I think I am definitely missed in terms of my rim protection. I was defensive player of the year for a reason and we could have used them tonight.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen discusses his defensive impact and the team's struggle to defend Miami's big men.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Jarrett Allen",
+      "timestamp": "07:20",
+      "summary_phrase": "Jarrett Allen on the confusion regarding Giannis Antetokounmpo's playing time",
+      "names_mentioned": [
+        "Giannis"
+      ],
+      "excerpt": "A little confused. I mean we definitely planned for him to be out there for the beginning.",
+      "quote": "A little confused. I mean we definitely planned for him to be out there for the beginning of the game. I don't know exactly what happened, but it was definitely confusing.",
+      "text_blocks": [],
+      "start_seconds": 440,
+      "end_seconds": 452,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Jarrett Allen on the confusion regarding Giannis Antetokounmpo's playing time: We definitely planned for him to be out there for the beginning of the game. I don't know exactly what happened, but it was definitely confusing.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "CLE",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen expresses confusion regarding the availability of Giannis Antetokounmpo for the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Jarrett Allen",
+      "timestamp": "07:33",
+      "summary_phrase": "Jarrett Allen on Meleek Thomas's vocal leadership as a rookie",
+      "names_mentioned": [
+        "Meleek"
+      ],
+      "excerpt": "Incredibly rare. But the thing about that kid, he just wants to win.",
+      "quote": "Incredibly rare. But the thing about that kid, he just wants to win. He just wants to find the best way to impact the NBA team, not even necessarily get his own numbers, but just try to go out there and play basketball the right way. And I think that's what pushes him to be able to speak up in huddles when a lot of rookies wouldn't do it, speak up at the free throw line, tell us what we need to do. If you look at him, he's gathering us up before free throws. That's not something that you see normal, and that's just because he wants to play basketball the right way.",
+      "text_blocks": [],
+      "start_seconds": 453,
+      "end_seconds": 497,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Jarrett Allen on Meleek Thomas: If you look at him, he is gathering us up before free throws. That is not something that you see normal, and that is just because he wants to play basketball the right way.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Meleek Thomas"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jarrett Allen highlights the rarity of rookie Meleek Thomas taking a vocal leadership role in team huddles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Jarrett Allen",
+      "timestamp": "08:35",
+      "summary_phrase": "Jarrett Allen on how intensity helps the team recover from mistakes",
+      "names_mentioned": [],
+      "excerpt": "When you're out there and you're going at full effort, full speed, you can make a wrong decision.",
+      "quote": "When you're out there and you're going at full effort, full speed, you can make a wrong decision and still recover. And I think when you play with that intensity and that push that we did in the second half, that's what got the game close. I can't say that our offense or defense was top notch or was the best, but at the end of the day when the effort is there, you can make up for any mistake.",
+      "text_blocks": [],
+      "start_seconds": 515,
+      "end_seconds": 546,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jarrett Allen on team intensity: When you play with that intensity and that push that we did in the second half, that is what got the game close. When the effort is there, you can make up for any mistake.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen explains how playing with high intensity allows the team to recover from mistakes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Jarrett Allen",
+      "timestamp": "08:56",
+      "summary_phrase": "Jarrett Allen on the team's current record and standing",
+      "names_mentioned": [
+        "Kenny Atkinson"
+      ],
+      "excerpt": "Yes, I mean that's just the reality of our record, reality of our standings.",
+      "quote": "Yes, I mean that's just the reality of our record, reality of our standings, the reality of us being two games back from 500. But every team goes through struggles, especially we're going through struggles. You can look at Miami at the beginning of the season, they went through struggles. Every team has the time period where they need to figure it out. It's just it's our time period to figure it out.",
+      "text_blocks": [],
+      "start_seconds": 536,
+      "end_seconds": 564,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jarrett Allen on the Cavs record: Every team goes through struggles. You can look at Miami at the beginning of the season, they went through struggles. It is just our time period to figure it out.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen discusses the team's current record and compares their struggles to those faced by Miami earlier in the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Meleek Thomas",
+      "timestamp": "09:37",
+      "summary_phrase": "Meleek Thomas on the team's resilience and sticking together",
+      "names_mentioned": [],
+      "excerpt": "Just sticking together with all the guys that we got, never getting down.",
+      "quote": "Just sticking together with all the guys that we got, never getting down. It's a game of runs, so it's going, we're going to be up 15, down 13, down 11, up 11. So as long as we can stick together through all of that, we know that nine times out of ten we can get over that hump and get back either winning on the scoreboard or at least cut the game down by a few possessions.",
+      "text_blocks": [],
+      "start_seconds": 577,
+      "end_seconds": 607,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Meleek Thomas on team resilience: It is a game of runs, so it is going, we are going to be up 15, down 13, down 11, up 11. So as long as we can stick together through all of that, we know that nine times out of ten we can get over that hump.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Meleek Thomas discusses the importance of team resilience and sticking together during the fluctuations of a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Meleek Thomas",
+      "timestamp": "10:10",
+      "summary_phrase": "Meleek Thomas on the team's rebounding struggles against Miami",
+      "names_mentioned": [],
+      "excerpt": "Maybe games just all coming together, just the rebound.",
+      "quote": "Maybe games just all coming together, just the rebound. I mean they got brute forces in the paint, so it's difficult at times, especially if they're grabbing their own offensive rebound and kicking it out. Yeah, a couple difficult bounces, the ball bounced to, I mean, it was a whole bunch of different plays that could have amounted to it, but I feel like our process was right.",
+      "text_blocks": [],
+      "start_seconds": 610,
+      "end_seconds": 636,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Meleek Thomas on rebounding struggles: They got brute forces in the paint, so it is difficult at times, especially if they are grabbing their own offensive rebound and kicking it out.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Meleek Thomas reflects on the team's difficulties with rebounding against Miami's physical frontcourt.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 20,
+      "speaker": "Meleek Thomas",
+      "timestamp": "10:49",
+      "summary_phrase": "Meleek Thomas on the team's confidence and leadership",
+      "names_mentioned": [],
+      "excerpt": "Everything, because I install that same confidence in that each and every one of my teammates.",
+      "quote": "Everything, because I install that same confidence in that each and every one of my teammates. Some might not need it, but I feel like it's still amazing to hear from a guy who's first coming in, who's eager to help, eager to win, and just doing anything for the team, the team's benefit.",
+      "text_blocks": [],
+      "start_seconds": 649,
+      "end_seconds": 670,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Meleek Thomas on his leadership style: I install that same confidence in that each and every one of my teammates. I feel like it is still amazing to hear from a guy who is first coming in, who is eager to help, eager to win.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Meleek Thomas discusses his role in installing confidence in his teammates as a rookie.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "oIC8Lkw3O1U",
+  "url": "https://www.youtube.com/watch?v=oIC8Lkw3O1U",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-11-30T00:56:31Z",
+  "duration_seconds": 755,
+  "processed_at": "2026-11-30T01:56:37Z",
+  "run_id": "2026-11-30T0155Z-20utc",
+  "is_one_off": false
+}

@@ -1,0 +1,150 @@
+{
+  "video_title": "Jamahl Mosley | Pelicans vs. Trail Blazers Pregame Interview 11/29/26",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:06",
+      "summary_phrase": "Impact of Zylan Cheatham's injury on team rotation",
+      "names_mentioned": [
+        "Zylan Cheatham"
+      ],
+      "excerpt": "Yes, that will definitely change the rotation. Guys will bump in, bump out, quicker subs",
+      "quote": "Yes, that will definitely change the rotation. Guys will bump in, bump out, quicker subs, possibly just walking into a back-to-back. And that's one thing we're trying to be conscious of. When guys are playing on back-to-backs, three and four nights, five and seven nights, being able to get ahead of things so we have guys available for the long haul of the year. I think that's very important for us as an organization, for me as a coach, to know what we're dealing with walking into it versus being surprised at the last minute.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley confirms Zylan Cheatham's injury will force rotation changes tonight. The team is prioritizing player availability during this stretch of back to back games to ensure health for the long haul.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zylan Cheatham"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "injuries",
+          "coaching decisions"
+        ],
+        "context": "Head coach Jamahl Mosley discusses how Zylan Cheatham's injury will impact the team's rotation and substitution patterns.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:46",
+      "summary_phrase": "Defensive strategy against Trail Blazers' perimeter shooting",
+      "names_mentioned": [
+        "Abdia"
+      ],
+      "excerpt": "They're either going for the rim or they're going for the three ball.",
+      "quote": "They're either going for the rim or they're going for the three ball. And so our ability to try to make them play in that mid-range is going to be very important. Understanding when we help, how we help, knowing if a guy has a guy under control, that we can make sure that we're contesting from the side, but not shrinking all the way in to where we're giving up the wide open threes. But we also got to get there on the flight of the ball. On that pass, we've got to contest all shooters.",
+      "text_blocks": [],
+      "start_seconds": 46,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the defensive game plan against Portland is to force them into the mid range and avoid giving up wide open threes by contesting on the flight of the ball.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the defensive strategy for the upcoming game against the Trail Blazers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:22",
+      "summary_phrase": "Maintaining defensive intensity against Trail Blazers in the paint",
+      "names_mentioned": [],
+      "excerpt": "We're still going to try to get downhill as best as possible. That's what we do very well.",
+      "quote": "We're still going to try to get downhill as best as possible. That's what we do very well. So our being able to do that's got to be key. The second side of that is recognizing when that help comes, similarly to on the defensive end. When that help is there, you've got to be willing to spray it to open shooters. And when you're open, you've got to let it fly. I think the more you turn down shots and you don't make the good to great, the more they're able to collapse the defense again and now you're playing within a crowd when you don't need to be.",
+      "text_blocks": [],
+      "start_seconds": 82,
+      "end_seconds": 124,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the offensive approach tonight: we need to get downhill but be willing to spray it to open shooters when the help comes. Turning down shots allows the defense to collapse.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley describes the offensive approach the team needs to take against the Trail Blazers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:01",
+      "summary_phrase": "Herb Jones's defensive impact and value to the team",
+      "names_mentioned": [
+        "Herb Jones"
+      ],
+      "excerpt": "He's a guy that is just a silent assassin in the way that he goes about his business.",
+      "quote": "I can't say enough about Herb and what he does and what he means to this team. He's a guy that is just a silent assassin in the way that he goes about his business. He doesn't need shots, doesn't look for shots, but he's willing to take on the best players every single night, knows how to guard them, takes pride in it. The small plays, you think about the end of the game, that he comes up with that loose ball, gets knocked over, gets the one free throw at the end of the game. Like those small pieces are keys to the game. And we've told him time and time again how important he is to this team and the way that we're going to defend night in and night out.",
+      "text_blocks": [],
+      "start_seconds": 121,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jamahl Mosley calls Herb Jones a silent assassin. He says Herb does not need shots to impact the game and takes pride in guarding the best players every single night.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Herb Jones"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamahl Mosley praises Herb Jones for his defensive contributions and overall value to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "PvluqNSv8Fs",
+  "url": "https://www.youtube.com/watch?v=PvluqNSv8Fs",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-11-29T22:12:14Z",
+  "duration_seconds": 177,
+  "processed_at": "2026-11-30T01:56:52Z",
+  "run_id": "2026-11-30T0155Z-20utc",
+  "is_one_off": false
+}

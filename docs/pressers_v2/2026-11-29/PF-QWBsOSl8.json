@@ -1,0 +1,187 @@
+{
+  "video_title": "Jusuf Nurkić talks about the win, making an impact with the young guys vs. Suns",
+  "speakers_seen": [
+    "Jusuf Nurkić"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jusuf Nurkić",
+      "timestamp": "00:15",
+      "summary_phrase": "Jusuf Nurkić on the frustration of his preseason injury and letting the team down",
+      "names_mentioned": [],
+      "excerpt": "I personally felt when I got injured the first preseason game, then I let down everyone.",
+      "quote": "I personally felt when I got injured the first preseason game, then I let down everyone. Like ownership, front office, coaches, my teammate. I know how much I want to be out there, how much I can help, and when I got injured, especially didn't know how long it will take. But yeah, it feels sucks, just being on the sideline and trying to talk.",
+      "start_seconds": 15,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 7,
+      "social_post": "Jusuf Nurkic opens up about his preseason injury and the guilt he felt letting the team down saying it feels sucks just being on the sideline and trying to talk",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX",
+          "UTA"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jusuf Nurkić discusses his feelings regarding his preseason injury and the impact it had on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jusuf Nurkić",
+      "timestamp": "02:34",
+      "summary_phrase": "Jusuf Nurkić on his playmaking role and team-first mentality",
+      "names_mentioned": [
+        "Josh Green"
+      ],
+      "excerpt": "I always been like they never been selfish player in my life, my whole, off the floor.",
+      "quote": "I don't know about evolution because I felt I always been like they never been selfish player in my life, my whole, off the floor, on the court. I know there's some words out there that I trying to be, but I'm a pass first and trying to, especially with the group we have right now, with the young guys. Even Josh Green, people probably watch stats and they be like, yeah, whatever, but he doing some crazy good stuff for us, like defensively. He guarding best players every night pretty much, and that's hard thing to do in NBA.",
+      "start_seconds": 154,
+      "end_seconds": 192,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jusuf Nurkic praises Josh Green for his defensive impact noting that while people look at stats he is doing some crazy good stuff for us guarding the best players every night",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Josh Green"
+        ],
+        "teams": [
+          "PHX",
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jusuf Nurkić discusses his playmaking role and praises the defensive contributions of his teammate Josh Green.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jusuf Nurkić",
+      "timestamp": "04:12",
+      "summary_phrase": "Jusuf Nurkić on his relationship with his coach and team trust",
+      "names_mentioned": [],
+      "excerpt": "I never had a coach like that to be able to see, to recognize the skill set.",
+      "quote": "I never had a coach like that to be able to see, to recognize the skill set that I have. And that necessary is one way, I can do multiple things and I like I said, I will trying to do whatever to help team win and I don't need the spotlight to be seen, whatever. At the end of the day, we have a goal to to get better and I think start for us when we get healthy, but we not waiting these people to get healthy to start winning and to play winning basketball.",
+      "start_seconds": 252,
+      "end_seconds": 289,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jusuf Nurkic says he has never had a coach who recognizes his skill set like his current one and emphasizes he does not need the spotlight to help the team win",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX",
+          "UTA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jusuf Nurkić talks about his relationship with his coach and his willingness to adapt his game to help the team win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jusuf Nurkić",
+      "timestamp": "06:41",
+      "summary_phrase": "Jusuf Nurkić on the team's need for injured players to return",
+      "names_mentioned": [
+        "JJ",
+        "Lowry"
+      ],
+      "excerpt": "What we trying to do is basically involve JJ and Lowry and we need them back.",
+      "quote": "We sitting, we have on the bench or in the close, 100 plus million waiting. That's a pretty much the whole cap, right? And what we trying to do is basically involve JJ and Lowry and we need them back and we just trying to hold. That's kind of biggest message.",
+      "start_seconds": 401,
+      "end_seconds": 421,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Jusuf Nurkic notes the Suns are currently missing over 100 million in salary due to injuries saying we need them back and we are just trying to hold",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Josh Jackson",
+          "Kyle Lowry"
+        ],
+        "teams": [
+          "PHX",
+          "UTA"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jusuf Nurkić explains the team's need for injured players to return to the lineup to help the team's performance.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jusuf Nurkić",
+      "timestamp": "07:31",
+      "summary_phrase": "Jusuf Nurkić on the leadership of Josh Green and Josh Okogie",
+      "names_mentioned": [
+        "Josh Green",
+        "Josh Okogie"
+      ],
+      "excerpt": "They bring us what how we supposed to look at the at the wing.",
+      "quote": "They bring us what how we supposed to look at the at the wing, like how we supposed to compete, like when you see your teammate, your dive and and play defense certain way, like give up, even if you foul out, like I take that, like you play hard. For us, to be successful, we are almost got to be perfect, like you can't have that, like we said, we lost the games in span of 30 or minute or two minutes. Good teams going to take advantage of that.",
+      "start_seconds": 451,
+      "end_seconds": 486,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jusuf Nurkic on the team identity saying for us to be successful we almost got to be perfect because good teams are going to take advantage of any lapses",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Josh Green",
+          "Josh Okogie"
+        ],
+        "teams": [
+          "PHX",
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jusuf Nurkić highlights the defensive leadership and intensity provided by teammates Josh Green and Josh Okogie.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "PF-QWBsOSl8",
+  "url": "https://www.youtube.com/watch?v=PF-QWBsOSl8",
+  "channel_team": "Utah Jazz",
+  "published": "2026-11-30T01:23:47Z",
+  "duration_seconds": 509,
+  "processed_at": "2026-11-30T01:55:55Z",
+  "run_id": "2026-11-30T0155Z-20utc",
+  "is_one_off": false
+}

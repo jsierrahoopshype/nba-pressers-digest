@@ -1,0 +1,201 @@
+{
+  "video_title": "Brandin Podziemski states Warriors need ‘special intensity’ | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Brandin Podziemski",
+    "Zena Keita"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Brandin Podziemski",
+      "speakers": [
+        "Unidentified reporter",
+        "Brandin Podziemski"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Brandin Podziemski on improving the Warriors' start to games",
+      "names_mentioned": [
+        "Brandin Podziemski",
+        "Zena Keita"
+      ],
+      "excerpt": "just a special intensity, special focus, dialed in from the tip off",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Thinking about the way that you guys closed out Portland, you led in those last three quarters. What is it going to take to be able to come in here and start from opening tip like that?"
+        },
+        {
+          "speaker": "Brandin Podziemski",
+          "text": "Just a special intensity, special focus, dialed in from the tip off, and not spotting teams any unnecessary points. And if we do that, I think we have a good chance."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 26,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Brandin Podziemski says the Warriors need to bring a special intensity and focus from the opening tip to stop spotting teams unnecessary points early in games.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski discusses the need for better focus and intensity at the start of games following a win against Portland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Brandin Podziemski",
+      "speakers": [
+        "Unidentified reporter",
+        "Brandin Podziemski"
+      ],
+      "timestamp": "00:27",
+      "summary_phrase": "Brandin Podziemski on his role and attacking the paint",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Jimmy"
+      ],
+      "excerpt": "my main focus is just been how many times a game can I touch the paint",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What do you feel like when you got the ball in your hands more, especially with the absence of Stephen?"
+        },
+        {
+          "speaker": "Brandin Podziemski",
+          "text": "I think my main focus is just been how many times a game can I touch the paint. And I know for us we don't have as many guys, but Stephen and Jimmy out, that touch the paint a lot. And so we're just trying to make up for that collectively. And so for me, with that first group, I try to touch the paint and get guys rhythm shots. And it's funny how it works, when you do that for other people, it usually comes back around, which probably leads to the five field goals."
+        }
+      ],
+      "start_seconds": 27,
+      "end_seconds": 72,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "With Stephen Curry out of the lineup, Brandin Podziemski says his main focus is touching the paint to create rhythm shots for his teammates.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski explains his focus on paint touches to compensate for the absence of Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Brandin Podziemski",
+      "speakers": [
+        "Unidentified reporter",
+        "Brandin Podziemski"
+      ],
+      "timestamp": "00:59",
+      "summary_phrase": "Brandin Podziemski on developing chemistry with Charles Bassey",
+      "names_mentioned": [
+        "Charles Bassey",
+        "Trace"
+      ],
+      "excerpt": "I'm still starting to get used to playing with a guy who can catch lobs above the rim",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Thinking about the way you touch the paint, but there's someone else that's touching the paint and it's working really well with you. Charles Bassey. What are y'all developing in a two-man game?"
+        },
+        {
+          "speaker": "Brandin Podziemski",
+          "text": "We discuss a lot of things. The only lob threat I've played with here is Trace, and he didn't really play as much. And so I'm still starting to get used to playing with a guy who can catch lobs above the rim. A lot of my work my first couple years were like pocket passes and stuff on the ground. So now just getting accustomed to him, what footwork he likes to catch lobs off of, where he feels most comfortable on the floor. So continuous collaboration on that part, and we found a little bit of a group, I would say."
+        }
+      ],
+      "start_seconds": 59,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Brandin Podziemski is adjusting to playing with a lob threat in Charles Bassey, noting that he is still learning the footwork and spots where his new teammate is most comfortable.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Charles Bassey",
+          "Trayce Jackson-Davis"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandin Podziemski discusses his developing chemistry and two-man game with teammate Charles Bassey.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Brandin Podziemski",
+      "speakers": [
+        "Unidentified reporter",
+        "Brandin Podziemski"
+      ],
+      "timestamp": "01:39",
+      "summary_phrase": "Brandin Podziemski on the Warriors' home-road performance disparity",
+      "names_mentioned": [],
+      "excerpt": "the intensity we've had here at home to start games has been a little bit better",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "All right, well let's talk about the fact that you guys are home. You have a great home record here. Road has been a struggle. How do you bring that here into Chase Center?"
+        },
+        {
+          "speaker": "Brandin Podziemski",
+          "text": "It's just the intensity we've had here at home to start games has been a little bit better. Obviously having a home crowd helps with us and gives us a little bit more confidence at home. But it's the same thing, the intensity and focus needs to be there regardless here or our way."
+        }
+      ],
+      "start_seconds": 99,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Brandin Podziemski acknowledges the Warriors home road disparity but insists the team needs to maintain the same intensity and focus regardless of the venue.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski addresses the difference in performance between home and road games for the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "40Hi2NJGU8M",
+  "url": "https://www.youtube.com/watch?v=40Hi2NJGU8M",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-11-30T01:36:52Z",
+  "duration_seconds": 127,
+  "processed_at": "2026-11-30T01:55:49Z",
+  "run_id": "2026-11-30T0155Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

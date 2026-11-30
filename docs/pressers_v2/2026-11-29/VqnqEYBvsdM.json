@@ -1,0 +1,218 @@
+{
+  "video_title": "Mitch Johnson on Spurs Being Connected in Win vs. Celtics",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:13",
+      "summary_phrase": "Victor Wembanyama's rare combination of talent and high-level execution",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "a very rare combination of just a men's talent, high-level execution, a attention to detail",
+      "quote": "It is a very rare combination of just a men's talent, high-level execution, a attention to detail in a variety of aspects of his game that are so unique that the more focus he puts in with the nuance of screening, angles, where to catch the ball, how to manipulate this, where to dictate that with his teammates, with the opponents, with the different substitution patterns and alignments on the court, he is continuing to figure out all these different ways to take advantage of the picture in front of him on both sides of the ball, and he is maturing rapidly with his processing.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on Victor Wembanyama: He is continuing to figure out all these different ways to take advantage of the picture in front of him on both sides of the ball and he is maturing rapidly with his processing.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the unique talent and rapid maturation of Victor Wembanyama during a media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:28",
+      "summary_phrase": "Victor Wembanyama's development and comfort with his mid-range game",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I think he's settled into it. I think there's been much ado in the first four years",
+      "quote": "I think he's settled into it. I think there's been much ado in the first four years of his career about him being around the rim and his threes and I think that mid-range is a big part of his game. I know that sometimes is a lightning rod word used in our sport, but that's still a big base of his offense and where he can play because it also allows him to play uphill with his teammates or a lot of times out of empty corners and so just changes again the environment that he can take advantage of.",
+      "text_blocks": [],
+      "start_seconds": 148,
+      "end_seconds": 187,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mitch Johnson says the mid-range game is a big part of Victor Wembanyama's offense and where he can play because it allows him to play uphill with his teammates.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains how Victor Wembanyama has integrated his mid-range game into the team's offensive system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:15",
+      "summary_phrase": "Stephen Curry's evolution and patience in initiating offense",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "being able to be as aggressive and as in attack mode as he is at all times",
+      "quote": "Just a very reasonable amount of growth in terms of being able to be as aggressive and as in attack mode as he is at all times while also continuing to become more patient and more understanding of execution and allowing the ball and the action and making the play breathe at times because the ball will find him back or he is going to get back into it. I have said this before, I think Stephen Curry is in more direct action than any player I watch. It is rare air, not calling him other people, but in my time in this league, he is just in the action all the time of who he guards and what he does on the other end.",
+      "text_blocks": [],
+      "start_seconds": 195,
+      "end_seconds": 243,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Mitch Johnson on Stephen Curry: I think he is in more direct action than any player I watch. It is rare air.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "SAS",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson praises the offensive patience and constant activity of Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "04:41",
+      "summary_phrase": "Victor Wembanyama's growth and comfort in high-post positioning",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I think us coaches have put the guys in better environments and situations.",
+      "quote": "I don't want to be too cliché here, but I think us coaches have put the guys in better environments and situations. I think Victor Wembanyama has done a better job at getting catches and doing the things that he can do to get the ball and I think his teammates are doing a better job at trying to get him the ball. I know that's not high-level jargon for you, but I do think it's a combination of those things.",
+      "text_blocks": [],
+      "start_seconds": 281,
+      "end_seconds": 312,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on getting Victor Wembanyama the ball: I think Victor has done a better job at getting catches and his teammates are doing a better job at trying to get him the ball.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson credits coaching adjustments and improved team chemistry for Victor Wembanyama getting better scoring opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "05:26",
+      "summary_phrase": "Dylan Harper's return from injury and performance",
+      "names_mentioned": [
+        "Dylan Harper"
+      ],
+      "excerpt": "He was pretty sharp for being out.",
+      "quote": "It appears so. He was pretty sharp for being out.",
+      "text_blocks": [],
+      "start_seconds": 326,
+      "end_seconds": 331,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on Dylan Harper returning from injury: He was pretty sharp for being out.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan Harper"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson comments on Dylan Harper's performance following his return from an injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "06:16",
+      "summary_phrase": "Mitch Johnson on the difficulty of describing Victor Wembanyama's unique impact",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I don't want to take it for granted and I don't want to downplay it.",
+      "quote": "I don't want to take it for granted and I don't want to downplay it. It does feel at times you just kind of we normalize things that maybe we shouldn't and at times it's not used always in sport, but I think he is a rare case that sometimes I have to get away from the game in the moment to understand really what I just saw or some of the things that he does and I think the combination of some of the fundamental simple things that he does can be as wow as some of the rare air of just his unique body composition and all the things that come with it, but it's a different emotion that sometimes is hard to describe.",
+      "text_blocks": [],
+      "start_seconds": 376,
+      "end_seconds": 422,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Mitch Johnson on Victor Wembanyama: Sometimes I have to get away from the game in the moment to understand really what I just saw.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on the difficulty of fully appreciating the unique impact Victor Wembanyama has on the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "VqnqEYBvsdM",
+  "url": "https://www.youtube.com/watch?v=VqnqEYBvsdM",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-11-30T00:50:48Z",
+  "duration_seconds": 422,
+  "processed_at": "2026-11-30T01:56:31Z",
+  "run_id": "2026-11-30T0155Z-20utc",
+  "is_one_off": false
+}
