@@ -1,0 +1,182 @@
+{
+  "video_title": "Can You Beat Richard Jefferson at Thanksgiving Hoops Trivia?",
+  "speakers_seen": [
+    "Allie Clifton",
+    "Richard Jefferson",
+    "Kendrick Perkins",
+    "Channing Frye"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Richard Jefferson",
+      "speakers": [
+        "Richard Jefferson",
+        "Kendrick Perkins"
+      ],
+      "timestamp": "02:21",
+      "summary_phrase": "Debating if Dennis Rodman won a title with the Lakers",
+      "names_mentioned": [
+        "Dennis Rodman",
+        "Shaq",
+        "Isaiah Thomas"
+      ],
+      "excerpt": "He didn't win with the Shaq Lakers. No, you lost. You lost.",
+      "text_blocks": [
+        {
+          "speaker": "Kendrick Perkins",
+          "text": "The first player to win titles with three franchises: Isaiah's Pistons, Jordan's Bulls and Shaq's Lakers. Oh, Dennis Rodman."
+        },
+        {
+          "speaker": "Richard Jefferson",
+          "text": "No, he didn't win with the Shaq Lakers. No, you lost. You lost. He didn't win with the Shaq Lakers."
+        }
+      ],
+      "start_seconds": 141,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Richard Jefferson and Kendrick Perkins debate Dennis Rodman's career history, specifically whether he won a championship with the Shaq era Lakers.",
+      "team": "Road Trippin"
+    },
+    {
+      "rank": 2,
+      "speaker": "Richard Jefferson",
+      "speakers": [
+        "Richard Jefferson",
+        "Channing Frye"
+      ],
+      "timestamp": "03:13",
+      "summary_phrase": "Identifying the player who won titles with Jordan and Duncan",
+      "names_mentioned": [
+        "Michael Jordan",
+        "Tim Duncan",
+        "Steve Kerr"
+      ],
+      "excerpt": "Steve Kerr. No, you didn't hit the buzzer. She said it. I need the buzzer.",
+      "text_blocks": [
+        {
+          "speaker": "Channing Frye",
+          "text": "He won titles as a player alongside both Michael Jordan and Tim Duncan."
+        },
+        {
+          "speaker": "Richard Jefferson",
+          "text": "Steve Kerr. No, you didn't hit the buzzer. She said it. I need the buzzer."
+        }
+      ],
+      "start_seconds": 193,
+      "end_seconds": 204,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Richard Jefferson and Channing Frye test their trivia knowledge on which players won championships alongside both Michael Jordan and Tim Duncan.",
+      "team": "Road Trippin"
+    },
+    {
+      "rank": 3,
+      "speaker": "Richard Jefferson",
+      "speakers": [
+        "Richard Jefferson",
+        "Kendrick Perkins"
+      ],
+      "timestamp": "05:01",
+      "summary_phrase": "Identifying the coach who said don't underestimate a champion",
+      "names_mentioned": [
+        "Rudy Tomjanovich"
+      ],
+      "excerpt": "Don't ever underestimate the heart of a champion.",
+      "text_blocks": [
+        {
+          "speaker": "Richard Jefferson",
+          "text": "Rudy Tomjanovich. You didn't hit your buzzer. You didn't hit your buzzer."
+        },
+        {
+          "speaker": "Kendrick Perkins",
+          "text": "I said it rooted to you. That's your fault, hit your buzzer."
+        }
+      ],
+      "start_seconds": 301,
+      "end_seconds": 310,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Richard Jefferson and Kendrick Perkins discuss Rudy Tomjanovich and his famous quote about never underestimating the heart of a champion.",
+      "team": "Road Trippin"
+    },
+    {
+      "rank": 4,
+      "speaker": "Richard Jefferson",
+      "speakers": [
+        "Richard Jefferson",
+        "Channing Frye"
+      ],
+      "timestamp": "05:33",
+      "summary_phrase": "Identifying Larry Brown as the coach who played the right way",
+      "names_mentioned": [
+        "Larry Brown"
+      ],
+      "excerpt": "I was the first one to say play the right way.",
+      "text_blocks": [
+        {
+          "speaker": "Richard Jefferson",
+          "text": "Larry Brown."
+        },
+        {
+          "speaker": "Channing Frye",
+          "text": "Come on. I don't move that fast."
+        }
+      ],
+      "start_seconds": 333,
+      "end_seconds": 338,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Richard Jefferson and Channing Frye identify Larry Brown during a trivia segment.",
+      "team": "Road Trippin"
+    },
+    {
+      "rank": 5,
+      "speaker": "Richard Jefferson",
+      "speakers": [
+        "Richard Jefferson",
+        "Kendrick Perkins"
+      ],
+      "timestamp": "07:53",
+      "summary_phrase": "Debating the 1949 NBA game between Syracuse and Indiana",
+      "names_mentioned": [
+        "Butler"
+      ],
+      "excerpt": "No, it's NBA, bro. So what, Syracuse beat the Indiana team.",
+      "text_blocks": [
+        {
+          "speaker": "Kendrick Perkins",
+          "text": "Butler."
+        },
+        {
+          "speaker": "Richard Jefferson",
+          "text": "No, it's NBA, bro. So what, Syracuse beat the Indiana team."
+        }
+      ],
+      "start_seconds": 473,
+      "end_seconds": 478,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Richard Jefferson and Kendrick Perkins discuss an old 1949 NBA game between Syracuse and Indiana.",
+      "team": "Road Trippin"
+    }
+  ],
+  "content_type": "podcast",
+  "content_type_source": "yt-quotes rotation",
+  "source": "hoopshype-yt-quotes",
+  "format": "ytq-1",
+  "video_id": "rqICT2PtcFE",
+  "url": "https://www.youtube.com/watch?v=rqICT2PtcFE",
+  "channel_team": "Road Trippin",
+  "published": "2026-11-30T18:09:15Z",
+  "duration_seconds": 607,
+  "processed_at": "2026-11-30T23:28:27Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}

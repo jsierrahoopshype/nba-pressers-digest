@@ -1,5 +1,7 @@
 # NBA Pressers — 2026-11-28
 
+[One-offs](oneoffs.md)
+
 # Best of the best
 
 **1. Ime Udoka — "Hopefully just one. I don't think he took a bump or anything, just some soreness" — Ime Udoka provides update on Steven Adams' injury status** [02:34](https://www.youtube.com/watch?v=1XHlMp_rjdo&t=154s)

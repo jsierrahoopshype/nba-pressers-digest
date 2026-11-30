@@ -1,6 +1,6 @@
 # NBA Pressers — 2026-11-30
 
-[One-offs](oneoffs.md)
+[Podcasts & shows](podcasts.md) · [One-offs](oneoffs.md)
 
 # Best of the best
 
@@ -22,7 +22,17 @@ From: [Micha Nori Postgame Interview \| Portland Trail Blazers 112,  New Orleans
 
 <small>[Clip it](presserclips://clip?v=SUcHyEu0fuI&t=123&q=4) · [Send to Slack](presserclips://clip?v=SUcHyEu0fuI&t=123&q=4&slack=1)</small>
 
-**3. Scottie Barnes — "I think he's really great at taking criticism or watching the film and then seeing what he's doing wrong." — Scottie Barnes on his growing chemistry with Immanuel Quickley** [03:11](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=191s)
+**3. Nick Nurse — "I think they're both going to be available tomorrow." — Nick Nurse provides update on Joel Embiid and LeBron James availability** [04:02](https://www.youtube.com/watch?v=psSuuhpJybM&t=242s)
+
+Nick Nurse: "I think they're both going to be available tomorrow. I'll give you that info here in a little bit. I think they're working that out right now, but they were both in practice today."
+
+[https://www.youtube.com/watch?v=psSuuhpJybM&t=242s](https://www.youtube.com/watch?v=psSuuhpJybM&t=242s)
+
+From: [Philadelphia 76ers Practice Media Availability 🎙️ \| Coach Nurse \| 11.30.26](https://www.youtube.com/watch?v=psSuuhpJybM) · *Philadelphia 76ers*
+
+<small>[Clip it](presserclips://clip?v=psSuuhpJybM&t=242&q=3) · [Send to Slack](presserclips://clip?v=psSuuhpJybM&t=242&q=3&slack=1)</small>
+
+**4. Scottie Barnes — "I think he's really great at taking criticism or watching the film and then seeing what he's doing wrong." — Scottie Barnes on his growing chemistry with Immanuel Quickley** [03:11](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=191s)
 
 Scottie Barnes: "I think every day we're just still building. You know, I think he's really great at taking criticism or watching the film and then seeing what he's doing wrong. And then he's he likes to be accountable. Even when I'm saying something and I'm not in the great a great mood or I don't say things in a great tone, he's like, 'Yo, just come to me and talk to me.' Right there in that moment. I think he's great at that and that's not what that's not what you see from a lot of guys. So with him being able to be vulnerable and being able to take accountability, I think it just helps us build so much."
 
@@ -32,7 +42,7 @@ From: [Scottie Barnes \| Post Game vs Denver Nuggets \| November 29, 2026](https
 
 <small>[Clip it](presserclips://clip?v=GjOZIGK1Rqo&t=191&q=5) · [Send to Slack](presserclips://clip?v=GjOZIGK1Rqo&t=191&q=5&slack=1)</small>
 
-**4. Yaxel Lendeborg — "I have always been super giddy, super happy. I just try to be the light in every room." — Yaxel Lendeborg on maintaining a positive mindset** [01:55](https://www.youtube.com/watch?v=pfgXUvi55a8&t=115s)
+**5. Yaxel Lendeborg — "I have always been super giddy, super happy. I just try to be the light in every room." — Yaxel Lendeborg on maintaining a positive mindset** [01:55](https://www.youtube.com/watch?v=pfgXUvi55a8&t=115s)
 
 Yaxel Lendeborg: "I am just trying to get back to who I am as a person. I have always been super giddy, super happy. I just try to be the light in every room. I have not been doing that for the past two or three weeks since Steph was out. It felt like two years, but I am just trying to get back to who I am. I feel like I play my best when that is happening."
 
@@ -40,7 +50,7 @@ Yaxel Lendeborg: "I am just trying to get back to who I am as a person. I have a
 
 From: [Yaxel Lendeborg focused on mental game after Warriors' win \| NBC Sports Bay Area](https://www.youtube.com/watch?v=pfgXUvi55a8) · *Golden State Warriors*
 
-**5. Steve Kerr — "We knew we were shorthanded already with Jimmy and Moses out, Klay Thompson's situation." — Steve Kerr on Stephen Curry's status and team resilience** [01:53](https://www.youtube.com/watch?v=HEyL37iy5rs&t=113s)
+**6. Steve Kerr — "We knew we were shorthanded already with Jimmy and Moses out, Klay Thompson's situation." — Steve Kerr on Stephen Curry's status and team resilience** [01:53](https://www.youtube.com/watch?v=HEyL37iy5rs&t=113s)
 
 Steve Kerr: "We knew we were shorthanded already with **Jimmy** and **Moses** out, **Klay Thompson**'s situation. So when **Stephen Curry** went out, obviously being severely shorthanded, it was a matter of hanging in there and that's what our guys are doing. We're hoping that **Stephen Curry** could be available for that New Orleans game, but we don't know yet."
 
@@ -48,7 +58,7 @@ Steve Kerr: "We knew we were shorthanded already with **Jimmy** and **Moses** ou
 
 From: [Steve Kerr reveals Warriors messed up final play in late win \| NBC Sports Bay Area](https://www.youtube.com/watch?v=HEyL37iy5rs) · *Golden State Warriors*
 
-**6. Gui Santos — "Just to know that Steph is almost back with us is a whole different confidence for everybody." — Gui Santos on the importance of Steph Curry's return** [04:51](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=291s)
+**7. Gui Santos — "Just to know that Steph is almost back with us is a whole different confidence for everybody." — Gui Santos on the importance of Steph Curry's return** [04:51](https://www.youtube.com/watch?v=kxQ3Wq2dSGE&t=291s)
 
 Gui Santos: "Just to know that Steph is almost back with us is a whole different confidence for everybody because we know the danger that he brings to the game. So for us, when we have a good three wins and one loss in the last four games and we have Steph coming back, that's a good direction for us."
 
@@ -56,7 +66,7 @@ Gui Santos: "Just to know that Steph is almost back with us is a whole different
 
 From: [Gui Santos explains approach on buzzer-beater for Warriors’ win \| NBC Sports Bay Area](https://www.youtube.com/watch?v=kxQ3Wq2dSGE) · *Golden State Warriors*
 
-**7. Karl-Anthony Towns — "I think he's doing a great job of not looking out of place, looking like he belongs out there" — Karl-Anthony Towns on the development and confidence of Pacome Dadiet** [04:32](https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s)
+**8. Karl-Anthony Towns — "I think he's doing a great job of not looking out of place, looking like he belongs out there" — Karl-Anthony Towns on the development and confidence of Pacome Dadiet** [04:32](https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s)
 
 Karl-Anthony Towns: "I think he's doing a great job of not looking out of place, looking like he belongs out there and playing with the confidence that he belongs out there. And that's a testament to a young fellow. That's one of the hardest hurdles to get over first is to play like you know you're supposed to be out there, and that's what he does."
 
@@ -66,7 +76,7 @@ From: [Karl-Anthony Towns and OG Anunoby Postgame Media \| November 29, 2026](ht
 
 <small>[Clip it](presserclips://clip?v=JgzZS49GPMU&t=272&q=5) · [Send to Slack](presserclips://clip?v=JgzZS49GPMU&t=272&q=5&slack=1)</small>
 
-**8. Brandin Podziemski — "We actually ran it completely wrong. A bunch of us were confused out there." — Brandin Podziemski explains the execution of the final game-winning play** [00:15](https://www.youtube.com/watch?v=4FXEo5SaHKU&t=15s)
+**9. Brandin Podziemski — "We actually ran it completely wrong. A bunch of us were confused out there." — Brandin Podziemski explains the execution of the final game-winning play** [00:15](https://www.youtube.com/watch?v=4FXEo5SaHKU&t=15s)
 
 **Zena Keita:** "It came down to the last second. Break down that play where **Gui Santos** gets a wide open layup."
 
@@ -76,7 +86,7 @@ From: [Karl-Anthony Towns and OG Anunoby Postgame Media \| November 29, 2026](ht
 
 From: [Brandin Podziemski reveals Warriors' play call before game-winner \| NBC Sports Bay Area](https://www.youtube.com/watch?v=4FXEo5SaHKU) · *Golden State Warriors*
 
-**9. Charles Bassey — "those guys we bring a different energy to the team. We young guys, so it's like" — Charles Bassey on the energy of the Warriors' young core** [00:06](https://www.youtube.com/watch?v=57TbV11w21g&t=6s)
+**10. Charles Bassey — "those guys we bring a different energy to the team. We young guys, so it's like" — Charles Bassey on the energy of the Warriors' young core** [00:06](https://www.youtube.com/watch?v=57TbV11w21g&t=6s)
 
 **Unidentified reporter:** "The three double-double scores were you, **Jaxson Hayes**, and **Brandin Podziemski**. Young guys on the team, new guys on the team. What does it mean to you to have you all fueling this comeback win over the Clippers?"
 
@@ -86,7 +96,7 @@ From: [Brandin Podziemski reveals Warriors' play call before game-winner \| NBC 
 
 From: [Charles Bassey recaps double-double night in Warriors’ win \| NBC Sports Bay Area](https://www.youtube.com/watch?v=57TbV11w21g) · *Golden State Warriors*
 
-**10. Ja Morant — "we got a lot of questions about having the depth we had and now they see why" — Ja Morant on the depth of the Portland Trail Blazers roster** [00:57](https://www.youtube.com/watch?v=8scUNkycSPA&t=57s)
+**11. Ja Morant — "we got a lot of questions about having the depth we had and now they see why" — Ja Morant on the depth of the Portland Trail Blazers roster** [00:57](https://www.youtube.com/watch?v=8scUNkycSPA&t=57s)
 
 Ja Morant: "It's good. We got a lot of questions about having the depth we had and now they see why it's good for us. Guys can always step up and come deliver any night for us to go out and get a win. Those two played big time and I didn't feel right not having their back, so I had to pick it up a little bit as well."
 
@@ -96,7 +106,7 @@ From: [Ja Morant Postgame Interview \| Portland Trail Blazers 112,  New Orleans 
 
 <small>[Clip it](presserclips://clip?v=8scUNkycSPA&t=57&q=2) · [Send to Slack](presserclips://clip?v=8scUNkycSPA&t=57&q=2&slack=1)</small>
 
-**11. Wendell Carter Jr. — "I really like where our group's at and where we're turning." — Wendell Carter Jr. credits the team's defensive intensity and big men for the win** [03:28](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=208s)
+**12. Wendell Carter Jr. — "I really like where our group's at and where we're turning." — Wendell Carter Jr. credits the team's defensive intensity and big men for the win** [03:28](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=208s)
 
 Wendell Carter Jr.: "I think that we are finding something on the defensive end especially with our two bigs, **Wendell** and **Goga** giving us a lift, **Vucevic**, **Franz** obviously a killer. So I really like where our group's at and where we're turning."
 
@@ -106,7 +116,7 @@ From: [POSTGAME SOUND: ORLANDO MAGIC VS. DETROIT PISTONS \| COACH SWEENEY, BANE 
 
 <small>[Clip it](presserclips://clip?v=FaLmvL8yi9g&t=208&q=4) · [Send to Slack](presserclips://clip?v=FaLmvL8yi9g&t=208&q=4&slack=1)</small>
 
-**12. Rudy Gobert — "I think he got a little too much tonight" — Rudy Gobert on Zion Williamson's performance** [02:40](https://www.youtube.com/watch?v=I_U4zieGSQQ&t=160s)
+**13. Rudy Gobert — "I think he got a little too much tonight" — Rudy Gobert on Zion Williamson's performance** [02:40](https://www.youtube.com/watch?v=I_U4zieGSQQ&t=160s)
 
 Rudy Gobert: "I think he got a little too much tonight. He obviously has the ball in his hands a lot, but I feel like we picked it up. First quarter, we let him get going. He got to the line a lot too early in the game. Definitely we can do a better job on him as a team."
 
@@ -116,7 +126,17 @@ From: [“Ball Movement Was Great & Defensive Rotations Were Key.” \| Rudy Gob
 
 <small>[Clip it](presserclips://clip?v=I_U4zieGSQQ&t=160&q=5) · [Send to Slack](presserclips://clip?v=I_U4zieGSQQ&t=160&q=5&slack=1)</small>
 
-**13. Zyon Pullin — "I think he's been doing it all year. He takes what the game gives him." — Zyon Pullin on the consistent impact of teammate Anthony Edwards** [01:52](https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=112s)
+**14. Nate Ament — "he's trusted me to guard a lot of the better players in the league." — Nate Ament on defensive development and coaching trust** [02:35](https://www.youtube.com/watch?v=QGmM44a7d18&t=155s)
+
+Nate Ament: "A big thing with us, with me and him, is just he's trusted me to guard a lot of the better players in the league, a lot of the stars. So, just bringing that fight to them. He knows that I'm capable, but he's just trying to give me all the tips and tricks to how I can be a better defender and help this team get stops on the defensive end, and then also just my rebounding and all the little things that he knows that if I focus on those things, the rest will come."
+
+[https://www.youtube.com/watch?v=QGmM44a7d18&t=155s](https://www.youtube.com/watch?v=QGmM44a7d18&t=155s)
+
+From: [Nate Ament Media Availability \| 11.30.26](https://www.youtube.com/watch?v=QGmM44a7d18) · *Milwaukee Bucks*
+
+<small>[Clip it](presserclips://clip?v=QGmM44a7d18&t=155&q=3) · [Send to Slack](presserclips://clip?v=QGmM44a7d18&t=155&q=3&slack=1)</small>
+
+**15. Zyon Pullin — "I think he's been doing it all year. He takes what the game gives him." — Zyon Pullin on the consistent impact of teammate Anthony Edwards** [01:52](https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=112s)
 
 Zyon Pullin: "I think he's been doing it all year. He takes what the game gives him. He's aggressive, he's himself out there. I think definitely lean on him in this, with guys being injured and stuff like that. I think he's been coming up big for us."
 
@@ -126,7 +146,7 @@ From: [“They Trusted Me To Get Back Out There Tonight .” \| Zyon Pullin Post
 
 <small>[Clip it](presserclips://clip?v=W1Zqk0HPxKs&t=112&q=5) · [Send to Slack](presserclips://clip?v=W1Zqk0HPxKs&t=112&q=5&slack=1)</small>
 
-**14. Collin Murray-Boyles — "he does a good job of drawing offensive fouls. He didn't draw one today, I don't think." — Murray-Boyles on the difficulty of defending Nikola Jokic** [01:00](https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s)
+**16. Collin Murray-Boyles — "he does a good job of drawing offensive fouls. He didn't draw one today, I don't think." — Murray-Boyles on the difficulty of defending Nikola Jokic** [01:00](https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s)
 
 Collin Murray-Boyles: "He does a good job of drawing offensive fouls. He didn't draw one today, I don't think. So, we did a really good job of limiting him in that aspect, but it's very hard to do obviously. He's trying to get catches, really good screen setter. Him and **Jamal Murray**, that duo is crazy. So, I was having to protect the rim all across. He missed some shots late in the game, but it's hell for sure. He's a really, really good player, but we did a pretty good job tonight."
 
@@ -136,7 +156,7 @@ From: [Collin Murray-Boyles \| Post Game vs Denver Nuggets \| November 29, 2026]
 
 <small>[Clip it](presserclips://clip?v=hlJZjPHITKE&t=60&q=3) · [Send to Slack](presserclips://clip?v=hlJZjPHITKE&t=60&q=3&slack=1)</small>
 
-**15. Alan Horton — "We needed him to be aggressive and also make the right play for his teammates." — Rudy Gobert praises I.O. for his aggressive season-high performance** [01:54](https://www.youtube.com/watch?v=iT4YoGYO_lE&t=114s)
+**17. Alan Horton — "We needed him to be aggressive and also make the right play for his teammates." — Rudy Gobert praises I.O. for his aggressive season-high performance** [01:54](https://www.youtube.com/watch?v=iT4YoGYO_lE&t=114s)
 
 **Alan Horton:** "How about a thought on **I.O.** going for a season-high 34 tonight? He was excellent."
 
@@ -148,7 +168,7 @@ From: [Rudy Gobert Postgame Interview With Alan Horton \| 11.25.26](https://www.
 
 <small>[Clip it](presserclips://clip?v=iT4YoGYO_lE&t=114&q=4) · [Send to Slack](presserclips://clip?v=iT4YoGYO_lE&t=114&q=4&slack=1)</small>
 
-**16. Giannis Antetokounmpo — "I just feel like I needed more time overall for my whole body to warm up." — Giannis Antetokounmpo explains his need for a full body warm-up routine** [00:34](https://www.youtube.com/watch?v=ib008H99ZZk&t=34s)
+**18. Giannis Antetokounmpo — "I just feel like I needed more time overall for my whole body to warm up." — Giannis Antetokounmpo explains his need for a full body warm-up routine** [00:34](https://www.youtube.com/watch?v=ib008H99ZZk&t=34s)
 
 Giannis Antetokounmpo: "I just feel like I needed more time overall for my whole body to warm up. Really games is tough. We just travel, came in yesterday. It's tough like you don't get your full day to rest and I'm very routine oriented and I like to take my naps, I like to come early and do my treatment, get my body activated and ready to go for the game and I wasn't able to do that. And when I'm not able to do that and I'm 6'11, 250 something pounds running up and down, so my body has to be online. If I don't feel like my body is online, I'm going to tell coach, because at the end of the day I'm 31 years old. I'm not old, but I'm 31 and I gotta be smart and I wanna be available when I'm available."
 
@@ -605,6 +625,118 @@ Karl-Anthony Towns: "I think he's doing a great job of not looking out of place,
 [https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s](https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s)
 
 <small>[Clip it](presserclips://clip?v=JgzZS49GPMU&t=272&q=5) · [Send to Slack](presserclips://clip?v=JgzZS49GPMU&t=272&q=5&slack=1)</small>
+
+---
+
+## Shootaround Media Availability with Ajay Mitchell | November 30, 2026 | OKC Thunder — *Oklahoma City Thunder*
+
+Source: [https://www.youtube.com/watch?v=MHiYkefh-GU](https://www.youtube.com/watch?v=MHiYkefh-GU)
+
+_Speakers identified: Ajay Mitchell_
+
+**1. Ajay Mitchell — "I think just our attention to details, obviously just being ourselves on both ends of the floor" — Ajay Mitchell on Thunder's focus on attention to detail** [00:13](https://www.youtube.com/watch?v=MHiYkefh-GU&t=13s)
+
+Ajay Mitchell: "I think just our attention to details, obviously just being ourselves on both ends of the floor and try to get better as a team. I think have the same mindset zero and zero going in every game and just going to try go out there and win."
+
+[https://www.youtube.com/watch?v=MHiYkefh-GU&t=13s](https://www.youtube.com/watch?v=MHiYkefh-GU&t=13s)
+
+<small>[Clip it](presserclips://clip?v=MHiYkefh-GU&t=13&q=1) · [Send to Slack](presserclips://clip?v=MHiYkefh-GU&t=13&q=1&slack=1)</small>
+
+**2. Ajay Mitchell — "they got good players, they're young. For us it's just the same no matter who's in front of us" — Ajay Mitchell on the Brooklyn Nets' young roster** [00:34](https://www.youtube.com/watch?v=MHiYkefh-GU&t=34s)
+
+Ajay Mitchell: "Yeah, I mean they got good players, they're young. For us it's just the same no matter who's in front of us. We just got to do what we usually do, be aggressive on both ends and go win."
+
+[https://www.youtube.com/watch?v=MHiYkefh-GU&t=34s](https://www.youtube.com/watch?v=MHiYkefh-GU&t=34s)
+
+<small>[Clip it](presserclips://clip?v=MHiYkefh-GU&t=34&q=2) · [Send to Slack](presserclips://clip?v=MHiYkefh-GU&t=34&q=2&slack=1)</small>
+
+**3. Ajay Mitchell — "some of those matchups it's kind of similar to playoffs where you play teams almost like back-to-back" — Ajay Mitchell on the challenges of back-to-back games** [00:53](https://www.youtube.com/watch?v=MHiYkefh-GU&t=53s)
+
+Ajay Mitchell: "I mean I think for some of those matchups it's kind of similar to playoffs where you play teams almost like back-to-back. So I think it's good for us just getting used to that. And then I think the second game we know the team better. So it's just a good, I mean the first game is always a good idea to see what they're about and then be ready for the next game, but we're I think we're approaching every game the same way."
+
+[https://www.youtube.com/watch?v=MHiYkefh-GU&t=53s](https://www.youtube.com/watch?v=MHiYkefh-GU&t=53s)
+
+<small>[Clip it](presserclips://clip?v=MHiYkefh-GU&t=53&q=3) · [Send to Slack](presserclips://clip?v=MHiYkefh-GU&t=53&q=3&slack=1)</small>
+
+**4. Ajay Mitchell — "I know every game is going to be different. I know teams are going to game plan" — Ajay Mitchell on navigating defensive game plans** [01:27](https://www.youtube.com/watch?v=MHiYkefh-GU&t=87s)
+
+Ajay Mitchell: "I think just going into every game and reading the game. I know every game is going to be different. I know teams are going to game plan against me and it is just I mean I get I get to learn that part of the game and I mean it's fun. I get to see where my teammates are and how I can find myself open and in different situations so it's fun."
+
+[https://www.youtube.com/watch?v=MHiYkefh-GU&t=87s](https://www.youtube.com/watch?v=MHiYkefh-GU&t=87s)
+
+<small>[Clip it](presserclips://clip?v=MHiYkefh-GU&t=87&q=4) · [Send to Slack](presserclips://clip?v=MHiYkefh-GU&t=87&q=4&slack=1)</small>
+
+**5. Ajay Mitchell — "every single game we're very motivated and spirits are always high" — Ajay Mitchell on maintaining team motivation** [01:52](https://www.youtube.com/watch?v=MHiYkefh-GU&t=112s)
+
+Ajay Mitchell: "I mean very motivated. I think every single game we're very motivated and spirits are always high. I mean try to move on in the next game. Win or lose the game before, we're focused on on what's next for us."
+
+[https://www.youtube.com/watch?v=MHiYkefh-GU&t=112s](https://www.youtube.com/watch?v=MHiYkefh-GU&t=112s)
+
+<small>[Clip it](presserclips://clip?v=MHiYkefh-GU&t=112&q=5) · [Send to Slack](presserclips://clip?v=MHiYkefh-GU&t=112&q=5&slack=1)</small>
+
+**6. Ajay Mitchell — "it'll be good, get a couple practices in and just for us just to regroup as a team" — Ajay Mitchell on the benefit of more practice time** [02:13](https://www.youtube.com/watch?v=MHiYkefh-GU&t=133s)
+
+Ajay Mitchell: "I think it'll be good, get a couple practices in and just for us just to regroup as a team."
+
+[https://www.youtube.com/watch?v=MHiYkefh-GU&t=133s](https://www.youtube.com/watch?v=MHiYkefh-GU&t=133s)
+
+<small>[Clip it](presserclips://clip?v=MHiYkefh-GU&t=133&q=6) · [Send to Slack](presserclips://clip?v=MHiYkefh-GU&t=133&q=6&slack=1)</small>
+
+**7. Ajay Mitchell — "we're all competitors. We want to win every game. It sucks to lose" — Ajay Mitchell on the team's competitive spirit** [02:30](https://www.youtube.com/watch?v=MHiYkefh-GU&t=150s)
+
+Ajay Mitchell: "I mean we're all competitors. We want to win every game. It sucks to lose, but I mean our we stay we stay focused on on the task ahead, try to move on every single game and just focus on us getting better as a team, so that's really our our main focus."
+
+[https://www.youtube.com/watch?v=MHiYkefh-GU&t=150s](https://www.youtube.com/watch?v=MHiYkefh-GU&t=150s)
+
+<small>[Clip it](presserclips://clip?v=MHiYkefh-GU&t=150&q=7) · [Send to Slack](presserclips://clip?v=MHiYkefh-GU&t=150&q=7&slack=1)</small>
+
+---
+
+## Nate Ament Media Availability | 11.30.26 — *Milwaukee Bucks*
+
+Source: [https://www.youtube.com/watch?v=QGmM44a7d18](https://www.youtube.com/watch?v=QGmM44a7d18)
+
+_Speakers identified: Nate Ament, Unidentified speaker_
+
+**1. Nate Ament — "our scrappiness, our competitiveness, our spirit and energy was great." — Nate Ament on the team's resilience and competitive spirit** [00:21](https://www.youtube.com/watch?v=QGmM44a7d18&t=21s)
+
+Nate Ament: "We talked about it today. I think just our competitiveness, we were a young group on the court out there together, so our scrappiness, our competitiveness, our spirit and energy was great. I think besides just the Xs and Os and game plan, which we did a great job of following and our coaches came up with a great one, I think our competitiveness was great."
+
+[https://www.youtube.com/watch?v=QGmM44a7d18&t=21s](https://www.youtube.com/watch?v=QGmM44a7d18&t=21s)
+
+<small>[Clip it](presserclips://clip?v=QGmM44a7d18&t=21&q=1) · [Send to Slack](presserclips://clip?v=QGmM44a7d18&t=21&q=1&slack=1)</small>
+
+**2. Nate Ament — "seeing that that brand of basketball worked and will work is huge." — Nate Ament on trusting the team's brand of basketball** [01:10](https://www.youtube.com/watch?v=QGmM44a7d18&t=70s)
+
+Nate Ament: "For us, just seeing that that brand of basketball worked and will work is huge. It's hard to have that many losses and it's hard to trust it at times, but that's just the brand of basketball that we got to play. It's the brand of basketball Coach **Jenkins** wants to play, and it's a brand of basketball that's fun for everyone doing it. So, sticking with it and knowing that that's just going to lead to wins."
+
+[https://www.youtube.com/watch?v=QGmM44a7d18&t=70s](https://www.youtube.com/watch?v=QGmM44a7d18&t=70s)
+
+<small>[Clip it](presserclips://clip?v=QGmM44a7d18&t=70&q=2) · [Send to Slack](presserclips://clip?v=QGmM44a7d18&t=70&q=2&slack=1)</small>
+
+**3. Nate Ament — "he's trusted me to guard a lot of the better players in the league." — Nate Ament on defensive development and coaching trust** [02:35](https://www.youtube.com/watch?v=QGmM44a7d18&t=155s)
+
+Nate Ament: "A big thing with us, with me and him, is just he's trusted me to guard a lot of the better players in the league, a lot of the stars. So, just bringing that fight to them. He knows that I'm capable, but he's just trying to give me all the tips and tricks to how I can be a better defender and help this team get stops on the defensive end, and then also just my rebounding and all the little things that he knows that if I focus on those things, the rest will come."
+
+[https://www.youtube.com/watch?v=QGmM44a7d18&t=155s](https://www.youtube.com/watch?v=QGmM44a7d18&t=155s)
+
+<small>[Clip it](presserclips://clip?v=QGmM44a7d18&t=155&q=3) · [Send to Slack](presserclips://clip?v=QGmM44a7d18&t=155&q=3&slack=1)</small>
+
+**4. Nate Ament — "you really can't stop, especially with these All-Stars and these MVPs." — Nate Ament on the importance of disciplined defense** [03:43](https://www.youtube.com/watch?v=QGmM44a7d18&t=223s)
+
+Nate Ament: "I've learned that you really can't stop, especially with these All-Stars and these MVPs and the players that are so gifted offensively that they get paid to score. You're not going to be able to stop all their moves. So, it's just what are you willing to live with as a team? A lot of that is just trying to stay in front of them and trying to make them shoot over me. If they make it, they make it, and I can hang my hat on that."
+
+[https://www.youtube.com/watch?v=QGmM44a7d18&t=223s](https://www.youtube.com/watch?v=QGmM44a7d18&t=223s)
+
+<small>[Clip it](presserclips://clip?v=QGmM44a7d18&t=223&q=4) · [Send to Slack](presserclips://clip?v=QGmM44a7d18&t=223&q=4&slack=1)</small>
+
+**5. Nate Ament — "there's a feeling that you feel when everyone's bought in together." — Nate Ament on the team's collective positive mindset** [05:45](https://www.youtube.com/watch?v=QGmM44a7d18&t=345s)
+
+Nate Ament: "There's a spirit and energy, there's a feeling that you feel when everyone's bought in together and we're all playing with happiness. I'm sure there's many other games I can go to, but it's just a feeling that you have when everyone's playing together."
+
+[https://www.youtube.com/watch?v=QGmM44a7d18&t=345s](https://www.youtube.com/watch?v=QGmM44a7d18&t=345s)
+
+<small>[Clip it](presserclips://clip?v=QGmM44a7d18&t=345&q=5) · [Send to Slack](presserclips://clip?v=QGmM44a7d18&t=345&q=5&slack=1)</small>
 
 ---
 
@@ -1448,6 +1580,54 @@ Yaxel Lendeborg: "It has been a really tough to get myself out of that so far. I
 
 ---
 
+## Philadelphia 76ers Practice Media Availability 🎙️ | Coach Nurse | 11.30.26 — *Philadelphia 76ers*
+
+Source: [https://www.youtube.com/watch?v=psSuuhpJybM](https://www.youtube.com/watch?v=psSuuhpJybM)
+
+_Speakers identified: Nick Nurse_
+
+**1. Nick Nurse — "I'm still going to say it's starting our defense because our half-court defense has been excellent." — Nick Nurse identifies defensive transition as the team's primary area for improvement** [01:44](https://www.youtube.com/watch?v=psSuuhpJybM&t=104s)
+
+Nick Nurse: "I'm still going to say it's starting our defense because our half-court defense has been excellent. Our transition has not, by the numbers. That would be probably my number one thing to improve on."
+
+[https://www.youtube.com/watch?v=psSuuhpJybM&t=104s](https://www.youtube.com/watch?v=psSuuhpJybM&t=104s)
+
+<small>[Clip it](presserclips://clip?v=psSuuhpJybM&t=104&q=1) · [Send to Slack](presserclips://clip?v=psSuuhpJybM&t=104&q=1&slack=1)</small>
+
+**2. Nick Nurse — "I do think we need some games with them, many more games with them all together." — Nick Nurse emphasizes the need for more games with the full starting lineup** [02:14](https://www.youtube.com/watch?v=psSuuhpJybM&t=134s)
+
+Nick Nurse: "I think it's way too early to get concerned now, but I do think we need some games with them, many more games with them all together. This hasn't been by design. This has been because a guy is sick here, a guy out there, another guy here, then there's a heavy schedule of back-to-backs and that obviously plays a part in it too."
+
+[https://www.youtube.com/watch?v=psSuuhpJybM&t=134s](https://www.youtube.com/watch?v=psSuuhpJybM&t=134s)
+
+<small>[Clip it](presserclips://clip?v=psSuuhpJybM&t=134&q=2) · [Send to Slack](presserclips://clip?v=psSuuhpJybM&t=134&q=2&slack=1)</small>
+
+**3. Nick Nurse — "I think they're both going to be available tomorrow." — Nick Nurse provides update on Joel Embiid and LeBron James availability** [04:02](https://www.youtube.com/watch?v=psSuuhpJybM&t=242s)
+
+Nick Nurse: "I think they're both going to be available tomorrow. I'll give you that info here in a little bit. I think they're working that out right now, but they were both in practice today."
+
+[https://www.youtube.com/watch?v=psSuuhpJybM&t=242s](https://www.youtube.com/watch?v=psSuuhpJybM&t=242s)
+
+<small>[Clip it](presserclips://clip?v=psSuuhpJybM&t=242&q=3) · [Send to Slack](presserclips://clip?v=psSuuhpJybM&t=242&q=3&slack=1)</small>
+
+**4. Nick Nurse — "Your question has a lot of sound reasoning to split them up." — Nick Nurse discusses the rationale behind splitting up Joel Embiid and LeBron James** [06:01](https://www.youtube.com/watch?v=psSuuhpJybM&t=361s)
+
+Nick Nurse: "Your question has a lot of sound reasoning to split them up. I just think what overrides that again, most of the time, is just how they're feeling and what the schedule coming has come out of and what's going to be forward. I just don't think there's much use to sit here and saying, well, in January in the middle of that back-to-back here's what we want to do. It's just too much variables in between there and now."
+
+[https://www.youtube.com/watch?v=psSuuhpJybM&t=361s](https://www.youtube.com/watch?v=psSuuhpJybM&t=361s)
+
+<small>[Clip it](presserclips://clip?v=psSuuhpJybM&t=361&q=4) · [Send to Slack](presserclips://clip?v=psSuuhpJybM&t=361&q=4&slack=1)</small>
+
+**5. Nick Nurse — "We're still on a pretty restricted minutes thing, so I think that's getting bumped up." — Nick Nurse addresses the management of Dominic's minutes** [07:45](https://www.youtube.com/watch?v=psSuuhpJybM&t=465s)
+
+Nick Nurse: "We're still on a pretty restricted minutes thing, so I think that's getting bumped up. The per minutes per game will get bumped up a little bit tomorrow, and then I think we'll see where we're at. I don't envision it being a long long-term thing, but I think it's a short-term thing that we're still monitoring."
+
+[https://www.youtube.com/watch?v=psSuuhpJybM&t=465s](https://www.youtube.com/watch?v=psSuuhpJybM&t=465s)
+
+<small>[Clip it](presserclips://clip?v=psSuuhpJybM&t=465&q=5) · [Send to Slack](presserclips://clip?v=psSuuhpJybM&t=465&q=5&slack=1)</small>
+
+---
+
 ## How Warriors found offensive success in first half vs. Clippers | NBC Sports Bay Area — *Golden State Warriors*
 
 Source: [https://www.youtube.com/watch?v=rT8ozEGeKU4](https://www.youtube.com/watch?v=rT8ozEGeKU4)
@@ -1525,6 +1705,78 @@ Chris Finch: "He has done a great job for us all year just coming in and giving 
 [https://www.youtube.com/watch?v=tdC-tCh_YLA&t=192s](https://www.youtube.com/watch?v=tdC-tCh_YLA&t=192s)
 
 <small>[Clip it](presserclips://clip?v=tdC-tCh_YLA&t=192&q=6) · [Send to Slack](presserclips://clip?v=tdC-tCh_YLA&t=192&q=6&slack=1)</small>
+
+---
+
+## Tyrese Haliburton, T.J. McConnell & Rick Carlisle Media Availability | November 30, 2026 — *Indiana Pacers*
+
+Source: [https://www.youtube.com/watch?v=xkXELoX-Jd0](https://www.youtube.com/watch?v=xkXELoX-Jd0)
+
+_Speakers identified: Tyrese Haliburton, T.J. McConnell, Rick Carlisle_
+
+**1. Tyrese Haliburton — "the medical staff has made decisions on when I'm coming back and all those things" — Tyrese Haliburton on his recovery and medical staff's return plan** [00:26](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=26s)
+
+Tyrese Haliburton: "I feel great. I have mentioned many times before the medical staff has made decisions on when I'm coming back and all those things. I have to approach those and be understanding of it. You guys have seen guys come back from injury in our organization for the years prior and me coming back from injury about minutes and all that stuff. I have to be patient and understanding of that, and I'm understanding of that. I'm just excited to be back on the floor."
+
+[https://www.youtube.com/watch?v=xkXELoX-Jd0&t=26s](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=26s)
+
+<small>[Clip it](presserclips://clip?v=xkXELoX-Jd0&t=26&q=1) · [Send to Slack](presserclips://clip?v=xkXELoX-Jd0&t=26&q=1&slack=1)</small>
+
+**2. Tyrese Haliburton — "the first time that there's been outside expectations for our group" — Tyrese Haliburton on the team's resilience despite outside expectations** [02:08](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=128s)
+
+Tyrese Haliburton: "We've always believed in each other and in our group. You can probably honestly say this is the first time that there's been outside expectations for our group. For an early season analysis, you wouldn't say that we've lived up to those expectations thus far, but I don't think that causes us to waver in our confidence or belief in our group. That's the special part about this group is even when people don't have belief, we've always had it."
+
+[https://www.youtube.com/watch?v=xkXELoX-Jd0&t=128s](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=128s)
+
+<small>[Clip it](presserclips://clip?v=xkXELoX-Jd0&t=128&q=2) · [Send to Slack](presserclips://clip?v=xkXELoX-Jd0&t=128&q=2&slack=1)</small>
+
+**3. Tyrese Haliburton — "there's a difference between urgency and panicking. There's a big difference" — Tyrese Haliburton on the difference between urgency and panic** [03:03](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=183s)
+
+Tyrese Haliburton: "There's a difference between urgency and panicking. There's a big difference. I understand I'm a fan of sports teams too. I quickly start to panic for football teams and other sports, but when you're a guy putting the jersey on in the locker room, you can't panic. You have to have a sense of urgency as a group top to bottom, and that's something we continue to talk about."
+
+[https://www.youtube.com/watch?v=xkXELoX-Jd0&t=183s](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=183s)
+
+<small>[Clip it](presserclips://clip?v=xkXELoX-Jd0&t=183&q=3) · [Send to Slack](presserclips://clip?v=xkXELoX-Jd0&t=183&q=3&slack=1)</small>
+
+**4. T.J. McConnell — "there's just been Achilles soreness when I'm coming back. It's nothing new" — T.J. McConnell on managing Achilles soreness and team collaboration** [05:10](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=310s)
+
+T.J. McConnell: "There's just been Achilles soreness when I'm coming back. It's nothing new. **Josh** saw something and made a call, and same with **Rick**. They're kind of collaborative on that, and just doing what I can to work my way back. I know that our training staff and coaching staff are doing what's best for me and the team."
+
+[https://www.youtube.com/watch?v=xkXELoX-Jd0&t=310s](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=310s)
+
+<small>[Clip it](presserclips://clip?v=xkXELoX-Jd0&t=310&q=4) · [Send to Slack](presserclips://clip?v=xkXELoX-Jd0&t=310&q=4&slack=1)</small>
+
+**5. T.J. McConnell — "we've been a notoriously slow starting team, dating back to when Pascal were here" — T.J. McConnell on the team's history of slow starts** [06:10](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=370s)
+
+T.J. McConnell: "We've been a notoriously slow starting team, dating back to when **Pascal** were here. I don't think we need to hit the panic button. We've got the tools to turn it around, and it's not an excuse that we're unhealthy. We just have to play better and finish games better."
+
+[https://www.youtube.com/watch?v=xkXELoX-Jd0&t=370s](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=370s)
+
+<small>[Clip it](presserclips://clip?v=xkXELoX-Jd0&t=370&q=5) · [Send to Slack](presserclips://clip?v=xkXELoX-Jd0&t=370&q=5&slack=1)</small>
+
+**6. T.J. McConnell — "our offense, our identity is built around him" — T.J. McConnell on the impact of Tyrese Haliburton's absence** [07:29](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=449s)
+
+T.J. McConnell: "Our offense, our identity is built around him. We want him to come back as healthy as possible. It's hard to see him sit out as long as he has. He's been the best teammate like he always has been, supporting us, and we're super excited to have him back."
+
+[https://www.youtube.com/watch?v=xkXELoX-Jd0&t=449s](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=449s)
+
+<small>[Clip it](presserclips://clip?v=xkXELoX-Jd0&t=449&q=6) · [Send to Slack](presserclips://clip?v=xkXELoX-Jd0&t=449&q=6&slack=1)</small>
+
+**7. Rick Carlisle — "he's our floor leader. It's been a big loss, that's obvious" — Rick Carlisle on Tyrese Haliburton's role as floor leader** [09:16](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=556s)
+
+Rick Carlisle: "He's our floor leader. It's been a big loss, that's obvious. At the same time, this is going to be a process. It's unfair to throw everything on his shoulders to immediately make this perfect. That's just not realistic. **Tyrese** has been out, but we've really missed **Shep**. **Shep** was an integral part of how we play and who we are and the go-hard aspect of it."
+
+[https://www.youtube.com/watch?v=xkXELoX-Jd0&t=556s](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=556s)
+
+<small>[Clip it](presserclips://clip?v=xkXELoX-Jd0&t=556&q=7) · [Send to Slack](presserclips://clip?v=xkXELoX-Jd0&t=556&q=7&slack=1)</small>
+
+**8. Rick Carlisle — "this team is very reliant on the individual pieces make the whole" — Rick Carlisle on team reliance on individual pieces** [10:05](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=605s)
+
+Rick Carlisle: "This team is very reliant on the individual pieces make the whole. We overstate this all the time, but it's so true and it's how we're constructed. It's a beautiful group of guys, it's a terrific group of players that all fit together a certain way, and when we're missing anybody, it's going to be harder."
+
+[https://www.youtube.com/watch?v=xkXELoX-Jd0&t=605s](https://www.youtube.com/watch?v=xkXELoX-Jd0&t=605s)
+
+<small>[Clip it](presserclips://clip?v=xkXELoX-Jd0&t=605&q=8) · [Send to Slack](presserclips://clip?v=xkXELoX-Jd0&t=605&q=8&slack=1)</small>
 
 ---
 

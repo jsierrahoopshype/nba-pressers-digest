@@ -1,0 +1,218 @@
+{
+  "video_title": "Shootaround Media Availability with Ajay Mitchell | November 30, 2026 | OKC Thunder",
+  "speakers_seen": [
+    "Ajay Mitchell"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "00:13",
+      "summary_phrase": "Ajay Mitchell on Thunder's focus on attention to detail",
+      "names_mentioned": [],
+      "excerpt": "I think just our attention to details, obviously just being ourselves on both ends of the floor",
+      "quote": "I think just our attention to details, obviously just being ourselves on both ends of the floor and try to get better as a team. I think have the same mindset zero and zero going in every game and just going to try go out there and win.",
+      "verbatim_original_language": "",
+      "start_seconds": 13,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Ajay Mitchell says the Thunder are focused on attention to detail and maintaining a consistent mindset regardless of the opponent.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell discusses the team's mindset and focus on attention to detail during a shootaround media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "00:34",
+      "summary_phrase": "Ajay Mitchell on the Brooklyn Nets' young roster",
+      "names_mentioned": [],
+      "excerpt": "they got good players, they're young. For us it's just the same no matter who's in front of us",
+      "quote": "Yeah, I mean they got good players, they're young. For us it's just the same no matter who's in front of us. We just got to do what we usually do, be aggressive on both ends and go win.",
+      "verbatim_original_language": "",
+      "start_seconds": 34,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Ajay Mitchell on facing the Nets: For us it is just the same no matter who is in front of us. We just have to do what we usually do and be aggressive.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell shares his thoughts on facing the young Brooklyn Nets roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "00:53",
+      "summary_phrase": "Ajay Mitchell on the challenges of back-to-back games",
+      "names_mentioned": [],
+      "excerpt": "some of those matchups it's kind of similar to playoffs where you play teams almost like back-to-back",
+      "quote": "I mean I think for some of those matchups it's kind of similar to playoffs where you play teams almost like back-to-back. So I think it's good for us just getting used to that. And then I think the second game we know the team better. So it's just a good, I mean the first game is always a good idea to see what they're about and then be ready for the next game, but we're I think we're approaching every game the same way.",
+      "verbatim_original_language": "",
+      "start_seconds": 53,
+      "end_seconds": 86,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell compares back to back games to the playoffs, noting that the second game allows the team to be better prepared after seeing what the opponent is about.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell explains how the team approaches back-to-back game scenarios.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "01:27",
+      "summary_phrase": "Ajay Mitchell on navigating defensive game plans",
+      "names_mentioned": [],
+      "excerpt": "I know every game is going to be different. I know teams are going to game plan",
+      "quote": "I think just going into every game and reading the game. I know every game is going to be different. I know teams are going to game plan against me and it is just I mean I get I get to learn that part of the game and I mean it's fun. I get to see where my teammates are and how I can find myself open and in different situations so it's fun.",
+      "verbatim_original_language": "",
+      "start_seconds": 87,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell on adjusting to defensive game plans: I know teams are going to game plan against me and it is fun. I get to see where my teammates are and how I can find myself open.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell discusses how he adapts to different defensive game plans and reads the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "01:52",
+      "summary_phrase": "Ajay Mitchell on maintaining team motivation",
+      "names_mentioned": [],
+      "excerpt": "every single game we're very motivated and spirits are always high",
+      "quote": "I mean very motivated. I think every single game we're very motivated and spirits are always high. I mean try to move on in the next game. Win or lose the game before, we're focused on on what's next for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 112,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Ajay Mitchell says the Thunder remain motivated regardless of the result of the previous game and are always focused on what is next.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell describes how the team maintains motivation regardless of previous game results.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "02:13",
+      "summary_phrase": "Ajay Mitchell on the benefit of more practice time",
+      "names_mentioned": [],
+      "excerpt": "it'll be good, get a couple practices in and just for us just to regroup as a team",
+      "quote": "I think it'll be good, get a couple practices in and just for us just to regroup as a team.",
+      "verbatim_original_language": "",
+      "start_seconds": 133,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Ajay Mitchell says getting a couple of practices in will be good for the team to regroup.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell comments on the value of having upcoming practice time to regroup as a team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "02:30",
+      "summary_phrase": "Ajay Mitchell on the team's competitive spirit",
+      "names_mentioned": [],
+      "excerpt": "we're all competitors. We want to win every game. It sucks to lose",
+      "quote": "I mean we're all competitors. We want to win every game. It sucks to lose, but I mean our we stay we stay focused on on the task ahead, try to move on every single game and just focus on us getting better as a team, so that's really our our main focus.",
+      "verbatim_original_language": "",
+      "start_seconds": 150,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Ajay Mitchell on the Thunder mindset: We are all competitors. We want to win every game. It sucks to lose, but we stay focused on the task ahead.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell reflects on the team's competitive spirit and focus on continuous improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "MHiYkefh-GU",
+  "url": "https://www.youtube.com/watch?v=MHiYkefh-GU",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-11-30T18:00:07Z",
+  "duration_seconds": 173,
+  "processed_at": "2026-11-30T23:28:56Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}

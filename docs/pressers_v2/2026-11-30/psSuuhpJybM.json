@@ -1,0 +1,181 @@
+{
+  "video_title": "Philadelphia 76ers Practice Media Availability 🎙️ | Coach Nurse | 11.30.26",
+  "speakers_seen": [
+    "Nick Nurse"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Nick Nurse",
+      "timestamp": "01:44",
+      "summary_phrase": "Nick Nurse identifies defensive transition as the team's primary area for improvement",
+      "names_mentioned": [],
+      "excerpt": "I'm still going to say it's starting our defense because our half-court defense has been excellent.",
+      "quote": "I'm still going to say it's starting our defense because our half-court defense has been excellent. Our transition has not, by the numbers. That would be probably my number one thing to improve on.",
+      "text_blocks": [],
+      "start_seconds": 104,
+      "end_seconds": 117,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Nick Nurse says the 76ers primary area for improvement is transition defense, noting that while their half-court defense has been excellent, the transition numbers are not where they need to be.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Nick Nurse discusses the team's defensive performance and identifies transition defense as the primary area for improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Nick Nurse",
+      "timestamp": "02:14",
+      "summary_phrase": "Nick Nurse emphasizes the need for more games with the full starting lineup",
+      "names_mentioned": [],
+      "excerpt": "I do think we need some games with them, many more games with them all together.",
+      "quote": "I think it's way too early to get concerned now, but I do think we need some games with them, many more games with them all together. This hasn't been by design. This has been because a guy is sick here, a guy out there, another guy here, then there's a heavy schedule of back-to-backs and that obviously plays a part in it too.",
+      "text_blocks": [],
+      "start_seconds": 134,
+      "end_seconds": 159,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Nick Nurse says it is too early to be concerned about the team's chemistry, emphasizing that they simply need more games with the full starting lineup together after dealing with illnesses and a heavy schedule.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Nick Nurse explains that the team needs more games with the full starting lineup to build chemistry despite recent absences.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Nick Nurse",
+      "timestamp": "04:02",
+      "summary_phrase": "Nick Nurse provides update on Joel Embiid and LeBron James availability",
+      "names_mentioned": [
+        "Joel Embiid",
+        "LeBron James"
+      ],
+      "excerpt": "I think they're both going to be available tomorrow.",
+      "quote": "I think they're both going to be available tomorrow. I'll give you that info here in a little bit. I think they're working that out right now, but they were both in practice today.",
+      "text_blocks": [],
+      "start_seconds": 242,
+      "end_seconds": 255,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Nick Nurse expects both Joel Embiid and LeBron James to be available for tomorrow's game after both players participated in practice today.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Joel Embiid",
+          "LeBron James"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Nick Nurse provides an injury update regarding the availability of Joel Embiid and LeBron James for the upcoming game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Nick Nurse",
+      "timestamp": "06:01",
+      "summary_phrase": "Nick Nurse discusses the rationale behind splitting up Joel Embiid and LeBron James",
+      "names_mentioned": [
+        "Joel Embiid",
+        "LeBron James"
+      ],
+      "excerpt": "Your question has a lot of sound reasoning to split them up.",
+      "quote": "Your question has a lot of sound reasoning to split them up. I just think what overrides that again, most of the time, is just how they're feeling and what the schedule coming has come out of and what's going to be forward. I just don't think there's much use to sit here and saying, well, in January in the middle of that back-to-back here's what we want to do. It's just too much variables in between there and now.",
+      "text_blocks": [],
+      "start_seconds": 361,
+      "end_seconds": 392,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Nick Nurse explains that managing the minutes of stars like Embiid and James is driven by how they are feeling and the upcoming schedule rather than long-term planning, saying there are too many variables to plan months ahead.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Joel Embiid",
+          "LeBron James"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Nick Nurse explains the reasoning behind managing the rotation and minutes for Joel Embiid and LeBron James.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Nick Nurse",
+      "timestamp": "07:45",
+      "summary_phrase": "Nick Nurse addresses the management of Dominic's minutes",
+      "names_mentioned": [
+        "Dominic"
+      ],
+      "excerpt": "We're still on a pretty restricted minutes thing, so I think that's getting bumped up.",
+      "quote": "We're still on a pretty restricted minutes thing, so I think that's getting bumped up. The per minutes per game will get bumped up a little bit tomorrow, and then I think we'll see where we're at. I don't envision it being a long long-term thing, but I think it's a short-term thing that we're still monitoring.",
+      "text_blocks": [],
+      "start_seconds": 465,
+      "end_seconds": 487,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Nick Nurse says Dominic will see a bump in his minutes tomorrow as the team continues to monitor his short-term restriction.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dominic"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Nick Nurse discusses the current status of Dominic's minutes restriction and the team's plan for his workload.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "psSuuhpJybM",
+  "url": "https://www.youtube.com/watch?v=psSuuhpJybM",
+  "channel_team": "Philadelphia 76ers",
+  "published": "2026-11-30T19:08:54Z",
+  "duration_seconds": 491,
+  "processed_at": "2026-11-30T23:28:48Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,172 @@
+{
+  "video_title": "Nate Ament Media Availability | 11.30.26",
+  "speakers_seen": [
+    "Nate Ament",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Nate Ament",
+      "timestamp": "00:21",
+      "summary_phrase": "Nate Ament on the team's resilience and competitive spirit",
+      "names_mentioned": [],
+      "excerpt": "our scrappiness, our competitiveness, our spirit and energy was great.",
+      "quote": "We talked about it today. I think just our competitiveness, we were a young group on the court out there together, so our scrappiness, our competitiveness, our spirit and energy was great. I think besides just the Xs and Os and game plan, which we did a great job of following and our coaches came up with a great one, I think our competitiveness was great.",
+      "verbatim_original_language": "",
+      "start_seconds": 21,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nate Ament credits the team's recent performance to their collective competitiveness and energy, noting that the group is focused on maintaining that spirit beyond just the game plan.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Nate Ament discusses the team's competitive spirit and energy during a media availability session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Nate Ament",
+      "timestamp": "01:10",
+      "summary_phrase": "Nate Ament on trusting the team's brand of basketball",
+      "names_mentioned": [
+        "Jenkins"
+      ],
+      "excerpt": "seeing that that brand of basketball worked and will work is huge.",
+      "quote": "For us, just seeing that that brand of basketball worked and will work is huge. It's hard to have that many losses and it's hard to trust it at times, but that's just the brand of basketball that we got to play. It's the brand of basketball Coach Jenkins wants to play, and it's a brand of basketball that's fun for everyone doing it. So, sticking with it and knowing that that's just going to lead to wins.",
+      "verbatim_original_language": "",
+      "start_seconds": 70,
+      "end_seconds": 100,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Nate Ament says it is hard to trust the process after a string of losses, but believes the team's brand of basketball is starting to work and will eventually lead to more wins.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Taylor Jenkins"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Nate Ament explains the importance of sticking to the team's brand of basketball as directed by head coach Taylor Jenkins.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Nate Ament",
+      "timestamp": "02:35",
+      "summary_phrase": "Nate Ament on defensive development and coaching trust",
+      "names_mentioned": [],
+      "excerpt": "he's trusted me to guard a lot of the better players in the league.",
+      "quote": "A big thing with us, with me and him, is just he's trusted me to guard a lot of the better players in the league, a lot of the stars. So, just bringing that fight to them. He knows that I'm capable, but he's just trying to give me all the tips and tricks to how I can be a better defender and help this team get stops on the defensive end, and then also just my rebounding and all the little things that he knows that if I focus on those things, the rest will come.",
+      "verbatim_original_language": "",
+      "start_seconds": 155,
+      "end_seconds": 192,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Nate Ament says he is embracing the challenge of guarding the league's top stars, noting that his coaches are providing him with the tips and tricks needed to improve his defensive impact.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Taylor Jenkins"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Nate Ament describes his defensive development and the trust placed in him by head coach Taylor Jenkins.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Nate Ament",
+      "timestamp": "03:43",
+      "summary_phrase": "Nate Ament on the importance of disciplined defense",
+      "names_mentioned": [],
+      "excerpt": "you really can't stop, especially with these All-Stars and these MVPs.",
+      "quote": "I've learned that you really can't stop, especially with these All-Stars and these MVPs and the players that are so gifted offensively that they get paid to score. You're not going to be able to stop all their moves. So, it's just what are you willing to live with as a team? A lot of that is just trying to stay in front of them and trying to make them shoot over me. If they make it, they make it, and I can hang my hat on that.",
+      "verbatim_original_language": "",
+      "start_seconds": 223,
+      "end_seconds": 257,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Nate Ament on defending NBA stars: You are not going to stop all their moves. It is just about what you are willing to live with as a team and trying to make them shoot over you.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Nate Ament reflects on the challenges of defending elite offensive players in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Nate Ament",
+      "timestamp": "05:45",
+      "summary_phrase": "Nate Ament on the team's collective positive mindset",
+      "names_mentioned": [],
+      "excerpt": "there's a feeling that you feel when everyone's bought in together.",
+      "quote": "There's a spirit and energy, there's a feeling that you feel when everyone's bought in together and we're all playing with happiness. I'm sure there's many other games I can go to, but it's just a feeling that you have when everyone's playing together.",
+      "verbatim_original_language": "",
+      "start_seconds": 345,
+      "end_seconds": 362,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Nate Ament describes the feeling of the team when everyone is bought in and playing with happiness, saying it is a distinct energy that the group can feel on the court.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Nate Ament comments on the positive collective mindset and team chemistry within the group.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "QGmM44a7d18",
+  "url": "https://www.youtube.com/watch?v=QGmM44a7d18",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-11-30T18:46:26Z",
+  "duration_seconds": 381,
+  "processed_at": "2026-11-30T23:28:43Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,274 @@
+{
+  "video_title": "Tyrese Haliburton, T.J. McConnell & Rick Carlisle Media Availability | November 30, 2026",
+  "speakers_seen": [
+    "Tyrese Haliburton",
+    "T.J. McConnell",
+    "Rick Carlisle"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "00:26",
+      "summary_phrase": "Tyrese Haliburton on his recovery and medical staff's return plan",
+      "names_mentioned": [],
+      "excerpt": "the medical staff has made decisions on when I'm coming back and all those things",
+      "quote": "I feel great. I have mentioned many times before the medical staff has made decisions on when I'm coming back and all those things. I have to approach those and be understanding of it. You guys have seen guys come back from injury in our organization for the years prior and me coming back from injury about minutes and all that stuff. I have to be patient and understanding of that, and I'm understanding of that. I'm just excited to be back on the floor.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tyrese Haliburton says he feels great and is ready to return to the floor, noting he understands the medical staff's cautious approach to his minutes and recovery process.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tyrese Haliburton discusses his recovery process and the medical staff's role in managing his return to the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "02:08",
+      "summary_phrase": "Tyrese Haliburton on the team's resilience despite outside expectations",
+      "names_mentioned": [],
+      "excerpt": "the first time that there's been outside expectations for our group",
+      "quote": "We've always believed in each other and in our group. You can probably honestly say this is the first time that there's been outside expectations for our group. For an early season analysis, you wouldn't say that we've lived up to those expectations thus far, but I don't think that causes us to waver in our confidence or belief in our group. That's the special part about this group is even when people don't have belief, we've always had it.",
+      "text_blocks": [],
+      "start_seconds": 128,
+      "end_seconds": 159,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Tyrese Haliburton admits the Pacers have not lived up to early season expectations but says the team's internal belief remains unshaken despite outside noise.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Tyrese Haliburton addresses the team's internal confidence despite failing to meet external expectations early in the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "03:03",
+      "summary_phrase": "Tyrese Haliburton on the difference between urgency and panic",
+      "names_mentioned": [],
+      "excerpt": "there's a difference between urgency and panicking. There's a big difference",
+      "quote": "There's a difference between urgency and panicking. There's a big difference. I understand I'm a fan of sports teams too. I quickly start to panic for football teams and other sports, but when you're a guy putting the jersey on in the locker room, you can't panic. You have to have a sense of urgency as a group top to bottom, and that's something we continue to talk about.",
+      "text_blocks": [],
+      "start_seconds": 183,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Tyrese Haliburton on the Pacers current struggles: There is a big difference between urgency and panicking. As a player you cannot panic.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Tyrese Haliburton explains the importance of maintaining a sense of urgency rather than panicking during the team's struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "T.J. McConnell",
+      "timestamp": "05:10",
+      "summary_phrase": "T.J. McConnell on managing Achilles soreness and team collaboration",
+      "names_mentioned": [
+        "Josh",
+        "Rick"
+      ],
+      "excerpt": "there's just been Achilles soreness when I'm coming back. It's nothing new",
+      "quote": "There's just been Achilles soreness when I'm coming back. It's nothing new. Josh saw something and made a call, and same with Rick. They're kind of collaborative on that, and just doing what I can to work my way back. I know that our training staff and coaching staff are doing what's best for me and the team.",
+      "text_blocks": [],
+      "start_seconds": 310,
+      "end_seconds": 332,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "TJ McConnell says his recent absence is due to Achilles soreness and he is trusting the Pacers medical and coaching staff to manage his return to the court.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rick Carlisle"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "T.J. McConnell explains his Achilles soreness and the collaborative decision-making process between the medical and coaching staffs regarding his availability.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "T.J. McConnell",
+      "timestamp": "06:10",
+      "summary_phrase": "T.J. McConnell on the team's history of slow starts",
+      "names_mentioned": [
+        "Pascal"
+      ],
+      "excerpt": "we've been a notoriously slow starting team, dating back to when Pascal were here",
+      "quote": "We've been a notoriously slow starting team, dating back to when Pascal were here. I don't think we need to hit the panic button. We've got the tools to turn it around, and it's not an excuse that we're unhealthy. We just have to play better and finish games better.",
+      "text_blocks": [],
+      "start_seconds": 370,
+      "end_seconds": 389,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "TJ McConnell acknowledges the Pacers are a notoriously slow starting team but insists there is no need to hit the panic button yet.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Pascal Siakam"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "T.J. McConnell reflects on the team's history of slow starts and emphasizes the need to improve performance regardless of health status.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "T.J. McConnell",
+      "timestamp": "07:29",
+      "summary_phrase": "T.J. McConnell on the impact of Tyrese Haliburton's absence",
+      "names_mentioned": [
+        "Tyrese"
+      ],
+      "excerpt": "our offense, our identity is built around him",
+      "quote": "Our offense, our identity is built around him. We want him to come back as healthy as possible. It's hard to see him sit out as long as he has. He's been the best teammate like he always has been, supporting us, and we're super excited to have him back.",
+      "text_blocks": [],
+      "start_seconds": 449,
+      "end_seconds": 468,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "TJ McConnell on the return of Tyrese Haliburton: Our offense and our identity is built around him. We are super excited to have him back.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Haliburton"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "T.J. McConnell discusses the impact of Tyrese Haliburton's absence on the team's offensive identity and expresses excitement for his return.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Rick Carlisle",
+      "timestamp": "09:16",
+      "summary_phrase": "Rick Carlisle on Tyrese Haliburton's role as floor leader",
+      "names_mentioned": [
+        "Tyrese",
+        "Shep"
+      ],
+      "excerpt": "he's our floor leader. It's been a big loss, that's obvious",
+      "quote": "He's our floor leader. It's been a big loss, that's obvious. At the same time, this is going to be a process. It's unfair to throw everything on his shoulders to immediately make this perfect. That's just not realistic. Tyrese has been out, but we've really missed Shep. Shep was an integral part of how we play and who we are and the go-hard aspect of it.",
+      "text_blocks": [],
+      "start_seconds": 556,
+      "end_seconds": 582,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Rick Carlisle says it is unfair to expect Tyrese Haliburton to immediately make everything perfect upon his return, noting that the team has also missed the contributions of Ben Sheppard.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyrese Haliburton",
+          "Ben Sheppard"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rick Carlisle discusses the challenges of reintegrating Tyrese Haliburton and notes the impact of Ben Sheppard's absence on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Rick Carlisle",
+      "timestamp": "10:05",
+      "summary_phrase": "Rick Carlisle on team reliance on individual pieces",
+      "names_mentioned": [],
+      "excerpt": "this team is very reliant on the individual pieces make the whole",
+      "quote": "This team is very reliant on the individual pieces make the whole. We overstate this all the time, but it's so true and it's how we're constructed. It's a beautiful group of guys, it's a terrific group of players that all fit together a certain way, and when we're missing anybody, it's going to be harder.",
+      "text_blocks": [],
+      "start_seconds": 605,
+      "end_seconds": 627,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rick Carlisle emphasizes that the Pacers are highly reliant on their individual pieces fitting together, making the team significantly harder to manage when players are missing.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle explains how the team's construction relies on the synergy of individual players and the difficulty of playing when pieces are missing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "xkXELoX-Jd0",
+  "url": "https://www.youtube.com/watch?v=xkXELoX-Jd0",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-11-30T20:43:50Z",
+  "duration_seconds": 679,
+  "processed_at": "2026-11-30T23:28:48Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}
