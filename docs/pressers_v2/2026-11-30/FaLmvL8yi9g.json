@@ -1,0 +1,211 @@
+{
+  "video_title": "POSTGAME SOUND: ORLANDO MAGIC VS. DETROIT PISTONS | COACH SWEENEY, BANE & WAGNER",
+  "speakers_seen": [
+    "Coach Sweeney",
+    "Wendell Carter Jr.",
+    "Franz Wagner"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:05",
+      "summary_phrase": "Coach Sweeney on the importance of extra possessions against tough defensive teams",
+      "names_mentioned": [],
+      "excerpt": "Anytime you can get extra bites at the apple, it's really important, especially against a defense like that.",
+      "quote": "They were in a large part the difference in the game. Those extra possessions that we got from guys crashing made a big difference. Anytime you can get extra bites at the apple, it's really important, especially against a defense like that. Low-coach defense, really hard to score against, extra possessions mean a lot, and it showed tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 5,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney credits the Magic win over Detroit to extra possessions gained through offensive rebounding, noting that getting extra bites at the apple was key against a tough defensive team.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney discusses the impact of offensive rebounding against the Detroit Pistons defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:31",
+      "summary_phrase": "Coach Sweeney praises the team's competitive response on a back-to-back",
+      "names_mentioned": [],
+      "excerpt": "It shows that we can respond, our competitive response is high.",
+      "quote": "It shows that we can respond, our competitive response is high. I thought the guys did a great job with their preparation on short notice, playing last night and then playing today. They did a great job of concentrating in the team film and in the walkthrough, and then I thought the energy was sustained throughout tonight, so that was really impressive.",
+      "verbatim_original_language": "",
+      "start_seconds": 31,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney praised the Magic for their competitive response and sustained energy on the second night of a back to back.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney praises his team for their competitive response and preparation during a back-to-back schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:28",
+      "summary_phrase": "Coach Sweeney emphasizes the importance of offensive rebounding and limiting turnovers",
+      "names_mentioned": [],
+      "excerpt": "When you get that opportunity battle win or you're in a good position because you get those offensive rebounds.",
+      "quote": "It's really important. When you get that opportunity battle win or you're in a good position because you get those offensive rebounds, it really makes a difference. Tonight we had a lot of turnovers again, so we'd like to clean that up a little bit, but those offensive rebounds, those extra shots there, kind of make up the difference, so it's really important.",
+      "verbatim_original_language": "",
+      "start_seconds": 88,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Sweeney says the Magic need to clean up their turnover issues despite offensive rebounds helping to make up the difference in recent games.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney explains the importance of offensive rebounding to compensate for high turnover numbers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Wendell Carter Jr.",
+      "timestamp": "03:28",
+      "summary_phrase": "Wendell Carter Jr. credits the team's defensive intensity and big men for the win",
+      "names_mentioned": [
+        "Wendell",
+        "Goga",
+        "Vucevic",
+        "Franz"
+      ],
+      "excerpt": "I really like where our group's at and where we're turning.",
+      "quote": "I think that we are finding something on the defensive end especially with our two bigs, Wendell and Goga giving us a lift, Vucevic, Franz obviously a killer. So I really like where our group's at and where we're turning.",
+      "verbatim_original_language": "",
+      "start_seconds": 208,
+      "end_seconds": 223,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Wendell Carter Jr. likes where the Magic group is heading, specifically highlighting the defensive lift provided by the two big man lineup of himself and Goga Bitadze.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Goga Bitadze",
+          "Nikola Vucevic",
+          "Franz Wagner"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Wendell Carter Jr. reflects on the team's defensive intensity and the contributions of his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Franz Wagner",
+      "timestamp": "05:08",
+      "summary_phrase": "Franz Wagner on the effectiveness of the two-big lineup",
+      "names_mentioned": [],
+      "excerpt": "We've obviously played the two-big lineup most of the game, that's been very effective for us.",
+      "quote": "We've obviously played the two-big lineup most of the game, that's been very effective for us and that's been a point of emphasis from the coaches, so I thought we did a good job executing.",
+      "verbatim_original_language": "",
+      "start_seconds": 308,
+      "end_seconds": 321,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Franz Wagner says the two big lineup has been a point of emphasis for the coaching staff and believes the team is doing a good job executing that strategy.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Franz Wagner discusses the effectiveness of the two-big lineup implemented by the coaching staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Franz Wagner",
+      "timestamp": "07:24",
+      "summary_phrase": "Franz Wagner on maintaining organization and focus after opponent runs",
+      "names_mentioned": [
+        "Joe",
+        "Hurd"
+      ],
+      "excerpt": "Just making sure we still play fast but do that organized.",
+      "quote": "They made their runs a lot of times when we turned it over and that sped up a little bit, just making sure we still play fast but do that organized. Every time also obviously they played a lot with Joe and Hurd cut coming off of screens, making sure we were locked in on that. I thought Joe hit a couple tough shots today, but for the most part though we did a good job executing on defense.",
+      "verbatim_original_language": "",
+      "start_seconds": 444,
+      "end_seconds": 474,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Franz Wagner on the Magic needing to balance playing fast with staying organized to avoid turnovers during opponent runs.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Harris"
+        ],
+        "teams": [
+          "ORL",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Franz Wagner explains the need for defensive organization and focus when defending against Joe Harris.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "FaLmvL8yi9g",
+  "url": "https://www.youtube.com/watch?v=FaLmvL8yi9g",
+  "channel_team": "Orlando Magic",
+  "published": "2026-11-30T02:25:49Z",
+  "duration_seconds": 474,
+  "processed_at": "2026-11-30T02:48:15Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}

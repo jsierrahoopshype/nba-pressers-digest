@@ -2,6 +2,8 @@
 
 Clip manifest: [latest_clips.json](latest_clips.json)
 
+- 2026-11-30: [Press conferences](2026-11-30/digest.md)
+  - overnight: [Press conferences](2026-11-30/digest-overnight.md)
 - 2026-11-29: [Press conferences](2026-11-29/digest.md)
   - overnight: [Press conferences](2026-11-29/digest-overnight.md)
   - 14utc: [Press conferences](2026-11-29/digest-14utc.md)

@@ -1,0 +1,182 @@
+{
+  "video_title": "Micha Nori Postgame Interview | Portland Trail Blazers 112,  New Orleans Pelicans 109| Nov. 29, 2026",
+  "speakers_seen": [
+    "Micah Nori"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Nori",
+      "timestamp": "00:08",
+      "summary_phrase": "Micah Nori on the team's ugly win against the Pelicans",
+      "names_mentioned": [],
+      "excerpt": "An ugly win is better than a pretty loss.",
+      "quote": "I thought it was very ugly. Obviously, the 19 turnovers, the amount of fouls, there were a lot of ways and a lot of things. But I will say this, for it to be ugly, they found a way to win. Our guys found a way to compete at the end of the fourth quarter, outscore that team by 10, and to execute at the end of the game. That's exactly what I told the team: an ugly win is better than a pretty loss.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Micah Nori on the Blazers win over the Pelicans: An ugly win is better than a pretty loss.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses the team's performance following their victory over the New Orleans Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Nori",
+      "timestamp": "01:03",
+      "summary_phrase": "Micah Nori praises Micah Potter and Scoot Henderson's bench impact",
+      "names_mentioned": [
+        "Micah Potter"
+      ],
+      "excerpt": "Micah Potter came in, gives us another 17 minutes and goes plus-nine.",
+      "quote": "I thought we had some guys playing in some different spots and had to extend some guys' minutes-wise and just played some different combinations. Micah Potter came in, gives us another 17 minutes and goes plus-nine. So those guys off the bench, Scoot, another plus-11, finds a way to score 20 points. But at the end of the day, that's one you kind of take and you run.",
+      "text_blocks": [],
+      "start_seconds": 63,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Micah Nori highlights the bench impact from Micah Potter and Scoot Henderson in tonight's win: Those guys found a way to score 20 points and provide a spark.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Micah Potter",
+          "Scoot Henderson"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Micah Nori comments on the contributions of Micah Potter and Scoot Henderson off the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Nori",
+      "timestamp": "01:22",
+      "summary_phrase": "Micah Nori evaluates Ja Morant's performance in his return game",
+      "names_mentioned": [
+        "Ja Morant"
+      ],
+      "excerpt": "I asked him, I said, you should have just gone ahead and got one more turnover.",
+      "quote": "I asked him, I said, you should have just gone ahead and got one more turnover for a triple-double. And he said, no, coach, I can't do that. But I think you saw what I saw. I think he almost had five or six of the turnovers in the first half. Some of that is the timing, some of that is just getting back. He's only played four games and prior to that he'd been off for a while. He won't use that as an excuse, I'm giving him that excuse, but he found a way to score 24, has 10 assists, and just made some used buckets down the stretch.",
+      "text_blocks": [],
+      "start_seconds": 82,
+      "end_seconds": 125,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Micah Nori on Ja Morant's return: I told him he should have gone for one more turnover to get the triple double. He said no coach I cannot do that.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ja Morant"
+        ],
+        "teams": [
+          "POR",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Micah Nori evaluates the performance of Ja Morant during his return to the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Micah Nori",
+      "timestamp": "02:03",
+      "summary_phrase": "Micah Nori provides injury update on Deni Avdija",
+      "names_mentioned": [
+        "Deni Avdija"
+      ],
+      "excerpt": "It looked like it was more of a knee to the thigh.",
+      "quote": "He's going to be evaluated. Looking at it on the film, it looked like it was more of a knee to the thigh. He tried to go back and then I think what hurt him quite honestly was it happened so late in the second quarter. In other words, we had halftime coming, so it just started feeling it. Hopefully, it's just a deep thigh bruise.",
+      "text_blocks": [],
+      "start_seconds": 123,
+      "end_seconds": 148,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Micah Nori provides an update on Deni Avdija after he left the game with a knee injury: Hopefully it is just a deep thigh bruise.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Deni Avdija"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Micah Nori provides an update on Deni Avdija after he suffered an injury during the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Micah Nori",
+      "timestamp": "02:38",
+      "summary_phrase": "Micah Nori on controlling emotions and officiating",
+      "names_mentioned": [
+        "Jacob"
+      ],
+      "excerpt": "Play with emotion, but don't be emotional.",
+      "quote": "We talked about it at halftime again: play with emotion, but don't be emotional. We need to just let the officiating go. The one thing I will say about the officiating, yeah, everybody gets hit both sides. They shoot 41 free throws, but we got there 34 times as well. It's both ways. We are a physical defensive team. Every single time that there is a foul, especially the ones that are close, I turn around and I ask Jacob, and Jacob is as good as anybody on the challenges, and he's like, no, it's a foul. We have to be able to control those emotions and again, next-play mentality.",
+      "text_blocks": [],
+      "start_seconds": 158,
+      "end_seconds": 200,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Micah Nori on the team's focus: We talked about it at halftime again. Play with emotion but do not be emotional. We need to just let the officiating go.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori addresses the team's need to manage emotions and handle officiating decisions during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "SUcHyEu0fuI",
+  "url": "https://www.youtube.com/watch?v=SUcHyEu0fuI",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-11-30T02:34:53Z",
+  "duration_seconds": 234,
+  "processed_at": "2026-11-30T02:48:12Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}

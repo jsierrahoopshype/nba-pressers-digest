@@ -1,0 +1,237 @@
+{
+  "video_title": "Purvis Short, Muggsy Bogues reminisce on Warriors tenures | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Kylen Mills",
+    "Purvis Short",
+    "Chris Mullin",
+    "Muggsy Bogues",
+    "Baron Davis"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Purvis Short",
+      "timestamp": "00:26",
+      "summary_phrase": "Purvis Short on the Warriors' organizational development and leadership",
+      "names_mentioned": [],
+      "excerpt": "It's been a wonderful process to witness. I think what the Warriors have established with the foundation is one of not only winning, but one of leadership.",
+      "quote": "It's been a wonderful process to witness. I think what the Warriors have established with the foundation is one of not only winning, but one of leadership, one of community work, both within the community and on the court. So it's been really nice to see it develop like it has.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Purvis Short reflects on the Warriors organization, saying the foundation they have built is one of not only winning, but of leadership and community work.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Purvis Short discusses the organizational development and community impact of the Golden State Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Purvis Short",
+      "timestamp": "01:08",
+      "summary_phrase": "Purvis Short on Chris Mullin's early development and shooting skills",
+      "names_mentioned": [
+        "Chris Mullin"
+      ],
+      "excerpt": "Not only a phenomenal shooter, but really understood how to move without the ball.",
+      "quote": "Not only a phenomenal shooter, but really understood how to move without the ball. And that's a skill that's really hard to teach. Very competitive, and none of us could beat him in one-on-one.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Purvis Short on Chris Mullin: He was not only a phenomenal shooter who understood how to move without the ball, but he was so competitive that none of us could beat him in one on one.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chris Mullin"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Purvis Short reflects on playing with Chris Mullin and his ability to move without the ball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Purvis Short",
+      "timestamp": "02:13",
+      "summary_phrase": "Purvis Short on his early basketball development and shooting fundamentals",
+      "names_mentioned": [],
+      "excerpt": "I was fortunate enough to have a very sound fundamental coach who taught me the art of shooting.",
+      "quote": "I grew up in Hattiesburg, Mississippi. When I started playing basketball in high school, I wasn't a very good shooter, but I was fortunate enough to have a very sound fundamental coach who taught me the art of shooting, how to break down my shot if it wasn't going in. He used to have me shoot over a broomstick. He always said that the higher the arc, the softer the shot, and you got to give your teammates if you miss an opportunity to rebound.",
+      "text_blocks": [],
+      "start_seconds": 133,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Purvis Short shares how he learned to shoot as a kid in Mississippi, revealing his coach used to have him shoot over a broomstick to ensure a high arc.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Purvis Short describes his early basketball development and the shooting fundamentals he learned in high school.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Muggsy Bogues",
+      "timestamp": "03:49",
+      "summary_phrase": "Muggsy Bogues on Manute Bol's unique skill set and personality",
+      "names_mentioned": [
+        "Manute Bol"
+      ],
+      "excerpt": "Manute Bol was just an unbelievable human being. Very funny, as you know, very competitive.",
+      "quote": "Manute Bol was just an unbelievable human being. Very funny, as you know, very competitive. Manute was one of the guys that he loves to show that he can do more than what people think he can do. You know, he always thought he was a three-point shooter as opposed to just getting in the block, putting your back towards the basket as a normal big man did back in our era. He always wanted to, he was one of the first, wanted to step out and shoot the three.",
+      "text_blocks": [],
+      "start_seconds": 229,
+      "end_seconds": 264,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 8,
+      "social_post": "Muggsy Bogues remembers Manute Bol as a funny and competitive teammate who always wanted to prove he could do more than just play in the block, including being one of the first big men to step out and shoot the three.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Manute Bol"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Muggsy Bogues shares memories of playing with Manute Bol and his desire to shoot three-pointers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Muggsy Bogues",
+      "timestamp": "04:56",
+      "summary_phrase": "Muggsy Bogues on Steph Curry's growth and personal connection",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "Seeing him right now to the demand that he is, it just warms my heart.",
+      "quote": "We go so far back, you know, with his dad, and seeing him right now to the demand that he is, it just warms my heart. Not just what he's on the basketball court, but off the basketball court as well. You know, he always said early on, if I get to 5'3, Muggsy, I'm going to make it to the NBA. So that always stood out to me, and I'm just happy and thrilled the way his career has involved.",
+      "text_blocks": [],
+      "start_seconds": 296,
+      "end_seconds": 327,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 9,
+      "social_post": "Muggsy Bogues shares a great story about a young Steph Curry telling him, if I get to 5 foot 3, Muggsy, I am going to make it to the NBA.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Muggsy Bogues discusses his long-standing connection with Stephen Curry and his pride in Curry's career.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Muggsy Bogues",
+      "timestamp": "06:54",
+      "summary_phrase": "Muggsy Bogues on overcoming size barriers and impacting the game",
+      "names_mentioned": [],
+      "excerpt": "A lot of coaches back then, they wanted big guards, so you got to break down that barrier.",
+      "quote": "It started with the confidence and belief in myself. A lot of coaches back then, they wanted big guards, so you got to break down that barrier. So for me, I had to impact the game on both ends of the floor. And one thing about me, being able to create for others, being able to run a team, and being able to be that facilitator allowed me to, you know, elevate and evolve in terms of being a coach that loved to have me running his program.",
+      "text_blocks": [],
+      "start_seconds": 414,
+      "end_seconds": 448,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Muggsy Bogues on breaking into the league as a smaller player: I had to impact the game on both ends of the floor and be that facilitator to elevate and evolve.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Muggsy Bogues explains how he overcame size barriers to succeed in the NBA as a facilitator.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Purvis Short",
+      "timestamp": "08:03",
+      "summary_phrase": "Purvis Short on the importance of mid-range jumpers in modern basketball",
+      "names_mentioned": [],
+      "excerpt": "I still would like to see a little bit more inside play, a little bit more sets being run.",
+      "quote": "I still would like to see a little bit more inside play, a little bit more sets being run, particularly in the crunch time. But the overall game, I think is in a good place. A lot of guys can't make that inside pass. You don't have a lot of guys posting up. And I really believe that a lot of the success in the game comes really from being able to consistently make that mid-range jumper. I think that is the key to sustained success.",
+      "text_blocks": [],
+      "start_seconds": 483,
+      "end_seconds": 516,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Purvis Short believes the mid range jumper is still the key to sustained success in the NBA, noting he would like to see more inside play and sets run in crunch time.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Purvis Short offers his perspective on the evolution of the modern NBA game and the importance of the mid-range jumper.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "default",
+  "format": "ytq-1",
+  "video_id": "YgZ1DHQV1Ns",
+  "url": "https://www.youtube.com/watch?v=YgZ1DHQV1Ns",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-11-30T01:56:06Z",
+  "duration_seconds": 586,
+  "processed_at": "2026-11-30T02:48:31Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,86 @@
+{
+  "video_title": "Ja Morant Postgame Interview | Portland Trail Blazers 112,  New Orleans Pelicans 109| Nov. 29, 2026",
+  "speakers_seen": [
+    "Ja Morant",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ja Morant",
+      "speakers": [],
+      "timestamp": "00:16",
+      "summary_phrase": "Ja Morant on his performance against the New Orleans Pelicans",
+      "names_mentioned": [],
+      "excerpt": "playing against the Pelicans and doing what I did was pretty much new",
+      "quote": "I don't think playing against the Pelicans and doing what I did was pretty much new. Obviously, coming back in, I was trying to find rhythm. I was playing a little too fast. I had way too many turnovers for my liking, and that's what got us in the hole. So I just had to find a way to pick up some energy and have the guys have my back and we go out and get a win.",
+      "verbatim_original_language": "",
+      "start_seconds": 16,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ja Morant on his performance against the Pelicans: I was playing a little too fast. I had way too many turnovers for my liking, and that is what got us in the hole.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Ja Morant reflects on his performance and turnovers during the Portland Trail Blazers victory over the New Orleans Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ja Morant",
+      "speakers": [],
+      "timestamp": "00:57",
+      "summary_phrase": "Ja Morant on the depth of the Portland Trail Blazers roster",
+      "names_mentioned": [
+        "Drew Holiday",
+        "Micah Potter"
+      ],
+      "excerpt": "we got a lot of questions about having the depth we had and now they see why",
+      "quote": "It's good. We got a lot of questions about having the depth we had and now they see why it's good for us. Guys can always step up and come deliver any night for us to go out and get a win. Those two played big time and I didn't feel right not having their back, so I had to pick it up a little bit as well.",
+      "verbatim_original_language": "",
+      "start_seconds": 57,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Ja Morant on the Blazers depth: We got a lot of questions about having the depth we had and now they see why it is good for us. Guys can always step up and come deliver any night.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ja Morant discusses the depth of the Portland Trail Blazers roster and the contributions of his teammates in the win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "8scUNkycSPA",
+  "url": "https://www.youtube.com/watch?v=8scUNkycSPA",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-11-30T02:31:21Z",
+  "duration_seconds": 96,
+  "processed_at": "2026-11-30T02:48:08Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}

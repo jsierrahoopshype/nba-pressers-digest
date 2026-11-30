@@ -1,0 +1,165 @@
+{
+  "video_title": "Hawks vs. Knicks Postgame Press Conference: Head Coach Quin Snyder",
+  "speakers_seen": [
+    "Quin Snyder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:07",
+      "summary_phrase": "Quin Snyder on the Hawks' commitment to selfless team play",
+      "names_mentioned": [],
+      "excerpt": "I think our guys are beginning to really feel and understand that the things that you do for one another",
+      "quote": "I think our guys are beginning to really feel and understand that the things that you do for one another by running and spacing, crushing the offensive glass, even if you don't get it, all those invisible things that when you do them collectively, the game's just easier. Making a 10-foot pass, I felt like we did that tonight. We were focused on those things and the game was easy for guys.",
+      "start_seconds": 7,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quin Snyder says the Hawks are finding success by focusing on the invisible things like spacing and crashing the glass. He believes that when the team plays collectively the game just becomes easier for everyone.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Head coach Quin Snyder discusses the team's focus on selfless play and collective effort following the game against the Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Quin Snyder",
+      "timestamp": "01:05",
+      "summary_phrase": "Quin Snyder on the Hawks' selfless team culture and ball movement",
+      "names_mentioned": [],
+      "excerpt": "It's a selfless group. There's things that we have to do in order to play the way that we want to play.",
+      "quote": "It's a selfless group. There's things that we have to do in order to play the way that we want to play. There's a lot of great teams in this league that play different styles. For us, our understanding that we have to embrace a way of playing that fits our group, and when we do that and trust each other, different guys are going to get shots and different nights, but everybody's got to defend, everybody's got to run, everybody's got to space, and then you just got to trust that the ball's going to find people.",
+      "start_seconds": 65,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quin Snyder on the Hawks identity. He says the team must embrace a selfless style of play where everyone defends and runs the floor and trusts that the ball will find the open man.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder explains the importance of the team embracing a specific style of play that relies on trust and ball movement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Quin Snyder",
+      "timestamp": "02:01",
+      "summary_phrase": "Quin Snyder on the importance of team-oriented play over individual stats",
+      "names_mentioned": [],
+      "excerpt": "The things that we don't get credit for individually are the things that make you a team.",
+      "quote": "We did things for each other. There is you can point to statistics and all those things, I don't, sometimes you always want to be on the right side of that, but I felt like the things that we don't get credit for individually are the things that make you a team, and we did them tonight.",
+      "start_seconds": 121,
+      "end_seconds": 143,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Quin Snyder says he is less concerned with individual statistics and more focused on the team oriented plays that do not show up in the box score.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder emphasizes that the team prioritized selfless actions over individual statistics during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Quin Snyder",
+      "timestamp": "02:24",
+      "summary_phrase": "Quin Snyder on the Hawks' focus on continuous improvement",
+      "names_mentioned": [
+        "Mike",
+        "Jalen"
+      ],
+      "excerpt": "We've just been trying to get better, I mean, truly, and have tremendous respect for the Knicks.",
+      "quote": "We've just been trying to get better, I mean, truly, and have tremendous respect for the Knicks, Mike, Jalen, all those guys. So, it's a new year and you want to take things from your experience, whether it's the third game of the season or last season. So, that's the key for us is to take the right stuff with us and keep getting better.",
+      "start_seconds": 144,
+      "end_seconds": 169,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Quin Snyder says the key for the Hawks is to take the right lessons from their experiences and focus on continuous improvement regardless of the opponent.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mike Woodson",
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "ATL",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Quin Snyder discusses the team's goal of continuous improvement while expressing respect for the Knicks organization and players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Quin Snyder",
+      "timestamp": "03:22",
+      "summary_phrase": "Quin Snyder on Zubi's impact and competitive spirit",
+      "names_mentioned": [],
+      "excerpt": "The thing that he's been giving us is like his spirit and you know his competitiveness.",
+      "quote": "I'm happy for him. It's always anytime you come to a place that you have roots and experiences and teammates and coach, it's always gratifying to be able to come out and play. Whether he scores two points or 20 points, I think the thing that he's been giving us is like his spirit and you know his competitiveness and sometimes that he'll impact the game lots of ways and we saw that tonight.",
+      "start_seconds": 202,
+      "end_seconds": 230,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Quin Snyder praises Zubi for his competitiveness and spirit. He says Zubi impacts the game in many ways beyond just scoring.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ibou Dianko Badji"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder praises the competitive spirit and impact of Ibou Dianko Badji during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "YPy_YIHcjeU",
+  "url": "https://www.youtube.com/watch?v=YPy_YIHcjeU",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-11-30T01:56:00Z",
+  "duration_seconds": 247,
+  "processed_at": "2026-11-30T02:48:25Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}

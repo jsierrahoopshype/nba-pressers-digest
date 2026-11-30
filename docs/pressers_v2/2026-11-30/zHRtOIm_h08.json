@@ -1,0 +1,180 @@
+{
+  "video_title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs  Magic   11.29.26 #NBA",
+  "speakers_seen": [
+    "J.B. Bickerstaff"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:08",
+      "summary_phrase": "J.B. Bickerstaff on Pistons' rebounding struggles against Orlando's size",
+      "names_mentioned": [],
+      "excerpt": "We know we're undersized, so we got to just use more athleticism and flying around.",
+      "quote": "There were some that size dictated, but there were others where I just don't think we played with the force on that end where we needed to. We know we're undersized, so we got to just use more athleticism and flying around. And if you're on the perimeter, you get a run and start. There were some loose balls, some long ones that we didn't come up with. So again, some of them were to size, but some were us just not getting the job done.",
+      "verbatim_original_language": "",
+      "start_seconds": 8,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff says the Pistons rebounding struggles against Orlando were a mix of size disadvantages and a lack of force. He noted that when you are undersized you have to use more athleticism and fly around to compete.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff discusses the Pistons' rebounding struggles against the Magic's size during his post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:03",
+      "summary_phrase": "J.B. Bickerstaff praises Ron Holland's energy and two-way impact",
+      "names_mentioned": [
+        "Ron"
+      ],
+      "excerpt": "I love his energy and it was two-way. He was doing the things necessary on the defensive end.",
+      "quote": "I love his energy and it was two-way. He was doing the things necessary on the defensive end of the floor, creating the havoc that we know he can, and then being aggressive offensively, getting to his spots, playing quickly, playing decisive, and being aggressive.",
+      "verbatim_original_language": "",
+      "start_seconds": 63,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "JB Bickerstaff praised Ron Holland for his two way impact tonight saying he loved his energy and his ability to create havoc on the defensive end while playing decisive and aggressive on offense.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ron Holland"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff praises Ron Holland's energy and two-way impact following the game against the Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:19",
+      "summary_phrase": "J.B. Bickerstaff on Jalen Duren's recent offensive rhythm",
+      "names_mentioned": [
+        "Jalen Duren"
+      ],
+      "excerpt": "I think he's catching his rhythm of where he is with this team.",
+      "quote": "I think he's catching his rhythm of where he is with this team. The team and myself are learning just exactly how we can use him and the different ways that we can use him, and the guys are learning how to play with him. We knew he was a weapon coming in, and I think he's just getting comfortable.",
+      "verbatim_original_language": "",
+      "start_seconds": 79,
+      "end_seconds": 102,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff says Jalen Duren is finding his rhythm with the team as the coaching staff and teammates continue to learn how to best utilize him as a weapon on the floor.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Duren"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff comments on Jalen Duren's offensive rhythm and his integration into the team's system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:43",
+      "summary_phrase": "J.B. Bickerstaff on the chemistry between Jalen Duren and Ron Holland",
+      "names_mentioned": [
+        "Ron",
+        "Jalen Duren"
+      ],
+      "excerpt": "Both of them are extremely fast. They understand each other's games and how to help one another.",
+      "quote": "The speed that they can play at, both of them are extremely fast. They understand each other's games and how to help one another. Jalen Duren's ability to pass the basketball, Ron's understanding of when to cut, Jalen's understanding of when Ron is going to cut, how do we get out in transition with probably normally the two fastest guys on the floor out there playing together. So I think they complement each other well, and then defensively they can be so disruptive and switch things and create that havoc we're talking about.",
+      "verbatim_original_language": "",
+      "start_seconds": 103,
+      "end_seconds": 139,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "JB Bickerstaff sees a strong connection between Jalen Duren and Ron Holland noting that their speed and chemistry in transition makes them a disruptive duo that complements each other well.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Duren",
+          "Ron Holland"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "J.B. Bickerstaff explains the chemistry and complementary playstyles between Jalen Duren and Ron Holland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "02:21",
+      "summary_phrase": "J.B. Bickerstaff on trusting the depth of the Pistons' roster",
+      "names_mentioned": [],
+      "excerpt": "We trusted the depth of this team from the beginning. We know we have guys that can play.",
+      "quote": "We trusted the depth of this team from the beginning. We know we have guys that can play, guys that can carry larger roles when needed and can have an impact and be a spark for us. So again, we trust our guys. We obviously would love to get healthy, but we know we got guys that can carry us along the way.",
+      "verbatim_original_language": "",
+      "start_seconds": 141,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff says he trusts the depth of the Pistons roster while the team waits to get healthy noting that they have guys ready to carry larger roles and provide a spark when needed.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "J.B. Bickerstaff discusses his trust in the team's depth while acknowledging the need to get injured players back.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "zHRtOIm_h08",
+  "url": "https://www.youtube.com/watch?v=zHRtOIm_h08",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-11-30T02:11:00Z",
+  "duration_seconds": 177,
+  "processed_at": "2026-11-30T02:48:18Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}
