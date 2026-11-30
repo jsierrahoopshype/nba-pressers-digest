@@ -1,0 +1,49 @@
+{
+  "video_title": "Giannis Antetokounmpo on people asking him about his Achilles",
+  "speakers_seen": [
+    "Giannis Antetokounmpo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "00:34",
+      "summary_phrase": "Giannis Antetokounmpo explains his need for a full body warm-up routine",
+      "names_mentioned": [],
+      "excerpt": "I just feel like I needed more time overall for my whole body to warm up.",
+      "quote": "I just feel like I needed more time overall for my whole body to warm up. Really games is tough. We just travel, came in yesterday. It's tough like you don't get your full day to rest and I'm very routine oriented and I like to take my naps, I like to come early and do my treatment, get my body activated and ready to go for the game and I wasn't able to do that. And when I'm not able to do that and I'm 6'11, 250 something pounds running up and down, so my body has to be online. If I don't feel like my body is online, I'm going to tell coach, because at the end of the day I'm 31 years old. I'm not old, but I'm 31 and I gotta be smart and I wanna be available when I'm available.",
+      "verbatim_original_language": "",
+      "start_seconds": 34,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Giannis Antetokounmpo explains why he needs a strict pregame routine at 31 years old: I am 6'11, 250 something pounds running up and down, so my body has to be online. If I do not feel like my body is online, I am going to tell coach.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo explains why he needs a specific pre-game routine to ensure his body is ready to play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "ib008H99ZZk",
+  "url": "https://www.youtube.com/watch?v=ib008H99ZZk",
+  "channel_team": "HoopsHype",
+  "published": "2026-11-30T09:37:34Z",
+  "duration_seconds": 83,
+  "processed_at": "2026-11-30T09:39:18Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}
