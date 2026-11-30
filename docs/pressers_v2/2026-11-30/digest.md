@@ -114,7 +114,17 @@ From: [“Ball Movement Was Great & Defensive Rotations Were Key.” \| Rudy Gob
 
 <small>[Clip it](presserclips://clip?v=I_U4zieGSQQ&t=160&q=5) · [Send to Slack](presserclips://clip?v=I_U4zieGSQQ&t=160&q=5&slack=1)</small>
 
-**13. Collin Murray-Boyles — "he does a good job of drawing offensive fouls. He didn't draw one today, I don't think." — Murray-Boyles on the difficulty of defending Nikola Jokic** [01:00](https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s)
+**13. Zyon Pullin — "I think he's been doing it all year. He takes what the game gives him." — Zyon Pullin on the consistent impact of teammate Anthony Edwards** [01:52](https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=112s)
+
+Zyon Pullin: "I think he's been doing it all year. He takes what the game gives him. He's aggressive, he's himself out there. I think definitely lean on him in this, with guys being injured and stuff like that. I think he's been coming up big for us."
+
+[https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=112s](https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=112s)
+
+From: [“They Trusted Me To Get Back Out There Tonight .” \| Zyon Pullin Postgame Sound \| 11.29.26](https://www.youtube.com/watch?v=W1Zqk0HPxKs) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=W1Zqk0HPxKs&t=112&q=5) · [Send to Slack](presserclips://clip?v=W1Zqk0HPxKs&t=112&q=5&slack=1)</small>
+
+**14. Collin Murray-Boyles — "he does a good job of drawing offensive fouls. He didn't draw one today, I don't think." — Murray-Boyles on the difficulty of defending Nikola Jokic** [01:00](https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s)
 
 Collin Murray-Boyles: "He does a good job of drawing offensive fouls. He didn't draw one today, I don't think. So, we did a really good job of limiting him in that aspect, but it's very hard to do obviously. He's trying to get catches, really good screen setter. Him and **Jamal Murray**, that duo is crazy. So, I was having to protect the rim all across. He missed some shots late in the game, but it's hell for sure. He's a really, really good player, but we did a pretty good job tonight."
 
@@ -124,7 +134,7 @@ From: [Collin Murray-Boyles \| Post Game vs Denver Nuggets \| November 29, 2026]
 
 <small>[Clip it](presserclips://clip?v=hlJZjPHITKE&t=60&q=3) · [Send to Slack](presserclips://clip?v=hlJZjPHITKE&t=60&q=3&slack=1)</small>
 
-**14. Alan Horton — "We needed him to be aggressive and also make the right play for his teammates." — Rudy Gobert praises I.O. for his aggressive season-high performance** [01:54](https://www.youtube.com/watch?v=iT4YoGYO_lE&t=114s)
+**15. Alan Horton — "We needed him to be aggressive and also make the right play for his teammates." — Rudy Gobert praises I.O. for his aggressive season-high performance** [01:54](https://www.youtube.com/watch?v=iT4YoGYO_lE&t=114s)
 
 **Alan Horton:** "How about a thought on **I.O.** going for a season-high 34 tonight? He was excellent."
 
@@ -136,7 +146,7 @@ From: [Rudy Gobert Postgame Interview With Alan Horton \| 11.25.26](https://www.
 
 <small>[Clip it](presserclips://clip?v=iT4YoGYO_lE&t=114&q=4) · [Send to Slack](presserclips://clip?v=iT4YoGYO_lE&t=114&q=4&slack=1)</small>
 
-**15. Franz Wagner — "We've obviously played the two-big lineup most of the game, that's been very effective for us." — Franz Wagner on the effectiveness of the two-big lineup** [05:08](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=308s)
+**16. Franz Wagner — "We've obviously played the two-big lineup most of the game, that's been very effective for us." — Franz Wagner on the effectiveness of the two-big lineup** [05:08](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=308s)
 
 Franz Wagner: "We've obviously played the two-big lineup most of the game, that's been very effective for us and that's been a point of emphasis from the coaches, so I thought we did a good job executing."
 
@@ -714,6 +724,54 @@ Micah Nori: "We talked about it at halftime again: play with emotion, but don't 
 
 ---
 
+## “They Trusted Me To Get Back Out There Tonight .” | Zyon Pullin Postgame Sound | 11.29.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=W1Zqk0HPxKs](https://www.youtube.com/watch?v=W1Zqk0HPxKs)
+
+_Speakers identified: Zyon Pullin_
+
+**1. Zyon Pullin — "I think just getting to be out there, get a feel for it and know the next time" — Zyon Pullin on his approach to bringing energy off the bench** [00:00](https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=0s)
+
+Zyon Pullin: "Just bringing energy off the bench. Clearly it wasn't a great stint the other night, but I think just getting to be out there, get a feel for it and know the next time I get the opportunity, I got to come out with more energy early on and be smart early."
+
+[https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=0s](https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=0s)
+
+<small>[Clip it](presserclips://clip?v=W1Zqk0HPxKs&t=0&q=1) · [Send to Slack](presserclips://clip?v=W1Zqk0HPxKs&t=0&q=1&slack=1)</small>
+
+**2. Zyon Pullin — "I think just try to be myself more. Try not to overthink it too much." — Zyon Pullin on his focus to avoid overthinking during game minutes** [00:17](https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=17s)
+
+Zyon Pullin: "I think just try to be myself more. Try not to overthink it too much. I kind of let the game come to me, but also do the things I can do well. I think it definitely helped tonight."
+
+[https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=17s](https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=17s)
+
+<small>[Clip it](presserclips://clip?v=W1Zqk0HPxKs&t=17&q=2) · [Send to Slack](presserclips://clip?v=W1Zqk0HPxKs&t=17&q=2&slack=1)</small>
+
+**3. Zyon Pullin — "Just staying patient, making sure I'm doing the consistent preparation." — Zyon Pullin on staying patient and consistent with his preparation** [00:40](https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=40s)
+
+Zyon Pullin: "Just staying patient, making sure I'm doing the consistent preparation. I kind of had to double down on it this next game. I think it's just trying to stay ready. It's a lot different once you get in the game versus trying to take those mental reps in practice and watching the guys play."
+
+[https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=40s](https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=40s)
+
+<small>[Clip it](presserclips://clip?v=W1Zqk0HPxKs&t=40&q=3) · [Send to Slack](presserclips://clip?v=W1Zqk0HPxKs&t=40&q=3&slack=1)</small>
+
+**4. Zyon Pullin — "Having that intensity early on, always lean our hat defensively." — Zyon Pullin on the team's defensive intensity against the Kings** [01:07](https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=67s)
+
+Zyon Pullin: "They got a bunch of talented guys who can score the ball super well, so I think just having that intensity early on, always lean our hat defensively. I think we were able to show it when we want to turn it on and stuff like that. It was good to get out there, get some stops and hold them under 100."
+
+[https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=67s](https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=67s)
+
+<small>[Clip it](presserclips://clip?v=W1Zqk0HPxKs&t=67&q=4) · [Send to Slack](presserclips://clip?v=W1Zqk0HPxKs&t=67&q=4&slack=1)</small>
+
+**5. Zyon Pullin — "I think he's been doing it all year. He takes what the game gives him." — Zyon Pullin on the consistent impact of teammate Anthony Edwards** [01:52](https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=112s)
+
+Zyon Pullin: "I think he's been doing it all year. He takes what the game gives him. He's aggressive, he's himself out there. I think definitely lean on him in this, with guys being injured and stuff like that. I think he's been coming up big for us."
+
+[https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=112s](https://www.youtube.com/watch?v=W1Zqk0HPxKs&t=112s)
+
+<small>[Clip it](presserclips://clip?v=W1Zqk0HPxKs&t=112&q=5) · [Send to Slack](presserclips://clip?v=W1Zqk0HPxKs&t=112&q=5&slack=1)</small>
+
+---
+
 ## Hawks vs. Knicks Postgame Press Conference: Head Coach Quin Snyder — *Atlanta Hawks*
 
 Source: [https://www.youtube.com/watch?v=YPy_YIHcjeU](https://www.youtube.com/watch?v=YPy_YIHcjeU)
@@ -1123,6 +1181,70 @@ _Speakers identified: Rudy Gobert, Alan Horton_
 [https://www.youtube.com/watch?v=iT4YoGYO_lE&t=114s](https://www.youtube.com/watch?v=iT4YoGYO_lE&t=114s)
 
 <small>[Clip it](presserclips://clip?v=iT4YoGYO_lE&t=114&q=4) · [Send to Slack](presserclips://clip?v=iT4YoGYO_lE&t=114&q=4&slack=1)</small>
+
+---
+
+## “I'm Just Motivated To Win.” | Ayo Dosunmu Postgame Sound | 11.29.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=j0J7xutOzyk](https://www.youtube.com/watch?v=j0J7xutOzyk)
+
+_Speakers identified: Ayo Dosunmu_
+
+**1. Ayo Dosunmu — "just going out there trying to do whatever it takes to get the win" — Ayo Dosunmu on maintaining aggression and team focus** [00:00](https://www.youtube.com/watch?v=j0J7xutOzyk&t=0s)
+
+Ayo Dosunmu: "The main thing has been being aggressive. Not forcing anything, just going out there trying to do whatever it takes to get the win, trying to impact the game on all aspects on both ends of the floor. Most importantly, trying to get the win in each and every game. It's a tough league, it's a gauntlet in the West, so each and every game matters and we can't afford to let any game slip. I try to just give my all and give it an extra motivation because I understand how big these games are going to come in the playoffs."
+
+[https://www.youtube.com/watch?v=j0J7xutOzyk&t=0s](https://www.youtube.com/watch?v=j0J7xutOzyk&t=0s)
+
+<small>[Clip it](presserclips://clip?v=j0J7xutOzyk&t=0&q=1) · [Send to Slack](presserclips://clip?v=j0J7xutOzyk&t=0&q=1&slack=1)</small>
+
+**2. Ayo Dosunmu — "we split last time we played them, so now we playing them on the first night" — Ayo Dosunmu on the importance of the Portland matchup** [00:35](https://www.youtube.com/watch?v=j0J7xutOzyk&t=35s)
+
+Ayo Dosunmu: "That game definitely means a little bit more, understanding that we split last time we played them, I believe on a back-to-back. So now we playing them on the first night of a back-to-back. That's even more motivation, you know, being them back-to-back they're going to come with a little bit of motivation with them being at home now. I believe they're right behind us in the standings, so definitely that game has a little bit more meaning to it."
+
+[https://www.youtube.com/watch?v=j0J7xutOzyk&t=35s](https://www.youtube.com/watch?v=j0J7xutOzyk&t=35s)
+
+<small>[Clip it](presserclips://clip?v=j0J7xutOzyk&t=35&q=2) · [Send to Slack](presserclips://clip?v=j0J7xutOzyk&t=35&q=2&slack=1)</small>
+
+**3. Ayo Dosunmu — "it's all about just building our own habits" — Ayo Dosunmu on tracking team standings and building habits** [01:27](https://www.youtube.com/watch?v=j0J7xutOzyk&t=87s)
+
+Ayo Dosunmu: "As a basketball junkie, I'm alert of it. I understand what teams are hot, what teams are not, and I think that's very important. I just love the game of basketball, so not necessarily just watching for us, but just to see how teams are going. It's all about just building our own habits, honing into our own habits, and how can we get better as a team. If we continue to do the right things, make the right winning habits, winning plays, overtime, that's when you make a big separation in the standings."
+
+[https://www.youtube.com/watch?v=j0J7xutOzyk&t=87s](https://www.youtube.com/watch?v=j0J7xutOzyk&t=87s)
+
+<small>[Clip it](presserclips://clip?v=j0J7xutOzyk&t=87&q=3) · [Send to Slack](presserclips://clip?v=j0J7xutOzyk&t=87&q=3&slack=1)</small>
+
+**4. Ayo Dosunmu — "you try not to get caught up in his points rather than trying to make it hard" — Ayo Dosunmu on defending Darius Garland** [02:23](https://www.youtube.com/watch?v=j0J7xutOzyk&t=143s)
+
+Ayo Dosunmu: "NBA is all about the win. **Darius** is a talented rookie, of course, and his shot-making ability is tough, and his green light is very large for a rookie in recent years. So you try not to get caught up in his points rather than trying to make it hard on him. How many shots did he take? What's his efficiency? At the end of the day, we got the win, double-digit win, so that's all that was about."
+
+[https://www.youtube.com/watch?v=j0J7xutOzyk&t=143s](https://www.youtube.com/watch?v=j0J7xutOzyk&t=143s)
+
+<small>[Clip it](presserclips://clip?v=j0J7xutOzyk&t=143&q=4) · [Send to Slack](presserclips://clip?v=j0J7xutOzyk&t=143&q=4&slack=1)</small>
+
+**5. Ayo Dosunmu — "we have to do a better job of showing our hands" — Ayo Dosunmu on defensive execution and free throw management** [03:31](https://www.youtube.com/watch?v=j0J7xutOzyk&t=211s)
+
+Ayo Dosunmu: "It was a little bit of questionable calls, I would say some calls that could have went 50-50, but at the end of the day, we have to do a better job of showing our hands. We have to do a better job of limiting them from free throws. I believe first half they had 47 points, so we were playing tremendous defense. We just have to do a better job of showing hands, do a better job of just trusting our technique, trusting our defensive principles, and eliminate some of those free throw attempts."
+
+[https://www.youtube.com/watch?v=j0J7xutOzyk&t=211s](https://www.youtube.com/watch?v=j0J7xutOzyk&t=211s)
+
+<small>[Clip it](presserclips://clip?v=j0J7xutOzyk&t=211&q=5) · [Send to Slack](presserclips://clip?v=j0J7xutOzyk&t=211&q=5&slack=1)</small>
+
+**6. Ayo Dosunmu — "sending them to Rudy, you know, Rudy, four-time Defensive Player of the Year" — Ayo Dosunmu on defensive stops against Murray, Hunter, and Sabonis** [04:16](https://www.youtube.com/watch?v=j0J7xutOzyk&t=256s)
+
+Ayo Dosunmu: "We have a tough defense, especially when we clicking on all cylinders, just making shots tough, sending them to Rudy, you know, Rudy, four-time Defensive Player of the Year. His presence down there alone, it's tough to continue to make shots over him. So even if someone does make a tough mid-range shot, as long as we contest it, we live with that because we understand that's not something that's sustainable. Just really just honing into our principles and our defensive schematics and continuing to trust in that each and every possession."
+
+[https://www.youtube.com/watch?v=j0J7xutOzyk&t=256s](https://www.youtube.com/watch?v=j0J7xutOzyk&t=256s)
+
+<small>[Clip it](presserclips://clip?v=j0J7xutOzyk&t=256&q=6) · [Send to Slack](presserclips://clip?v=j0J7xutOzyk&t=256&q=6&slack=1)</small>
+
+**7. Ayo Dosunmu — "Bones does what Bones do, you know, him playing fearless" — Ayo Dosunmu on the impact of Bones Hyland** [05:10](https://www.youtube.com/watch?v=j0J7xutOzyk&t=310s)
+
+Ayo Dosunmu: "**Bones** does what **Bones** do, you know, him playing fearless, his fast pace, he turns the speed up, the pace of the game. His shot-making ability and the joy that he brings out there that definitely gives us an extra motivation. Each and every game before the game, I always try to just continue to encourage him and tell him, come on, you're going to impact this game in a positive way because when you have someone like that dynamic off the bench helping the team, it definitely gives us a push."
+
+[https://www.youtube.com/watch?v=j0J7xutOzyk&t=310s](https://www.youtube.com/watch?v=j0J7xutOzyk&t=310s)
+
+<small>[Clip it](presserclips://clip?v=j0J7xutOzyk&t=310&q=7) · [Send to Slack](presserclips://clip?v=j0J7xutOzyk&t=310&q=7&slack=1)</small>
 
 ---
 
