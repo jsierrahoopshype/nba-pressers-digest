@@ -20,7 +20,17 @@ From: [Micha Nori Postgame Interview \| Portland Trail Blazers 112,  New Orleans
 
 <small>[Clip it](presserclips://clip?v=SUcHyEu0fuI&t=123&q=4) · [Send to Slack](presserclips://clip?v=SUcHyEu0fuI&t=123&q=4&slack=1)</small>
 
-**3. Ja Morant — "we got a lot of questions about having the depth we had and now they see why" — Ja Morant on the depth of the Portland Trail Blazers roster** [00:57](https://www.youtube.com/watch?v=8scUNkycSPA&t=57s)
+**3. Scottie Barnes — "I think he's really great at taking criticism or watching the film and then seeing what he's doing wrong." — Scottie Barnes on his growing chemistry with Immanuel Quickley** [03:11](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=191s)
+
+Scottie Barnes: "I think every day we're just still building. You know, I think he's really great at taking criticism or watching the film and then seeing what he's doing wrong. And then he's he likes to be accountable. Even when I'm saying something and I'm not in the great a great mood or I don't say things in a great tone, he's like, 'Yo, just come to me and talk to me.' Right there in that moment. I think he's great at that and that's not what that's not what you see from a lot of guys. So with him being able to be vulnerable and being able to take accountability, I think it just helps us build so much."
+
+[https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=191s](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=191s)
+
+From: [Scottie Barnes \| Post Game vs Denver Nuggets \| November 29, 2026](https://www.youtube.com/watch?v=GjOZIGK1Rqo) · *Toronto Raptors*
+
+<small>[Clip it](presserclips://clip?v=GjOZIGK1Rqo&t=191&q=5) · [Send to Slack](presserclips://clip?v=GjOZIGK1Rqo&t=191&q=5&slack=1)</small>
+
+**4. Ja Morant — "we got a lot of questions about having the depth we had and now they see why" — Ja Morant on the depth of the Portland Trail Blazers roster** [00:57](https://www.youtube.com/watch?v=8scUNkycSPA&t=57s)
 
 Ja Morant: "It's good. We got a lot of questions about having the depth we had and now they see why it's good for us. Guys can always step up and come deliver any night for us to go out and get a win. Those two played big time and I didn't feel right not having their back, so I had to pick it up a little bit as well."
 
@@ -29,6 +39,44 @@ Ja Morant: "It's good. We got a lot of questions about having the depth we had a
 From: [Ja Morant Postgame Interview \| Portland Trail Blazers 112,  New Orleans Pelicans 109\| Nov. 29, 2026](https://www.youtube.com/watch?v=8scUNkycSPA) · *Portland Trail Blazers*
 
 <small>[Clip it](presserclips://clip?v=8scUNkycSPA&t=57&q=2) · [Send to Slack](presserclips://clip?v=8scUNkycSPA&t=57&q=2&slack=1)</small>
+
+**5. Wendell Carter Jr. — "I really like where our group's at and where we're turning." — Wendell Carter Jr. credits the team's defensive intensity and big men for the win** [03:28](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=208s)
+
+Wendell Carter Jr.: "I think that we are finding something on the defensive end especially with our two bigs, **Wendell** and **Goga** giving us a lift, **Vucevic**, **Franz** obviously a killer. So I really like where our group's at and where we're turning."
+
+[https://www.youtube.com/watch?v=FaLmvL8yi9g&t=208s](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=208s)
+
+From: [POSTGAME SOUND: ORLANDO MAGIC VS. DETROIT PISTONS \| COACH SWEENEY, BANE & WAGNER](https://www.youtube.com/watch?v=FaLmvL8yi9g) · *Orlando Magic*
+
+<small>[Clip it](presserclips://clip?v=FaLmvL8yi9g&t=208&q=4) · [Send to Slack](presserclips://clip?v=FaLmvL8yi9g&t=208&q=4&slack=1)</small>
+
+**6. Collin Murray-Boyles — "he does a good job of drawing offensive fouls. He didn't draw one today, I don't think." — Murray-Boyles on the difficulty of defending Nikola Jokic** [01:00](https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s)
+
+Collin Murray-Boyles: "He does a good job of drawing offensive fouls. He didn't draw one today, I don't think. So, we did a really good job of limiting him in that aspect, but it's very hard to do obviously. He's trying to get catches, really good screen setter. Him and **Jamal Murray**, that duo is crazy. So, I was having to protect the rim all across. He missed some shots late in the game, but it's hell for sure. He's a really, really good player, but we did a pretty good job tonight."
+
+[https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s](https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s)
+
+From: [Collin Murray-Boyles \| Post Game vs Denver Nuggets \| November 29, 2026](https://www.youtube.com/watch?v=hlJZjPHITKE) · *Toronto Raptors*
+
+<small>[Clip it](presserclips://clip?v=hlJZjPHITKE&t=60&q=3) · [Send to Slack](presserclips://clip?v=hlJZjPHITKE&t=60&q=3&slack=1)</small>
+
+**7. Franz Wagner — "We've obviously played the two-big lineup most of the game, that's been very effective for us." — Franz Wagner on the effectiveness of the two-big lineup** [05:08](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=308s)
+
+Franz Wagner: "We've obviously played the two-big lineup most of the game, that's been very effective for us and that's been a point of emphasis from the coaches, so I thought we did a good job executing."
+
+[https://www.youtube.com/watch?v=FaLmvL8yi9g&t=308s](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=308s)
+
+From: [POSTGAME SOUND: ORLANDO MAGIC VS. DETROIT PISTONS \| COACH SWEENEY, BANE & WAGNER](https://www.youtube.com/watch?v=FaLmvL8yi9g) · *Orlando Magic*
+
+<small>[Clip it](presserclips://clip?v=FaLmvL8yi9g&t=308&q=5) · [Send to Slack](presserclips://clip?v=FaLmvL8yi9g&t=308&q=5&slack=1)</small>
+
+**8. Purvis Short — "Not only a phenomenal shooter, but really understood how to move without the ball." — Purvis Short on Chris Mullin's early development and shooting skills** [01:08](https://www.youtube.com/watch?v=YgZ1DHQV1Ns&t=68s)
+
+Purvis Short: "Not only a phenomenal shooter, but really understood how to move without the ball. And that's a skill that's really hard to teach. Very competitive, and none of us could beat him in one-on-one."
+
+[https://www.youtube.com/watch?v=YgZ1DHQV1Ns&t=68s](https://www.youtube.com/watch?v=YgZ1DHQV1Ns&t=68s)
+
+From: [Purvis Short, Muggsy Bogues reminisce on Warriors tenures \| NBC Sports Bay Area](https://www.youtube.com/watch?v=YgZ1DHQV1Ns) · *Golden State Warriors*
 
 ---
 
@@ -109,6 +157,86 @@ Franz Wagner: "They made their runs a lot of times when we turned it over and th
 [https://www.youtube.com/watch?v=FaLmvL8yi9g&t=444s](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=444s)
 
 <small>[Clip it](presserclips://clip?v=FaLmvL8yi9g&t=444&q=6) · [Send to Slack](presserclips://clip?v=FaLmvL8yi9g&t=444&q=6&slack=1)</small>
+
+---
+
+## Scottie Barnes | Post Game vs Denver Nuggets | November 29, 2026 — *Toronto Raptors*
+
+Source: [https://www.youtube.com/watch?v=GjOZIGK1Rqo](https://www.youtube.com/watch?v=GjOZIGK1Rqo)
+
+_Speakers identified: Scottie Barnes_
+
+**1. Scottie Barnes — "I think most of the shots I take are when I really get looks. They're pretty open." — Scottie Barnes on his shot selection and offensive role** [00:20](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=20s)
+
+Scottie Barnes: "I think most of the shots I take are when I really get looks. I think they're pretty open and I feel like they're pretty good to my standard as well. Some shots are like, you know, I be questioning if I should take it to the rim, but I feel like I'm pretty comfortable taking those shots. I don't think it's really nothing to it. I think I'm pretty comfortable taking those shots and I feel confident with taking those shots. Most of them shots are just wide open. Some people don't want to guard it and some people are going to guard it different, but tonight they guarded it like that and those shots were there."
+
+[https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=20s](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=20s)
+
+<small>[Clip it](presserclips://clip?v=GjOZIGK1Rqo&t=20&q=1) · [Send to Slack](presserclips://clip?v=GjOZIGK1Rqo&t=20&q=1&slack=1)</small>
+
+**2. Scottie Barnes — "I think that's the development of my game. Obviously I felt like I was constantly developing it." — Scottie Barnes on the development of his offensive game** [01:08](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=68s)
+
+Scottie Barnes: "I think that's the development of my game. Obviously I felt like I was constantly developing it. I think earlier, like year two, year three, I was doing like turnarounds. It wasn't really dribble pull-ups as much. Some games you will see it there, but you know, I'm just trying to be aggressive every time I'm out there on the floor. Rather than me going quiet throughout the game, just constant aggression."
+
+[https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=68s](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=68s)
+
+<small>[Clip it](presserclips://clip?v=GjOZIGK1Rqo&t=68&q=2) · [Send to Slack](presserclips://clip?v=GjOZIGK1Rqo&t=68&q=2&slack=1)</small>
+
+**3. Scottie Barnes — "I think it just takes a lot of energy, but I feel like I've been doing it." — Scottie Barnes on balancing offensive load and defensive responsibilities** [01:37](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=97s)
+
+Scottie Barnes: "I think it just takes a lot of energy, but I feel like I've been doing it and that's what it's going to take to win. Everybody got to make sacrifices and you know, I'm just going to sacrifice my lungs out there. I got to do it."
+
+[https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=97s](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=97s)
+
+<small>[Clip it](presserclips://clip?v=GjOZIGK1Rqo&t=97&q=3) · [Send to Slack](presserclips://clip?v=GjOZIGK1Rqo&t=97&q=3&slack=1)</small>
+
+**4. Scottie Barnes — "I think he's been doing a great job of being aggressive, taking what the defense is giving him." — Scottie Barnes on Immanuel Quickley's growth as a playmaker** [02:08](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=128s)
+
+Scottie Barnes: "I think having conversations with him, having conversations with him and the coaches. We need him to be aggressive off those screens, but we also need him to look for it as well. But I think he's been doing a great job of being aggressive, taking what the defense is giving him. Sometimes they stall me, he's going downhill. If the floater is not there, he's finding the weak side, he's finding the wing guy. And then if they do help off me, he's finding me in the pocket. So I just think he's doing a great job of just finding all his reads and just taking his time, being patient."
+
+[https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=128s](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=128s)
+
+<small>[Clip it](presserclips://clip?v=GjOZIGK1Rqo&t=128&q=4) · [Send to Slack](presserclips://clip?v=GjOZIGK1Rqo&t=128&q=4&slack=1)</small>
+
+**5. Scottie Barnes — "I think he's really great at taking criticism or watching the film and then seeing what he's doing wrong." — Scottie Barnes on his growing chemistry with Immanuel Quickley** [03:11](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=191s)
+
+Scottie Barnes: "I think every day we're just still building. You know, I think he's really great at taking criticism or watching the film and then seeing what he's doing wrong. And then he's he likes to be accountable. Even when I'm saying something and I'm not in the great a great mood or I don't say things in a great tone, he's like, 'Yo, just come to me and talk to me.' Right there in that moment. I think he's great at that and that's not what that's not what you see from a lot of guys. So with him being able to be vulnerable and being able to take accountability, I think it just helps us build so much."
+
+[https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=191s](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=191s)
+
+<small>[Clip it](presserclips://clip?v=GjOZIGK1Rqo&t=191&q=5) · [Send to Slack](presserclips://clip?v=GjOZIGK1Rqo&t=191&q=5&slack=1)</small>
+
+**6. Scottie Barnes — "I just think we got a great group of guys. We're all pretty, you know, jokey." — Scottie Barnes on the importance of team culture** [04:12](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=252s)
+
+Scottie Barnes: "I just think we got a great group of guys. We're all pretty, you know, jokey, you know, we're all like kind of young, in a sense. But I think we just we talk to each other, we hang out a lot, you know, we have things that's pretty in common. And I think it just makes it easier for us to talk to each other. I think we have those conversations, play the game a lot with each other. You know, we're just a young group and we're really connected."
+
+[https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=252s](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=252s)
+
+<small>[Clip it](presserclips://clip?v=GjOZIGK1Rqo&t=252&q=6) · [Send to Slack](presserclips://clip?v=GjOZIGK1Rqo&t=252&q=6&slack=1)</small>
+
+**7. Scottie Barnes — "It's really just a mental thing talking to myself, also talking to like my trainers." — Scottie Barnes on his mental approach to being aggressive** [05:11](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=311s)
+
+Scottie Barnes: "It's really just a mental thing talking to myself, also talking to like my trainers over the summer. It's just like a build in a mindset of what you want to go for, my goals, what I'm trying to achieve, also just around with the team as well. But just changing the mindset, I think that's really a big thing for me. Sometimes I think in the previous years, you know, I just go quiet, but just change my mindset, I'm just trying to be aggressive."
+
+[https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=311s](https://www.youtube.com/watch?v=GjOZIGK1Rqo&t=311s)
+
+<small>[Clip it](presserclips://clip?v=GjOZIGK1Rqo&t=311&q=7) · [Send to Slack](presserclips://clip?v=GjOZIGK1Rqo&t=311&q=7&slack=1)</small>
+
+---
+
+## Toronto Raptors Full Media Availability | Post Game vs Denver Nuggets | November 29, 2026 — *Toronto Raptors*
+
+Source: [https://www.youtube.com/watch?v=ST8nN_w83CE](https://www.youtube.com/watch?v=ST8nN_w83CE)
+
+_Speakers identified: Darko Rajakovic, Scottie Barnes, Collin Murray-Boyles_
+
+**2. Darko Rajakovic — "another game with 14 assists, real floor general, knowing when to attack, knowing when to touch the paint" — Immanuel Quickley's floor general impact and playmaking ability** [00:59](https://www.youtube.com/watch?v=ST8nN_w83CE&t=59s)
+
+Darko Rajakovic: "I cannot point out Scottie without pointing out **Immanuel Quickley** and what Quickley did tonight. Another game with 14 assists, real floor general, knowing when to attack, knowing when to touch the paint, finding his teammates, trusting teammates. I thought that he did an outstanding job."
+
+[https://www.youtube.com/watch?v=ST8nN_w83CE&t=59s](https://www.youtube.com/watch?v=ST8nN_w83CE&t=59s)
+
+<small>[Clip it](presserclips://clip?v=ST8nN_w83CE&t=59&q=2) · [Send to Slack](presserclips://clip?v=ST8nN_w83CE&t=59&q=2&slack=1)</small>
 
 ---
 
@@ -255,6 +383,310 @@ Muggsy Bogues: "It started with the confidence and belief in myself. A lot of co
 Purvis Short: "I still would like to see a little bit more inside play, a little bit more sets being run, particularly in the crunch time. But the overall game, I think is in a good place. A lot of guys can't make that inside pass. You don't have a lot of guys posting up. And I really believe that a lot of the success in the game comes really from being able to consistently make that mid-range jumper. I think that is the key to sustained success."
 
 [https://www.youtube.com/watch?v=YgZ1DHQV1Ns&t=483s](https://www.youtube.com/watch?v=YgZ1DHQV1Ns&t=483s)
+
+---
+
+## Collin Murray-Boyles | Post Game vs Denver Nuggets | November 29, 2026 — *Toronto Raptors*
+
+Source: [https://www.youtube.com/watch?v=hlJZjPHITKE](https://www.youtube.com/watch?v=hlJZjPHITKE)
+
+_Speakers identified: Collin Murray-Boyles_
+
+**1. Collin Murray-Boyles — "watching the film, seeing what I did good, that's ultimately going to propel me into the right direction." — Collin Murray-Boyles on his development and progress as a player** [00:13](https://www.youtube.com/watch?v=hlJZjPHITKE&t=13s)
+
+Collin Murray-Boyles: "Not a big step. It's only one game. It's a step for sure. But watching the film, seeing what I did good, that's ultimately going to propel me into the right direction. Just going into practice, keep working on it with Ivo, and just getting better at it. But it's definitely a good step in the right direction."
+
+[https://www.youtube.com/watch?v=hlJZjPHITKE&t=13s](https://www.youtube.com/watch?v=hlJZjPHITKE&t=13s)
+
+<small>[Clip it](presserclips://clip?v=hlJZjPHITKE&t=13&q=1) · [Send to Slack](presserclips://clip?v=hlJZjPHITKE&t=13&q=1&slack=1)</small>
+
+**2. Collin Murray-Boyles — "knowing when to take your time and when to use my agility and my strength" — Murray-Boyles on using patience and agility to exploit defensive mismatches** [00:41](https://www.youtube.com/watch?v=hlJZjPHITKE&t=41s)
+
+Collin Murray-Boyles: "Obviously, I'm not at that level where teams are going to double me. So, obviously I can use that to my advantage and being patient if I have a mismatch on me. But yeah, just knowing when to take your time and when to use my agility and my strength, I feel like that's stuff that I still got to manage."
+
+[https://www.youtube.com/watch?v=hlJZjPHITKE&t=41s](https://www.youtube.com/watch?v=hlJZjPHITKE&t=41s)
+
+<small>[Clip it](presserclips://clip?v=hlJZjPHITKE&t=41&q=2) · [Send to Slack](presserclips://clip?v=hlJZjPHITKE&t=41&q=2&slack=1)</small>
+
+**3. Collin Murray-Boyles — "he does a good job of drawing offensive fouls. He didn't draw one today, I don't think." — Murray-Boyles on the difficulty of defending Nikola Jokic** [01:00](https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s)
+
+Collin Murray-Boyles: "He does a good job of drawing offensive fouls. He didn't draw one today, I don't think. So, we did a really good job of limiting him in that aspect, but it's very hard to do obviously. He's trying to get catches, really good screen setter. Him and **Jamal Murray**, that duo is crazy. So, I was having to protect the rim all across. He missed some shots late in the game, but it's hell for sure. He's a really, really good player, but we did a pretty good job tonight."
+
+[https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s](https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s)
+
+<small>[Clip it](presserclips://clip?v=hlJZjPHITKE&t=60&q=3) · [Send to Slack](presserclips://clip?v=hlJZjPHITKE&t=60&q=3&slack=1)</small>
+
+**4. Collin Murray-Boyles — "probably more than anybody, or Luka as well, but I think he has one, those are like the top two." — Murray-Boyles on the mental challenge of defending elite playmakers** [01:44](https://www.youtube.com/watch?v=hlJZjPHITKE&t=104s)
+
+Collin Murray-Boyles: "Probably more than anybody, or Luka as well, but I think he has one, those are like the top two. They're just really good at drawing offensive fouls, especially me being physical and wanting to pressure him and use my strength and my speed against him. It's difficult for sure, but tonight was very disciplined for the most part. So, I was like one offensive foul I had, but for the most part it was a very, very disciplined game."
+
+[https://www.youtube.com/watch?v=hlJZjPHITKE&t=104s](https://www.youtube.com/watch?v=hlJZjPHITKE&t=104s)
+
+<small>[Clip it](presserclips://clip?v=hlJZjPHITKE&t=104&q=4) · [Send to Slack](presserclips://clip?v=hlJZjPHITKE&t=104&q=4&slack=1)</small>
+
+**5. Collin Murray-Boyles — "we got each other's backs, that's the main thing with how we are so dynamic on the defensive end." — Murray-Boyles on the defensive chemistry with Scottie Barnes** [02:14](https://www.youtube.com/watch?v=hlJZjPHITKE&t=134s)
+
+Collin Murray-Boyles: "We got each other's backs, that's the main thing with how we are so dynamic on the defensive end. We always know where, if somebody is struggling we are always there to help, and I feel like that's where we kind of shine in a sense. Not many defensive duos could do what we do, especially when we're roaming. That's probably where we're best at is when we're roaming, because we can come and help and we can get back and we're aggressive to deny pass and stuff like that. So, that's like our best thing, so just helping one another out. We talk about it all the time, like I got your back, he got my back, so it's good for sure."
+
+[https://www.youtube.com/watch?v=hlJZjPHITKE&t=134s](https://www.youtube.com/watch?v=hlJZjPHITKE&t=134s)
+
+<small>[Clip it](presserclips://clip?v=hlJZjPHITKE&t=134&q=5) · [Send to Slack](presserclips://clip?v=hlJZjPHITKE&t=134&q=5&slack=1)</small>
+
+---
+
+## Full Denver Nuggets Postgame Media Availability vs. TOR 🎙 — *Denver Nuggets*
+
+Source: [https://www.youtube.com/watch?v=iGZJRbN2Ajc](https://www.youtube.com/watch?v=iGZJRbN2Ajc)
+
+_Speakers identified: Coach Adelman, Nikola Jokic, Jamal Murray, Demar Derozan, Julian Strawther_
+
+**1. Coach Adelman — "the fouling really hurt us. They put them on the line, it's like the game just stopped" — Coach Adelman on the impact of poor foul management** [00:04](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=4s)
+
+Coach Adelman: "You have an advantage in a game like that, you're on a run. I thought the fouling really hurt us. They put them on the line, it's like the game just stopped for a while. It felt like 15 minutes took two minutes, and you turn around, you see we had a couple costly turnovers there as well, even though we took care of the ball throughout the night. It all compounded together and all of a sudden you're in a dogfight on the road."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=4s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=4s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=4&q=1) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=4&q=1&slack=1)</small>
+
+**2. Coach Adelman — "with Scottie Barnes, obviously you don't want him at the rim. That's the biggest thing" — Coach Adelman on defensive strategy against Scottie Barnes** [00:49](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=49s)
+
+Coach Adelman: "With **Scottie Barnes**, obviously you don't want him at the rim. That's the biggest thing. With the closeouts, we talked about that as the game went on, you're feeling his temperature. He struggled in the first half, so it's you want to late contest him, don't give him driving angles. You give him credit, he's a really good player. He had a night shooting the ball really well, and obviously that's the next step for him as a player. If he can do that, you can see the talent the guy has."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=49s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=49s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=49&q=2) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=49&q=2&slack=1)</small>
+
+**3. Coach Adelman — "the majority of the 14 two-point field goals were shots that are mid-range shots you'll give up" — Coach Adelman on the team's defensive struggles against mid-range shots** [01:13](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=73s)
+
+Coach Adelman: "For us, we're living with the twos. He made two threes, but to your point, the majority of the 14 two-point field goals were shots that are mid-range shots you'll give up because you think you're going to score more than 105 points. I thought that was the killer for us. To the earlier question, we had control of the game, had a nice offensive flow, and in the fourth quarter we just didn't execute well enough."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=73s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=73s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=73&q=3) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=73&q=3&slack=1)</small>
+
+**4. Coach Adelman — "six minutes in the NBA when a team's in the bonus is just too long" — Coach Adelman on the difficulty of managing player fouls** [02:32](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=152s)
+
+Coach Adelman: "We took a foul in the first half that put them on the line. Six minutes in the NBA when a team's in the bonus is just too long, and especially a team that prefers to live in the paint and drive the ball. There's going to be a lot of contact both ways. I thought **Nikola Jokic** could have shot more free throws tonight to be honest, the way the game was going. I thought they let us play in the first half and the second half it kind of went a different way."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=152s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=152s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=152&q=4) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=152&q=4&slack=1)</small>
+
+**5. Coach Adelman — "once Christian Braun got hurt, Scottie Barnes was on a heater" — Coach Adelman on the decision to bench Christian Braun** [04:26](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=266s)
+
+Coach Adelman: "Once **Christian Braun** got hurt, **Scottie Barnes** was on a heater and I just thought AG was our best matchup for him, so I went back to AG, which put TB out of it. We put Ryan in towards the end of the third as opposed to the first half, just because the pressure that they were mounting with us. We lost that lead late in the third, I thought we needed a ball-handler, a point guard to go in the game. It's really hard both halves when you're playing 11 guys."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=266s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=266s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=266&q=5) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=266&q=5&slack=1)</small>
+
+**6. Coach Adelman — "him to shoot five free throws in that game with the way they guarded him is confusing" — Coach Adelman on Nikola Jokic's free throw attempts** [05:31](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=331s)
+
+Coach Adelman: "Everybody's got their own vantage point of what goes on in these games. Him to shoot five free throws in that game with the way they guarded him is confusing to me. But again, we have to do a better job of attacking when teams guard him that way. I thought we did in the first half when they went small and they fronted him, guys were much more aggressive to look for their own offense. Jamal got there, and that's part of the way of attacking that."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=331s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=331s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=331&q=6) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=331&q=6&slack=1)</small>
+
+**7. Coach Adelman — "it's not basketball, it's the analytic metrics of how much wear and tear is on these guys" — Coach Adelman on the possibility of resting players** [06:36](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=396s)
+
+Coach Adelman: "We'll see where people are at. Obviously, Steve, they look at the baseline numbers and it's not basketball, it's the analytic metrics of how much wear and tear is on these guys. So if we make that decision, obviously tomorrow would make sense. Not to mention a lot of these guys have a lot of bumps and bruises, so we have to take care of them. It's early in the season, and even though it is our first back-to-back, we've had a very odd schedule."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=396s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=396s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=396&q=7) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=396&q=7&slack=1)</small>
+
+**8. Nikola Jokic — "they had a lot of big bodies over there, big long arms, wingspan, and we just couldn't adapt" — Nikola Jokic on the Raptors' defensive length** [07:22](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=442s)
+
+Nikola Jokic: "They had a lot of big bodies over there, big long arms, wingspan, and we just couldn't adapt and we just didn't get open shots. Even when we get open shots, we didn't make it. So I think we made like six or seven threes. We didn't shoot a lot, so they definitely controlled the pace of the game, the rhythm of the game, the physicality, so they were definitely the better team tonight."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=442s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=442s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=442&q=8) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=442&q=8&slack=1)</small>
+
+**9. Nikola Jokic — "they're big, they have size there, athletic, they can move feet, so that's why they're good" — Nikola Jokic on the defensive impact of Scottie Barnes and Jakob Poeltl** [08:16](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=496s)
+
+Nikola Jokic: "They're big, they have size there, athletic, they can move feet, so you know, that's why they're good."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=496s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=496s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=496&q=9) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=496&q=9&slack=1)</small>
+
+**10. Nikola Jokic — "I think he's a really good coach. I think he really determined what he wants to do" — Nikola Jokic on the coaching style of Svetislav Pesic** [10:47](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=647s)
+
+Nikola Jokic: "I think he's a really good coach. I think he really determined what he wants to do and he believe in what, let's say his system, and he makes you to believe in his system. He with the defense, he determined how the offense is going to play, so how how offense is going to play and he won two medals, right, with the national team."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=647s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=647s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=647&q=10) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=647&q=10&slack=1)</small>
+
+**11. Jamal Murray — "we didn't make a lot of shots. I think that's the biggest one" — Jamal Murray on the team's poor shooting performance** [11:52](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=712s)
+
+Jamal Murray: "We didn't make a lot of shots. I think that's the biggest one. You know, we can talk X's and O's, but got to put the ball in the hoop, got to get stops. That's what it comes down to. I just felt like we didn't get enough, we didn't put the ball in the hoop enough, and yeah, it was a tough one, tough one to lose."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=712s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=712s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=712&q=11) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=712&q=11&slack=1)</small>
+
+**12. Jamal Murray — "I missed a layup, I missed a three, I had a bad turnover, so it's on me" — Jamal Murray on his own mistakes in the fourth quarter** [12:44](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=764s)
+
+Jamal Murray: "I missed a layup, I missed a three, I had a bad turnover, so it's on me."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=764s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=764s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=764&q=12) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=764&q=12&slack=1)</small>
+
+**13. Jamal Murray — "we were in coverage with them. So, you know, he was rolling to the elbow and shooting that shot" — Jamal Murray on the Raptors' defensive coverage** [12:58](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=778s)
+
+Jamal Murray: "We were in coverage with them. So, you know, he was rolling to the elbow and shooting that shot and he and he made it. You know, he was knocking them down, especially in the second half. You know, he made his pay for it, so I thought Scottie played a really good game, control game, and yeah, it's just a tough, tough loss."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=778s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=778s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=778&q=13) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=778&q=13&slack=1)</small>
+
+**14. Demar Derozan — "couldn't get no stops. You know, shots wasn't going in. You know, then we, you know, got to make late" — Demar Derozan on the team's defensive failures in the fourth quarter** [15:43](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=943s)
+
+Demar Derozan: "Couldn't get no stops. You know, shots wasn't going in. You know, then we, you know, got to make late, late, late game adjustments, especially, you know, when Scottie got it rolling like he had it rolling. You know, try to make somebody else kind of beat us. You know, like I say, we missed a lot of easy shots."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=943s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=943s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=943&q=14) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=943&q=14&slack=1)</small>
+
+**15. Demar Derozan — "he's so dynamic, you know, with such a dynamic, you know, player, period, on both ends of the floor" — Demar Derozan on Scottie Barnes' dynamic playstyle** [16:04](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=964s)
+
+Demar Derozan: "He's so dynamic, you know, with such a dynamic, you know, player, period, on both ends of the floor. So, his capability, you know, when he got it going scoring, it's tough to beat. You know, he can pass the ball, he can score down low, um, you know, he will become a big point guard. Just so many different ways, you know, once he got it rolling, he can score, so he had it going tonight."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=964s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=964s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=964&q=15) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=964&q=15&slack=1)</small>
+
+**16. Julian Strawther — "when the second unit got in, we just made a couple mental errors and missed a few shots" — Julian Strawther on the second unit's mental errors** [17:40](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=1060s)
+
+Julian Strawther: "Yeah, I think when the second unit got in, we just made a couple mental errors and missed a few shots that we normally make and they just led to big plays for Toronto. So it's something we got to minimize as a second unit."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=1060s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=1060s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=1060&q=16) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=1060&q=16&slack=1)</small>
+
+**17. Julian Strawther — "we can't rely on Jamal and Jokic to make tough shots in the clutch every single night" — Julian Strawther on the bench's need to be more efficient** [18:00](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=1080s)
+
+Julian Strawther: "We can't rely on Jamal and Jokic to make tough shots in the clutch every single night. We got to put them in positions to, you know, win games and close games by being efficient. So like I said, the bench got to be better."
+
+[https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=1080s](https://www.youtube.com/watch?v=iGZJRbN2Ajc&t=1080s)
+
+<small>[Clip it](presserclips://clip?v=iGZJRbN2Ajc&t=1080&q=17) · [Send to Slack](presserclips://clip?v=iGZJRbN2Ajc&t=1080&q=17&slack=1)</small>
+
+---
+
+## Darko Rajakovic | Post Game vs Denver Nuggets | November 29, 2026 — *Toronto Raptors*
+
+Source: [https://www.youtube.com/watch?v=jpCm_QUOZk8](https://www.youtube.com/watch?v=jpCm_QUOZk8)
+
+_Speakers identified: Darko Rajakovic_
+
+**1. Darko Rajakovic — "Scottie is doing a really good job of getting to the spots on the floor he wants" — Scottie Barnes's offensive development and decision-making** [00:11](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=11s)
+
+Darko Rajakovic: "Scottie is doing a really good job of getting to the spots on the floor he wants to get. It's not that defense is forcing him into anything, he's just putting the will into getting to his spots. He was very efficient offensively tonight. He did a great job, he finished the game without turnovers, four assists, and 10 rebounds that he added to that. He was everywhere on the court and his communication with his teammates was of high level. He's talking about defense, he's talking about execution, but tonight he was also talking about where we can attack, how we can attack. He did a really, really good job."
+
+[https://www.youtube.com/watch?v=jpCm_QUOZk8&t=11s](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=11s)
+
+<small>[Clip it](presserclips://clip?v=jpCm_QUOZk8&t=11&q=1) · [Send to Slack](presserclips://clip?v=jpCm_QUOZk8&t=11&q=1&slack=1)</small>
+
+**2. Darko Rajakovic — "Trace Jackson-Davis did an outstanding job for us, rebounding the ball, he was plus 11 in 11 minutes" — Immanuel Quickley's impact on rebounding and team energy** [01:22](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=82s)
+
+Darko Rajakovic: "It started before that. We were down 10 and we were discussing lineups and what do we need over there. We went with **Trace Jackson-Davis** and he did an outstanding job for us, rebounding the ball. He was plus 11 in 11 minutes on the court. He really helped us on both ends of the floor. When we talk about that we need everybody, and that our culture and our team counts on everybody, this was a great example. It gave us a lot of energy, a lot of spirit for other guys."
+
+[https://www.youtube.com/watch?v=jpCm_QUOZk8&t=82s](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=82s)
+
+<small>[Clip it](presserclips://clip?v=jpCm_QUOZk8&t=82&q=2) · [Send to Slack](presserclips://clip?v=jpCm_QUOZk8&t=82&q=2&slack=1)</small>
+
+**3. Darko Rajakovic — "He's putting a lot of work in, he's understanding what he needs to do, but it's progress" — Scottie Barnes's ongoing development and progress** [02:18](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=138s)
+
+Darko Rajakovic: "He's progressing. He's putting a lot of work in, he's understanding what he needs to do, but it's progress. It's not going to be one game that right out of bed he's unbelievable and unstoppable and his finishes are awesome. When he goes two for seven, it's the end of the world. It's not that. He's 22 years old, he's going against most elite players in the world every single night and he's a winning basketball player. So what comes with winning is learning all of those things, how to finish, how to punish defense. He did a great job tonight, but there is more work to be done."
+
+[https://www.youtube.com/watch?v=jpCm_QUOZk8&t=138s](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=138s)
+
+<small>[Clip it](presserclips://clip?v=jpCm_QUOZk8&t=138&q=3) · [Send to Slack](presserclips://clip?v=jpCm_QUOZk8&t=138&q=3&slack=1)</small>
+
+**4. Darko Rajakovic — "Those type of guys you want to have them on the floor non-stop, because they do so much" — Defensive value of Immanuel Quickley and Jakob Poeltl** [03:10](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=190s)
+
+Darko Rajakovic: "It helps me a lot as a coach. I was telling **Immanuel Quickley** and then **Jakob Poeltl**, those type of guys you want to have them on the floor non-stop, because they do so much on defensive end that it's really for a respect. **Jakob Poeltl** was shooting tonight 50% from the three-point line. You got to have in mind that he is a young player who is playing 30-plus minutes every single night. I believe that he's the player with most minutes played on our team this year and his main task is defense. So he's a defensive guy, but also shooter, so you got to have legs to be a really good shooter."
+
+[https://www.youtube.com/watch?v=jpCm_QUOZk8&t=190s](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=190s)
+
+<small>[Clip it](presserclips://clip?v=jpCm_QUOZk8&t=190&q=4) · [Send to Slack](presserclips://clip?v=jpCm_QUOZk8&t=190&q=4&slack=1)</small>
+
+**5. Darko Rajakovic — "We're missing RJ Barrett, we're missing Kawhi Leonard, and we're trying with this roster to keep moving forward" — Managing roster limitations and Scottie Barnes's development** [04:22](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=262s)
+
+Darko Rajakovic: "We are really trying to make the most of what we have right now and we're missing **RJ Barrett**, we're missing **Kawhi Leonard**, and we're trying with this roster to keep moving forward and keep improving. Part of **Scottie Barnes**'s development is learning how to take this load on him and how at the same time to be elite defensively and to rebound the ball and to do everything. I talk to him for so many times about Scottie being unicorn and I think you guys are starting to see it slowly as well."
+
+[https://www.youtube.com/watch?v=jpCm_QUOZk8&t=262s](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=262s)
+
+<small>[Clip it](presserclips://clip?v=jpCm_QUOZk8&t=262&q=5) · [Send to Slack](presserclips://clip?v=jpCm_QUOZk8&t=262&q=5&slack=1)</small>
+
+**6. Darko Rajakovic — "The growth of this team is so easy to visible for people watching the game" — Visible growth and improvement of the team** [05:16](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=316s)
+
+Darko Rajakovic: "The growth of this team is so easy to visible for people watching the game. You don't have to see the outcome of the game. You watch games that we played against Boston and New York and Philly, you see improvement. You don't see the outcome in those games that we want, so now when we get the outcome that we want, it's not everything sunny and beautiful and amazing. All it is is new information where we need to put our focus and emphasis and what we need to continue to work on. To answer your question, I think we're seeing that growth week by week."
+
+[https://www.youtube.com/watch?v=jpCm_QUOZk8&t=316s](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=316s)
+
+<small>[Clip it](presserclips://clip?v=jpCm_QUOZk8&t=316&q=6) · [Send to Slack](presserclips://clip?v=jpCm_QUOZk8&t=316&q=6&slack=1)</small>
+
+**7. Darko Rajakovic — "They love each other, they support each other, they talk a lot" — Chemistry between Scottie Barnes and Jakob Poeltl** [05:58](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=358s)
+
+Darko Rajakovic: "Their communication, they have heart both of them in the right place. They love each other, they support each other, they talk a lot. They talk a lot during the game, they talk a lot in practices and shootarounds, and when you have two players that are this much talented, they are trying to figure out how to play off of each other, then you see growth and results."
+
+[https://www.youtube.com/watch?v=jpCm_QUOZk8&t=358s](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=358s)
+
+<small>[Clip it](presserclips://clip?v=jpCm_QUOZk8&t=358&q=7) · [Send to Slack](presserclips://clip?v=jpCm_QUOZk8&t=358&q=7&slack=1)</small>
+
+**8. Darko Rajakovic — "He's putting so much work into it, and I know how much he's working" — Scottie Barnes's work ethic and skill development** [06:40](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=400s)
+
+Darko Rajakovic: "He's putting so much work into it, and I know how much he's working not just on his mid-range, he's working on rim finishes, he's working on post-ups, he's working on his three-point shooting. Everything he does looks to me like there is no surprise for me, let's put it that way. I expect that from him and he expects that from himself."
+
+[https://www.youtube.com/watch?v=jpCm_QUOZk8&t=400s](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=400s)
+
+<small>[Clip it](presserclips://clip?v=jpCm_QUOZk8&t=400&q=8) · [Send to Slack](presserclips://clip?v=jpCm_QUOZk8&t=400&q=8&slack=1)</small>
+
+**9. Darko Rajakovic — "Now defense has to pay even more attention to him" — Impact of Scottie Barnes's pull-up shooting on team offense** [07:13](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=433s)
+
+Darko Rajakovic: "It changes a lot because now defense has to pay even more attention to him and now his decision-making comes to the first plan. If they're going to be putting two players on him, he can find a pocket pass or he can find shooters. If they're trying to go under, that's automatic shot. So I think from game to game, and he's very patient, he's not forcing things, he's just allowing game to come to him and that's giving great results."
+
+[https://www.youtube.com/watch?v=jpCm_QUOZk8&t=433s](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=433s)
+
+<small>[Clip it](presserclips://clip?v=jpCm_QUOZk8&t=433&q=9) · [Send to Slack](presserclips://clip?v=jpCm_QUOZk8&t=433&q=9&slack=1)</small>
+
+**10. Darko Rajakovic — "Tonight in this game Serbia had to win" — Coaching staff collaboration and team victory** [07:56](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=476s)
+
+Darko Rajakovic: "Tonight in this game Serbia had to win. It would be or Ivo and myself or it would be Ogi and **Nikola Jokic**. So Serbia won tonight, thank God the Raptors won as well."
+
+[https://www.youtube.com/watch?v=jpCm_QUOZk8&t=476s](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=476s)
+
+<small>[Clip it](presserclips://clip?v=jpCm_QUOZk8&t=476&q=10) · [Send to Slack](presserclips://clip?v=jpCm_QUOZk8&t=476&q=10&slack=1)</small>
+
+---
+
+## How Warriors found offensive success in first half vs. Clippers | NBC Sports Bay Area — *Golden State Warriors*
+
+Source: [https://www.youtube.com/watch?v=rT8ozEGeKU4](https://www.youtube.com/watch?v=rT8ozEGeKU4)
+
+_Speakers identified: Bob Fitzgerald, Kelenna Azubuike_
+
+**1. Kelenna Azubuike — "The Warriors can be better defensively. You think about a guy like Max Strus coming in the game" — Warriors defensive lapses and turnovers against the Clippers** [00:05](https://www.youtube.com/watch?v=rT8ozEGeKU4&t=5s)
+
+**Bob Fitzgerald:** "The story of this game was the Warriors were down nine at the end of one and they're playing from behind again and the three-point shooting not quite there."
+
+**Kelenna Azubuike:** "The Warriors can be better defensively. You think about a guy like **Max Strus** coming in the game and hitting four threes. This is what he does. Find him, figure out his little ball screen slip thing, are you staying home, are you switching that? Talk it out, figure it out. And then just making sure with the turnovers, do not start this third quarter like you started the game. Eight turnovers, 12 points off those turnovers, there's a deficit there Warriors have to make up. See if you can win that battle and shoot it better when you have your opportunities."
+
+[https://www.youtube.com/watch?v=rT8ozEGeKU4&t=5s](https://www.youtube.com/watch?v=rT8ozEGeKU4&t=5s)
+
+**2. Kelenna Azubuike — "This is the unselfishness here. Yaxel could have shot that one. Good shot to a great shot." — Breaking down Warriors offensive execution and unselfish play** [01:00](https://www.youtube.com/watch?v=rT8ozEGeKU4&t=60s)
+
+**Unidentified reporter:** "How do you create a good look?"
+
+**Kelenna Azubuike:** "Freeze it here. This is a long closeout so you're going to attack this man, make him help and then **Yaxel** is going to see **Pajimski** make one extra pass. This is the unselfishness here. **Yaxel** could have shot that one. Good shot to a great shot. But we like cutting. I like when the Warriors get inside and finish inside. Freeze it here. Look at Max Strus. He just gets caught on the wrong side, no one's in between GP2 and the basket. **Brandon Williams** sees it. **Brandon Williams** is a good passer. The weak side is late getting in there. Cut, go ahead and cut. They're going to make mistakes. There's going to be some openings. This is another good one. Freeze it here. You're going to see **Brandon Ingram** is not in between him and the basket. Little exchange, **Yaxel** comes up, **Gi Santos** goes backdoor, the pass is there, on time, on target."
+
+[https://www.youtube.com/watch?v=rT8ozEGeKU4&t=60s](https://www.youtube.com/watch?v=rT8ozEGeKU4&t=60s)
 
 ---
 

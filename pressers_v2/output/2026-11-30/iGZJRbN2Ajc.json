@@ -1,0 +1,570 @@
+{
+  "video_title": "Full Denver Nuggets Postgame Media Availability vs. TOR 🎙",
+  "speakers_seen": [
+    "Coach Adelman",
+    "Nikola Jokic",
+    "Jamal Murray",
+    "Demar Derozan",
+    "Julian Strawther"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Adelman",
+      "timestamp": "00:04",
+      "summary_phrase": "Coach Adelman on the impact of poor foul management",
+      "names_mentioned": [],
+      "excerpt": "the fouling really hurt us. They put them on the line, it's like the game just stopped",
+      "quote": "You have an advantage in a game like that, you're on a run. I thought the fouling really hurt us. They put them on the line, it's like the game just stopped for a while. It felt like 15 minutes took two minutes, and you turn around, you see we had a couple costly turnovers there as well, even though we took care of the ball throughout the night. It all compounded together and all of a sudden you're in a dogfight on the road.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Adelman on the Nuggets loss to Toronto: I thought the fouling really hurt us. They put them on the line, it is like the game just stopped for a while.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Coach Adelman discusses the impact of poor foul management during the game against the Raptors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Adelman",
+      "timestamp": "00:49",
+      "summary_phrase": "Coach Adelman on defensive strategy against Scottie Barnes",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "with Scottie Barnes, obviously you don't want him at the rim. That's the biggest thing",
+      "quote": "With Scottie Barnes, obviously you don't want him at the rim. That's the biggest thing. With the closeouts, we talked about that as the game went on, you're feeling his temperature. He struggled in the first half, so it's you want to late contest him, don't give him driving angles. You give him credit, he's a really good player. He had a night shooting the ball really well, and obviously that's the next step for him as a player. If he can do that, you can see the talent the guy has.",
+      "verbatim_original_language": "",
+      "start_seconds": 49,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Coach Adelman on defending Scottie Barnes: You do not want him at the rim. That is the biggest thing. You give him credit, he is a really good player. He had a night shooting the ball really well.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "DEN",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Coach Adelman explains the defensive strategy used to contain Scottie Barnes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Adelman",
+      "timestamp": "01:13",
+      "summary_phrase": "Coach Adelman on the team's defensive struggles against mid-range shots",
+      "names_mentioned": [
+        "Jamal Murray"
+      ],
+      "excerpt": "the majority of the 14 two-point field goals were shots that are mid-range shots you'll give up",
+      "quote": "For us, we're living with the twos. He made two threes, but to your point, the majority of the 14 two-point field goals were shots that are mid-range shots you'll give up because you think you're going to score more than 105 points. I thought that was the killer for us. To the earlier question, we had control of the game, had a nice offensive flow, and in the fourth quarter we just didn't execute well enough.",
+      "verbatim_original_language": "",
+      "start_seconds": 73,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Adelman: For us, we are living with the twos. The majority of the 14 two-point field goals were shots that are mid-range shots you will give up because you think you are going to score more than 105 points.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Adelman analyzes the team's defensive struggles against mid-range shots and poor fourth-quarter execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Coach Adelman",
+      "timestamp": "02:32",
+      "summary_phrase": "Coach Adelman on the difficulty of managing player fouls",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "six minutes in the NBA when a team's in the bonus is just too long",
+      "quote": "We took a foul in the first half that put them on the line. Six minutes in the NBA when a team's in the bonus is just too long, and especially a team that prefers to live in the paint and drive the ball. There's going to be a lot of contact both ways. I thought Nikola Jokic could have shot more free throws tonight to be honest, the way the game was going. I thought they let us play in the first half and the second half it kind of went a different way.",
+      "verbatim_original_language": "",
+      "start_seconds": 152,
+      "end_seconds": 189,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Coach Adelman on the officiating: I thought Nikola Jokic could have shot more free throws tonight to be honest, the way the game was going. I thought they let us play in the first half and the second half it kind of went a different way.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Coach Adelman discusses the difficulty of managing player fouls and his view on Nikola Jokic's lack of free throw opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Coach Adelman",
+      "timestamp": "04:26",
+      "summary_phrase": "Coach Adelman on the decision to bench Christian Braun",
+      "names_mentioned": [
+        "Christian Braun",
+        "Scottie Barnes"
+      ],
+      "excerpt": "once Christian Braun got hurt, Scottie Barnes was on a heater",
+      "quote": "Once Christian Braun got hurt, Scottie Barnes was on a heater and I just thought AG was our best matchup for him, so I went back to AG, which put TB out of it. We put Ryan in towards the end of the third as opposed to the first half, just because the pressure that they were mounting with us. We lost that lead late in the third, I thought we needed a ball-handler, a point guard to go in the game. It's really hard both halves when you're playing 11 guys.",
+      "verbatim_original_language": "",
+      "start_seconds": 266,
+      "end_seconds": 301,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Adelman on rotation changes: Once Christian Braun got hurt, Scottie Barnes was on a heater and I just thought AG was our best matchup for him, so I went back to AG, which put TB out of it.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Christian Braun",
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "DEN",
+          "TOR"
+        ],
+        "topics": [
+          "injuries",
+          "coaching decisions"
+        ],
+        "context": "Coach Adelman explains the rotation changes made after Christian Braun suffered an injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Coach Adelman",
+      "timestamp": "05:31",
+      "summary_phrase": "Coach Adelman on Nikola Jokic's free throw attempts",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "him to shoot five free throws in that game with the way they guarded him is confusing",
+      "quote": "Everybody's got their own vantage point of what goes on in these games. Him to shoot five free throws in that game with the way they guarded him is confusing to me. But again, we have to do a better job of attacking when teams guard him that way. I thought we did in the first half when they went small and they fronted him, guys were much more aggressive to look for their own offense. Jamal got there, and that's part of the way of attacking that.",
+      "verbatim_original_language": "",
+      "start_seconds": 331,
+      "end_seconds": 365,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Coach Adelman on Jokic only getting five free throws: Him to shoot five free throws in that game with the way they guarded him is confusing to me.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nikola Jokic",
+          "Jamal Murray"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Coach Adelman expresses confusion regarding the low number of free throws awarded to Nikola Jokic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Coach Adelman",
+      "timestamp": "06:36",
+      "summary_phrase": "Coach Adelman on the possibility of resting players",
+      "names_mentioned": [],
+      "excerpt": "it's not basketball, it's the analytic metrics of how much wear and tear is on these guys",
+      "quote": "We'll see where people are at. Obviously, Steve, they look at the baseline numbers and it's not basketball, it's the analytic metrics of how much wear and tear is on these guys. So if we make that decision, obviously tomorrow would make sense. Not to mention a lot of these guys have a lot of bumps and bruises, so we have to take care of them. It's early in the season, and even though it is our first back-to-back, we've had a very odd schedule.",
+      "verbatim_original_language": "",
+      "start_seconds": 396,
+      "end_seconds": 429,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Coach Adelman on potential rest for Nuggets players: If we make that decision, obviously tomorrow would make sense. Not to mention a lot of these guys have a lot of bumps and bruises, so we have to take care of them.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Coach Adelman addresses the possibility of resting players due to the team's schedule and physical condition.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Nikola Jokic",
+      "timestamp": "07:22",
+      "summary_phrase": "Nikola Jokic on the Raptors' defensive length",
+      "names_mentioned": [],
+      "excerpt": "they had a lot of big bodies over there, big long arms, wingspan, and we just couldn't adapt",
+      "quote": "They had a lot of big bodies over there, big long arms, wingspan, and we just couldn't adapt and we just didn't get open shots. Even when we get open shots, we didn't make it. So I think we made like six or seven threes. We didn't shoot a lot, so they definitely controlled the pace of the game, the rhythm of the game, the physicality, so they were definitely the better team tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 442,
+      "end_seconds": 470,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nikola Jokic on the Raptors: They had a lot of big bodies over there, big long arms, wingspan, and we just could not adapt and we just did not get open shots. They were definitely the better team tonight.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic reflects on the Raptors' defensive length and physical play style.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Nikola Jokic",
+      "timestamp": "08:16",
+      "summary_phrase": "Nikola Jokic on the defensive impact of Scottie Barnes and Jakob Poeltl",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Jakob Poeltl"
+      ],
+      "excerpt": "they're big, they have size there, athletic, they can move feet, so that's why they're good",
+      "quote": "They're big, they have size there, athletic, they can move feet, so you know, that's why they're good.",
+      "verbatim_original_language": "",
+      "start_seconds": 496,
+      "end_seconds": 503,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Nikola Jokic on the Raptors defense: They are big, they have size there, athletic, they can move feet, so you know, that is why they are good.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes",
+          "Jakob Poeltl"
+        ],
+        "teams": [
+          "DEN",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic comments on the defensive impact of Scottie Barnes and Jakob Poeltl.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Nikola Jokic",
+      "timestamp": "10:47",
+      "summary_phrase": "Nikola Jokic on the coaching style of Svetislav Pesic",
+      "names_mentioned": [
+        "Svetislav Pesic"
+      ],
+      "excerpt": "I think he's a really good coach. I think he really determined what he wants to do",
+      "quote": "I think he's a really good coach. I think he really determined what he wants to do and he believe in what, let's say his system, and he makes you to believe in his system. He with the defense, he determined how the offense is going to play, so how how offense is going to play and he won two medals, right, with the national team.",
+      "verbatim_original_language": "Mislim da je stvarno dobar trener. Mislim da je stvarno odredio šta želi da radi i veruje u ono, recimo njegov sistem, i tera te da veruješ u njegov sistem. On sa odbranom, on odredi kako će napad da igra, tako da kako će napad da igra i on je osvojio dve medalje, je l' tako, sa nacionalnim timom.",
+      "start_seconds": 647,
+      "end_seconds": 672,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Nikola Jokic on coach Svetislav Pesic: I think he is a really good coach. I think he really determined what he wants to do and he believe in what, let us say his system, and he makes you to believe in his system.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Svetislav Pesic"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic shares his thoughts on the coaching style of Svetislav Pesic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Jamal Murray",
+      "timestamp": "11:52",
+      "summary_phrase": "Jamal Murray on the team's poor shooting performance",
+      "names_mentioned": [],
+      "excerpt": "we didn't make a lot of shots. I think that's the biggest one",
+      "quote": "We didn't make a lot of shots. I think that's the biggest one. You know, we can talk X's and O's, but got to put the ball in the hoop, got to get stops. That's what it comes down to. I just felt like we didn't get enough, we didn't put the ball in the hoop enough, and yeah, it was a tough one, tough one to lose.",
+      "verbatim_original_language": "",
+      "start_seconds": 712,
+      "end_seconds": 738,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamal Murray on the loss: We did not make a lot of shots. I think that is the biggest one. You know, we can talk X and Os, but got to put the ball in the hoop, got to get stops.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Jamal Murray attributes the loss to the team's poor shooting performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Jamal Murray",
+      "timestamp": "12:44",
+      "summary_phrase": "Jamal Murray on his own mistakes in the fourth quarter",
+      "names_mentioned": [],
+      "excerpt": "I missed a layup, I missed a three, I had a bad turnover, so it's on me",
+      "quote": "I missed a layup, I missed a three, I had a bad turnover, so it's on me.",
+      "verbatim_original_language": "",
+      "start_seconds": 764,
+      "end_seconds": 771,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jamal Murray takes accountability for the loss: I missed a layup, I missed a three, I had a bad turnover, so it is on me.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Jamal Murray takes responsibility for his personal mistakes in the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Jamal Murray",
+      "timestamp": "12:58",
+      "summary_phrase": "Jamal Murray on the Raptors' defensive coverage",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "we were in coverage with them. So, you know, he was rolling to the elbow and shooting that shot",
+      "quote": "We were in coverage with them. So, you know, he was rolling to the elbow and shooting that shot and he and he made it. You know, he was knocking them down, especially in the second half. You know, he made his pay for it, so I thought Scottie played a really good game, control game, and yeah, it's just a tough, tough loss.",
+      "verbatim_original_language": "",
+      "start_seconds": 778,
+      "end_seconds": 803,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamal Murray on Scottie Barnes: He was rolling to the elbow and shooting that shot and he made it. He made us pay for it, so I thought Scottie played a really good game.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "DEN",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jamal Murray discusses the defensive coverage against Scottie Barnes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Demar Derozan",
+      "timestamp": "15:43",
+      "summary_phrase": "Demar Derozan on the team's defensive failures in the fourth quarter",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "couldn't get no stops. You know, shots wasn't going in. You know, then we, you know, got to make late",
+      "quote": "Couldn't get no stops. You know, shots wasn't going in. You know, then we, you know, got to make late, late, late game adjustments, especially, you know, when Scottie got it rolling like he had it rolling. You know, try to make somebody else kind of beat us. You know, like I say, we missed a lot of easy shots.",
+      "verbatim_original_language": "",
+      "start_seconds": 943,
+      "end_seconds": 966,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Demar Derozan on the Nuggets defensive struggles: Could not get no stops. You know, shots was not going in. You know, then we got to make late game adjustments.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "DEN",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Demar Derozan discusses the team's defensive failures and the difficulty of stopping Scottie Barnes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Demar Derozan",
+      "timestamp": "16:04",
+      "summary_phrase": "Demar Derozan on Scottie Barnes' dynamic playstyle",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "he's so dynamic, you know, with such a dynamic, you know, player, period, on both ends of the floor",
+      "quote": "He's so dynamic, you know, with such a dynamic, you know, player, period, on both ends of the floor. So, his capability, you know, when he got it going scoring, it's tough to beat. You know, he can pass the ball, he can score down low, um, you know, he will become a big point guard. Just so many different ways, you know, once he got it rolling, he can score, so he had it going tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 964,
+      "end_seconds": 994,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Demar Derozan on Scottie Barnes: He will become a big point guard. Just so many different ways, you know, once he got it rolling, he can score, so he had it going tonight.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "DEN",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Demar Derozan praises the dynamic playstyle of Scottie Barnes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Julian Strawther",
+      "timestamp": "17:40",
+      "summary_phrase": "Julian Strawther on the second unit's mental errors",
+      "names_mentioned": [],
+      "excerpt": "when the second unit got in, we just made a couple mental errors and missed a few shots",
+      "quote": "Yeah, I think when the second unit got in, we just made a couple mental errors and missed a few shots that we normally make and they just led to big plays for Toronto. So it's something we got to minimize as a second unit.",
+      "verbatim_original_language": "",
+      "start_seconds": 1060,
+      "end_seconds": 1077,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Julian Strawther on the second unit: I think when the second unit got in, we just made a couple mental errors and missed a few shots that we normally make and they just led to big plays for Toronto.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Julian Strawther discusses the mental errors made by the second unit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Julian Strawther",
+      "timestamp": "18:00",
+      "summary_phrase": "Julian Strawther on the bench's need to be more efficient",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "we can't rely on Jamal and Jokic to make tough shots in the clutch every single night",
+      "quote": "We can't rely on Jamal and Jokic to make tough shots in the clutch every single night. We got to put them in positions to, you know, win games and close games by being efficient. So like I said, the bench got to be better.",
+      "verbatim_original_language": "",
+      "start_seconds": 1080,
+      "end_seconds": 1097,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Julian Strawther: We cannot rely on Jamal and Jokic to make tough shots in the clutch every single night. We got to put them in positions to win games and close games by being efficient.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jamal Murray",
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Julian Strawther emphasizes the need for the bench to be more efficient to support the starters.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "iGZJRbN2Ajc",
+  "url": "https://www.youtube.com/watch?v=iGZJRbN2Ajc",
+  "channel_team": "Denver Nuggets",
+  "published": "2026-11-30T03:20:00Z",
+  "duration_seconds": 1174,
+  "processed_at": "2026-11-30T03:40:18Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}

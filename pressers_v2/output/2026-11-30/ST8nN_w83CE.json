@@ -1,0 +1,660 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Post Game vs Denver Nuggets | November 29, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic",
+    "Scottie Barnes",
+    "Collin Murray-Boyles"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:11",
+      "summary_phrase": "Scottie Barnes's growth in offensive efficiency and decision-making",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "Scottie is doing a really good job of getting to the spots on the floor he wants",
+      "quote": "Scottie is doing a really good job of getting to the spots on the floor he wants to get. It is not that defense is forcing him into anything. He is just putting the will into getting to his spots and he was very efficient offensively tonight. He did a great job. He finished the game without turnovers, four assists, and 10 rebounds that he added to that. He was everywhere on the court and his communication with his teammates was of high level. He is talking about defense, he is talking about execution, but tonight he was also talking about where we can attack, how we can attack. He did a really, really good job.",
+      "start_seconds": 11,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on Scottie Barnes's growth: He is putting the will into getting to his spots and he was very efficient offensively tonight. He finished the game without turnovers, four assists, and 10 rebounds.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Darko Rajakovic praises Scottie Barnes for his offensive efficiency and decision-making during the game against the Denver Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "jpCm_QUOZk8",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:59",
+      "summary_phrase": "Immanuel Quickley's floor general impact and playmaking ability",
+      "names_mentioned": [
+        "Immanuel Quickley"
+      ],
+      "excerpt": "another game with 14 assists, real floor general, knowing when to attack, knowing when to touch the paint",
+      "quote": "I cannot point out Scottie without pointing out Immanuel Quickley and what Quickley did tonight. Another game with 14 assists, real floor general, knowing when to attack, knowing when to touch the paint, finding his teammates, trusting teammates. I thought that he did an outstanding job.",
+      "start_seconds": 59,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic praises Immanuel Quickley's performance: Another game with 14 assists, real floor general, knowing when to attack, knowing when to touch the paint, finding his teammates, trusting teammates.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic highlights Immanuel Quickley's performance as a floor general and his playmaking ability in the win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:21",
+      "summary_phrase": "Trace Jackson-Davis's impact on rebounding and team energy",
+      "names_mentioned": [
+        "Trace Jackson-Davis"
+      ],
+      "excerpt": "Trace Jackson-Davis did an outstanding job for us, rebounding the ball, he was plus-11 in 11 minutes",
+      "quote": "We were down 10 and we were discussing the lineups. We went with Trace Jackson-Davis and he did an outstanding job for us, rebounding the ball. He was plus-11 in 11 minutes on the court. He really helped us on both ends of the floor. When we talk about that we need everybody and that our culture and our team counts on everybody, this was a great example.",
+      "start_seconds": 81,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on Trace Jackson-Davis: He did an outstanding job for us, rebounding the ball. He was plus-11 in 11 minutes on the court. He really helped us on both ends of the floor.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Trace Jackson-Davis"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic explains the decision to insert Trace Jackson-Davis into the lineup to improve rebounding and energy.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "jpCm_QUOZk8",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:19",
+      "summary_phrase": "Scottie Barnes's ongoing development and learning process",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "He is putting a lot of work in, he is understanding what he needs to do",
+      "quote": "He is progressing. He is putting a lot of work in, he is understanding what he needs to do, but it is progress. It is not going to be one game that right out of the gate he is unbelievable and unstoppable and his finishes are awesome. If when he goes two for seven, it is the end of the world. It is not that. He is 22 years old, he is going against most elite players in the world every single night and he is winning basketball player. What comes with winning is learning all of those things, how to finish, how to punish defense.",
+      "start_seconds": 139,
+      "end_seconds": 180,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on Scottie Barnes: He is 22 years old, he is going against most elite players in the world every single night and he is winning basketball player. What comes with winning is learning all of those things.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the ongoing development and learning process for 22-year-old Scottie Barnes.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "jpCm_QUOZk8",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "03:10",
+      "summary_phrase": "Defensive value of Immanuel Quickley and Jakob Poeltl",
+      "names_mentioned": [
+        "Immanuel Quickley",
+        "Jakob Poeltl"
+      ],
+      "excerpt": "those type of guys you want to have them on the floor non-stop",
+      "quote": "It helps me a lot as a coach. I was telling Colin and then Jakob Poeltl like those type of guys you want to have them on the floor non-stop because they do so much on defensive end that it is really for respect. Jakob Poeltl was shooting tonight 50 percent from the three-point line. You got to have in mind that he is a young player who is playing 30 plus minutes every single night. I believe that he is the player with most minutes played on our team this year and his main task is defense.",
+      "start_seconds": 190,
+      "end_seconds": 228,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on Jakob Poeltl: You got to have in mind that he is a young player who is playing 30 plus minutes every single night. I believe that he is the player with most minutes played on our team this year.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jakob Poeltl"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the defensive value and high minutes load of Jakob Poeltl.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "jpCm_QUOZk8",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "04:22",
+      "summary_phrase": "Roster challenges and player development during injury absences",
+      "names_mentioned": [
+        "RJ Barrett",
+        "Kawhi Leonard",
+        "Scottie Barnes"
+      ],
+      "excerpt": "we are missing RJ Barrett, we are missing Kawhi Leonard, and we are trying with this roster",
+      "quote": "We are really trying to make the most of what we have right now and we are missing RJ Barrett, we are missing Kawhi Leonard, and we are trying with this roster to keep moving forward and keep improving. Part of Scottie Barnes's development is learning how to take this load on him and how at the same time to be elite defensively and to rebound the ball and to do everything.",
+      "start_seconds": 262,
+      "end_seconds": 290,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on roster challenges: We are really trying to make the most of what we have right now and we are missing RJ Barrett, we are missing Kawhi Leonard, and we are trying with this roster to keep moving forward.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "RJ Barrett",
+          "Kawhi Leonard",
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR",
+          "LAC"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Darko Rajakovic addresses the roster challenges caused by injuries to RJ Barrett and Kawhi Leonard.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "jpCm_QUOZk8",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "05:18",
+      "summary_phrase": "Visible growth and improvement of the team",
+      "names_mentioned": [],
+      "excerpt": "the growth of this team is so easy to visible for people watching the game",
+      "quote": "The growth of this team is so easy to visible for people watching the game. You do not have to see the outcome of the game. You watch games that we played against Boston, New York, and Philly, you see improvement. You do not see the outcome in those games that we want, so now when we get the outcome that we want, it is not everything sunny and beautiful and amazing. All it is is new information where we need to put our focus and emphasis and what we need to continue to work on.",
+      "start_seconds": 318,
+      "end_seconds": 355,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on team growth: The growth of this team is so easy to visible for people watching the game. You do not have to see the outcome of the game. You watch games that we played against Boston, New York, and Philly.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "BOS",
+          "NYK",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic reflects on the visible growth and improvement of the team despite previous losses to Boston, New York, and Philadelphia.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "jpCm_QUOZk8",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "06:07",
+      "summary_phrase": "Chemistry and communication between Scottie Barnes and Immanuel Quickley",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Immanuel Quickley"
+      ],
+      "excerpt": "their communication, they have heart both of them in the right place",
+      "quote": "Their communication, they have heart both of them in the right place. They love each other, they support each other, they talk a lot. They talk a lot during the game, they talk a lot in practices and shootarounds. And when you have two players that are this much talented and they are trying to figure out how to play off of each other, then you see growth and results.",
+      "start_seconds": 367,
+      "end_seconds": 394,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Darko Rajakovic on the chemistry between Scottie Barnes and Immanuel Quickley: They love each other, they support each other, they talk a lot. When you have two players that are this much talented, then you see growth and results.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic discusses the chemistry and communication between Scottie Barnes and Immanuel Quickley.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "jpCm_QUOZk8",
+        "rank": 7
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "07:13",
+      "summary_phrase": "Immanuel Quickley's decision-making and patience on offense",
+      "names_mentioned": [
+        "Immanuel Quickley"
+      ],
+      "excerpt": "he is very patient, he is not forcing things, he is just allowing game to come to him",
+      "quote": "It changes a lot because now defense has to pay even more attention to him and now his decision-making comes to the first plan. If they are going to be putting two players on him, he can find a pocket pass or he can find shooters. If they are trying to go under, that is automatic shot. So I think from game to game, and he is very patient, he is not forcing things, he is just allowing game to come to him and that is giving great results.",
+      "start_seconds": 433,
+      "end_seconds": 467,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on Immanuel Quickley's offensive patience: He is very patient, he is not forcing things, he is just allowing game to come to him and that is giving great results.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic analyzes how Immanuel Quickley's decision-making and patience on offense impact the team.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "jpCm_QUOZk8",
+        "rank": 9
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "08:23",
+      "summary_phrase": "Collin Murray-Boyles on his progress and film study",
+      "names_mentioned": [
+        "Immanuel Quickley"
+      ],
+      "excerpt": "watching the film, seeing what I did good, that is ultimately going to propel me",
+      "quote": "I think it is a step for sure. I think watching the film, seeing what I did good, that is ultimately going to propel me into the right direction. Just going into practice, keep working on it with Immanuel Quickley and just getting better at it. But this is definitely a good step in the right direction.",
+      "start_seconds": 503,
+      "end_seconds": 525,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on his development: Watching the film, seeing what I did good, that is ultimately going to propel me into the right direction. Just going into practice, keep working on it.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Scottie Barnes discusses his progress and the importance of film study and practice with Immanuel Quickley.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "hlJZjPHITKE",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 11,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "08:44",
+      "summary_phrase": "Collin Murray-Boyles on patience and managing double teams",
+      "names_mentioned": [],
+      "excerpt": "obviously I am not at that level where teams are going to double me",
+      "quote": "Obviously I am not at that level where teams are going to double me. So obviously I can use that to my advantage of being patient if I have a mismatch on me. But yeah, just knowing when to take your time and when to use my agility and my strength, I feel like that is stuff that I still got to manage.",
+      "start_seconds": 524,
+      "end_seconds": 548,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on handling defensive pressure: Obviously I am not at that level where teams are going to double me. So obviously I can use that to my advantage of being patient if I have a mismatch on me.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes talks about his patience and managing how he handles defensive attention.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "hlJZjPHITKE",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 12,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "09:10",
+      "summary_phrase": "Challenges of guarding Nikola Jokic",
+      "names_mentioned": [
+        "Nikola Jokic",
+        "Jamal Murray"
+      ],
+      "excerpt": "he does a good job of drawing offensive fouls",
+      "quote": "He does a good job of drawing offensive fouls. He did not draw one today, I do not think. So we did a really good job of limiting him in that aspect, but it is very hard to do, obviously. He is trying to get catches, really good screen setter. Him and Jamal Murray, that duo is crazy. So I was having to protect the rim at all costs. He missed some shots late in the game, but it is hell for sure.",
+      "start_seconds": 550,
+      "end_seconds": 582,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Scottie Barnes on guarding Nikola Jokic: Him and Jamal Murray, that duo is crazy. So I was having to protect the rim at all costs. He missed some shots late in the game, but it is hell for sure.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic",
+          "Jamal Murray"
+        ],
+        "teams": [
+          "TOR",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes describes the challenges of guarding Nikola Jokic and Jamal Murray during the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "hlJZjPHITKE",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 13,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "10:39",
+      "summary_phrase": "Defensive chemistry and helping teammates",
+      "names_mentioned": [],
+      "excerpt": "we got each other's backs, that is the main thing with how we are so dynamic",
+      "quote": "We got each other's backs, that is the main thing with how we are so dynamic on the defensive end. We always know where, if somebody is struggling we are always there to help. And I feel like that is where we kind of shine in a sense. Not many defensive duos could do what we do, especially when we are roaming. Like that is probably where we are best at is when we are roaming, because we can come and help and we can get back and we are aggressive to deny passing and stuff like that. So that is like our best thing.",
+      "start_seconds": 639,
+      "end_seconds": 679,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on team defense: We got each other's backs, that is the main thing with how we are so dynamic on the defensive end. Not many defensive duos could do what we do, especially when we are roaming.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Scottie Barnes explains the defensive chemistry and the team's ability to help each other on the court.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "hlJZjPHITKE",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 14,
+      "speaker": "Scottie Barnes",
+      "timestamp": "11:33",
+      "summary_phrase": "Scottie Barnes on his shot selection and confidence",
+      "names_mentioned": [],
+      "excerpt": "most of the shots I take are really good looks, I think they are pretty open",
+      "quote": "Most of the shots I take are really good looks. I think they are pretty open and I feel like they are pretty good to my standard as well. Some shots are like, you know, I be questioning if I should take it to the rim, but I feel like I am pretty comfortable taking those shots. I feel confident with taking those shots. Most of them shots are just wide open.",
+      "start_seconds": 693,
+      "end_seconds": 721,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Immanuel Quickley on his shot selection: Most of the shots I take are really good looks. I think they are pretty open and I feel like they are pretty good to my standard as well.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Immanuel Quickley discusses his shot selection and confidence on the offensive end.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "GjOZIGK1Rqo",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 15,
+      "speaker": "Scottie Barnes",
+      "timestamp": "12:22",
+      "summary_phrase": "Scottie Barnes's offensive development and aggression",
+      "names_mentioned": [],
+      "excerpt": "it is just a build in a mindset of what you want to go for",
+      "quote": "It is just a build in a mindset of what you want to go for, my goals, what I am trying to achieve. Also just around with the team as well. But just changing the mindset, I think that is really a big thing for me. Sometimes I think in the previous years, you know, I just go quiet, but just changing my mindset, I am just trying to be aggressive.",
+      "start_seconds": 742,
+      "end_seconds": 769,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Immanuel Quickley on his mindset: Sometimes I think in the previous years, you know, I just go quiet, but just changing my mindset, I am just trying to be aggressive.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Immanuel Quickley talks about his offensive development and the shift toward a more aggressive mindset.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "GjOZIGK1Rqo",
+        "rank": 7
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 16,
+      "speaker": "Scottie Barnes",
+      "timestamp": "13:28",
+      "summary_phrase": "Scottie Barnes on accountability and team culture",
+      "names_mentioned": [],
+      "excerpt": "he likes to be accountable, even when I am saying something and I am not in the right mood",
+      "quote": "I think he is really great at taking criticism or watching the film and then seeing what he is doing wrong, and then he likes to be accountable. Even when I am saying something and I am not in the great, a great mood or I do not say things in a great tone, he is like, 'Yo, just come to me and talk to me.' Right there in that moment, I think he is great at that. And that is not what you see from a lot of guys. So with him being able to be vulnerable and being able to take accountability, I think it just helps us build so much.",
+      "start_seconds": 808,
+      "end_seconds": 851,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Immanuel Quickley on Scottie Barnes: He is great at taking criticism or watching the film and then seeing what he is doing wrong, and then he likes to be accountable. Being able to be vulnerable, I think it just helps us build so much.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Immanuel Quickley praises Scottie Barnes for his accountability and willingness to receive feedback.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "GjOZIGK1Rqo",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 17,
+      "speaker": "Scottie Barnes",
+      "timestamp": "15:46",
+      "summary_phrase": "Team chemistry and the importance of a young group",
+      "names_mentioned": [],
+      "excerpt": "we got a great group of guys, we are all pretty jokey, we are all like kind of young",
+      "quote": "I just think we got a great group of guys. We are all pretty jokey, we are all like kind of young in a sense. But I think we just, we just, we talk to each other, we hang out a lot. We have things that is pretty in common and I think it just makes it easier for us to talk to each other. I think we have those conversations, play the game a lot with each other. We are just a young group and we are really connected.",
+      "start_seconds": 946,
+      "end_seconds": 981,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Immanuel Quickley on team chemistry: We are all pretty jokey, we are all like kind of young in a sense. But I think we just, we talk to each other, we hang out a lot. We are just a young group and we are really connected.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Immanuel Quickley discusses the team chemistry and the connection within the young roster.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "GjOZIGK1Rqo",
+        "rank": 6
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 18,
+      "speaker": "Scottie Barnes",
+      "timestamp": "16:45",
+      "summary_phrase": "Scottie Barnes on his mental approach and aggressive mindset",
+      "names_mentioned": [],
+      "excerpt": "it is just a mental thing talking to myself, also talking to like my trainers",
+      "quote": "It is just a mental thing talking to myself, also talking to like my trainers over the summer. It is just like a build in a mindset of what you want to go for, my goals, what I am trying to achieve. Also just around with the team as well. But just changing the mindset, I think that is really a big thing for me. Sometimes I think in the previous years, you know, I just go quiet, but just changing my mindset, I am just trying to be aggressive.",
+      "start_seconds": 1005,
+      "end_seconds": 1040,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Immanuel Quickley on his growth: It is just a mental thing talking to myself, also talking to like my trainers over the summer. It is just like a build in a mindset of what you want to go for.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Immanuel Quickley elaborates on his mental approach and the work he did over the summer to become more aggressive.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "GjOZIGK1Rqo",
+        "rank": 7
+      },
+      "speaker_source": "single-speaker video"
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "ST8nN_w83CE",
+  "url": "https://www.youtube.com/watch?v=ST8nN_w83CE",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-11-30T03:30:36Z",
+  "duration_seconds": 1048,
+  "processed_at": "2026-11-30T03:40:12Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}

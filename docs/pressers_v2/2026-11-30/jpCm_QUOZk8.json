@@ -1,0 +1,356 @@
+{
+  "video_title": "Darko Rajakovic | Post Game vs Denver Nuggets | November 29, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:11",
+      "summary_phrase": "Scottie Barnes's offensive development and decision-making",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "Scottie is doing a really good job of getting to the spots on the floor he wants",
+      "quote": "Scottie is doing a really good job of getting to the spots on the floor he wants to get. It's not that defense is forcing him into anything, he's just putting the will into getting to his spots. He was very efficient offensively tonight. He did a great job, he finished the game without turnovers, four assists, and 10 rebounds that he added to that. He was everywhere on the court and his communication with his teammates was of high level. He's talking about defense, he's talking about execution, but tonight he was also talking about where we can attack, how we can attack. He did a really, really good job.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on Scottie Barnes after tonight's win: He is doing a really good job of getting to his spots on the floor. He was very efficient offensively tonight and finished the game without turnovers.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic discusses Scottie Barnes's offensive performance and decision-making following the game against the Denver Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:22",
+      "summary_phrase": "Immanuel Quickley's impact on rebounding and team energy",
+      "names_mentioned": [
+        "Immanuel Quickley",
+        "Trace Jackson-Davis"
+      ],
+      "excerpt": "Trace Jackson-Davis did an outstanding job for us, rebounding the ball, he was plus 11 in 11 minutes",
+      "quote": "It started before that. We were down 10 and we were discussing lineups and what do we need over there. We went with Trace Jackson-Davis and he did an outstanding job for us, rebounding the ball. He was plus 11 in 11 minutes on the court. He really helped us on both ends of the floor. When we talk about that we need everybody, and that our culture and our team counts on everybody, this was a great example. It gave us a lot of energy, a lot of spirit for other guys.",
+      "text_blocks": [],
+      "start_seconds": 82,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic credits the bench energy for tonight's win: When we talk about that we need everybody and that our culture and our team counts on everybody this was a great example.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Trace Jackson-Davis"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic explains the decision to use Trace Jackson-Davis to provide energy and rebounding during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:18",
+      "summary_phrase": "Scottie Barnes's ongoing development and progress",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "He's putting a lot of work in, he's understanding what he needs to do, but it's progress",
+      "quote": "He's progressing. He's putting a lot of work in, he's understanding what he needs to do, but it's progress. It's not going to be one game that right out of bed he's unbelievable and unstoppable and his finishes are awesome. When he goes two for seven, it's the end of the world. It's not that. He's 22 years old, he's going against most elite players in the world every single night and he's a winning basketball player. So what comes with winning is learning all of those things, how to finish, how to punish defense. He did a great job tonight, but there is more work to be done.",
+      "text_blocks": [],
+      "start_seconds": 138,
+      "end_seconds": 180,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on the development of Scottie Barnes: He is 22 years old, he is going against most elite players in the world every single night and he is a winning basketball player.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic addresses the ongoing development and learning process of Scottie Barnes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "03:10",
+      "summary_phrase": "Defensive value of Immanuel Quickley and Jakob Poeltl",
+      "names_mentioned": [
+        "Immanuel Quickley",
+        "Jakob Poeltl"
+      ],
+      "excerpt": "Those type of guys you want to have them on the floor non-stop, because they do so much",
+      "quote": "It helps me a lot as a coach. I was telling Immanuel Quickley and then Jakob Poeltl, those type of guys you want to have them on the floor non-stop, because they do so much on defensive end that it's really for a respect. Jakob Poeltl was shooting tonight 50% from the three-point line. You got to have in mind that he is a young player who is playing 30-plus minutes every single night. I believe that he's the player with most minutes played on our team this year and his main task is defense. So he's a defensive guy, but also shooter, so you got to have legs to be a really good shooter.",
+      "text_blocks": [],
+      "start_seconds": 190,
+      "end_seconds": 234,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on Jakob Poeltl: He is a defensive guy, but also a shooter, so you have to have legs to be a really good shooter.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Immanuel Quickley",
+          "Jakob Poeltl"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic praises the defensive contributions and work ethic of Immanuel Quickley and Jakob Poeltl.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "04:22",
+      "summary_phrase": "Managing roster limitations and Scottie Barnes's development",
+      "names_mentioned": [
+        "RJ Barrett",
+        "Kawhi Leonard",
+        "Scottie Barnes"
+      ],
+      "excerpt": "We're missing RJ Barrett, we're missing Kawhi Leonard, and we're trying with this roster to keep moving forward",
+      "quote": "We are really trying to make the most of what we have right now and we're missing RJ Barrett, we're missing Kawhi Leonard, and we're trying with this roster to keep moving forward and keep improving. Part of Scottie Barnes's development is learning how to take this load on him and how at the same time to be elite defensively and to rebound the ball and to do everything. I talk to him for so many times about Scottie being unicorn and I think you guys are starting to see it slowly as well.",
+      "text_blocks": [],
+      "start_seconds": 262,
+      "end_seconds": 298,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Darko Rajakovic on Scottie Barnes: I talk to him for so many times about Scottie being a unicorn and I think you guys are starting to see it slowly as well.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "RJ Barrett",
+          "Kawhi Leonard",
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses managing the current roster while missing RJ Barrett and Kawhi Leonard, highlighting Scottie Barnes's growth.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "05:16",
+      "summary_phrase": "Visible growth and improvement of the team",
+      "names_mentioned": [],
+      "excerpt": "The growth of this team is so easy to visible for people watching the game",
+      "quote": "The growth of this team is so easy to visible for people watching the game. You don't have to see the outcome of the game. You watch games that we played against Boston and New York and Philly, you see improvement. You don't see the outcome in those games that we want, so now when we get the outcome that we want, it's not everything sunny and beautiful and amazing. All it is is new information where we need to put our focus and emphasis and what we need to continue to work on. To answer your question, I think we're seeing that growth week by week.",
+      "text_blocks": [],
+      "start_seconds": 316,
+      "end_seconds": 357,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on the team's progress: The growth of this team is so easy to visible for people watching the game. I think we are seeing that growth week by week.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "BOS",
+          "NYK",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic reflects on the visible week-by-week improvement of the team despite previous game outcomes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "05:58",
+      "summary_phrase": "Chemistry between Scottie Barnes and Jakob Poeltl",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Jakob Poeltl"
+      ],
+      "excerpt": "They love each other, they support each other, they talk a lot",
+      "quote": "Their communication, they have heart both of them in the right place. They love each other, they support each other, they talk a lot. They talk a lot during the game, they talk a lot in practices and shootarounds, and when you have two players that are this much talented, they are trying to figure out how to play off of each other, then you see growth and results.",
+      "text_blocks": [],
+      "start_seconds": 358,
+      "end_seconds": 385,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on the chemistry between Scottie Barnes and Jakob Poeltl: They love each other, they support each other, they talk a lot. When you have two players that are this much talented, you see growth and results.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Jakob Poeltl"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic describes the communication and chemistry between Scottie Barnes and Jakob Poeltl.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "06:40",
+      "summary_phrase": "Scottie Barnes's work ethic and skill development",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "He's putting so much work into it, and I know how much he's working",
+      "quote": "He's putting so much work into it, and I know how much he's working not just on his mid-range, he's working on rim finishes, he's working on post-ups, he's working on his three-point shooting. Everything he does looks to me like there is no surprise for me, let's put it that way. I expect that from him and he expects that from himself.",
+      "text_blocks": [],
+      "start_seconds": 400,
+      "end_seconds": 424,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on Scottie Barnes: He is putting so much work into it. Everything he does looks to me like there is no surprise for me, let's put it that way.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic comments on Scottie Barnes's work ethic and his expectations for the player's skill development.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "07:13",
+      "summary_phrase": "Impact of Scottie Barnes's pull-up shooting on team offense",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "Now defense has to pay even more attention to him",
+      "quote": "It changes a lot because now defense has to pay even more attention to him and now his decision-making comes to the first plan. If they're going to be putting two players on him, he can find a pocket pass or he can find shooters. If they're trying to go under, that's automatic shot. So I think from game to game, and he's very patient, he's not forcing things, he's just allowing game to come to him and that's giving great results.",
+      "text_blocks": [],
+      "start_seconds": 433,
+      "end_seconds": 465,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on Scottie Barnes's offensive evolution: He is very patient, he is not forcing things, he is just allowing the game to come to him and that is giving great results.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic explains how Scottie Barnes's improved shooting forces defenses to adjust and opens up playmaking opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "07:56",
+      "summary_phrase": "Coaching staff collaboration and team victory",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "Tonight in this game Serbia had to win",
+      "quote": "Tonight in this game Serbia had to win. It would be or Ivo and myself or it would be Ogi and Nikola Jokic. So Serbia won tonight, thank God the Raptors won as well.",
+      "text_blocks": [],
+      "start_seconds": 476,
+      "end_seconds": 489,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 9,
+      "social_post": "Darko Rajakovic on the Serbia connection tonight: Tonight in this game Serbia had to win. It would be or Ivo and myself or it would be Ogi and Nikola Jokic. So Serbia won tonight, thank God the Raptors won as well.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "TOR",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic makes a lighthearted comment about the Serbian connection between himself and Nikola Jokic after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "jpCm_QUOZk8",
+  "url": "https://www.youtube.com/watch?v=jpCm_QUOZk8",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-11-30T03:11:14Z",
+  "duration_seconds": 494,
+  "processed_at": "2026-11-30T03:40:10Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,232 @@
+{
+  "video_title": "Scottie Barnes | Post Game vs Denver Nuggets | November 29, 2026",
+  "speakers_seen": [
+    "Scottie Barnes"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Scottie Barnes",
+      "timestamp": "00:20",
+      "summary_phrase": "Scottie Barnes on his shot selection and offensive role",
+      "names_mentioned": [],
+      "excerpt": "I think most of the shots I take are when I really get looks. They're pretty open.",
+      "quote": "I think most of the shots I take are when I really get looks. I think they're pretty open and I feel like they're pretty good to my standard as well. Some shots are like, you know, I be questioning if I should take it to the rim, but I feel like I'm pretty comfortable taking those shots. I don't think it's really nothing to it. I think I'm pretty comfortable taking those shots and I feel confident with taking those shots. Most of them shots are just wide open. Some people don't want to guard it and some people are going to guard it different, but tonight they guarded it like that and those shots were there.",
+      "text_blocks": [],
+      "start_seconds": 20,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on his shot selection: I feel like I am pretty comfortable taking those shots and I feel confident with taking those shots. Most of them shots are just wide open.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes discusses his shot selection and offensive performance following the game against the Denver Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Scottie Barnes",
+      "timestamp": "01:08",
+      "summary_phrase": "Scottie Barnes on the development of his offensive game",
+      "names_mentioned": [],
+      "excerpt": "I think that's the development of my game. Obviously I felt like I was constantly developing it.",
+      "quote": "I think that's the development of my game. Obviously I felt like I was constantly developing it. I think earlier, like year two, year three, I was doing like turnarounds. It wasn't really dribble pull-ups as much. Some games you will see it there, but you know, I'm just trying to be aggressive every time I'm out there on the floor. Rather than me going quiet throughout the game, just constant aggression.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on his evolving offensive game: I am just trying to be aggressive every time I am out there on the floor. Rather than me going quiet throughout the game, just constant aggression.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes reflects on the evolution of his offensive game and his commitment to maintaining aggression throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Scottie Barnes",
+      "timestamp": "01:37",
+      "summary_phrase": "Scottie Barnes on balancing offensive load and defensive responsibilities",
+      "names_mentioned": [],
+      "excerpt": "I think it just takes a lot of energy, but I feel like I've been doing it.",
+      "quote": "I think it just takes a lot of energy, but I feel like I've been doing it and that's what it's going to take to win. Everybody got to make sacrifices and you know, I'm just going to sacrifice my lungs out there. I got to do it.",
+      "text_blocks": [],
+      "start_seconds": 97,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on the physical toll of his role: Everybody got to make sacrifices and I am just going to sacrifice my lungs out there. I got to do it.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes explains the physical toll of balancing his offensive and defensive responsibilities to help the team win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Scottie Barnes",
+      "timestamp": "02:08",
+      "summary_phrase": "Scottie Barnes on Immanuel Quickley's growth as a playmaker",
+      "names_mentioned": [
+        "Immanuel Quickley"
+      ],
+      "excerpt": "I think he's been doing a great job of being aggressive, taking what the defense is giving him.",
+      "quote": "I think having conversations with him, having conversations with him and the coaches. We need him to be aggressive off those screens, but we also need him to look for it as well. But I think he's been doing a great job of being aggressive, taking what the defense is giving him. Sometimes they stall me, he's going downhill. If the floater is not there, he's finding the weak side, he's finding the wing guy. And then if they do help off me, he's finding me in the pocket. So I just think he's doing a great job of just finding all his reads and just taking his time, being patient.",
+      "text_blocks": [],
+      "start_seconds": 128,
+      "end_seconds": 171,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on Immanuel Quickley's growth: He has been doing a great job of being aggressive, taking what the defense is giving him. He is doing a great job of just finding all his reads and just taking his time, being patient.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Scottie Barnes evaluates Immanuel Quickley's development as a playmaker and his ability to make reads during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Scottie Barnes",
+      "timestamp": "03:11",
+      "summary_phrase": "Scottie Barnes on his growing chemistry with Immanuel Quickley",
+      "names_mentioned": [
+        "Immanuel Quickley"
+      ],
+      "excerpt": "I think he's really great at taking criticism or watching the film and then seeing what he's doing wrong.",
+      "quote": "I think every day we're just still building. You know, I think he's really great at taking criticism or watching the film and then seeing what he's doing wrong. And then he's he likes to be accountable. Even when I'm saying something and I'm not in the great a great mood or I don't say things in a great tone, he's like, 'Yo, just come to me and talk to me.' Right there in that moment. I think he's great at that and that's not what that's not what you see from a lot of guys. So with him being able to be vulnerable and being able to take accountability, I think it just helps us build so much.",
+      "text_blocks": [],
+      "start_seconds": 191,
+      "end_seconds": 237,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Scottie Barnes on his chemistry with Immanuel Quickley: Even when I am not in a great mood or I do not say things in a great tone, he is like, Yo, just come to me and talk to me. That is not what you see from a lot of guys.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Scottie Barnes discusses the chemistry and communication he has built with Immanuel Quickley.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Scottie Barnes",
+      "timestamp": "04:12",
+      "summary_phrase": "Scottie Barnes on the importance of team culture",
+      "names_mentioned": [
+        "Darko Rajaković"
+      ],
+      "excerpt": "I just think we got a great group of guys. We're all pretty, you know, jokey.",
+      "quote": "I just think we got a great group of guys. We're all pretty, you know, jokey, you know, we're all like kind of young, in a sense. But I think we just we talk to each other, we hang out a lot, you know, we have things that's pretty in common. And I think it just makes it easier for us to talk to each other. I think we have those conversations, play the game a lot with each other. You know, we're just a young group and we're really connected.",
+      "text_blocks": [],
+      "start_seconds": 252,
+      "end_seconds": 287,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on the Raptors team culture: We have a great group of guys. We are all pretty jokey, we are all kind of young, and we are really connected.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes describes the team culture and the close relationship among the young players on the roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Scottie Barnes",
+      "timestamp": "05:11",
+      "summary_phrase": "Scottie Barnes on his mental approach to being aggressive",
+      "names_mentioned": [],
+      "excerpt": "It's really just a mental thing talking to myself, also talking to like my trainers.",
+      "quote": "It's really just a mental thing talking to myself, also talking to like my trainers over the summer. It's just like a build in a mindset of what you want to go for, my goals, what I'm trying to achieve, also just around with the team as well. But just changing the mindset, I think that's really a big thing for me. Sometimes I think in the previous years, you know, I just go quiet, but just change my mindset, I'm just trying to be aggressive.",
+      "text_blocks": [],
+      "start_seconds": 311,
+      "end_seconds": 344,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on his mental approach: Sometimes I think in the previous years, I just go quiet, but just changing my mindset, I am just trying to be aggressive.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes explains the mental adjustments he has made to maintain an aggressive mindset on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "GjOZIGK1Rqo",
+  "url": "https://www.youtube.com/watch?v=GjOZIGK1Rqo",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-11-30T02:59:29Z",
+  "duration_seconds": 375,
+  "processed_at": "2026-11-30T03:40:28Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}
