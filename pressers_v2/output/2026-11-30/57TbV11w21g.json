@@ -1,0 +1,221 @@
+{
+  "video_title": "Charles Bassey recaps double-double night in Warriors’ win | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Charles Bassey",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Charles Bassey",
+      "speakers": [
+        "Unidentified reporter",
+        "Charles Bassey"
+      ],
+      "timestamp": "00:06",
+      "summary_phrase": "Charles Bassey on the energy of the Warriors' young core",
+      "names_mentioned": [
+        "Charles Bassey",
+        "Jaxson Hayes",
+        "Brandin Podziemski"
+      ],
+      "excerpt": "those guys we bring a different energy to the team. We young guys, so it's like",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "The three double-double scores were you, Jaxson Hayes, and Brandin Podziemski. Young guys on the team, new guys on the team. What does it mean to you to have you all fueling this comeback win over the Clippers?"
+        },
+        {
+          "speaker": "Charles Bassey",
+          "text": "It means a lot. Those guys we bring a different energy to the team. We young guys, so it's like at that moment we felt like we had to take over the game. Even still setting in our own, in the hold of our energy. We missing a couple guys in injuries and stuff but our energy is just going to put us in the game every time."
+        }
+      ],
+      "start_seconds": 6,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Charles Bassey says the Warriors young core brings a different energy to the team and that their collective effort is what keeps them in games even when dealing with injuries",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaxson Hayes",
+          "Brandin Podziemski"
+        ],
+        "teams": [
+          "GSW",
+          "LAC"
+        ],
+        "topics": [
+          "teammates",
+          "injuries"
+        ],
+        "context": "Charles Bassey discusses the energy provided by the team's young players during a comeback win against the Clippers while dealing with injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Charles Bassey",
+      "speakers": [
+        "Unidentified speaker",
+        "Charles Bassey"
+      ],
+      "timestamp": "00:49",
+      "summary_phrase": "Draymond Green's sideline encouragement during the Warriors' comeback",
+      "names_mentioned": [
+        "Draymond Green",
+        "Charles Bassey"
+      ],
+      "excerpt": "he came up to me and said lead as he was and he was like you going to get two more",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "I looked down at the bench and Draymond was talking to you, telling you, 'Get going.' What was he saying to you?"
+        },
+        {
+          "speaker": "Charles Bassey",
+          "text": "Everybody knew I'm not a guy that usually miss those kind of freebies, but I was down a little bit. He came up to me and said lead as he was and he was like, 'You going to get two more. Just keep going. Keep your head up.' And I went back in the game and everything went right, everything feeling good."
+        }
+      ],
+      "start_seconds": 49,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Charles Bassey shares how Draymond Green kept him motivated after some missed free throws saying Draymond told him to keep his head up and keep going",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Draymond Green"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Charles Bassey describes the encouragement he received from teammate Draymond Green after struggling with his performance during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Charles Bassey",
+      "speakers": [
+        "Unidentified reporter",
+        "Charles Bassey"
+      ],
+      "timestamp": "01:22",
+      "summary_phrase": "Charles Bassey on the team's defensive focus and handling pressure",
+      "names_mentioned": [
+        "Draymond Green"
+      ],
+      "excerpt": "we still got to handle a little bit pressure, still take care of the ball",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How and why do these holes keep starting? These comeback wins are exciting, but what's going to be the answer to not put yourself in these positions?"
+        },
+        {
+          "speaker": "Charles Bassey",
+          "text": "First of all, obviously I felt like our defense, we started good. Actually this game I felt like we started great on defense. We started a little bit slow on offense. I had a couple turnovers, Draymond a couple guys. I felt like our defense really started good but we still got to handle a little bit pressure, still take care of the ball. We going to be good for sure. We getting guys back so we going to be straight."
+        }
+      ],
+      "start_seconds": 82,
+      "end_seconds": 124,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Charles Bassey says the Warriors need to focus on handling pressure and taking better care of the ball to avoid falling into early deficits",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Draymond Green"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Charles Bassey reflects on the team's defensive start and the need to reduce turnovers following a comeback victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Charles Bassey",
+      "speakers": [
+        "Unidentified reporter",
+        "Charles Bassey"
+      ],
+      "timestamp": "02:27",
+      "summary_phrase": "Charles Bassey explains the final play execution against the Clippers",
+      "names_mentioned": [
+        "Brandin Podziemski",
+        "Jaxson Hayes"
+      ],
+      "excerpt": "we knew they were going to switch everything and it actually worked out because everybody knew the play",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Brandin told me no one did that last play right. What happened? How did this open up for Jaxson Hayes?"
+        },
+        {
+          "speaker": "Charles Bassey",
+          "text": "We knew they were going to switch everything and it actually worked out because everybody knew the play was going to go to Jaxson and I think two guys jumped out with Jaxson and then he was wide that's open. And he asked me the right play."
+        }
+      ],
+      "start_seconds": 147,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Charles Bassey explains the final play execution against the Clippers noting that the team anticipated the switch which left Jaxson Hayes wide open",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brandin Podziemski",
+          "Jaxson Hayes"
+        ],
+        "teams": [
+          "GSW",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Charles Bassey explains the execution of the final play that resulted in an open opportunity for Jaxson Hayes against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "57TbV11w21g",
+  "url": "https://www.youtube.com/watch?v=57TbV11w21g",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-11-30T05:06:08Z",
+  "duration_seconds": 174,
+  "processed_at": "2026-11-30T05:22:49Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

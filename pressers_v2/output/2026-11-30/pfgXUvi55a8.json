@@ -1,0 +1,242 @@
+{
+  "video_title": "Yaxel Lendeborg focused on mental game after Warriors' win | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Yaxel Lendeborg"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "00:04",
+      "summary_phrase": "Yaxel Lendeborg on his mental approach to the final play",
+      "names_mentioned": [
+        "Chris Dunn"
+      ],
+      "excerpt": "I was trying to keep the mental clock going in my head. I knew I had extra seconds.",
+      "quote": "Chris Dunn was a little bit too eager to try to take the shot away. I was trying to keep the mental clock going in my head. I knew I had extra seconds to spare, so I tried to throw it as quickly as possible but on target. Gee made a great layup backwards, so it was cool.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 26,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Yaxel Lendeborg breaks down his decision making on the final play, noting he knew he had extra seconds to spare before finding Gee for the layup.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chris Dunn",
+          "Gee"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg describes his thought process and the execution of a final play during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "00:51",
+      "summary_phrase": "Yaxel Lendeborg on his chemistry with Trayce Jackson-Davis",
+      "names_mentioned": [
+        "Trayce Jackson-Davis"
+      ],
+      "excerpt": "Getting a lob with Trayce is my favorite thing to do now. It is very fun, very energetic.",
+      "quote": "When I first started playing basketball, my favorite thing to do was get assists. Getting a lob with Trayce is my favorite thing to do now. It is very fun, very energetic. I know how hard he works to get in position for those lobs. My reads have been coming along slowly but surely. I am just figuring out my targets, the air time that I need, the bounce that I need, so it has been getting a lot better for me.",
+      "text_blocks": [],
+      "start_seconds": 51,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Yaxel Lendeborg says his chemistry with Trayce Jackson-Davis is growing as he continues to dial in his reads and timing on lobs.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Trayce Jackson-Davis"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Yaxel Lendeborg discusses developing chemistry and timing with teammate Trayce Jackson-Davis on lob plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "01:55",
+      "summary_phrase": "Yaxel Lendeborg on maintaining a positive mindset",
+      "names_mentioned": [],
+      "excerpt": "I have always been super giddy, super happy. I just try to be the light in every room.",
+      "quote": "I am just trying to get back to who I am as a person. I have always been super giddy, super happy. I just try to be the light in every room. I have not been doing that for the past two or three weeks since Steph was out. It felt like two years, but I am just trying to get back to who I am. I feel like I play my best when that is happening.",
+      "text_blocks": [],
+      "start_seconds": 115,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 8,
+      "social_post": "Yaxel Lendeborg admits he has struggled to stay positive since Steph Curry went out, saying he is working to get back to being the light in the room.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg reflects on his personal mindset and how he has struggled to maintain his usual positivity while Stephen Curry was sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "03:41",
+      "summary_phrase": "Yaxel Lendeborg on the mental challenge of his rookie season",
+      "names_mentioned": [],
+      "excerpt": "The biggest lesson is not falling into the ups and downs of the basketball game.",
+      "quote": "The biggest lesson is not falling into the ups and downs of the basketball game. Trying to win the mental warfare. I have been losing it pretty much the entire time now, and just trying to stick within my team. My brain has been all over the place, and I just have to find a way to ease my system and cool down.",
+      "text_blocks": [],
+      "start_seconds": 221,
+      "end_seconds": 245,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Yaxel Lendeborg opens up about the mental toll of his rookie season, admitting he has been losing the mental warfare and is trying to find ways to cool down.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg discusses the mental challenges he has faced during his rookie season and his efforts to stay focused.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "04:11",
+      "summary_phrase": "Yaxel Lendeborg on managing multiple voices in his head",
+      "names_mentioned": [],
+      "excerpt": "Once you get into the mode or in the game when you really start thinking, okay, I have to do this.",
+      "quote": "Once you get into the mode or in the game when you really start thinking, okay, I have to do this, but he wants me to do that, then I feel like that is kind of where I mess myself up a little bit and start to really get inside my head a lot more. I feel like that answer for you would probably be both maybe, like, yeah and no.",
+      "text_blocks": [],
+      "start_seconds": 251,
+      "end_seconds": 278,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Yaxel Lendeborg discusses the difficulty of balancing different instructions during a game, noting that overthinking is where he tends to mess himself up.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg explains how overthinking during games can negatively impact his performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "05:13",
+      "summary_phrase": "Yaxel Lendeborg on the impact of Trayce Jackson-Davis",
+      "names_mentioned": [
+        "Trayce Jackson-Davis"
+      ],
+      "excerpt": "I feel like we have to be the guys that bring the energy. He pretty much does it.",
+      "quote": "I feel like we have to be the guys that bring the energy. He pretty much does it every single game for us. There are games where I have it, some games I do not, but I am just trying to learn off him, play off him, and figure out what he can do to create for me and what I can create for him. It has been really fun playing with him so far as well.",
+      "text_blocks": [],
+      "start_seconds": 313,
+      "end_seconds": 343,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Yaxel Lendeborg says he and Trayce Jackson-Davis are focused on being the energy guys for the Warriors as they learn to play off each other.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Trayce Jackson-Davis"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Yaxel Lendeborg discusses the importance of the energy Trayce Jackson-Davis brings to the team and their growing on-court partnership.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "06:10",
+      "summary_phrase": "Yaxel Lendeborg on talking to Joe Lacob for mental support",
+      "names_mentioned": [
+        "Joe Lacob"
+      ],
+      "excerpt": "I have somebody here, Joe. I talk to him a lot now. He reminds me to keep going.",
+      "quote": "It has been a really tough to get myself out of that so far. I have somebody here, Joe. I talk to him a lot now. He reminds me to keep going, keep going, no matter what is going on. It is easier said than done obviously, but I just continue to talk to myself inside my head, even during the games. I just stay positive, smile, and talk. It has helped me out a lot today.",
+      "text_blocks": [],
+      "start_seconds": 370,
+      "end_seconds": 400,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Yaxel Lendeborg reveals he has been leaning on Joe Lacob for mental support during a tough stretch, saying the owner reminds him to keep going no matter what.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Lacob"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg mentions receiving mental support and encouragement from team owner Joe Lacob.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "pfgXUvi55a8",
+  "url": "https://www.youtube.com/watch?v=pfgXUvi55a8",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-11-30T05:11:34Z",
+  "duration_seconds": 415,
+  "processed_at": "2026-11-30T05:22:50Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

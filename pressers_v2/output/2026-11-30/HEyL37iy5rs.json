@@ -1,0 +1,193 @@
+{
+  "video_title": "Steve Kerr reveals Warriors messed up final play in late win | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Steve Kerr"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Steve Kerr",
+      "timestamp": "00:09",
+      "summary_phrase": "Steve Kerr explains the final play design for Jonathan Kuminga",
+      "names_mentioned": [
+        "Jonathan Kuminga",
+        "Jonathan Kuminga",
+        "George"
+      ],
+      "excerpt": "That was just purely Jonathan Kuminga reading the situation and Jonathan Kuminga making a great cut.",
+      "quote": "That was just purely Jonathan Kuminga reading the situation and Jonathan Kuminga making a great cut. We were trying to get the ball to Jonathan Kuminga. We were just trying to get him freed up. So we ran a couple screens or whatever, and then he read it. George made a good pass to him and they sent two at him and Jonathan Kuminga just made a great cut.",
+      "text_blocks": [],
+      "start_seconds": 9,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Steve Kerr says the final play was designed to free up Jonathan Kuminga, but the success came down to Kuminga reading the defense and making a great cut to the basket.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jonathan Kuminga"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Steve Kerr explains the final play design that led to Jonathan Kuminga making the game-winning cut.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Steve Kerr",
+      "timestamp": "01:53",
+      "summary_phrase": "Steve Kerr on Stephen Curry's status and team resilience",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Jimmy",
+        "Moses",
+        "Klay Thompson"
+      ],
+      "excerpt": "We knew we were shorthanded already with Jimmy and Moses out, Klay Thompson's situation.",
+      "quote": "We knew we were shorthanded already with Jimmy and Moses out, Klay Thompson's situation. So when Stephen Curry went out, obviously being severely shorthanded, it was a matter of hanging in there and that's what our guys are doing. We're hoping that Stephen Curry could be available for that New Orleans game, but we don't know yet.",
+      "text_blocks": [],
+      "start_seconds": 113,
+      "end_seconds": 135,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Steve Kerr says the team is hoping Stephen Curry will be available for the upcoming game against New Orleans, but his status remains uncertain.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry",
+          "Jimmy",
+          "Moses",
+          "Klay Thompson"
+        ],
+        "teams": [
+          "GSW",
+          "NOP"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Steve Kerr discusses the team being shorthanded due to injuries and provides an update on Stephen Curry's status for the upcoming game against New Orleans.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Steve Kerr",
+      "timestamp": "03:16",
+      "summary_phrase": "Steve Kerr praises the team's defensive intensity in the fourth quarter",
+      "names_mentioned": [],
+      "excerpt": "We found our intensity. NBA is a long game, the 48 minutes, man the game takes forever.",
+      "quote": "We found our intensity. NBA is a long game, the 48 minutes, man the game takes forever. Not easy to have that type of defensive intensity for 48. But we were making some mistakes early, coverage-wise. Clippers came in, I think they had lost six in a row, we knew they were going to come in with some force and they took it right to us, but we hung in there and made some great stops and held them to 19 in the fourth.",
+      "text_blocks": [],
+      "start_seconds": 196,
+      "end_seconds": 228,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Steve Kerr credited the Warriors defensive intensity in the fourth quarter for the win, noting that the team held the Clippers to just 19 points in the final frame.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Steve Kerr reflects on the team's defensive performance and intensity during the fourth quarter against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Steve Kerr",
+      "timestamp": "03:51",
+      "summary_phrase": "Steve Kerr on Charles Bassey's steady development and defensive impact",
+      "names_mentioned": [
+        "Charles Bassey"
+      ],
+      "excerpt": "It's so fun watching Charles Bassey play, such a great young guy.",
+      "quote": "It's so fun watching Charles Bassey play, such a great young guy. He's bounced around the league, I think we're his fifth or sixth team, but he's really skilled. You see the touch he has around the basket, the ability to finish in the paint, to block shots. I thought his defense tonight in pick and roll was really good in the second half.",
+      "text_blocks": [],
+      "start_seconds": 231,
+      "end_seconds": 256,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Steve Kerr praised Charles Bassey for his steady development and defensive impact, highlighting his skill set and ability to finish in the paint.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Charles Bassey"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr praises the development and defensive impact of Charles Bassey following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Steve Kerr",
+      "timestamp": "08:33",
+      "summary_phrase": "Steve Kerr praises Brandon Podziemski's clutch performance",
+      "names_mentioned": [
+        "Brandon Podziemski"
+      ],
+      "excerpt": "I thought he hit the biggest shot of the game, you know, before the game winner at the buzzer.",
+      "quote": "I thought he hit the biggest shot of the game, you know, before the game winner at the buzzer. But that three with a minute and change left, down four, to me was the shot of the game. That changed everything. And then I thought his defensive effort was brilliant, just all over the court and competing like crazy. It's fun to watch him play tonight.",
+      "text_blocks": [],
+      "start_seconds": 513,
+      "end_seconds": 538,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Steve Kerr called Brandin Podziemski's late three pointer the biggest shot of the game, adding that his defensive effort was brilliant throughout the night.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Brandon Podziemski"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr highlights the clutch shooting and defensive effort of Brandon Podziemski in the win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "HEyL37iy5rs",
+  "url": "https://www.youtube.com/watch?v=HEyL37iy5rs",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-11-30T04:46:21Z",
+  "duration_seconds": 541,
+  "processed_at": "2026-11-30T05:23:04Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

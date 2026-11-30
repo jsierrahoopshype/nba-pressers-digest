@@ -1,0 +1,205 @@
+{
+  "video_title": "Rudy Gobert Postgame Interview With Alan Horton | 11.25.26",
+  "speakers_seen": [
+    "Rudy Gobert",
+    "Alan Horton"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Alan Horton",
+      "speakers": [
+        "Unidentified reporter",
+        "Rudy Gobert"
+      ],
+      "timestamp": "00:09",
+      "summary_phrase": "Rudy Gobert on the Timberwolves' defensive performance without LaMelo Ball",
+      "names_mentioned": [
+        "Rudy Gobert",
+        "LaMelo"
+      ],
+      "excerpt": "We came here to compete. Regardless of the record of the other team, those guys are NBA players.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Rudy, congratulations on the win. How did you feel like you guys played game two without LaMelo compared to game one?"
+        },
+        {
+          "speaker": "Rudy Gobert",
+          "text": "Better. Defensively, we came here to compete. Regardless of the record of the other team, those guys are NBA players and you have to come out every single night with the mindset of being who we are. After the first quarter, we started to pick it up defensively and we did a great job for the last three quarters."
+        }
+      ],
+      "start_seconds": 9,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rudy Gobert on the Timberwolves defensive effort after the first quarter: We came here to compete. Regardless of the record of the other team, those guys are NBA players and you have to come out every single night with the mindset of being who we are.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert discusses the Timberwolves defensive performance and mindset following their victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Alan Horton",
+      "speakers": [
+        "Alan Horton",
+        "Rudy Gobert"
+      ],
+      "timestamp": "00:44",
+      "summary_phrase": "Rudy Gobert on the Timberwolves' improved ball movement and reduced turnovers",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "Once you move the ball a couple times, you're going to get great shots at the rim.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "You guys had talked about making the simple pass after that Memphis game. Did you feel like you guys did that? You had 28 assists tonight, the turnovers maybe as a result were down."
+        },
+        {
+          "speaker": "Rudy Gobert",
+          "text": "For sure. We knew that this is a team where, once you move the ball a couple times, you're going to get great shots at the rim and at the three. We did a great job. Still a lot of room to grow, but the intention was there tonight, and that's what matters."
+        }
+      ],
+      "start_seconds": 44,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rudy Gobert on the Timberwolves ball movement tonight: We knew that this is a team where, once you move the ball a couple times, you are going to get great shots at the rim and at the three. Still a lot of room to grow, but the intention was there.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert reflects on the team's ball movement and reduction in turnovers during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Alan Horton",
+      "speakers": [
+        "Unidentified reporter",
+        "Rudy Gobert"
+      ],
+      "timestamp": "01:14",
+      "summary_phrase": "Rudy Gobert on Chris Finch's goals for offensive rhythm and defensive consistency",
+      "names_mentioned": [
+        "Chris Finch",
+        "Rudy Gobert"
+      ],
+      "excerpt": "Every night is going to be an opportunity for us to get better and better.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Chris Finch told me before the game that he wanted to see you guys find a rhythm offensively and get back to some of the defensive things you've done for most of the season. Do you think you guys accomplished both of those things tonight?"
+        },
+        {
+          "speaker": "Rudy Gobert",
+          "text": "Yeah, there was a lot of room to grow, but there were some great things tonight. We have to keep building. Every night is going to be an opportunity for us to get better and better."
+        }
+      ],
+      "start_seconds": 74,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Rudy Gobert on the team finding rhythm: There was a lot of room to grow, but there were some great things tonight. We have to keep building. Every night is going to be an opportunity for us to get better and better.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chris Finch"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Rudy Gobert reacts to Chris Finch's pre-game goals regarding offensive rhythm and defensive consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Alan Horton",
+      "speakers": [
+        "Alan Horton",
+        "Rudy Gobert"
+      ],
+      "timestamp": "01:54",
+      "summary_phrase": "Rudy Gobert praises I.O. for his aggressive season-high performance",
+      "names_mentioned": [
+        "I.O.",
+        "Rudy Gobert"
+      ],
+      "excerpt": "We needed him to be aggressive and also make the right play for his teammates.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "How about a thought on I.O. going for a season-high 34 tonight? He was excellent."
+        },
+        {
+          "speaker": "Rudy Gobert",
+          "text": "It was great. We needed that. We needed him to be aggressive and also make the right play for his teammates, and he did that for the whole game."
+        }
+      ],
+      "start_seconds": 114,
+      "end_seconds": 131,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Rudy Gobert on I.O. scoring a season high 34 points: He was excellent. It was great. We needed that. We needed him to be aggressive and also make the right play for his teammates, and he did that for the whole game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "I.O."
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rudy Gobert praises his teammate I.O. for his aggressive play and season-high scoring performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "iT4YoGYO_lE",
+  "url": "https://www.youtube.com/watch?v=iT4YoGYO_lE",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-11-30T04:51:26Z",
+  "duration_seconds": 141,
+  "processed_at": "2026-11-30T05:22:53Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}

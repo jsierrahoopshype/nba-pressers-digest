@@ -30,7 +30,23 @@ From: [Scottie Barnes \| Post Game vs Denver Nuggets \| November 29, 2026](https
 
 <small>[Clip it](presserclips://clip?v=GjOZIGK1Rqo&t=191&q=5) · [Send to Slack](presserclips://clip?v=GjOZIGK1Rqo&t=191&q=5&slack=1)</small>
 
-**4. Karl-Anthony Towns — "I think he's doing a great job of not looking out of place, looking like he belongs out there" — Karl-Anthony Towns on the development and confidence of Pacome Dadiet** [04:32](https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s)
+**4. Yaxel Lendeborg — "I have always been super giddy, super happy. I just try to be the light in every room." — Yaxel Lendeborg on maintaining a positive mindset** [01:55](https://www.youtube.com/watch?v=pfgXUvi55a8&t=115s)
+
+Yaxel Lendeborg: "I am just trying to get back to who I am as a person. I have always been super giddy, super happy. I just try to be the light in every room. I have not been doing that for the past two or three weeks since Steph was out. It felt like two years, but I am just trying to get back to who I am. I feel like I play my best when that is happening."
+
+[https://www.youtube.com/watch?v=pfgXUvi55a8&t=115s](https://www.youtube.com/watch?v=pfgXUvi55a8&t=115s)
+
+From: [Yaxel Lendeborg focused on mental game after Warriors' win \| NBC Sports Bay Area](https://www.youtube.com/watch?v=pfgXUvi55a8) · *Golden State Warriors*
+
+**5. Steve Kerr — "We knew we were shorthanded already with Jimmy and Moses out, Klay Thompson's situation." — Steve Kerr on Stephen Curry's status and team resilience** [01:53](https://www.youtube.com/watch?v=HEyL37iy5rs&t=113s)
+
+Steve Kerr: "We knew we were shorthanded already with **Jimmy** and **Moses** out, **Klay Thompson**'s situation. So when **Stephen Curry** went out, obviously being severely shorthanded, it was a matter of hanging in there and that's what our guys are doing. We're hoping that **Stephen Curry** could be available for that New Orleans game, but we don't know yet."
+
+[https://www.youtube.com/watch?v=HEyL37iy5rs&t=113s](https://www.youtube.com/watch?v=HEyL37iy5rs&t=113s)
+
+From: [Steve Kerr reveals Warriors messed up final play in late win \| NBC Sports Bay Area](https://www.youtube.com/watch?v=HEyL37iy5rs) · *Golden State Warriors*
+
+**6. Karl-Anthony Towns — "I think he's doing a great job of not looking out of place, looking like he belongs out there" — Karl-Anthony Towns on the development and confidence of Pacome Dadiet** [04:32](https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s)
 
 Karl-Anthony Towns: "I think he's doing a great job of not looking out of place, looking like he belongs out there and playing with the confidence that he belongs out there. And that's a testament to a young fellow. That's one of the hardest hurdles to get over first is to play like you know you're supposed to be out there, and that's what he does."
 
@@ -40,7 +56,27 @@ From: [Karl-Anthony Towns and OG Anunoby Postgame Media \| November 29, 2026](ht
 
 <small>[Clip it](presserclips://clip?v=JgzZS49GPMU&t=272&q=5) · [Send to Slack](presserclips://clip?v=JgzZS49GPMU&t=272&q=5&slack=1)</small>
 
-**5. Ja Morant — "we got a lot of questions about having the depth we had and now they see why" — Ja Morant on the depth of the Portland Trail Blazers roster** [00:57](https://www.youtube.com/watch?v=8scUNkycSPA&t=57s)
+**7. Brandin Podziemski — "We actually ran it completely wrong. A bunch of us were confused out there." — Brandin Podziemski explains the execution of the final game-winning play** [00:15](https://www.youtube.com/watch?v=4FXEo5SaHKU&t=15s)
+
+**Zena Keita:** "It came down to the last second. Break down that play where **Gui Santos** gets a wide open layup."
+
+**Brandin Podziemski:** "We actually ran it completely wrong. A bunch of us were confused out there. We ran it completely wrong, but fortunately they put two on the ball and Gui was able to get free, so we found a way and that's all that matters."
+
+[https://www.youtube.com/watch?v=4FXEo5SaHKU&t=15s](https://www.youtube.com/watch?v=4FXEo5SaHKU&t=15s)
+
+From: [Brandin Podziemski reveals Warriors' play call before game-winner \| NBC Sports Bay Area](https://www.youtube.com/watch?v=4FXEo5SaHKU) · *Golden State Warriors*
+
+**8. Charles Bassey — "those guys we bring a different energy to the team. We young guys, so it's like" — Charles Bassey on the energy of the Warriors' young core** [00:06](https://www.youtube.com/watch?v=57TbV11w21g&t=6s)
+
+**Unidentified reporter:** "The three double-double scores were you, **Jaxson Hayes**, and **Brandin Podziemski**. Young guys on the team, new guys on the team. What does it mean to you to have you all fueling this comeback win over the Clippers?"
+
+**Charles Bassey:** "It means a lot. Those guys we bring a different energy to the team. We young guys, so it's like at that moment we felt like we had to take over the game. Even still setting in our own, in the hold of our energy. We missing a couple guys in injuries and stuff but our energy is just going to put us in the game every time."
+
+[https://www.youtube.com/watch?v=57TbV11w21g&t=6s](https://www.youtube.com/watch?v=57TbV11w21g&t=6s)
+
+From: [Charles Bassey recaps double-double night in Warriors’ win \| NBC Sports Bay Area](https://www.youtube.com/watch?v=57TbV11w21g) · *Golden State Warriors*
+
+**9. Ja Morant — "we got a lot of questions about having the depth we had and now they see why" — Ja Morant on the depth of the Portland Trail Blazers roster** [00:57](https://www.youtube.com/watch?v=8scUNkycSPA&t=57s)
 
 Ja Morant: "It's good. We got a lot of questions about having the depth we had and now they see why it's good for us. Guys can always step up and come deliver any night for us to go out and get a win. Those two played big time and I didn't feel right not having their back, so I had to pick it up a little bit as well."
 
@@ -50,7 +86,7 @@ From: [Ja Morant Postgame Interview \| Portland Trail Blazers 112,  New Orleans 
 
 <small>[Clip it](presserclips://clip?v=8scUNkycSPA&t=57&q=2) · [Send to Slack](presserclips://clip?v=8scUNkycSPA&t=57&q=2&slack=1)</small>
 
-**6. Wendell Carter Jr. — "I really like where our group's at and where we're turning." — Wendell Carter Jr. credits the team's defensive intensity and big men for the win** [03:28](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=208s)
+**10. Wendell Carter Jr. — "I really like where our group's at and where we're turning." — Wendell Carter Jr. credits the team's defensive intensity and big men for the win** [03:28](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=208s)
 
 Wendell Carter Jr.: "I think that we are finding something on the defensive end especially with our two bigs, **Wendell** and **Goga** giving us a lift, **Vucevic**, **Franz** obviously a killer. So I really like where our group's at and where we're turning."
 
@@ -60,7 +96,7 @@ From: [POSTGAME SOUND: ORLANDO MAGIC VS. DETROIT PISTONS \| COACH SWEENEY, BANE 
 
 <small>[Clip it](presserclips://clip?v=FaLmvL8yi9g&t=208&q=4) · [Send to Slack](presserclips://clip?v=FaLmvL8yi9g&t=208&q=4&slack=1)</small>
 
-**7. Collin Murray-Boyles — "he does a good job of drawing offensive fouls. He didn't draw one today, I don't think." — Murray-Boyles on the difficulty of defending Nikola Jokic** [01:00](https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s)
+**11. Collin Murray-Boyles — "he does a good job of drawing offensive fouls. He didn't draw one today, I don't think." — Murray-Boyles on the difficulty of defending Nikola Jokic** [01:00](https://www.youtube.com/watch?v=hlJZjPHITKE&t=60s)
 
 Collin Murray-Boyles: "He does a good job of drawing offensive fouls. He didn't draw one today, I don't think. So, we did a really good job of limiting him in that aspect, but it's very hard to do obviously. He's trying to get catches, really good screen setter. Him and **Jamal Murray**, that duo is crazy. So, I was having to protect the rim all across. He missed some shots late in the game, but it's hell for sure. He's a really, really good player, but we did a pretty good job tonight."
 
@@ -70,23 +106,73 @@ From: [Collin Murray-Boyles \| Post Game vs Denver Nuggets \| November 29, 2026]
 
 <small>[Clip it](presserclips://clip?v=hlJZjPHITKE&t=60&q=3) · [Send to Slack](presserclips://clip?v=hlJZjPHITKE&t=60&q=3&slack=1)</small>
 
-**8. Franz Wagner — "We've obviously played the two-big lineup most of the game, that's been very effective for us." — Franz Wagner on the effectiveness of the two-big lineup** [05:08](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=308s)
+---
 
-Franz Wagner: "We've obviously played the two-big lineup most of the game, that's been very effective for us and that's been a point of emphasis from the coaches, so I thought we did a good job executing."
+## Brandin Podziemski reveals Warriors' play call before game-winner | NBC Sports Bay Area — *Golden State Warriors*
 
-[https://www.youtube.com/watch?v=FaLmvL8yi9g&t=308s](https://www.youtube.com/watch?v=FaLmvL8yi9g&t=308s)
+Source: [https://www.youtube.com/watch?v=4FXEo5SaHKU](https://www.youtube.com/watch?v=4FXEo5SaHKU)
 
-From: [POSTGAME SOUND: ORLANDO MAGIC VS. DETROIT PISTONS \| COACH SWEENEY, BANE & WAGNER](https://www.youtube.com/watch?v=FaLmvL8yi9g) · *Orlando Magic*
+_Speakers identified: Brandin Podziemski, Zena Keita_
 
-<small>[Clip it](presserclips://clip?v=FaLmvL8yi9g&t=308&q=5) · [Send to Slack](presserclips://clip?v=FaLmvL8yi9g&t=308&q=5&slack=1)</small>
+**1. Brandin Podziemski — "We actually ran it completely wrong. A bunch of us were confused out there." — Brandin Podziemski explains the execution of the final game-winning play** [00:15](https://www.youtube.com/watch?v=4FXEo5SaHKU&t=15s)
 
-**9. Purvis Short — "Not only a phenomenal shooter, but really understood how to move without the ball." — Purvis Short on Chris Mullin's early development and shooting skills** [01:08](https://www.youtube.com/watch?v=YgZ1DHQV1Ns&t=68s)
+**Zena Keita:** "It came down to the last second. Break down that play where **Gui Santos** gets a wide open layup."
 
-Purvis Short: "Not only a phenomenal shooter, but really understood how to move without the ball. And that's a skill that's really hard to teach. Very competitive, and none of us could beat him in one-on-one."
+**Brandin Podziemski:** "We actually ran it completely wrong. A bunch of us were confused out there. We ran it completely wrong, but fortunately they put two on the ball and Gui was able to get free, so we found a way and that's all that matters."
 
-[https://www.youtube.com/watch?v=YgZ1DHQV1Ns&t=68s](https://www.youtube.com/watch?v=YgZ1DHQV1Ns&t=68s)
+[https://www.youtube.com/watch?v=4FXEo5SaHKU&t=15s](https://www.youtube.com/watch?v=4FXEo5SaHKU&t=15s)
 
-From: [Purvis Short, Muggsy Bogues reminisce on Warriors tenures \| NBC Sports Bay Area](https://www.youtube.com/watch?v=YgZ1DHQV1Ns) · *Golden State Warriors*
+**2. Brandin Podziemski — "Me and Gui playing together, we're still trying to build the chemistry and camaraderie amongst each other." — Brandin Podziemski on building chemistry with Gui Santos for the future** [01:10](https://www.youtube.com/watch?v=4FXEo5SaHKU&t=70s)
+
+Brandin Podziemski: "The young guys got to push us forward until we get the older guys back. It's just a glimpse of the future for Dub Nation. Me and Gui playing together, we're still trying to build the chemistry and camaraderie amongst each other and really trying to get to know each other and what we're about. I love playing with him, I hope he feels the same way, but it's a bright future for us."
+
+[https://www.youtube.com/watch?v=4FXEo5SaHKU&t=70s](https://www.youtube.com/watch?v=4FXEo5SaHKU&t=70s)
+
+**3. Brandin Podziemski — "You can't give the home team life, and that's what they did for us tonight." — Brandin Podziemski on the importance of details during road games** [01:40](https://www.youtube.com/watch?v=4FXEo5SaHKU&t=100s)
+
+Brandin Podziemski: "It's just the details that matter, especially on the road. You can't give the home team life, and that's what they did for us tonight. They gave us life at a point and we just slowly trickled down and found a way to win. But like I said, the intensity, the focus, to detail is really important, especially on the road."
+
+[https://www.youtube.com/watch?v=4FXEo5SaHKU&t=100s](https://www.youtube.com/watch?v=4FXEo5SaHKU&t=100s)
+
+---
+
+## Charles Bassey recaps double-double night in Warriors’ win | NBC Sports Bay Area — *Golden State Warriors*
+
+Source: [https://www.youtube.com/watch?v=57TbV11w21g](https://www.youtube.com/watch?v=57TbV11w21g)
+
+_Speakers identified: Charles Bassey, Unidentified speaker_
+
+**1. Charles Bassey — "those guys we bring a different energy to the team. We young guys, so it's like" — Charles Bassey on the energy of the Warriors' young core** [00:06](https://www.youtube.com/watch?v=57TbV11w21g&t=6s)
+
+**Unidentified reporter:** "The three double-double scores were you, **Jaxson Hayes**, and **Brandin Podziemski**. Young guys on the team, new guys on the team. What does it mean to you to have you all fueling this comeback win over the Clippers?"
+
+**Charles Bassey:** "It means a lot. Those guys we bring a different energy to the team. We young guys, so it's like at that moment we felt like we had to take over the game. Even still setting in our own, in the hold of our energy. We missing a couple guys in injuries and stuff but our energy is just going to put us in the game every time."
+
+[https://www.youtube.com/watch?v=57TbV11w21g&t=6s](https://www.youtube.com/watch?v=57TbV11w21g&t=6s)
+
+**2. Charles Bassey — "he came up to me and said lead as he was and he was like you going to get two more" — Draymond Green's sideline encouragement during the Warriors' comeback** [00:49](https://www.youtube.com/watch?v=57TbV11w21g&t=49s)
+
+**Unidentified speaker:** "I looked down at the bench and Draymond was talking to you, telling you, 'Get going.' What was he saying to you?"
+
+**Charles Bassey:** "Everybody knew I'm not a guy that usually miss those kind of freebies, but I was down a little bit. He came up to me and said lead as he was and he was like, 'You going to get two more. Just keep going. Keep your head up.' And I went back in the game and everything went right, everything feeling good."
+
+[https://www.youtube.com/watch?v=57TbV11w21g&t=49s](https://www.youtube.com/watch?v=57TbV11w21g&t=49s)
+
+**3. Charles Bassey — "we still got to handle a little bit pressure, still take care of the ball" — Charles Bassey on the team's defensive focus and handling pressure** [01:22](https://www.youtube.com/watch?v=57TbV11w21g&t=82s)
+
+**Unidentified reporter:** "How and why do these holes keep starting? These comeback wins are exciting, but what's going to be the answer to not put yourself in these positions?"
+
+**Charles Bassey:** "First of all, obviously I felt like our defense, we started good. Actually this game I felt like we started great on defense. We started a little bit slow on offense. I had a couple turnovers, Draymond a couple guys. I felt like our defense really started good but we still got to handle a little bit pressure, still take care of the ball. We going to be good for sure. We getting guys back so we going to be straight."
+
+[https://www.youtube.com/watch?v=57TbV11w21g&t=82s](https://www.youtube.com/watch?v=57TbV11w21g&t=82s)
+
+**4. Charles Bassey — "we knew they were going to switch everything and it actually worked out because everybody knew the play" — Charles Bassey explains the final play execution against the Clippers** [02:27](https://www.youtube.com/watch?v=57TbV11w21g&t=147s)
+
+**Unidentified reporter:** "Brandin told me no one did that last play right. What happened? How did this open up for **Jaxson Hayes**?"
+
+**Charles Bassey:** "We knew they were going to switch everything and it actually worked out because everybody knew the play was going to go to Jaxson and I think two guys jumped out with Jaxson and then he was wide that's open. And he asked me the right play."
+
+[https://www.youtube.com/watch?v=57TbV11w21g&t=147s](https://www.youtube.com/watch?v=57TbV11w21g&t=147s)
 
 ---
 
@@ -290,6 +376,44 @@ Scottie Barnes: "It's really just a mental thing talking to myself, also talking
 
 ---
 
+## Steve Kerr reveals Warriors messed up final play in late win | NBC Sports Bay Area — *Golden State Warriors*
+
+Source: [https://www.youtube.com/watch?v=HEyL37iy5rs](https://www.youtube.com/watch?v=HEyL37iy5rs)
+
+_Speakers identified: Steve Kerr_
+
+**1. Steve Kerr — "That was just purely Jonathan Kuminga reading the situation and Jonathan Kuminga making a great cut." — Steve Kerr explains the final play design for Jonathan Kuminga** [00:09](https://www.youtube.com/watch?v=HEyL37iy5rs&t=9s)
+
+Steve Kerr: "That was just purely **Jonathan Kuminga** reading the situation and **Jonathan Kuminga** making a great cut. We were trying to get the ball to **Jonathan Kuminga**. We were just trying to get him freed up. So we ran a couple screens or whatever, and then he read it. **George** made a good pass to him and they sent two at him and **Jonathan Kuminga** just made a great cut."
+
+[https://www.youtube.com/watch?v=HEyL37iy5rs&t=9s](https://www.youtube.com/watch?v=HEyL37iy5rs&t=9s)
+
+**2. Steve Kerr — "We knew we were shorthanded already with Jimmy and Moses out, Klay Thompson's situation." — Steve Kerr on Stephen Curry's status and team resilience** [01:53](https://www.youtube.com/watch?v=HEyL37iy5rs&t=113s)
+
+Steve Kerr: "We knew we were shorthanded already with **Jimmy** and **Moses** out, **Klay Thompson**'s situation. So when **Stephen Curry** went out, obviously being severely shorthanded, it was a matter of hanging in there and that's what our guys are doing. We're hoping that **Stephen Curry** could be available for that New Orleans game, but we don't know yet."
+
+[https://www.youtube.com/watch?v=HEyL37iy5rs&t=113s](https://www.youtube.com/watch?v=HEyL37iy5rs&t=113s)
+
+**3. Steve Kerr — "We found our intensity. NBA is a long game, the 48 minutes, man the game takes forever." — Steve Kerr praises the team's defensive intensity in the fourth quarter** [03:16](https://www.youtube.com/watch?v=HEyL37iy5rs&t=196s)
+
+Steve Kerr: "We found our intensity. NBA is a long game, the 48 minutes, man the game takes forever. Not easy to have that type of defensive intensity for 48. But we were making some mistakes early, coverage-wise. Clippers came in, I think they had lost six in a row, we knew they were going to come in with some force and they took it right to us, but we hung in there and made some great stops and held them to 19 in the fourth."
+
+[https://www.youtube.com/watch?v=HEyL37iy5rs&t=196s](https://www.youtube.com/watch?v=HEyL37iy5rs&t=196s)
+
+**4. Steve Kerr — "It's so fun watching Charles Bassey play, such a great young guy." — Steve Kerr on Charles Bassey's steady development and defensive impact** [03:51](https://www.youtube.com/watch?v=HEyL37iy5rs&t=231s)
+
+Steve Kerr: "It's so fun watching **Charles Bassey** play, such a great young guy. He's bounced around the league, I think we're his fifth or sixth team, but he's really skilled. You see the touch he has around the basket, the ability to finish in the paint, to block shots. I thought his defense tonight in pick and roll was really good in the second half."
+
+[https://www.youtube.com/watch?v=HEyL37iy5rs&t=231s](https://www.youtube.com/watch?v=HEyL37iy5rs&t=231s)
+
+**5. Steve Kerr — "I thought he hit the biggest shot of the game, you know, before the game winner at the buzzer." — Steve Kerr praises Brandon Podziemski's clutch performance** [08:33](https://www.youtube.com/watch?v=HEyL37iy5rs&t=513s)
+
+Steve Kerr: "I thought he hit the biggest shot of the game, you know, before the game winner at the buzzer. But that three with a minute and change left, down four, to me was the shot of the game. That changed everything. And then I thought his defensive effort was brilliant, just all over the court and competing like crazy. It's fun to watch him play tonight."
+
+[https://www.youtube.com/watch?v=HEyL37iy5rs&t=513s](https://www.youtube.com/watch?v=HEyL37iy5rs&t=513s)
+
+---
+
 ## Karl-Anthony Towns and OG Anunoby Postgame Media | November 29, 2026 — *New York Knicks*
 
 Source: [https://www.youtube.com/watch?v=JgzZS49GPMU](https://www.youtube.com/watch?v=JgzZS49GPMU)
@@ -335,6 +459,34 @@ Karl-Anthony Towns: "I think he's doing a great job of not looking out of place,
 [https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s](https://www.youtube.com/watch?v=JgzZS49GPMU&t=272s)
 
 <small>[Clip it](presserclips://clip?v=JgzZS49GPMU&t=272&q=5) · [Send to Slack](presserclips://clip?v=JgzZS49GPMU&t=272&q=5&slack=1)</small>
+
+---
+
+## Ayo Dosunmu Post Game Interview At Sacramento Kings | 11.29.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=RBjqfrg7bC8](https://www.youtube.com/watch?v=RBjqfrg7bC8)
+
+_Speakers identified: Ayo Dosunmu, Meghan McPeak_
+
+**1. Ayo Dosunmu — "Just being aggressive, taking it one game at a time, not letting our wins linger, but also not letting our losses linger." — Ayo Dosunmu on maintaining consistency during the Timberwolves' road trip** [00:00](https://www.youtube.com/watch?v=RBjqfrg7bC8&t=0s)
+
+**Unidentified reporter:** "The way that you guys have performed on the road has been very impressive this season, six and two on the road. What is it after that long homestand that you guys were able to withstand the storm and get back into it?"
+
+**Ayo Dosunmu:** "Just being aggressive, taking it one game at a time, not letting our wins linger, but also not letting our losses linger. I would say just being in the moment, not getting too high, not getting too low. That has worked for us and we want to keep going. We understand the Western Conference is a gauntlet and every game is going to matter, so each and every night we want to reset and just play off our principles."
+
+[https://www.youtube.com/watch?v=RBjqfrg7bC8&t=0s](https://www.youtube.com/watch?v=RBjqfrg7bC8&t=0s)
+
+<small>[Clip it](presserclips://clip?v=RBjqfrg7bC8&t=0&q=1) · [Send to Slack](presserclips://clip?v=RBjqfrg7bC8&t=0&q=1&slack=1)</small>
+
+**2. Ayo Dosunmu — "I just want to prepare myself even more because I understand sometimes the human body can look at the record and you can play down to your competition." — Ayo Dosunmu on his mindset for scoring and preparing for tough NBA opponents** [00:35](https://www.youtube.com/watch?v=RBjqfrg7bC8&t=35s)
+
+**Unidentified reporter:** "This is your fourth 30-plus point game of your career. You just allow the game to come to you. You don't try to force it too much. What was it that allowed you guys and allowed you to know that you needed to turn it on, especially in that first half to give you guys that spark to push this win?"
+
+**Ayo Dosunmu:** "Just being aggressive at all times. Not necessarily meaning to score, but always being a threat on the court. And you know, these games in the NBA sometimes are tough because, forget their record, the Kings have talented players. They have NBA players. The NBA is the best league in the world. So I just want to prepare myself even more because I understand sometimes the human body can look at the record and you can play down to your competition. So I just want to have extra motivation in games like this because I understand how tough the West is and I understand how each and every game is going to matter come playoff time."
+
+[https://www.youtube.com/watch?v=RBjqfrg7bC8&t=35s](https://www.youtube.com/watch?v=RBjqfrg7bC8&t=35s)
+
+<small>[Clip it](presserclips://clip?v=RBjqfrg7bC8&t=35&q=2) · [Send to Slack](presserclips://clip?v=RBjqfrg7bC8&t=35&q=2&slack=1)</small>
 
 ---
 
@@ -714,6 +866,54 @@ Julian Strawther: "We can't rely on Jamal and Jokic to make tough shots in the c
 
 ---
 
+## Rudy Gobert Postgame Interview With Alan Horton | 11.25.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=iT4YoGYO_lE](https://www.youtube.com/watch?v=iT4YoGYO_lE)
+
+_Speakers identified: Rudy Gobert, Alan Horton_
+
+**1. Alan Horton — "We came here to compete. Regardless of the record of the other team, those guys are NBA players." — Rudy Gobert on the Timberwolves' defensive performance without LaMelo Ball** [00:09](https://www.youtube.com/watch?v=iT4YoGYO_lE&t=9s)
+
+**Unidentified reporter:** "Rudy, congratulations on the win. How did you feel like you guys played game two without **LaMelo** compared to game one?"
+
+**Rudy Gobert:** "Better. Defensively, we came here to compete. Regardless of the record of the other team, those guys are NBA players and you have to come out every single night with the mindset of being who we are. After the first quarter, we started to pick it up defensively and we did a great job for the last three quarters."
+
+[https://www.youtube.com/watch?v=iT4YoGYO_lE&t=9s](https://www.youtube.com/watch?v=iT4YoGYO_lE&t=9s)
+
+<small>[Clip it](presserclips://clip?v=iT4YoGYO_lE&t=9&q=1) · [Send to Slack](presserclips://clip?v=iT4YoGYO_lE&t=9&q=1&slack=1)</small>
+
+**2. Alan Horton — "Once you move the ball a couple times, you're going to get great shots at the rim." — Rudy Gobert on the Timberwolves' improved ball movement and reduced turnovers** [00:44](https://www.youtube.com/watch?v=iT4YoGYO_lE&t=44s)
+
+**Alan Horton:** "You guys had talked about making the simple pass after that Memphis game. Did you feel like you guys did that? You had 28 assists tonight, the turnovers maybe as a result were down."
+
+**Rudy Gobert:** "For sure. We knew that this is a team where, once you move the ball a couple times, you're going to get great shots at the rim and at the three. We did a great job. Still a lot of room to grow, but the intention was there tonight, and that's what matters."
+
+[https://www.youtube.com/watch?v=iT4YoGYO_lE&t=44s](https://www.youtube.com/watch?v=iT4YoGYO_lE&t=44s)
+
+<small>[Clip it](presserclips://clip?v=iT4YoGYO_lE&t=44&q=2) · [Send to Slack](presserclips://clip?v=iT4YoGYO_lE&t=44&q=2&slack=1)</small>
+
+**3. Alan Horton — "Every night is going to be an opportunity for us to get better and better." — Rudy Gobert on Chris Finch's goals for offensive rhythm and defensive consistency** [01:14](https://www.youtube.com/watch?v=iT4YoGYO_lE&t=74s)
+
+**Unidentified reporter:** "**Chris Finch** told me before the game that he wanted to see you guys find a rhythm offensively and get back to some of the defensive things you've done for most of the season. Do you think you guys accomplished both of those things tonight?"
+
+**Rudy Gobert:** "Yeah, there was a lot of room to grow, but there were some great things tonight. We have to keep building. Every night is going to be an opportunity for us to get better and better."
+
+[https://www.youtube.com/watch?v=iT4YoGYO_lE&t=74s](https://www.youtube.com/watch?v=iT4YoGYO_lE&t=74s)
+
+<small>[Clip it](presserclips://clip?v=iT4YoGYO_lE&t=74&q=3) · [Send to Slack](presserclips://clip?v=iT4YoGYO_lE&t=74&q=3&slack=1)</small>
+
+**4. Alan Horton — "We needed him to be aggressive and also make the right play for his teammates." — Rudy Gobert praises I.O. for his aggressive season-high performance** [01:54](https://www.youtube.com/watch?v=iT4YoGYO_lE&t=114s)
+
+**Alan Horton:** "How about a thought on **I.O.** going for a season-high 34 tonight? He was excellent."
+
+**Rudy Gobert:** "It was great. We needed that. We needed him to be aggressive and also make the right play for his teammates, and he did that for the whole game."
+
+[https://www.youtube.com/watch?v=iT4YoGYO_lE&t=114s](https://www.youtube.com/watch?v=iT4YoGYO_lE&t=114s)
+
+<small>[Clip it](presserclips://clip?v=iT4YoGYO_lE&t=114&q=4) · [Send to Slack](presserclips://clip?v=iT4YoGYO_lE&t=114&q=4&slack=1)</small>
+
+---
+
 ## Darko Rajakovic | Post Game vs Denver Nuggets | November 29, 2026 — *Toronto Raptors*
 
 Source: [https://www.youtube.com/watch?v=jpCm_QUOZk8](https://www.youtube.com/watch?v=jpCm_QUOZk8)
@@ -799,6 +999,56 @@ Darko Rajakovic: "Tonight in this game Serbia had to win. It would be or Ivo and
 [https://www.youtube.com/watch?v=jpCm_QUOZk8&t=476s](https://www.youtube.com/watch?v=jpCm_QUOZk8&t=476s)
 
 <small>[Clip it](presserclips://clip?v=jpCm_QUOZk8&t=476&q=10) · [Send to Slack](presserclips://clip?v=jpCm_QUOZk8&t=476&q=10&slack=1)</small>
+
+---
+
+## Yaxel Lendeborg focused on mental game after Warriors' win | NBC Sports Bay Area — *Golden State Warriors*
+
+Source: [https://www.youtube.com/watch?v=pfgXUvi55a8](https://www.youtube.com/watch?v=pfgXUvi55a8)
+
+_Speakers identified: Yaxel Lendeborg_
+
+**1. Yaxel Lendeborg — "I was trying to keep the mental clock going in my head. I knew I had extra seconds." — Yaxel Lendeborg on his mental approach to the final play** [00:04](https://www.youtube.com/watch?v=pfgXUvi55a8&t=4s)
+
+Yaxel Lendeborg: "**Chris Dunn** was a little bit too eager to try to take the shot away. I was trying to keep the mental clock going in my head. I knew I had extra seconds to spare, so I tried to throw it as quickly as possible but on target. Gee made a great layup backwards, so it was cool."
+
+[https://www.youtube.com/watch?v=pfgXUvi55a8&t=4s](https://www.youtube.com/watch?v=pfgXUvi55a8&t=4s)
+
+**2. Yaxel Lendeborg — "Getting a lob with Trayce is my favorite thing to do now. It is very fun, very energetic." — Yaxel Lendeborg on his chemistry with Trayce Jackson-Davis** [00:51](https://www.youtube.com/watch?v=pfgXUvi55a8&t=51s)
+
+Yaxel Lendeborg: "When I first started playing basketball, my favorite thing to do was get assists. Getting a lob with Trayce is my favorite thing to do now. It is very fun, very energetic. I know how hard he works to get in position for those lobs. My reads have been coming along slowly but surely. I am just figuring out my targets, the air time that I need, the bounce that I need, so it has been getting a lot better for me."
+
+[https://www.youtube.com/watch?v=pfgXUvi55a8&t=51s](https://www.youtube.com/watch?v=pfgXUvi55a8&t=51s)
+
+**3. Yaxel Lendeborg — "I have always been super giddy, super happy. I just try to be the light in every room." — Yaxel Lendeborg on maintaining a positive mindset** [01:55](https://www.youtube.com/watch?v=pfgXUvi55a8&t=115s)
+
+Yaxel Lendeborg: "I am just trying to get back to who I am as a person. I have always been super giddy, super happy. I just try to be the light in every room. I have not been doing that for the past two or three weeks since Steph was out. It felt like two years, but I am just trying to get back to who I am. I feel like I play my best when that is happening."
+
+[https://www.youtube.com/watch?v=pfgXUvi55a8&t=115s](https://www.youtube.com/watch?v=pfgXUvi55a8&t=115s)
+
+**4. Yaxel Lendeborg — "The biggest lesson is not falling into the ups and downs of the basketball game." — Yaxel Lendeborg on the mental challenge of his rookie season** [03:41](https://www.youtube.com/watch?v=pfgXUvi55a8&t=221s)
+
+Yaxel Lendeborg: "The biggest lesson is not falling into the ups and downs of the basketball game. Trying to win the mental warfare. I have been losing it pretty much the entire time now, and just trying to stick within my team. My brain has been all over the place, and I just have to find a way to ease my system and cool down."
+
+[https://www.youtube.com/watch?v=pfgXUvi55a8&t=221s](https://www.youtube.com/watch?v=pfgXUvi55a8&t=221s)
+
+**5. Yaxel Lendeborg — "Once you get into the mode or in the game when you really start thinking, okay, I have to do this." — Yaxel Lendeborg on managing multiple voices in his head** [04:11](https://www.youtube.com/watch?v=pfgXUvi55a8&t=251s)
+
+Yaxel Lendeborg: "Once you get into the mode or in the game when you really start thinking, okay, I have to do this, but he wants me to do that, then I feel like that is kind of where I mess myself up a little bit and start to really get inside my head a lot more. I feel like that answer for you would probably be both maybe, like, yeah and no."
+
+[https://www.youtube.com/watch?v=pfgXUvi55a8&t=251s](https://www.youtube.com/watch?v=pfgXUvi55a8&t=251s)
+
+**6. Yaxel Lendeborg — "I feel like we have to be the guys that bring the energy. He pretty much does it." — Yaxel Lendeborg on the impact of Trayce Jackson-Davis** [05:13](https://www.youtube.com/watch?v=pfgXUvi55a8&t=313s)
+
+Yaxel Lendeborg: "I feel like we have to be the guys that bring the energy. He pretty much does it every single game for us. There are games where I have it, some games I do not, but I am just trying to learn off him, play off him, and figure out what he can do to create for me and what I can create for him. It has been really fun playing with him so far as well."
+
+[https://www.youtube.com/watch?v=pfgXUvi55a8&t=313s](https://www.youtube.com/watch?v=pfgXUvi55a8&t=313s)
+
+**7. Yaxel Lendeborg — "I have somebody here, Joe. I talk to him a lot now. He reminds me to keep going." — Yaxel Lendeborg on talking to Joe Lacob for mental support** [06:10](https://www.youtube.com/watch?v=pfgXUvi55a8&t=370s)
+
+Yaxel Lendeborg: "It has been a really tough to get myself out of that so far. I have somebody here, Joe. I talk to him a lot now. He reminds me to keep going, keep going, no matter what is going on. It is easier said than done obviously, but I just continue to talk to myself inside my head, even during the games. I just stay positive, smile, and talk. It has helped me out a lot today."
+
+[https://www.youtube.com/watch?v=pfgXUvi55a8&t=370s](https://www.youtube.com/watch?v=pfgXUvi55a8&t=370s)
 
 ---
 

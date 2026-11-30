@@ -1,0 +1,104 @@
+{
+  "video_title": "Ayo Dosunmu Post Game Interview At Sacramento Kings | 11.29.26",
+  "speakers_seen": [
+    "Ayo Dosunmu",
+    "Meghan McPeak"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ayo Dosunmu",
+      "speakers": [
+        "Unidentified reporter",
+        "Ayo Dosunmu"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Ayo Dosunmu on maintaining consistency during the Timberwolves' road trip",
+      "names_mentioned": [],
+      "excerpt": "Just being aggressive, taking it one game at a time, not letting our wins linger, but also not letting our losses linger.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "The way that you guys have performed on the road has been very impressive this season, six and two on the road. What is it after that long homestand that you guys were able to withstand the storm and get back into it?"
+        },
+        {
+          "speaker": "Ayo Dosunmu",
+          "text": "Just being aggressive, taking it one game at a time, not letting our wins linger, but also not letting our losses linger. I would say just being in the moment, not getting too high, not getting too low. That has worked for us and we want to keep going. We understand the Western Conference is a gauntlet and every game is going to matter, so each and every night we want to reset and just play off our principles."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ayo Dosunmu on the Timberwolves road success: We are just being in the moment and not getting too high or too low. We understand the Western Conference is a gauntlet and every game is going to matter.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Ayo Dosunmu discusses the team's mindset and approach to maintaining consistency during their road trip.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ayo Dosunmu",
+      "speakers": [
+        "Unidentified reporter",
+        "Ayo Dosunmu"
+      ],
+      "timestamp": "00:35",
+      "summary_phrase": "Ayo Dosunmu on his mindset for scoring and preparing for tough NBA opponents",
+      "names_mentioned": [],
+      "excerpt": "I just want to prepare myself even more because I understand sometimes the human body can look at the record and you can play down to your competition.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "This is your fourth 30-plus point game of your career. You just allow the game to come to you. You don't try to force it too much. What was it that allowed you guys and allowed you to know that you needed to turn it on, especially in that first half to give you guys that spark to push this win?"
+        },
+        {
+          "speaker": "Ayo Dosunmu",
+          "text": "Just being aggressive at all times. Not necessarily meaning to score, but always being a threat on the court. And you know, these games in the NBA sometimes are tough because, forget their record, the Kings have talented players. They have NBA players. The NBA is the best league in the world. So I just want to prepare myself even more because I understand sometimes the human body can look at the record and you can play down to your competition. So I just want to have extra motivation in games like this because I understand how tough the West is and I understand how each and every game is going to matter come playoff time."
+        }
+      ],
+      "start_seconds": 35,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ayo Dosunmu on his mindset after a 30 point game: I just want to be a threat on the court at all times. I try to have extra motivation in games like this because I understand how tough the West is.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Ayo Dosunmu explains his aggressive playstyle and the importance of not underestimating opponents regardless of their record.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "RBjqfrg7bC8",
+  "url": "https://www.youtube.com/watch?v=RBjqfrg7bC8",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-11-30T04:38:29Z",
+  "duration_seconds": 84,
+  "processed_at": "2026-11-30T05:22:57Z",
+  "run_id": "2026-11-30-overnight",
+  "is_one_off": false
+}
