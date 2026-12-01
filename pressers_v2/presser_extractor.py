@@ -2677,7 +2677,9 @@ def discover_candidates(channels: list, config: dict, yt_key: str, cutoff: datet
             if forced:
                 up = dict(up, force_content_type=forced)
             if channel.get("third_party"):
-                up = dict(up, third_party=True, no_clips=True)
+                # Quotes only unless the channel says "clips": true (Jorge, Dec 1
+                # 2026: Brooklyn Nets Press Conferences can be clipped and sent to Slack).
+                up = dict(up, third_party=True, no_clips=channel.get("clips") is not True)
             elif channel.get("clips") is False:
                 up = dict(up, no_clips=True)
             out.append((team, up))
