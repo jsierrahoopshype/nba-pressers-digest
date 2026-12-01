@@ -1,0 +1,314 @@
+{
+  "video_title": "Doug Christie, Kings players assess another loss vs. Pelicans | NBC Sports California",
+  "speakers_seen": [
+    "Doug Christie",
+    "Gabe Vincent",
+    "Dylan Cardwell"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Doug Christie",
+      "timestamp": "01:35",
+      "summary_phrase": "Doug Christie on Gabe Vincent's high basketball IQ and physicality",
+      "names_mentioned": [
+        "Gabe Vincent",
+        "DeAndre"
+      ],
+      "excerpt": "Gabe Vincent is a very high IQ player, plays extremely hard, understands the little nuances.",
+      "quote": "Gabe Vincent is a very high IQ player, plays extremely hard, understands the little nuances. Sometimes we get into where we run the play, and I am constantly trying to teach them how to play, because there is a big difference in that. Gabe understands that. The little nuances, like if someone is in the corner on a way action, you face cut them real quick because they are not paying attention. It is just things that keep them honest as opposed to running the play. Everybody knows the play, so the defense knows them. You have to have all the nuances and Gabe does a really good job at that. Defensively, there is a high level of physicality.",
+      "text_blocks": [],
+      "start_seconds": 95,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Doug Christie praises Gabe Vincent for his high basketball IQ and physicality, noting that the key to their offense is teaching players how to play rather than just running a set play.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Gabe Vincent"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Assistant coach Doug Christie discusses the basketball IQ and physical play of Gabe Vincent.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "KYyVQV7WA0A",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Doug Christie",
+      "timestamp": "03:17",
+      "summary_phrase": "Doug Christie on the team's need for better execution and shot selection",
+      "names_mentioned": [
+        "Huerter",
+        "Jordan",
+        "Darius"
+      ],
+      "excerpt": "We wanted to hack at Jordan, we did not execute that properly. You have to make sure.",
+      "quote": "We wanted to hack at Jordan, we did not execute that properly. You have to make sure that when you get a rebound, we find Darius and get him the basketball so we can execute and make sure that we are getting good shots. I told you guys before the game, shots created must be taken. I thought we passed up a couple of threes that you have to let it go. I watched these guys work. They work their butts off. They are in there shooting, they are lifting, doing everything to be prepared for the game. So once you do that, you have to trust your work.",
+      "text_blocks": [],
+      "start_seconds": 197,
+      "end_seconds": 239,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Doug Christie says the Kings need to improve their execution and shot selection, emphasizing that players must trust their work and take the shots that are created for them.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Doug Christie explains the need for better execution and shot selection after a loss to the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Gabe Vincent",
+      "timestamp": "11:05",
+      "summary_phrase": "Gabe Vincent remains encouraged despite the team's losing streak",
+      "names_mentioned": [],
+      "excerpt": "Strangely, I think I am more encouraged than anything. Obviously the streak is what it is.",
+      "quote": "Strangely, I think I am more encouraged than anything. Obviously the streak is what it is. We have dropped a number of games. The record is the record, but there are a lot of things I think we do that is encouraging to me that something that we can build on. It is not going to happen overnight, just start all of a sudden going on a 20-game win streak. It is step-by-step, it is day-by-day, but there are certain things that give me a lot of encouragement that something that we can build on.",
+      "text_blocks": [],
+      "start_seconds": 665,
+      "end_seconds": 702,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Gabe Vincent says he remains encouraged despite the team's losing streak, noting that the process of building a winning culture is a step by step, day by day effort.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Gabe Vincent shares his thoughts on the team's current losing streak and his outlook for the future.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "oiPQrHgVio8",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Gabe Vincent",
+      "timestamp": "11:57",
+      "summary_phrase": "Gabe Vincent on the importance of discipline and execution",
+      "names_mentioned": [],
+      "excerpt": "I think it is a discipline thing, a focused thing, running the set with urgency with intention.",
+      "quote": "I think it is a discipline thing, a focused thing, running the set with urgency with intention. I think like we can execute better. I do not think it is just a shot-making thing. I think sometimes mistakes can compound and I think that can sometimes be a struggle. Whether it is a lackadaisical effort defensively to where we are trying to force something offensively, this game moves fast and the game has only gotten quicker and I think that is how leads can go from two points to eight points to ten points quickly.",
+      "text_blocks": [],
+      "start_seconds": 717,
+      "end_seconds": 754,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Gabe Vincent attributes the team's struggles to a lack of discipline and urgency, noting that mistakes compound quickly in a league where the game is moving faster than ever.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Gabe Vincent discusses the importance of discipline and focus in executing plays during games.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "oiPQrHgVio8",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Gabe Vincent",
+      "timestamp": "14:17",
+      "summary_phrase": "Gabe Vincent reflects on his exchange with Zion Williamson",
+      "names_mentioned": [
+        "Zion"
+      ],
+      "excerpt": "We are just appreciating one another. He is obviously a hell of a talent, hell of a player.",
+      "quote": "We are just appreciating one another. He is obviously a hell of a talent, hell of a player, has had a great career. So just showing love, battling against him the last several years. It was nice to see somebody back out on the court. He welcomed me back into the league after being out the last couple months. It was a warm welcome, it was great to see him.",
+      "text_blocks": [],
+      "start_seconds": 857,
+      "end_seconds": 884,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 7,
+      "social_post": "Gabe Vincent reflects on his exchange with Zion Williamson, calling it a warm welcome back to the court after being out for months. He says it was nice to see Zion back out there.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Gabe Vincent reflects on his positive exchange with Zion Williamson during the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "oiPQrHgVio8",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dylan Cardwell",
+      "timestamp": "17:42",
+      "summary_phrase": "Dylan Cardwell on the team's need to find a winning rhythm",
+      "names_mentioned": [],
+      "excerpt": "It is really on us as the players. We are just trying to figure out a rhythm.",
+      "quote": "It is really on us as the players. We are just trying to figure out a rhythm and a routine and a group that is going to go out there and compete. Sometimes the shots are not going in for ourselves, but we just have to find a way to win and I think that is the toughest part mentally, is what can we do to find a way to win. We have to find ourselves individually.",
+      "text_blocks": [],
+      "start_seconds": 1062,
+      "end_seconds": 1092,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dylan Cardwell says the Kings are still trying to find a rhythm and a group that can consistently compete, noting that the toughest part of the current stretch is the mental challenge of finding a way to win.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Dylan Cardwell speaks about the players' responsibility to find a winning rhythm and routine.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dylan Cardwell",
+      "timestamp": "18:17",
+      "summary_phrase": "Dylan Cardwell on his playful celebration and finding joy",
+      "names_mentioned": [],
+      "excerpt": "I have been trying to get my playfulness back and today was a focus of mine.",
+      "quote": "I have been trying to get my playfulness back and today was a focus of mine. The past few games it has been a focus of mine to play with more joy and just get back to how I was playing last year, just having fun. I finally got an and-one off of an offensive rebound and just getting a putback myself, it made me feel good. The celebration came from a celebration I did as a sophomore in high school. I took it coast-to-coast and got a little layup and did a little shimmy and so I just figured I would pay homage to my younger self.",
+      "text_blocks": [],
+      "start_seconds": 1097,
+      "end_seconds": 1139,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 8,
+      "social_post": "Dylan Cardwell explains his recent celebration, saying he is trying to play with more joy and was paying homage to his younger self with a move he used to do in high school.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Dylan Cardwell explains his decision to play with more joy and the origin of his celebration.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Dylan Cardwell",
+      "timestamp": "19:15",
+      "summary_phrase": "Dylan Cardwell on taking responsibility for the team's energy",
+      "names_mentioned": [],
+      "excerpt": "The biggest thing for me is that when the other teams go on runs and when we're not playing with effort.",
+      "quote": "The biggest thing for me is that when the other teams go on runs and when we are not playing with effort and energy, I wear that. I wear that burden that it is on me to get this team going, to get this crowd going. I feel like I have been falling short of that this season so far and so I really take on that whole burden. If we are not ready to play, if we are not playing with higher energy, if we are not having fun out there, that is on me.",
+      "text_blocks": [],
+      "start_seconds": 1155,
+      "end_seconds": 1192,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Dylan Cardwell takes personal responsibility for the team's energy levels, saying he wears the burden of getting the team and the crowd going when things are not clicking.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Dylan Cardwell takes personal responsibility for the team's energy levels during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Dylan Cardwell",
+      "timestamp": "22:52",
+      "summary_phrase": "Dylan Cardwell on navigating an inconsistent playing routine",
+      "names_mentioned": [
+        "Domas"
+      ],
+      "excerpt": "There will be some games where I play 30 minutes then start, and some games where I play five minutes.",
+      "quote": "There will be some games where I play 30 minutes then start, and some games where I play five minutes if Domas is playing really well. For myself, I just did not know where I was at in the rotation or anything and I feel like I was staying ready. I was always on the bike, I was always staying ready, but this is my first time kind of going through an inconsistent playing routine and so for me it was exciting to go through because at the end of the day, I am still living my dream job.",
+      "text_blocks": [],
+      "start_seconds": 1372,
+      "end_seconds": 1410,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Dylan Cardwell discusses the challenge of navigating an inconsistent rotation, saying he is learning how to stay ready despite the fluctuations in his playing time.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Domantas Sabonis"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Dylan Cardwell discusses his experience navigating an inconsistent playing rotation behind Domantas Sabonis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "fWlHijEPa74",
+  "url": "https://www.youtube.com/watch?v=fWlHijEPa74",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-01T07:28:32Z",
+  "duration_seconds": 1500,
+  "processed_at": "2026-12-01T08:07:53Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -48,7 +48,15 @@ From: [Kel'el Ware Postgame Media Availability \| 11.30.26](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=SzRucrLaqn4&t=138&q=6) · [Send to Slack](presserclips://clip?v=SzRucrLaqn4&t=138&q=6&slack=1)</small>
 
-**6. Luka Doncic — "I noticed a difference, probably about seven or eight games ago." — Luka Doncic on the change in free throw calls** [06:11](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=371s)
+**6. Dylan Cardwell — "I have been trying to get my playfulness back and today was a focus of mine." — Dylan Cardwell on his playful celebration and finding joy** [18:17](https://www.youtube.com/watch?v=fWlHijEPa74&t=1097s)
+
+Dylan Cardwell: "I have been trying to get my playfulness back and today was a focus of mine. The past few games it has been a focus of mine to play with more joy and just get back to how I was playing last year, just having fun. I finally got an and-one off of an offensive rebound and just getting a putback myself, it made me feel good. The celebration came from a celebration I did as a sophomore in high school. I took it coast-to-coast and got a little layup and did a little shimmy and so I just figured I would pay homage to my younger self."
+
+[https://www.youtube.com/watch?v=fWlHijEPa74&t=1097s](https://www.youtube.com/watch?v=fWlHijEPa74&t=1097s)
+
+From: [Doug Christie, Kings players assess another loss vs. Pelicans \| NBC Sports California](https://www.youtube.com/watch?v=fWlHijEPa74) · *Sacramento Kings*
+
+**7. Luka Doncic — "I noticed a difference, probably about seven or eight games ago." — Luka Doncic on the change in free throw calls** [06:11](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=371s)
 
 Luka Doncic: "I noticed a difference, probably about seven or eight games ago. They're just letting us play, I guess. So, I think obviously you can see the big change in free throws, but you know, just got to get used to it. If that's how they're going to ref, you know, I got to get used to it."
 
@@ -56,7 +64,7 @@ Luka Doncic: "I noticed a difference, probably about seven or eight games ago. T
 
 From: [Lakers vs Rockets \| Postgame Interviews x Highlights: November 30, 2026](https://www.youtube.com/watch?v=2OX5cW_Xq9U) · *Los Angeles Lakers*
 
-**7. Charles Bassey — "Having Jimmy out there, you think he's he's on the court playing, man, you know." — Charles Bassey on Jimmy's leadership and energy on the bench** [15:31](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=931s)
+**8. Charles Bassey — "Having Jimmy out there, you think he's he's on the court playing, man, you know." — Charles Bassey on Jimmy's leadership and energy on the bench** [15:31](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=931s)
 
 Charles Bassey: "Man, like I said, man, having **Jimmy** out there, you think he's he's on the court playing, man, you know. He talks a lot, um, you know, give the guys energy and stuff, you know. He's, I mean, you won't even think he's injured right now, but he's a, he's involved every time and, you know, practice, non-practice, weight room, everything, though. You could know, you know, when you hear **Jimmy**, you know he's around. Uh, he's loud, you know, talks to guys, helps guys and stuff like that. He helps me out, so, I mean, it's, uh, you know, he's, he's, he always makes, he always talks to me like, bro, you're Nigeria, he's like, I'm from Senegal, you know. I'm like, he thinks he's Senegalese. So, I mean, we just we just make talk, make fun jokes about that, but yeah, he's, he's fun to be around for sure."
 
@@ -64,7 +72,7 @@ Charles Bassey: "Man, like I said, man, having **Jimmy** out there, you think he
 
 From: [Steve Kerr, Warriors recap Clippers win, share injury updates \| NBC Sports BA](https://www.youtube.com/watch?v=4ecy-JKWT9U) · *Golden State Warriors*
 
-**8. Zion Williamson — "I got to be aggressive and I got to demand it." — Zion Williamson on maintaining aggression throughout the game** [00:52](https://www.youtube.com/watch?v=BaOUQjKYdk8&t=52s)
+**9. Zion Williamson — "I got to be aggressive and I got to demand it." — Zion Williamson on maintaining aggression throughout the game** [00:52](https://www.youtube.com/watch?v=BaOUQjKYdk8&t=52s)
 
 **Unidentified reporter:** "We talked in LA about the aggressiveness, especially in the first half. Again tonight, teams change in the second. How important is it for you to continue to be that aggressive from the start of games?"
 
@@ -76,7 +84,7 @@ From: [Zion Williamson \| Pelicans vs. Kings Postgame Interview 11/30/26](https:
 
 <small>[Clip it](presserclips://clip?v=BaOUQjKYdk8&t=52&q=3) · [Send to Slack](presserclips://clip?v=BaOUQjKYdk8&t=52&q=3&slack=1)</small>
 
-**9. Cooper Flagg — "Max has been good, you know, the last couple games obviously he's game ready." — Cooper Flagg on Max Christie's return to the lineup** [02:02](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=122s)
+**10. Cooper Flagg — "Max has been good, you know, the last couple games obviously he's game ready." — Cooper Flagg on Max Christie's return to the lineup** [02:02](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=122s)
 
 **Unidentified reporter:** "**Max Christie** is someone you started with a lot last season. He was back in the starting lineup tonight, he made five threes. What'd you make of his performance?"
 
@@ -721,6 +729,44 @@ Tyler Herro: "It's beautiful. It's the beauty of life in general. You just conti
 [https://www.youtube.com/watch?v=TeSjDrWWKms&t=139s](https://www.youtube.com/watch?v=TeSjDrWWKms&t=139s)
 
 <small>[Clip it](presserclips://clip?v=TeSjDrWWKms&t=139&q=5) · [Send to Slack](presserclips://clip?v=TeSjDrWWKms&t=139&q=5&slack=1)</small>
+
+---
+
+## Doug Christie, Kings players assess another loss vs. Pelicans | NBC Sports California — *Sacramento Kings*
+
+Source: [https://www.youtube.com/watch?v=fWlHijEPa74](https://www.youtube.com/watch?v=fWlHijEPa74)
+
+_Speakers identified: Doug Christie, Gabe Vincent, Dylan Cardwell_
+
+**2. Doug Christie — "We wanted to hack at Jordan, we did not execute that properly. You have to make sure." — Doug Christie on the team's need for better execution and shot selection** [03:17](https://www.youtube.com/watch?v=fWlHijEPa74&t=197s)
+
+Doug Christie: "We wanted to hack at **Jordan**, we did not execute that properly. You have to make sure that when you get a rebound, we find **Darius** and get him the basketball so we can execute and make sure that we are getting good shots. I told you guys before the game, shots created must be taken. I thought we passed up a couple of threes that you have to let it go. I watched these guys work. They work their butts off. They are in there shooting, they are lifting, doing everything to be prepared for the game. So once you do that, you have to trust your work."
+
+[https://www.youtube.com/watch?v=fWlHijEPa74&t=197s](https://www.youtube.com/watch?v=fWlHijEPa74&t=197s)
+
+**6. Dylan Cardwell — "It is really on us as the players. We are just trying to figure out a rhythm." — Dylan Cardwell on the team's need to find a winning rhythm** [17:42](https://www.youtube.com/watch?v=fWlHijEPa74&t=1062s)
+
+Dylan Cardwell: "It is really on us as the players. We are just trying to figure out a rhythm and a routine and a group that is going to go out there and compete. Sometimes the shots are not going in for ourselves, but we just have to find a way to win and I think that is the toughest part mentally, is what can we do to find a way to win. We have to find ourselves individually."
+
+[https://www.youtube.com/watch?v=fWlHijEPa74&t=1062s](https://www.youtube.com/watch?v=fWlHijEPa74&t=1062s)
+
+**7. Dylan Cardwell — "I have been trying to get my playfulness back and today was a focus of mine." — Dylan Cardwell on his playful celebration and finding joy** [18:17](https://www.youtube.com/watch?v=fWlHijEPa74&t=1097s)
+
+Dylan Cardwell: "I have been trying to get my playfulness back and today was a focus of mine. The past few games it has been a focus of mine to play with more joy and just get back to how I was playing last year, just having fun. I finally got an and-one off of an offensive rebound and just getting a putback myself, it made me feel good. The celebration came from a celebration I did as a sophomore in high school. I took it coast-to-coast and got a little layup and did a little shimmy and so I just figured I would pay homage to my younger self."
+
+[https://www.youtube.com/watch?v=fWlHijEPa74&t=1097s](https://www.youtube.com/watch?v=fWlHijEPa74&t=1097s)
+
+**8. Dylan Cardwell — "The biggest thing for me is that when the other teams go on runs and when we're not playing with effort." — Dylan Cardwell on taking responsibility for the team's energy** [19:15](https://www.youtube.com/watch?v=fWlHijEPa74&t=1155s)
+
+Dylan Cardwell: "The biggest thing for me is that when the other teams go on runs and when we are not playing with effort and energy, I wear that. I wear that burden that it is on me to get this team going, to get this crowd going. I feel like I have been falling short of that this season so far and so I really take on that whole burden. If we are not ready to play, if we are not playing with higher energy, if we are not having fun out there, that is on me."
+
+[https://www.youtube.com/watch?v=fWlHijEPa74&t=1155s](https://www.youtube.com/watch?v=fWlHijEPa74&t=1155s)
+
+**9. Dylan Cardwell — "There will be some games where I play 30 minutes then start, and some games where I play five minutes." — Dylan Cardwell on navigating an inconsistent playing routine** [22:52](https://www.youtube.com/watch?v=fWlHijEPa74&t=1372s)
+
+Dylan Cardwell: "There will be some games where I play 30 minutes then start, and some games where I play five minutes if **Domas** is playing really well. For myself, I just did not know where I was at in the rotation or anything and I feel like I was staying ready. I was always on the bike, I was always staying ready, but this is my first time kind of going through an inconsistent playing routine and so for me it was exciting to go through because at the end of the day, I am still living my dream job."
+
+[https://www.youtube.com/watch?v=fWlHijEPa74&t=1372s](https://www.youtube.com/watch?v=fWlHijEPa74&t=1372s)
 
 ---
 
