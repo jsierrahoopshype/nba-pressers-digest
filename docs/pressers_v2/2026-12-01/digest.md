@@ -64,7 +64,19 @@ Charles Bassey: "Man, like I said, man, having **Jimmy** out there, you think he
 
 From: [Steve Kerr, Warriors recap Clippers win, share injury updates \| NBC Sports BA](https://www.youtube.com/watch?v=4ecy-JKWT9U) · *Golden State Warriors*
 
-**8. Cooper Flagg — "Max has been good, you know, the last couple games obviously he's game ready." — Cooper Flagg on Max Christie's return to the lineup** [02:02](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=122s)
+**8. Zion Williamson — "I got to be aggressive and I got to demand it." — Zion Williamson on maintaining aggression throughout the game** [00:52](https://www.youtube.com/watch?v=BaOUQjKYdk8&t=52s)
+
+**Unidentified reporter:** "We talked in LA about the aggressiveness, especially in the first half. Again tonight, teams change in the second. How important is it for you to continue to be that aggressive from the start of games?"
+
+**Zion Williamson:** "I just got to be aggressive. Me, Shams, and **RG**, we talk about it all the time. I got to be aggressive and I got to demand it. My coaches trust me, my teammates trust me, so every night I got to go out there and be aggressive and demand the ball."
+
+[https://www.youtube.com/watch?v=BaOUQjKYdk8&t=52s](https://www.youtube.com/watch?v=BaOUQjKYdk8&t=52s)
+
+From: [Zion Williamson \| Pelicans vs. Kings Postgame Interview 11/30/26](https://www.youtube.com/watch?v=BaOUQjKYdk8) · *New Orleans Pelicans*
+
+<small>[Clip it](presserclips://clip?v=BaOUQjKYdk8&t=52&q=3) · [Send to Slack](presserclips://clip?v=BaOUQjKYdk8&t=52&q=3&slack=1)</small>
+
+**9. Cooper Flagg — "Max has been good, you know, the last couple games obviously he's game ready." — Cooper Flagg on Max Christie's return to the lineup** [02:02](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=122s)
 
 **Unidentified reporter:** "**Max Christie** is someone you started with a lot last season. He was back in the starting lineup tonight, he made five threes. What'd you make of his performance?"
 
@@ -272,6 +284,54 @@ Stephen Curry: "Everything except anything physical with defense, put people pus
 
 ---
 
+## Zion Williamson | Pelicans vs. Kings Postgame Interview 11/30/26 — *New Orleans Pelicans*
+
+Source: [https://www.youtube.com/watch?v=BaOUQjKYdk8](https://www.youtube.com/watch?v=BaOUQjKYdk8)
+
+_Speakers identified: Zion Williamson, Unidentified speaker_
+
+**1. Zion Williamson — "Bryce was Bryce. I've known Bryce for a long time, so seeing him do that was expected." — Zion Williamson on Bryce McGowens' defensive impact and versatility** [00:00](https://www.youtube.com/watch?v=BaOUQjKYdk8&t=0s)
+
+**Unidentified reporter:** "Let's start with Bryce. Different lineup combinations tonight. Things had to change. What did you think of the job that he was able to do out there?"
+
+**Zion Williamson:** "Bryce was Bryce. I've known Bryce for a long time, so seeing him do that was expected of him because I've seen him do that before. Seeing him in a lineup, I trusted him. He was tripping at first because he left strong to the corner, but he made up for it. I don't know how he got to it though."
+
+[https://www.youtube.com/watch?v=BaOUQjKYdk8&t=0s](https://www.youtube.com/watch?v=BaOUQjKYdk8&t=0s)
+
+<small>[Clip it](presserclips://clip?v=BaOUQjKYdk8&t=0&q=1) · [Send to Slack](presserclips://clip?v=BaOUQjKYdk8&t=0&q=1&slack=1)</small>
+
+**2. Zion Williamson — "When you're able to bring that level of effort on defense, on the defensive end, that's big time." — Zion Williamson on the team's defensive effort without Herb Jones** [00:32](https://www.youtube.com/watch?v=BaOUQjKYdk8&t=32s)
+
+**Unidentified speaker:** "What was he able to bring you guys on that side? Obviously on a night you don't have **Herb Jones** out there."
+
+**Zion Williamson:** "Just the effort. When you're able to bring that level of effort on defense, on the defensive end, and then still do what he did on the offensive end, that's big time. That was the effort we needed tonight."
+
+[https://www.youtube.com/watch?v=BaOUQjKYdk8&t=32s](https://www.youtube.com/watch?v=BaOUQjKYdk8&t=32s)
+
+<small>[Clip it](presserclips://clip?v=BaOUQjKYdk8&t=32&q=2) · [Send to Slack](presserclips://clip?v=BaOUQjKYdk8&t=32&q=2&slack=1)</small>
+
+**3. Zion Williamson — "I got to be aggressive and I got to demand it." — Zion Williamson on maintaining aggression throughout the game** [00:52](https://www.youtube.com/watch?v=BaOUQjKYdk8&t=52s)
+
+**Unidentified reporter:** "We talked in LA about the aggressiveness, especially in the first half. Again tonight, teams change in the second. How important is it for you to continue to be that aggressive from the start of games?"
+
+**Zion Williamson:** "I just got to be aggressive. Me, Shams, and **RG**, we talk about it all the time. I got to be aggressive and I got to demand it. My coaches trust me, my teammates trust me, so every night I got to go out there and be aggressive and demand the ball."
+
+[https://www.youtube.com/watch?v=BaOUQjKYdk8&t=52s](https://www.youtube.com/watch?v=BaOUQjKYdk8&t=52s)
+
+<small>[Clip it](presserclips://clip?v=BaOUQjKYdk8&t=52&q=3) · [Send to Slack](presserclips://clip?v=BaOUQjKYdk8&t=52&q=3&slack=1)</small>
+
+**4. Zion Williamson — "They've been holding me accountable and I really appreciate that from them." — Zion Williamson on teammates holding him accountable** [01:22](https://www.youtube.com/watch?v=BaOUQjKYdk8&t=82s)
+
+**Unidentified reporter:** "How much are they telling you, whether it's a post-up, perimeter, or threes, to do what you do?"
+
+**Zion Williamson:** "A lot. Especially since I said that comment, they've been holding me accountable and I really appreciate that from them. All I can ask is my teammates to trust me and my coaches to trust me. They've been doing that and I'm going to keep doing my part."
+
+[https://www.youtube.com/watch?v=BaOUQjKYdk8&t=82s](https://www.youtube.com/watch?v=BaOUQjKYdk8&t=82s)
+
+<small>[Clip it](presserclips://clip?v=BaOUQjKYdk8&t=82&q=4) · [Send to Slack](presserclips://clip?v=BaOUQjKYdk8&t=82&q=4&slack=1)</small>
+
+---
+
 ## Santi Aldama Postgame Interview | Dallas Mavericks vs. Boston Celtics — *Dallas Mavericks*
 
 Source: [https://www.youtube.com/watch?v=CY46h47-jUA](https://www.youtube.com/watch?v=CY46h47-jUA)
@@ -399,6 +459,58 @@ Georges Niang: "The game is getting real fast. I don't think players want to tak
 Georges Niang: "The play was to try and get something to him in the paint. But he saw that from what I saw with **Brook Lopez**, there were too many guys in there. They were looking like they were going to attack the ball as soon as it went in. So he came up I think the lane and then as I got him the ball, he did something that is very impressive, especially as a rookie. As soon as he caught it, he spun off. A lot of guys will hold and try and get their bearings and look and then that is when the defense and you have to shoot a messed up shot. So when he instinctively turned and started putting pressure going downhill, you saw what **Chris Dunn** did. Obviously **Gee** is funk master cutter. So he does what he does, **Gee** is always cutting. We have given **Yax** a lot of responsibility and we have a lot of expectation for him. But for him to come off that and be the unselfish teammate that he has to then pass the ball for us to win the game, that should really be something that this organization, this fan base, you guys should be thrilled to see."
 
 [https://www.youtube.com/watch?v=H_mvkA5qwcM&t=665s](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=665s)
+
+---
+
+## Doug Christie explains Malik Monk’s DNP for Kings-Pelicans | NBC Sports California — *Sacramento Kings*
+
+Source: [https://www.youtube.com/watch?v=KYyVQV7WA0A](https://www.youtube.com/watch?v=KYyVQV7WA0A)
+
+_Speakers identified: Doug Christie_
+
+**1. Doug Christie — "The first one with Domantas was early foul trouble, so we were trying to play big." — Doug Christie explains Malik Monk and Domantas Sabonis rotation decisions** [00:14](https://www.youtube.com/watch?v=KYyVQV7WA0A&t=14s)
+
+Doug Christie: "The first one with Domantas was early foul trouble, so we were trying to play big. Obviously, as you see, that is a monster over there, so the way we started was big and physical. Once Domantas got in foul trouble, from there we started subbing because **DeAndre** ended up playing the whole first quarter, I believe it was. There was rotational, but we leaned on the defensive side of things. Then after that, you found a group that met the physicality and the defense of the game, and I am proud of that for them."
+
+[https://www.youtube.com/watch?v=KYyVQV7WA0A&t=14s](https://www.youtube.com/watch?v=KYyVQV7WA0A&t=14s)
+
+**2. Doug Christie — "Davion Mitchell did get some floor time, significant in some areas. He is a high IQ player." — Doug Christie praises Davion Mitchell's high IQ and defensive intensity** [01:27](https://www.youtube.com/watch?v=KYyVQV7WA0A&t=87s)
+
+Doug Christie: "**Davion Mitchell** did get some floor time, significant in some areas. He is a high IQ player, plays extremely hard, and understands. A lot of times we get into where we run the play, and I am constantly trying to teach them how to play, because there is a big difference in that. Gabe understands that, the little nuances. If someone is in the corner on a way action, you face-cut them real quick because they are not paying attention. It is just things that keep them honest as opposed to running the play. Everybody knows the play, so the defense knows them. You have to have all the nuances, and Gabe does a really good job at that."
+
+[https://www.youtube.com/watch?v=KYyVQV7WA0A&t=87s](https://www.youtube.com/watch?v=KYyVQV7WA0A&t=87s)
+
+**3. Doug Christie — "When I talk to them about the margin of error for winning an NBA game, it is just that." — Doug Christie on team's resilience and margin of error** [02:24](https://www.youtube.com/watch?v=KYyVQV7WA0A&t=144s)
+
+Doug Christie: "When I talk to them about the margin of error for winning an NBA game, it is just that. With all that said, I thought all those guys over there made crazy shots tonight. That is what happens when you get on something like this. You have to pitch a shutout almost. Everything has to go. We wanted to hack at Jordan, we did not execute that properly. You have to make sure that when you get a rebound, we find **Darius** and get him the basketball so we can execute and make sure that we are getting good shots."
+
+[https://www.youtube.com/watch?v=KYyVQV7WA0A&t=144s](https://www.youtube.com/watch?v=KYyVQV7WA0A&t=144s)
+
+**4. Doug Christie — "You have to make sure you take care of the basketball, that you execute, that you are locked in." — Doug Christie on team's growth and execution challenges** [04:00](https://www.youtube.com/watch?v=KYyVQV7WA0A&t=240s)
+
+Doug Christie: "You have to make sure you take care of the basketball, that you execute, that you are locked in and ready. A lot of those things, they have been. It is just the ebbs and flows of it. You have to put together 48 minutes of quality work. It is an absolute must, and it takes everybody. We got to join hands, join arms, and when you are in games like this and you have the ability to get over the hump, when those moments come where you want to hit a home run, you just don't just hit a single, and it will suffice."
+
+[https://www.youtube.com/watch?v=KYyVQV7WA0A&t=240s](https://www.youtube.com/watch?v=KYyVQV7WA0A&t=240s)
+
+**5. Doug Christie — "More than anything, it has to be execution and ball movement and player movement." — Doug Christie emphasizes execution and ball movement for offensive improvement** [05:44](https://www.youtube.com/watch?v=KYyVQV7WA0A&t=344s)
+
+Doug Christie: "More than anything, it has to be execution and ball movement and player movement. It is an absolute must. You have to sacrifice of yourself. We showed them sprinting to the corners. My message to them before the game is what are you willing to do for your teammate? Are you willing to sprint to the corners, set good screens, share the basketball, dive on the floor, communicate? All those things lead into to what it is that you are saying, because if you are two feet off, or you don't cut hard, or you don't set a good screen, or you don't share the ball, one dribble too much, hit the pocket, all those little things add up to why you can not be as efficient as you want to be."
+
+[https://www.youtube.com/watch?v=KYyVQV7WA0A&t=344s](https://www.youtube.com/watch?v=KYyVQV7WA0A&t=344s)
+
+**6. Doug Christie — "He has the ability for greatness and I think a lot of that that you are seeing." — Doug Christie on Darius Garland's potential for greatness** [07:27](https://www.youtube.com/watch?v=KYyVQV7WA0A&t=447s)
+
+Doug Christie: "He has the ability for greatness and I think a lot of that that you are seeing. For me, no, I don't, because especially when we are in a rut like this, there are so many different things that I am looking at and thinking about and trying to fix and make sure that we are practicing on and showing video on and all those things. But sometimes when I am standing there and I am like, oh, that is going to go in, or wow, he split that gap, or he saw that pass. Those are things that at this level, he makes it look easy."
+
+[https://www.youtube.com/watch?v=KYyVQV7WA0A&t=447s](https://www.youtube.com/watch?v=KYyVQV7WA0A&t=447s)
+
+**7. Doug Christie — "Are you going to make sure that you are doing all the things that I just mentioned about spacing and all that?" — Doug Christie on maintaining professional standards during tough stretches** [08:50](https://www.youtube.com/watch?v=KYyVQV7WA0A&t=530s)
+
+**Unidentified reporter:** "Just because you lose doesn't make you a loser. So how do you approach your work? Are you a pro? Do you want to be a pro? Because we need pros here. And that is ultimately where you put them in that position to go in and work. Are you willing to come in here and work today? Are you going to put in a good day's work?"
+
+**Doug Christie:** "Are you going to make sure that you are doing all the things that I just mentioned about spacing and all that? Now, yes, they do. But now you have to take that to the floor consistently with discipline over and over again."
+
+[https://www.youtube.com/watch?v=KYyVQV7WA0A&t=530s](https://www.youtube.com/watch?v=KYyVQV7WA0A&t=530s)
 
 ---
 
@@ -609,6 +721,44 @@ Tyler Herro: "It's beautiful. It's the beauty of life in general. You just conti
 [https://www.youtube.com/watch?v=TeSjDrWWKms&t=139s](https://www.youtube.com/watch?v=TeSjDrWWKms&t=139s)
 
 <small>[Clip it](presserclips://clip?v=TeSjDrWWKms&t=139&q=5) · [Send to Slack](presserclips://clip?v=TeSjDrWWKms&t=139&q=5&slack=1)</small>
+
+---
+
+## Gabe Vincent shares why he’s encouraged by Kings despite loss | NBC Sports California — *Sacramento Kings*
+
+Source: [https://www.youtube.com/watch?v=oiPQrHgVio8](https://www.youtube.com/watch?v=oiPQrHgVio8)
+
+_Speakers identified: Gabe Vincent, Unidentified speaker_
+
+**1. Gabe Vincent — "I think I'm more encouraged than anything. Obviously the streak is what it is." — Gabe Vincent remains encouraged by the team's progress despite losing streak** [00:16](https://www.youtube.com/watch?v=oiPQrHgVio8&t=16s)
+
+Gabe Vincent: "I think I'm more encouraged than anything. Obviously the streak is what it is. We've dropped a number of games. The record is the record, but there are a lot of things I think we do that's encouraging to me that's something that we can build on. It's not going to happen overnight, just start all of a sudden going on a 20-game win streak. It's step-by-step, it's day-by-day, but there are certain things that give me a lot of encouragement that's something that we can build on."
+
+[https://www.youtube.com/watch?v=oiPQrHgVio8&t=16s](https://www.youtube.com/watch?v=oiPQrHgVio8&t=16s)
+
+**2. Gabe Vincent — "I think it's a discipline thing, a focus thing, running the set with urgency, with intention." — Gabe Vincent identifies discipline and execution as keys to offensive improvement** [01:08](https://www.youtube.com/watch?v=oiPQrHgVio8&t=68s)
+
+Gabe Vincent: "I think it's a discipline thing, a focus thing, running the set with urgency, with intention. I think we can execute better. I don't think it's just a shot-making thing. I think sometimes mistakes can compound and that can sometimes be a struggle. Whether it's a lackadaisical effort defensively to where we're trying to force something offensively, this game moves fast and the game's only gotten quicker. I think that's how leads can go from two points to eight points to 10 points quickly."
+
+[https://www.youtube.com/watch?v=oiPQrHgVio8&t=68s](https://www.youtube.com/watch?v=oiPQrHgVio8&t=68s)
+
+**3. Gabe Vincent — "We're just appreciating one another. He's obviously a hell of a talent, hell of a player." — Gabe Vincent discusses his mutual respect and exchange with Zion Williamson** [03:29](https://www.youtube.com/watch?v=oiPQrHgVio8&t=209s)
+
+Gabe Vincent: "We're just appreciating one another. He's obviously a hell of a talent, hell of a player, has had a great career, so just showing love, battling against him the last several years. It was nice to see somebody back out on the court. He welcomed me back into the league after being out the last couple months, so it was a warm welcome. It was great to see him."
+
+[https://www.youtube.com/watch?v=oiPQrHgVio8&t=209s](https://www.youtube.com/watch?v=oiPQrHgVio8&t=209s)
+
+**4. Gabe Vincent — "I think trust is earned and built every day. Coming into a new team, a new group." — Gabe Vincent emphasizes that trust is earned and built daily** [04:12](https://www.youtube.com/watch?v=oiPQrHgVio8&t=252s)
+
+Gabe Vincent: "I think trust is earned and built every day. Coming into a new team, a new group, a resume doesn't necessarily matter. It's how can you help us now and impact us and how can you help move this needle. I was grateful to have some moments where I made some shots and made some plays, and huge credit to my teammates for getting me open and trying to make an effort to come find me, especially Precious in certain moments."
+
+[https://www.youtube.com/watch?v=oiPQrHgVio8&t=252s](https://www.youtube.com/watch?v=oiPQrHgVio8&t=252s)
+
+**5. Gabe Vincent — "I think he's a very mature, skill player. I think he makes a lot of really good reads." — Gabe Vincent praises Precious Achiuwa's maturity and skill set** [05:42](https://www.youtube.com/watch?v=oiPQrHgVio8&t=342s)
+
+Gabe Vincent: "I think he's a very mature, skill player. I think he makes a lot of really good reads. He competes with the best of them. In terms of mentorship, I don't know what they envisioned that to look like, but to me it's just a collaborative process. I might see something on the court, he might see something. I may just empower him to use his voice some more. Whatever the case may be, I'm just trying to help us win and help bring some good habits."
+
+[https://www.youtube.com/watch?v=oiPQrHgVio8&t=342s](https://www.youtube.com/watch?v=oiPQrHgVio8&t=342s)
 
 ---
 

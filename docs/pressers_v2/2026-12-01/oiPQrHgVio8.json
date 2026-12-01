@@ -1,0 +1,179 @@
+{
+  "video_title": "Gabe Vincent shares why he’s encouraged by Kings despite loss | NBC Sports California",
+  "speakers_seen": [
+    "Gabe Vincent",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Gabe Vincent",
+      "timestamp": "00:16",
+      "summary_phrase": "Gabe Vincent remains encouraged by the team's progress despite losing streak",
+      "names_mentioned": [],
+      "excerpt": "I think I'm more encouraged than anything. Obviously the streak is what it is.",
+      "quote": "I think I'm more encouraged than anything. Obviously the streak is what it is. We've dropped a number of games. The record is the record, but there are a lot of things I think we do that's encouraging to me that's something that we can build on. It's not going to happen overnight, just start all of a sudden going on a 20-game win streak. It's step-by-step, it's day-by-day, but there are certain things that give me a lot of encouragement that's something that we can build on.",
+      "text_blocks": [],
+      "start_seconds": 16,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Gabe Vincent says he remains encouraged by the team despite the current losing streak. He believes the group is building good habits day by day.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Gabe Vincent discusses his perspective on the team's recent performance and losing streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Gabe Vincent",
+      "timestamp": "01:08",
+      "summary_phrase": "Gabe Vincent identifies discipline and execution as keys to offensive improvement",
+      "names_mentioned": [],
+      "excerpt": "I think it's a discipline thing, a focus thing, running the set with urgency, with intention.",
+      "quote": "I think it's a discipline thing, a focus thing, running the set with urgency, with intention. I think we can execute better. I don't think it's just a shot-making thing. I think sometimes mistakes can compound and that can sometimes be a struggle. Whether it's a lackadaisical effort defensively to where we're trying to force something offensively, this game moves fast and the game's only gotten quicker. I think that's how leads can go from two points to eight points to 10 points quickly.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 100,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Gabe Vincent says the team needs to improve their discipline and focus on offense. He notes that mistakes can compound quickly when the game moves as fast as it does today.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Gabe Vincent explains the areas where the team needs to improve their offensive execution and focus.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Gabe Vincent",
+      "timestamp": "03:29",
+      "summary_phrase": "Gabe Vincent discusses his mutual respect and exchange with Zion Williamson",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "We're just appreciating one another. He's obviously a hell of a talent, hell of a player.",
+      "quote": "We're just appreciating one another. He's obviously a hell of a talent, hell of a player, has had a great career, so just showing love, battling against him the last several years. It was nice to see somebody back out on the court. He welcomed me back into the league after being out the last couple months, so it was a warm welcome. It was great to see him.",
+      "text_blocks": [],
+      "start_seconds": 209,
+      "end_seconds": 236,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Gabe Vincent shares that he and Zion Williamson shared a moment of mutual respect on the court. Vincent says it was great to see him back playing.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Gabe Vincent describes his interaction with Zion Williamson following their game against each other.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Gabe Vincent",
+      "timestamp": "04:12",
+      "summary_phrase": "Gabe Vincent emphasizes that trust is earned and built daily",
+      "names_mentioned": [],
+      "excerpt": "I think trust is earned and built every day. Coming into a new team, a new group.",
+      "quote": "I think trust is earned and built every day. Coming into a new team, a new group, a resume doesn't necessarily matter. It's how can you help us now and impact us and how can you help move this needle. I was grateful to have some moments where I made some shots and made some plays, and huge credit to my teammates for getting me open and trying to make an effort to come find me, especially Precious in certain moments.",
+      "text_blocks": [],
+      "start_seconds": 252,
+      "end_seconds": 283,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Gabe Vincent on joining a new team: Trust is earned and built every day. Your resume does not matter as much as how you can help move the needle right now.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Precious Achiuwa"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Gabe Vincent discusses the importance of building trust with his new teammates and credits Precious Achiuwa for his play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Gabe Vincent",
+      "timestamp": "05:42",
+      "summary_phrase": "Gabe Vincent praises Precious Achiuwa's maturity and skill set",
+      "names_mentioned": [
+        "Precious Achiuwa"
+      ],
+      "excerpt": "I think he's a very mature, skill player. I think he makes a lot of really good reads.",
+      "quote": "I think he's a very mature, skill player. I think he makes a lot of really good reads. He competes with the best of them. In terms of mentorship, I don't know what they envisioned that to look like, but to me it's just a collaborative process. I might see something on the court, he might see something. I may just empower him to use his voice some more. Whatever the case may be, I'm just trying to help us win and help bring some good habits.",
+      "text_blocks": [],
+      "start_seconds": 342,
+      "end_seconds": 375,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Gabe Vincent praises Precious Achiuwa as a mature and skilled player. Vincent says their relationship is a collaborative process where they share reads on the court to help the team win.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Precious Achiuwa"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Gabe Vincent shares his thoughts on the maturity and skill set of his teammate Precious Achiuwa.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "oiPQrHgVio8",
+  "url": "https://www.youtube.com/watch?v=oiPQrHgVio8",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-01T06:55:58Z",
+  "duration_seconds": 392,
+  "processed_at": "2026-12-01T07:16:16Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

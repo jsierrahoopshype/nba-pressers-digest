@@ -1,0 +1,197 @@
+{
+  "video_title": "Zion Williamson | Pelicans vs. Kings Postgame Interview 11/30/26",
+  "speakers_seen": [
+    "Zion Williamson",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Zion Williamson",
+      "speakers": [
+        "Unidentified reporter",
+        "Zion Williamson"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Zion Williamson on Bryce McGowens' defensive impact and versatility",
+      "names_mentioned": [
+        "Bryce McGowens"
+      ],
+      "excerpt": "Bryce was Bryce. I've known Bryce for a long time, so seeing him do that was expected.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Let's start with Bryce. Different lineup combinations tonight. Things had to change. What did you think of the job that he was able to do out there?"
+        },
+        {
+          "speaker": "Zion Williamson",
+          "text": "Bryce was Bryce. I've known Bryce for a long time, so seeing him do that was expected of him because I've seen him do that before. Seeing him in a lineup, I trusted him. He was tripping at first because he left strong to the corner, but he made up for it. I don't know how he got to it though."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Zion Williamson on Bryce McGowens stepping up in the rotation: Bryce was Bryce. I have known him for a long time so seeing him do that was expected of him because I have seen him do that before.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bryce McGowens"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Zion Williamson discusses the defensive performance and versatility of teammate Bryce McGowens following the game against the Kings.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Zion Williamson",
+      "speakers": [
+        "Unidentified speaker",
+        "Zion Williamson"
+      ],
+      "timestamp": "00:32",
+      "summary_phrase": "Zion Williamson on the team's defensive effort without Herb Jones",
+      "names_mentioned": [
+        "Herb Jones"
+      ],
+      "excerpt": "When you're able to bring that level of effort on defense, on the defensive end, that's big time.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "What was he able to bring you guys on that side? Obviously on a night you don't have Herb Jones out there."
+        },
+        {
+          "speaker": "Zion Williamson",
+          "text": "Just the effort. When you're able to bring that level of effort on defense, on the defensive end, and then still do what he did on the offensive end, that's big time. That was the effort we needed tonight."
+        }
+      ],
+      "start_seconds": 32,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Zion Williamson on the defensive effort required without Herb Jones: When you are able to bring that level of effort on the defensive end and then still do what he did on the offensive end that is big time.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Herb Jones"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Zion Williamson comments on the team's defensive effort during a game where Herb Jones was unavailable.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Zion Williamson",
+      "speakers": [
+        "Unidentified reporter",
+        "Zion Williamson"
+      ],
+      "timestamp": "00:52",
+      "summary_phrase": "Zion Williamson on maintaining aggression throughout the game",
+      "names_mentioned": [
+        "Shams Charania",
+        "RG"
+      ],
+      "excerpt": "I got to be aggressive and I got to demand it.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "We talked in LA about the aggressiveness, especially in the first half. Again tonight, teams change in the second. How important is it for you to continue to be that aggressive from the start of games?"
+        },
+        {
+          "speaker": "Zion Williamson",
+          "text": "I just got to be aggressive. Me, Shams, and RG, we talk about it all the time. I got to be aggressive and I got to demand it. My coaches trust me, my teammates trust me, so every night I got to go out there and be aggressive and demand the ball."
+        }
+      ],
+      "start_seconds": 52,
+      "end_seconds": 86,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Zion Williamson on his mindset: I have to be aggressive and I have to demand it. My coaches trust me, my teammates trust me, so every night I have to go out there and be aggressive and demand the ball.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Zion Williamson explains the importance of maintaining offensive aggression throughout the game as discussed with his coaching staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Zion Williamson",
+      "speakers": [
+        "Unidentified reporter",
+        "Zion Williamson"
+      ],
+      "timestamp": "01:22",
+      "summary_phrase": "Zion Williamson on teammates holding him accountable",
+      "names_mentioned": [],
+      "excerpt": "They've been holding me accountable and I really appreciate that from them.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How much are they telling you, whether it's a post-up, perimeter, or threes, to do what you do?"
+        },
+        {
+          "speaker": "Zion Williamson",
+          "text": "A lot. Especially since I said that comment, they've been holding me accountable and I really appreciate that from them. All I can ask is my teammates to trust me and my coaches to trust me. They've been doing that and I'm going to keep doing my part."
+        }
+      ],
+      "start_seconds": 82,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Zion Williamson says his teammates are holding him accountable: Especially since I said that comment, they have been holding me accountable and I really appreciate that from them.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Zion Williamson discusses how his teammates are holding him accountable to remain aggressive on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "BaOUQjKYdk8",
+  "url": "https://www.youtube.com/watch?v=BaOUQjKYdk8",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-01T06:25:56Z",
+  "duration_seconds": 123,
+  "processed_at": "2026-12-01T07:16:15Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false
+}
