@@ -204,7 +204,10 @@
       "include_title_keywords": [
         "media"
       ],
-      "_comment": "Jorge, Dec 1 2026: the Warriors' own channel does post pressers, titled with 'media' (e.g. '... Media'), which the global presser words missed."
+      "_comment": "Jorge, Dec 1 2026: the Warriors' own channel posts pressers titled with 'media' or as 'Stephen Curry on His Injury, Return to Play Timeline | Nov. 29, 2026' (ends with a date), which the global presser words missed.",
+      "include_title_patterns": [
+        "\\|\\s*[A-Z][a-z]{2,4}\\.?\\s+\\d{1,2},\\s+20\\d\\d\\s*$"
+      ]
     },
     {
       "team": "Golden State Warriors",

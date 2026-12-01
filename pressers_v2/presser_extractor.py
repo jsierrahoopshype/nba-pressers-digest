@@ -2356,6 +2356,8 @@ def title_filter(title: str, config: dict, channel: dict | None = None) -> str:
                               ("Postgame Interviews x Highlights")
       include_title_keywords  extra presser words for this channel only
       any_title               skip the presser-word check (excludes still apply)
+      include_title_patterns  regexes that also count as presser titles (the
+                              Warriors' "Stephen Curry on His Injury | Nov. 29, 2026")
     """
     channel = channel or {}
     must = channel.get("title_must_include") or []
@@ -2372,6 +2374,9 @@ def title_filter(title: str, config: dict, channel: dict | None = None) -> str:
         return f"title contains excluded '{kw}'"
     if channel.get("any_title"):
         return ""
+    for pat in channel.get("include_title_patterns") or []:
+        if re.search(pat, title, re.I):
+            return ""
     if not title_keyword_hit(title, config.get("include_title_keywords", [])
                              + list(channel.get("include_title_keywords") or [])):
         return "title has no presser keyword"

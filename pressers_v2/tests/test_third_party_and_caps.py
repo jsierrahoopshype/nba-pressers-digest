@@ -73,6 +73,14 @@ class TitleRuleTests(unittest.TestCase):
         self.assertEqual(sny["content_type"], "podcast")
         self.assertIsNot(sny.get("clips"), True)
 
+    def test_warriors_media_and_dated_titles(self):
+        gsw = next(c for c in CONFIG["channels"] if c["channel_id"] == "UCeYc_OjHs3QNxIjti2whKzg")
+        self.assertTrue(self.keep("Stephen Curry on His Injury, Return to Play Timeline | Nov. 29, 2026", gsw))
+        self.assertTrue(self.keep("Steve Kerr Media | Warriors vs. Clippers", gsw))
+        self.assertFalse(self.keep("Golden State Warriors Plays of the Week | Week 6 (2026-27 NBA Season)", gsw))
+        self.assertFalse(self.keep("Yaxel Lendeborg’s Passing Can’t Be Overlooked", gsw))
+        self.assertFalse(self.keep("GUI SANTOS HITS GAME WINNING BASKET AGAINST CLIPPERS | #shorts", gsw))
+
     def test_nets_press_conferences_clippable(self):
         nets = channel("Brooklyn Nets", "UCXyrfNPmBFzSc4Oyy7K3i4Q")
         self.assertIs(nets.get("clips"), True)
