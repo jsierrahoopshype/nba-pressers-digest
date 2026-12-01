@@ -2356,6 +2356,8 @@ def title_filter(title: str, config: dict, channel: dict | None = None) -> str:
                               ("Postgame Interviews x Highlights")
       include_title_keywords  extra presser words for this channel only
       any_title               skip the presser-word check (excludes still apply)
+      include_title_patterns  regexes that also count as presser titles (the
+                              Warriors' "Stephen Curry on His Injury | Nov. 29, 2026")
     """
     channel = channel or {}
     must = channel.get("title_must_include") or []
@@ -2372,6 +2374,9 @@ def title_filter(title: str, config: dict, channel: dict | None = None) -> str:
         return f"title contains excluded '{kw}'"
     if channel.get("any_title"):
         return ""
+    for pat in channel.get("include_title_patterns") or []:
+        if re.search(pat, title, re.I):
+            return ""
     if not title_keyword_hit(title, config.get("include_title_keywords", [])
                              + list(channel.get("include_title_keywords") or [])):
         return "title has no presser keyword"
@@ -2677,7 +2682,9 @@ def discover_candidates(channels: list, config: dict, yt_key: str, cutoff: datet
             if forced:
                 up = dict(up, force_content_type=forced)
             if channel.get("third_party"):
-                up = dict(up, third_party=True, no_clips=True)
+                # Quotes only unless the channel says "clips": true (Jorge, Dec 1
+                # 2026: Brooklyn Nets Press Conferences can be clipped and sent to Slack).
+                up = dict(up, third_party=True, no_clips=channel.get("clips") is not True)
             elif channel.get("clips") is False:
                 up = dict(up, no_clips=True)
             out.append((team, up))

@@ -66,11 +66,32 @@ class TitleRuleTests(unittest.TestCase):
         self.assertTrue(self.keep("INSIDE THE LOCKER ROOM: Tiago Splitter, Norman Powell & Josh Giddey Celebrate Bulls' FIRST Home Win!", chi))
         self.assertFalse(self.keep("INSIDE THE LOCKER ROOM: Bears celebrate win over Packers", chi))
 
+    def test_sny_only_begley(self):
+        sny = next(c for c in CONFIG["channels"] if c.get("handle") == "@snytv")
+        self.assertTrue(self.keep("Ian Begley on what the Knicks could do at the trade deadline | SNY", sny))
+        self.assertFalse(self.keep("Mets reportedly closing in on a starting pitcher | SNY", sny))
+        self.assertEqual(sny["content_type"], "podcast")
+        self.assertIsNot(sny.get("clips"), True)
+
+    def test_warriors_media_and_dated_titles(self):
+        gsw = next(c for c in CONFIG["channels"] if c["channel_id"] == "UCeYc_OjHs3QNxIjti2whKzg")
+        self.assertTrue(self.keep("Stephen Curry on His Injury, Return to Play Timeline | Nov. 29, 2026", gsw))
+        self.assertTrue(self.keep("Steve Kerr Media | Warriors vs. Clippers", gsw))
+        self.assertFalse(self.keep("Golden State Warriors Plays of the Week | Week 6 (2026-27 NBA Season)", gsw))
+        self.assertFalse(self.keep("Yaxel Lendeborg’s Passing Can’t Be Overlooked", gsw))
+        self.assertFalse(self.keep("GUI SANTOS HITS GAME WINNING BASKET AGAINST CLIPPERS | #shorts", gsw))
+
+    def test_nets_press_conferences_clippable(self):
+        nets = channel("Brooklyn Nets", "UCXyrfNPmBFzSc4Oyy7K3i4Q")
+        self.assertIs(nets.get("clips"), True)
+
     def test_third_party_channels_flagged(self):
         for c in CONFIG["channels"]:
             if c.get("third_party"):
                 self.assertTrue(c.get("active"))
-                self.assertIn("exclude_title_keywords", c)
+                # a mixed channel must say which titles belong to this team
+                if c.get("any_title"):
+                    self.assertTrue(c.get("title_must_include"))
 
 
 class DailyCapTests(unittest.TestCase):
