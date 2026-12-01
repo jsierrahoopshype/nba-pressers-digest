@@ -1,0 +1,323 @@
+{
+  "video_title": "Cooper Flagg Postgame Interview | Dallas Mavericks vs. Boston Celtics",
+  "speakers_seen": [
+    "Cooper Flagg",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cooper Flagg",
+      "speakers": [
+        "Unidentified reporter",
+        "Cooper Flagg"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Cooper Flagg on the impact of high turnover rates",
+      "names_mentioned": [],
+      "excerpt": "It's tough, obviously it's hard to win, you can't take care of the ball.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You had 24 turnovers. How difficult is it to win a game when you turn the ball over that many times?"
+        },
+        {
+          "speaker": "Cooper Flagg",
+          "text": "It's tough, obviously it's hard to win, you can't take care of the ball. We gave them a lot of points off turnovers."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 17,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Cooper Flagg on the team's 24 turnovers against the Celtics: It is tough to win when you cannot take care of the ball. We gave them a lot of points off turnovers.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg discusses the difficulty of winning after committing 24 turnovers in a game against the Boston Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cooper Flagg",
+      "speakers": [
+        "Unidentified reporter",
+        "Cooper Flagg"
+      ],
+      "timestamp": "00:12",
+      "summary_phrase": "Cooper Flagg on the Celtics' ability to exploit gaps",
+      "names_mentioned": [],
+      "excerpt": "They're just good in the gaps, they're good at stretching the floor.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What are they doing in the paint in particular against you guys that you didn't see the last time you played them?"
+        },
+        {
+          "speaker": "Cooper Flagg",
+          "text": "They're just good in the gaps, they're good at stretching the floor, making you play in small spaces and making the right reads. So we've got to do a better job."
+        }
+      ],
+      "start_seconds": 12,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Cooper Flagg says the Celtics are good at stretching the floor and making opponents play in small spaces, forcing them to make the right reads.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg explains how the Boston Celtics effectively exploit gaps and stretch the floor during their matchup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cooper Flagg",
+      "speakers": [
+        "Unidentified reporter",
+        "Cooper Flagg"
+      ],
+      "timestamp": "00:32",
+      "summary_phrase": "Cooper Flagg on his emotional response during the game",
+      "names_mentioned": [
+        "Dusty May"
+      ],
+      "excerpt": "Dusty May said you were really fighting to try to get back.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "It seemed like you were playing with a lot of emotion, maybe frustration. Dusty May said you were really fighting to try to get back. What was going on in the third?"
+        },
+        {
+          "speaker": "Cooper Flagg",
+          "text": "We couldn't get stops. We came out really lackadaisical to start the third and didn't play with a lot of energy. Obviously, we started to make a little bit of a run, they called a timeout, had a couple of offensive fouls, and they hit a couple of threes, which kind of killed our momentum again."
+        }
+      ],
+      "start_seconds": 32,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Cooper Flagg admits the team came out lackadaisical to start the third quarter against Boston: We did not play with a lot of energy.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dusty May"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg reacts to comments from coach Dusty May regarding his emotional play and the team's lack of energy in the third quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cooper Flagg",
+      "speakers": [
+        "Unidentified reporter",
+        "Cooper Flagg"
+      ],
+      "timestamp": "01:00",
+      "summary_phrase": "Cooper Flagg on the challenge of defending the Celtics' perimeter",
+      "names_mentioned": [],
+      "excerpt": "They do a good job of getting hit and making it a foul.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "I guess one of the things that aren't going that way is the perimeter. How do you navigate that?"
+        },
+        {
+          "speaker": "Cooper Flagg",
+          "text": "It's tough. We haven't seen a lot of that. We did a lot of the same things that we've been doing, being physical, a lot of the same actions, the same screens. They do a good job of getting hit and making it a foul. We've got to find ways to counteract that and we can't get six offensive screening turnovers."
+        }
+      ],
+      "start_seconds": 60,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Cooper Flagg on the challenge of defending Boston: They do a good job of getting hit and making it a foul. We have to find ways to counteract that and avoid offensive screening turnovers.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg discusses the challenges of defending the Boston Celtics' perimeter actions and dealing with offensive screening turnovers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cooper Flagg",
+      "speakers": [
+        "Unidentified reporter",
+        "Cooper Flagg"
+      ],
+      "timestamp": "01:43",
+      "summary_phrase": "Cooper Flagg on the team's performance 20 games in",
+      "names_mentioned": [],
+      "excerpt": "I think we've fought really hard and tonight I thought we weren't as sharp.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You guys are at the 20-game mark here, a quarter of the way into the regular season. What do you think about what the team has shown these 20 games?"
+        },
+        {
+          "speaker": "Cooper Flagg",
+          "text": "I think we've fought really hard and tonight I thought we weren't as sharp as we had been on our road trip before we left. So, try to get back to playing our brand of basketball and doing what we do."
+        }
+      ],
+      "start_seconds": 103,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Cooper Flagg reflects on the first 20 games of the season: I think we have fought really hard, but tonight we were not as sharp as we had been on our road trip.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg reflects on the team's performance after the first 20 games of the regular season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Cooper Flagg",
+      "speakers": [
+        "Unidentified reporter",
+        "Cooper Flagg"
+      ],
+      "timestamp": "02:02",
+      "summary_phrase": "Cooper Flagg on Max Christie's return to the lineup",
+      "names_mentioned": [
+        "Max Christie"
+      ],
+      "excerpt": "Max has been good, you know, the last couple games obviously he's game ready.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Max Christie is someone you started with a lot last season. He was back in the starting lineup tonight, he made five threes. What'd you make of his performance?"
+        },
+        {
+          "speaker": "Cooper Flagg",
+          "text": "Max has been good, you know, the last couple games obviously he's game ready. The start of the season he went through a little injury and he's getting back into his footing and finding his rhythm again. So he's got to keep knocking down shots and defending, and he's going to be a big piece for us."
+        }
+      ],
+      "start_seconds": 122,
+      "end_seconds": 155,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on Max Christie returning to the starting lineup: He is getting back into his footing and finding his rhythm. He is going to be a big piece for us.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Max Christie"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Cooper Flagg discusses Max Christie returning to the starting lineup and recovering from an injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Cooper Flagg",
+      "speakers": [
+        "Unidentified reporter",
+        "Cooper Flagg"
+      ],
+      "timestamp": "02:24",
+      "summary_phrase": "Cooper Flagg on the challenge of defending Jayson Tatum",
+      "names_mentioned": [
+        "Jayson Tatum",
+        "Paul George"
+      ],
+      "excerpt": "Obviously Tatum's, you know, the head of the snake with Paul being out.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What do you think is the most challenging part to defend them?"
+        },
+        {
+          "speaker": "Cooper Flagg",
+          "text": "Just taking away the shooters. Obviously Tatum's, you know, the head of the snake with Paul being out. So I think we just got to do a better job of being in the gaps without giving up one pass, two pass threes."
+        }
+      ],
+      "start_seconds": 144,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Cooper Flagg identifies Jayson Tatum as the head of the snake for the Celtics with Paul out: We have to do a better job of being in the gaps without giving up open threes.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "DAL",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg identifies Jayson Tatum as the primary threat for the Boston Celtics while discussing defensive strategies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "Qc5JvWuTtCY",
+  "url": "https://www.youtube.com/watch?v=Qc5JvWuTtCY",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-01T04:47:20Z",
+  "duration_seconds": 180,
+  "processed_at": "2026-12-01T05:33:13Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

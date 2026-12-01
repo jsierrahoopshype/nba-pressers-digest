@@ -1,0 +1,370 @@
+{
+  "video_title": "Santi Aldama Postgame Interview | Dallas Mavericks vs. Boston Celtics",
+  "speakers_seen": [
+    "Santi Aldama",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Santi Aldama",
+      "speakers": [
+        "Unidentified speaker",
+        "Santi Aldama"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Santi Aldama on the importance of ball security during winning streaks",
+      "names_mentioned": [],
+      "excerpt": "I think we've emphasized taking care of the ball and I think that's what's got us in this winning streak.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You had 24 turnovers tonight, a hard difference to win a game with that many turnovers."
+        },
+        {
+          "speaker": "Santi Aldama",
+          "text": "Yeah, I mean it's very hard, almost impossible, when you just give the ball to the other team without a chance of shooting. I think we've emphasized taking care of the ball and I think that's what's got us in this winning streak and we didn't take care of it tonight, so we know what to do."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Santi Aldama on the team's 24 turnover performance tonight: It is almost impossible to win when you just give the ball to the other team without a chance of shooting.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama discusses the impact of high turnover numbers on the team's ability to win games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Santi Aldama",
+      "speakers": [
+        "Unidentified reporter",
+        "Santi Aldama"
+      ],
+      "timestamp": "00:22",
+      "summary_phrase": "Santi Aldama on his aggressive performance and finding space on the court",
+      "names_mentioned": [],
+      "excerpt": "I felt like there was a lot of space so just taking advantage of it.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Let's talk about your performance tonight, 17 points in 20 minutes. What did you see out there in particular?"
+        },
+        {
+          "speaker": "Santi Aldama",
+          "text": "Same as always, just being aggressive and taking advantage of the opportunity to do what I do. I felt like there was a lot of space so just taking advantage of it."
+        }
+      ],
+      "start_seconds": 22,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Santi Aldama on his 17 point performance in 20 minutes: I felt like there was a lot of space so just taking advantage of it.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama reflects on his aggressive performance and finding open space on the court during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Santi Aldama",
+      "speakers": [
+        "Unidentified reporter",
+        "Santi Aldama"
+      ],
+      "timestamp": "00:37",
+      "summary_phrase": "Santi Aldama on working back from injury and finding game shape",
+      "names_mentioned": [],
+      "excerpt": "Just trying to get into game shape and making the most out of my minutes.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What has it been like for you this season just trying to work your way back from the injury and obviously not getting a consistent flow of playing time?"
+        },
+        {
+          "speaker": "Santi Aldama",
+          "text": "It's been hard. Obviously I feel pretty good, my body feels good. So just trying to get into game shape and making the most out of my minutes, just doing what I've always done. Just trying to take it one day at a time."
+        }
+      ],
+      "start_seconds": 37,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Santi Aldama says he is feeling 100 percent healthy after his long injury recovery and is focused on getting into game shape.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Santi Aldama discusses the challenges of returning from injury and finding consistent playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Santi Aldama",
+      "speakers": [
+        "Unidentified speaker",
+        "Santi Aldama"
+      ],
+      "timestamp": "01:01",
+      "summary_phrase": "Santi Aldama on the versatility of playing alongside bigs",
+      "names_mentioned": [
+        "PJ"
+      ],
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "How do you feel playing alongside another big and having another big and gap and sometimes when we're in the paint?"
+        },
+        {
+          "speaker": "Santi Aldama",
+          "text": "Great. I think that's what I've done in the past with others, just playing with four or five, me, PJ, Gaff, and getting some minutes together. I think it's been good, we can play big, we're versatile, so I think it just opens up a lot in the basketball court and it's very hard to guard for other teams."
+        }
+      ],
+      "start_seconds": 61,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Santi Aldama on the team's frontcourt versatility: I think it has been good, we can play big, we are versatile, so I think it just opens up a lot in the basketball court and it is very hard to guard for other teams.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "P.J. Washington",
+          "Daniel Gafford"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Santi Aldama explains the benefits of playing alongside other big men like P.J. Washington and Daniel Gafford.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Santi Aldama",
+      "speakers": [
+        "Unidentified reporter",
+        "Santi Aldama"
+      ],
+      "timestamp": "01:25",
+      "summary_phrase": "Santi Aldama on the team's need to regroup after falling behind",
+      "names_mentioned": [],
+      "excerpt": "We've done a good job lately of coming together and kind of regrouping.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You guys were down 10 with about three minutes to go in the second quarter. What did you see that happened?"
+        },
+        {
+          "speaker": "Santi Aldama",
+          "text": "We hit adversity, they went on a run. That happens in NBA games. I think we've done a good job lately of coming together and kind of regrouping. Phoenix was a great example of that and today we just didn't come back together as a group, so we just got to learn from that. You got to be able to take several punches and come back from it."
+        }
+      ],
+      "start_seconds": 85,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Santi Aldama on the team's loss: We hit adversity, they went on a run. That happens in NBA games. You have to be able to take several punches and come back from it.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Santi Aldama analyzes the team's failure to regroup after falling behind during the second quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Santi Aldama",
+      "speakers": [
+        "Unidentified reporter",
+        "Santi Aldama"
+      ],
+      "timestamp": "01:56",
+      "summary_phrase": "Santi Aldama on his health status after a long recovery",
+      "names_mentioned": [],
+      "excerpt": "Health-wise I'm 100%, so just the more reps I get the better I feel.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "After a long time recovery, how close do you think you are getting to your best form?"
+        },
+        {
+          "speaker": "Santi Aldama",
+          "text": "Health-wise I'm 100%, so just the more reps I get the better I feel."
+        }
+      ],
+      "start_seconds": 116,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Santi Aldama on his current form: Health-wise I am 100 percent, so just the more reps I get the better I feel.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Santi Aldama provides an update on his physical health and recovery process.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Santi Aldama",
+      "speakers": [
+        "Unidentified reporter",
+        "Santi Aldama"
+      ],
+      "timestamp": "02:11",
+      "summary_phrase": "Santi Aldama on the differences between playing in Memphis and Dallas",
+      "names_mentioned": [],
+      "excerpt": "NBA basketball is similar, you know, fast-paced, a lot of open, open court.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What do you think are the differences between playing here and playing in Memphis?"
+        },
+        {
+          "speaker": "Santi Aldama",
+          "text": "It's very different, just different styles, but at the end of the day NBA basketball is similar, you know, fast-paced, a lot of open, open court. Great teammates, always playing with good players, there's a lot of opportunities for everything, so just learning how to play with the guys and taking the best shot available at all times."
+        }
+      ],
+      "start_seconds": 131,
+      "end_seconds": 159,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Santi Aldama on the transition from Memphis to Dallas: It is very different, just different styles, but at the end of the day NBA basketball is similar.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Santi Aldama compares his experience playing for the Dallas Mavericks versus his time with the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Santi Aldama",
+      "speakers": [
+        "Unidentified reporter",
+        "Santi Aldama"
+      ],
+      "timestamp": "02:39",
+      "summary_phrase": "Santi Aldama on his shooting volume and evaluation of his performance",
+      "names_mentioned": [],
+      "excerpt": "When you play with guys that have that much gravity, it helps a lot.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Been known as a volume three-point shooter for a lot of your career. What have you made of the looks that you've got so far this season and how would you evaluate your shooting thus far?"
+        },
+        {
+          "speaker": "Santi Aldama",
+          "text": "Shots haven't been going in, small sample size too, so don't really take much stock in that. But yeah, easy looks. When you play with guys that have that much gravity, it helps a lot, so I feel like if I get an open shot, every time it's going in, so the more I take, the better."
+        }
+      ],
+      "start_seconds": 159,
+      "end_seconds": 192,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Santi Aldama on his shooting struggles: Shots have not been going in, small sample size too, so I do not really take much stock in that.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama evaluates his shooting performance and the quality of looks he has received this season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "CY46h47-jUA",
+  "url": "https://www.youtube.com/watch?v=CY46h47-jUA",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-01T04:45:51Z",
+  "duration_seconds": 192,
+  "processed_at": "2026-12-01T05:33:24Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

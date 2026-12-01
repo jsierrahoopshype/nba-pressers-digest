@@ -1,0 +1,218 @@
+{
+  "video_title": "Kel'el Ware Postgame Media Availability | 11.30.26",
+  "speakers_seen": [
+    "Kel'el Ware",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kel'el Ware",
+      "timestamp": "00:16",
+      "summary_phrase": "Kel'el Ware on his approach to starting and playing with energy",
+      "names_mentioned": [],
+      "excerpt": "just continue playing the right way, sharing the ball, just shooting the shot when I'm open.",
+      "quote": "I would say the same thing I brought to the last game. Just continue playing the right way, sharing the ball, just shooting the shot when I'm open. It's just finishing down low, just playing with energy.",
+      "verbatim_original_language": "",
+      "start_seconds": 16,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kel'el Ware on his mindset for the Bucks: Just continue playing the right way, sharing the ball, and playing with energy.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware discusses his personal approach to playing with energy and sharing the ball during his postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kel'el Ware",
+      "timestamp": "00:36",
+      "summary_phrase": "Kel'el Ware on the team's growing trust and work ethic",
+      "names_mentioned": [],
+      "excerpt": "we all see each other putting in the work. So it's not like we don't know what each other can do.",
+      "quote": "We all see each other putting in the work. So it's not like we don't know what each other can do. When it comes to being on the court, just trusting them. Just swinging the ball to them, we know when they're open and they're trusting they're going to knock down the shots. We all working. Eventually the tables got to turn and they got to pay off.",
+      "verbatim_original_language": "",
+      "start_seconds": 36,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kel'el Ware on the Bucks chemistry: We all see each other putting in the work. Eventually the tables got to turn and they got to pay off.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kel'el Ware describes the team's collective work ethic and the importance of trusting teammates on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kel'el Ware",
+      "timestamp": "01:21",
+      "summary_phrase": "Kel'el Ware on Tyler Smith's offensive threat and playmaking",
+      "names_mentioned": [
+        "Tyler Smith"
+      ],
+      "excerpt": "he's a threat in itself. Any time he's driving down, he's able to shoot it from the three.",
+      "quote": "He's a threat in itself. Any time he's driving down, he's able to shoot it from the three. So just the fact that he's able to drive in and make people collapse and then he swings it out to us and just trust that we'll knock down the shot, I feel like it'll open up the offense way even more.",
+      "verbatim_original_language": "",
+      "start_seconds": 81,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kel'el Ware says Tyler Smith is a major offensive threat: He is able to drive in and make people collapse and then he swings it out to us. It will open up the offense even more.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyler Smith"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kel'el Ware explains how Tyler Smith's ability to drive and shoot opens up the offense for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kel'el Ware",
+      "timestamp": "01:42",
+      "summary_phrase": "Kel'el Ware on Miles Bridges' leadership role",
+      "names_mentioned": [
+        "Miles Bridges"
+      ],
+      "excerpt": "he continues to be the leader, the vetting, just encouraging us to keep going with what we're doing.",
+      "quote": "He continues to be the leader, the vetting, just encouraging us to keep going with what we're doing.",
+      "verbatim_original_language": "",
+      "start_seconds": 102,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kel'el Ware credits Miles Bridges for his leadership: He continues to be the leader, the vetting, just encouraging us to keep going with what we are doing.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Miles Bridges"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kel'el Ware praises Miles Bridges for his leadership and encouragement of the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kel'el Ware",
+      "timestamp": "01:58",
+      "summary_phrase": "Kel'el Ware on the team's unselfish play and trust",
+      "names_mentioned": [],
+      "excerpt": "it was really no selfish plays, just finding the open person and like I said before, it all comes down to trust.",
+      "quote": "It was really no selfish plays, just finding the open person and like I said before, it all comes down to trust. That's simple what it is.",
+      "verbatim_original_language": "",
+      "start_seconds": 118,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kel'el Ware on the team identity: It was really no selfish plays, just finding the open person and it all comes down to trust.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kel'el Ware emphasizes the importance of unselfish play and trust among teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kel'el Ware",
+      "speakers": [
+        "Unidentified speaker",
+        "Kel'el Ware"
+      ],
+      "timestamp": "02:18",
+      "summary_phrase": "Kel'el Ware on his development during the off-season",
+      "names_mentioned": [],
+      "excerpt": "it was just more of me, you know, man-handling them and trying to get them better.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You are such an explosive player and I was just wondering how much of that explosiveness comes from how your rookies pushed you in the off-season?"
+        },
+        {
+          "speaker": "Kel'el Ware",
+          "text": "How my rookies pushed me? I feel like they could have done a better job. It was just more of me, you know, man-handling them and trying to get them better."
+        }
+      ],
+      "start_seconds": 138,
+      "end_seconds": 160,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 8,
+      "social_post": "Kel'el Ware was asked how his rookies pushed him in the off-season. His response: I feel like they could have done a better job. It was just more of me man-handling them and trying to get them better.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware responds to a question about how his rookie teammates pushed his development during the off-season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "SzRucrLaqn4",
+  "url": "https://www.youtube.com/watch?v=SzRucrLaqn4",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-01T05:10:21Z",
+  "duration_seconds": 170,
+  "processed_at": "2026-12-01T05:33:00Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false
+}

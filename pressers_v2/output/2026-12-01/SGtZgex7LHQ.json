@@ -1,0 +1,135 @@
+{
+  "video_title": "Ryan Rollins Postgame Media Availability | 11.30.26",
+  "speakers_seen": [
+    "Ryan Rollins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ryan Rollins",
+      "timestamp": "00:10",
+      "summary_phrase": "Ryan Rollins on team energy and offensive pace",
+      "names_mentioned": [],
+      "excerpt": "I think it's just our energy and our pace. I think the ball's moving, we're humming.",
+      "quote": "I think it's just our energy and our pace. I think the ball's moving, we're humming on offensive end. Even when the other team makes their runs, I think we're doing a good job of not letting that get to us and not letting that snowball into too much of a deficit on the other end or them getting back into the game if we're up. That's the main thing. I think it's just the spirit though, and then it flows on both sides of the ball for us.",
+      "text_blocks": [],
+      "start_seconds": 10,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ryan Rollins says the Bucks are finding success by focusing on team energy and offensive pace even when the opponent goes on a run",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins discusses the team's offensive pace and energy during his postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ryan Rollins",
+      "timestamp": "00:40",
+      "summary_phrase": "Ryan Rollins on team chemistry and joyful spirit",
+      "names_mentioned": [],
+      "excerpt": "We have a fun group. Everybody likes each other. We have fun when we come to the gym.",
+      "quote": "We have a fun group. Everybody likes each other. We have fun when we come to the gym. We have little sayings and little things that just keep the energy light and a joyful spirit. And I think right now it's just showing on the court. Everybody's playing together, we're moving the ball, we're excited for each other's success. I think that's the main thing, it's just the spirit.",
+      "text_blocks": [],
+      "start_seconds": 40,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Ryan Rollins credits the current Bucks success to a joyful spirit saying we have a fun group and everybody likes each other",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ryan Rollins describes the team chemistry and joyful spirit among his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ryan Rollins",
+      "timestamp": "01:22",
+      "summary_phrase": "Ryan Rollins on his personal consistency and confidence",
+      "names_mentioned": [],
+      "excerpt": "I've been consistent in the things I've been doing. The work will always show.",
+      "quote": "I've been consistent in the things I've been doing. The work will always show. It's just early, it just wasn't going for me. Shots weren't falling, but I think now the shots are falling, so everything else is just showing and putting itself into place. The main thing is just sticking with the work that I do and being confident in myself.",
+      "text_blocks": [],
+      "start_seconds": 82,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ryan Rollins on his recent performance saying the shots were not falling early but now everything is putting itself into place",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins reflects on his personal consistency and confidence after recent shooting success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ryan Rollins",
+      "timestamp": "02:10",
+      "summary_phrase": "Ryan Rollins on closing out games with defensive stops",
+      "names_mentioned": [],
+      "excerpt": "For the first three quarters we were just doing a good job of getting stops.",
+      "quote": "For the first three quarters we were just doing a good job of getting stops. I think the fourth quarter they started to get going, they started making shots. But we had ourselves a lead at the time, we were up 20 I believe. So even when they went on their run and they were down five still, at that point it's all about just locking in, getting stops, and just executing on the offensive end, not turning the ball over, not letting them get double possessions, grabbing the rebounds and just playing the right way to finish the game.",
+      "text_blocks": [],
+      "start_seconds": 130,
+      "end_seconds": 159,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ryan Rollins on closing out games saying it is all about locking in getting stops and not letting the opponent get double possessions",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins explains the team's approach to closing out the game with defensive stops and execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "SGtZgex7LHQ",
+  "url": "https://www.youtube.com/watch?v=SGtZgex7LHQ",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-01T05:23:34Z",
+  "duration_seconds": 159,
+  "processed_at": "2026-12-01T05:32:50Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false
+}

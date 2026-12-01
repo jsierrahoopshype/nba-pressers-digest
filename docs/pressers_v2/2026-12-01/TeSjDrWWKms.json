@@ -1,0 +1,161 @@
+{
+  "video_title": "Tyler Herro Postgame Media Availability | 11.30.26",
+  "speakers_seen": [
+    "Tyler Herro"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyler Herro",
+      "timestamp": "00:06",
+      "summary_phrase": "Tyler Herro on the team's improved ball movement and contributions",
+      "names_mentioned": [],
+      "excerpt": "we getting so many guys that contribute right now. I think we starting to share the ball",
+      "quote": "We getting so many guys that contribute right now. I think we starting to share the ball really well. Guys stepping up, the bench unit played really well tonight. We just got to continue to build off this.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyler Herro credits the bench unit and improved ball movement for the recent success, saying the team is starting to share the ball really well.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro discusses the team's improved ball movement and the bench unit's performance following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyler Herro",
+      "timestamp": "00:24",
+      "summary_phrase": "Tyler Herro on building team trust and chemistry throughout the season",
+      "names_mentioned": [],
+      "excerpt": "I said at the beginning of the year we're going to be a completely different team",
+      "quote": "I said at the beginning of the year we're going to be a completely different team by the end of it. Continue to build, continue to build trust, guys get more comfortable with each other. Just keep building.",
+      "text_blocks": [],
+      "start_seconds": 24,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyler Herro remains confident in the team's trajectory, reiterating his belief that they will be a completely different group by the end of the season as they continue to build trust.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro reflects on the team's ongoing process of building trust and chemistry throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyler Herro",
+      "timestamp": "01:05",
+      "summary_phrase": "Tyler Herro on his playmaking and passing responsibilities",
+      "names_mentioned": [],
+      "excerpt": "Cools been telling me to pass the ball. He said I don't pass enough",
+      "quote": "Cools been telling me to pass the ball. He said I don't pass enough, so I'm trying to get him going a little bit. But I think don't get bored playing the right way. That's one thing I try to live by is just continuing to make the right play over and over again. Guys will make shots, sometimes guys will miss, but just continuing to make the right play, not getting bored with that, and the results will be the results.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tyler Herro says he is focused on not getting bored playing the right way, noting that he is trying to pass more after feedback from the coaching staff.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro explains his focus on playmaking and making the right basketball decisions after being encouraged by his coach.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyler Herro",
+      "timestamp": "01:49",
+      "summary_phrase": "Tyler Herro on the team's offensive strategy and cutting",
+      "names_mentioned": [],
+      "excerpt": "the more that we can run guys to the rim, get guys out, play fast in transition",
+      "quote": "It's whatever instincts I feel out there. Sometimes I do a walk-in three, sometimes I hit the guys running. I think the more that we can run guys to the rim, get guys out, play fast in transition, that's how we can beat teams, and that'll eventually open the threes up even more.",
+      "text_blocks": [],
+      "start_seconds": 109,
+      "end_seconds": 129,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyler Herro explains the offensive philosophy, emphasizing the need to run guys to the rim and play fast in transition to open up more opportunities for three pointers.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro describes the team's offensive strategy of playing fast in transition to create scoring opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tyler Herro",
+      "timestamp": "02:19",
+      "summary_phrase": "Tyler Herro on the growth and development of the team",
+      "names_mentioned": [],
+      "excerpt": "it's the beauty of life in general. You just continue to stick with something over and over",
+      "quote": "It's beautiful. It's the beauty of life in general. You just continue to stick with something over and over and over again and build the right habits, come in every day with the right mindset, and we'll continue to get better. I keep saying we're going to be a completely different team in two, three months from now. We just got to continue to do the right thing. It's fun. I like seeing all these young guys get new opportunities, continuing to build and grow, getting better every single day.",
+      "text_blocks": [],
+      "start_seconds": 139,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tyler Herro reflects on the team's development, saying it is fun to see young players get new opportunities and build the right habits every day.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro discusses the importance of building habits and the development of younger players on the roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "TeSjDrWWKms",
+  "url": "https://www.youtube.com/watch?v=TeSjDrWWKms",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-01T05:22:50Z",
+  "duration_seconds": 176,
+  "processed_at": "2026-12-01T05:32:50Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false
+}

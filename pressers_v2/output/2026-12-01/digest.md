@@ -1,0 +1,497 @@
+# NBA Pressers — 2026-12-01
+
+# Best of the best
+
+**1. Georges Niang — "the game is getting real fast. I don't think players want to take less money" — NBA schedule length and the trade-off of back-to-back games** [09:17](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=557s)
+
+Georges Niang: "The game is getting real fast. I don't think players want to take less money. So it is like gambling, it is a risk-reward. Do you want to play less games, take less money, or have the opportunity to have more money but also have a chance of injury? I am really close with Tyrese Haliburton and he put this in great form. He said if I didn't play Game 7 because I am hurt, do you know how much it would be for me to walk around Indiana and have people look at me like, you didn't really give it your all?"
+
+[https://www.youtube.com/watch?v=H_mvkA5qwcM&t=557s](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=557s)
+
+From: [Georges Niang details Draymond Green’s value to Warriors \| NBC Sports BA](https://www.youtube.com/watch?v=H_mvkA5qwcM) · *Golden State Warriors*
+
+**2. Steve Kerr — "We don't want Jimmy to have to come back and save us." — Steve Kerr on Jimmy's injury recovery and team integration** [00:51](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=51s)
+
+Steve Kerr: "He's getting his work in every day with **Armando** and **Andor** **Rick**. He looks great. I saw him on the training table today. I think he looks really good and he's feeling good and heading in a really good direction. But he's still a ways away, but good progress. We're trying to lay the foundation for the rest of the season. We don't want **Jimmy** to have to come back and save us, and same with **Moses**. We want them to be able to come back and augment what we're already doing and be able to build on the foundation that's being laid."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=51s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=51s)
+
+From: [Steve Kerr, Warriors recap Clippers win, share injury updates \| NBC Sports BA](https://www.youtube.com/watch?v=4ecy-JKWT9U) · *Golden State Warriors*
+
+**3. Kel'el Ware — "it was just more of me, you know, man-handling them and trying to get them better." — Kel'el Ware on his development during the off-season** [02:18](https://www.youtube.com/watch?v=SzRucrLaqn4&t=138s)
+
+**Unidentified speaker:** "You are such an explosive player and I was just wondering how much of that explosiveness comes from how your rookies pushed you in the off-season?"
+
+**Kel'el Ware:** "How my rookies pushed me? I feel like they could have done a better job. It was just more of me, you know, man-handling them and trying to get them better."
+
+[https://www.youtube.com/watch?v=SzRucrLaqn4&t=138s](https://www.youtube.com/watch?v=SzRucrLaqn4&t=138s)
+
+From: [Kel'el Ware Postgame Media Availability \| 11.30.26](https://www.youtube.com/watch?v=SzRucrLaqn4) · *Milwaukee Bucks*
+
+<small>[Clip it](presserclips://clip?v=SzRucrLaqn4&t=138&q=6) · [Send to Slack](presserclips://clip?v=SzRucrLaqn4&t=138&q=6&slack=1)</small>
+
+**4. Charles Bassey — "Having Jimmy out there, you think he's he's on the court playing, man, you know." — Charles Bassey on Jimmy's leadership and energy on the bench** [15:31](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=931s)
+
+Charles Bassey: "Man, like I said, man, having **Jimmy** out there, you think he's he's on the court playing, man, you know. He talks a lot, um, you know, give the guys energy and stuff, you know. He's, I mean, you won't even think he's injured right now, but he's a, he's involved every time and, you know, practice, non-practice, weight room, everything, though. You could know, you know, when you hear **Jimmy**, you know he's around. Uh, he's loud, you know, talks to guys, helps guys and stuff like that. He helps me out, so, I mean, it's, uh, you know, he's, he's, he always makes, he always talks to me like, bro, you're Nigeria, he's like, I'm from Senegal, you know. I'm like, he thinks he's Senegalese. So, I mean, we just we just make talk, make fun jokes about that, but yeah, he's, he's fun to be around for sure."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=931s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=931s)
+
+From: [Steve Kerr, Warriors recap Clippers win, share injury updates \| NBC Sports BA](https://www.youtube.com/watch?v=4ecy-JKWT9U) · *Golden State Warriors*
+
+**5. Cooper Flagg — "Max has been good, you know, the last couple games obviously he's game ready." — Cooper Flagg on Max Christie's return to the lineup** [02:02](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=122s)
+
+**Unidentified reporter:** "**Max Christie** is someone you started with a lot last season. He was back in the starting lineup tonight, he made five threes. What'd you make of his performance?"
+
+**Cooper Flagg:** "Max has been good, you know, the last couple games obviously he's game ready. The start of the season he went through a little injury and he's getting back into his footing and finding his rhythm again. So he's got to keep knocking down shots and defending, and he's going to be a big piece for us."
+
+[https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=122s](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=122s)
+
+From: [Cooper Flagg Postgame Interview \| Dallas Mavericks vs. Boston Celtics](https://www.youtube.com/watch?v=Qc5JvWuTtCY) · *Dallas Mavericks*
+
+**6. Santi Aldama — "I think we've emphasized taking care of the ball and I think that's what's got us in this winning streak." — Santi Aldama on the importance of ball security during winning streaks** [00:00](https://www.youtube.com/watch?v=CY46h47-jUA&t=0s)
+
+**Unidentified speaker:** "You had 24 turnovers tonight, a hard difference to win a game with that many turnovers."
+
+**Santi Aldama:** "Yeah, I mean it's very hard, almost impossible, when you just give the ball to the other team without a chance of shooting. I think we've emphasized taking care of the ball and I think that's what's got us in this winning streak and we didn't take care of it tonight, so we know what to do."
+
+[https://www.youtube.com/watch?v=CY46h47-jUA&t=0s](https://www.youtube.com/watch?v=CY46h47-jUA&t=0s)
+
+From: [Santi Aldama Postgame Interview \| Dallas Mavericks vs. Boston Celtics](https://www.youtube.com/watch?v=CY46h47-jUA) · *Dallas Mavericks*
+
+---
+
+## Steve Kerr, Warriors recap Clippers win, share injury updates | NBC Sports BA — *Golden State Warriors*
+
+Source: [https://www.youtube.com/watch?v=4ecy-JKWT9U](https://www.youtube.com/watch?v=4ecy-JKWT9U)
+
+_Speakers identified: Steve Kerr, Charles Bassey, Georges Niang_
+
+**1. Steve Kerr — "The spacing on the play was great, the guys got to their spots." — Steve Kerr on the Warriors' late-game execution and spacing** [00:00](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=0s)
+
+Steve Kerr: "What was good about it was the spacing on the play was great, the guys got to their spots. And then just the instinct of both **Yaxel** and **Gee** to make the plays that they did. It's really fun as a coach to watch that when guys execute under pressure, when the defense is doing something a little different, and you have to adjust on the fly."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=0s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=0s)
+
+**2. Steve Kerr — "We don't want Jimmy to have to come back and save us." — Steve Kerr on Jimmy's injury recovery and team integration** [00:51](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=51s)
+
+Steve Kerr: "He's getting his work in every day with **Armando** and **Andor** **Rick**. He looks great. I saw him on the training table today. I think he looks really good and he's feeling good and heading in a really good direction. But he's still a ways away, but good progress. We're trying to lay the foundation for the rest of the season. We don't want **Jimmy** to have to come back and save us, and same with **Moses**. We want them to be able to come back and augment what we're already doing and be able to build on the foundation that's being laid."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=51s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=51s)
+
+**3. Steve Kerr — "It's a combination of film work and rhythm. No matter what you run offensively, it's always better." — Steve Kerr on the value of practice time for team development** [02:49](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=169s)
+
+Steve Kerr: "It's a combination of film work and rhythm. You can go over late-game stuff, you can go over ATOs that you want to run. No matter what you run offensively, it's always better if you can go through it with reps. The idea is when you do get some practice time, you cover some of the stuff that you wouldn't otherwise be able to cover. And that's true on the defensive side too, different schemes, different coverages. We had to change coverages several times last night because of the way the game was going, and we installed a coverage in the middle of the game that we hadn't practiced probably since training camp."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=169s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=169s)
+
+**4. Steve Kerr — "The game is much more fluid now and so it's more conceptual than it is pattern-based." — Steve Kerr on the shift from pattern-based to conceptual basketball** [04:01](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=241s)
+
+Steve Kerr: "We focus more on concepts and repeating concepts in our warmups and our actual practices or our light days like today. You're going over concepts constantly so that the players recognize those things. The old days you actually practiced patterns more often, maybe like an NFL team where you're actually running through plays. But the game is much more fluid now and so it's more conceptual than it is pattern-based."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=241s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=241s)
+
+**5. Steve Kerr — "I'm in favor of extending the NBA season calendar by a week." — Steve Kerr on the NBA schedule and the need for more practice time** [05:46](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=346s)
+
+Steve Kerr: "What I am in favor of is extending the calendar, the NBA season calendar by a week. You guys know I'd love to cut a few games, but that's not happening. But even if we started camp three or four days earlier and ended the regular season three or four days later, at least we could have more built-in days to work with. It's not an easy thing for the league, and I understand that."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=346s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=346s)
+
+**6. Steve Kerr — "Charles is one of the great stories of the early season. He's really established himself." — Steve Kerr on Charles Bassey's development and impact** [08:18](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=498s)
+
+Steve Kerr: "**Charles** is one of the great stories of the early season. A quarter of the way through, he's really established himself as our starting five. You see how skilled he is. He's got a great touch around the basket. He runs the floor, he can block shots. He made some really big defensive stops last night. He forced **Garland** into a tough shot late. **Draymond** came over and helped. That was a brilliant possession. I love what Bass is doing and his teammates love him. He's such a good guy and he wants it and he's really working hard and it's wonderful to see him flourishing."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=498s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=498s)
+
+**7. Charles Bassey — "Watching film and just working on the first four minutes of the game." — Charles Bassey on the importance of film study and correcting mistakes** [10:13](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=613s)
+
+Charles Bassey: "Obviously, like you said, man, just watching film and just working on the first four minutes of the game. That first four minutes yesterday was horrible. I had a couple turnovers myself, **Dre** and some of the other guys, so I just felt like, you know, just we just talked about that first four minutes and see what we could do better."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=613s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=613s)
+
+**8. Charles Bassey — "This is like our fortress, the Chase Center." — Charles Bassey on the Warriors' home-court advantage at Chase Center** [10:42](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=642s)
+
+Charles Bassey: "It's, even when the game was lost against **Memphis**, you saw it went down to the wire. So, you know, this is like our fortress, the Chase Center. We feel like, you know, any team that plays us out here, we should get a win, you know. And yeah, we still got to take your business on the road, that's the, you know, but yeah, I feel like this is our fortress."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=642s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=642s)
+
+**9. Charles Bassey — "It's a different offense because I think we know we're not doing the same offense." — Charles Bassey on the team's adaptation to a new offensive system** [11:36](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=696s)
+
+Charles Bassey: "It's actually a different offense because I think we know we're not doing the same offense we did when we started the season, you know. We had to switch some a little bit, you know, instead of, yeah, we switch some a little bit. Like you said, man, **Dre** at the four, me at the five, and the game, people got to understand me. The five-out don't mean, you know, me shooting threes and things like that. Just me starting from out, you know, outside the three-point line, rolling to the basket, or like getting guys wide open from the three-point line, then rolling, the other team helping, corner threes and stuff like that. But, oh, yeah, I mean, guys is, I feel like guys is getting used to this new offense. It's, it's a different energy to the guys, they love it, you know."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=696s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=696s)
+
+**10. Charles Bassey — "The league is a game of trust, you know. When a coach trusts you, he's going to play you." — Charles Bassey on the trust and opportunity he's found with the Warriors** [13:34](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=814s)
+
+Charles Bassey: "It feels great, man. Like you said, man, the league is a game of trust, you know. When a coach trusts you, he's going to play you and he knows what you you bring to the team in and out every day and every night. And, you know, just what you do consistently with the team and stuff. I mean, it's been great, you know. Going back to my career, I never get so many much minutes in a row in a game, talk less of getting like 20 minutes in a row. Most I even would get in a row is two games. So it's like, just, like I said, man, this is the year where I feel like I've been, I played almost every game apart from the first two game I missed due to my tendinitis, but, um, but yeah, man, I feel like since then I've been been playing and it's, it's been great, man, uh, playing with these guys, you know, with **Dre**, um, it's, it's, it's been, it's been good. I love it."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=814s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=814s)
+
+**11. Charles Bassey — "I just feel like he understands it, you know. He's a tall dude, he's 6'9." — Charles Bassey on his pick-and-roll chemistry with Yaxel** [14:28](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=868s)
+
+Charles Bassey: "I mean, I don't know, you guys have **Yaxel**, I've seen you guys have **Yaxel** so many questions about that. So, I mean, I just feel like he understands it, you know. He's a tall dude, he's 6'9. He knows perfectly where to put the pass at, you know, and, uh, he's a willing passer. He plays the game the right way, even, I mean, the pass he gave **Gee** yesterday to to get the, uh, to win the game, I mean, he plays the game the right way. He's a willing passer and he's, and he's willing to lane, too, you know. Sometimes even sometimes when he pass me the ball, he's like, he asks me like, yo, was it, should I bounce pass that? I know we talk about this stuff. It's in like, we just out there just playing. We practicing in practice and stuff like that. So, I mean, we got our lookups together, uh, we talked about stuff like that. So, I mean, it's not a, it's not rocket science that we have this connection. It's, uh, we we worked on the we worked on that."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=868s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=868s)
+
+**12. Charles Bassey — "Having Jimmy out there, you think he's he's on the court playing, man, you know." — Charles Bassey on Jimmy's leadership and energy on the bench** [15:31](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=931s)
+
+Charles Bassey: "Man, like I said, man, having **Jimmy** out there, you think he's he's on the court playing, man, you know. He talks a lot, um, you know, give the guys energy and stuff, you know. He's, I mean, you won't even think he's injured right now, but he's a, he's involved every time and, you know, practice, non-practice, weight room, everything, though. You could know, you know, when you hear **Jimmy**, you know he's around. Uh, he's loud, you know, talks to guys, helps guys and stuff like that. He helps me out, so, I mean, it's, uh, you know, he's, he's, he always makes, he always talks to me like, bro, you're Nigeria, he's like, I'm from Senegal, you know. I'm like, he thinks he's Senegalese. So, I mean, we just we just make talk, make fun jokes about that, but yeah, he's, he's fun to be around for sure."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=931s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=931s)
+
+**13. Georges Niang — "We still manufactured ways to win the game and I think that says so much about our support." — Georges Niang on the team's resilience and finding ways to win** [19:05](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=1145s)
+
+Georges Niang: "It was a good practice because we got to go over things that, you know, we really have been trying to harp on and work on and show the good stuff. And even though, um, we didn't exactly come out to the best start, we still manufactured ways to win the game and I think that says so much about our support staff, our team, our coaching staff, and how things may not be going right and sometimes they never go right in this league, but you find a way to get it done and it may not be the prettiest, but at the end of the day, it's not how, it's how many."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=1145s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=1145s)
+
+**18. Georges Niang — "Draymond brings it like with his attitude, his cerebralness, his toughness." — Georges Niang on Draymond's unique leadership and impact** [26:53](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=1613s)
+
+Georges Niang: "That's tough because **Draymond** brings it like with his attitude, his cerebralness, his toughness. I mean, brain-wise, I I've been around guys that are that smart and know what's going on, but, uh, you talk about someone that can, uh, bring out the best in you with his intensity, his attitude, his, uh, I don't give an F, you know. That that that kind of like gives you motivation as a, as a competitor, as a team. Um, so cerebral-wise, for sure, but all the other intangibles that tie into the cerebralness, I think he's in his own category. Well, I know he's in his own category from what I've seen."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=1613s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=1613s)
+
+**21. Georges Niang — "the fact that he saw Gee open and was able to put his ego aside" — Yaxel shows maturity and leadership beyond his rookie years** [30:11](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=1811s)
+
+Georges Niang: "We have given **Yaxel** a lot of responsibility and we have a lot of expectation for him. But for him to come off that and be the unselfish teammate that he has to then pass the ball for us to win the game like that, that should really be something that this organization, this fan base, you guys should be thrilled to see because you have someone that, sure, if he took the shot, nobody would have said anything. But the fact that he saw **Gee** open and was able to put his ego aside and was like, this is the right play to make. That's the type of stuff that you see in guys like **Steph**, that type of leadership. Having that type of humility and humbleness leads to good things and it's kind of what this whole thing is about when you're building a team."
+
+[https://www.youtube.com/watch?v=4ecy-JKWT9U&t=1811s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=1811s)
+
+---
+
+## Santi Aldama Postgame Interview | Dallas Mavericks vs. Boston Celtics — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=CY46h47-jUA](https://www.youtube.com/watch?v=CY46h47-jUA)
+
+_Speakers identified: Santi Aldama, Unidentified speaker_
+
+**1. Santi Aldama — "I think we've emphasized taking care of the ball and I think that's what's got us in this winning streak." — Santi Aldama on the importance of ball security during winning streaks** [00:00](https://www.youtube.com/watch?v=CY46h47-jUA&t=0s)
+
+**Unidentified speaker:** "You had 24 turnovers tonight, a hard difference to win a game with that many turnovers."
+
+**Santi Aldama:** "Yeah, I mean it's very hard, almost impossible, when you just give the ball to the other team without a chance of shooting. I think we've emphasized taking care of the ball and I think that's what's got us in this winning streak and we didn't take care of it tonight, so we know what to do."
+
+[https://www.youtube.com/watch?v=CY46h47-jUA&t=0s](https://www.youtube.com/watch?v=CY46h47-jUA&t=0s)
+
+**2. Santi Aldama — "I felt like there was a lot of space so just taking advantage of it." — Santi Aldama on his aggressive performance and finding space on the court** [00:22](https://www.youtube.com/watch?v=CY46h47-jUA&t=22s)
+
+**Unidentified reporter:** "Let's talk about your performance tonight, 17 points in 20 minutes. What did you see out there in particular?"
+
+**Santi Aldama:** "Same as always, just being aggressive and taking advantage of the opportunity to do what I do. I felt like there was a lot of space so just taking advantage of it."
+
+[https://www.youtube.com/watch?v=CY46h47-jUA&t=22s](https://www.youtube.com/watch?v=CY46h47-jUA&t=22s)
+
+**3. Santi Aldama — "Just trying to get into game shape and making the most out of my minutes." — Santi Aldama on working back from injury and finding game shape** [00:37](https://www.youtube.com/watch?v=CY46h47-jUA&t=37s)
+
+**Unidentified reporter:** "What has it been like for you this season just trying to work your way back from the injury and obviously not getting a consistent flow of playing time?"
+
+**Santi Aldama:** "It's been hard. Obviously I feel pretty good, my body feels good. So just trying to get into game shape and making the most out of my minutes, just doing what I've always done. Just trying to take it one day at a time."
+
+[https://www.youtube.com/watch?v=CY46h47-jUA&t=37s](https://www.youtube.com/watch?v=CY46h47-jUA&t=37s)
+
+**4. Santi Aldama — Santi Aldama on the versatility of playing alongside bigs** [01:01](https://www.youtube.com/watch?v=CY46h47-jUA&t=61s)
+
+**Unidentified speaker:** "How do you feel playing alongside another big and having another big and gap and sometimes when we're in the paint?"
+
+**Santi Aldama:** "Great. I think that's what I've done in the past with others, just playing with four or five, me, **PJ**, Gaff, and getting some minutes together. I think it's been good, we can play big, we're versatile, so I think it just opens up a lot in the basketball court and it's very hard to guard for other teams."
+
+[https://www.youtube.com/watch?v=CY46h47-jUA&t=61s](https://www.youtube.com/watch?v=CY46h47-jUA&t=61s)
+
+**5. Santi Aldama — "We've done a good job lately of coming together and kind of regrouping." — Santi Aldama on the team's need to regroup after falling behind** [01:25](https://www.youtube.com/watch?v=CY46h47-jUA&t=85s)
+
+**Unidentified reporter:** "You guys were down 10 with about three minutes to go in the second quarter. What did you see that happened?"
+
+**Santi Aldama:** "We hit adversity, they went on a run. That happens in NBA games. I think we've done a good job lately of coming together and kind of regrouping. Phoenix was a great example of that and today we just didn't come back together as a group, so we just got to learn from that. You got to be able to take several punches and come back from it."
+
+[https://www.youtube.com/watch?v=CY46h47-jUA&t=85s](https://www.youtube.com/watch?v=CY46h47-jUA&t=85s)
+
+**6. Santi Aldama — "Health-wise I'm 100%, so just the more reps I get the better I feel." — Santi Aldama on his health status after a long recovery** [01:56](https://www.youtube.com/watch?v=CY46h47-jUA&t=116s)
+
+**Unidentified reporter:** "After a long time recovery, how close do you think you are getting to your best form?"
+
+**Santi Aldama:** "Health-wise I'm 100%, so just the more reps I get the better I feel."
+
+[https://www.youtube.com/watch?v=CY46h47-jUA&t=116s](https://www.youtube.com/watch?v=CY46h47-jUA&t=116s)
+
+**7. Santi Aldama — "NBA basketball is similar, you know, fast-paced, a lot of open, open court." — Santi Aldama on the differences between playing in Memphis and Dallas** [02:11](https://www.youtube.com/watch?v=CY46h47-jUA&t=131s)
+
+**Unidentified reporter:** "What do you think are the differences between playing here and playing in Memphis?"
+
+**Santi Aldama:** "It's very different, just different styles, but at the end of the day NBA basketball is similar, you know, fast-paced, a lot of open, open court. Great teammates, always playing with good players, there's a lot of opportunities for everything, so just learning how to play with the guys and taking the best shot available at all times."
+
+[https://www.youtube.com/watch?v=CY46h47-jUA&t=131s](https://www.youtube.com/watch?v=CY46h47-jUA&t=131s)
+
+**8. Santi Aldama — "When you play with guys that have that much gravity, it helps a lot." — Santi Aldama on his shooting volume and evaluation of his performance** [02:39](https://www.youtube.com/watch?v=CY46h47-jUA&t=159s)
+
+**Unidentified reporter:** "Been known as a volume three-point shooter for a lot of your career. What have you made of the looks that you've got so far this season and how would you evaluate your shooting thus far?"
+
+**Santi Aldama:** "Shots haven't been going in, small sample size too, so don't really take much stock in that. But yeah, easy looks. When you play with guys that have that much gravity, it helps a lot, so I feel like if I get an open shot, every time it's going in, so the more I take, the better."
+
+[https://www.youtube.com/watch?v=CY46h47-jUA&t=159s](https://www.youtube.com/watch?v=CY46h47-jUA&t=159s)
+
+---
+
+## Georges Niang details Draymond Green’s value to Warriors | NBC Sports BA — *Golden State Warriors*
+
+Source: [https://www.youtube.com/watch?v=H_mvkA5qwcM](https://www.youtube.com/watch?v=H_mvkA5qwcM)
+
+_Speakers identified: Georges Niang_
+
+**1. Georges Niang — "you have someone that has the spirit and the toughness to will your defense to get stops" — Draymond Green's defensive leadership and intensity for the Warriors** [01:03](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=63s)
+
+Georges Niang: "You have someone that has the spirit and the toughness to will your defense to get stops. The Clippers had 44 points in the second half and 19 in the fourth quarter. What really stood out to me last game was **Draymond Green** was pressuring **Brandon Ingram** at half court. As **Brandon Ingram** is turning his back, Draymond is looking to see how many team fouls we have. That puts in his mind how aggressive he can be while **Brandon Ingram** is driving. Then you see how aggressive he got, **Brandon Ingram** shoots that fall away. Having someone that is going to go to those extreme limits to anchor your defense to make it the best that it can be, it starts there."
+
+[https://www.youtube.com/watch?v=H_mvkA5qwcM&t=63s](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=63s)
+
+**2. Georges Niang — "when you see that as a teammate, as a competitor, that amplifies the DeAnthony Meltons, the Gary Paytons" — Draymond Green's impact on teammates' defensive intensity** [01:50](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=110s)
+
+Georges Niang: "When you see that as a teammate, as a competitor, that amplifies the **DeAnthony Melton**s, the **Gary Payton**s, the **Charles Bassey**s. Those guys see how on it he is and what he has to go through every day to get ready for a game that it almost makes you want to be more competitive than you already naturally are."
+
+[https://www.youtube.com/watch?v=H_mvkA5qwcM&t=110s](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=110s)
+
+**3. Georges Niang — "But there is no metric for that." — Draymond Green's defensive impact and lack of recognition** [03:00](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=180s)
+
+**Unidentified reporter:** "If you see the fear that he instills in every, he never gets brought up into actions. Guys that are supposed to ISO don't ISO him. They go and pass the ball and set screens. Do you know what that does for everyone else's confidence?"
+
+**Georges Niang:** "But there is no metric for that. So then someone that doesn't understand the metrics and the small things that go into winning games because all he is is just watching stats, those things don't matter because what he contributes to allows me to be me, Steph to be Steph, DeAnthony to be DeAnthony, Yax to be Yax."
+
+[https://www.youtube.com/watch?v=H_mvkA5qwcM&t=180s](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=180s)
+
+**4. Georges Niang — "the way Charles Bassey is able to get behind as a roller and catch lobs" — Warriors' starting lineup development and team chemistry** [05:05](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=305s)
+
+Georges Niang: "The way **Charles Bassey** is able to get behind as a roller and catch lobs. I know he missed a couple, but it is the fact that we are getting to those. We are still figuring out the nuances, but you look at the pluses from last night. **Draymond Green** makes two threes. **Charles Bassey** could have had 20 and 10 if those go in. Those are real numbers as your starting center. **DeAnthony Melton** did a great job of facilitating. Brandon and our pods and Yax have done a phenomenal job of carrying the scoring load. We haven't had a lot of time to work with that group and the amount of practices we haven't really had enough."
+
+[https://www.youtube.com/watch?v=H_mvkA5qwcM&t=305s](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=305s)
+
+**5. Georges Niang — "he is just so dialed in and pouring into the team" — Jimmy Butler's selflessness and leadership on the Warriors** [06:15](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=375s)
+
+Georges Niang: "He has been phenomenal. You talk about a guy that could be focusing on a contract year for him and he could be focusing on himself and wanting to get back and prove so many people wrong. But I think he is just so dialed in and pouring into the team. When you have someone that is just so selfless and is willing to give advice, I told someone last time we were in here, I texted him and he asked me, well, what can I do for you? Thanks for reaching out, but what can I do for you? It is like you don't have to do anything for me, but he is always around, always communicating, always bringing joy and energy."
+
+[https://www.youtube.com/watch?v=H_mvkA5qwcM&t=375s](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=375s)
+
+**6. Georges Niang — "Steve has like this attitude that I would say is not militant, but it is just like" — Steve Kerr's focused coaching style and team management** [07:18](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=438s)
+
+Georges Niang: "Steve has like this attitude that I would say is not militant, but it is just like, hey, we are here today and we are going to focus on this. Other than giving us the weekly schedule of when we are off and what type of practices we are having, Steve is so in the moment of what we are doing now. Am I looking forward to having **Jimmy Butler** back? Yeah, of course. But we are so sometimes I forget our record because we are so caught up in the every day and how we are trying to get better."
+
+[https://www.youtube.com/watch?v=H_mvkA5qwcM&t=438s](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=438s)
+
+**7. Georges Niang — "the game is getting real fast. I don't think players want to take less money" — NBA schedule length and the trade-off of back-to-back games** [09:17](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=557s)
+
+Georges Niang: "The game is getting real fast. I don't think players want to take less money. So it is like gambling, it is a risk-reward. Do you want to play less games, take less money, or have the opportunity to have more money but also have a chance of injury? I am really close with Tyrese Haliburton and he put this in great form. He said if I didn't play Game 7 because I am hurt, do you know how much it would be for me to walk around Indiana and have people look at me like, you didn't really give it your all?"
+
+[https://www.youtube.com/watch?v=H_mvkA5qwcM&t=557s](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=557s)
+
+**8. Georges Niang — "the play was to try and get something to him in the paint" — Yax's defensive instincts and selfless playmaking** [11:05](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=665s)
+
+Georges Niang: "The play was to try and get something to him in the paint. But he saw that from what I saw with **Brook Lopez**, there were too many guys in there. They were looking like they were going to attack the ball as soon as it went in. So he came up I think the lane and then as I got him the ball, he did something that is very impressive, especially as a rookie. As soon as he caught it, he spun off. A lot of guys will hold and try and get their bearings and look and then that is when the defense and you have to shoot a messed up shot. So when he instinctively turned and started putting pressure going downhill, you saw what **Chris Dunn** did. Obviously **Gee** is funk master cutter. So he does what he does, **Gee** is always cutting. We have given **Yax** a lot of responsibility and we have a lot of expectation for him. But for him to come off that and be the unselfish teammate that he has to then pass the ball for us to win the game, that should really be something that this organization, this fan base, you guys should be thrilled to see."
+
+[https://www.youtube.com/watch?v=H_mvkA5qwcM&t=665s](https://www.youtube.com/watch?v=H_mvkA5qwcM&t=665s)
+
+---
+
+## Cooper Flagg Postgame Interview | Dallas Mavericks vs. Boston Celtics — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=Qc5JvWuTtCY](https://www.youtube.com/watch?v=Qc5JvWuTtCY)
+
+_Speakers identified: Cooper Flagg, Unidentified speaker_
+
+**1. Cooper Flagg — "It's tough, obviously it's hard to win, you can't take care of the ball." — Cooper Flagg on the impact of high turnover rates** [00:00](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=0s)
+
+**Unidentified reporter:** "You had 24 turnovers. How difficult is it to win a game when you turn the ball over that many times?"
+
+**Cooper Flagg:** "It's tough, obviously it's hard to win, you can't take care of the ball. We gave them a lot of points off turnovers."
+
+[https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=0s](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=0s)
+
+**2. Cooper Flagg — "They're just good in the gaps, they're good at stretching the floor." — Cooper Flagg on the Celtics' ability to exploit gaps** [00:12](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=12s)
+
+**Unidentified reporter:** "What are they doing in the paint in particular against you guys that you didn't see the last time you played them?"
+
+**Cooper Flagg:** "They're just good in the gaps, they're good at stretching the floor, making you play in small spaces and making the right reads. So we've got to do a better job."
+
+[https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=12s](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=12s)
+
+**3. Cooper Flagg — "Dusty May said you were really fighting to try to get back." — Cooper Flagg on his emotional response during the game** [00:32](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=32s)
+
+**Unidentified reporter:** "It seemed like you were playing with a lot of emotion, maybe frustration. **Dusty May** said you were really fighting to try to get back. What was going on in the third?"
+
+**Cooper Flagg:** "We couldn't get stops. We came out really lackadaisical to start the third and didn't play with a lot of energy. Obviously, we started to make a little bit of a run, they called a timeout, had a couple of offensive fouls, and they hit a couple of threes, which kind of killed our momentum again."
+
+[https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=32s](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=32s)
+
+**4. Cooper Flagg — "They do a good job of getting hit and making it a foul." — Cooper Flagg on the challenge of defending the Celtics' perimeter** [01:00](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=60s)
+
+**Unidentified reporter:** "I guess one of the things that aren't going that way is the perimeter. How do you navigate that?"
+
+**Cooper Flagg:** "It's tough. We haven't seen a lot of that. We did a lot of the same things that we've been doing, being physical, a lot of the same actions, the same screens. They do a good job of getting hit and making it a foul. We've got to find ways to counteract that and we can't get six offensive screening turnovers."
+
+[https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=60s](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=60s)
+
+**5. Cooper Flagg — "I think we've fought really hard and tonight I thought we weren't as sharp." — Cooper Flagg on the team's performance 20 games in** [01:43](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=103s)
+
+**Unidentified reporter:** "You guys are at the 20-game mark here, a quarter of the way into the regular season. What do you think about what the team has shown these 20 games?"
+
+**Cooper Flagg:** "I think we've fought really hard and tonight I thought we weren't as sharp as we had been on our road trip before we left. So, try to get back to playing our brand of basketball and doing what we do."
+
+[https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=103s](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=103s)
+
+**6. Cooper Flagg — "Max has been good, you know, the last couple games obviously he's game ready." — Cooper Flagg on Max Christie's return to the lineup** [02:02](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=122s)
+
+**Unidentified reporter:** "**Max Christie** is someone you started with a lot last season. He was back in the starting lineup tonight, he made five threes. What'd you make of his performance?"
+
+**Cooper Flagg:** "Max has been good, you know, the last couple games obviously he's game ready. The start of the season he went through a little injury and he's getting back into his footing and finding his rhythm again. So he's got to keep knocking down shots and defending, and he's going to be a big piece for us."
+
+[https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=122s](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=122s)
+
+**7. Cooper Flagg — "Obviously Tatum's, you know, the head of the snake with Paul being out." — Cooper Flagg on the challenge of defending Jayson Tatum** [02:24](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=144s)
+
+**Unidentified reporter:** "What do you think is the most challenging part to defend them?"
+
+**Cooper Flagg:** "Just taking away the shooters. Obviously Tatum's, you know, the head of the snake with Paul being out. So I think we just got to do a better job of being in the gaps without giving up one pass, two pass threes."
+
+[https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=144s](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=144s)
+
+---
+
+## Ryan Rollins Postgame Media Availability | 11.30.26 — *Milwaukee Bucks*
+
+Source: [https://www.youtube.com/watch?v=SGtZgex7LHQ](https://www.youtube.com/watch?v=SGtZgex7LHQ)
+
+_Speakers identified: Ryan Rollins_
+
+**1. Ryan Rollins — "I think it's just our energy and our pace. I think the ball's moving, we're humming." — Ryan Rollins on team energy and offensive pace** [00:10](https://www.youtube.com/watch?v=SGtZgex7LHQ&t=10s)
+
+Ryan Rollins: "I think it's just our energy and our pace. I think the ball's moving, we're humming on offensive end. Even when the other team makes their runs, I think we're doing a good job of not letting that get to us and not letting that snowball into too much of a deficit on the other end or them getting back into the game if we're up. That's the main thing. I think it's just the spirit though, and then it flows on both sides of the ball for us."
+
+[https://www.youtube.com/watch?v=SGtZgex7LHQ&t=10s](https://www.youtube.com/watch?v=SGtZgex7LHQ&t=10s)
+
+<small>[Clip it](presserclips://clip?v=SGtZgex7LHQ&t=10&q=1) · [Send to Slack](presserclips://clip?v=SGtZgex7LHQ&t=10&q=1&slack=1)</small>
+
+**2. Ryan Rollins — "We have a fun group. Everybody likes each other. We have fun when we come to the gym." — Ryan Rollins on team chemistry and joyful spirit** [00:40](https://www.youtube.com/watch?v=SGtZgex7LHQ&t=40s)
+
+Ryan Rollins: "We have a fun group. Everybody likes each other. We have fun when we come to the gym. We have little sayings and little things that just keep the energy light and a joyful spirit. And I think right now it's just showing on the court. Everybody's playing together, we're moving the ball, we're excited for each other's success. I think that's the main thing, it's just the spirit."
+
+[https://www.youtube.com/watch?v=SGtZgex7LHQ&t=40s](https://www.youtube.com/watch?v=SGtZgex7LHQ&t=40s)
+
+<small>[Clip it](presserclips://clip?v=SGtZgex7LHQ&t=40&q=2) · [Send to Slack](presserclips://clip?v=SGtZgex7LHQ&t=40&q=2&slack=1)</small>
+
+**3. Ryan Rollins — "I've been consistent in the things I've been doing. The work will always show." — Ryan Rollins on his personal consistency and confidence** [01:22](https://www.youtube.com/watch?v=SGtZgex7LHQ&t=82s)
+
+Ryan Rollins: "I've been consistent in the things I've been doing. The work will always show. It's just early, it just wasn't going for me. Shots weren't falling, but I think now the shots are falling, so everything else is just showing and putting itself into place. The main thing is just sticking with the work that I do and being confident in myself."
+
+[https://www.youtube.com/watch?v=SGtZgex7LHQ&t=82s](https://www.youtube.com/watch?v=SGtZgex7LHQ&t=82s)
+
+<small>[Clip it](presserclips://clip?v=SGtZgex7LHQ&t=82&q=3) · [Send to Slack](presserclips://clip?v=SGtZgex7LHQ&t=82&q=3&slack=1)</small>
+
+**4. Ryan Rollins — "For the first three quarters we were just doing a good job of getting stops." — Ryan Rollins on closing out games with defensive stops** [02:10](https://www.youtube.com/watch?v=SGtZgex7LHQ&t=130s)
+
+Ryan Rollins: "For the first three quarters we were just doing a good job of getting stops. I think the fourth quarter they started to get going, they started making shots. But we had ourselves a lead at the time, we were up 20 I believe. So even when they went on their run and they were down five still, at that point it's all about just locking in, getting stops, and just executing on the offensive end, not turning the ball over, not letting them get double possessions, grabbing the rebounds and just playing the right way to finish the game."
+
+[https://www.youtube.com/watch?v=SGtZgex7LHQ&t=130s](https://www.youtube.com/watch?v=SGtZgex7LHQ&t=130s)
+
+<small>[Clip it](presserclips://clip?v=SGtZgex7LHQ&t=130&q=4) · [Send to Slack](presserclips://clip?v=SGtZgex7LHQ&t=130&q=4&slack=1)</small>
+
+---
+
+## Kel'el Ware Postgame Media Availability | 11.30.26 — *Milwaukee Bucks*
+
+Source: [https://www.youtube.com/watch?v=SzRucrLaqn4](https://www.youtube.com/watch?v=SzRucrLaqn4)
+
+_Speakers identified: Kel'el Ware, Unidentified speaker_
+
+**1. Kel'el Ware — "just continue playing the right way, sharing the ball, just shooting the shot when I'm open." — Kel'el Ware on his approach to starting and playing with energy** [00:16](https://www.youtube.com/watch?v=SzRucrLaqn4&t=16s)
+
+Kel'el Ware: "I would say the same thing I brought to the last game. Just continue playing the right way, sharing the ball, just shooting the shot when I'm open. It's just finishing down low, just playing with energy."
+
+[https://www.youtube.com/watch?v=SzRucrLaqn4&t=16s](https://www.youtube.com/watch?v=SzRucrLaqn4&t=16s)
+
+<small>[Clip it](presserclips://clip?v=SzRucrLaqn4&t=16&q=1) · [Send to Slack](presserclips://clip?v=SzRucrLaqn4&t=16&q=1&slack=1)</small>
+
+**2. Kel'el Ware — "we all see each other putting in the work. So it's not like we don't know what each other can do." — Kel'el Ware on the team's growing trust and work ethic** [00:36](https://www.youtube.com/watch?v=SzRucrLaqn4&t=36s)
+
+Kel'el Ware: "We all see each other putting in the work. So it's not like we don't know what each other can do. When it comes to being on the court, just trusting them. Just swinging the ball to them, we know when they're open and they're trusting they're going to knock down the shots. We all working. Eventually the tables got to turn and they got to pay off."
+
+[https://www.youtube.com/watch?v=SzRucrLaqn4&t=36s](https://www.youtube.com/watch?v=SzRucrLaqn4&t=36s)
+
+<small>[Clip it](presserclips://clip?v=SzRucrLaqn4&t=36&q=2) · [Send to Slack](presserclips://clip?v=SzRucrLaqn4&t=36&q=2&slack=1)</small>
+
+**3. Kel'el Ware — "he's a threat in itself. Any time he's driving down, he's able to shoot it from the three." — Kel'el Ware on Tyler Smith's offensive threat and playmaking** [01:21](https://www.youtube.com/watch?v=SzRucrLaqn4&t=81s)
+
+Kel'el Ware: "He's a threat in itself. Any time he's driving down, he's able to shoot it from the three. So just the fact that he's able to drive in and make people collapse and then he swings it out to us and just trust that we'll knock down the shot, I feel like it'll open up the offense way even more."
+
+[https://www.youtube.com/watch?v=SzRucrLaqn4&t=81s](https://www.youtube.com/watch?v=SzRucrLaqn4&t=81s)
+
+<small>[Clip it](presserclips://clip?v=SzRucrLaqn4&t=81&q=3) · [Send to Slack](presserclips://clip?v=SzRucrLaqn4&t=81&q=3&slack=1)</small>
+
+**4. Kel'el Ware — "he continues to be the leader, the vetting, just encouraging us to keep going with what we're doing." — Kel'el Ware on Miles Bridges' leadership role** [01:42](https://www.youtube.com/watch?v=SzRucrLaqn4&t=102s)
+
+Kel'el Ware: "He continues to be the leader, the vetting, just encouraging us to keep going with what we're doing."
+
+[https://www.youtube.com/watch?v=SzRucrLaqn4&t=102s](https://www.youtube.com/watch?v=SzRucrLaqn4&t=102s)
+
+<small>[Clip it](presserclips://clip?v=SzRucrLaqn4&t=102&q=4) · [Send to Slack](presserclips://clip?v=SzRucrLaqn4&t=102&q=4&slack=1)</small>
+
+**5. Kel'el Ware — "it was really no selfish plays, just finding the open person and like I said before, it all comes down to trust." — Kel'el Ware on the team's unselfish play and trust** [01:58](https://www.youtube.com/watch?v=SzRucrLaqn4&t=118s)
+
+Kel'el Ware: "It was really no selfish plays, just finding the open person and like I said before, it all comes down to trust. That's simple what it is."
+
+[https://www.youtube.com/watch?v=SzRucrLaqn4&t=118s](https://www.youtube.com/watch?v=SzRucrLaqn4&t=118s)
+
+<small>[Clip it](presserclips://clip?v=SzRucrLaqn4&t=118&q=5) · [Send to Slack](presserclips://clip?v=SzRucrLaqn4&t=118&q=5&slack=1)</small>
+
+**6. Kel'el Ware — "it was just more of me, you know, man-handling them and trying to get them better." — Kel'el Ware on his development during the off-season** [02:18](https://www.youtube.com/watch?v=SzRucrLaqn4&t=138s)
+
+**Unidentified speaker:** "You are such an explosive player and I was just wondering how much of that explosiveness comes from how your rookies pushed you in the off-season?"
+
+**Kel'el Ware:** "How my rookies pushed me? I feel like they could have done a better job. It was just more of me, you know, man-handling them and trying to get them better."
+
+[https://www.youtube.com/watch?v=SzRucrLaqn4&t=138s](https://www.youtube.com/watch?v=SzRucrLaqn4&t=138s)
+
+<small>[Clip it](presserclips://clip?v=SzRucrLaqn4&t=138&q=6) · [Send to Slack](presserclips://clip?v=SzRucrLaqn4&t=138&q=6&slack=1)</small>
+
+---
+
+## Tyler Herro Postgame Media Availability | 11.30.26 — *Milwaukee Bucks*
+
+Source: [https://www.youtube.com/watch?v=TeSjDrWWKms](https://www.youtube.com/watch?v=TeSjDrWWKms)
+
+_Speakers identified: Tyler Herro_
+
+**1. Tyler Herro — "we getting so many guys that contribute right now. I think we starting to share the ball" — Tyler Herro on the team's improved ball movement and contributions** [00:06](https://www.youtube.com/watch?v=TeSjDrWWKms&t=6s)
+
+Tyler Herro: "We getting so many guys that contribute right now. I think we starting to share the ball really well. Guys stepping up, the bench unit played really well tonight. We just got to continue to build off this."
+
+[https://www.youtube.com/watch?v=TeSjDrWWKms&t=6s](https://www.youtube.com/watch?v=TeSjDrWWKms&t=6s)
+
+<small>[Clip it](presserclips://clip?v=TeSjDrWWKms&t=6&q=1) · [Send to Slack](presserclips://clip?v=TeSjDrWWKms&t=6&q=1&slack=1)</small>
+
+**2. Tyler Herro — "I said at the beginning of the year we're going to be a completely different team" — Tyler Herro on building team trust and chemistry throughout the season** [00:24](https://www.youtube.com/watch?v=TeSjDrWWKms&t=24s)
+
+Tyler Herro: "I said at the beginning of the year we're going to be a completely different team by the end of it. Continue to build, continue to build trust, guys get more comfortable with each other. Just keep building."
+
+[https://www.youtube.com/watch?v=TeSjDrWWKms&t=24s](https://www.youtube.com/watch?v=TeSjDrWWKms&t=24s)
+
+<small>[Clip it](presserclips://clip?v=TeSjDrWWKms&t=24&q=2) · [Send to Slack](presserclips://clip?v=TeSjDrWWKms&t=24&q=2&slack=1)</small>
+
+**3. Tyler Herro — "Cools been telling me to pass the ball. He said I don't pass enough" — Tyler Herro on his playmaking and passing responsibilities** [01:05](https://www.youtube.com/watch?v=TeSjDrWWKms&t=65s)
+
+Tyler Herro: "Cools been telling me to pass the ball. He said I don't pass enough, so I'm trying to get him going a little bit. But I think don't get bored playing the right way. That's one thing I try to live by is just continuing to make the right play over and over again. Guys will make shots, sometimes guys will miss, but just continuing to make the right play, not getting bored with that, and the results will be the results."
+
+[https://www.youtube.com/watch?v=TeSjDrWWKms&t=65s](https://www.youtube.com/watch?v=TeSjDrWWKms&t=65s)
+
+<small>[Clip it](presserclips://clip?v=TeSjDrWWKms&t=65&q=3) · [Send to Slack](presserclips://clip?v=TeSjDrWWKms&t=65&q=3&slack=1)</small>
+
+**4. Tyler Herro — "the more that we can run guys to the rim, get guys out, play fast in transition" — Tyler Herro on the team's offensive strategy and cutting** [01:49](https://www.youtube.com/watch?v=TeSjDrWWKms&t=109s)
+
+Tyler Herro: "It's whatever instincts I feel out there. Sometimes I do a walk-in three, sometimes I hit the guys running. I think the more that we can run guys to the rim, get guys out, play fast in transition, that's how we can beat teams, and that'll eventually open the threes up even more."
+
+[https://www.youtube.com/watch?v=TeSjDrWWKms&t=109s](https://www.youtube.com/watch?v=TeSjDrWWKms&t=109s)
+
+<small>[Clip it](presserclips://clip?v=TeSjDrWWKms&t=109&q=4) · [Send to Slack](presserclips://clip?v=TeSjDrWWKms&t=109&q=4&slack=1)</small>
+
+**5. Tyler Herro — "it's the beauty of life in general. You just continue to stick with something over and over" — Tyler Herro on the growth and development of the team** [02:19](https://www.youtube.com/watch?v=TeSjDrWWKms&t=139s)
+
+Tyler Herro: "It's beautiful. It's the beauty of life in general. You just continue to stick with something over and over and over again and build the right habits, come in every day with the right mindset, and we'll continue to get better. I keep saying we're going to be a completely different team in two, three months from now. We just got to continue to do the right thing. It's fun. I like seeing all these young guys get new opportunities, continuing to build and grow, getting better every single day."
+
+[https://www.youtube.com/watch?v=TeSjDrWWKms&t=139s](https://www.youtube.com/watch?v=TeSjDrWWKms&t=139s)
+
+<small>[Clip it](presserclips://clip?v=TeSjDrWWKms&t=139&q=5) · [Send to Slack](presserclips://clip?v=TeSjDrWWKms&t=139&q=5&slack=1)</small>

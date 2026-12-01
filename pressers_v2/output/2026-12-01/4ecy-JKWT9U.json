@@ -1,0 +1,784 @@
+{
+  "video_title": "Steve Kerr, Warriors recap Clippers win, share injury updates | NBC Sports BA",
+  "speakers_seen": [
+    "Steve Kerr",
+    "Charles Bassey",
+    "Georges Niang"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Steve Kerr",
+      "timestamp": "00:00",
+      "summary_phrase": "Steve Kerr on the Warriors' late-game execution and spacing",
+      "names_mentioned": [
+        "Yaxel",
+        "Gee"
+      ],
+      "excerpt": "The spacing on the play was great, the guys got to their spots.",
+      "quote": "What was good about it was the spacing on the play was great, the guys got to their spots. And then just the instinct of both Yaxel and Gee to make the plays that they did. It's really fun as a coach to watch that when guys execute under pressure, when the defense is doing something a little different, and you have to adjust on the fly.",
+      "start_seconds": 0,
+      "end_seconds": 26,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Steve Kerr on late game execution: The spacing was great and the guys got to their spots. It is really fun as a coach to watch that when guys execute under pressure and you have to adjust on the fly.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr discusses the team's late-game execution and the decision-making of his players during a recent win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Steve Kerr",
+      "timestamp": "00:51",
+      "summary_phrase": "Steve Kerr on Jimmy's injury recovery and team integration",
+      "names_mentioned": [
+        "Jimmy",
+        "Moses",
+        "Armando",
+        "Andor",
+        "Rick"
+      ],
+      "excerpt": "We don't want Jimmy to have to come back and save us.",
+      "quote": "He's getting his work in every day with Armando and Andor Rick. He looks great. I saw him on the training table today. I think he looks really good and he's feeling good and heading in a really good direction. But he's still a ways away, but good progress. We're trying to lay the foundation for the rest of the season. We don't want Jimmy to have to come back and save us, and same with Moses. We want them to be able to come back and augment what we're already doing and be able to build on the foundation that's being laid.",
+      "start_seconds": 51,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Steve Kerr provides an update on Jimmy: He is making good progress but is still a ways away. We do not want him to have to come back and save us. We want him to augment what we are already doing.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jimmy",
+          "Moses"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Steve Kerr provides an update on the injury recovery progress of Jimmy and Moses.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Steve Kerr",
+      "timestamp": "02:49",
+      "summary_phrase": "Steve Kerr on the value of practice time for team development",
+      "names_mentioned": [],
+      "excerpt": "It's a combination of film work and rhythm. No matter what you run offensively, it's always better.",
+      "quote": "It's a combination of film work and rhythm. You can go over late-game stuff, you can go over ATOs that you want to run. No matter what you run offensively, it's always better if you can go through it with reps. The idea is when you do get some practice time, you cover some of the stuff that you wouldn't otherwise be able to cover. And that's true on the defensive side too, different schemes, different coverages. We had to change coverages several times last night because of the way the game was going, and we installed a coverage in the middle of the game that we hadn't practiced probably since training camp.",
+      "start_seconds": 169,
+      "end_seconds": 212,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Steve Kerr on the value of practice: You can go over late game stuff and ATOs, but it is always better if you can go through it with reps. We installed a coverage in the middle of the game that we had not practiced since training camp.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr explains the importance of practice time for implementing defensive schemes and offensive rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Steve Kerr",
+      "timestamp": "04:01",
+      "summary_phrase": "Steve Kerr on the shift from pattern-based to conceptual basketball",
+      "names_mentioned": [],
+      "excerpt": "The game is much more fluid now and so it's more conceptual than it is pattern-based.",
+      "quote": "We focus more on concepts and repeating concepts in our warmups and our actual practices or our light days like today. You're going over concepts constantly so that the players recognize those things. The old days you actually practiced patterns more often, maybe like an NFL team where you're actually running through plays. But the game is much more fluid now and so it's more conceptual than it is pattern-based.",
+      "start_seconds": 241,
+      "end_seconds": 268,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Steve Kerr on the evolution of the game: The old days you practiced patterns like an NFL team. The game is much more fluid now and so it is more conceptual than it is pattern based.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr discusses the shift in modern NBA coaching toward conceptual basketball rather than rigid pattern-based plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Steve Kerr",
+      "timestamp": "05:46",
+      "summary_phrase": "Steve Kerr on the NBA schedule and the need for more practice time",
+      "names_mentioned": [
+        "Raymond"
+      ],
+      "excerpt": "I'm in favor of extending the NBA season calendar by a week.",
+      "quote": "What I am in favor of is extending the calendar, the NBA season calendar by a week. You guys know I'd love to cut a few games, but that's not happening. But even if we started camp three or four days earlier and ended the regular season three or four days later, at least we could have more built-in days to work with. It's not an easy thing for the league, and I understand that.",
+      "start_seconds": 346,
+      "end_seconds": 375,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Steve Kerr on the NBA schedule: I am in favor of extending the calendar by a week. Even if we started camp three or four days earlier and ended the regular season three or four days later, we could have more built in days to work with.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr shares his opinion on the NBA schedule and his desire for more practice time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Steve Kerr",
+      "timestamp": "08:18",
+      "summary_phrase": "Steve Kerr on Charles Bassey's development and impact",
+      "names_mentioned": [
+        "Charles",
+        "Garland",
+        "Draymond"
+      ],
+      "excerpt": "Charles is one of the great stories of the early season. He's really established himself.",
+      "quote": "Charles is one of the great stories of the early season. A quarter of the way through, he's really established himself as our starting five. You see how skilled he is. He's got a great touch around the basket. He runs the floor, he can block shots. He made some really big defensive stops last night. He forced Garland into a tough shot late. Draymond came over and helped. That was a brilliant possession. I love what Bass is doing and his teammates love him. He's such a good guy and he wants it and he's really working hard and it's wonderful to see him flourishing.",
+      "start_seconds": 498,
+      "end_seconds": 539,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Steve Kerr on Charles Bassey: He is one of the great stories of the early season. He has really established himself as our starting five. He is skilled, he runs the floor, and he can block shots.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Charles Bassey",
+          "Draymond",
+          "Garland"
+        ],
+        "teams": [
+          "GSW",
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Steve Kerr praises Charles Bassey's development and impact as the team's starting center.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Charles Bassey",
+      "timestamp": "10:13",
+      "summary_phrase": "Charles Bassey on the importance of film study and correcting mistakes",
+      "names_mentioned": [
+        "Dre"
+      ],
+      "excerpt": "Watching film and just working on the first four minutes of the game.",
+      "quote": "Obviously, like you said, man, just watching film and just working on the first four minutes of the game. That first four minutes yesterday was horrible. I had a couple turnovers myself, Dre and some of the other guys, so I just felt like, you know, just we just talked about that first four minutes and see what we could do better.",
+      "start_seconds": 613,
+      "end_seconds": 637,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Charles Bassey on the team's slow starts: We just talked about that first four minutes and see what we could do better. We have to watch film and work on the first four minutes of the game.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dre"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Charles Bassey discusses the importance of film study to correct early-game mistakes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Charles Bassey",
+      "timestamp": "10:42",
+      "summary_phrase": "Charles Bassey on the Warriors' home-court advantage at Chase Center",
+      "names_mentioned": [
+        "Memphis"
+      ],
+      "excerpt": "This is like our fortress, the Chase Center.",
+      "quote": "It's, even when the game was lost against Memphis, you saw it went down to the wire. So, you know, this is like our fortress, the Chase Center. We feel like, you know, any team that plays us out here, we should get a win, you know. And yeah, we still got to take your business on the road, that's the, you know, but yeah, I feel like this is our fortress.",
+      "start_seconds": 642,
+      "end_seconds": 670,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Charles Bassey on playing at home: This is like our fortress, the Chase Center. We feel like any team that plays us out here, we should get a win.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Charles Bassey reflects on the team's home-court advantage at the Chase Center.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Charles Bassey",
+      "timestamp": "11:36",
+      "summary_phrase": "Charles Bassey on the team's adaptation to a new offensive system",
+      "names_mentioned": [
+        "Dre"
+      ],
+      "excerpt": "It's a different offense because I think we know we're not doing the same offense.",
+      "quote": "It's actually a different offense because I think we know we're not doing the same offense we did when we started the season, you know. We had to switch some a little bit, you know, instead of, yeah, we switch some a little bit. Like you said, man, Dre at the four, me at the five, and the game, people got to understand me. The five-out don't mean, you know, me shooting threes and things like that. Just me starting from out, you know, outside the three-point line, rolling to the basket, or like getting guys wide open from the three-point line, then rolling, the other team helping, corner threes and stuff like that. But, oh, yeah, I mean, guys is, I feel like guys is getting used to this new offense. It's, it's a different energy to the guys, they love it, you know.",
+      "start_seconds": 696,
+      "end_seconds": 752,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Charles Bassey on the new offense: It is a different energy. The five out does not mean me shooting threes. It is me starting outside the three point line, rolling to the basket, or getting guys wide open.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dre"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Charles Bassey explains the team's transition to a new offensive system and his role within it.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Charles Bassey",
+      "timestamp": "13:34",
+      "summary_phrase": "Charles Bassey on the trust and opportunity he's found with the Warriors",
+      "names_mentioned": [
+        "Dre"
+      ],
+      "excerpt": "The league is a game of trust, you know. When a coach trusts you, he's going to play you.",
+      "quote": "It feels great, man. Like you said, man, the league is a game of trust, you know. When a coach trusts you, he's going to play you and he knows what you you bring to the team in and out every day and every night. And, you know, just what you do consistently with the team and stuff. I mean, it's been great, you know. Going back to my career, I never get so many much minutes in a row in a game, talk less of getting like 20 minutes in a row. Most I even would get in a row is two games. So it's like, just, like I said, man, this is the year where I feel like I've been, I played almost every game apart from the first two game I missed due to my tendinitis, but, um, but yeah, man, I feel like since then I've been been playing and it's, it's been great, man, uh, playing with these guys, you know, with Dre, um, it's, it's, it's been, it's been good. I love it.",
+      "start_seconds": 814,
+      "end_seconds": 883,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Charles Bassey on his role: The league is a game of trust. When a coach trusts you, he is going to play you. I never got so many minutes in a row in my career, so it has been great playing with these guys.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dre"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Charles Bassey discusses the trust he has found with the coaching staff and his increased playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Charles Bassey",
+      "timestamp": "14:28",
+      "summary_phrase": "Charles Bassey on his pick-and-roll chemistry with Yaxel",
+      "names_mentioned": [
+        "Yaxel",
+        "Gee"
+      ],
+      "excerpt": "I just feel like he understands it, you know. He's a tall dude, he's 6'9.",
+      "quote": "I mean, I don't know, you guys have Yaxel, I've seen you guys have Yaxel so many questions about that. So, I mean, I just feel like he understands it, you know. He's a tall dude, he's 6'9. He knows perfectly where to put the pass at, you know, and, uh, he's a willing passer. He plays the game the right way, even, I mean, the pass he gave Gee yesterday to to get the, uh, to win the game, I mean, he plays the game the right way. He's a willing passer and he's, and he's willing to lane, too, you know. Sometimes even sometimes when he pass me the ball, he's like, he asks me like, yo, was it, should I bounce pass that? I know we talk about this stuff. It's in like, we just out there just playing. We practicing in practice and stuff like that. So, I mean, we got our lookups together, uh, we talked about stuff like that. So, I mean, it's not a, it's not rocket science that we have this connection. It's, uh, we we worked on the we worked on that.",
+      "start_seconds": 868,
+      "end_seconds": 941,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Charles Bassey on his chemistry with Yaxel: He is a tall dude, he is 6 9. He knows perfectly where to put the pass at and he is a willing passer. It is not rocket science that we have this connection, we worked on that.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Yaxel",
+          "Gee"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Charles Bassey describes his pick-and-roll chemistry and communication with Yaxel.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Charles Bassey",
+      "timestamp": "15:31",
+      "summary_phrase": "Charles Bassey on Jimmy's leadership and energy on the bench",
+      "names_mentioned": [
+        "Jimmy"
+      ],
+      "excerpt": "Having Jimmy out there, you think he's he's on the court playing, man, you know.",
+      "quote": "Man, like I said, man, having Jimmy out there, you think he's he's on the court playing, man, you know. He talks a lot, um, you know, give the guys energy and stuff, you know. He's, I mean, you won't even think he's injured right now, but he's a, he's involved every time and, you know, practice, non-practice, weight room, everything, though. You could know, you know, when you hear Jimmy, you know he's around. Uh, he's loud, you know, talks to guys, helps guys and stuff like that. He helps me out, so, I mean, it's, uh, you know, he's, he's, he always makes, he always talks to me like, bro, you're Nigeria, he's like, I'm from Senegal, you know. I'm like, he thinks he's Senegalese. So, I mean, we just we just make talk, make fun jokes about that, but yeah, he's, he's fun to be around for sure.",
+      "start_seconds": 931,
+      "end_seconds": 989,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Charles Bassey on Jimmy: He thinks he is Senegalese. We make fun jokes about that, but he is fun to be around. You would not even think he is injured right now, he is involved every time.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jimmy"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Charles Bassey highlights the leadership and energy Jimmy brings to the team despite being injured.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Georges Niang",
+      "timestamp": "19:05",
+      "summary_phrase": "Georges Niang on the team's resilience and finding ways to win",
+      "names_mentioned": [
+        "Gee"
+      ],
+      "excerpt": "We still manufactured ways to win the game and I think that says so much about our support.",
+      "quote": "It was a good practice because we got to go over things that, you know, we really have been trying to harp on and work on and show the good stuff. And even though, um, we didn't exactly come out to the best start, we still manufactured ways to win the game and I think that says so much about our support staff, our team, our coaching staff, and how things may not be going right and sometimes they never go right in this league, but you find a way to get it done and it may not be the prettiest, but at the end of the day, it's not how, it's how many.",
+      "start_seconds": 1145,
+      "end_seconds": 1189,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Georges Niang on winning: We manufactured ways to win the game and I think that says so much about our support staff. It may not be the prettiest, but at the end of the day, it is not how, it is how many.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Georges Niang discusses the team's resilience and ability to manufacture wins despite poor starts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Georges Niang",
+      "timestamp": "20:08",
+      "summary_phrase": "Georges Niang on Draymond's defensive intensity and leadership",
+      "names_mentioned": [
+        "Draymond",
+        "Brandon",
+        "Ingram",
+        "DeAnthony",
+        "Meltons",
+        "Gary",
+        "Paytons",
+        "Charles",
+        "Bass"
+      ],
+      "excerpt": "You have someone that has the spirit and the toughness to will your defense to get stops.",
+      "quote": "You have someone that has the spirit and the toughness to will your defense to get stops. I think the Clippers had 44 points in the second half and 19 in the fourth quarter. And you look at like what really stood out to me the last game was Draymond was pressuring Brandon Ingram at half court. And as Brandon Ingram is turning his back, Draymond is looking to see how many team fouls we have. So then that puts in his mind how aggressive he can be while Brandon Ingram is driving. And then you see how aggressive he got. Brandon Ingram shoots that fall away. And I just think having someone that is going to go to those extreme limits to anchor your defense to make it the best that it can be, like it starts there. And then when you see that as a teammate, as a competitor, that amplifies that and you have the DeAnthony Meltons, the Gary Paytons, the Charles Basses. Those guys see how on it he is and what he has to go through every day to get ready for a game that it almost like makes you want to be more competitive than you already naturally are.",
+      "start_seconds": 1208,
+      "end_seconds": 1287,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Georges Niang on Draymond Green: You have someone that has the spirit and the toughness to will your defense to get stops. Having someone that is going to go to those extreme limits to anchor your defense, it starts there.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Draymond",
+          "Brandon Ingram",
+          "DeAnthony Melton",
+          "Gary Payton",
+          "Charles Bassey"
+        ],
+        "teams": [
+          "GSW",
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Georges Niang praises Draymond's defensive intensity and leadership on the court.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "H_mvkA5qwcM",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Georges Niang",
+      "timestamp": "22:00",
+      "summary_phrase": "Georges Niang on the team's collective effort and individual roles",
+      "names_mentioned": [
+        "Draymond",
+        "Steph",
+        "DeAnthony",
+        "Meltons",
+        "Gary",
+        "Paytons",
+        "Charles",
+        "Bass",
+        "Yaxel"
+      ],
+      "excerpt": "Exactly. And this year I'm sure he's going to get it and there's 10 and he'll be the only one.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "At the end of the day like show someone some respect. Like we're talking about, I mean you can help me with this resume. How many times all defensive nine?"
+        },
+        {
+          "speaker": "Georges Niang",
+          "text": "Exactly. And this year I'm sure he's going to get it and there's 10 and he'll be the only one. So you mean to tell me that we're going to take that off the floor with like with all that he does defensively skill-wise, great 100%. But if you see the fear that he instills in every, he never gets brought up into actions. Guys that are supposed to ISO don't ISO him. They go and pass the ball and set screens. Like do you know what that does for everyone else's confidence? But there's no metric for that. So then someone, Johnny from Omaha, that doesn't understand the metrics and the small things that go into winning games because all he is is just watching, oh stats, this, oh PPP, you know, and it's like the those things don't matter because what he contributes to allows me to be me, Steph to be Steph, DeAnthony to be DeAnthony, Yaxel to be Yaxel. And he's good at vocalizing that, but also then having your back on the defensive end."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Georges Niang"
+      ],
+      "reporter_split": true,
+      "start_seconds": 1320,
+      "end_seconds": 1400,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "Georges Niang on Draymond Green: Guys that are supposed to ISO do not ISO him. They go and pass the ball and set screens. Do you know what that does for everyone else's confidence? But there is no metric for that.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Draymond",
+          "Steph",
+          "DeAnthony Melton",
+          "Yaxel"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Georges Niang defends Draymond's value to the team beyond traditional statistics.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "H_mvkA5qwcM",
+        "rank": 3
+      }
+    },
+    {
+      "speaker": "Georges Niang",
+      "timestamp": "23:45",
+      "summary_phrase": "Evaluating the effectiveness of the Warriors new starting lineup",
+      "names_mentioned": [
+        "Draymond",
+        "Charles",
+        "DeAnthony Melton",
+        "Brandon",
+        "Yaxel"
+      ],
+      "excerpt": "We're still figuring out the nuances, but you look at the pluses from last night.",
+      "quote": "I think that that lineup has some really good things for us. Even last night, the way Bass is able to get behind as a roller and catch lobs. I know he missed a couple, but it's the fact that we're getting to those. We're still figuring out the nuances, but you look at the pluses from last night. Draymond makes two threes, Charles could have had 20 and 10 if those go in. Those are real numbers as your starting center. DeAnthony Melton did a great job of facilitating, Brandon and our pods and Yaxel have done a phenomenal job of carrying the scoring load. We haven't had a lot of time to work with that group and the amount of practices, we haven't really had enough. With that being said, we've had a lot of variables shot at us and we still seem to prevail and move along. I know it's not perfection, but I think over time we'll be able to get it. But then over time we get some pretty good players back.",
+      "rank": 16,
+      "start_seconds": 1425,
+      "end_seconds": 1493,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Georges Niang on the new starting lineup: We are still figuring out the nuances. We have not had a lot of time to work with that group and the amount of practices, we have not really had enough.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Charles Bassey",
+          "Draymond",
+          "DeAnthony Melton",
+          "Brandon",
+          "Yaxel"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Georges Niang evaluates the effectiveness and potential of the team's new starting lineup.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "H_mvkA5qwcM",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Georges Niang",
+      "timestamp": "25:09",
+      "summary_phrase": "Georges Niang on Draymond's leadership and selflessness",
+      "names_mentioned": [
+        "Draymond",
+        "Jimmy"
+      ],
+      "excerpt": "He's just so dialed in and pouring into the team.",
+      "quote": "Oh, he's been phenomenal. Uh, you talk about a guy that, you know, like I said, could focus on, you know, it's a contract year for him and he could be focusing on himself and wanting to get back and prove so many, uh, people wrong. Um, but I think he's just so dialed in and pouring into the team. When you have someone that is just so selfless and is willing to give advice. I told someone, you know, last time we were in here, I I texted him and he asked me, well, what can I do for you? You know, thanks for reaching out, but what can I do for you? It's like, you don't have to do anything for me, but he's always around, always communicating, um, always bringing joy and energy. I think that's the the best part that I enjoy is I like to laugh. This game is is very serious and intense, so I like to enjoy myself and I think his ability to give advice to young guys and sometimes what he sees out there, you know, helps bring different ideas into us which help us, you know, win games.",
+      "start_seconds": 1509,
+      "end_seconds": 1585,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Georges Niang on Draymond Green: It is a contract year for him and he could be focusing on himself, but I think he is just so dialed in and pouring into the team. He is always bringing joy and energy.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Draymond"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "contracts",
+          "teammates"
+        ],
+        "context": "Georges Niang discusses Draymond's selfless leadership during a contract year.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "H_mvkA5qwcM",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Georges Niang",
+      "timestamp": "26:53",
+      "summary_phrase": "Georges Niang on Draymond's unique leadership and impact",
+      "names_mentioned": [
+        "Draymond"
+      ],
+      "excerpt": "Draymond brings it like with his attitude, his cerebralness, his toughness.",
+      "quote": "That's tough because Draymond brings it like with his attitude, his cerebralness, his toughness. I mean, brain-wise, I I've been around guys that are that smart and know what's going on, but, uh, you talk about someone that can, uh, bring out the best in you with his intensity, his attitude, his, uh, I don't give an F, you know. That that that kind of like gives you motivation as a, as a competitor, as a team. Um, so cerebral-wise, for sure, but all the other intangibles that tie into the cerebralness, I think he's in his own category. Well, I know he's in his own category from what I've seen.",
+      "start_seconds": 1613,
+      "end_seconds": 1656,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Georges Niang on Draymond Green: He brings it with his attitude, his cerebralness, and his I do not give an F. He is in his own category.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Draymond"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Georges Niang describes Draymond's unique leadership style and high basketball IQ.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Georges Niang",
+      "timestamp": "27:45",
+      "summary_phrase": "Georges Niang on the NBA schedule and the impact of back-to-backs",
+      "names_mentioned": [
+        "Tyrese",
+        "Halliburton"
+      ],
+      "excerpt": "I would be a fan of less back-to-backs, 100%.",
+      "quote": "I don't think players want to take less money. Um, so it's like gambling, right? It's it's a risk reward. Do you want to, you know, play less games, take less money, or have the opportunity to have more money, but also have a chance of injury, you know? Like I I so I'm really close with Tyrese Halliburton and he put this in great form. He said, we're sitting around, he said, if I was in, if this was, if I didn't play game seven because I was like, game six, my Achilles, or I'm hurt, um, do you know how much it would be for me to walk around Indiana and have people look at me like, uh, you didn't really give it your all, you know? And he was like, yes, it happened. I plant there and tried to give him my all game seven, I hurt myself. But at least I know I went out there and gave him my all and earned what I had. And, you know, sure, the schedule gets lengthy and tough and do I think there should be less back-to-backs? Probably. But, would I be more, want to rather end the season at the end of April and play 82 games? Probably. I don't know what where that puts the playoffs or or different things like that. I know there's a lot of TV things that go into this, but I think I would be a fan of less back-to-backs, 100%.",
+      "start_seconds": 1665,
+      "end_seconds": 1761,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Georges Niang on the NBA schedule: I do not think players want to take less money. It is like gambling. Do you want to play less games and take less money, or have the opportunity to have more money, but also have a chance of injury?",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Halliburton"
+        ],
+        "teams": [
+          "GSW",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Georges Niang discusses the trade-offs between player salary and the length of the NBA schedule.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "H_mvkA5qwcM",
+        "rank": 7
+      }
+    },
+    {
+      "speaker": "Georges Niang",
+      "timestamp": "30:11",
+      "summary_phrase": "Yaxel's impressive rookie instincts and decision-making in the paint",
+      "names_mentioned": [
+        "Brook Lopez",
+        "Chris Dunn",
+        "Gee",
+        "Yaxel"
+      ],
+      "excerpt": "As soon as he caught it, he spun off. A lot of guys will hold",
+      "quote": "So the play was to try and get something to him in the paint. But he saw that, well, from what I saw with Brook Lopez, is just there were too many guys in there like they were looking like they were going to attack the ball as soon as it went in. So he came up, I think the lane, and then as I got him the ball, he did something that like, instinctually is very impressive, especially as a rookie. As soon as he caught it, he spun off. A lot of guys will hold and try and get their bearings and look and then that's when the defense and you have to shoot a messed up shot. So when he instinctually turned and started putting pressure going downhill, you saw what Chris Dunn did. Obviously Gee is funk master cutter. So he does what he does, Gee is always cutting.",
+      "rank": 20,
+      "start_seconds": 1811,
+      "end_seconds": 1870,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Georges Niang on Yaxel: As soon as he caught it, he spun off. A lot of guys will hold and try and get their bearings and look, but when he instinctually turned and started putting pressure going downhill, you saw what happened.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Yaxel",
+          "Brook Lopez",
+          "Chris Dunn",
+          "Gee"
+        ],
+        "teams": [
+          "GSW",
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Georges Niang analyzes Yaxel's impressive rookie instincts during a specific play in the paint.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "H_mvkA5qwcM",
+        "rank": 8
+      }
+    },
+    {
+      "speaker": "Georges Niang",
+      "timestamp": "30:11",
+      "summary_phrase": "Yaxel shows maturity and leadership beyond his rookie years",
+      "names_mentioned": [
+        "Yaxel",
+        "Gee",
+        "Steph"
+      ],
+      "excerpt": "the fact that he saw Gee open and was able to put his ego aside",
+      "quote": "We have given Yaxel a lot of responsibility and we have a lot of expectation for him. But for him to come off that and be the unselfish teammate that he has to then pass the ball for us to win the game like that, that should really be something that this organization, this fan base, you guys should be thrilled to see because you have someone that, sure, if he took the shot, nobody would have said anything. But the fact that he saw Gee open and was able to put his ego aside and was like, this is the right play to make. That's the type of stuff that you see in guys like Steph, that type of leadership. Having that type of humility and humbleness leads to good things and it's kind of what this whole thing is about when you're building a team.",
+      "rank": 21,
+      "start_seconds": 1811,
+      "end_seconds": 1868,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Georges Niang on Yaxel: The fact that he saw Gee open and was able to put his ego aside and was like, this is the right play to make. That is the type of stuff that you see in guys like Steph, that type of leadership.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Yaxel",
+          "Steph",
+          "Gee"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Georges Niang praises Yaxel's maturity and unselfishness as a rookie.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "4ecy-JKWT9U",
+  "url": "https://www.youtube.com/watch?v=4ecy-JKWT9U",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-01T05:16:49Z",
+  "duration_seconds": 2050,
+  "processed_at": "2026-12-01T05:33:18Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
