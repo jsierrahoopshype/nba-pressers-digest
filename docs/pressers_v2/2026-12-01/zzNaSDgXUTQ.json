@@ -1,0 +1,275 @@
+{
+  "video_title": "LIVE: Pelicans vs. Kings Postgame Interviews 11/30/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified speaker",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "11:18",
+      "summary_phrase": "Jamahl Mosley on the importance of defensive communication and carryover",
+      "names_mentioned": [],
+      "excerpt": "We talked about the carryover. That was a big discussion starting the meeting today.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Coach, it wasn't going to be easy tonight. Sacramento really battled, but so did you guys. I know it's got to make you happy when you talk about something, communication defensively, and you've seen that implemented, especially in the back half of the fourth quarter."
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "We talked about the carryover. That was a big discussion starting the meeting today. The carryover from what happened last night and how we could clean it up. I thought we did a very good job communicating the things we needed to have done. I don't like that they scored 34 points in the fourth quarter, they had 17 points basically in that first four minutes, but our ability to sustain it after that is what I'm most proud of these guys for fighting through that."
+        }
+      ],
+      "start_seconds": 678,
+      "end_seconds": 728,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley credits the team for their defensive communication in the fourth quarter against Sacramento, noting that the carryover from their previous game was a major point of emphasis in their morning meeting.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley discusses the team's defensive communication and carryover following their game against the Sacramento Kings.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "rVXsh0hfU_c",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified speaker",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "12:00",
+      "summary_phrase": "Jamahl Mosley on Bryce McGowens' defensive impact and growth",
+      "names_mentioned": [
+        "Bryce McGowens",
+        "Trendon Watford"
+      ],
+      "excerpt": "I think this is that's part of getting the opportunity and being a star in your role.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "That's a great segue because I was going to talk about what Bryce McGowens was able to do on a cuff. You had a sequence there where he was locking him up and then he tried to drive and then Trendon Watford blocked the shot. Those were the type of things you've been talking about. Look, Bryce had a great game offensively, but what he did defensively in the back half of that fourth quarter might have won you the game."
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "No, he was incredible. I think this is that's part of getting the opportunity and being a star in your role in that moment. That's exactly what he did and he's quiet, doesn't say much, but he's doggish defensively. That's what we need from him night in and night out when that opportunity comes for him to play. We saw a bunch of the film, the way Herb defends, and guys are taking notes of that to see exactly what we need to do on the defensive end of the floor."
+        }
+      ],
+      "start_seconds": 720,
+      "end_seconds": 786,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Jamahl Mosley praised Bryce McGowens for his defensive intensity down the stretch, calling him doggish on that end of the floor and highlighting his ability to be a star in his role when given the opportunity.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bryce McGowens",
+          "Trendon Watford",
+          "Herb Jones"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamahl Mosley praises the defensive impact of Bryce McGowens and Trendon Watford during the fourth quarter of the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "rVXsh0hfU_c",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified speaker",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "12:46",
+      "summary_phrase": "Jamahl Mosley on Zion Williamson's aggressive start and performance",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "He played with a purpose. He was very intentional in his movement.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Zion Williamson, very aggressive to start the ball game off, ended up season-high 34, he had the double-double, but the way he came out aggressively offensively really set the tone tonight, huh?"
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "I thought he was great. I really thought he was great. He played with a purpose. He was very intentional in his movement, took what the game gave him, was able to get downhill, stepped into his threes with confidence. I think those are all big pieces of what he's done. And I think that defensively, his ability to guard multiple positions in these moments, and more importantly, is the the rebounding, the rebounding factor. I thought his 12 rebounds is big for us."
+        }
+      ],
+      "start_seconds": 766,
+      "end_seconds": 811,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Jamahl Mosley on Zion Williamson after his 34 point double double, saying he played with a purpose and was intentional in his movement while stepping into his threes with confidence.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley evaluates Zion Williamson's aggressive offensive performance and rebounding contributions in the win.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "rVXsh0hfU_c",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified speaker",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "13:22",
+      "summary_phrase": "Jamahl Mosley on DeAndre Jordan's readiness and team-by-committee approach",
+      "names_mentioned": [
+        "DeAndre Jordan",
+        "Bryce McGowens",
+        "T.J. Watt"
+      ],
+      "excerpt": "We've talked about it by committee, and it's going to look different on different nights.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Speaking of rebounding, DeAndre Jordan doesn't have to get ready because he's always ready. Double-digit rebounds and you press him in in a service tonight and he's and he's there."
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "But we've talked about it by committee, and it's going to look different on different nights. So Bryce, T.J. Watt, DeAndre, guys go down, it's not an excuse for anything. It's the ability to make sure that everybody steps into that moment and ready to and ready to play for the team."
+        }
+      ],
+      "start_seconds": 802,
+      "end_seconds": 834,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley praised DeAndre Jordan for staying ready to contribute on the glass, emphasizing that the team is committed to a by committee approach where everyone must step up when called upon.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "DeAndre Jordan",
+          "Bryce McGowens",
+          "Trendon Watford"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamahl Mosley discusses the team's rebounding by committee approach and the readiness of players like DeAndre Jordan.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "rVXsh0hfU_c",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified reporter",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "13:51",
+      "summary_phrase": "Jamahl Mosley on the importance of learning lessons from previous games",
+      "names_mentioned": [],
+      "excerpt": "You don't know what happens tonight if you don't take the lessons from yesterday.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You can't go back, but you're this close to having a perfect road trip, but now you head back home, but how nice is it to have the winning trip and getting some confidence going back home for a couple of games?"
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "Two and one is is a good road record. Could we be three and zero? Absolutely. But these are the parts of learning the lessons because you don't know what happens tonight if you don't take the lessons from yesterday. And I think the guys did a good job of that in that film session communicating the things we need to do, how we showed up tonight, and it's great momentum to go home in front of our our our great fans to be able to take care of home with a tough challenge ahead of us."
+        }
+      ],
+      "start_seconds": 831,
+      "end_seconds": 884,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley reflects on a 2 and 1 road trip, noting that while they could have been perfect, the lessons learned from previous games were essential to their performance tonight.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley reflects on the team's road trip performance and the importance of learning from previous games.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "rVXsh0hfU_c",
+        "rank": 5
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "zzNaSDgXUTQ",
+  "url": "https://www.youtube.com/watch?v=zzNaSDgXUTQ",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-01T06:03:23Z",
+  "duration_seconds": 988,
+  "processed_at": "2026-12-01T06:24:48Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false
+}

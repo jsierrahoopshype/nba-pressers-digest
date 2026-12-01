@@ -18,7 +18,25 @@ Steve Kerr: "He's getting his work in every day with **Armando** and **Andor** *
 
 From: [Steve Kerr, Warriors recap Clippers win, share injury updates \| NBC Sports BA](https://www.youtube.com/watch?v=4ecy-JKWT9U) · *Golden State Warriors*
 
-**3. Kel'el Ware — "it was just more of me, you know, man-handling them and trying to get them better." — Kel'el Ware on his development during the off-season** [02:18](https://www.youtube.com/watch?v=SzRucrLaqn4&t=138s)
+**3. Dalton Johnson — "he basically has a return date set in mind. He is circling two dates" — Stephen Curry eyes return against Pelicans or Nuggets** [00:08](https://www.youtube.com/watch?v=4uVLrmchl2w&t=8s)
+
+**Bonta Hill:** "It was great to see **Stephen Curry**, first time talking with us since the injury in Houston more than two weeks, two and a half weeks ago at this point. And it was great to hear that he basically has a return date set in mind."
+
+**Dalton Johnson:** "He is circling two dates and we will talk about that real quick, Bonta. He is looking at those additional games we got from the NBA Cup. There is the game now in New Orleans on that Monday, December 7th, and then the home game against the Denver Nuggets, December 10th. So everything is definitely trending up right now for **Stephen Curry**."
+
+[https://www.youtube.com/watch?v=4uVLrmchl2w&t=8s](https://www.youtube.com/watch?v=4uVLrmchl2w&t=8s)
+
+From: [Steph Curry nears injury return as Warriors seek momentum \| NBC Sports Bay Area](https://www.youtube.com/watch?v=4uVLrmchl2w) · *Golden State Warriors*
+
+**4. Stephen Curry — "Pretty much full go, no limitations, and able to test it in a lot of different ways." — Stephen Curry provides update on his physical recovery status** [01:08](https://www.youtube.com/watch?v=4uVLrmchl2w&t=68s)
+
+Stephen Curry: "Everything except anything physical with defense, put people pushing on me or anything like that, but pretty much full go, no limitations, and able to test it in a lot of different ways."
+
+[https://www.youtube.com/watch?v=4uVLrmchl2w&t=68s](https://www.youtube.com/watch?v=4uVLrmchl2w&t=68s)
+
+From: [Steph Curry nears injury return as Warriors seek momentum \| NBC Sports Bay Area](https://www.youtube.com/watch?v=4uVLrmchl2w) · *Golden State Warriors*
+
+**5. Kel'el Ware — "it was just more of me, you know, man-handling them and trying to get them better." — Kel'el Ware on his development during the off-season** [02:18](https://www.youtube.com/watch?v=SzRucrLaqn4&t=138s)
 
 **Unidentified speaker:** "You are such an explosive player and I was just wondering how much of that explosiveness comes from how your rookies pushed you in the off-season?"
 
@@ -30,7 +48,15 @@ From: [Kel'el Ware Postgame Media Availability \| 11.30.26](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=SzRucrLaqn4&t=138&q=6) · [Send to Slack](presserclips://clip?v=SzRucrLaqn4&t=138&q=6&slack=1)</small>
 
-**4. Charles Bassey — "Having Jimmy out there, you think he's he's on the court playing, man, you know." — Charles Bassey on Jimmy's leadership and energy on the bench** [15:31](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=931s)
+**6. Luka Doncic — "I noticed a difference, probably about seven or eight games ago." — Luka Doncic on the change in free throw calls** [06:11](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=371s)
+
+Luka Doncic: "I noticed a difference, probably about seven or eight games ago. They're just letting us play, I guess. So, I think obviously you can see the big change in free throws, but you know, just got to get used to it. If that's how they're going to ref, you know, I got to get used to it."
+
+[https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=371s](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=371s)
+
+From: [Lakers vs Rockets \| Postgame Interviews x Highlights: November 30, 2026](https://www.youtube.com/watch?v=2OX5cW_Xq9U) · *Los Angeles Lakers*
+
+**7. Charles Bassey — "Having Jimmy out there, you think he's he's on the court playing, man, you know." — Charles Bassey on Jimmy's leadership and energy on the bench** [15:31](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=931s)
 
 Charles Bassey: "Man, like I said, man, having **Jimmy** out there, you think he's he's on the court playing, man, you know. He talks a lot, um, you know, give the guys energy and stuff, you know. He's, I mean, you won't even think he's injured right now, but he's a, he's involved every time and, you know, practice, non-practice, weight room, everything, though. You could know, you know, when you hear **Jimmy**, you know he's around. Uh, he's loud, you know, talks to guys, helps guys and stuff like that. He helps me out, so, I mean, it's, uh, you know, he's, he's, he always makes, he always talks to me like, bro, you're Nigeria, he's like, I'm from Senegal, you know. I'm like, he thinks he's Senegalese. So, I mean, we just we just make talk, make fun jokes about that, but yeah, he's, he's fun to be around for sure."
 
@@ -38,7 +64,7 @@ Charles Bassey: "Man, like I said, man, having **Jimmy** out there, you think he
 
 From: [Steve Kerr, Warriors recap Clippers win, share injury updates \| NBC Sports BA](https://www.youtube.com/watch?v=4ecy-JKWT9U) · *Golden State Warriors*
 
-**5. Cooper Flagg — "Max has been good, you know, the last couple games obviously he's game ready." — Cooper Flagg on Max Christie's return to the lineup** [02:02](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=122s)
+**8. Cooper Flagg — "Max has been good, you know, the last couple games obviously he's game ready." — Cooper Flagg on Max Christie's return to the lineup** [02:02](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=122s)
 
 **Unidentified reporter:** "**Max Christie** is someone you started with a lot last season. He was back in the starting lineup tonight, he made five threes. What'd you make of his performance?"
 
@@ -48,15 +74,73 @@ From: [Steve Kerr, Warriors recap Clippers win, share injury updates \| NBC Spor
 
 From: [Cooper Flagg Postgame Interview \| Dallas Mavericks vs. Boston Celtics](https://www.youtube.com/watch?v=Qc5JvWuTtCY) · *Dallas Mavericks*
 
-**6. Santi Aldama — "I think we've emphasized taking care of the ball and I think that's what's got us in this winning streak." — Santi Aldama on the importance of ball security during winning streaks** [00:00](https://www.youtube.com/watch?v=CY46h47-jUA&t=0s)
+---
 
-**Unidentified speaker:** "You had 24 turnovers tonight, a hard difference to win a game with that many turnovers."
+## Lakers vs Rockets | Postgame Interviews x Highlights: November 30, 2026 — *Los Angeles Lakers*
 
-**Santi Aldama:** "Yeah, I mean it's very hard, almost impossible, when you just give the ball to the other team without a chance of shooting. I think we've emphasized taking care of the ball and I think that's what's got us in this winning streak and we didn't take care of it tonight, so we know what to do."
+Source: [https://www.youtube.com/watch?v=2OX5cW_Xq9U](https://www.youtube.com/watch?v=2OX5cW_Xq9U)
 
-[https://www.youtube.com/watch?v=CY46h47-jUA&t=0s](https://www.youtube.com/watch?v=CY46h47-jUA&t=0s)
+_Speakers identified: JJ Redick, Luka Doncic, Austin Reaves_
 
-From: [Santi Aldama Postgame Interview \| Dallas Mavericks vs. Boston Celtics](https://www.youtube.com/watch?v=CY46h47-jUA) · *Dallas Mavericks*
+**1. JJ Redick — "We couldn't string together multiple stops, so we're constantly playing against their set defense." — JJ Redick on Lakers' inability to string together stops** [00:11](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=11s)
+
+JJ Redick: "We couldn't string together multiple stops, so we're constantly playing against their set defense. And then we stopped driving. We were 12 percentage points lower in the second half in terms of paint touch rate. We stopped driving. That's where we got a lot of good stuff in the half court was when we touched the paint in the first half."
+
+[https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=11s](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=11s)
+
+**2. JJ Redick — "We'll definitely look at kind of where opportunities would be to mix up some coverages on Alperen Sengun." — JJ Redick on adjusting defensive coverage against Alperen Sengun** [01:24](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=84s)
+
+JJ Redick: "We'll definitely look at kind of where opportunities would be to mix up some coverages on **Alperen Sengun** at that nail, I so. It's such a tough place to double, particularly for someone his size that can really pass. So, we'll look at it."
+
+[https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=84s](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=84s)
+
+**3. JJ Redick — "He has zero freedom of movement right now." — JJ Redick on Luka Doncic's lack of freedom of movement** [03:35](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=215s)
+
+JJ Redick: "Ever since the Charlotte game, it's been like football rules, particularly off-ball. He has zero freedom of movement right now, and I'll talk to them and just figure out where we can sort of help him. I'll just figure out what we need to do to allow him to move off the ball."
+
+[https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=215s](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=215s)
+
+**4. Luka Doncic — "Just trying to get used to that level of physicality." — Luka Doncic on adjusting to the physicality of the game** [05:46](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=346s)
+
+Luka Doncic: "I'm good. Just the last couple games, just trying to get used to that level of physicality. Obviously, I got to do a better job, but just trying to get used to it."
+
+[https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=346s](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=346s)
+
+**5. Luka Doncic — "I noticed a difference, probably about seven or eight games ago." — Luka Doncic on the change in free throw calls** [06:11](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=371s)
+
+Luka Doncic: "I noticed a difference, probably about seven or eight games ago. They're just letting us play, I guess. So, I think obviously you can see the big change in free throws, but you know, just got to get used to it. If that's how they're going to ref, you know, I got to get used to it."
+
+[https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=371s](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=371s)
+
+**6. Austin Reaves — "We come out flat again, they made some shots and we didn't respond great to their run." — Austin Reaves on Lakers' slow start in the second half** [09:47](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=587s)
+
+Austin Reaves: "We come out flat again, they made some shots and we didn't respond great to their run. And then we did at the end of the third and then the start of the fourth. I think the group's got to be better starting with myself."
+
+[https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=587s](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=587s)
+
+**7. Austin Reaves — "Amen Thompson is one of the best on-ball defenders in the league." — Austin Reaves on the Rockets' defensive intensity** [11:15](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=675s)
+
+Austin Reaves: "That's what they do. **Amen Thompson** is one of the best on-ball defenders in the league, and they got a good system behind it. So, yeah, it's what they do. You just got to be physical back and take care of the basketball and get good shots on goal."
+
+[https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=675s](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=675s)
+
+**8. Austin Reaves — "It's just the nature of the NBA, you have teammates one year, you have other teammates next year." — Austin Reaves on the nature of NBA roster turnover** [11:40](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=700s)
+
+Austin Reaves: "It's just the nature of the NBA, you have teammates one year, you have other teammates next year. It's a cycle. You see guys come and go, and it's good to see **Marcus Smart**, see him happy, playing well, doing what he loves."
+
+[https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=700s](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=700s)
+
+**9. Austin Reaves — "We have full belief and faith for him to keep doing that." — Austin Reaves on the team's belief in his shooting** [12:01](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=721s)
+
+Austin Reaves: "Everybody goes through that through the course of the season where it doesn't feel like you're ever going to make a shot. And it was good to see him make some tonight, getting a good rhythm and we have full belief and faith for him to keep doing that."
+
+[https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=721s](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=721s)
+
+**10. Austin Reaves — "Every situation we've seen is new to us." — Austin Reaves on the team's learning process** [14:41](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=881s)
+
+Austin Reaves: "Every situation we've seen is new to us. We're all still experiencing so much for the first time as a team. So, good teams, bad teams, everything in between, like it's all a learning opportunity. And I think like we're putting good runs on the board, not everything's been perfect and we have a lot of room to grow."
+
+[https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=881s](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=881s)
 
 ---
 
@@ -155,6 +239,36 @@ Georges Niang: "That's tough because **Draymond** brings it like with his attitu
 Georges Niang: "We have given **Yaxel** a lot of responsibility and we have a lot of expectation for him. But for him to come off that and be the unselfish teammate that he has to then pass the ball for us to win the game like that, that should really be something that this organization, this fan base, you guys should be thrilled to see because you have someone that, sure, if he took the shot, nobody would have said anything. But the fact that he saw **Gee** open and was able to put his ego aside and was like, this is the right play to make. That's the type of stuff that you see in guys like **Steph**, that type of leadership. Having that type of humility and humbleness leads to good things and it's kind of what this whole thing is about when you're building a team."
 
 [https://www.youtube.com/watch?v=4ecy-JKWT9U&t=1811s](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=1811s)
+
+---
+
+## Steph Curry nears injury return as Warriors seek momentum | NBC Sports Bay Area — *Golden State Warriors*
+
+Source: [https://www.youtube.com/watch?v=4uVLrmchl2w](https://www.youtube.com/watch?v=4uVLrmchl2w)
+
+_Speakers identified: Bonta Hill, Dalton Johnson, Stephen Curry_
+
+**1. Dalton Johnson — "he basically has a return date set in mind. He is circling two dates" — Stephen Curry eyes return against Pelicans or Nuggets** [00:08](https://www.youtube.com/watch?v=4uVLrmchl2w&t=8s)
+
+**Bonta Hill:** "It was great to see **Stephen Curry**, first time talking with us since the injury in Houston more than two weeks, two and a half weeks ago at this point. And it was great to hear that he basically has a return date set in mind."
+
+**Dalton Johnson:** "He is circling two dates and we will talk about that real quick, Bonta. He is looking at those additional games we got from the NBA Cup. There is the game now in New Orleans on that Monday, December 7th, and then the home game against the Denver Nuggets, December 10th. So everything is definitely trending up right now for **Stephen Curry**."
+
+[https://www.youtube.com/watch?v=4uVLrmchl2w&t=8s](https://www.youtube.com/watch?v=4uVLrmchl2w&t=8s)
+
+**2. Stephen Curry — "Pretty much full go, no limitations, and able to test it in a lot of different ways." — Stephen Curry provides update on his physical recovery status** [01:08](https://www.youtube.com/watch?v=4uVLrmchl2w&t=68s)
+
+Stephen Curry: "Everything except anything physical with defense, put people pushing on me or anything like that, but pretty much full go, no limitations, and able to test it in a lot of different ways."
+
+[https://www.youtube.com/watch?v=4uVLrmchl2w&t=68s](https://www.youtube.com/watch?v=4uVLrmchl2w&t=68s)
+
+**3. Dalton Johnson — "Now they get an extended run of practices and actually be able to really go through" — Extended practice time benefits Warriors' development and cohesion** [02:00](https://www.youtube.com/watch?v=4uVLrmchl2w&t=120s)
+
+**Bonta Hill:** "And it is absolutely a silver lining to not advance in the NBA Cup, Bonta. Think about when they had that Kings game and they had two days of what **Stephen Curry** called great practices."
+
+**Dalton Johnson:** "Now they get an extended run of practices and actually be able to really go through, okay, how do we want to attack this kind of defense? What are we seeing from our defense that might be leaking out right now? How do we become more and more of a cohesive unit, continue to build that continuity? So those extra practice days, that space in between now of these games, extra time for **Stephen Curry**, extra time on the practice court, it actually worked out pretty perfectly for this Warriors team."
+
+[https://www.youtube.com/watch?v=4uVLrmchl2w&t=120s](https://www.youtube.com/watch?v=4uVLrmchl2w&t=120s)
 
 ---
 
@@ -495,3 +609,51 @@ Tyler Herro: "It's beautiful. It's the beauty of life in general. You just conti
 [https://www.youtube.com/watch?v=TeSjDrWWKms&t=139s](https://www.youtube.com/watch?v=TeSjDrWWKms&t=139s)
 
 <small>[Clip it](presserclips://clip?v=TeSjDrWWKms&t=139&q=5) · [Send to Slack](presserclips://clip?v=TeSjDrWWKms&t=139&q=5&slack=1)</small>
+
+---
+
+## Jamahl Mosley | Pelicans vs. Kings Postgame Interview 11/30/26 — *New Orleans Pelicans*
+
+Source: [https://www.youtube.com/watch?v=rVXsh0hfU_c](https://www.youtube.com/watch?v=rVXsh0hfU_c)
+
+_Speakers identified: Jamahl Mosley_
+
+**1. Jamahl Mosley — "We talked about the carryover. That was a big discussion starting the meeting today." — Jamahl Mosley on the importance of defensive communication and carryover** [00:18](https://www.youtube.com/watch?v=rVXsh0hfU_c&t=18s)
+
+Jamahl Mosley: "We talked about the carryover. That was a big discussion starting the meeting today, the carryover from what happened last night and how we could clean it up. I thought we did a very good job communicating the things we needed to have done. I don't like that they scored 34 points in the fourth quarter, they had 17 points basically in that first four minutes, but our ability to sustain it after that is what I'm most proud of these guys for fighting through that."
+
+[https://www.youtube.com/watch?v=rVXsh0hfU_c&t=18s](https://www.youtube.com/watch?v=rVXsh0hfU_c&t=18s)
+
+<small>[Clip it](presserclips://clip?v=rVXsh0hfU_c&t=18&q=1) · [Send to Slack](presserclips://clip?v=rVXsh0hfU_c&t=18&q=1&slack=1)</small>
+
+**2. Jamahl Mosley — "He's doggish defensively. And that's what we need from him night in and night out." — Jamahl Mosley praises Bryce McGowens for his defensive intensity** [01:04](https://www.youtube.com/watch?v=rVXsh0hfU_c&t=64s)
+
+Jamahl Mosley: "He was incredible. This is part of getting the opportunity and being a star in your role in that moment. That's exactly what he did. He's quiet, doesn't say much, but he's doggish defensively. And that's what we need from him night in and night out when that opportunity comes for him to play. We saw a bunch of the film the way Herb defends and guys are taking notes of that to see exactly what we need to do on the defensive end of the floor."
+
+[https://www.youtube.com/watch?v=rVXsh0hfU_c&t=64s](https://www.youtube.com/watch?v=rVXsh0hfU_c&t=64s)
+
+<small>[Clip it](presserclips://clip?v=rVXsh0hfU_c&t=64&q=2) · [Send to Slack](presserclips://clip?v=rVXsh0hfU_c&t=64&q=2&slack=1)</small>
+
+**3. Jamahl Mosley — "He played with a purpose. He was very intentional in his movement." — Jamahl Mosley on Zion Williamson's aggressive offensive and defensive impact** [01:39](https://www.youtube.com/watch?v=rVXsh0hfU_c&t=99s)
+
+Jamahl Mosley: "I thought he was great. He played with a purpose. He was very intentional in his movement, took what the game gave him, was able to get downhill, stepped into his threes with confidence. I think those are all big pieces of what he's done. Defensively, his ability to guard multiple positions in these moments and more importantly, the rebounding factor. I thought his 12 rebounds is big for us."
+
+[https://www.youtube.com/watch?v=rVXsh0hfU_c&t=99s](https://www.youtube.com/watch?v=rVXsh0hfU_c&t=99s)
+
+<small>[Clip it](presserclips://clip?v=rVXsh0hfU_c&t=99&q=3) · [Send to Slack](presserclips://clip?v=rVXsh0hfU_c&t=99&q=3&slack=1)</small>
+
+**4. Jamahl Mosley — "We've talked about it by committee. And it's going to look different on different nights." — Jamahl Mosley emphasizes team-wide accountability and committee approach** [02:14](https://www.youtube.com/watch?v=rVXsh0hfU_c&t=134s)
+
+Jamahl Mosley: "We've talked about it by committee. And it's going to look different on different nights. So Bryce, T-Wat, DeAndre, guys go down, it's not an excuse for anything. It's the ability to make sure that everybody steps into that moment and ready to play for the team."
+
+[https://www.youtube.com/watch?v=rVXsh0hfU_c&t=134s](https://www.youtube.com/watch?v=rVXsh0hfU_c&t=134s)
+
+<small>[Clip it](presserclips://clip?v=rVXsh0hfU_c&t=134&q=4) · [Send to Slack](presserclips://clip?v=rVXsh0hfU_c&t=134&q=4&slack=1)</small>
+
+**5. Jamahl Mosley — "You don't know what happens tonight if you don't take the lessons from yesterday." — Jamahl Mosley on the importance of learning lessons from previous games** [02:43](https://www.youtube.com/watch?v=rVXsh0hfU_c&t=163s)
+
+Jamahl Mosley: "Two and one is a good road record. Could we be three and zero? Absolutely. But these are the parts of learning the lessons because you don't know what happens tonight if you don't take the lessons from yesterday. I think the guys did a good job of that in that film session, communicating the things we need to do, how we showed up tonight, and it's great momentum to go home in front of our great fans to be able to take care of home with a tough challenge ahead of us."
+
+[https://www.youtube.com/watch?v=rVXsh0hfU_c&t=163s](https://www.youtube.com/watch?v=rVXsh0hfU_c&t=163s)
+
+<small>[Clip it](presserclips://clip?v=rVXsh0hfU_c&t=163&q=5) · [Send to Slack](presserclips://clip?v=rVXsh0hfU_c&t=163&q=5&slack=1)</small>

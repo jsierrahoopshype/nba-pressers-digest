@@ -1,0 +1,151 @@
+{
+  "video_title": "Steph Curry nears injury return as Warriors seek momentum | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Bonta Hill",
+    "Dalton Johnson",
+    "Stephen Curry"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dalton Johnson",
+      "speakers": [
+        "Bonta Hill",
+        "Dalton Johnson"
+      ],
+      "timestamp": "00:08",
+      "summary_phrase": "Stephen Curry eyes return against Pelicans or Nuggets",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "he basically has a return date set in mind. He is circling two dates",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Bonta Hill",
+          "text": "It was great to see Stephen Curry, first time talking with us since the injury in Houston more than two weeks, two and a half weeks ago at this point. And it was great to hear that he basically has a return date set in mind."
+        },
+        {
+          "speaker": "Dalton Johnson",
+          "text": "He is circling two dates and we will talk about that real quick, Bonta. He is looking at those additional games we got from the NBA Cup. There is the game now in New Orleans on that Monday, December 7th, and then the home game against the Denver Nuggets, December 10th. So everything is definitely trending up right now for Stephen Curry."
+        }
+      ],
+      "start_seconds": 8,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Stephen Curry is targeting a return to the Warriors lineup for either the December 7 game against the Pelicans or the December 10 matchup against the Nuggets as his recovery from injury continues to trend in the right direction.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW",
+          "NOP",
+          "DEN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Reporter Dalton Johnson discusses Stephen Curry's potential return dates against the Pelicans or Nuggets following his injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Stephen Curry",
+      "timestamp": "01:08",
+      "summary_phrase": "Stephen Curry provides update on his physical recovery status",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "Pretty much full go, no limitations, and able to test it in a lot of different ways.",
+      "quote": "Everything except anything physical with defense, put people pushing on me or anything like that, but pretty much full go, no limitations, and able to test it in a lot of different ways.",
+      "start_seconds": 68,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Stephen Curry says he is pretty much full go with no limitations in his recovery process. He is currently avoiding physical contact and defensive drills but is otherwise testing his body in a variety of ways.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry provides an update on his recovery status and current physical limitations while returning from injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dalton Johnson",
+      "speakers": [
+        "Bonta Hill",
+        "Dalton Johnson"
+      ],
+      "timestamp": "02:00",
+      "summary_phrase": "Extended practice time benefits Warriors' development and cohesion",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "Now they get an extended run of practices and actually be able to really go through",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Bonta Hill",
+          "text": "And it is absolutely a silver lining to not advance in the NBA Cup, Bonta. Think about when they had that Kings game and they had two days of what Stephen Curry called great practices."
+        },
+        {
+          "speaker": "Dalton Johnson",
+          "text": "Now they get an extended run of practices and actually be able to really go through, okay, how do we want to attack this kind of defense? What are we seeing from our defense that might be leaking out right now? How do we become more and more of a cohesive unit, continue to build that continuity? So those extra practice days, that space in between now of these games, extra time for Stephen Curry, extra time on the practice court, it actually worked out pretty perfectly for this Warriors team."
+        }
+      ],
+      "start_seconds": 120,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "The Warriors are using their extra time between games to focus on practice and team cohesion. Dalton Johnson notes that the extended break is allowing the team to work on defensive schemes and build continuity while Curry finishes his recovery.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Reporter Dalton Johnson explains how the Warriors are utilizing extra practice time to improve team cohesion while Stephen Curry recovers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "4uVLrmchl2w",
+  "url": "https://www.youtube.com/watch?v=4uVLrmchl2w",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-01T06:16:17Z",
+  "duration_seconds": 166,
+  "processed_at": "2026-12-01T06:24:42Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

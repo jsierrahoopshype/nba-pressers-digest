@@ -3260,6 +3260,22 @@
   }
  },
  "pending": {
+  "2OX5cW_Xq9U": {
+   "channel": "Los Angeles Lakers",
+   "clip_count": 10,
+   "content_type": "presser",
+   "date": "2026-12-01",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T06:25:07Z",
+   "run_id": "2026-12-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-01",
+   "speaker": "JJ Redick",
+   "title": "Lakers vs Rockets | Postgame Interviews x Highlights: November 30, 2026",
+   "top_quote": "We couldn't string together multiple stops, so we're constantly playing against their set defense. And then we stopped driving. We were 12 percentage points lower in the second half in terms of paint touch rate. We stopped driving. That's where we got a lot of good stuff in the half court was when we touched the paint in the first half.",
+   "video_id": "2OX5cW_Xq9U"
+  },
   "4ecy-JKWT9U": {
    "channel": "Golden State Warriors",
    "clip_count": 21,
@@ -3275,6 +3291,22 @@
    "title": "Steve Kerr, Warriors recap Clippers win, share injury updates | NBC Sports BA",
    "top_quote": "What was good about it was the spacing on the play was great, the guys got to their spots. And then just the instinct of both Yaxel and Gee to make the plays that they did. It's really fun as a coach to watch that when guys execute under pressure, when the defense is doing something a little different, and you have to adjust on the fly.",
    "video_id": "4ecy-JKWT9U"
+  },
+  "4uVLrmchl2w": {
+   "channel": "Golden State Warriors",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-01",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T06:25:07Z",
+   "run_id": "2026-12-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-01",
+   "speaker": "Dalton Johnson",
+   "title": "Steph Curry nears injury return as Warriors seek momentum | NBC Sports Bay Area",
+   "top_quote": "It was great to see Stephen Curry, first time talking with us since the injury in Houston more than two weeks, two and a half weeks ago at this point. And it was great to hear that he basically has a return date set in mind. He is circling two dates and we will talk about that real quick, Bonta. He is looking at those additional games we got from the NBA Cup. There is the game now in New Orleans on that Monday, December 7th, and then the home game against the Denver Nuggets, December 10th. So everything is definitely trending up right now for Stephen Curry.",
+   "video_id": "4uVLrmchl2w"
   },
   "7SUOs8HLfUo": {
    "channel": "Minnesota Timberwolves",
@@ -3500,6 +3532,22 @@
    "top_quote": "He's become much more consistent as a player, not nearly the number of highs and lows. Just a lot of highs. And when something does happen that isn't the greatest thing, he recovers very quickly. It's a maturity thing. He's a great kid. I know his family, I know his dad, and he really wants it bad. By wanting it, he wants to be as good a player as he can be to help his team. He's gained the trust of our veteran players because of how hard he goes, he plays to his strengths, they know what they can expect from him, and they know that he will be there for them.",
    "video_id": "ecLl-7vJcjY"
   },
+  "rVXsh0hfU_c": {
+   "channel": "New Orleans Pelicans",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-01",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T06:25:07Z",
+   "run_id": "2026-12-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-01",
+   "speaker": "Jamahl Mosley",
+   "title": "Jamahl Mosley | Pelicans vs. Kings Postgame Interview 11/30/26",
+   "top_quote": "We talked about the carryover. That was a big discussion starting the meeting today, the carryover from what happened last night and how we could clean it up. I thought we did a very good job communicating the things we needed to have done. I don't like that they scored 34 points in the fourth quarter, they had 17 points basically in that first four minutes, but our ability to sustain it after that is what I'm most proud of these guys for fighting through that.",
+   "video_id": "rVXsh0hfU_c"
+  },
   "rbN1OSgh3vo": {
    "channel": "Milwaukee Bucks",
    "clip_count": 5,
@@ -3563,6 +3611,22 @@
    "title": "Tyler Herro Postgame Media Availability | 11.23.26",
    "top_quote": "It feels good. This is a hard league. Anytime you can win in this league it feels good. Even the good teams, I feel like, not saying we are bad, but the teams that do win a lot of games, each game is meaningful and it is not easy to get wins in this league. The team we played over there is really good and they are still clawing and aching for wins. It is tough and it feels good to get out of there with a win. I feel like we can build on this, take this energy into Wednesday, enjoy tonight and try to get Wednesday.",
    "video_id": "yepXbE4K5gA"
+  },
+  "zzNaSDgXUTQ": {
+   "channel": "New Orleans Pelicans",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-01",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T06:25:07Z",
+   "run_id": "2026-12-01-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-01",
+   "speaker": "Jamahl Mosley",
+   "title": "LIVE: Pelicans vs. Kings Postgame Interviews 11/30/2026",
+   "top_quote": "Coach, it wasn't going to be easy tonight. Sacramento really battled, but so did you guys. I know it's got to make you happy when you talk about something, communication defensively, and you've seen that implemented, especially in the back half of the fourth quarter. We talked about the carryover. That was a big discussion starting the meeting today. The carryover from what happened last night and how we could clean it up. I thought we did a very good job communicating the things we needed to have done. I don't like that they scored 34 points in the fourth quarter, they had 17 points basically in that first four minutes, but our ability to sustain it after that is what I'm most proud of these guys for fighting through that.",
+   "video_id": "zzNaSDgXUTQ"
   }
  }
 }

@@ -1,0 +1,327 @@
+{
+  "video_title": "Lakers vs Rockets | Postgame Interviews x Highlights: November 30, 2026",
+  "speakers_seen": [
+    "JJ Redick",
+    "Luka Doncic",
+    "Austin Reaves"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "JJ Redick",
+      "timestamp": "00:11",
+      "summary_phrase": "JJ Redick on Lakers' inability to string together stops",
+      "names_mentioned": [],
+      "excerpt": "We couldn't string together multiple stops, so we're constantly playing against their set defense.",
+      "quote": "We couldn't string together multiple stops, so we're constantly playing against their set defense. And then we stopped driving. We were 12 percentage points lower in the second half in terms of paint touch rate. We stopped driving. That's where we got a lot of good stuff in the half court was when we touched the paint in the first half.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JJ Redick says the Lakers struggled in the second half because they stopped driving to the paint. He noted their paint touch rate dropped 12 percent after halftime.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick explains the Lakers' offensive struggles in the second half against the Rockets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "01:24",
+      "summary_phrase": "JJ Redick on adjusting defensive coverage against Alperen Sengun",
+      "names_mentioned": [
+        "Alperen Sengun"
+      ],
+      "excerpt": "We'll definitely look at kind of where opportunities would be to mix up some coverages on Alperen Sengun.",
+      "quote": "We'll definitely look at kind of where opportunities would be to mix up some coverages on Alperen Sengun at that nail, I so. It's such a tough place to double, particularly for someone his size that can really pass. So, we'll look at it.",
+      "text_blocks": [],
+      "start_seconds": 84,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JJ Redick says the Lakers will look to mix up their defensive coverages on Alperen Sengun, noting that doubling him is difficult due to his size and passing ability.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alperen Sengun"
+        ],
+        "teams": [
+          "LAL",
+          "HOU"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick discusses potential defensive adjustments to contain Alperen Sengun.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "JJ Redick",
+      "timestamp": "03:35",
+      "summary_phrase": "JJ Redick on Luka Doncic's lack of freedom of movement",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "He has zero freedom of movement right now.",
+      "quote": "Ever since the Charlotte game, it's been like football rules, particularly off-ball. He has zero freedom of movement right now, and I'll talk to them and just figure out where we can sort of help him. I'll just figure out what we need to do to allow him to move off the ball.",
+      "text_blocks": [],
+      "start_seconds": 215,
+      "end_seconds": 235,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "JJ Redick says Luka Doncic has had zero freedom of movement off the ball since the Charlotte game, comparing the current officiating to football rules.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick addresses the lack of freedom of movement for Luka Doncic due to physical off-ball defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Luka Doncic",
+      "timestamp": "05:46",
+      "summary_phrase": "Luka Doncic on adjusting to the physicality of the game",
+      "names_mentioned": [],
+      "excerpt": "Just trying to get used to that level of physicality.",
+      "quote": "I'm good. Just the last couple games, just trying to get used to that level of physicality. Obviously, I got to do a better job, but just trying to get used to it.",
+      "text_blocks": [],
+      "start_seconds": 346,
+      "end_seconds": 359,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Luka Doncic says he is working to adjust to the increased level of physicality in games over the last couple of weeks.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Luka Doncic reflects on his need to adjust to the increased level of physicality in recent games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Luka Doncic",
+      "timestamp": "06:11",
+      "summary_phrase": "Luka Doncic on the change in free throw calls",
+      "names_mentioned": [],
+      "excerpt": "I noticed a difference, probably about seven or eight games ago.",
+      "quote": "I noticed a difference, probably about seven or eight games ago. They're just letting us play, I guess. So, I think obviously you can see the big change in free throws, but you know, just got to get used to it. If that's how they're going to ref, you know, I got to get used to it.",
+      "text_blocks": [],
+      "start_seconds": 371,
+      "end_seconds": 393,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Luka Doncic says he has noticed a significant change in how games are being officiated regarding free throws over the last seven or eight games, noting they are just letting players play.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Luka Doncic shares his observations regarding a decrease in free throw calls by officials.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Austin Reaves",
+      "timestamp": "09:47",
+      "summary_phrase": "Austin Reaves on Lakers' slow start in the second half",
+      "names_mentioned": [],
+      "excerpt": "We come out flat again, they made some shots and we didn't respond great to their run.",
+      "quote": "We come out flat again, they made some shots and we didn't respond great to their run. And then we did at the end of the third and then the start of the fourth. I think the group's got to be better starting with myself.",
+      "text_blocks": [],
+      "start_seconds": 587,
+      "end_seconds": 604,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Austin Reaves says the Lakers came out flat in the second half and failed to respond to the Rockets run, adding that the group needs to be better starting with himself.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves discusses the Lakers' poor start to the second half against the Rockets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Austin Reaves",
+      "timestamp": "11:15",
+      "summary_phrase": "Austin Reaves on the Rockets' defensive intensity",
+      "names_mentioned": [
+        "Amen Thompson"
+      ],
+      "excerpt": "Amen Thompson is one of the best on-ball defenders in the league.",
+      "quote": "That's what they do. Amen Thompson is one of the best on-ball defenders in the league, and they got a good system behind it. So, yeah, it's what they do. You just got to be physical back and take care of the basketball and get good shots on goal.",
+      "text_blocks": [],
+      "start_seconds": 675,
+      "end_seconds": 694,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Austin Reaves praises Amen Thompson as one of the best on-ball defenders in the league, noting that the Rockets have a strong defensive system behind him.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Amen Thompson"
+        ],
+        "teams": [
+          "LAL",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Austin Reaves praises the defensive intensity of Amen Thompson and the Rockets' system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Austin Reaves",
+      "timestamp": "11:40",
+      "summary_phrase": "Austin Reaves on the nature of NBA roster turnover",
+      "names_mentioned": [
+        "Marcus Smart"
+      ],
+      "excerpt": "It's just the nature of the NBA, you have teammates one year, you have other teammates next year.",
+      "quote": "It's just the nature of the NBA, you have teammates one year, you have other teammates next year. It's a cycle. You see guys come and go, and it's good to see Marcus Smart, see him happy, playing well, doing what he loves.",
+      "text_blocks": [],
+      "start_seconds": 700,
+      "end_seconds": 717,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Austin Reaves reflects on the nature of NBA roster turnover, saying it is just a cycle and that it is good to see former teammates like Marcus Smart playing well.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Marcus Smart"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Austin Reaves comments on the nature of NBA roster turnover and seeing former teammate Marcus Smart.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Austin Reaves",
+      "timestamp": "12:01",
+      "summary_phrase": "Austin Reaves on the team's belief in his shooting",
+      "names_mentioned": [],
+      "excerpt": "We have full belief and faith for him to keep doing that.",
+      "quote": "Everybody goes through that through the course of the season where it doesn't feel like you're ever going to make a shot. And it was good to see him make some tonight, getting a good rhythm and we have full belief and faith for him to keep doing that.",
+      "text_blocks": [],
+      "start_seconds": 721,
+      "end_seconds": 740,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Austin Reaves says the team maintains full belief in their teammates shooting ability even when they go through slumps during the season.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves expresses the team's continued confidence in a teammate's shooting ability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Austin Reaves",
+      "timestamp": "14:41",
+      "summary_phrase": "Austin Reaves on the team's learning process",
+      "names_mentioned": [],
+      "excerpt": "Every situation we've seen is new to us.",
+      "quote": "Every situation we've seen is new to us. We're all still experiencing so much for the first time as a team. So, good teams, bad teams, everything in between, like it's all a learning opportunity. And I think like we're putting good runs on the board, not everything's been perfect and we have a lot of room to grow.",
+      "text_blocks": [],
+      "start_seconds": 881,
+      "end_seconds": 904,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Austin Reaves says the Lakers are still experiencing many situations for the first time as a team and are viewing every game as a learning opportunity.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves describes the current season as a learning experience for the Lakers roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "2OX5cW_Xq9U",
+  "url": "https://www.youtube.com/watch?v=2OX5cW_Xq9U",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-01T05:14:41Z",
+  "duration_seconds": 1094,
+  "processed_at": "2026-12-01T06:25:05Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
