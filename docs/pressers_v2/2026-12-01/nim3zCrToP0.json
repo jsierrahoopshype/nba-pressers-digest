@@ -1,0 +1,50 @@
+{
+  "video_title": "Will Dawkins on studying rebuilds and net rating",
+  "speakers_seen": [
+    "Will Dawkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Will Dawkins",
+      "timestamp": "00:00",
+      "summary_phrase": "Will Dawkins on the Washington Wizards' rebuild progress and net rating",
+      "names_mentioned": [
+        "Mike"
+      ],
+      "excerpt": "We're tracking, we're not where we need to be, but we are seeing some positive signs.",
+      "quote": "When you study the rebuilds and what it takes, we spend a lot of time on net rating. We asked to be in more competitive basketball games. I think through the first 20, we've probably done that in 12 of them. If you really look at it, we've either won or we've been in competitive situations the last part of the fourth quarter 12 times. But even in those 12, some of those first halves weren't what it needed to be. So those are the competitive moments we're studying. Last year we were in 40% in the first 20. This year is 60, so it's a little better. At the same time, our net rating, we're better by almost eight points now than we were this time last year. You rarely see that, like one or two teams makes a plus eight jump, and we think that there's more meat on the bone there. So we're tracking, we're not where we need to be, but we are seeing some positive signs, and I think that's how the rebuild goes. It's not linear like Mike talks about, so we find those things that we can control, and when you focus a little more on effort, it'll allow the net rating and things we're trying to do offensively to continue to grow.",
+      "start_seconds": 0,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Will Dawkins says the Wizards are seeing positive signs in their rebuild, noting the team has improved their net rating by nearly eight points compared to this time last year.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Will Dawkins discusses the Washington Wizards' rebuild progress by analyzing net rating improvements and competitive game frequency compared to the previous season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "nim3zCrToP0",
+  "url": "https://www.youtube.com/watch?v=nim3zCrToP0",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-01T16:52:05Z",
+  "duration_seconds": 61,
+  "processed_at": "2026-12-01T17:30:02Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false
+}

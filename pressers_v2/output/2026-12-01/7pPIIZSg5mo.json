@@ -1,0 +1,107 @@
+{
+  "video_title": "Dylan Cardwell on trying to stay positive despite Kings losing",
+  "speakers_seen": [
+    "Dylan Cardwell"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dylan Cardwell",
+      "timestamp": "00:00",
+      "summary_phrase": "Dylan Cardwell explains the origin of his on-court celebration",
+      "names_mentioned": [],
+      "excerpt": "I just figured I'd pay a homage to my younger self and that's where the celebration came from.",
+      "quote": "I got a little layup and did a little shimmy. I just figured I'd pay a homage to my younger self and that's where the celebration came from.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 11,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Dylan Cardwell says his recent shimmy celebration was a homage to his younger self.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Dylan Cardwell explains the inspiration behind his on-court celebration during a media availability session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dylan Cardwell",
+      "timestamp": "00:26",
+      "summary_phrase": "Dylan Cardwell discusses his responsibility to maintain team energy",
+      "names_mentioned": [],
+      "excerpt": "I wear that burden that it's on me to get this team going, to get this crowd going.",
+      "quote": "The biggest thing for me is that when the other teams go on runs and when we're not playing with effort and energy, I wear that burden that it's on me to get this team going, to get this crowd going. I just feel like I've been falling short of that this season so far. If we're not ready to play, if we're not playing with higher energy, if we're not having fun out there, that's on me.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Dylan Cardwell takes personal responsibility for the Kings lack of energy this season saying if the team is not playing with effort and having fun that is on him.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Dylan Cardwell discusses his personal responsibility for maintaining the team's energy and effort levels during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dylan Cardwell",
+      "timestamp": "00:52",
+      "summary_phrase": "Dylan Cardwell on the importance of celebrating small successes",
+      "names_mentioned": [],
+      "excerpt": "If I gotta go viral for doing whatever, having fun out there so my teammates can play more loose.",
+      "quote": "If I gotta go viral for doing whatever, having fun out there so my teammates can play more loose, I'm willing to do that because at the end of the day, it's a child's game and we have to find something to celebrate to get us going. I just feel like we can do a better job of celebrating the small things and then from there just keep building.",
+      "text_blocks": [],
+      "start_seconds": 52,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Dylan Cardwell says he is willing to do whatever it takes to help his teammates play loose because at the end of the day it is a childs game and they need to find things to celebrate.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dylan Cardwell explains why he tries to keep the atmosphere light and celebrate small successes to help his teammates play more loosely.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "7pPIIZSg5mo",
+  "url": "https://www.youtube.com/watch?v=7pPIIZSg5mo",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-01T16:51:38Z",
+  "duration_seconds": 84,
+  "processed_at": "2026-12-01T17:30:04Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false
+}

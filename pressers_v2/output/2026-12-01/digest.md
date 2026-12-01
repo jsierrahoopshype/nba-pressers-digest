@@ -10,7 +10,17 @@ Georges Niang: "The game is getting real fast. I don't think players want to tak
 
 From: [Georges Niang details Draymond Green’s value to Warriors \| NBC Sports BA](https://www.youtube.com/watch?v=H_mvkA5qwcM) · *Golden State Warriors*
 
-**2. Steve Kerr — "We don't want Jimmy to have to come back and save us." — Steve Kerr on Jimmy's injury recovery and team integration** [00:51](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=51s)
+**2. Eddie Johnson — "When you're one of the worst shooters in the history of the game you're not even good enough" — Eddie Johnson challenges Gilbert Arenas's shooting history and efficiency** [00:00](https://www.youtube.com/watch?v=acxYyNg8SCc&t=0s)
+
+Eddie Johnson: "Look at your percentage. Let's put your percentage up. You're gonna say we're bricklayers, we can't shoot. When you're one of the worst shooters in the history of the game, you're not even good enough to be on the list. Where's your name? Oh, because you shot 42% from the field. Some years you shot 39%. Who's the bricklayer, bro? Serious, who's the bricklayer? You. You're the bricklayer. Even in the years when you averaged 25, 27, whatever, you was a bricklayer. You took a ton of shots. You shot a 4% percentage. I know what you're gonna say now. I already know. Oh, you gotta add the threes. Okay, we'll add the threes."
+
+[https://www.youtube.com/watch?v=acxYyNg8SCc&t=0s](https://www.youtube.com/watch?v=acxYyNg8SCc&t=0s)
+
+From: [Eddie Johnson on firing back at Gilbert Arenas and calling him one of the worst shooters ever](https://www.youtube.com/watch?v=acxYyNg8SCc) · *HoopsHype*
+
+<small>[Clip it](presserclips://clip?v=acxYyNg8SCc&t=0&q=1) · [Send to Slack](presserclips://clip?v=acxYyNg8SCc&t=0&q=1&slack=1)</small>
+
+**3. Steve Kerr — "We don't want Jimmy to have to come back and save us." — Steve Kerr on Jimmy's injury recovery and team integration** [00:51](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=51s)
 
 Steve Kerr: "He's getting his work in every day with **Armando** and **Andor** **Rick**. He looks great. I saw him on the training table today. I think he looks really good and he's feeling good and heading in a really good direction. But he's still a ways away, but good progress. We're trying to lay the foundation for the rest of the season. We don't want **Jimmy** to have to come back and save us, and same with **Moses**. We want them to be able to come back and augment what we're already doing and be able to build on the foundation that's being laid."
 
@@ -18,7 +28,7 @@ Steve Kerr: "He's getting his work in every day with **Armando** and **Andor** *
 
 From: [Steve Kerr, Warriors recap Clippers win, share injury updates \| NBC Sports BA](https://www.youtube.com/watch?v=4ecy-JKWT9U) · *Golden State Warriors*
 
-**3. Dalton Johnson — "he basically has a return date set in mind. He is circling two dates" — Stephen Curry eyes return against Pelicans or Nuggets** [00:08](https://www.youtube.com/watch?v=4uVLrmchl2w&t=8s)
+**4. Dalton Johnson — "he basically has a return date set in mind. He is circling two dates" — Stephen Curry eyes return against Pelicans or Nuggets** [00:08](https://www.youtube.com/watch?v=4uVLrmchl2w&t=8s)
 
 **Bonta Hill:** "It was great to see **Stephen Curry**, first time talking with us since the injury in Houston more than two weeks, two and a half weeks ago at this point. And it was great to hear that he basically has a return date set in mind."
 
@@ -28,7 +38,17 @@ From: [Steve Kerr, Warriors recap Clippers win, share injury updates \| NBC Spor
 
 From: [Steph Curry nears injury return as Warriors seek momentum \| NBC Sports Bay Area](https://www.youtube.com/watch?v=4uVLrmchl2w) · *Golden State Warriors*
 
-**4. Stephen Curry — "Pretty much full go, no limitations, and able to test it in a lot of different ways." — Stephen Curry provides update on his physical recovery status** [01:08](https://www.youtube.com/watch?v=4uVLrmchl2w&t=68s)
+**5. Peyton Watson — "None of us are going to be able to replicate what he does from a physical standpoint" — Peyton Watson on how the team will compensate for Evan Mobley's absence** [02:52](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=172s)
+
+Peyton Watson: "It's hard because he's a seven-footer with an eight-foot wingspan, so to ask how somebody can replicate that is hard to say. But I think that with what we have, we have to just make those extra efforts. That grit and determination is what's going to get us to make the plays that we need to make to fill for Evan's absence. None of us are going to be able to replicate what he does from a physical standpoint, but mentally and our approach to the game, and not taking any plays off, that's a way that we can continue to try to find an edge."
+
+[https://www.youtube.com/watch?v=UrbwQLHgLo8&t=172s](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=172s)
+
+From: [Cavs Shootaround \| Peyton Watson & Mario Hezonja Media Availability \| 12.01.2026](https://www.youtube.com/watch?v=UrbwQLHgLo8) · *Cleveland Cavaliers*
+
+<small>[Clip it](presserclips://clip?v=UrbwQLHgLo8&t=172&q=4) · [Send to Slack](presserclips://clip?v=UrbwQLHgLo8&t=172&q=4&slack=1)</small>
+
+**6. Stephen Curry — "Pretty much full go, no limitations, and able to test it in a lot of different ways." — Stephen Curry provides update on his physical recovery status** [01:08](https://www.youtube.com/watch?v=4uVLrmchl2w&t=68s)
 
 Stephen Curry: "Everything except anything physical with defense, put people pushing on me or anything like that, but pretty much full go, no limitations, and able to test it in a lot of different ways."
 
@@ -36,7 +56,7 @@ Stephen Curry: "Everything except anything physical with defense, put people pus
 
 From: [Steph Curry nears injury return as Warriors seek momentum \| NBC Sports Bay Area](https://www.youtube.com/watch?v=4uVLrmchl2w) · *Golden State Warriors*
 
-**5. Kel'el Ware — "it was just more of me, you know, man-handling them and trying to get them better." — Kel'el Ware on his development during the off-season** [02:18](https://www.youtube.com/watch?v=SzRucrLaqn4&t=138s)
+**7. Kel'el Ware — "it was just more of me, you know, man-handling them and trying to get them better." — Kel'el Ware on his development during the off-season** [02:18](https://www.youtube.com/watch?v=SzRucrLaqn4&t=138s)
 
 **Unidentified speaker:** "You are such an explosive player and I was just wondering how much of that explosiveness comes from how your rookies pushed you in the off-season?"
 
@@ -48,15 +68,7 @@ From: [Kel'el Ware Postgame Media Availability \| 11.30.26](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=SzRucrLaqn4&t=138&q=6) · [Send to Slack](presserclips://clip?v=SzRucrLaqn4&t=138&q=6&slack=1)</small>
 
-**6. Dylan Cardwell — "I have been trying to get my playfulness back and today was a focus of mine." — Dylan Cardwell on his playful celebration and finding joy** [18:17](https://www.youtube.com/watch?v=fWlHijEPa74&t=1097s)
-
-Dylan Cardwell: "I have been trying to get my playfulness back and today was a focus of mine. The past few games it has been a focus of mine to play with more joy and just get back to how I was playing last year, just having fun. I finally got an and-one off of an offensive rebound and just getting a putback myself, it made me feel good. The celebration came from a celebration I did as a sophomore in high school. I took it coast-to-coast and got a little layup and did a little shimmy and so I just figured I would pay homage to my younger self."
-
-[https://www.youtube.com/watch?v=fWlHijEPa74&t=1097s](https://www.youtube.com/watch?v=fWlHijEPa74&t=1097s)
-
-From: [Doug Christie, Kings players assess another loss vs. Pelicans \| NBC Sports California](https://www.youtube.com/watch?v=fWlHijEPa74) · *Sacramento Kings*
-
-**7. Luka Doncic — "I noticed a difference, probably about seven or eight games ago." — Luka Doncic on the change in free throw calls** [06:11](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=371s)
+**8. Luka Doncic — "I noticed a difference, probably about seven or eight games ago." — Luka Doncic on the change in free throw calls** [06:11](https://www.youtube.com/watch?v=2OX5cW_Xq9U&t=371s)
 
 Luka Doncic: "I noticed a difference, probably about seven or eight games ago. They're just letting us play, I guess. So, I think obviously you can see the big change in free throws, but you know, just got to get used to it. If that's how they're going to ref, you know, I got to get used to it."
 
@@ -64,7 +76,7 @@ Luka Doncic: "I noticed a difference, probably about seven or eight games ago. T
 
 From: [Lakers vs Rockets \| Postgame Interviews x Highlights: November 30, 2026](https://www.youtube.com/watch?v=2OX5cW_Xq9U) · *Los Angeles Lakers*
 
-**8. Charles Bassey — "Having Jimmy out there, you think he's he's on the court playing, man, you know." — Charles Bassey on Jimmy's leadership and energy on the bench** [15:31](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=931s)
+**9. Charles Bassey — "Having Jimmy out there, you think he's he's on the court playing, man, you know." — Charles Bassey on Jimmy's leadership and energy on the bench** [15:31](https://www.youtube.com/watch?v=4ecy-JKWT9U&t=931s)
 
 Charles Bassey: "Man, like I said, man, having **Jimmy** out there, you think he's he's on the court playing, man, you know. He talks a lot, um, you know, give the guys energy and stuff, you know. He's, I mean, you won't even think he's injured right now, but he's a, he's involved every time and, you know, practice, non-practice, weight room, everything, though. You could know, you know, when you hear **Jimmy**, you know he's around. Uh, he's loud, you know, talks to guys, helps guys and stuff like that. He helps me out, so, I mean, it's, uh, you know, he's, he's, he always makes, he always talks to me like, bro, you're Nigeria, he's like, I'm from Senegal, you know. I'm like, he thinks he's Senegalese. So, I mean, we just we just make talk, make fun jokes about that, but yeah, he's, he's fun to be around for sure."
 
@@ -72,7 +84,7 @@ Charles Bassey: "Man, like I said, man, having **Jimmy** out there, you think he
 
 From: [Steve Kerr, Warriors recap Clippers win, share injury updates \| NBC Sports BA](https://www.youtube.com/watch?v=4ecy-JKWT9U) · *Golden State Warriors*
 
-**9. Zion Williamson — "I got to be aggressive and I got to demand it." — Zion Williamson on maintaining aggression throughout the game** [00:52](https://www.youtube.com/watch?v=BaOUQjKYdk8&t=52s)
+**10. Zion Williamson — "I got to be aggressive and I got to demand it." — Zion Williamson on maintaining aggression throughout the game** [00:52](https://www.youtube.com/watch?v=BaOUQjKYdk8&t=52s)
 
 **Unidentified reporter:** "We talked in LA about the aggressiveness, especially in the first half. Again tonight, teams change in the second. How important is it for you to continue to be that aggressive from the start of games?"
 
@@ -84,7 +96,7 @@ From: [Zion Williamson \| Pelicans vs. Kings Postgame Interview 11/30/26](https:
 
 <small>[Clip it](presserclips://clip?v=BaOUQjKYdk8&t=52&q=3) · [Send to Slack](presserclips://clip?v=BaOUQjKYdk8&t=52&q=3&slack=1)</small>
 
-**10. Cooper Flagg — "Max has been good, you know, the last couple games obviously he's game ready." — Cooper Flagg on Max Christie's return to the lineup** [02:02](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=122s)
+**11. Cooper Flagg — "Max has been good, you know, the last couple games obviously he's game ready." — Cooper Flagg on Max Christie's return to the lineup** [02:02](https://www.youtube.com/watch?v=Qc5JvWuTtCY&t=122s)
 
 **Unidentified reporter:** "**Max Christie** is someone you started with a lot last season. He was back in the starting lineup tonight, he made five threes. What'd you make of his performance?"
 
@@ -289,6 +301,38 @@ Stephen Curry: "Everything except anything physical with defense, put people pus
 **Dalton Johnson:** "Now they get an extended run of practices and actually be able to really go through, okay, how do we want to attack this kind of defense? What are we seeing from our defense that might be leaking out right now? How do we become more and more of a cohesive unit, continue to build that continuity? So those extra practice days, that space in between now of these games, extra time for **Stephen Curry**, extra time on the practice court, it actually worked out pretty perfectly for this Warriors team."
 
 [https://www.youtube.com/watch?v=4uVLrmchl2w&t=120s](https://www.youtube.com/watch?v=4uVLrmchl2w&t=120s)
+
+---
+
+## Dylan Cardwell on trying to stay positive despite Kings losing — *HoopsHype*
+
+Source: [https://www.youtube.com/watch?v=7pPIIZSg5mo](https://www.youtube.com/watch?v=7pPIIZSg5mo)
+
+_Speakers identified: Dylan Cardwell_
+
+**1. Dylan Cardwell — "I just figured I'd pay a homage to my younger self and that's where the celebration came from." — Dylan Cardwell explains the origin of his on-court celebration** [00:00](https://www.youtube.com/watch?v=7pPIIZSg5mo&t=0s)
+
+Dylan Cardwell: "I got a little layup and did a little shimmy. I just figured I'd pay a homage to my younger self and that's where the celebration came from."
+
+[https://www.youtube.com/watch?v=7pPIIZSg5mo&t=0s](https://www.youtube.com/watch?v=7pPIIZSg5mo&t=0s)
+
+<small>[Clip it](presserclips://clip?v=7pPIIZSg5mo&t=0&q=1) · [Send to Slack](presserclips://clip?v=7pPIIZSg5mo&t=0&q=1&slack=1)</small>
+
+**2. Dylan Cardwell — "I wear that burden that it's on me to get this team going, to get this crowd going." — Dylan Cardwell discusses his responsibility to maintain team energy** [00:26](https://www.youtube.com/watch?v=7pPIIZSg5mo&t=26s)
+
+Dylan Cardwell: "The biggest thing for me is that when the other teams go on runs and when we're not playing with effort and energy, I wear that burden that it's on me to get this team going, to get this crowd going. I just feel like I've been falling short of that this season so far. If we're not ready to play, if we're not playing with higher energy, if we're not having fun out there, that's on me."
+
+[https://www.youtube.com/watch?v=7pPIIZSg5mo&t=26s](https://www.youtube.com/watch?v=7pPIIZSg5mo&t=26s)
+
+<small>[Clip it](presserclips://clip?v=7pPIIZSg5mo&t=26&q=2) · [Send to Slack](presserclips://clip?v=7pPIIZSg5mo&t=26&q=2&slack=1)</small>
+
+**3. Dylan Cardwell — "If I gotta go viral for doing whatever, having fun out there so my teammates can play more loose." — Dylan Cardwell on the importance of celebrating small successes** [00:52](https://www.youtube.com/watch?v=7pPIIZSg5mo&t=52s)
+
+Dylan Cardwell: "If I gotta go viral for doing whatever, having fun out there so my teammates can play more loose, I'm willing to do that because at the end of the day, it's a child's game and we have to find something to celebrate to get us going. I just feel like we can do a better job of celebrating the small things and then from there just keep building."
+
+[https://www.youtube.com/watch?v=7pPIIZSg5mo&t=52s](https://www.youtube.com/watch?v=7pPIIZSg5mo&t=52s)
+
+<small>[Clip it](presserclips://clip?v=7pPIIZSg5mo&t=52&q=3) · [Send to Slack](presserclips://clip?v=7pPIIZSg5mo&t=52&q=3&slack=1)</small>
 
 ---
 
@@ -732,6 +776,142 @@ Tyler Herro: "It's beautiful. It's the beauty of life in general. You just conti
 
 ---
 
+## Cavs Shootaround | Peyton Watson & Mario Hezonja Media Availability | 12.01.2026 — *Cleveland Cavaliers*
+
+Source: [https://www.youtube.com/watch?v=UrbwQLHgLo8](https://www.youtube.com/watch?v=UrbwQLHgLo8)
+
+_Speakers identified: Peyton Watson, Mario Hezonja_
+
+**1. Peyton Watson — "I think that's something that you have to have is resilience, you get punched in the mouth" — Peyton Watson on team chemistry and resilience during the stretch** [00:12](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=12s)
+
+Peyton Watson: "I think just utilizing the time to get back to the basics as a team, get some good practices with all our heads under one roof and getting on the same page with a lot of stuff. I think just utilizing the time to be able to rest and recover but also finding ways to stay sharp in the meantime. Our togetherness down the stretch, our energy as a team was really good down the stretch and we were really together and we showed signs of being super positive even when we were down. I think that's something that you have to have is resilience, you get punched in the mouth and how do you respond? So I think that's something that we take from that game and we continue to use moving forward."
+
+[https://www.youtube.com/watch?v=UrbwQLHgLo8&t=12s](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=12s)
+
+<small>[Clip it](presserclips://clip?v=UrbwQLHgLo8&t=12&q=1) · [Send to Slack](presserclips://clip?v=UrbwQLHgLo8&t=12&q=1&slack=1)</small>
+
+**2. Peyton Watson — "His work ethic is tireless, he's a sponge, he's always trying to learn as much as he can" — Peyton Watson praises the work ethic and poise of rookie teammate** [01:18](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=78s)
+
+Peyton Watson: "It's super rare, but his work ethic is tireless, he's a sponge, he's always trying to learn as much as he can and his poise is just incredible for somebody that's his age. I really am impressed with that from him and the sky's the limit for him. He's obviously a special player and he has a knack for putting that ball in the rim at an elite level. We're super happy for him and we're super happy for ourselves that we get to play with him."
+
+[https://www.youtube.com/watch?v=UrbwQLHgLo8&t=78s](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=78s)
+
+<small>[Clip it](presserclips://clip?v=UrbwQLHgLo8&t=78&q=2) · [Send to Slack](presserclips://clip?v=UrbwQLHgLo8&t=78&q=2&slack=1)</small>
+
+**3. Peyton Watson — "The way that he plays kind of molds how the team plays in general" — Peyton Watson on how Tyrese Haliburton's presence impacts team play** [02:04](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=124s)
+
+Peyton Watson: "The way that he plays kind of molds how the team plays in general. They play really fast, they share the ball, a lot of kick-aheads, a lot of transition, easy opportunities for them. So I think obviously with him out there, a great basketball mind, it only continues to help their team move like a well-oiled machine. So I'm sure they're happy to have him back, but in terms of our preparation, every game is as serious as a heart attack for us."
+
+[https://www.youtube.com/watch?v=UrbwQLHgLo8&t=124s](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=124s)
+
+<small>[Clip it](presserclips://clip?v=UrbwQLHgLo8&t=124&q=3) · [Send to Slack](presserclips://clip?v=UrbwQLHgLo8&t=124&q=3&slack=1)</small>
+
+**4. Peyton Watson — "None of us are going to be able to replicate what he does from a physical standpoint" — Peyton Watson on how the team will compensate for Evan Mobley's absence** [02:52](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=172s)
+
+Peyton Watson: "It's hard because he's a seven-footer with an eight-foot wingspan, so to ask how somebody can replicate that is hard to say. But I think that with what we have, we have to just make those extra efforts. That grit and determination is what's going to get us to make the plays that we need to make to fill for Evan's absence. None of us are going to be able to replicate what he does from a physical standpoint, but mentally and our approach to the game, and not taking any plays off, that's a way that we can continue to try to find an edge."
+
+[https://www.youtube.com/watch?v=UrbwQLHgLo8&t=172s](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=172s)
+
+<small>[Clip it](presserclips://clip?v=UrbwQLHgLo8&t=172&q=4) · [Send to Slack](presserclips://clip?v=UrbwQLHgLo8&t=172&q=4&slack=1)</small>
+
+**5. Peyton Watson — "Being able to share the ball more and get easier buckets for ourselves really can help" — Peyton Watson on the importance of team-wide ball movement** [03:51](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=231s)
+
+Peyton Watson: "I think it's important for me with the way that I play, but I think that it's important for everybody. We got a team of guys who are very skilled and we have some of that young pop coming off the bench. So being able to share the ball more and get easier buckets for ourselves really can help. You see that's how a lot of teams are playing that are younger and don't really have veterans or a solidified star. They're just playing together, they're playing fast, they're playing hard, and that can make up for a lot of things a lot of time."
+
+[https://www.youtube.com/watch?v=UrbwQLHgLo8&t=231s](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=231s)
+
+<small>[Clip it](presserclips://clip?v=UrbwQLHgLo8&t=231&q=5) · [Send to Slack](presserclips://clip?v=UrbwQLHgLo8&t=231&q=5&slack=1)</small>
+
+**6. Peyton Watson — "If we can minimize our lapses and our mistakes early in the game, it makes it easier" — Peyton Watson on minimizing early mistakes to close out tight games** [05:06](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=306s)
+
+Peyton Watson: "I think a lot of it has to do with doing our work early. I think that if we can minimize our lapses and our mistakes early in the game, it makes it easier for us later on in the game. But looking back at the last game, Miami played their tails off. They made some big shots and some critical plays when they needed to, and obviously they had a huge physical presence inside with the honest and Bam. So that was kind of forcing us to collapse as a defense and their shooters were knocking down shots when they needed to."
+
+[https://www.youtube.com/watch?v=UrbwQLHgLo8&t=306s](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=306s)
+
+<small>[Clip it](presserclips://clip?v=UrbwQLHgLo8&t=306&q=6) · [Send to Slack](presserclips://clip?v=UrbwQLHgLo8&t=306&q=6&slack=1)</small>
+
+**7. Mario Hezonja — "I think we decided to be more aggressive, we started to change some stuff" — Mario Hezonja on the team's need to play more aggressively** [06:12](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=372s)
+
+Mario Hezonja: "I think we decided to be more aggressive, we started to change some stuff. Obviously there is still things that are to be found, but I think the rhythm is better, like the chemistry is getting better obviously with so much time. Just those teams that boost chemistry that help us on the court because at the end of the day you can play well as much as you want but if you don't win the game everything feels like you didn't do nothing, everything goes to the water. So just working on a whole game and finishing the job."
+
+[https://www.youtube.com/watch?v=UrbwQLHgLo8&t=372s](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=372s)
+
+<small>[Clip it](presserclips://clip?v=UrbwQLHgLo8&t=372&q=7) · [Send to Slack](presserclips://clip?v=UrbwQLHgLo8&t=372&q=7&slack=1)</small>
+
+**8. Mario Hezonja — "I think where he excels which is on shot blocking ability, defensive ability, presence" — Mario Hezonja on Evan Mobley's defensive and offensive impact** [07:04](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=424s)
+
+Mario Hezonja: "I think where he excels which is on shot blocking ability, defensive ability, presence, also offensively in the pocket when we find him he's extremely good and I think this year he took a leap shooting. So I just number a lot of things so that speaks volumes about him."
+
+[https://www.youtube.com/watch?v=UrbwQLHgLo8&t=424s](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=424s)
+
+<small>[Clip it](presserclips://clip?v=UrbwQLHgLo8&t=424&q=8) · [Send to Slack](presserclips://clip?v=UrbwQLHgLo8&t=424&q=8&slack=1)</small>
+
+**9. Mario Hezonja — "We are big friends of the court, we are very connected, obviously we play for the national team" — Mario Hezonja on his long-standing friendship with teammate** [07:31](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=451s)
+
+Mario Hezonja: "We are big friends of the court, we are very connected, obviously we play for the national team for years now. We just qualified yesterday for the World Cup. It's been great seeing him doing great in this league, but not only here, like overall wherever he plays he has been huge especially for us in the national team so I'm super happy to see him again."
+
+[https://www.youtube.com/watch?v=UrbwQLHgLo8&t=451s](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=451s)
+
+<small>[Clip it](presserclips://clip?v=UrbwQLHgLo8&t=451&q=9) · [Send to Slack](presserclips://clip?v=UrbwQLHgLo8&t=451&q=9&slack=1)</small>
+
+**10. Mario Hezonja — "Those type of players boost the whole squad at an incredible rate" — Mario Hezonja on how elite players boost the entire squad** [08:14](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=494s)
+
+Mario Hezonja: "Seeing what he does and how comfortable he is, I think those type of players boost the whole squad at an incredible rate. Obviously they went to finals recently so that speaks of how much value that guy has for the team."
+
+[https://www.youtube.com/watch?v=UrbwQLHgLo8&t=494s](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=494s)
+
+<small>[Clip it](presserclips://clip?v=UrbwQLHgLo8&t=494&q=10) · [Send to Slack](presserclips://clip?v=UrbwQLHgLo8&t=494&q=10&slack=1)</small>
+
+**11. Mario Hezonja — "When I have James Harden with the ball I'm calm, I know something good is going to happen" — Mario Hezonja on role players supporting ball-dominant teammates** [08:42](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=522s)
+
+Mario Hezonja: "We are all ball-dominant players here but like when you are in a different role it's like, 'Hey, what can I do to help the guys that are put in the position that are ball-dominant?' I think we as a group should just try to find the ways that we were trying to find the ways through this season so far. When I have **James Harden** with the ball I'm calm, I know something good is going to happen, so it's on me to make his job easier. I love Tate and Watson, I love **Evan Mobley** next to me, I love Mario from Cleveland next to me. Those guys like this are gold in this modern basketball."
+
+[https://www.youtube.com/watch?v=UrbwQLHgLo8&t=522s](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=522s)
+
+<small>[Clip it](presserclips://clip?v=UrbwQLHgLo8&t=522&q=11) · [Send to Slack](presserclips://clip?v=UrbwQLHgLo8&t=522&q=11&slack=1)</small>
+
+**12. Mario Hezonja — "The missing key is to win the game, so that's that's a bottom line" — Mario Hezonja on the necessity of winning close games** [11:08](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=668s)
+
+Mario Hezonja: "The missing key is to win the game, so that's that's a bottom line. We are improving a lot, it's kind of unfortunate that improvement only can see here with our group because of the practices, the film sessions, all the training, all the information that we receive, but at the end of the day everything falls in the water if you don't win the game. So I think we just have to win game, know how to finish those possessions, especially the last ones for the that are so crucial, and keep stacking wins."
+
+[https://www.youtube.com/watch?v=UrbwQLHgLo8&t=668s](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=668s)
+
+<small>[Clip it](presserclips://clip?v=UrbwQLHgLo8&t=668&q=12) · [Send to Slack](presserclips://clip?v=UrbwQLHgLo8&t=668&q=12&slack=1)</small>
+
+**13. Mario Hezonja — "It's a growing period that I've been very vocal about this in the beginning of the season" — Mario Hezonja on the team's growing pains during the season** [12:00](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=720s)
+
+Mario Hezonja: "It's not a frustration, it's a growing period that I've been very vocal about this in the beginning of the season because I think we have four new players in the rotation. It's starting to, especially with they're important, like **Evan Mobley**, I get in the game, Tyrese didn't play last year, Malik is playing a lot, so it's that is the the growing hurdles along the way and we are facing them in November. I guess we all take that."
+
+[https://www.youtube.com/watch?v=UrbwQLHgLo8&t=720s](https://www.youtube.com/watch?v=UrbwQLHgLo8&t=720s)
+
+<small>[Clip it](presserclips://clip?v=UrbwQLHgLo8&t=720&q=13) · [Send to Slack](presserclips://clip?v=UrbwQLHgLo8&t=720&q=13&slack=1)</small>
+
+---
+
+## Eddie Johnson on firing back at Gilbert Arenas and calling him one of the worst shooters ever — *HoopsHype*
+
+Source: [https://www.youtube.com/watch?v=acxYyNg8SCc](https://www.youtube.com/watch?v=acxYyNg8SCc)
+
+_Speakers identified: Eddie Johnson_
+
+**1. Eddie Johnson — "When you're one of the worst shooters in the history of the game you're not even good enough" — Eddie Johnson challenges Gilbert Arenas's shooting history and efficiency** [00:00](https://www.youtube.com/watch?v=acxYyNg8SCc&t=0s)
+
+Eddie Johnson: "Look at your percentage. Let's put your percentage up. You're gonna say we're bricklayers, we can't shoot. When you're one of the worst shooters in the history of the game, you're not even good enough to be on the list. Where's your name? Oh, because you shot 42% from the field. Some years you shot 39%. Who's the bricklayer, bro? Serious, who's the bricklayer? You. You're the bricklayer. Even in the years when you averaged 25, 27, whatever, you was a bricklayer. You took a ton of shots. You shot a 4% percentage. I know what you're gonna say now. I already know. Oh, you gotta add the threes. Okay, we'll add the threes."
+
+[https://www.youtube.com/watch?v=acxYyNg8SCc&t=0s](https://www.youtube.com/watch?v=acxYyNg8SCc&t=0s)
+
+<small>[Clip it](presserclips://clip?v=acxYyNg8SCc&t=0&q=1) · [Send to Slack](presserclips://clip?v=acxYyNg8SCc&t=0&q=1&slack=1)</small>
+
+**2. Eddie Johnson — "In your era teams took 16 threes a game. In our era we average four." — Eddie Johnson compares three-point volume between eras** [00:55](https://www.youtube.com/watch?v=acxYyNg8SCc&t=55s)
+
+Eddie Johnson: "In your era, teams took 16 threes a game. 16. In our era, we average four. So you're gonna tell me now that 12 more threes per game was enough for your field goal percentages to be that low? Right? That's what you're gonna tell me?"
+
+[https://www.youtube.com/watch?v=acxYyNg8SCc&t=55s](https://www.youtube.com/watch?v=acxYyNg8SCc&t=55s)
+
+<small>[Clip it](presserclips://clip?v=acxYyNg8SCc&t=55&q=2) · [Send to Slack](presserclips://clip?v=acxYyNg8SCc&t=55&q=2&slack=1)</small>
+
+---
+
 ## Doug Christie, Kings players assess another loss vs. Pelicans | NBC Sports California — *Sacramento Kings*
 
 Source: [https://www.youtube.com/watch?v=fWlHijEPa74](https://www.youtube.com/watch?v=fWlHijEPa74)
@@ -750,23 +930,27 @@ Dylan Cardwell: "It is really on us as the players. We are just trying to figure
 
 [https://www.youtube.com/watch?v=fWlHijEPa74&t=1062s](https://www.youtube.com/watch?v=fWlHijEPa74&t=1062s)
 
-**7. Dylan Cardwell — "I have been trying to get my playfulness back and today was a focus of mine." — Dylan Cardwell on his playful celebration and finding joy** [18:17](https://www.youtube.com/watch?v=fWlHijEPa74&t=1097s)
-
-Dylan Cardwell: "I have been trying to get my playfulness back and today was a focus of mine. The past few games it has been a focus of mine to play with more joy and just get back to how I was playing last year, just having fun. I finally got an and-one off of an offensive rebound and just getting a putback myself, it made me feel good. The celebration came from a celebration I did as a sophomore in high school. I took it coast-to-coast and got a little layup and did a little shimmy and so I just figured I would pay homage to my younger self."
-
-[https://www.youtube.com/watch?v=fWlHijEPa74&t=1097s](https://www.youtube.com/watch?v=fWlHijEPa74&t=1097s)
-
-**8. Dylan Cardwell — "The biggest thing for me is that when the other teams go on runs and when we're not playing with effort." — Dylan Cardwell on taking responsibility for the team's energy** [19:15](https://www.youtube.com/watch?v=fWlHijEPa74&t=1155s)
-
-Dylan Cardwell: "The biggest thing for me is that when the other teams go on runs and when we are not playing with effort and energy, I wear that. I wear that burden that it is on me to get this team going, to get this crowd going. I feel like I have been falling short of that this season so far and so I really take on that whole burden. If we are not ready to play, if we are not playing with higher energy, if we are not having fun out there, that is on me."
-
-[https://www.youtube.com/watch?v=fWlHijEPa74&t=1155s](https://www.youtube.com/watch?v=fWlHijEPa74&t=1155s)
-
 **9. Dylan Cardwell — "There will be some games where I play 30 minutes then start, and some games where I play five minutes." — Dylan Cardwell on navigating an inconsistent playing routine** [22:52](https://www.youtube.com/watch?v=fWlHijEPa74&t=1372s)
 
 Dylan Cardwell: "There will be some games where I play 30 minutes then start, and some games where I play five minutes if **Domas** is playing really well. For myself, I just did not know where I was at in the rotation or anything and I feel like I was staying ready. I was always on the bike, I was always staying ready, but this is my first time kind of going through an inconsistent playing routine and so for me it was exciting to go through because at the end of the day, I am still living my dream job."
 
 [https://www.youtube.com/watch?v=fWlHijEPa74&t=1372s](https://www.youtube.com/watch?v=fWlHijEPa74&t=1372s)
+
+---
+
+## Will Dawkins on studying rebuilds and net rating — *HoopsHype*
+
+Source: [https://www.youtube.com/watch?v=nim3zCrToP0](https://www.youtube.com/watch?v=nim3zCrToP0)
+
+_Speakers identified: Will Dawkins_
+
+**1. Will Dawkins — "We're tracking, we're not where we need to be, but we are seeing some positive signs." — Will Dawkins on the Washington Wizards' rebuild progress and net rating** [00:00](https://www.youtube.com/watch?v=nim3zCrToP0&t=0s)
+
+Will Dawkins: "When you study the rebuilds and what it takes, we spend a lot of time on net rating. We asked to be in more competitive basketball games. I think through the first 20, we've probably done that in 12 of them. If you really look at it, we've either won or we've been in competitive situations the last part of the fourth quarter 12 times. But even in those 12, some of those first halves weren't what it needed to be. So those are the competitive moments we're studying. Last year we were in 40% in the first 20. This year is 60, so it's a little better. At the same time, our net rating, we're better by almost eight points now than we were this time last year. You rarely see that, like one or two teams makes a plus eight jump, and we think that there's more meat on the bone there. So we're tracking, we're not where we need to be, but we are seeing some positive signs, and I think that's how the rebuild goes. It's not linear like **Mike** talks about, so we find those things that we can control, and when you focus a little more on effort, it'll allow the net rating and things we're trying to do offensively to continue to grow."
+
+[https://www.youtube.com/watch?v=nim3zCrToP0&t=0s](https://www.youtube.com/watch?v=nim3zCrToP0&t=0s)
+
+<small>[Clip it](presserclips://clip?v=nim3zCrToP0&t=0&q=1) · [Send to Slack](presserclips://clip?v=nim3zCrToP0&t=0&q=1&slack=1)</small>
 
 ---
 

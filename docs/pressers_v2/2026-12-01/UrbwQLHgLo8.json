@@ -1,0 +1,430 @@
+{
+  "video_title": "Cavs Shootaround | Peyton Watson & Mario Hezonja Media Availability | 12.01.2026",
+  "speakers_seen": [
+    "Peyton Watson",
+    "Mario Hezonja"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Peyton Watson",
+      "timestamp": "00:12",
+      "summary_phrase": "Peyton Watson on team chemistry and resilience during the stretch",
+      "names_mentioned": [],
+      "excerpt": "I think that's something that you have to have is resilience, you get punched in the mouth",
+      "quote": "I think just utilizing the time to get back to the basics as a team, get some good practices with all our heads under one roof and getting on the same page with a lot of stuff. I think just utilizing the time to be able to rest and recover but also finding ways to stay sharp in the meantime. Our togetherness down the stretch, our energy as a team was really good down the stretch and we were really together and we showed signs of being super positive even when we were down. I think that's something that you have to have is resilience, you get punched in the mouth and how do you respond? So I think that's something that we take from that game and we continue to use moving forward.",
+      "verbatim_original_language": "",
+      "start_seconds": 12,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Peyton Watson on the Cavs mindset during the stretch: We have to focus on resilience and how we respond when we get punched in the mouth",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Peyton Watson discusses the team's focus on resilience and building chemistry during practice sessions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Peyton Watson",
+      "timestamp": "01:18",
+      "summary_phrase": "Peyton Watson praises the work ethic and poise of rookie teammate",
+      "names_mentioned": [],
+      "excerpt": "His work ethic is tireless, he's a sponge, he's always trying to learn as much as he can",
+      "quote": "It's super rare, but his work ethic is tireless, he's a sponge, he's always trying to learn as much as he can and his poise is just incredible for somebody that's his age. I really am impressed with that from him and the sky's the limit for him. He's obviously a special player and he has a knack for putting that ball in the rim at an elite level. We're super happy for him and we're super happy for ourselves that we get to play with him.",
+      "verbatim_original_language": "",
+      "start_seconds": 78,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Peyton Watson is high on his rookie teammate: His work ethic is tireless and he is a sponge. The sky is the limit for him",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Peyton Watson praises the work ethic and poise of an unnamed rookie teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Peyton Watson",
+      "timestamp": "02:04",
+      "summary_phrase": "Peyton Watson on how Tyrese Haliburton's presence impacts team play",
+      "names_mentioned": [
+        "Tyrese Haliburton"
+      ],
+      "excerpt": "The way that he plays kind of molds how the team plays in general",
+      "quote": "The way that he plays kind of molds how the team plays in general. They play really fast, they share the ball, a lot of kick-aheads, a lot of transition, easy opportunities for them. So I think obviously with him out there, a great basketball mind, it only continues to help their team move like a well-oiled machine. So I'm sure they're happy to have him back, but in terms of our preparation, every game is as serious as a heart attack for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 124,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Peyton Watson on facing Tyrese Haliburton: They play really fast and share the ball. With him out there they move like a well oiled machine",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Haliburton"
+        ],
+        "teams": [
+          "CLE",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Peyton Watson analyzes how Tyrese Haliburton's playmaking style influences the opposing team's offensive efficiency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Peyton Watson",
+      "timestamp": "02:52",
+      "summary_phrase": "Peyton Watson on how the team will compensate for Evan Mobley's absence",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "None of us are going to be able to replicate what he does from a physical standpoint",
+      "quote": "It's hard because he's a seven-footer with an eight-foot wingspan, so to ask how somebody can replicate that is hard to say. But I think that with what we have, we have to just make those extra efforts. That grit and determination is what's going to get us to make the plays that we need to make to fill for Evan's absence. None of us are going to be able to replicate what he does from a physical standpoint, but mentally and our approach to the game, and not taking any plays off, that's a way that we can continue to try to find an edge.",
+      "verbatim_original_language": "",
+      "start_seconds": 172,
+      "end_seconds": 213,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Peyton Watson on playing without Evan Mobley: None of us are going to be able to replicate what he does from a physical standpoint but we have to make those extra efforts",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Peyton Watson explains how the team must adjust their collective effort to compensate for the absence of Evan Mobley.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Peyton Watson",
+      "timestamp": "03:51",
+      "summary_phrase": "Peyton Watson on the importance of team-wide ball movement",
+      "names_mentioned": [],
+      "excerpt": "Being able to share the ball more and get easier buckets for ourselves really can help",
+      "quote": "I think it's important for me with the way that I play, but I think that it's important for everybody. We got a team of guys who are very skilled and we have some of that young pop coming off the bench. So being able to share the ball more and get easier buckets for ourselves really can help. You see that's how a lot of teams are playing that are younger and don't really have veterans or a solidified star. They're just playing together, they're playing fast, they're playing hard, and that can make up for a lot of things a lot of time.",
+      "verbatim_original_language": "",
+      "start_seconds": 231,
+      "end_seconds": 271,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Peyton Watson on team ball movement: We have a team of guys who are very skilled and being able to share the ball more and get easier buckets can help us make up for a lot of things",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Peyton Watson emphasizes the importance of ball movement for a young roster without a solidified star.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Peyton Watson",
+      "timestamp": "05:06",
+      "summary_phrase": "Peyton Watson on minimizing early mistakes to close out tight games",
+      "names_mentioned": [],
+      "excerpt": "If we can minimize our lapses and our mistakes early in the game, it makes it easier",
+      "quote": "I think a lot of it has to do with doing our work early. I think that if we can minimize our lapses and our mistakes early in the game, it makes it easier for us later on in the game. But looking back at the last game, Miami played their tails off. They made some big shots and some critical plays when they needed to, and obviously they had a huge physical presence inside with the honest and Bam. So that was kind of forcing us to collapse as a defense and their shooters were knocking down shots when they needed to.",
+      "verbatim_original_language": "",
+      "start_seconds": 306,
+      "end_seconds": 346,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Peyton Watson on closing out games: We have to do our work early and minimize our lapses and mistakes so it makes it easier for us later on",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Peyton Watson reflects on the team's defensive lapses and the challenge posed by Miami's physical presence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mario Hezonja",
+      "timestamp": "06:12",
+      "summary_phrase": "Mario Hezonja on the team's need to play more aggressively",
+      "names_mentioned": [],
+      "excerpt": "I think we decided to be more aggressive, we started to change some stuff",
+      "quote": "I think we decided to be more aggressive, we started to change some stuff. Obviously there is still things that are to be found, but I think the rhythm is better, like the chemistry is getting better obviously with so much time. Just those teams that boost chemistry that help us on the court because at the end of the day you can play well as much as you want but if you don't win the game everything feels like you didn't do nothing, everything goes to the water. So just working on a whole game and finishing the job.",
+      "verbatim_original_language": "",
+      "start_seconds": 372,
+      "end_seconds": 410,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mario Hezonja on the Cavs progress: You can play well as much as you want but if you do not win the game everything feels like you did not do nothing",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mario Hezonja discusses the team's need for increased aggression and improved chemistry to secure wins.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Mario Hezonja",
+      "timestamp": "07:04",
+      "summary_phrase": "Mario Hezonja on Evan Mobley's defensive and offensive impact",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "I think where he excels which is on shot blocking ability, defensive ability, presence",
+      "quote": "I think where he excels which is on shot blocking ability, defensive ability, presence, also offensively in the pocket when we find him he's extremely good and I think this year he took a leap shooting. So I just number a lot of things so that speaks volumes about him.",
+      "verbatim_original_language": "",
+      "start_seconds": 424,
+      "end_seconds": 443,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mario Hezonja on Evan Mobley: He took a leap shooting this year. His defensive presence and his ability in the pocket are extremely good",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Mario Hezonja highlights Evan Mobley's defensive impact and his offensive development as a shooter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Mario Hezonja",
+      "timestamp": "07:31",
+      "summary_phrase": "Mario Hezonja on his long-standing friendship with teammate",
+      "names_mentioned": [],
+      "excerpt": "We are big friends of the court, we are very connected, obviously we play for the national team",
+      "quote": "We are big friends of the court, we are very connected, obviously we play for the national team for years now. We just qualified yesterday for the World Cup. It's been great seeing him doing great in this league, but not only here, like overall wherever he plays he has been huge especially for us in the national team so I'm super happy to see him again.",
+      "verbatim_original_language": "",
+      "start_seconds": 451,
+      "end_seconds": 477,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Mario Hezonja on his teammate connection: We are big friends off the court and have played for the national team for years. It is great seeing him doing great in this league",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Mario Hezonja talks about his long-standing friendship and national team history with a teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Mario Hezonja",
+      "timestamp": "08:14",
+      "summary_phrase": "Mario Hezonja on how elite players boost the entire squad",
+      "names_mentioned": [],
+      "excerpt": "Those type of players boost the whole squad at an incredible rate",
+      "quote": "Seeing what he does and how comfortable he is, I think those type of players boost the whole squad at an incredible rate. Obviously they went to finals recently so that speaks of how much value that guy has for the team.",
+      "verbatim_original_language": "",
+      "start_seconds": 494,
+      "end_seconds": 510,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mario Hezonja on elite teammates: Seeing what he does and how comfortable he is those type of players boost the whole squad at an incredible rate",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Mario Hezonja comments on how the presence of elite players elevates the performance of the entire squad.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Mario Hezonja",
+      "timestamp": "08:42",
+      "summary_phrase": "Mario Hezonja on role players supporting ball-dominant teammates",
+      "names_mentioned": [
+        "James Harden",
+        "Donovan Mitchell",
+        "Evan Mobley"
+      ],
+      "excerpt": "When I have James Harden with the ball I'm calm, I know something good is going to happen",
+      "quote": "We are all ball-dominant players here but like when you are in a different role it's like, 'Hey, what can I do to help the guys that are put in the position that are ball-dominant?' I think we as a group should just try to find the ways that we were trying to find the ways through this season so far. When I have James Harden with the ball I'm calm, I know something good is going to happen, so it's on me to make his job easier. I love Tate and Watson, I love Evan Mobley next to me, I love Mario from Cleveland next to me. Those guys like this are gold in this modern basketball.",
+      "verbatim_original_language": "",
+      "start_seconds": 522,
+      "end_seconds": 567,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "Mario Hezonja on playing with James Harden: When I have James Harden with the ball I am calm. I know something good is going to happen so it is on me to make his job easier",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "James Harden",
+          "Jae'Sean Tate",
+          "Peyton Watson",
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE",
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mario Hezonja discusses his role in supporting ball-dominant teammates like James Harden.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Mario Hezonja",
+      "timestamp": "11:08",
+      "summary_phrase": "Mario Hezonja on the necessity of winning close games",
+      "names_mentioned": [],
+      "excerpt": "The missing key is to win the game, so that's that's a bottom line",
+      "quote": "The missing key is to win the game, so that's that's a bottom line. We are improving a lot, it's kind of unfortunate that improvement only can see here with our group because of the practices, the film sessions, all the training, all the information that we receive, but at the end of the day everything falls in the water if you don't win the game. So I think we just have to win game, know how to finish those possessions, especially the last ones for the that are so crucial, and keep stacking wins.",
+      "verbatim_original_language": "",
+      "start_seconds": 668,
+      "end_seconds": 705,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mario Hezonja on the Cavs goal: The missing key is to win the game. We have to know how to finish those possessions especially the last ones that are so crucial",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Mario Hezonja stresses the importance of winning close games and executing in final possessions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Mario Hezonja",
+      "timestamp": "12:00",
+      "summary_phrase": "Mario Hezonja on the team's growing pains during the season",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "It's a growing period that I've been very vocal about this in the beginning of the season",
+      "quote": "It's not a frustration, it's a growing period that I've been very vocal about this in the beginning of the season because I think we have four new players in the rotation. It's starting to, especially with they're important, like Evan Mobley, I get in the game, Tyrese didn't play last year, Malik is playing a lot, so it's that is the the growing hurdles along the way and we are facing them in November. I guess we all take that.",
+      "verbatim_original_language": "",
+      "start_seconds": 720,
+      "end_seconds": 751,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mario Hezonja on the Cavs growing pains: It is not a frustration it is a growing period. We have four new players in the rotation and we are facing these hurdles in November",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Evan Mobley",
+          "Tyrese Haliburton",
+          "Malik Beasley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mario Hezonja addresses the team's growing pains while integrating new players into the rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "UrbwQLHgLo8",
+  "url": "https://www.youtube.com/watch?v=UrbwQLHgLo8",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-01T16:50:51Z",
+  "duration_seconds": 756,
+  "processed_at": "2026-12-01T17:30:19Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false
+}

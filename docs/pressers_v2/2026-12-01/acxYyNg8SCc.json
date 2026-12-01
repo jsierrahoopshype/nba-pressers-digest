@@ -1,0 +1,79 @@
+{
+  "video_title": "Eddie Johnson on firing back at Gilbert Arenas and calling him one of the worst shooters ever",
+  "speakers_seen": [
+    "Eddie Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Eddie Johnson",
+      "timestamp": "00:00",
+      "summary_phrase": "Eddie Johnson challenges Gilbert Arenas's shooting history and efficiency",
+      "names_mentioned": [
+        "Gilbert Arenas"
+      ],
+      "excerpt": "When you're one of the worst shooters in the history of the game you're not even good enough",
+      "quote": "Look at your percentage. Let's put your percentage up. You're gonna say we're bricklayers, we can't shoot. When you're one of the worst shooters in the history of the game, you're not even good enough to be on the list. Where's your name? Oh, because you shot 42% from the field. Some years you shot 39%. Who's the bricklayer, bro? Serious, who's the bricklayer? You. You're the bricklayer. Even in the years when you averaged 25, 27, whatever, you was a bricklayer. You took a ton of shots. You shot a 4% percentage. I know what you're gonna say now. I already know. Oh, you gotta add the threes. Okay, we'll add the threes.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 9,
+      "social_post": "Eddie Johnson is going after Gilbert Arenas, calling him one of the worst shooters in NBA history. Johnson says Arenas was a bricklayer who took a ton of shots and shot a low percentage, challenging him to look at the actual numbers.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Gilbert Arenas"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Eddie Johnson responds to criticism from Gilbert Arenas regarding shooting efficiency in different NBA eras.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Eddie Johnson",
+      "timestamp": "00:55",
+      "summary_phrase": "Eddie Johnson compares three-point volume between eras",
+      "names_mentioned": [],
+      "excerpt": "In your era teams took 16 threes a game. In our era we average four.",
+      "quote": "In your era, teams took 16 threes a game. 16. In our era, we average four. So you're gonna tell me now that 12 more threes per game was enough for your field goal percentages to be that low? Right? That's what you're gonna tell me?",
+      "text_blocks": [],
+      "start_seconds": 55,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Eddie Johnson breaks down the difference in three point volume between eras, arguing that the increased number of attempts in the modern game does not excuse the low field goal percentages from the era Gilbert Arenas played in.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Gilbert Arenas"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Eddie Johnson compares the volume of three-point attempts between his era and the era Gilbert Arenas played in.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "acxYyNg8SCc",
+  "url": "https://www.youtube.com/watch?v=acxYyNg8SCc",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-01T16:45:20Z",
+  "duration_seconds": 81,
+  "processed_at": "2026-12-01T17:30:11Z",
+  "run_id": "2026-12-01-overnight",
+  "is_one_off": false
+}
