@@ -1,0 +1,105 @@
+{
+  "video_title": "Mitch Johnson on Spurs Needing More Physicality and Attack Down the Stretch",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:13",
+      "summary_phrase": "Mitch Johnson on Spurs' lack of defensive edge and competitiveness",
+      "names_mentioned": [],
+      "excerpt": "I just thought there was a lack of physicality, lack of competitiveness and a lack of edge",
+      "quote": "I think our team typically brings a certain level of edge and competitiveness into games. I think it's been one of our calling cards for the majority of this group who's been now together for a year and some change and for the majority of this year as well. So this current group as well, obviously there's a core of us that have been together spanning this season and I just thought there was a lack of physicality, lack of competitiveness and a lack of edge in that stretch.",
+      "verbatim_original_language": "",
+      "start_seconds": 13,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says the Spurs lacked their usual identity tonight: I thought there was a lack of physicality, lack of competitiveness and a lack of edge in that stretch.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the team's lack of physicality and competitiveness during a specific stretch of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:09",
+      "summary_phrase": "Mitch Johnson on Spurs failing to uphold their defensive standard",
+      "names_mentioned": [],
+      "excerpt": "that first quarter and a half was not anywhere near our standard in terms of what it looked like",
+      "quote": "Obviously that first quarter and a half was not anywhere near our standard in terms of what it looked like and then the results followed. But like I said, I think the three words that we were searching for and lacked tremendously was the physicality, the competitiveness and the edge.",
+      "verbatim_original_language": "",
+      "start_seconds": 69,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the Spurs slow start: That first quarter and a half was not anywhere near our standard in terms of what it looked like and then the results followed.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on the team's poor performance in the first half and their failure to meet defensive standards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:36",
+      "summary_phrase": "Mitch Johnson on the difficulty of flipping the switch in the NBA",
+      "names_mentioned": [],
+      "excerpt": "this league is way too talented. If you don't bring whatever your calling card is, you leave room",
+      "quote": "We end up trying to flip the switch and turn it on, but that's the tough in this league. Teams are playing hard, they've played well recently, or I should say playing better, improving. They've won some games and they're competitive and this league is way too talented. If you don't bring whatever your calling card is, your strength is every single night, you leave a lot of room for uncontrollable or a high volatility in outcome and tonight we did not.",
+      "verbatim_original_language": "",
+      "start_seconds": 96,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the challenge of playing in the NBA: If you do not bring your strength every single night, you leave a lot of room for high volatility in outcome and tonight we did not.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains the difficulty of trying to improve intensity mid-game against talented NBA opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "Ngn1SvlsHpY",
+  "url": "https://www.youtube.com/watch?v=Ngn1SvlsHpY",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-01T03:38:12Z",
+  "duration_seconds": 143,
+  "processed_at": "2026-12-01T04:40:56Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false
+}

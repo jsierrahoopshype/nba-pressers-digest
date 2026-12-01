@@ -1,0 +1,183 @@
+{
+  "video_title": "Hornets vs Wizards: Coach Charles Lee Postgame Media Availability | 11/30/2026",
+  "speakers_seen": [
+    "Charles Lee"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Charles Lee",
+      "timestamp": "00:11",
+      "summary_phrase": "Charles Lee on Charlotte's team energy and collective role commitment",
+      "names_mentioned": [],
+      "excerpt": "collectively each person on the team thought about within their roles how they can impact the game",
+      "quote": "I love the team's energy from start to finish. I thought that collectively each person on the team thought about within their roles how they can not only impact the game with winning, but how they can impact the game, impact their teammates with their positive energy. I just felt like all night the consistency in that area, along with the communication as we changed back and forth from coverages, offensively trying to involve the right people and playing with purpose, I just love the carryover from conversations from practice, from film, tonight from start to finish.",
+      "verbatim_original_language": "",
+      "start_seconds": 11,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Charles Lee praised the Hornets for their collective energy and consistency tonight saying he loved the carryover from practice and film sessions from start to finish",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHA",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Head coach Charles Lee discusses the team's overall energy and commitment to their roles following the game against the Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Charles Lee",
+      "timestamp": "01:07",
+      "summary_phrase": "Charles Lee praises Kobe White's leadership and infectious energy",
+      "names_mentioned": [
+        "Kobe White"
+      ],
+      "excerpt": "it was inspiring, it was motivating to others to watch one of your leaders",
+      "quote": "You said it perfectly. It was inspiring, it was motivating to others to watch one of your leaders, who we already know can score the ball in a variety of ways, but his infectious energy was because of the talk, it was because of the defensive intensity that he brought, the ball movement. Even as he scored the ball, he still was willing to share the ball, which helped us get to 30 assists tonight. So just really proud of what Kobe was able to do from a consistent leadership standpoint, not only with scoring, but impacting the game and impacting his teammates in other ways.",
+      "verbatim_original_language": "",
+      "start_seconds": 67,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Charles Lee says Kobe White's leadership was inspiring tonight noting that his infectious energy and willingness to share the ball helped the team reach 30 assists",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kobe White"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Charles Lee praises Kobe White for his leadership, defensive intensity, and willingness to share the ball during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Charles Lee",
+      "timestamp": "01:50",
+      "summary_phrase": "Charles Lee on the team's non-negotiable standards for rebounding",
+      "names_mentioned": [],
+      "excerpt": "there's three areas that we talk about defensively and offensively that just have to be our absolutes",
+      "quote": "To our absolutes. You know, we feel like every night there is definitely some things you have to do to prepare for your opponent, but there's three areas that we talk about defensively and offensively that just have to be our absolutes. It's our non-negotiables, it's our standards, it's our identity. And finishing possessions is part of that, and it's not just on the bigs, it's on everybody to participate. I think it's a theme of the NBA, more people crashing, but also it's just part of that togetherness, that competitiveness to want to finish every possession. It's not enough to just sit down and guard and shift and get deflections, you have to finish possessions.",
+      "verbatim_original_language": "",
+      "start_seconds": 110,
+      "end_seconds": 155,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Charles Lee emphasized that finishing possessions is a non negotiable standard for the Hornets saying it is not just on the bigs but on everybody to participate",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Charles Lee explains the team's non-negotiable standards regarding rebounding and finishing defensive possessions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Charles Lee",
+      "timestamp": "02:44",
+      "summary_phrase": "Charles Lee on Christian Anderson Jr.'s defensive tenacity and growth",
+      "names_mentioned": [
+        "Christian Anderson Jr."
+      ],
+      "excerpt": "to watch him pick guys up full court, to get the deflections that you're talking about",
+      "quote": "Credit to Christian Anderson Jr., credit to his teammates that continue to encourage him and boost him up and elevate him. But to watch him pick guys up full court, to get the deflections that you're talking about, to to know he's giving up a little bit of size in some areas, but that doesn't have anything to do with the heart, the competitiveness, his active hands. And so I love what he's giving us on that end and I think it just becomes contagious for the whole group.",
+      "verbatim_original_language": "",
+      "start_seconds": 164,
+      "end_seconds": 198,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Charles Lee praised Christian Anderson Jr for his defensive tenacity saying his ability to pick guys up full court and his active hands have become contagious for the whole group",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Christian Anderson Jr."
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Charles Lee commends Christian Anderson Jr. for his defensive tenacity and heart despite his size disadvantage.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Charles Lee",
+      "timestamp": "03:48",
+      "summary_phrase": "Charles Lee on the team's improved offensive decision-making and ball movement",
+      "names_mentioned": [
+        "Grayson Allen",
+        "Kobe White",
+        "Brandon",
+        "Naz"
+      ],
+      "excerpt": "guys did a better job of shot faking instead of maybe that side step three, driving it",
+      "quote": "I just love that we didn't settle. You know, I think that there are times we do a good job offensively of creating open looks and credit the defense sometimes, some of their closeouts are a little bit late and you got to shoot that open look. But then there's times we've played some teams where they know that we're a catch and shoot three-point team, we get a lot of attempts up and they're flying at you. And how do you read those closeouts? And I thought today, guys did a better job of shot faking instead of maybe that side step three, driving it one more time and creating another great shot for another teammate. I also think that just as you get more Kobe minutes out there, as Brandon plays with that type of force at the rim where he's going to dunk on people and Naz is going to dunk on people if they don't come over, we're driving it with more purpose.",
+      "verbatim_original_language": "",
+      "start_seconds": 228,
+      "end_seconds": 279,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Charles Lee says the Hornets improved their offensive decision making tonight by shot faking and driving with more purpose instead of settling for contested shots",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kobe White",
+          "Brandon Miller",
+          "Naz Reid"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Charles Lee analyzes the team's improved offensive decision-making and ball movement during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "HQ4fQ0vlrIA",
+  "url": "https://www.youtube.com/watch?v=HQ4fQ0vlrIA",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-01T04:22:35Z",
+  "duration_seconds": 279,
+  "processed_at": "2026-12-01T04:40:27Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false
+}

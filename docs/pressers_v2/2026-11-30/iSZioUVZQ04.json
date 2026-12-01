@@ -1,0 +1,220 @@
+{
+  "video_title": "Taylor Jenkins Postgame Press Conference | 11.30.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:12",
+      "summary_phrase": "Bucks' offensive chemistry and ball movement against the Spurs",
+      "names_mentioned": [
+        "Ryan Rollins",
+        "Tyler"
+      ],
+      "excerpt": "everyone contributed tonight. Everyone had an assist, everyone made an impact on the defensive side.",
+      "quote": "The biggest thing was the togetherness for 48 minutes. Back-to-back games with great spirit, great energy. These guys the last two games displayed how we want to play on both sides of the floor. Obviously, the made shots and 38 assists are indicative of it, but everyone contributed tonight. Everyone had an assist, everyone made an impact on the defensive side. The playmaking, multiple guys with more than two, three, four assists. Ryan Rollins with eight assists, Tyler with six, Kelly with five. You just go down the entire group. Tons of assists, back-to-back games playmaking.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins praised the team effort after recording 38 assists against the Spurs, saying the biggest thing was the togetherness for 48 minutes and the great spirit shown by the group.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL",
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Taylor Jenkins discusses the team's offensive performance and ball movement in their victory against the San Antonio Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:36",
+      "summary_phrase": "Developing a consistent team identity through communication and defensive effort",
+      "names_mentioned": [],
+      "excerpt": "identity has got to be something that you can sustain every single day.",
+      "quote": "Identity has got to be something that you can sustain every single day, obviously in the games and the practices. We have been building all season long, but especially in the last couple of weeks, we have been making some better strides of where we can actually play our brand of basketball on offense. The pace, the next actions, the multiple guys can create, everyone can benefit when the ball is moving like that. I feel like just the communication is getting so much better on the defensive side.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says the team is making strides in playing their brand of basketball, noting that the pace and ball movement are improving as the players continue to build their identity.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins explains the team's focus on building a consistent identity through communication and offensive ball movement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "02:40",
+      "summary_phrase": "Kyle's ankle injury status following the game",
+      "names_mentioned": [
+        "Kyle"
+      ],
+      "excerpt": "He is going to get evaluated tonight, tomorrow, and we will see.",
+      "quote": "Just a little ankle. He is going to get evaluated tonight, tomorrow, and we will see, but something that happened at the end of the game.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins says Kyle will be evaluated for an ankle injury suffered at the end of the game against the Spurs.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kyle"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Taylor Jenkins provides an update on Kyle's status after he suffered an ankle injury late in the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "03:11",
+      "summary_phrase": "Importance of cutting and spacing in the offensive scheme",
+      "names_mentioned": [
+        "Wembanyama",
+        "Cornette",
+        "Kyle",
+        "Braid"
+      ],
+      "excerpt": "Our cutting was big for us. We worked on that this morning.",
+      "quote": "Our cutting was big for us. We worked on that this morning, knowing that whether Wembanyama played or it was going to be Cornette, their defense, you can see they try to keep X5 around the rim. They started going to a zone and pressuring up on the floor, but when we were able to break the line, get into the paint, we talked about our cutting and our relocations. We shot the ball well from the three-point line. Whether it was in transition or in half-court, our guys still maintaining our spacing. It was not always perfect, but there were some critical cuts throughout the game. Kyle had some big ones, I think Braid maybe had one, and another person resulted in a foul. That stuff was huge.",
+      "text_blocks": [],
+      "start_seconds": 191,
+      "end_seconds": 241,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Taylor Jenkins highlighted the importance of cutting and spacing in the offensive scheme, noting that the team specifically worked on those elements this morning to counter the Spurs defense.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama",
+          "Kyle"
+        ],
+        "teams": [
+          "MIL",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins breaks down the importance of cutting and spacing against the Spurs' defensive scheme.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "04:13",
+      "summary_phrase": "Building confidence by maintaining leads in late-game situations",
+      "names_mentioned": [
+        "San Antonio"
+      ],
+      "excerpt": "the biggest thing is knowing how you can handle another team's best efforts and runs.",
+      "quote": "That is one of the bigger leads that we have had, to be able to hold on to. If you look back at the OKC game, double-digit lead, they are going to go on a run. San Antonio is going to come out. Obviously, they made some shots, some were contested, a bank one, some open ones too that we could have taken away. But just the resolve to get organized, continue to play the right way, not try to force the issue on the offensive side in both games, have some end-of-game situations, offensively and defensively, come up with big plays. Hopefully, it builds confidence for us. Obviously, you want to build as many leads as you can, but the biggest thing is knowing how you can handle another team's best efforts and runs that they put out there and how you can make sure you can shut it off as quick as you can.",
+      "text_blocks": [],
+      "start_seconds": 253,
+      "end_seconds": 313,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says holding onto a double-digit lead against San Antonio is a confidence builder, emphasizing the need to stay organized and not force the issue when opponents go on runs.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL",
+          "OKC",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins reflects on the team's ability to maintain leads and handle late-game runs from opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "05:48",
+      "summary_phrase": "Ryan Rollins' professional growth and defensive impact",
+      "names_mentioned": [
+        "Ryan"
+      ],
+      "excerpt": "Great professionalism, great mentality despite the early season struggles.",
+      "quote": "Great professionalism, great mentality despite the early season struggles. Him finding a rhythm early in the games, he and I talked about it, and just wanted to hear him out where I could help him. He knows the impact he can make. I love what he has even been doing defensively, the last couple of games. Obviously, the playmaking, knocking down shots, just putting it all together. The credit goes to him. He has been working, regardless of him starting, coming off the bench, starting. He is feeling out what we want of him and what we want as a team and where he can make his mark.",
+      "text_blocks": [],
+      "start_seconds": 348,
+      "end_seconds": 390,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins praised Ryan Rollins for his professionalism and defensive impact, noting that the guard is finding his rhythm and making his mark on the team.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ryan Rollins"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Taylor Jenkins praises Ryan Rollins for his professional growth and defensive contributions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "iSZioUVZQ04",
+  "url": "https://www.youtube.com/watch?v=iSZioUVZQ04",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-01T04:10:44Z",
+  "duration_seconds": 428,
+  "processed_at": "2026-12-01T04:40:35Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false
+}

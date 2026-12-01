@@ -1,0 +1,150 @@
+{
+  "video_title": "Doug Christie wants ‘physicality’ from Kings to beat Pelicans | NBC Sports California",
+  "speakers_seen": [
+    "Doug Christie"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Doug Christie",
+      "timestamp": "00:11",
+      "summary_phrase": "Doug Christie emphasizes full-body commitment to improve defensive physicality",
+      "names_mentioned": [
+        "Giannis Antetokounmpo",
+        "Zion Williamson"
+      ],
+      "excerpt": "I'm not a fan of helping with hands. I'm a fan of helping with feet.",
+      "quote": "The level of physicality, you got to make sure that I'm not a fan of helping with hands. I'm a fan of helping with feet. Helping with feet means that you full body commit. You have to full body commit. Rotations, you have to make sure that you have an early help. You have to make sure that you are in early. You're not out to be in to be out, you're in to be out. Those are just some of the things. Obviously, fast breaks got to pick up higher pickup points, slow the ball down, be in your gaps. Zion is a phenomenon obviously. He is a load that you have to deal with, but that can be done with walling up, the same way that you do versus Giannis and some of these guys. You just have to commit to the physicality, then you're going to live with something.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Doug Christie says the Kings must commit to full body physicality to slow down Zion Williamson and the Pelicans, emphasizing early help and walling up rather than reaching with hands.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson",
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "SAC",
+          "NOP",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Doug Christie discusses the defensive strategy required for the Kings to contain Zion Williamson and the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Doug Christie",
+      "timestamp": "03:00",
+      "summary_phrase": "Doug Christie argues that created shots must be taken to maintain offensive rhythm",
+      "names_mentioned": [],
+      "excerpt": "When we create a shot that is created must be taken.",
+      "quote": "When we create a shot that is created must be taken. Because when it's not taken normally something bad happens after that because it allows the defense to recover. You're putting the ball on the floor. If you're not putting the ball on the floor and you're not great at it, people are handsy, they're slapping the ball. Maybe you got fouled and you didn't get called. Okay, but a shot created must be taken.",
+      "text_blocks": [],
+      "start_seconds": 180,
+      "end_seconds": 209,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Doug Christie on the Kings offensive philosophy: when a shot is created, it must be taken. He notes that passing up open looks allows the defense to recover and often leads to turnovers.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Doug Christie explains the importance of taking open shots created by the offense to prevent defensive recovery.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Doug Christie",
+      "timestamp": "05:41",
+      "summary_phrase": "Doug Christie explains the offensive challenges when one player carries the creation load",
+      "names_mentioned": [
+        "De'Aaron Fox"
+      ],
+      "excerpt": "He is such a dynamic player that he can score for himself, but he can also beat his defender.",
+      "quote": "It's difficult because sometimes you try to get him off the ball, so then he's catching it on a second side because there's times where there was one where he beat somebody and then someone brought defense to him. This is times where you got to make sure that we flatten everything out because part of it is he is such a dynamic player that he can score for himself, but he can also beat his defender which engages a second defender which now opens somebody up and he will pass the ball, but you have to shoot that shot or you have to drive kick swing.",
+      "text_blocks": [],
+      "start_seconds": 341,
+      "end_seconds": 382,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Doug Christie discusses the challenge of relying on one primary creator, noting that when the defense collapses on a dynamic player, the rest of the team must be ready to shoot or drive kick and swing the ball.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Doug Christie discusses the offensive challenges of relying on a primary creator and the need for teammates to capitalize on opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Doug Christie",
+      "timestamp": "07:26",
+      "summary_phrase": "Doug Christie details the necessary timing and spacing in pick-and-roll execution",
+      "names_mentioned": [
+        "De'Aaron Fox",
+        "Domantas Sabonis",
+        "Max Christie",
+        "Dylan Windler"
+      ],
+      "excerpt": "At some point, one of them has to stop.",
+      "quote": "Whenever you have a pick-and-roll, you have one person with the ball, one person coming to screen. At some point, one of them has to stop. The big has to stop or the guard has to stop. If the guard doesn't stop and the big doesn't stop, there's going to be an offensive foul, there has to be a setup. So there's a timing thing that goes along with that. Then you take into consideration that now they're blitzing him and all these different things. Now there's a get game that has to happen. Obviously, when you set good screens for him, and I think that that is probably one of the biggest things that you have to set screens because when you're that dynamic that you can shoot from deep, from three, in the mid-range and finish at the basket, all you need is an advantage.",
+      "text_blocks": [],
+      "start_seconds": 446,
+      "end_seconds": 503,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Doug Christie breaks down the technical side of the Kings pick and roll, emphasizing that timing and setting proper screens are essential to creating advantages against blitzing defenses.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Doug Christie details the technical requirements for timing and screening during pick-and-roll plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "kGtDPCgUuz8",
+  "url": "https://www.youtube.com/watch?v=kGtDPCgUuz8",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-01T02:04:27Z",
+  "duration_seconds": 556,
+  "processed_at": "2026-12-01T04:41:19Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

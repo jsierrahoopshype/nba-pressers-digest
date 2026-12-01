@@ -1,0 +1,152 @@
+{
+  "video_title": "Post Game Press Conference l J.B. Bickerstaff l Pistons at Nuggets  l 11.30.26 #NBA",
+  "speakers_seen": [
+    "J.B. Bickerstaff"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:21",
+      "summary_phrase": "J.B. Bickerstaff praises Cade Cunningham's performance against Nikola Jokic",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "I think that, you know, it's a different look for us when he's picking and popping.",
+      "quote": "I thought it was great. Him getting the opportunities and knocking down shots, I think that, you know, it's a different look for us when he's picking and popping. Depending on the coverage that they were in, it just created a ton of space for him. His teammates got him the ball and he was knocking down shots. I thought he drove the ball well, was aggressive getting to the rim also. I think he had a complete game.",
+      "text_blocks": [],
+      "start_seconds": 21,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "JB Bickerstaff on Cade Cunningham after the loss to Denver: I thought it was a complete game. He was aggressive getting to the rim and it is a different look for us when he is picking and popping.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cade Cunningham"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "J.B. Bickerstaff discusses Cade Cunningham's performance and offensive versatility following the game against the Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:50",
+      "summary_phrase": "J.B. Bickerstaff on Jalen Duren's physical impact and resilience",
+      "names_mentioned": [
+        "Jalen Duren"
+      ],
+      "excerpt": "He missed a couple early and he didn't let it discourage him. He kept playing.",
+      "quote": "I thought it was great. Again, he brought energy, just the physicality that he plays with, how he rebounds the basketball for us, sees a need and is able to go fill it. But what I liked most about it is he missed a couple early and he didn't let it discourage him. He kept playing, kept playing, and then he caught his rhythm through it.",
+      "text_blocks": [],
+      "start_seconds": 50,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff liked Jalen Duren's resilience tonight: He missed a couple early and he did not let it discourage him. He kept playing and caught his rhythm.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Duren"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff comments on Jalen Duren's physical play and his ability to maintain focus after missing early shots.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:12",
+      "summary_phrase": "J.B. Bickerstaff on Isaiah Joe's versatility as a complete basketball player",
+      "names_mentioned": [
+        "Isaiah Joe"
+      ],
+      "excerpt": "You're not an integral part of a championship team if you're not a complete basketball player.",
+      "quote": "He's a basketball player. You're not an integral part of a championship team if you're not a complete basketball player. His ability to defend, but his ability to read the room, make the right plays based on what the defense is doing to him, he's a complete basketball player, not just a guy who can make shots.",
+      "text_blocks": [],
+      "start_seconds": 72,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "JB Bickerstaff on Isaiah Joe: You are not an integral part of a championship team if you are not a complete basketball player. His ability to read the room and make the right plays is what stands out.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Isaiah Joe"
+        ],
+        "teams": [
+          "DET",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff praises Isaiah Joe for his defensive contributions and overall basketball IQ.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "02:23",
+      "summary_phrase": "J.B. Bickerstaff on Chimezie Metu's consistency and reliability",
+      "names_mentioned": [
+        "Chimezie Metu"
+      ],
+      "excerpt": "He doesn't make mistakes. I think that's the key thing for me why I trust him so much.",
+      "quote": "He does a great job working at it. He stays in great shape, he works on his skill set. He doesn't make mistakes. I think that's the key thing for me why I trust him so much is because I know he's not going to make mistakes offensively or defensively. He's going to do the right thing and then obviously bring the shooting to the game as well. He's a worker, he's a grinder, and that's why he's ready when his number's called.",
+      "text_blocks": [],
+      "start_seconds": 143,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on why he trusts Chimezie Metu: He does not make mistakes. I know he is not going to make mistakes offensively or defensively. He is a worker and a grinder.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Chimezie Metu"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff explains why he trusts Chimezie Metu due to his consistency and lack of mistakes on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "HmdGH7powOg",
+  "url": "https://www.youtube.com/watch?v=HmdGH7powOg",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-01T02:46:18Z",
+  "duration_seconds": 181,
+  "processed_at": "2026-12-01T04:41:06Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false
+}

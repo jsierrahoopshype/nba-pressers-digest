@@ -1,0 +1,153 @@
+{
+  "video_title": "Are the Miami Heat the NBA’s Hottest Team or Is This Run a Mirage?",
+  "speakers_seen": [
+    "Cyro Asseo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cyro Asseo",
+      "timestamp": "00:03",
+      "summary_phrase": "Miami Heat's remarkable turnaround after a 3-6 start",
+      "names_mentioned": [],
+      "excerpt": "The Miami Heat started 3 and 6. Since then, they have won nine of their last 10.",
+      "quote": "The Miami Heat started 3 and 6. Since then, they have won nine of their last 10. That is the best 10-game record in the entire association. Every other team has lost at least two. Miami is 12 and 7, tied with Detroit for third in the East and three games behind Philadelphia, who is in first place.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "The Miami Heat have turned their season around with a 9-1 run over their last 10 games. They are now 12-7 and tied for third in the Eastern Conference.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "MIA",
+          "DET",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Cyro Asseo discusses the Miami Heat's recent performance and their current standing in the Eastern Conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cyro Asseo",
+      "timestamp": "00:26",
+      "summary_phrase": "Giannis Antetokounmpo's impressive performance despite injury",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "Giannis Antetokounmpo, even though he's nursing a sore calf, he's the engine.",
+      "quote": "Giannis Antetokounmpo, even though he's nursing a sore calf, he's the engine. He's averaging 28 points, 13 rebounds and five assists a night. Against the Cavs, he dropped 36 on 13 for 23 shooting.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Giannis Antetokounmpo continues to dominate despite a sore calf. He is currently averaging 28 points, 13 rebounds and five assists per game.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Cyro Asseo highlights Giannis Antetokounmpo's statistical performance while managing a calf injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cyro Asseo",
+      "timestamp": "00:40",
+      "summary_phrase": "Bam Adebayo and Davion Mitchell's contributions to Miami's success",
+      "names_mentioned": [
+        "Bam Adebayo",
+        "Davion Mitchell",
+        "Klay Thompson"
+      ],
+      "excerpt": "Bam Adebayo has 19 points and eight rebounds. Davion Mitchell continues to run the show.",
+      "quote": "Bam Adebayo has 19 points and eight rebounds. Davion Mitchell continues to run the show with nearly nine assists a night as he is one of the front runners for Most Improved Player of the Year. And Klay Thompson gives them 14 points in 24 minutes.",
+      "text_blocks": [],
+      "start_seconds": 40,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Davion Mitchell is making a strong case for Most Improved Player of the Year while running the show for Miami, averaging nearly nine assists a night.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Bam Adebayo",
+          "Davion Mitchell",
+          "Klay Thompson"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cyro Asseo evaluates the individual contributions of Bam Adebayo, Davion Mitchell, and Klay Thompson to the Miami Heat.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cyro Asseo",
+      "timestamp": "01:14",
+      "summary_phrase": "Miami Heat's defensive and rebounding weaknesses",
+      "names_mentioned": [],
+      "excerpt": "The Heat allow 118 points per game, which ranks 25th in the NBA.",
+      "quote": "The Heat allow 118 points per game, which ranks 25th in the NBA. They rank 25th in rebounding and 28th in free-throw percentage. Their point differential is just plus one a game. Boston sits at plus seven, San Antonio sits at plus 11. So Miami is the hottest team by record, but the numbers say there's work to do.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Despite their recent win streak, the Heat have significant concerns. They rank 25th in points allowed and rebounding, with a point differential of just plus one per game.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "MIA",
+          "BOS",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Cyro Asseo analyzes the statistical weaknesses of the Miami Heat regarding defense and rebounding compared to other teams.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "QbhS7GtIXCY",
+  "url": "https://www.youtube.com/watch?v=QbhS7GtIXCY",
+  "channel_team": "HoopsHype",
+  "published": "2026-11-30T23:45:10Z",
+  "duration_seconds": 112,
+  "processed_at": "2026-12-01T04:41:31Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false
+}

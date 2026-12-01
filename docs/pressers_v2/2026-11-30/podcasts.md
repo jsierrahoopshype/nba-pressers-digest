@@ -4,7 +4,17 @@
 
 # Best of the best
 
-**1. Jon Krawczynski — "He is targeting sometime in early January, I believe, but he has not begun any on-court work yet." — Dante DiVincenzo's injury recovery and return timeline** [21:32](https://www.youtube.com/watch?v=2ycJWtdA8U0&t=1292s)
+**1. Shams Charania — "He called himself out, the front office out, from my understanding, he also called out the players." — Shams Charania on the Wizards' internal issues leading to Brian Keefe's firing** [11:31](https://www.youtube.com/watch?v=cIvZFBETGlg&t=691s)
+
+Shams Charania: "Everything around this team reached a heightened pitch. A couple of weeks ago on November 18th, when the team was in Toronto, that's when Wizards and Monumental Basketball President **Michael Winger** actually uncharacteristically addressed the team at shootaround that day, the morning of the game. He called himself out, the front office out, from my understanding, he also called out the players and the coaches, including **Brian Keefe**, the former head coach there, in front of the players. And as far as the whole roster, I'm told he called all the players soft, heat-critiqued players individually as well, including Anthony Davis and Trey Young."
+
+[https://www.youtube.com/watch?v=cIvZFBETGlg&t=691s](https://www.youtube.com/watch?v=cIvZFBETGlg&t=691s)
+
+From: [Giannis comes off the bench for the 1st time in 4,000 days 😳 + Wizards fire head coach \| NBA on ESPN](https://www.youtube.com/watch?v=cIvZFBETGlg) · *NBA on ESPN*
+
+<small>[Clip it](presserclips://clip?v=cIvZFBETGlg&t=691&q=7) · [Send to Slack](presserclips://clip?v=cIvZFBETGlg&t=691&q=7&slack=1)</small>
+
+**2. Jon Krawczynski — "He is targeting sometime in early January, I believe, but he has not begun any on-court work yet." — Dante DiVincenzo's injury recovery and return timeline** [21:32](https://www.youtube.com/watch?v=2ycJWtdA8U0&t=1292s)
 
 **Jim Souhan:** "**Dante DiVincenzo** has started to practice with the team and that is obviously an enormous step in this process of coming back. I think when you talk to people who have come back from Achilles injuries, it is going to take a while. A lot of times a player will have an injury and he will come back and he will practice for a week or two and then just jump right in. This, I don't think that is the case here with Dante. I think he is going to need a good four or five weeks at least just to kind of get his legs underneath him."
 
@@ -16,7 +26,7 @@ From: [How the Wolves are surviving \| The Jon Krawczynski Show](https://www.you
 
 <small>[Clip it](presserclips://clip?v=2ycJWtdA8U0&t=1292&q=6) · [Send to Slack](presserclips://clip?v=2ycJWtdA8U0&t=1292&q=6&slack=1)</small>
 
-**2. Tim MacMahon — "They handed out the worst contract in the league this summer." — Tim MacMahon on the Wizards' contract for Tyus Jones** [09:50](https://www.youtube.com/watch?v=DocCEMJGmas&t=590s)
+**3. Tim MacMahon — "They handed out the worst contract in the league this summer." — Tim MacMahon on the Wizards' contract for Tyus Jones** [09:50](https://www.youtube.com/watch?v=DocCEMJGmas&t=590s)
 
 Tim MacMahon: "They handed out the worst contract in the league this summer. And that's not second-guessing, that's something we said when they signed **Tyus Jones** to a $213 million deal, which was $93 million more than the rumored wink-wink that was in place when they traded for him for basically not much last year."
 
@@ -26,7 +36,7 @@ From: [Big Changes Coming For Wizards? Reevaluating Best & Worst Contracts From 
 
 <small>[Clip it](presserclips://clip?v=DocCEMJGmas&t=590&q=10) · [Send to Slack](presserclips://clip?v=DocCEMJGmas&t=590&q=10&slack=1)</small>
 
-**3. Tim Bontemps — "it is hilarious how guys actually somehow get themselves paid more by being less professional" — Players get paid more by being less professional** [1:03:39](https://www.youtube.com/watch?v=DocCEMJGmas&t=3819s)
+**4. Tim Bontemps — "it is hilarious how guys actually somehow get themselves paid more by being less professional" — Players get paid more by being less professional** [1:03:39](https://www.youtube.com/watch?v=DocCEMJGmas&t=3819s)
 
 Tim Bontemps: "It is hilarious how guys actually somehow get themselves paid more by being less professional. You know, oh, you cannot trade for **James Harden** and not extend him. You cannot trade for **Kyrie Irving**, who has been a model citizen since he was extended. But, you know, if we do not take care of him, if he is going into his walk year without an extension, like what are we going to get with him? Kawhi, we are going to trade for him. Well, you cannot not extend him. Like then, you know, he is going to just completely melt down or not play or whatever. It is so weird to me that the less professional you are sometimes, the more teams are scared of that and they will actually pay you more."
 
@@ -36,7 +46,7 @@ From: [Big Changes Coming For Wizards? Reevaluating Best & Worst Contracts From 
 
 <small>[Clip it](presserclips://clip?v=DocCEMJGmas&t=3819&q=27) · [Send to Slack](presserclips://clip?v=DocCEMJGmas&t=3819&q=27&slack=1)</small>
 
-**4. Sean Little — "It's just crazy to me that he just couldn't just walk away from that." — Luka Doncic's unprofessional behavior throwing his armband into the crowd** [20:46](https://www.youtube.com/watch?v=ZUTel811w1w&t=1246s)
+**5. Sean Little — "It's just crazy to me that he just couldn't just walk away from that." — Luka Doncic's unprofessional behavior throwing his armband into the crowd** [20:46](https://www.youtube.com/watch?v=ZUTel811w1w&t=1246s)
 
 **Wosny Lambre:** "It just falls in line with him whining and complaining all the time. I didn't appreciate it too much. What was your initial thoughts on Luka throwing an armband in the stands?"
 
@@ -48,7 +58,17 @@ From: [Spurs-Lakers: Conference Finals Preview? \| OKC In Freefall](https://www.
 
 <small>[Clip it](presserclips://clip?v=ZUTel811w1w&t=1246&q=8) · [Send to Slack](presserclips://clip?v=ZUTel811w1w&t=1246&q=8&slack=1)</small>
 
-**5. Michelle Beadle — "If you could stop with the refs, foul baiting and crying about fouls, he would be way more enjoyable." — Luka Doncic's complaining makes him less enjoyable to watch** [34:04](https://www.youtube.com/watch?v=m2Loteo5xdw&t=2044s)
+**6. Ramona Shelburne — "He just felt tightness as he was warming up and he said, I need some extra time." — Giannis Antetokounmpo's Achilles discomfort and cautious approach to warmups** [02:16](https://www.youtube.com/watch?v=cIvZFBETGlg&t=136s)
+
+Ramona Shelburne: "I checked in on this because we all get concerned whenever you see the word Achilles. That makes you nervous, and he has a history of calf injuries. But what I understand, this is more of a precaution. He just felt tightness as he was warming up and he said, I need some extra time. It was a 3:30 tip, different timing on your warmups than normal. He knows his body better than anyone, and obviously he's had calf injuries in the right calf and the left calf over the last couple of years. If he feels anything, he knows what to do. This was just him being cautious, and **Erik Spoelstra** saying, okay, whatever you need, man."
+
+[https://www.youtube.com/watch?v=cIvZFBETGlg&t=136s](https://www.youtube.com/watch?v=cIvZFBETGlg&t=136s)
+
+From: [Giannis comes off the bench for the 1st time in 4,000 days 😳 + Wizards fire head coach \| NBA on ESPN](https://www.youtube.com/watch?v=cIvZFBETGlg) · *NBA on ESPN*
+
+<small>[Clip it](presserclips://clip?v=cIvZFBETGlg&t=136&q=1) · [Send to Slack](presserclips://clip?v=cIvZFBETGlg&t=136&q=1&slack=1)</small>
+
+**7. Michelle Beadle — "If you could stop with the refs, foul baiting and crying about fouls, he would be way more enjoyable." — Luka Doncic's complaining makes him less enjoyable to watch** [34:04](https://www.youtube.com/watch?v=m2Loteo5xdw&t=2044s)
 
 Michelle Beadle: "**Justin Termine** over at NBA Radio, who I love by the way, but here we go. Here's the quote: 'This year's Thunder are proving why it's always been stupid to just give the MVP to the best player on the best team. Anyone coming off a pair of MVPs and in their prime shouldn't be going two and eight over a 10-game span and losing to the three and 18 Bucks, regardless of supporting cast.' By the way, I could hear him saying this, and I can almost hear your response, Lou. Go. This year's Thunder are proving why it's always been stupid to just give the MVP to the best player on the best team. Any one coming off a pair of MVPs and in their prime shouldn't be going two and eight over a 10-game span and losing to the three and 18 Bucks, regardless of supporting cast. We know how dynamic he is. If you could stop with the refs, foul baiting and crying about fouls, he would be way more enjoyable to watch. Sometimes I can't watch the Lakers because of that. Yeah, no shit, Jeff. That's what everybody's been saying. **Luka** is a very, he makes himself very unlikable, and we saw it at the end of the game the other day, but he's not changing, is he? I feel like this is it."
 
@@ -58,7 +78,7 @@ From: [Wemby, Spurs DOMINATE Celtics! + Luka, Lakers Keep ROLLING!](https://www.
 
 <small>[Clip it](presserclips://clip?v=m2Loteo5xdw&t=2044&q=11) · [Send to Slack](presserclips://clip?v=m2Loteo5xdw&t=2044&q=11&slack=1)</small>
 
-**6. DeMarcus Cousins — "Don't throw nothing at my wife and don't double back. I'm a grown man too." — DeMarcus Cousins and Chandler Parsons discuss Luka Doncic's interaction with a fan** [00:15](https://www.youtube.com/watch?v=vqkeRUV_4cQ&t=15s)
+**8. DeMarcus Cousins — "Don't throw nothing at my wife and don't double back. I'm a grown man too." — DeMarcus Cousins and Chandler Parsons discuss Luka Doncic's interaction with a fan** [00:15](https://www.youtube.com/watch?v=vqkeRUV_4cQ&t=15s)
 
 **DeMarcus Cousins:** "I ain't going to lie, I'm with the fan, bro. That's my wife. Don't throw nothing at my wife and don't double back. I'm a grown man too."
 
@@ -70,7 +90,7 @@ From: [Boogie - Luka Doncic NEEDS to be held ACCOUNTABLE for Fan Interaction](ht
 
 <small>[Clip it](presserclips://clip?v=vqkeRUV_4cQ&t=15&q=1) · [Send to Slack](presserclips://clip?v=vqkeRUV_4cQ&t=15&q=1&slack=1)</small>
 
-**7. Brian Windhorst — "If Michael Winger truly means that, then he needs to begin having trade conversations for Anthony Davis." — Wizards need to initiate trade conversations for Anthony Davis** [08:00](https://www.youtube.com/watch?v=9T0QMDn6_fc&t=480s)
+**9. Brian Windhorst — "If Michael Winger truly means that, then he needs to begin having trade conversations for Anthony Davis." — Wizards need to initiate trade conversations for Anthony Davis** [08:00](https://www.youtube.com/watch?v=9T0QMDn6_fc&t=480s)
 
 Brian Windhorst: "If **Michael Winger** truly means that, then he needs to begin having trade conversations for **Anthony Davis**. I guess he can have this five games to, you know, with **Adam Caporn** who is going to be their new interim coach. I guess he is technically by his word got a few weeks here. But if he honestly believes that, I do not know how we can look Anthony in the eye and say that we need to see more time."
 
@@ -80,7 +100,7 @@ From: [Is An Anthony Davis Trade Coming? Do New Comments Make It More Likely?](h
 
 <small>[Clip it](presserclips://clip?v=9T0QMDn6_fc&t=480&q=8) · [Send to Slack](presserclips://clip?v=9T0QMDn6_fc&t=480&q=8&slack=1)</small>
 
-**8. Wosny Lambre — "They're two and eight in their last ten. They're 22nd in defense." — Thunder's recent struggles and injury issues** [28:46](https://www.youtube.com/watch?v=ZUTel811w1w&t=1726s)
+**10. Wosny Lambre — "They're two and eight in their last ten. They're 22nd in defense." — Thunder's recent struggles and injury issues** [28:46](https://www.youtube.com/watch?v=ZUTel811w1w&t=1726s)
 
 Wosny Lambre: "I do want to move on to the Thunder because we probably spent two games not talking about them, which is fine, but at a certain point, you're two and eight in their last ten. They're 22nd in defense. This is vaunted, vaunted defense. 118 defensive rating in that ten-game stretch. Saturday night might have been rock bottom, Sean. They lost to the now three and 13 Milwaukee Bucks. They gave up 120 to those cats. Cale Ware, career high, 30 points, 13 rebounds off the bench. Mara and the other Jalen Williams have already been ruled out for Monday against Brooklyn. So yeah, we get it, they're facing crazy injury bug. The Thunder are now 10 and 10, occupying the 10th seed in the West, and on the verge of the lottery. Chet Holmgren isn't due back until Christmas at the earliest, 2027 most likely, Sean."
 
@@ -90,7 +110,7 @@ From: [Spurs-Lakers: Conference Finals Preview? \| OKC In Freefall](https://www.
 
 <small>[Clip it](presserclips://clip?v=ZUTel811w1w&t=1726&q=13) · [Send to Slack](presserclips://clip?v=ZUTel811w1w&t=1726&q=13&slack=1)</small>
 
-**9. Dwyane Wade — "I went back to Shaq first year in Miami. And I remember Shaq coming in and obviously there's expectations." — Dwyane Wade on Shaquille O'Neal's arrival in Miami** [23:12](https://www.youtube.com/watch?v=fxSyPjHWBCI&t=1392s)
+**11. Dwyane Wade — "I went back to Shaq first year in Miami. And I remember Shaq coming in and obviously there's expectations." — Dwyane Wade on Shaquille O'Neal's arrival in Miami** [23:12](https://www.youtube.com/watch?v=fxSyPjHWBCI&t=1392s)
 
 Dwyane Wade: "I went back to Shaq first year in Miami. And I remember Shaq coming in and obviously there's expectations when Shaq entered Miami. And the expectation was championship. Okay? So we're starting off this first year and you know, we're winning some games, we're losing some games. It's early in the season, we're 10 and 6. Shaq is a guy who normally is like fun and and loving and like silly and and so when he goes into serious mode, when he gets up in front of the team and says anything and he cusses you out, you listen differently. Time to go. So man, I remember being in that locker room, we were 10 and 6 early in the season and Shaq then went to golf on us. Out of nowhere, because he have not had to do that. We are a new team getting together. That's why I say sometimes some conflict and some discomfort is needed in the locker room, is needed amongst teammates."
 
@@ -100,7 +120,7 @@ From: [Dwyane Wade & Chris Johnson Break Down LeBron James' Elite Playbook & Hig
 
 <small>[Clip it](presserclips://clip?v=fxSyPjHWBCI&t=1392&q=9) · [Send to Slack](presserclips://clip?v=fxSyPjHWBCI&t=1392&q=9&slack=1)</small>
 
-**10. Chandler Parsons — "I wouldn't really shake the tree if I was them. He's an all-world talent." — Chandler Parsons argues against the Spurs trading for Anthony Davis** [10:56](https://www.youtube.com/watch?v=m2Loteo5xdw&t=656s)
+**12. Chandler Parsons — "I wouldn't really shake the tree if I was them. He's an all-world talent." — Chandler Parsons argues against the Spurs trading for Anthony Davis** [10:56](https://www.youtube.com/watch?v=m2Loteo5xdw&t=656s)
 
 **Michelle Beadle:** "The Spurs, theoretically, would be going all in because they've got all the guys, which again, I don't want to get rid of them, but **Keldon Johnson**, **Carter Bryant**, **Vassell**, those guys, and then you get **Anthony Davis**, and you got a four, and then you got reminiscence of the **Tim Duncan**, **David Robinson** days. So, Chandler, I'll start with you. When you think of a trade like that, are you yay or nay?"
 
@@ -112,7 +132,7 @@ From: [Wemby, Spurs DOMINATE Celtics! + Luka, Lakers Keep ROLLING!](https://www.
 
 <small>[Clip it](presserclips://clip?v=m2Loteo5xdw&t=656&q=6) · [Send to Slack](presserclips://clip?v=m2Loteo5xdw&t=656&q=6&slack=1)</small>
 
-**11. Nate Jones — "That makes me believe that Anthony Davis and his representation don't have a landing spot." — Anthony Davis and his representation lack a clear extension path** [03:29](https://www.youtube.com/watch?v=9T0QMDn6_fc&t=209s)
+**13. Nate Jones — "That makes me believe that Anthony Davis and his representation don't have a landing spot." — Anthony Davis and his representation lack a clear extension path** [03:29](https://www.youtube.com/watch?v=9T0QMDn6_fc&t=209s)
 
 Nate Jones: "That makes me believe that **Anthony Davis** and his representation, **Rich Paul** and the folks at Klutch, don't have a landing spot where an extension will be in place for him. If they had a team doing a little back-channel thing of, hey, we want **Anthony Davis** and we are going to put a big offer on the table for him, I bet you there would be some pressure applied."
 
@@ -122,7 +142,7 @@ From: [Is An Anthony Davis Trade Coming? Do New Comments Make It More Likely?](h
 
 <small>[Clip it](presserclips://clip?v=9T0QMDn6_fc&t=209&q=4) · [Send to Slack](presserclips://clip?v=9T0QMDn6_fc&t=209&q=4&slack=1)</small>
 
-**12. Lou Williams — "It'll be difficult and again, when we're talking about the number one team as well as their" — Why trading De'Aaron Fox is difficult despite his recent struggles** [07:09](https://www.youtube.com/watch?v=9UG2fvxlyUc&t=429s)
+**14. Lou Williams — "It'll be difficult and again, when we're talking about the number one team as well as their" — Why trading De'Aaron Fox is difficult despite his recent struggles** [07:09](https://www.youtube.com/watch?v=9UG2fvxlyUc&t=429s)
 
 Lou Williams: "It'll be difficult and again, when we're talking about the number one team as well as their plan, and we're singling out a guy that's not having his best numbers, it's kind of unfair because again, this is a team sport and the team is doing fine with the way that he's playing. Now, if for that number, I want a little bit more bang for my buck. I think that's also fair to say at 49 and a half, I want to see that it makes sense for us to continue to invest in this area for it to get us over the hump of actually winning a championship and not just competing for them."
 
@@ -132,7 +152,7 @@ From: [Anthony Davis to Spurs?!? Does De’Aaron Fox get TRADED before Deadline?
 
 <small>[Clip it](presserclips://clip?v=9UG2fvxlyUc&t=429&q=6) · [Send to Slack](presserclips://clip?v=9UG2fvxlyUc&t=429&q=6&slack=1)</small>
 
-**13. Chris Johnson — "I think it's a battle of will because people talk about defense not being played in the NBA." — Chris Johnson on the NBA's crackdown on flopping** [18:05](https://www.youtube.com/watch?v=fxSyPjHWBCI&t=1085s)
+**15. Chris Johnson — "I think it's a battle of will because people talk about defense not being played in the NBA." — Chris Johnson on the NBA's crackdown on flopping** [18:05](https://www.youtube.com/watch?v=fxSyPjHWBCI&t=1085s)
 
 Chris Johnson: "I think it's a battle of will because people talk about defense not being played in the NBA, right? And the all it's an offensive game, which is lies being told. It's lies being told. They're playing TTP because it's a defense is being covered in a larger scale now than it used to be. It's a little tighter. In the barbershop, people always want to talk about how SGA is flopping or Brunson flopping. I think it's a high IQ play. Because if everybody can do it, then everybody would do it. And I think that if they can get to the free throw line, they will get to the free throw line. Because the the Bob, did you know this? The only place that you cannot be guarded in the game of basketball is at the free throw line. So you guys that didn't know that, get your IQ up. Or the bench, but you can't do nothing there."
 
@@ -141,18 +161,6 @@ Chris Johnson: "I think it's a battle of will because people talk about defense 
 From: [Dwyane Wade & Chris Johnson Break Down LeBron James' Elite Playbook & High-IQ Secrets\| Timeout S3 E7](https://www.youtube.com/watch?v=fxSyPjHWBCI) · *Dwyane Wade*
 
 <small>[Clip it](presserclips://clip?v=fxSyPjHWBCI&t=1085&q=7) · [Send to Slack](presserclips://clip?v=fxSyPjHWBCI&t=1085&q=7&slack=1)</small>
-
-**14. Richard Jefferson — "He didn't win with the Shaq Lakers. No, you lost. You lost." — Debating if Dennis Rodman won a title with the Lakers** [02:21](https://www.youtube.com/watch?v=rqICT2PtcFE&t=141s)
-
-**Kendrick Perkins:** "The first player to win titles with three franchises: Isaiah's Pistons, Jordan's Bulls and **Shaq**'s Lakers. Oh, **Dennis Rodman**."
-
-**Richard Jefferson:** "No, he didn't win with the **Shaq** Lakers. No, you lost. You lost. He didn't win with the **Shaq** Lakers."
-
-[https://www.youtube.com/watch?v=rqICT2PtcFE&t=141s](https://www.youtube.com/watch?v=rqICT2PtcFE&t=141s)
-
-From: [Can You Beat Richard Jefferson at Thanksgiving Hoops Trivia?](https://www.youtube.com/watch?v=rqICT2PtcFE) · *Road Trippin*
-
-<small>[Clip it](presserclips://clip?v=rqICT2PtcFE&t=141&q=1) · [Send to Slack](presserclips://clip?v=rqICT2PtcFE&t=141&q=1&slack=1)</small>
 
 ---
 
@@ -961,6 +969,78 @@ Wosny Lambre: "I'm not saying he's the next Red Auerbach or nothing like that, b
 [https://www.youtube.com/watch?v=ZUTel811w1w&t=2477s](https://www.youtube.com/watch?v=ZUTel811w1w&t=2477s)
 
 <small>[Clip it](presserclips://clip?v=ZUTel811w1w&t=2477&q=21) · [Send to Slack](presserclips://clip?v=ZUTel811w1w&t=2477&q=21&slack=1)</small>
+
+---
+
+## Giannis comes off the bench for the 1st time in 4,000 days 😳 + Wizards fire head coach | NBA on ESPN — *NBA on ESPN*
+
+Source: [https://www.youtube.com/watch?v=cIvZFBETGlg](https://www.youtube.com/watch?v=cIvZFBETGlg)
+
+_Speakers identified: Vanessa Richardson, Ramona Shelburne, Marcus Spears, Adam Silver, Yaxel Lendeborg, Stephen Curry, Anthony Slater, Shams Charania, Michael Winger_
+
+**1. Ramona Shelburne — "He just felt tightness as he was warming up and he said, I need some extra time." — Giannis Antetokounmpo's Achilles discomfort and cautious approach to warmups** [02:16](https://www.youtube.com/watch?v=cIvZFBETGlg&t=136s)
+
+Ramona Shelburne: "I checked in on this because we all get concerned whenever you see the word Achilles. That makes you nervous, and he has a history of calf injuries. But what I understand, this is more of a precaution. He just felt tightness as he was warming up and he said, I need some extra time. It was a 3:30 tip, different timing on your warmups than normal. He knows his body better than anyone, and obviously he's had calf injuries in the right calf and the left calf over the last couple of years. If he feels anything, he knows what to do. This was just him being cautious, and **Erik Spoelstra** saying, okay, whatever you need, man."
+
+[https://www.youtube.com/watch?v=cIvZFBETGlg&t=136s](https://www.youtube.com/watch?v=cIvZFBETGlg&t=136s)
+
+<small>[Clip it](presserclips://clip?v=cIvZFBETGlg&t=136&q=1) · [Send to Slack](presserclips://clip?v=cIvZFBETGlg&t=136&q=1&slack=1)</small>
+
+**2. Marcus Spears — "You could certainly make an argument that Wembanyama and Luka are maybe the only other two players." — Giannis Antetokounmpo's MVP-caliber performance and rising status in the East** [02:51](https://www.youtube.com/watch?v=cIvZFBETGlg&t=171s)
+
+Marcus Spears: "He is not only leading the East in scoring and second in rebounds, he is averaging five assists a game. You could certainly make an argument that Wembanyama and Luka are maybe the only other two players in the league playing better than him. And I like them, he is with a new team. So I think he is only going to get better from them. Now the Sixers might be like, we cancel each other out in terms of competing. I know Jason Tatum has been playing well, but right now Luka is rising and I think he is going to continue to get better learning under **Erik Spoelstra**."
+
+[https://www.youtube.com/watch?v=cIvZFBETGlg&t=171s](https://www.youtube.com/watch?v=cIvZFBETGlg&t=171s)
+
+<small>[Clip it](presserclips://clip?v=cIvZFBETGlg&t=171&q=2) · [Send to Slack](presserclips://clip?v=cIvZFBETGlg&t=171&q=2&slack=1)</small>
+
+**3. Yaxel Lendeborg — "It's always nice to beat a team that overlooked you when you had a chance to be picked." — Yaxel Lendeborg on beating the Clippers after being overlooked in the draft** [07:49](https://www.youtube.com/watch?v=cIvZFBETGlg&t=469s)
+
+Yaxel Lendeborg: "Nothing against them honestly, but it's always nice to beat a team that overlooked you when you had a chance to be picked. They had a chance to pick me and they didn't. I mean, nothing against them honestly, but it's always nice to beat a team that overlooked you when you had a chance to be picked."
+
+[https://www.youtube.com/watch?v=cIvZFBETGlg&t=469s](https://www.youtube.com/watch?v=cIvZFBETGlg&t=469s)
+
+<small>[Clip it](presserclips://clip?v=cIvZFBETGlg&t=469&q=3) · [Send to Slack](presserclips://clip?v=cIvZFBETGlg&t=469&q=3&slack=1)</small>
+
+**4. Stephen Curry — "Now it's just making sure it's fully healed and getting into a place where it's symptom-free." — Stephen Curry on the recovery process from his oblique injury** [08:28](https://www.youtube.com/watch?v=cIvZFBETGlg&t=508s)
+
+Stephen Curry: "It's been a journey. I haven't had this injury before, so it's kind of a new experience. That coughing, laughing, sneezing, and all that stuff for like a week and a half, 10 days was pretty rough. Now it's just making sure it's fully healed and getting into a place where it's symptom-free and then I can really test it to get it bulletproof so when I get back on the court, I'm ready to go and don't have any re-injury risk or anything like that."
+
+[https://www.youtube.com/watch?v=cIvZFBETGlg&t=508s](https://www.youtube.com/watch?v=cIvZFBETGlg&t=508s)
+
+<small>[Clip it](presserclips://clip?v=cIvZFBETGlg&t=508&q=4) · [Send to Slack](presserclips://clip?v=cIvZFBETGlg&t=508&q=4&slack=1)</small>
+
+**5. Anthony Slater — Anthony Slater on the Warriors' season of extremes and upcoming schedule** [09:17](https://www.youtube.com/watch?v=cIvZFBETGlg&t=557s)
+
+Anthony Slater: "**Stephen Curry** kind of referred to this season so far as a season of extremes. Remember, they had the eight-game winning streak where he looked like prime **Stephen Curry**, then maybe the darkest road trip I've ever covered, that five-game trip where he gets injured in the first quarter of that Houston game and they get blown out all five games. And they return 8-8. Their rookie **Yaxel Lendeborg** was crashing out after every loss, and it felt pretty dark for them. And then suddenly over the last week and a half, they've won three of four. They've eeked by some teams, but then they enter this very fortunate pocket of the schedule because of Cup week. They're not in the cup elimination stage, so they only play two games in the next 10 days. They're about to have five days off. **Stephen Curry** can get rest and practice and scrimmages and ramp up, and all the while they won't be playing games without him because they won't really be playing games. They feel in decent spirits about everything. **Stephen Curry** is coming back very soon, and **Jimmy Butler** and **Moses Moody** are kind of inching their way back also."
+
+[https://www.youtube.com/watch?v=cIvZFBETGlg&t=557s](https://www.youtube.com/watch?v=cIvZFBETGlg&t=557s)
+
+<small>[Clip it](presserclips://clip?v=cIvZFBETGlg&t=557&q=5) · [Send to Slack](presserclips://clip?v=cIvZFBETGlg&t=557&q=5&slack=1)</small>
+
+**6. Michael Winger — "I think that our best basketball is still many, many years ahead of us." — Michael Winger on the Wizards' long-term roster development and team identity** [10:45](https://www.youtube.com/watch?v=cIvZFBETGlg&t=645s)
+
+Michael Winger: "I think that it will continue to be clunky by virtue of our roster composition, the age discrepancy between our oldest and youngest players. I think that our best basketball is still many, many years ahead of us when we are ascending into a contending team. I think that we have years ahead of us until our young players are in our prime, but it's our obligation to get them there, inch by inch, and that's the commitment that we still have to player development and raising our young athletes."
+
+[https://www.youtube.com/watch?v=cIvZFBETGlg&t=645s](https://www.youtube.com/watch?v=cIvZFBETGlg&t=645s)
+
+<small>[Clip it](presserclips://clip?v=cIvZFBETGlg&t=645&q=6) · [Send to Slack](presserclips://clip?v=cIvZFBETGlg&t=645&q=6&slack=1)</small>
+
+**7. Shams Charania — "He called himself out, the front office out, from my understanding, he also called out the players." — Shams Charania on the Wizards' internal issues leading to Brian Keefe's firing** [11:31](https://www.youtube.com/watch?v=cIvZFBETGlg&t=691s)
+
+Shams Charania: "Everything around this team reached a heightened pitch. A couple of weeks ago on November 18th, when the team was in Toronto, that's when Wizards and Monumental Basketball President **Michael Winger** actually uncharacteristically addressed the team at shootaround that day, the morning of the game. He called himself out, the front office out, from my understanding, he also called out the players and the coaches, including **Brian Keefe**, the former head coach there, in front of the players. And as far as the whole roster, I'm told he called all the players soft, heat-critiqued players individually as well, including Anthony Davis and Trey Young."
+
+[https://www.youtube.com/watch?v=cIvZFBETGlg&t=691s](https://www.youtube.com/watch?v=cIvZFBETGlg&t=691s)
+
+<small>[Clip it](presserclips://clip?v=cIvZFBETGlg&t=691&q=7) · [Send to Slack](presserclips://clip?v=cIvZFBETGlg&t=691&q=7&slack=1)</small>
+
+**8. Shams Charania — "For them, it is essentially do-or-die time between mid-December and Christmas time." — Shams Charania on Anthony Davis's uncertain future with the Wizards** [12:56](https://www.youtube.com/watch?v=cIvZFBETGlg&t=776s)
+
+Shams Charania: "Back in February when the Wizards traded for **Anthony Davis**, it was done with no long-term commitment. There was no extension obviously given to AD over the offseason and both sides, **Anthony Davis**, his agent **Rich Paul**, as well as the Wizards agreed in August that about 25 to 30 games into this season, the sides would reconvene and get together. So now, **Anthony Davis** and **Rich Paul**, for them, it is essentially do-or-die time between mid-December and Christmas time. That 25 to 30 game period, and I would expect both sides to meet and discuss the direction on either moving AD on elsewhere or finding out a long-term extension there. He's in the last year of his deal, guaranteed plus a player option for the offseason. So naturally, at times like this, when there's a player of **Anthony Davis**'s caliber and magnitude that's about to become a free agent, if there's not a long-term deal, everyone around the league would look at a potential trade between now and the February 11th trade deadline. But **Anthony Davis**, last year of his deal, he's going to have a seat at the table as well as his agent **Rich Paul**, who does have a relationship with **Ted Leonsis**, the Wizards owner."
+
+[https://www.youtube.com/watch?v=cIvZFBETGlg&t=776s](https://www.youtube.com/watch?v=cIvZFBETGlg&t=776s)
+
+<small>[Clip it](presserclips://clip?v=cIvZFBETGlg&t=776&q=8) · [Send to Slack](presserclips://clip?v=cIvZFBETGlg&t=776&q=8&slack=1)</small>
 
 ---
 

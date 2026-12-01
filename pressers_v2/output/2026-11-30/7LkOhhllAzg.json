@@ -1,0 +1,202 @@
+{
+  "video_title": "LIVE: Pelicans vs. Kings Pregame w/ Jamahl Mosley 11/30/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "07:04",
+      "summary_phrase": "Jamahl Mosley on managing roster depth during injury-plagued season",
+      "names_mentioned": [],
+      "excerpt": "different guys have to step up, be ready to go, be stars in their minutes",
+      "quote": "Like we always have done, by committee. Different guys have to step up, be ready to go, be stars in their minutes and stars in their role with this game. It's a great opportunity for guys that might not get a lot of minutes, now they're going to get their opportunity for it.",
+      "text_blocks": [],
+      "start_seconds": 424,
+      "end_seconds": 444,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the Pelicans will manage their current injury issues by committee, noting that different guys have to step up and be stars in their minutes.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley discusses how the team manages roster depth during a season affected by injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "07:37",
+      "summary_phrase": "Jamahl Mosley on defensive improvement and closing out close games",
+      "names_mentioned": [],
+      "excerpt": "it's going to be about the defensive side of the ball and finishing",
+      "quote": "For us, it's going to be about the defensive side of the ball and finishing. I think those two things are what we're going to really concentrate on. How do we climb into the ball more? How do we clean up our transition defense? Our pick-and-roll defense is improving, and we can get better there. But we've got to keep teams out of transition. And part of that is the offensive side of the ball being able to execute at the right clip. And then the last part of it is how do we finish games? Eight of those first 20 being close games. And so being able to execute down the stretch, both defensively and offensively, and making the right decisions in those moments.",
+      "text_blocks": [],
+      "start_seconds": 457,
+      "end_seconds": 505,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the focus for the Pelicans moving forward is cleaning up transition defense and executing better in close games down the stretch.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley explains the team's focus on defensive improvements and executing in close game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "08:31",
+      "summary_phrase": "Jamahl Mosley on the reality of NBA roster volatility",
+      "names_mentioned": [],
+      "excerpt": "the guys are going to be in, guys are going to be out",
+      "quote": "That's our job. And I mean that's just the reality of what this league is and I've said that from training camp to before I got the job here. That's what the NBA is. The guys are going to be in, guys are going to be out. You talk about roles and responsibilities prior to the season and they all flip on their head in the middle of the year because everybody's responsibility changes when guys go in and out of the lineup. But that's the beauty of a team, being able to accept the role that you've been given and be a star in it when your opportunity and your time is called.",
+      "text_blocks": [],
+      "start_seconds": 511,
+      "end_seconds": 555,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on the volatility of NBA rosters: Roles and responsibilities flip on their head in the middle of the year when guys go in and out of the lineup.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley reflects on the nature of NBA roster volatility and the importance of players accepting changing roles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "08:58",
+      "summary_phrase": "Jamahl Mosley on Darius Garland's early career performance",
+      "names_mentioned": [
+        "Darius Garland"
+      ],
+      "excerpt": "his tenacity, his toughness, his poise, you saw that before he even got to the league",
+      "quote": "He's very impressive. Watching him obviously in college as well, his tenacity, his toughness, his poise, you saw that before he even got to the league and he's playing with that same demeanor, that same approach to each and every single game, being able to get his teammates involved but as well as scoring the ball at a high clip.",
+      "text_blocks": [],
+      "start_seconds": 538,
+      "end_seconds": 561,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on Darius Garland: He is very impressive and is playing with the same tenacity, toughness and poise that he showed back in college.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "NOP",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley praises the tenacity and poise of Darius Garland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "09:22",
+      "summary_phrase": "Jamahl Mosley on Jordan Poole's development and work ethic",
+      "names_mentioned": [
+        "Jordan Poole"
+      ],
+      "excerpt": "he works at his craft all the time, and so he's done it at a high level",
+      "quote": "He works at his craft all the time, and so he's done it at a high level. And for him to be able to step into each game, knowing exactly what we're asking of him, that's another guy that being able to star in your role when you come off the bench and what we need you to do, that's how he can thrive in it.",
+      "text_blocks": [],
+      "start_seconds": 562,
+      "end_seconds": 587,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley praises Jordan Poole for his work ethic and ability to thrive in his role coming off the bench.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jordan Poole"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley discusses the work ethic and development of Jordan Poole.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "10:04",
+      "summary_phrase": "Jamahl Mosley on addressing communication breakdowns in pick-and-roll",
+      "names_mentioned": [],
+      "excerpt": "there's been some communication breakdowns in the pick-and-roll",
+      "quote": "I think that's the balance of a young team trying to figure it out, but also having veterans that have been through these situations before. And to pull back the curtain, there was a great film session today on the how and the what and why do we do these things in these games. Similar if you're watching it, you understand that towards the end of the game, there's been some communication breakdowns in the pick-and-roll. Guard to guard, are we communicating? How are we covering it? What are we doing in these moments? There's been the how we organize it offensively. When do you get to your spots? Where do you get to your spots? Who are you trying to hunt? What can we find the right matchups? And some of the great teams, they cross-match, they mix it up, they go zone. So being able to recognize that on the fly is what we're getting this group to understand.",
+      "text_blocks": [],
+      "start_seconds": 604,
+      "end_seconds": 666,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the team held a film session today to address communication breakdowns in the pick and roll that have plagued them late in games.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Head coach Jamahl Mosley explains how the team is addressing communication breakdowns in pick-and-roll situations through film study.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "7LkOhhllAzg",
+  "url": "https://www.youtube.com/watch?v=7LkOhhllAzg",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-01T01:39:45Z",
+  "duration_seconds": 702,
+  "processed_at": "2026-12-01T04:41:23Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false
+}

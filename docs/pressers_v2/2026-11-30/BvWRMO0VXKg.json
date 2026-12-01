@@ -1,0 +1,170 @@
+{
+  "video_title": "Ajay Mitchell on Team's Win in Brooklyn | Postgame Media | November 30, 2026",
+  "speakers_seen": [
+    "Ajay Mitchell"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "00:14",
+      "summary_phrase": "Ajay Mitchell on the team's second-half response against Brooklyn",
+      "names_mentioned": [],
+      "excerpt": "our response in the second half was really good. Our first half wasn't great from a standpoint",
+      "quote": "Our response in the second half was really good. Our first half wasn't great from a standpoint of just competing as a team, and I think we turned a page really quick, came out in the second half and did what we were supposed to do. So, I'm happy and I think we got to learn from this one and keep building.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell on the Thunder second half turnaround against Brooklyn: Our first half was not great from a standpoint of competing as a team, but we turned a page really quick and did what we were supposed to do.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell discusses the Thunder's second-half performance and comeback win against the Brooklyn Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "00:42",
+      "summary_phrase": "Ajay Mitchell on the competitive mindset of the Thunder roster",
+      "names_mentioned": [],
+      "excerpt": "we have everybody's a competitor and we want to win every single night",
+      "quote": "We have everybody's a competitor and we want to win every single night and I think the message for us at halftime was clear: we had to turn a notch and be more aggressive and everybody contributed to that.",
+      "text_blocks": [],
+      "start_seconds": 42,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell says the halftime message was clear for the Thunder: we had to turn a notch and be more aggressive.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell explains the halftime message regarding the team's competitive mindset and aggression.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "01:16",
+      "summary_phrase": "Ajay Mitchell on the need for defensive aggression and rebounding",
+      "names_mentioned": [],
+      "excerpt": "the problem was just our defense being aggressive at the point of attack, pressuring guys",
+      "quote": "The problem was just our defense being aggressive at the point of attack, pressuring guys and being physical and being all five on the boards and I think we did that. We did what we were supposed to do in the second half by doing those things.",
+      "text_blocks": [],
+      "start_seconds": 76,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell on the defensive adjustments in the second half: The problem was just our defense being aggressive at the point of attack, pressuring guys and being physical and being all five on the boards.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell details the defensive and rebounding adjustments the team made in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "01:42",
+      "summary_phrase": "Ajay Mitchell on the collective contribution of the Thunder roster",
+      "names_mentioned": [
+        "AC",
+        "K-Rich"
+      ],
+      "excerpt": "every single player that came in the game brought something to the table",
+      "quote": "Every single player that came in the game brought something to the table, especially in the second half. Obviously, older guys like AC and K-Rich always set the tone for us and then I think everyone else followed, but I don't think there's one guy in particular. I think everyone brought it in the second half and that's what we got to do every game.",
+      "text_blocks": [],
+      "start_seconds": 102,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Ajay Mitchell credits the veteran leadership for the Thunder comeback: Older guys like AC and K-Rich always set the tone for us and then I think everyone else followed.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Alex Caruso",
+          "Josh Richardson"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ajay Mitchell praises the collective effort of the roster and the leadership of veterans Alex Caruso and Josh Richardson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "02:23",
+      "summary_phrase": "Ajay Mitchell on maintaining a strong start for 48 minutes",
+      "names_mentioned": [],
+      "excerpt": "the reaction we had in the second half is what we got to have for 48 minutes",
+      "quote": "The strong start as a team, just competing together on both ends, being aggressive, I think that's what was lacking for us in the first half. So I think just being ready once tip-off starts, that's the key for us moving forward. The reaction we had in the second half is what we got to have for 48 minutes and so I think it's good to learn from this game and know that that's what we got to bring for the whole game.",
+      "text_blocks": [],
+      "start_seconds": 143,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell on the Thunder needing to play a full 48 minutes: The reaction we had in the second half is what we got to have for 48 minutes and so I think it is good to learn from this game.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell reflects on the importance of maintaining consistent intensity for the full 48 minutes of a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "BvWRMO0VXKg",
+  "url": "https://www.youtube.com/watch?v=BvWRMO0VXKg",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-01T04:35:17Z",
+  "duration_seconds": 179,
+  "processed_at": "2026-12-01T04:40:15Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false
+}

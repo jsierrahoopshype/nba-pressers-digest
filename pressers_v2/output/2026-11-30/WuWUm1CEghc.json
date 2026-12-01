@@ -1,0 +1,237 @@
+{
+  "video_title": "we heard Jaden MVP talks??? 😏",
+  "speakers_seen": [
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified speaker",
+        "Unidentified speaker"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Importance of point differential as a tiebreaker in NBA Cup games",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "point differential in the cup games is so vitally important as a tiebreaker",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Remember, point differential in the cup games is so vitally important as a tiebreaker. So, here is McDaniels into the lane and he hammers it home."
+        },
+        {
+          "speaker": "Unidentified speaker",
+          "text": "It is."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 11,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Point differential remains a critical factor for tiebreakers in NBA Cup games as the tournament progresses.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "The commentator explains the importance of point differential as a tiebreaker during the NBA Cup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified speaker",
+        "Unidentified speaker"
+      ],
+      "timestamp": "00:16",
+      "summary_phrase": "Praising Jaden McDaniels' defensive impact and floor coverage",
+      "names_mentioned": [
+        "Jaden McDaniels",
+        "Rudy Gobert"
+      ],
+      "excerpt": "The first one was pretty emphatic. How about Rudy out of the floor covering, being able to",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "The first one was pretty emphatic. How about Rudy out of the floor covering, being able to continue to stop the opponent from scoring even when they turn it over."
+        },
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Because in that"
+        }
+      ],
+      "start_seconds": 16,
+      "end_seconds": 29,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Rudy Gobert continues to anchor the defense, showing the ability to stop opponents even after turnovers occur.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "The commentator praises Rudy Gobert for his defensive impact and floor coverage during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified speaker",
+        "Unidentified speaker"
+      ],
+      "timestamp": "00:28",
+      "summary_phrase": "Jaden McDaniels' defensive intensity in the fourth quarter",
+      "names_mentioned": [
+        "Jaden McDaniels",
+        "James"
+      ],
+      "excerpt": "You are just trying to make them feel it in the fourth quarter.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You are just trying to make them feel it in the fourth quarter."
+        },
+        {
+          "speaker": "Unidentified speaker",
+          "text": "James is the back end. McDaniels at the buzzer off the window."
+        }
+      ],
+      "start_seconds": 28,
+      "end_seconds": 38,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jaden McDaniels is making his presence felt on the defensive end during the fourth quarter.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "The commentator highlights Jaden McDaniels' defensive intensity and scoring during the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified speaker",
+        "Unidentified speaker"
+      ],
+      "timestamp": "00:47",
+      "summary_phrase": "Jaden McDaniels' early season impact and development",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "that first quarter and then bring him back in halfway point of the second to finish that.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "that first quarter and then bring him back in halfway point of the second to finish that."
+        },
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Monk got packed by McDaniels."
+        }
+      ],
+      "start_seconds": 47,
+      "end_seconds": 55,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Jaden McDaniels continues to show flashes of dominance, including a big block on Malik Monk.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels",
+          "Malik Monk"
+        ],
+        "teams": [
+          "MIN",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "The commentator describes Jaden McDaniels blocking a shot by Malik Monk.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Unidentified speaker",
+      "timestamp": "00:53",
+      "summary_phrase": "Jaden McDaniels' childhood admiration for Kevin Garnett",
+      "names_mentioned": [
+        "Kevin Garnett",
+        "Jaden McDaniels"
+      ],
+      "excerpt": "that was as a kid who idolized Kevin Garnett",
+      "quote": "that was as a kid who idolized Kevin Garnett. Oh, look at that, McDaniels throws it down.",
+      "verbatim_original_language": "",
+      "start_seconds": 53,
+      "end_seconds": 60,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Jaden McDaniels grew up idolizing Kevin Garnett, and you can see that intensity in his game today.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevin Garnett",
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "The commentator mentions Jaden McDaniels' childhood admiration for former Timberwolves player Kevin Garnett.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "WuWUm1CEghc",
+  "url": "https://www.youtube.com/watch?v=WuWUm1CEghc",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-01T00:00:05Z",
+  "duration_seconds": 82,
+  "processed_at": "2026-12-01T04:41:28Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false
+}

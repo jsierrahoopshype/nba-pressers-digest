@@ -1,0 +1,211 @@
+{
+  "video_title": "Coach Daigneault on OKC's Togetherness | Postgame Media | November 30, 2026",
+  "speakers_seen": [
+    "Mark Daigneault"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mark Daigneault",
+      "timestamp": "00:10",
+      "summary_phrase": "Mark Daigneault on the importance of throwing the first punch when trailing",
+      "names_mentioned": [],
+      "excerpt": "it's important when you're down 14 to throw the first punch",
+      "quote": "The first half obviously didn't go the way we wanted it to. Some of that was us, some of that was Brooklyn shooting the ball really well, playing really well. And so it's important when you're down 14 to throw the first punch, and I thought we did a nice job of that, got ourselves back into the game, and that allowed us to make it more manageable as we went through the second half.",
+      "verbatim_original_language": "",
+      "start_seconds": 10,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on the Thunder overcoming a 14 point deficit against Brooklyn: It is important when you are down 14 to throw the first punch and I thought we did a nice job of that.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault discusses the team's response to trailing Brooklyn in the first half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mark Daigneault",
+      "timestamp": "00:46",
+      "summary_phrase": "Mark Daigneault praises Shai Gilgeous-Alexander's tempo and decision making",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "I thought his tempo specifically was really good. He was playing really really fast",
+      "quote": "They ran to him most of the night, which we struggled with a little bit in the first half. I thought his tempo specifically was really good. He was playing really really fast and beating the traps at times, and then there's other times where he just kind of knew he was going to get bottled up and he got off it early and allowed somebody else to make the play. And then obviously did a great job of closing it with his again tempo and shot making.",
+      "verbatim_original_language": "",
+      "start_seconds": 46,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on Shai Gilgeous Alexander handling traps: He was playing really fast and beating the traps at times and then there are other times where he just kind of knew he was going to get bottled up and he got off it early.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mark Daigneault evaluates Shai Gilgeous-Alexander's performance and decision-making against defensive traps.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mark Daigneault",
+      "timestamp": "01:32",
+      "summary_phrase": "Mark Daigneault on Shai Gilgeous-Alexander's resilience and confidence",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "he's always going to shoot his shots. He really is not affected by the last shot",
+      "quote": "He came in great shape. He had a great summer physically. And the thing I always respect about him is, he's always going to shoot his shots. He really is not affected by the last shot maker miss. So he doesn't squeeze any off when he's when he's shooting it well, and he doesn't hide from those shots if he's missed a couple. He just shoots the next predictable shot, which I think gives him and the team confidence.",
+      "verbatim_original_language": "",
+      "start_seconds": 92,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Mark Daigneault on why Shai Gilgeous Alexander is so effective: He is not affected by the last shot make or miss. He just shoots the next predictable shot which I think gives him and the team confidence.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mark Daigneault comments on the physical condition and mental resilience of Shai Gilgeous-Alexander.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mark Daigneault",
+      "timestamp": "02:14",
+      "summary_phrase": "Mark Daigneault on the challenges of playing small-ball lineups",
+      "names_mentioned": [],
+      "excerpt": "we're obviously playing large stretches of the game with five smalls out there",
+      "quote": "We've done it the last couple nights. We've only got one available big right now. And so we're obviously playing large stretches of the game with five smalls out there. And we're trying to be precise about who's out there during those stretches and making sure that we've got the right amount of physicality and size and offensive skill to leverage those lineups. And in order to get to that, which is a second unit lineup, you have to start a certain way.",
+      "verbatim_original_language": "",
+      "start_seconds": 134,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mark Daigneault explains the Thunder are playing large stretches with five smalls because they only have one available big right now.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mark Daigneault explains the necessity of using small-ball lineups due to limited availability of big men.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mark Daigneault",
+      "timestamp": "03:23",
+      "summary_phrase": "Mark Daigneault on the consistency of the locker room culture",
+      "names_mentioned": [],
+      "excerpt": "it's one of the strengths of this locker room is the consistency with which they operate",
+      "quote": "It's one of the strengths of this locker room is the consistency with which they operate. They do a great job of just staying steady and consistent up and down, which helps when you have to handle success as well. So they've done a great job. And the other thing I'll say is like even though we've lost some tough games, like our compete level in those games is generally pretty good. Our togetherness in those games was generally pretty good.",
+      "verbatim_original_language": "",
+      "start_seconds": 203,
+      "end_seconds": 234,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mark Daigneault praises the Thunder locker room culture: One of the strengths of this locker room is the consistency with which they operate. They do a great job of just staying steady and consistent up and down.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault reflects on the consistency and culture of the locker room during a postgame availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mark Daigneault",
+      "timestamp": "04:30",
+      "summary_phrase": "Mark Daigneault on distinguishing between good and bad shots",
+      "names_mentioned": [
+        "Randle",
+        "Porter"
+      ],
+      "excerpt": "the ones where like Porter gets loose, those are the ones you can't just be patient with",
+      "quote": "It depends on which shots you're talking about. They made 13 of them in the first half. A couple of like Randle step-backs, heavily contested, those are the ones that it's like, hey, they're going to make some shots, they're NBA basketball players. The ones where like Porter gets loose, those are the ones you can't just be patient with. Those are going to go down at a high clip and you're not going to be able to win the math game there.",
+      "verbatim_original_language": "",
+      "start_seconds": 270,
+      "end_seconds": 302,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on defensive strategy against the Nets: You have to accept they are going to make some tough shots but you cannot be patient with the ones where guys get loose because those are going to go down at a high clip.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Julius Randle",
+          "Otto Porter Jr."
+        ],
+        "teams": [
+          "OKC",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault analyzes the defensive challenges posed by Brooklyn's shot selection in the first half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "Y7H9MpDLZlk",
+  "url": "https://www.youtube.com/watch?v=Y7H9MpDLZlk",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-01T04:30:50Z",
+  "duration_seconds": 320,
+  "processed_at": "2026-12-01T04:40:18Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false
+}

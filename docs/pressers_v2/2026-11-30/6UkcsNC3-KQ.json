@@ -1,0 +1,182 @@
+{
+  "video_title": "Mitch Johnson on Players Growing Their Shots and Mechanics As Spurs Progress Through Season",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:32",
+      "summary_phrase": "Steph Curry and Dylan Windler's growth in shooting mechanics and execution",
+      "names_mentioned": [
+        "Steph Curry",
+        "Dylan Windler"
+      ],
+      "excerpt": "Steph and Dylan for that matter both have really grown in terms of their process",
+      "quote": "It continues to unlock more spacing and gravity to be able to take advantage of obviously just how different teams guard us and different actions what they try to take away. But I think Steph and Dylan for that matter both have really grown in terms of their process in terms of the mechanics and the execution of shooting the ball consistently every time the same way. And then I think also the recognition of where those shots come from, whether they know and have a better expectation to kind of prepare to shoot those catch-and-shoot threes and then also maybe taking away some of the early ones that they were shooting with at times early last season.",
+      "text_blocks": [],
+      "start_seconds": 32,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says Steph and Dylan have grown in their process and mechanics, which unlocks more spacing and gravity for the Spurs offense.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephon Castle",
+          "Dylan Windler"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the progress of Stephon Castle and Dylan Windler regarding their shooting mechanics and consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:31",
+      "summary_phrase": "Shooting as a personal, delicate balance of confidence and mechanics",
+      "names_mentioned": [],
+      "excerpt": "I in my opinion shooting is the most personal aspect of everybody's game",
+      "quote": "In my opinion shooting is the most personal aspect of everybody's game, so it's a delicate balance. When a player makes it to the NBA and then someone wants to critique or try to change or have an opinion on their shot, a lot of these guys have scored a whole lot of points before they got here. So I do think it kind of lives in its own lane and everybody has very different biomechanics and comfort and confidence. There is a balancing act I think between confidence and then also proper mechanics.",
+      "text_blocks": [],
+      "start_seconds": 91,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Mitch Johnson on the difficulty of coaching shooting in the NBA: It is the most personal aspect of the game and requires a delicate balance between confidence and mechanics.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains his philosophy on the balance between confidence and mechanics when coaching players on their shooting form.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:47",
+      "summary_phrase": "Julian Champagnie's development and work ethic as a three-point shooter",
+      "names_mentioned": [
+        "Julian Champagnie",
+        "Sean Elliott"
+      ],
+      "excerpt": "Julian just passed Sean Elliott for eighth on the team's all-time made three-pointers list",
+      "quote": "Young players, there's a select few exceptions that get to play pretty early on, but you wish they would truly adhere to understand if they play defense and rebound and do the stuff that the coaches ask of them, because they're more than likely playing with more veteran players that are already established in this league. So the scoring is not going to affect or change the opinion or decision on if they play more. If you do those things, you typically get more minutes and then you figure out how to make shots or how your offense works in this league.",
+      "text_blocks": [],
+      "start_seconds": 167,
+      "end_seconds": 206,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on young players earning minutes: If you play defense and rebound, you typically get more minutes, and then you figure out how to make shots.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Julian Champagnie"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson discusses the requirements for young players like Julian Champagnie to earn consistent playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "06:28",
+      "summary_phrase": "Luke Kennard's intelligence and impact on team spacing",
+      "names_mentioned": [
+        "Luke Kennard"
+      ],
+      "excerpt": "Luke is extremely intelligent. I think he understands how to impact the game",
+      "quote": "Luke is extremely intelligent. I think he understands how to impact the game and to help his teammates without having the basketball in his hands. We have a lot of guys that like to play with the basketball, so it's a good fit for us. And I think again his intelligence and experience at times he can just get into a right spot or do a subtle decision that helps someone else in terms of spacing or creating an action to allow them now to play with more space or to put the defense under duress in terms of how they're going to try to take something away.",
+      "text_blocks": [],
+      "start_seconds": 388,
+      "end_seconds": 430,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson praises Luke Kennard for his intelligence and ability to impact the game without the ball in his hands.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luke Kennard"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson praises Luke Kennard for his basketball intelligence and his ability to impact team spacing without the ball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "07:20",
+      "summary_phrase": "Victor Wembanyama's role as a unique puzzle piece for the team",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "Victor is the biggest puzzle piece on our team, we don't shy away from acknowledging that",
+      "quote": "Victor is the biggest puzzle piece on our team, we don't shy away from acknowledging that. But there's also a brand and an identity and a style of play that we still want to play with. And so there may be times where it will look a little differently if Victor is out there or in the middle of the action that we're running, but we don't want to change everything and now we have to try to install or create some new system or team just because Victor is not on the court. And Victor is not going to play 48 minutes when he is healthy.",
+      "text_blocks": [],
+      "start_seconds": 440,
+      "end_seconds": 481,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Mitch Johnson on the Spurs identity: Victor Wembanyama is the biggest puzzle piece, but we do not want to change our entire system just because he is not on the court.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains how the team maintains its offensive identity regardless of whether Victor Wembanyama is on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "6UkcsNC3-KQ",
+  "url": "https://www.youtube.com/watch?v=6UkcsNC3-KQ",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-01T00:15:29Z",
+  "duration_seconds": 530,
+  "processed_at": "2026-12-01T04:41:22Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false
+}

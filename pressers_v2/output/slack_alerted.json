@@ -84,12 +84,6 @@
    "run_id": "2026-11-19-overnight",
    "slot_date": "2026-11-19"
   },
-  "0bW5l99GYcQ": {
-   "at": "2026-11-17T02:56:08Z",
-   "quote": "the style of play is the same they are going to play through draymond and trayce jackson davis they are going to make some cuts moving they never stop moving i think that is very similar but the three",
-   "run_id": "2026-11-17T0255Z-20utc",
-   "slot_date": "2026-11-16"
-  },
   "0dCnatHCJbI": {
    "at": "2026-11-24T09:24:46Z",
    "quote": "he s automatically going to go to the best perimeter player when he s at the five he s often guarding the center so this allows us to put him on somebody like jason tatum",
@@ -432,12 +426,6 @@
    "quote": "i thought the energy just was low you know bottling up that energy that we had to get to that is i talked to them about discipline and consistency and you know a hot guy you can t go under you go unde",
    "run_id": "2026-11-24-overnight",
    "slot_date": "2026-11-24"
-  },
-  "8FkFD3A4G1g": {
-   "at": "2026-11-17T02:56:08Z",
-   "quote": "that first half it seemed like you guys really had trouble finding a rhythm on both sides of the ball you took over the game in the third quarter what changed we just stayed with it we were messing up",
-   "run_id": "2026-11-17T0255Z-20utc",
-   "slot_date": "2026-11-16"
   },
   "8JJdgoq0UJA": {
    "at": "2026-11-23T09:25:03Z",
@@ -1501,12 +1489,6 @@
    "run_id": "2026-11-21-overnight",
    "slot_date": "2026-11-21"
   },
-  "UqRSp1CojKk": {
-   "at": "2026-11-17T02:56:08Z",
-   "quote": "he was feeling better this morning but he ll warm up and we ll see",
-   "run_id": "2026-11-17T0255Z-20utc",
-   "slot_date": "2026-11-16"
-  },
   "Uw36hv3T4Q4": {
    "at": "2026-11-24T01:39:45Z",
    "quote": "robbie almost a quarter of the way through the season your early impressions of the team i have been really impressed i know the offense the last three or four games hasn t been flowing as well but wh",
@@ -1969,12 +1951,6 @@
    "quote": "we got 13 points in transition in the first half and second half we slowed down i thought in the first half i believe we had 11 turnovers we scored a lot running in transition and in the second half w",
    "run_id": "2026-11-24-overnight",
    "slot_date": "2026-11-24"
-  },
-  "cqB5sgDtkWA": {
-   "at": "2026-11-17T02:56:08Z",
-   "quote": "the warriors are the monster deficit and primarily the three point shooting for the dubs are shooting 20 from the field for the game but 35 in the first quarter for new orleans they get up 24 points a",
-   "run_id": "2026-11-17T0255Z-20utc",
-   "slot_date": "2026-11-16"
   },
   "d44EVtxLh5w": {
    "at": "2026-11-26T09:46:05Z",
@@ -3176,6 +3152,54 @@
   }
  },
  "pending": {
+  "-V1cQE7mRn4": {
+   "channel": "Detroit Pistons",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-11-30",
+   "speaker": "Javonte Green",
+   "title": "Post Game Press Conference l Javonte Green l Pistons at Nuggets  l 11.30.26 #NBA",
+   "top_quote": "You guys had 36 assists on 41 made baskets. What did it feel like out there, the ball moving and what you guys were able to accomplish on offense? With Cade out, we try to emphasize on sharing the ball and connecting the ball and playing together. Doing that is the reason why we are able to share the ball and have these many assists. Of course, when Cade is out there as well, it's the same aspect. Just sharing the ball is going to take us to the next level, and that's what we try to do.",
+   "video_id": "-V1cQE7mRn4"
+  },
+  "6UkcsNC3-KQ": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-11-30",
+   "speaker": "Mitch Johnson",
+   "title": "Mitch Johnson on Players Growing Their Shots and Mechanics As Spurs Progress Through Season",
+   "top_quote": "It continues to unlock more spacing and gravity to be able to take advantage of obviously just how different teams guard us and different actions what they try to take away. But I think Steph and Dylan for that matter both have really grown in terms of their process in terms of the mechanics and the execution of shooting the ball consistently every time the same way. And then I think also the recognition of where those shots come from, whether they know and have a better expectation to kind of prepare to shoot those catch-and-shoot threes and then also maybe taking away some of the early ones that they were shooting with at times early last season.",
+   "video_id": "6UkcsNC3-KQ"
+  },
+  "7LkOhhllAzg": {
+   "channel": "New Orleans Pelicans",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-11-30",
+   "speaker": "Jamahl Mosley",
+   "title": "LIVE: Pelicans vs. Kings Pregame w/ Jamahl Mosley 11/30/2026",
+   "top_quote": "Like we always have done, by committee. Different guys have to step up, be ready to go, be stars in their minutes and stars in their role with this game. It's a great opportunity for guys that might not get a lot of minutes, now they're going to get their opportunity for it.",
+   "video_id": "7LkOhhllAzg"
+  },
   "7SUOs8HLfUo": {
    "channel": "Minnesota Timberwolves",
    "clip_count": 7,
@@ -3192,6 +3216,38 @@
    "top_quote": "We set a standard for playing well at home, just knowing that winning at home can be a thing that we do later in the season, like in the playoffs and help us. So just getting used to winning here is a helpful thing.",
    "video_id": "7SUOs8HLfUo"
   },
+  "9wHGN3zkH_8": {
+   "channel": "Denver Nuggets",
+   "clip_count": 20,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": false,
+   "slot_date": "2026-11-30",
+   "speaker": "David Adelman",
+   "title": "Full Denver Nuggets Postgame Media Availability vs. DET 🎙",
+   "top_quote": "I am sure it did in certain cases. Our transition turnovers killed us. We would do something good defensively and then give the ball right back to them was a killer. Obviously, they do this nightly. They will turn people over. They test the officials nightly on what is a foul and what is not. It definitely hurts us tonight we could not make shots either. You cannot couple those two things, have a really bad shooting night from three outside of Jules, and when you couple that with turning the ball over, the possession battle again, they shot four more shots than us even though I thought in the first part of the game we hit the glass pretty hard. I thought after that they kind of shored that up and that hurt us.",
+   "video_id": "9wHGN3zkH_8"
+  },
+  "BvWRMO0VXKg": {
+   "channel": "Oklahoma City Thunder",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-11-30",
+   "speaker": "Ajay Mitchell",
+   "title": "Ajay Mitchell on Team's Win in Brooklyn | Postgame Media | November 30, 2026",
+   "top_quote": "Our response in the second half was really good. Our first half wasn't great from a standpoint of just competing as a team, and I think we turned a page really quick, came out in the second half and did what we were supposed to do. So, I'm happy and I think we got to learn from this one and keep building.",
+   "video_id": "BvWRMO0VXKg"
+  },
   "HPcUSVAXQS8": {
    "channel": "Milwaukee Bucks",
    "clip_count": 6,
@@ -3207,6 +3263,54 @@
    "title": "Taylor Jenkins Postgame Press Conference | 11.23.26",
    "top_quote": "It was great to see our guys put 48 minutes together. I mean, you think you look at the start of the first quarter and the start of the third quarter, we didn't get off to the right starts both quarters there, but our guys just were resilient all night. Obviously, we had a tough one against them in our first game back in Milwaukee, and this was going to be a tough one again. The physicality, obviously, Barnes, heck of a player. I thought we did a great job throughout the game just trying to make him take tough shots, but he's hard to shut down. I thought our rotations, for the most part, were really good, and then just trying to keep them off the boards. I mean, they had 31 second-chance points in the first game. We talked about it at halftime, 14 for the game, that's a big deciding factor.",
    "video_id": "HPcUSVAXQS8"
+  },
+  "HQ4fQ0vlrIA": {
+   "channel": "Charlotte Hornets",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-11-30",
+   "speaker": "Charles Lee",
+   "title": "Hornets vs Wizards: Coach Charles Lee Postgame Media Availability | 11/30/2026",
+   "top_quote": "I love the team's energy from start to finish. I thought that collectively each person on the team thought about within their roles how they can not only impact the game with winning, but how they can impact the game, impact their teammates with their positive energy. I just felt like all night the consistency in that area, along with the communication as we changed back and forth from coverages, offensively trying to involve the right people and playing with purpose, I just love the carryover from conversations from practice, from film, tonight from start to finish.",
+   "video_id": "HQ4fQ0vlrIA"
+  },
+  "HmdGH7powOg": {
+   "channel": "Detroit Pistons",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-11-30",
+   "speaker": "J.B. Bickerstaff",
+   "title": "Post Game Press Conference l J.B. Bickerstaff l Pistons at Nuggets  l 11.30.26 #NBA",
+   "top_quote": "I thought it was great. Him getting the opportunities and knocking down shots, I think that, you know, it's a different look for us when he's picking and popping. Depending on the coverage that they were in, it just created a ton of space for him. His teammates got him the ball and he was knocking down shots. I thought he drove the ball well, was aggressive getting to the rim also. I think he had a complete game.",
+   "video_id": "HmdGH7powOg"
+  },
+  "I4vc61X2wtY": {
+   "channel": "Dallas Mavericks",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-11-30",
+   "speaker": "Dusty May",
+   "title": "Dusty May Postgame Interview | Dallas Mavericks vs. Boston Celtics",
+   "top_quote": "We didn't play well in any particular facet of the game, and credit to Boston, they made us pay for all of our mistakes. They were able to convert off of our turnovers. They shot the ball well tonight. That's the one thing in their recent skid, they were getting good looks and weren't capitalizing, and tonight, especially their role guys, they stepped up and made big shots.",
+   "video_id": "I4vc61X2wtY"
   },
   "KyaBRQEOrY4": {
    "channel": "Cleveland Cavaliers",
@@ -3256,6 +3360,38 @@
    "top_quote": "We got to be better. We gave up 70 points in the first half and especially against teams like these where they play fast in transition and fast in the half court. We got to be better at guarding the ball and keeping them out of transition. Second half we were a lot better defensively, but offensively we were pretty bad, pretty slow, stagnant the whole game. Just not how we want to play.",
    "video_id": "Lh02MmMunbk"
   },
+  "Ngn1SvlsHpY": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-11-30",
+   "speaker": "Mitch Johnson",
+   "title": "Mitch Johnson on Spurs Needing More Physicality and Attack Down the Stretch",
+   "top_quote": "I think our team typically brings a certain level of edge and competitiveness into games. I think it's been one of our calling cards for the majority of this group who's been now together for a year and some change and for the majority of this year as well. So this current group as well, obviously there's a core of us that have been together spanning this season and I just thought there was a lack of physicality, lack of competitiveness and a lack of edge in that stretch.",
+   "video_id": "Ngn1SvlsHpY"
+  },
+  "QbhS7GtIXCY": {
+   "channel": "HoopsHype",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": false,
+   "slot_date": "2026-11-30",
+   "speaker": "Cyro Asseo",
+   "title": "Are the Miami Heat the NBA’s Hottest Team or Is This Run a Mirage?",
+   "top_quote": "The Miami Heat started 3 and 6. Since then, they have won nine of their last 10. That is the best 10-game record in the entire association. Every other team has lost at least two. Miami is 12 and 7, tied with Detroit for third in the East and three games behind Philadelphia, who is in first place.",
+   "video_id": "QbhS7GtIXCY"
+  },
   "UQChnqoeqn8": {
    "channel": "Phoenix Suns",
    "clip_count": 2,
@@ -3271,6 +3407,54 @@
    "title": "Jalen Green Postgame On-Court Interview after Suns win against New Orleans Pelicans 123-119",
    "top_quote": "Jalen, you look, this Pelicans team wouldn't go away. They had a season-high 67 bench points. How were you guys able to lock in and get this one done in overtime? We just had to stay locked in defensively. That's where a lot of our lapses was. It's tough, it's a road game, they're at home. A lot of teams play better when they're at home, and they came out and put out a fight. You can't come out here and just relax. You got to come out and play hard, so that's what we did.",
    "video_id": "UQChnqoeqn8"
+  },
+  "WuWUm1CEghc": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": false,
+   "slot_date": "2026-11-30",
+   "speaker": "",
+   "title": "we heard Jaden MVP talks??? 😏",
+   "top_quote": "Remember, point differential in the cup games is so vitally important as a tiebreaker. So, here is McDaniels into the lane and he hammers it home. It is.",
+   "video_id": "WuWUm1CEghc"
+  },
+  "Xug6eDYsbj8": {
+   "channel": "Brooklyn Nets",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": false,
+   "slot_date": "2026-11-30",
+   "speaker": "Jordi Fernández",
+   "title": "Jordi Fernández + Day'Ron Sharpe Postgame Press Conferences vs. Oklahoma City",
+   "top_quote": "So many times now we come out of the locker room in the third quarter and we're not ready to play. That's been addressed before. At some point, as professionals that we are, you have to get yourself ready to play, especially after playing well in the first quarter. It's not that hard. Obviously, it starts with me. I have to make sure that they know what they're doing and they care about going out there and bringing energy.",
+   "video_id": "Xug6eDYsbj8"
+  },
+  "Y7H9MpDLZlk": {
+   "channel": "Oklahoma City Thunder",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-11-30",
+   "speaker": "Mark Daigneault",
+   "title": "Coach Daigneault on OKC's Togetherness | Postgame Media | November 30, 2026",
+   "top_quote": "The first half obviously didn't go the way we wanted it to. Some of that was us, some of that was Brooklyn shooting the ball really well, playing really well. And so it's important when you're down 14 to throw the first punch, and I thought we did a nice job of that, got ourselves back into the game, and that allowed us to make it more manageable as we went through the second half.",
+   "video_id": "Y7H9MpDLZlk"
   },
   "cTpWrWnx7to": {
    "channel": "Minnesota Timberwolves",
@@ -3288,6 +3472,22 @@
    "top_quote": "I just try to play hard. When those days you can't really score, you have to find another way to impact the game. I just try to play my best defense, be active, and just play hard.",
    "video_id": "cTpWrWnx7to"
   },
+  "cUXdRmSXcsI": {
+   "channel": "Oklahoma City Thunder",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": false,
+   "slot_date": "2026-11-30",
+   "speaker": "Shai Gilgeous-Alexander",
+   "title": "SGA on Comeback Win in Brooklyn | Postgame Media | November 30, 2026",
+   "top_quote": "Winning in the NBA is hard and finding a way to win is always a positive. You want to take the lessons, learn from them, and use them to get better.",
+   "video_id": "cUXdRmSXcsI"
+  },
   "ecLl-7vJcjY": {
    "channel": "Indiana Pacers",
    "clip_count": 7,
@@ -3303,6 +3503,54 @@
    "title": "Rick Carlisle, Jalen Slawson, Kelly Oubre Jr. & Pascal Siakam Postgame Media Avail | Nov. 23, 2026",
    "top_quote": "He's become much more consistent as a player, not nearly the number of highs and lows. Just a lot of highs. And when something does happen that isn't the greatest thing, he recovers very quickly. It's a maturity thing. He's a great kid. I know his family, I know his dad, and he really wants it bad. By wanting it, he wants to be as good a player as he can be to help his team. He's gained the trust of our veteran players because of how hard he goes, he plays to his strengths, they know what they can expect from him, and they know that he will be there for them.",
    "video_id": "ecLl-7vJcjY"
+  },
+  "iSZioUVZQ04": {
+   "channel": "Milwaukee Bucks",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-11-30",
+   "speaker": "Taylor Jenkins",
+   "title": "Taylor Jenkins Postgame Press Conference | 11.30.26",
+   "top_quote": "The biggest thing was the togetherness for 48 minutes. Back-to-back games with great spirit, great energy. These guys the last two games displayed how we want to play on both sides of the floor. Obviously, the made shots and 38 assists are indicative of it, but everyone contributed tonight. Everyone had an assist, everyone made an impact on the defensive side. The playmaking, multiple guys with more than two, three, four assists. Ryan Rollins with eight assists, Tyler with six, Kelly with five. You just go down the entire group. Tons of assists, back-to-back games playmaking.",
+   "video_id": "iSZioUVZQ04"
+  },
+  "kGtDPCgUuz8": {
+   "channel": "Sacramento Kings",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-11-30",
+   "speaker": "Doug Christie",
+   "title": "Doug Christie wants ‘physicality’ from Kings to beat Pelicans | NBC Sports California",
+   "top_quote": "The level of physicality, you got to make sure that I'm not a fan of helping with hands. I'm a fan of helping with feet. Helping with feet means that you full body commit. You have to full body commit. Rotations, you have to make sure that you have an early help. You have to make sure that you are in early. You're not out to be in to be out, you're in to be out. Those are just some of the things. Obviously, fast breaks got to pick up higher pickup points, slow the ball down, be in your gaps. Zion is a phenomenon obviously. He is a load that you have to deal with, but that can be done with walling up, the same way that you do versus Giannis and some of these guys. You just have to commit to the physicality, then you're going to live with something.",
+   "video_id": "kGtDPCgUuz8"
+  },
+  "nF5HKSQ2RGo": {
+   "channel": "Charlotte Hornets",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-11-30",
+   "speaker": "Naz Reid",
+   "title": "Hornets vs Wizards: Naz Reid Postgame Media Availability | 11/30/2026",
+   "top_quote": "Playing with intention, force, opposing our will early, I think all that stuff matters. Being able to be engaged and locked in from the jump, from the get-go, from the locker room before we even step out and understand the tendencies, the dynamic that we want to play and all that good stuff.",
+   "video_id": "nF5HKSQ2RGo"
   },
   "rbN1OSgh3vo": {
    "channel": "Milwaukee Bucks",
@@ -3351,6 +3599,22 @@
    "title": "Houston Rockets Postgame: Ime Udoka talks win over Clippers",
    "top_quote": "I wouldn't say specifically that. He was going well in the first half, and when they did switch, I think him and Alperen had a good chemistry on that two-man game. They're going to have their advantage and the doubles came and they moved it. Trying to get him the ball all the time and so some nights they double, some nights they let him go one-on-one and he exploits it. So, taking what the game gives him and like the matchups he had tonight.",
    "video_id": "vmYnUII1ti4"
+  },
+  "xny5XunVeXc": {
+   "channel": "Washington Wizards",
+   "clip_count": 9,
+   "content_type": "presser",
+   "date": "2026-11-30",
+   "is_one_off": false,
+   "queued_at": "2026-12-01T04:41:42Z",
+   "run_id": "2026-12-01T0439Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": false,
+   "slot_date": "2026-11-30",
+   "speaker": "Adam Caporn",
+   "title": "Media Availability: Interim Head Coach Adam Caporn and Trae Young | 11.30.26",
+   "top_quote": "The thing we're trying to get better at we said was our defensive consistency and competitiveness. Wasn't happy with that. I thought we tried just a big wall in the game at the end of the first, start of the second in our ability to execute switches on their guard-guard actions, and that started the issues. We weren't ready to execute our rotations, which is one of the things we're working on. And they're a potent three-point shooting team, so when they get a few open ones in a row, it separates the score pretty quick. Didn't like that. Got to be more consistent defensively.",
+   "video_id": "xny5XunVeXc"
   },
   "yepXbE4K5gA": {
    "channel": "Milwaukee Bucks",

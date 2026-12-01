@@ -1,0 +1,667 @@
+{
+  "video_title": "Full Denver Nuggets Postgame Media Availability vs. DET 🎙",
+  "speakers_seen": [
+    "David Adelman",
+    "Nikola Jokic",
+    "Marvin Bagley III",
+    "Ryan Nembhard"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "David Adelman",
+      "timestamp": "00:05",
+      "summary_phrase": "David Adelman on Nuggets' turnover issues and shooting struggles",
+      "names_mentioned": [
+        "Jules"
+      ],
+      "excerpt": "our transition turnovers killed us. We would do something good defensively and then give the ball right back",
+      "quote": "I am sure it did in certain cases. Our transition turnovers killed us. We would do something good defensively and then give the ball right back to them was a killer. Obviously, they do this nightly. They will turn people over. They test the officials nightly on what is a foul and what is not. It definitely hurts us tonight we could not make shots either. You cannot couple those two things, have a really bad shooting night from three outside of Jules, and when you couple that with turning the ball over, the possession battle again, they shot four more shots than us even though I thought in the first part of the game we hit the glass pretty hard. I thought after that they kind of shored that up and that hurt us.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "David Adelman on the Nuggets loss: Our transition turnovers killed us. We would do something good defensively and then give the ball right back to them. That was a killer.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "DET"
+        ],
+        "topics": [],
+        "context": "David Adelman discusses the Nuggets' transition turnover issues and shooting struggles following their game against the Pistons.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "David Adelman",
+      "timestamp": "00:51",
+      "summary_phrase": "David Adelman on team discipline and mental mistakes",
+      "names_mentioned": [
+        "Isaiah Joe",
+        "Duncan Robinson"
+      ],
+      "excerpt": "I thought they made a lot of mental mistakes discipline-wise with Isaiah Joe",
+      "quote": "I actually thought our guys played really hard. I thought they made a lot of mental mistakes discipline-wise with Isaiah Joe. We were lucky with Duncan Robinson a few times. We talked about in the locker room, playing hard is 50% of it. There is also a mental part of it too where you have to lock in, you cannot make mistakes. The turnovers is one way to do that. The other way to do that is to break down defensively against people that are obviously they are trying to get to with Cunningham out.",
+      "text_blocks": [],
+      "start_seconds": 51,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "David Adelman: I thought our guys played really hard, but they made a lot of mental mistakes discipline-wise. Playing hard is 50 percent of it. There is also a mental part where you have to lock in.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Isaiah Joe",
+          "Duncan Robinson",
+          "Cade Cunningham"
+        ],
+        "teams": [
+          "DEN",
+          "PHI",
+          "MIA",
+          "DET"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "David Adelman addresses the team's mental mistakes and defensive discipline during the postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "David Adelman",
+      "timestamp": "01:41",
+      "summary_phrase": "David Adelman on Ryan Nembhard's pace and playmaking",
+      "names_mentioned": [
+        "Ryan Nembhard",
+        "Jokic"
+      ],
+      "excerpt": "I liked his pace. I liked the way he ran his lanes too when Jokic would get a defensive rebound",
+      "quote": "I liked his pace. I liked the way he ran his lanes too when Jokic would get a defensive rebound. He gave us advantage opportunities. A couple of times I thought we got great shots off of them where Jokic advanced and we found the next person from Ryan. The eight assists is a great thing. The six turnovers we have to watch him. It is one of those things where again we talked about before the game, a few of them early I think were forced trying to get Jokic the ball and he has to understand that we trust him, he is the point guard, does not have to always go there right away. That the ball will eventually find him. But I really liked Ryan's minutes. He played with, kind of like you talked about Jules, I thought the urgency was there. He picked up full. He played a way that we need. We need style changers on our team. That has been the issue this year. A lot of veteran players that are very accomplished. We need some people that are playing for a career and he is and he played like that tonight.",
+      "text_blocks": [],
+      "start_seconds": 101,
+      "end_seconds": 177,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "David Adelman on Ryan Nembhard: We need style changers on our team. A lot of veteran players are very accomplished, but we need some people that are playing for a career and he is and he played like that tonight.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ryan Nembhard",
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "David Adelman evaluates Ryan Nembhard's performance, specifically his pace, playmaking, and turnovers in his recent minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "David Adelman",
+      "timestamp": "02:43",
+      "summary_phrase": "David Adelman on playing Marvin Bagley III and Nikola Jokic together",
+      "names_mentioned": [
+        "Marvin Bagley III",
+        "Nikola Jokic",
+        "Thompson"
+      ],
+      "excerpt": "there were some positives and some negatives. It definitely is a different thing spacing-wise",
+      "quote": "There were some positives and some negatives. It definitely is a different thing spacing-wise, especially when they have not played together. We have to be very set specific to give Marvin a chance to get to the spots he is comfortable in. But to your point, I like the offensive glass. When a team gives you a non-shooter, you can get away with it with both guys, one can guard the center and one can guard maybe a guy that is not necessarily a shooter like Thompson. So if they give us that, I would like to try that. I think there is positive to it. And you know, I think Marvin the more he plays with Jokic, I think he can get more and more comfortable. But with Marvin if he plays with them, he has to play with crazy energy. Got to understand that bodies are leaving his body and he has to own the glass because that is really the advantage of those two guys playing together.",
+      "text_blocks": [],
+      "start_seconds": 163,
+      "end_seconds": 228,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "David Adelman on playing Marvin Bagley III and Nikola Jokic together: It definitely is a different thing spacing-wise. We have to be very set specific to give Marvin a chance to get to the spots he is comfortable in.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Marvin Bagley III",
+          "Nikola Jokic",
+          "Ausar Thompson"
+        ],
+        "teams": [
+          "DEN",
+          "DET"
+        ],
+        "topics": [],
+        "context": "David Adelman discusses the tactical challenges and benefits of playing Marvin Bagley III and Nikola Jokic together.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "David Adelman",
+      "timestamp": "03:36",
+      "summary_phrase": "David Adelman on three-point shooting and team discipline",
+      "names_mentioned": [
+        "Isaiah Joe",
+        "Duncan Robinson"
+      ],
+      "excerpt": "a lot of them weren't set plays. They were just plays break down and you lose track of somebody",
+      "quote": "I think physicality, but a lot of them were not set plays. They were just plays break down and you lose track of somebody. And in our league, I said in the timeout to these guys, Isaiah Joe just got a contract for a reason. He is a big-time catch-and-shoot player. Duncan Robinson has made 100 million dollars doing this. So you have to understand who these guys are. They understand late clock where they have to relocate to and there is a discipline in that. It has to be consistent throughout and I just thought every time we made a run, either we on the fast break created an open three that we missed and every time I felt like we were on a run, one of those guys would make a shot, someone would break down late clock. So that is film we will watch tomorrow.",
+      "text_blocks": [],
+      "start_seconds": 216,
+      "end_seconds": 273,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "David Adelman: Isaiah Joe just got a contract for a reason. Duncan Robinson has made 100 million dollars doing this. You have to understand who these guys are and there is a discipline in that.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Isaiah Joe",
+          "Duncan Robinson"
+        ],
+        "teams": [
+          "DEN",
+          "PHI",
+          "MIA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "David Adelman explains the importance of defensive discipline against specific shooters like Isaiah Joe and Duncan Robinson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "David Adelman",
+      "timestamp": "04:25",
+      "summary_phrase": "David Adelman on John Collins' three-point shooting",
+      "names_mentioned": [
+        "John Collins",
+        "Thompson",
+        "Holland"
+      ],
+      "excerpt": "he shot the hell out of it. And that was the thing you if you play the two bigs",
+      "quote": "He shot the hell out of it. And that was the thing you if you play the two bigs, you have one guarding your center, their center, and one is going to guard Thompson or Holland. And I know a lot of his threes were not pick-and-pop situations. They were rotation threes where bigs are helping bigs and to his credit he got hot tonight. It is two straight games where guys have really shot the ball from three well that are bigs. So it was one of those things where you have to give up something here or there where our bigs are tracking shooters and he found open areas and he made shots.",
+      "text_blocks": [],
+      "start_seconds": 265,
+      "end_seconds": 309,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "David Adelman on John Collins: He shot the hell out of it. It is two straight games where guys have really shot the ball from three well that are bigs.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "John Collins",
+          "Ausar Thompson",
+          "Ron Holland"
+        ],
+        "teams": [
+          "DEN",
+          "UTA",
+          "DET"
+        ],
+        "topics": [],
+        "context": "David Adelman comments on John Collins' successful three-point shooting performance against the Nuggets' defensive rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "David Adelman",
+      "timestamp": "04:58",
+      "summary_phrase": "David Adelman on the team's three-point shooting regression",
+      "names_mentioned": [
+        "Cam"
+      ],
+      "excerpt": "I do. And I think the only way it comes back is continue to shoot it. I thought Cam's looks were great",
+      "quote": "I do. And I think the only way it comes back is continue to shoot it. I thought Cam's looks were great. There was a play late that was a really big play. Cam made a great pass to Jules in the corner. Jules had it going and it rims out. You have to live with those kind of shots. We cannot survive the season just making an absorbent amount of twos, we have to mix in threes, especially when we do not get to the free-throw line like we can. 24 tonight, I think it could have been more, but again, we have to find the three-point line. The only way to find it is guys have to be confident and let that thing fly.",
+      "text_blocks": [],
+      "start_seconds": 298,
+      "end_seconds": 346,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "David Adelman on the Nuggets shooting struggles: We cannot survive the season just making an absorbent amount of twos, we have to mix in threes. The only way to find it is guys have to be confident and let that thing fly.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "David Adelman addresses the team's need to improve their three-point shooting confidence and volume.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Nikola Jokic",
+      "timestamp": "05:45",
+      "summary_phrase": "Nikola Jokic on the need for more aggressive play",
+      "names_mentioned": [],
+      "excerpt": "play a little bit more aggressive, disrupt them, defensively of course",
+      "quote": "Play a little bit more aggressive, disrupt them, defensively of course. I think we turned the ball every turnover was basically a layup on the other side. Kind of feel the loose ball 50-50 ball every everyone was there.",
+      "text_blocks": [],
+      "start_seconds": 345,
+      "end_seconds": 360,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Nikola Jokic: Every turnover was basically a layup on the other side.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic reflects on the team's lack of defensive aggression and the impact of turnovers during the postgame session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Nikola Jokic",
+      "timestamp": "06:20",
+      "summary_phrase": "Nikola Jokic on team chemistry and turnovers",
+      "names_mentioned": [],
+      "excerpt": "we are not helping each other. That's why we have a lot of first first time",
+      "quote": "I think we are not helping each other. That is why we have a lot of first first time I do help and I had the most turnovers in the team. So I am first to blame. But I think we are not helping each other and that is why we have so many turnovers.",
+      "text_blocks": [],
+      "start_seconds": 380,
+      "end_seconds": 401,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Nikola Jokic on the Nuggets turnover issues: I think we are not helping each other. That is why we have a lot of turnovers. I had the most turnovers on the team, so I am first to blame.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nikola Jokic takes personal responsibility for the team's turnover issues and lack of communication.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Nikola Jokic",
+      "timestamp": "07:08",
+      "summary_phrase": "Nikola Jokic on the upcoming game against Philadelphia",
+      "names_mentioned": [
+        "LeBron",
+        "Jaylen"
+      ],
+      "excerpt": "they are really talented team. They have a really good roster with really big names",
+      "quote": "They are really talented team. They have a really good roster with really big names. It is going to be a tough good home court advantage. So we are going to see what we can do against a really good opponent.",
+      "text_blocks": [],
+      "start_seconds": 428,
+      "end_seconds": 444,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nikola Jokic on the upcoming game against Philadelphia: They are a really talented team. They have a really good roster with really big names. It is going to be a tough good home court advantage.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic looks ahead to the upcoming matchup against the Philadelphia 76ers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Nikola Jokic",
+      "timestamp": "07:29",
+      "summary_phrase": "Nikola Jokic on LeBron James' impact on the game",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "how he is impacting the game and even now and like he is leading the league in fastbreak",
+      "quote": "How he is impacting the game and even now and like he is leading the league in fastbreak. I do not know if he is still, but you know he is a one man fastbreak. You know he is a he is in the conversation of the greatest of players that ever played basketball. So amazing player.",
+      "text_blocks": [],
+      "start_seconds": 449,
+      "end_seconds": 471,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Nikola Jokic on LeBron James: He is a one man fastbreak. He is in the conversation of the greatest of players that ever played basketball. So amazing player.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LeBron James"
+        ],
+        "teams": [
+          "DEN",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic praises LeBron James' ongoing impact on the game and his status as an all-time great.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Nikola Jokic",
+      "timestamp": "08:06",
+      "summary_phrase": "Nikola Jokic on team effort and mistakes",
+      "names_mentioned": [],
+      "excerpt": "I think the effort was there. You know we made mistakes, let's say, maybe sometimes inexperienced mistake",
+      "quote": "I think the effort was there. You know we made mistakes, let's say, maybe sometimes inexperienced mistake, but focus mistake, strategy mistakes. Like I said, we didn't help each other in communication in communication, but I think the the effort was there.",
+      "text_blocks": [],
+      "start_seconds": 486,
+      "end_seconds": 502,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nikola Jokic: We made mistakes, maybe sometimes inexperienced mistake, but focus mistake, strategy mistakes. We didn't help each other in communication.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic discusses the team's effort versus their execution and communication mistakes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Nikola Jokic",
+      "timestamp": "09:37",
+      "summary_phrase": "Nikola Jokic on shooting slumps and ball movement",
+      "names_mentioned": [],
+      "excerpt": "definitely you need to shoot it. Even like you need to fight with the go through that shooting",
+      "quote": "Definitely you need to shoot it. Even like you need to fight with the go through that shooting slump, whatever. But you can you can find I don't know like I'm not in that situation, but you know you can go DHO or try to get inside the paint and make a play for somebody else. You know, so I don't stop the ball movement, let's say like that.",
+      "text_blocks": [],
+      "start_seconds": 577,
+      "end_seconds": 604,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Nikola Jokic on shooting slumps: You need to fight through that shooting slump. But you can go DHO or try to get inside the paint and make a play for somebody else. I don't stop the ball movement.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic offers advice on how to handle a shooting slump while maintaining ball movement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Marvin Bagley III",
+      "timestamp": "10:14",
+      "summary_phrase": "Marvin Bagley III on adjusting to playing with Nikola Jokic",
+      "names_mentioned": [
+        "Nikola"
+      ],
+      "excerpt": "just getting used to it honestly. Just trying to figure out where to be",
+      "quote": "Just getting used to it honestly. Just trying to figure out where to be, figure out how to be in the right spots, make myself available. That's really my mindset is where I can be to to make it easier or to make the flow of the game better or whatever the case may be. But just trying to figure it out.",
+      "text_blocks": [],
+      "start_seconds": 614,
+      "end_seconds": 638,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Marvin Bagley III on playing with Jokic: Just getting used to it honestly. Just trying to figure out where to be, figure out how to be in the right spots, make myself available.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Marvin Bagley III describes his adjustment process to playing alongside Nikola Jokic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Marvin Bagley III",
+      "timestamp": "11:15",
+      "summary_phrase": "Marvin Bagley III on his development as a three-point shooter",
+      "names_mentioned": [],
+      "excerpt": "some I work on all the time. Summertime, during the season, just getting a lot of reps up",
+      "quote": "Some I work on all the time. Summertime, during the season, just getting a lot of reps up. I'm comfortable shooting it. Um, it's just I I try to take mine within the flow of the game, um, not try to just go start jacking threes, but um, you know, if I'm picking and popping or if I'm reading the defense and I see I can pop and knock it down, I'm I do it with confidence. I shoot it with confidence and, um, you know, I can live with the result.",
+      "text_blocks": [],
+      "start_seconds": 675,
+      "end_seconds": 710,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Marvin Bagley III: I'm comfortable shooting it. I try to take mine within the flow of the game, not try to just go start jacking threes.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Marvin Bagley III discusses his development as a three-point shooter and his approach to taking shots within the offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Marvin Bagley III",
+      "timestamp": "11:46",
+      "summary_phrase": "Marvin Bagley III on defensive discipline against three-point shooters",
+      "names_mentioned": [],
+      "excerpt": "just didn't have enough discipline in certain areas of the game, certain parts of the game plan",
+      "quote": "Just didn't have enough discipline in certain areas of the game, certain parts of the game plan. We knew which guys were shooting tonight and they still got, you know, some good looks off and when they were knocking them down and, uh, yeah, just need more discipline.",
+      "text_blocks": [],
+      "start_seconds": 706,
+      "end_seconds": 724,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Marvin Bagley III: Just didn't have enough discipline in certain areas of the game, certain parts of the game plan.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Marvin Bagley III identifies a lack of defensive discipline as a primary reason for the team's struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Marvin Bagley III",
+      "timestamp": "12:19",
+      "summary_phrase": "Marvin Bagley III on the challenges of playing with Nikola Jokic",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "he demands so much attention and a lot of defenses are obviously focused on him",
+      "quote": "Just being in in my like you like I mentioned earlier, just getting into my figuring out where to be. Um, he demands so much attention and a lot of defenses are obviously focused on him and just trying to figure out how I can get into to the right, you know, pockets, get into the right uh spaces to be available for him and, um, I think it's a it's an adjustment for sure. Um, but you know, I mean, we don't really do it much, um, but it's something I think we'll get better at over time, but it it'll take time.",
+      "text_blocks": [],
+      "start_seconds": 739,
+      "end_seconds": 779,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Marvin Bagley III on playing with Jokic: He demands so much attention and a lot of defenses are obviously focused on him. It's an adjustment for sure, but it's something I think we'll get better at over time.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Marvin Bagley III elaborates on the challenges of finding space while playing with Nikola Jokic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Marvin Bagley III",
+      "timestamp": "13:52",
+      "summary_phrase": "Marvin Bagley III on the team's approach for the next game",
+      "names_mentioned": [],
+      "excerpt": "we got to win. That's that's the approach. Come out and win this game",
+      "quote": "We got to win. That's that's the approach. Come out and win this game, go home two and two, um, have a solid road trip and get some rest days in between for for our next game. Um, that's the mindset. I think everybody's on that same page.",
+      "text_blocks": [],
+      "start_seconds": 832,
+      "end_seconds": 850,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Marvin Bagley III: We got to win. That's the approach. Come out and win this game, go home two and two.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Marvin Bagley III outlines the team's mindset and goals for their upcoming game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Ryan Nembhard",
+      "timestamp": "15:13",
+      "summary_phrase": "Ryan Nembhard on the difficulty of guarding the three-point line",
+      "names_mentioned": [],
+      "excerpt": "a lot of off-ball actions. I think they're number one in the league in off-ball actions",
+      "quote": "A lot of off-ball actions. I think they're number one in the league in off-ball actions, so just have some trouble staying connected and and and fighting over and getting over, but those guys have good movement, good players.",
+      "text_blocks": [],
+      "start_seconds": 913,
+      "end_seconds": 928,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ryan Nembhard on guarding the perimeter: They're number one in the league in off-ball actions, so just have some trouble staying connected and fighting over.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Ryan Nembhard explains the difficulty of defending against teams that rely heavily on off-ball movement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 20,
+      "speaker": "Ryan Nembhard",
+      "timestamp": "16:36",
+      "summary_phrase": "Ryan Nembhard on the team's messaging and pace",
+      "names_mentioned": [
+        "Yoki"
+      ],
+      "excerpt": "stay ready, stay ready. That's the message always. Just trying to trying to push the pace",
+      "quote": "Stay ready, stay ready. That's the message always. Um, just trying to trying to push the pace, change our second unit, maybe make it a little bit faster or just give it a different identity. So, yeah. It's easy to play when you're playing with Yoki, he makes the game a lot easier for everyone, so solid overall game, but a lot to improve on, a lot to get better at first couple games of the year, so improving every game.",
+      "text_blocks": [],
+      "start_seconds": 996,
+      "end_seconds": 1027,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ryan Nembhard: It's easy to play when you're playing with Jokic, he makes the game a lot easier for everyone.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ryan Nembhard discusses his role in pushing the pace and the experience of playing with Nikola Jokic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "9wHGN3zkH_8",
+  "url": "https://www.youtube.com/watch?v=9wHGN3zkH_8",
+  "channel_team": "Denver Nuggets",
+  "published": "2026-12-01T04:07:28Z",
+  "duration_seconds": 1066,
+  "processed_at": "2026-12-01T04:40:56Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false
+}

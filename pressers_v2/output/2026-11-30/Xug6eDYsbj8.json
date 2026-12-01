@@ -1,0 +1,169 @@
+{
+  "video_title": "Jordi Fernández + Day'Ron Sharpe Postgame Press Conferences vs. Oklahoma City",
+  "speakers_seen": [
+    "Jordi Fernández",
+    "Day'Ron Sharpe"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordi Fernández",
+      "timestamp": "00:10",
+      "summary_phrase": "Jordi Fernández on the team's recurring third-quarter struggles",
+      "names_mentioned": [],
+      "excerpt": "So many times now we come out of the locker room in the third quarter and we're not ready",
+      "quote": "So many times now we come out of the locker room in the third quarter and we're not ready to play. That's been addressed before. At some point, as professionals that we are, you have to get yourself ready to play, especially after playing well in the first quarter. It's not that hard. Obviously, it starts with me. I have to make sure that they know what they're doing and they care about going out there and bringing energy.",
+      "text_blocks": [],
+      "start_seconds": 10,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Jordi Fernandez says the Nets are struggling to come out ready to play in the third quarter. He admits it starts with him but says at some point the players have to be ready to play as professionals.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez discusses the team's recurring struggles to start the third quarter with energy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordi Fernández",
+      "timestamp": "00:51",
+      "summary_phrase": "Jordi Fernández on the team's over-reliance on jump shots",
+      "names_mentioned": [],
+      "excerpt": "We look like a team that relied on shot-making because the shots went in",
+      "quote": "If you just rely on that, that's who we looked like. We look like a team that relied on shot-making because the shots went in, and you cannot just trust that all the time. We're not there yet.",
+      "text_blocks": [],
+      "start_seconds": 51,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jordi Fernandez on the Nets offensive struggles: We look like a team that relied on shot making because the shots went in and you cannot just trust that all the time. We are not there yet.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez addresses the team's over-reliance on jump shots during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordi Fernández",
+      "timestamp": "02:08",
+      "summary_phrase": "Jordi Fernández criticizes the team's immature reliance on three-point shooting",
+      "names_mentioned": [],
+      "excerpt": "It's a sign of immaturity that you think you're going to make another 12",
+      "quote": "It's a sign of immaturity that you think you're going to make another 12. Could you? For sure. But we took very good shots in the third and they just didn't go in. The shots were open and were good, and that's what's deflating. We're banking on that, and that's a sign of a team that it's not about the right things. I love the open shots. Now, if you don't make it, get back. If you don't make it, be ready in transition. If you don't make it, be ready to rebound.",
+      "text_blocks": [],
+      "start_seconds": 128,
+      "end_seconds": 164,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Jordi Fernandez calls the Nets reliance on three point shooting a sign of immaturity. He says the team is banking on shots going in rather than focusing on transition defense and rebounding.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez critiques the team's immature reliance on three-point shooting after a loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Day'Ron Sharpe",
+      "timestamp": "04:14",
+      "summary_phrase": "Day'Ron Sharpe on the team's defensive lapses against Oklahoma City",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "I just feel like they picked their attention up on defense",
+      "quote": "I just feel like they picked their attention up on defense. They caused us to play faster, turned the ball over a lot more in the second half, gave up a lot of second-chance points, and Shai got it going. Then they got the rest of their team going as well.",
+      "text_blocks": [],
+      "start_seconds": 254,
+      "end_seconds": 274,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "DayRon Sharpe breaks down the second half collapse against OKC noting the team turned the ball over more and gave up too many second chance points as Shai Gilgeous Alexander got going.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "BKN",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Day'Ron Sharpe explains the team's defensive lapses and the impact of Shai Gilgeous-Alexander in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Day'Ron Sharpe",
+      "timestamp": "05:19",
+      "summary_phrase": "Day'Ron Sharpe on the team's inability to maintain first-half intensity",
+      "names_mentioned": [],
+      "excerpt": "I feel like we super hot the first half, we locked in, dialed in",
+      "quote": "I feel like we super hot the first half, we locked in, dialed in. And just like the second half, we're not hitting as many shots as we were the first half, and it felt like the other team, they picked their attention up, their physicality, their energy, and it just felt like we just backed down every time. So I feel like we've got to figure out how to just to come out with some fight, no matter what the other team doing. We got to always fight.",
+      "text_blocks": [],
+      "start_seconds": 319,
+      "end_seconds": 353,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "DayRon Sharpe says the Nets backed down when OKC increased their physicality in the second half. He says the team has to figure out how to come out with fight no matter what the other team is doing.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Day'Ron Sharpe reflects on the team's inability to maintain first-half intensity throughout the entire game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "Xug6eDYsbj8",
+  "url": "https://www.youtube.com/watch?v=Xug6eDYsbj8",
+  "channel_team": "Brooklyn Nets",
+  "published": "2026-12-01T03:59:37Z",
+  "duration_seconds": 465,
+  "processed_at": "2026-12-01T04:40:48Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

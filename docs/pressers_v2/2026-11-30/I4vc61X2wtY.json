@@ -1,0 +1,278 @@
+{
+  "video_title": "Dusty May Postgame Interview | Dallas Mavericks vs. Boston Celtics",
+  "speakers_seen": [
+    "Dusty May"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:03",
+      "summary_phrase": "Dusty May on Mavericks' defensive struggles and turnovers against Boston",
+      "names_mentioned": [],
+      "excerpt": "they made us pay for all of our mistakes. They were able to convert off of our turnovers.",
+      "quote": "We didn't play well in any particular facet of the game, and credit to Boston, they made us pay for all of our mistakes. They were able to convert off of our turnovers. They shot the ball well tonight. That's the one thing in their recent skid, they were getting good looks and weren't capitalizing, and tonight, especially their role guys, they stepped up and made big shots.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on the Mavericks loss to Boston: We did not play well in any particular facet of the game and credit to Boston for making us pay for all of our mistakes.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Head coach Dusty May discusses the Mavericks' overall poor performance and turnovers in a loss to the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "00:50",
+      "summary_phrase": "Dusty May on Mavericks' defensive frustration and Boston's execution",
+      "names_mentioned": [],
+      "excerpt": "they do such a good job of collapse on the paint and playing the passing lanes out.",
+      "quote": "I thought we played frustrated at times. They do such a good job of collapse on the paint and playing the passing lanes out. And so there's some sweet spots, but they're hard to get to, and they are long and they're big and they're well-connected defensively. We played a little bit of rush to try to attack too much, probably on the first side. Once we got down, we just didn't play with great poise and intentionality to claw back in.",
+      "text_blocks": [],
+      "start_seconds": 50,
+      "end_seconds": 82,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May says the Mavericks played with frustration and lacked poise against the Celtics defense: We played a little bit of rush to try to attack too much.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Dusty May explains the Mavericks' frustration and lack of poise against the Celtics' defensive scheme.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "01:27",
+      "summary_phrase": "Dusty May on Jayson Tatum's performance and Boston's role players",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "I thought Tatum did what he does, gets to his spots, and a lot of them were challenged.",
+      "quote": "They made some hard ones too. I thought Tatum did what he does, gets to his spots, and a lot of them were challenged. But like I said, their role guys stepped up and made shots.",
+      "text_blocks": [],
+      "start_seconds": 87,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on Jayson Tatum and the Celtics role players: Tatum did what he does but their role guys stepped up and made shots.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "DAL",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Dusty May comments on Jayson Tatum's ability to reach his spots and the impact of Boston's role players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "01:40",
+      "summary_phrase": "Dusty May on Cooper Flagg's emotional navigation during the game",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "I can't think of a time when playing with emotion hurt him. I thought he was playing desperate.",
+      "quote": "I can't think of a time when playing with emotion hurt him. I thought he was playing desperate to claw back in, and he gave us a lift there. I don't think any of us are proud of our performance tonight, but there wasn't a time when I thought his effort was a detriment to the team at all. I thought he was competing at a high level.",
+      "text_blocks": [],
+      "start_seconds": 100,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Dusty May defends Cooper Flagg after the loss: I cannot think of a time when playing with emotion hurt him. He was competing at a high level.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May addresses Cooper Flagg's emotional play and effort during the game against Boston.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "02:33",
+      "summary_phrase": "Dusty May on Chris's shooting performance and team confidence",
+      "names_mentioned": [
+        "Chris"
+      ],
+      "excerpt": "it's always great to see the ball go in, but I think he's much more concerned with how we're playing.",
+      "quote": "It's always great to see the ball go in, but I think he's much more concerned with how we're playing as a unit. You want your guys, especially the ones that haven't played as much or as well as they'd hoped going into the year, to continue to build confidence and belief, but they're much more concerned with how we're playing as a team.",
+      "text_blocks": [],
+      "start_seconds": 153,
+      "end_seconds": 178,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Dusty May on team confidence: You want your guys to continue to build belief but they are much more concerned with how we are playing as a team.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the importance of team confidence and individual shooting performance for his players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dusty May",
+      "timestamp": "03:45",
+      "summary_phrase": "Dusty May on Kyrie Irving's shot selection and Boston's defense",
+      "names_mentioned": [
+        "Kyrie Irving"
+      ],
+      "excerpt": "Kyrie is those pull-ups off the break are always his bread and butter.",
+      "quote": "Kyrie is those pull-ups off the break are always his bread and butter. Those didn't drop tonight, but they show a crowd. The target players, our guys, they show multiple chests, they have ten eyes on them, and then they're able to rotate really well. Our off-ball movement and second and third side offense just wasn't very good, and that's on us, that's on us as coaches to put ourselves in a better position.",
+      "text_blocks": [],
+      "start_seconds": 225,
+      "end_seconds": 253,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May on the Mavericks offensive struggles against Boston: Our off ball movement and second and third side offense just was not very good.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "DAL",
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dusty May analyzes Kyrie Irving's shot selection against Boston's defense and takes responsibility for the team's offensive execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dusty May",
+      "timestamp": "04:19",
+      "summary_phrase": "Dusty May on Santi's performance and rebounding challenges",
+      "names_mentioned": [
+        "Santi"
+      ],
+      "excerpt": "I thought Santi did play well tonight. He was active, I thought he made some good touch plays.",
+      "quote": "I thought Santi did play well tonight. He was active, I thought he made some good touch plays around the rim. There at the end, he started to get some tough rebounds in traffic, and that's the challenge when we have certain lineups and floor that we don't rebound as well, and in others, there's some size disadvantages. We're still trying to find the right combinations, but I thought Santi competed tonight.",
+      "text_blocks": [],
+      "start_seconds": 259,
+      "end_seconds": 287,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May says the team is still trying to find the right combinations after Santi Aldama's active performance against the Celtics.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Santi Aldama"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dusty May evaluates Santi Aldama's performance and the ongoing challenge of finding effective rebounding lineups.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Dusty May",
+      "timestamp": "04:50",
+      "summary_phrase": "Dusty May on Jordan Walsh and Boston's physical defense",
+      "names_mentioned": [
+        "Jordan Walsh"
+      ],
+      "excerpt": "they do a good job of it. They're incredibly physical, and if you try to set a good screen.",
+      "quote": "They do a good job of it. They're incredibly physical, and if you try to set a good screen, they really, I don't want to say anything, they sell contact really well, they embellish contact, however you want to call it. They're physical, and when you get physical back, they're very crafty and creative.",
+      "text_blocks": [],
+      "start_seconds": 290,
+      "end_seconds": 311,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Dusty May on the Celtics physical defense: They are incredibly physical and when you get physical back they are very crafty and creative.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jordan Walsh"
+        ],
+        "teams": [
+          "DAL",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Dusty May describes the physical defensive style of the Celtics and how they handle contact.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "I4vc61X2wtY",
+  "url": "https://www.youtube.com/watch?v=I4vc61X2wtY",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-01T04:01:13Z",
+  "duration_seconds": 330,
+  "processed_at": "2026-12-01T04:40:45Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

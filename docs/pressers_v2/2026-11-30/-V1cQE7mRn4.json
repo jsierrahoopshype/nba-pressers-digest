@@ -1,0 +1,158 @@
+{
+  "video_title": "Post Game Press Conference l Javonte Green l Pistons at Nuggets  l 11.30.26 #NBA",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Javonte Green"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Javonte Green",
+      "speakers": [
+        "Unidentified reporter",
+        "Javonte Green"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Javonte Green on the Pistons' offensive ball movement and chemistry",
+      "names_mentioned": [
+        "Cade Cunningham",
+        "Javonte Green"
+      ],
+      "excerpt": "sharing the ball and connecting the ball and playing together",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You guys had 36 assists on 41 made baskets. What did it feel like out there, the ball moving and what you guys were able to accomplish on offense?"
+        },
+        {
+          "speaker": "Javonte Green",
+          "text": "With Cade out, we try to emphasize on sharing the ball and connecting the ball and playing together. Doing that is the reason why we are able to share the ball and have these many assists. Of course, when Cade is out there as well, it's the same aspect. Just sharing the ball is going to take us to the next level, and that's what we try to do."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Javonte Green on the Pistons offense without Cade Cunningham: We try to emphasize sharing the ball and connecting. Sharing the ball is going to take us to the next level.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cade Cunningham"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Javonte Green discusses the team's offensive ball movement and chemistry in the absence of Cade Cunningham.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Javonte Green",
+      "speakers": [
+        "Unidentified reporter",
+        "Javonte Green"
+      ],
+      "timestamp": "00:39",
+      "summary_phrase": "Javonte Green on Isaiah Stewart's defensive impact and intensity",
+      "names_mentioned": [
+        "Isaiah Stewart",
+        "Javonte Green"
+      ],
+      "excerpt": "you can see how intense he is on the defensive end",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You guys obviously have more shooters this year. Isaiah Stewart, he's been on fire this past week. Beyond shooting, what else have you learned about just the different ways he can impact the game?"
+        },
+        {
+          "speaker": "Javonte Green",
+          "text": "I'd say on the defensive end. You can see how intense he is on the defensive end and how many balls he gets his hands on. It's just a great feeling coming from championship culture. He knows what it takes to win, and just playing on both sides is what it's going to take."
+        }
+      ],
+      "start_seconds": 39,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Javonte Green praises Isaiah Stewart for his defensive intensity: You can see how intense he is and how many balls he gets his hands on. He knows what it takes to win.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Isaiah Stewart"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Javonte Green praises Isaiah Stewart for his defensive intensity and impact on the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Javonte Green",
+      "speakers": [
+        "Unidentified reporter",
+        "Javonte Green"
+      ],
+      "timestamp": "01:09",
+      "summary_phrase": "Javonte Green on team resilience and collective responsibility",
+      "names_mentioned": [
+        "Javonte Green"
+      ],
+      "excerpt": "we think we the baddest team in the world",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "When you are down a couple starters like you have been over the past couple games, is there a sense of togetherness or do you feel you have a collective responsibility there?"
+        },
+        {
+          "speaker": "Javonte Green",
+          "text": "For sure. We just try to play as hard as we can, stay and carry that culture, even though our star guys are down. Obviously, we think we the baddest team in the world, and I just feel like one through 17, we can go out and compete with anybody on any given night. Whoever is on that team, whoever is wearing that Pistons jersey, we go and bet on ourselves regardless."
+        }
+      ],
+      "start_seconds": 69,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Javonte Green on the Pistons mindset: We think we are the baddest team in the world. One through 17 we can go out and compete with anybody on any given night. We go and bet on ourselves regardless.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Javonte Green speaks about the team's collective responsibility and resilience while playing without several starters.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "-V1cQE7mRn4",
+  "url": "https://www.youtube.com/watch?v=-V1cQE7mRn4",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-01T03:06:59Z",
+  "duration_seconds": 120,
+  "processed_at": "2026-12-01T04:41:07Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false
+}

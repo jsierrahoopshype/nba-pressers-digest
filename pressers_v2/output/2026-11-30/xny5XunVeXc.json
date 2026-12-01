@@ -1,0 +1,304 @@
+{
+  "video_title": "Media Availability: Interim Head Coach Adam Caporn and Trae Young | 11.30.26",
+  "speakers_seen": [
+    "Adam Caporn",
+    "Trae Young"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:00",
+      "summary_phrase": "Adam Caporn on the need for improved defensive consistency and competitiveness",
+      "names_mentioned": [],
+      "excerpt": "We've got to be more consistent defensively.",
+      "quote": "The thing we're trying to get better at we said was our defensive consistency and competitiveness. Wasn't happy with that. I thought we tried just a big wall in the game at the end of the first, start of the second in our ability to execute switches on their guard-guard actions, and that started the issues. We weren't ready to execute our rotations, which is one of the things we're working on. And they're a potent three-point shooting team, so when they get a few open ones in a row, it separates the score pretty quick. Didn't like that. Got to be more consistent defensively.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Adam Caporn says the Wizards need to improve their defensive consistency and rotation execution after struggling to defend the perimeter against a potent three point shooting team.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Interim head coach Adam Caporn discusses the team's defensive inconsistencies and execution issues following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Adam Caporn",
+      "timestamp": "01:11",
+      "summary_phrase": "Adam Caporn on the team's effort and reliance on the bench",
+      "names_mentioned": [
+        "Deandre Ayton"
+      ],
+      "excerpt": "I plan to trust our bench. Love Deandre Ayton's minutes in the second half.",
+      "quote": "I'd still say inconsistent. I like that we didn't quit. I thought we kept fighting. I plan to trust our bench. Love Deandre Ayton's minutes in the second half, but I thought a lot of guys put in really good effort for large amounts of the game. It's just not good enough in the NBA. And I do think that young teams can often have this issue, and especially when you make a couple of mistakes, you get a bit deflated. We just got to pull together and get more solid.",
+      "text_blocks": [],
+      "start_seconds": 71,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Adam Caporn on the Wizards effort level: It is just not good enough in the NBA. He noted that young teams often struggle with getting deflated after making mistakes.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Deandre Ayton"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Adam Caporn evaluates the team's effort and highlights Deandre Ayton's performance during his post-game media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Adam Caporn",
+      "timestamp": "03:20",
+      "summary_phrase": "Adam Caporn on the team's need for more methodical ball movement",
+      "names_mentioned": [],
+      "excerpt": "Because we're a slightly bigger team, I think there's areas where our execution won't be flying around.",
+      "quote": "Because we're a slightly bigger team, I think there's areas where our execution won't be flying around like some teams that are playing four guards. So we're going to have stretches where it's a little more methodical. Some of that's planned, I think it suits us. And then I thought the stretches where we played a bit smaller and a group where we really want to increase the pace, we showed flashes of that. We're going to lean into that. Just none of it's where it needs to be and we just got to get better at it.",
+      "text_blocks": [],
+      "start_seconds": 200,
+      "end_seconds": 238,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Adam Caporn says the Wizards will lean into a more methodical pace when playing big but want to increase the pace when playing smaller lineups.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Adam Caporn explains the team's offensive strategy regarding ball movement and pace based on the current roster construction.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Adam Caporn",
+      "timestamp": "04:10",
+      "summary_phrase": "Adam Caporn on the team's ongoing defensive and rebounding struggles",
+      "names_mentioned": [],
+      "excerpt": "We need to defend the three-point line better and rebound a bit better against this team.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "It seems like a lot of the same issues that have plagued this team through the first 20 games happened again tonight. You mentioned the defensive rebounding, perimeter defense, obviously rotational issues."
+        },
+        {
+          "speaker": "Adam Caporn",
+          "text": "You mentioned the effort was low and inconsistent. How long do you think it'll take for this team to figure out and solve those issues? Yeah, good question. I don't have the answer. As long as we're seeing improvement with it, I'll be encouraged or happy. We're not going to get perfect. We need to defend the three-point line better and rebound a bit better against this team. Didn't do either well enough."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Adam Caporn"
+      ],
+      "reporter_split": true,
+      "start_seconds": 250,
+      "end_seconds": 290,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "When asked how long it will take to fix the team's recurring defensive and rebounding issues, Adam Caporn admitted he does not have the answer.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Adam Caporn responds to a reporter's question about how long it will take for the team to resolve ongoing defensive and rebounding struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Adam Caporn",
+      "timestamp": "06:03",
+      "summary_phrase": "Adam Caporn on his experience in his first game as head coach",
+      "names_mentioned": [],
+      "excerpt": "I felt great. I love what our staff does. I felt our players are bought in.",
+      "quote": "I think with the mechanics of basketball practice started, I felt great. I love what our staff does. I felt our players are bought in and I felt the same coaching the game. There's a rhythm and obviously feel and experience to coaching. I'm not at my best right now, I'll get better. But I felt great. I felt like our staff was ready and players were engaged. Once the basketball starts, I feel good.",
+      "text_blocks": [],
+      "start_seconds": 363,
+      "end_seconds": 392,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Adam Caporn on his first game as head coach: I am not at my best right now, I will get better. But I felt great. I felt like our staff was ready and players were engaged.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Adam Caporn reflects on his experience coaching his first game as the interim head coach for the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Trae Young",
+      "timestamp": "07:39",
+      "summary_phrase": "Trae Young on the team's defensive communication and transition play",
+      "names_mentioned": [],
+      "excerpt": "We just had a few miss communication things and gave them too many threes.",
+      "quote": "Those threes add up and that's just how they got away. We got away in the first half and it was hard to come back, but yeah, we just did a few things differently and just had a few miss communication things and gave them too many threes, but that's what it was.",
+      "text_blocks": [],
+      "start_seconds": 459,
+      "end_seconds": 479,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Trae Young says the Wizards defensive struggles against the three point line were largely due to miscommunication.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Trae Young discusses the team's defensive communication failures and the impact of giving up too many three-pointers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Trae Young",
+      "timestamp": "08:31",
+      "summary_phrase": "Trae Young on Adam Caporn's coaching style and system",
+      "names_mentioned": [
+        "Adam Caporn"
+      ],
+      "excerpt": "I've always known he's like a savant when it comes to coaching.",
+      "quote": "I mean I've always known he's like a savant when it comes to coaching and just obviously knowing offensive plays and the system and even defensively just using his teammates as his coaches and things like that. He's just he knows how to win. He's been around a lot of places and then I mean through the ranks even in Australia and things like that. So when you are everybody really knows I mean what Caporn brings and he's he's a really good coach.",
+      "text_blocks": [],
+      "start_seconds": 511,
+      "end_seconds": 543,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Trae Young on Adam Caporn: I have always known he is like a savant when it comes to coaching. He knows how to win.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Adam Caporn"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Trae Young praises interim head coach Adam Caporn's basketball knowledge and coaching background.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Trae Young",
+      "timestamp": "09:10",
+      "summary_phrase": "Trae Young on the team's need for consistency in defensive principles",
+      "names_mentioned": [
+        "Kim"
+      ],
+      "excerpt": "We got to find a way to be consistent in those good moments.",
+      "quote": "Yeah, I don't think I hopefully it don't take long. I mean obviously I think there was stretches tonight and moments where it was really good tonight and that's the thing with our team. We got to find a way to be consistent in those good moments and that's that's what we got to do and that's on us and we we show good moments and I don't I don't think it'll take very very long. I think we got a mature group that needs to to I mean we're we're understanding that we need to mature to to win games and this isn't a good feeling so we're not going to enjoy this type of feeling and get used to it. So we got to we got to figure it out, but hopefully it doesn't take long.",
+      "text_blocks": [],
+      "start_seconds": 550,
+      "end_seconds": 603,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Trae Young says the Wizards are a mature group that needs to learn how to win: This is not a good feeling so we are not going to enjoy this type of feeling and get used to it.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Trae Young expresses his belief that the team will quickly improve its consistency and maturity following a loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Trae Young",
+      "timestamp": "09:56",
+      "summary_phrase": "Trae Young on the team's defensive focus and communication",
+      "names_mentioned": [],
+      "excerpt": "We got to keep them out of the paint, obviously contest, and they missed some more shots.",
+      "quote": "I mean doing a lot of things, keeping bigs around the basket more and I mean obviously we switch a lot more and stuff tonight and I think it's that's good stuff. That's what we need and but it will take us communicating more on the floor and I mean I think the effort and stuff were there tonight. I just think communication and guys knowing where they where they need to be could have been a little bit better, but it's one game and we got to we got to move on and get ready for the next one.",
+      "text_blocks": [],
+      "start_seconds": 596,
+      "end_seconds": 634,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Trae Young says the Wizards are switching more defensively but need to improve their communication on the floor to be effective.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Trae Young explains the team's defensive adjustments and the need for better communication on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "xny5XunVeXc",
+  "url": "https://www.youtube.com/watch?v=xny5XunVeXc",
+  "channel_team": "Washington Wizards",
+  "published": "2026-12-01T03:47:30Z",
+  "duration_seconds": 658,
+  "processed_at": "2026-12-01T04:41:05Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false
+}

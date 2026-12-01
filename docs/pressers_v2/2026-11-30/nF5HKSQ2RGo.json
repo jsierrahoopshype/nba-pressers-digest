@@ -1,0 +1,137 @@
+{
+  "video_title": "Hornets vs Wizards: Naz Reid Postgame Media Availability | 11/30/2026",
+  "speakers_seen": [
+    "Naz Reid"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Naz Reid",
+      "timestamp": "00:15",
+      "summary_phrase": "Naz Reid on the Hornets' intentionality and team focus",
+      "names_mentioned": [],
+      "excerpt": "playing with intention, force, opposing our will early, I think all that stuff matters.",
+      "quote": "Playing with intention, force, opposing our will early, I think all that stuff matters. Being able to be engaged and locked in from the jump, from the get-go, from the locker room before we even step out and understand the tendencies, the dynamic that we want to play and all that good stuff.",
+      "verbatim_original_language": "",
+      "start_seconds": 15,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Naz Reid on the Hornets recent success: Playing with intention, force, and opposing our will early matters. Being able to be engaged and locked in from the jump is key.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Naz Reid discusses the importance of playing with focus and intention from the start of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Naz Reid",
+      "timestamp": "00:50",
+      "summary_phrase": "Naz Reid on finding his rhythm and helping teammates",
+      "names_mentioned": [],
+      "excerpt": "I'm going to get shots up, it's not to really worry about that, just how can I get everyone else involved.",
+      "quote": "I'm going to get shots up, it's not to really worry about that, just how can I get everyone else involved, how can I help everyone else feed off the energy, and being that connector guy as well, just understanding what other guys like and helping put them in positions to succeed.",
+      "verbatim_original_language": "",
+      "start_seconds": 50,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Naz Reid on his role with the Hornets: I am not really worried about getting shots up. It is about how can I get everyone else involved, help them feed off the energy, and be that connector guy.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Naz Reid explains his role as a connector and his focus on helping his teammates succeed on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Naz Reid",
+      "timestamp": "01:26",
+      "summary_phrase": "Naz Reid on the team's improved assist numbers and consistency",
+      "names_mentioned": [],
+      "excerpt": "we're keeping that same intention, the detail, making the right plays, we're making shots now.",
+      "quote": "We've probably generated top two potential assists earlier in the year too, we just weren't making shots. So I think we're keeping that same intention, the detail, making the right plays, we're making shots now. So just got to kind of sustain that and be consistent in that and I think everything will play in our hands.",
+      "verbatim_original_language": "",
+      "start_seconds": 86,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Naz Reid says the Hornets assist numbers are up simply because they are finally making shots: We have been keeping that same intention and detail, we are just making shots now.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Naz Reid reflects on the team's improved shooting consistency and their ability to sustain offensive execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Naz Reid",
+      "timestamp": "02:04",
+      "summary_phrase": "Naz Reid on the welcoming culture of Charlotte",
+      "names_mentioned": [],
+      "excerpt": "the people here are so welcoming, they support you through thick and thin.",
+      "quote": "The people here are so welcoming, they support you through thick and thin. I think that's huge. That's something I noticed from the rip. Even from a team standpoint, we've been going through a couple tough times throughout this year and being able to have each other's back and smile through some of those moments, because you don't want to get too down to where now things are a domino effect.",
+      "verbatim_original_language": "",
+      "start_seconds": 124,
+      "end_seconds": 151,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Naz Reid on the culture in Charlotte: The people here are so welcoming, they support you through thick and thin. That is something I noticed from the rip.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Naz Reid describes the supportive culture of the Charlotte organization and the team's ability to maintain morale during difficult stretches.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "nF5HKSQ2RGo",
+  "url": "https://www.youtube.com/watch?v=nF5HKSQ2RGo",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-01T04:25:40Z",
+  "duration_seconds": 193,
+  "processed_at": "2026-12-01T04:40:25Z",
+  "run_id": "2026-12-01T0439Z-14utc",
+  "is_one_off": false
+}
