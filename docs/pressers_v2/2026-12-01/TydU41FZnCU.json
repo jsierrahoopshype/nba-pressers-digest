@@ -1,0 +1,236 @@
+{
+  "video_title": "Jordan Walsh talks bounce back game against Mavericks",
+  "speakers_seen": [
+    "Jordan Walsh"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Walsh",
+      "timestamp": "00:13",
+      "summary_phrase": "Jordan Walsh on his mindset after not playing recent games",
+      "names_mentioned": [],
+      "excerpt": "I've been going with the start after not playing a couple games, obviously there's that to affect the game in the right way.",
+      "quote": "I just come in and try to impact the game. I've been going with the start after not playing a couple games, obviously there's that to affect the game in the right way, so just try to go out and show that.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Walsh on his mindset after returning to the rotation: I just come in and try to impact the game and show that I can affect the game in the right way.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jordan Walsh discusses his mindset and approach to impacting the game after returning to the rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Walsh",
+      "timestamp": "00:52",
+      "summary_phrase": "Jordan Walsh on managing the ups and downs of playing time",
+      "names_mentioned": [],
+      "excerpt": "I've seen the patterns over the years, and so kind of managing that, understanding that it's going to happen.",
+      "quote": "I think it's human nature, but I think at this point I've seen the patterns over the years, and so kind of managing that, understanding that it's going to happen. You're not going to start every game the whole season, so understanding that when you're not starting, how can you get back to to the game.",
+      "text_blocks": [],
+      "start_seconds": 52,
+      "end_seconds": 74,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jordan Walsh on managing fluctuating playing time: You are not going to start every game the whole season, so I am just understanding that when you are not starting, how can you get back to the game.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jordan Walsh explains how he manages the mental aspect of fluctuating playing time throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Walsh",
+      "timestamp": "01:11",
+      "summary_phrase": "Jordan Walsh on Joe Mazzulla's challenge to him",
+      "names_mentioned": [
+        "Joe"
+      ],
+      "excerpt": "Joe kind of said like, 'Yeah Jordan, really good, but Jordan can do that every night.'",
+      "quote": "After the game, Joe kind of said like, 'Yeah Jordan, really good, but Jordan can do that every night.' That seemed like sort of a challenge for me, and so what kind of challenge has he given me behind closed doors, what kind of conversations has he had with me about how he can do that?",
+      "text_blocks": [],
+      "start_seconds": 71,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Joe Mazzulla is pushing Jordan Walsh to be more consistent. Walsh says the coach told him after a strong performance that he needs to do that every night.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Mazzulla"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jordan Walsh reflects on the challenge Joe Mazzulla issued to him regarding his consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Walsh",
+      "timestamp": "01:28",
+      "summary_phrase": "Jordan Walsh on his role and taking ownership of matchups",
+      "names_mentioned": [],
+      "excerpt": "Part of it is just trying to be like a more vocal, leading in my own way, but more vocally.",
+      "quote": "Part of it is just trying to be like a more vocal, leading in my own way, but more vocally, more taking ownership of matchups and taking ownership of the personnel assignments and guarding the best player, and then just affecting the game, rebounding, screening, steals, just causing havoc. That's kind of the challenge he's posed to me every day.",
+      "text_blocks": [],
+      "start_seconds": 88,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Walsh on his defensive role for the Celtics: I am taking ownership of matchups and taking ownership of the personnel assignments and guarding the best player and just causing havoc.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Mazzulla"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jordan Walsh describes the specific expectations Joe Mazzulla has set for his defensive role and vocal leadership.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordan Walsh",
+      "timestamp": "02:23",
+      "summary_phrase": "Jordan Walsh on finding a rhythm beyond shooting threes",
+      "names_mentioned": [],
+      "excerpt": "I just been missing a bunch of shots, so I was like, 'How do I find a rhythm?'",
+      "quote": "I just been missing a bunch of shots, so I was like, 'How do I find a rhythm?' That's not just shooting threes, so trying to mix in like getting closer to the rim to get a feel first before I start to shoot, so hopefully that works.",
+      "text_blocks": [],
+      "start_seconds": 143,
+      "end_seconds": 161,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Walsh on finding his rhythm: I have been missing a bunch of shots so I am trying to mix in getting closer to the rim to get a feel first before I start to shoot.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jordan Walsh discusses his strategy for finding an offensive rhythm after struggling with his perimeter shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jordan Walsh",
+      "timestamp": "02:37",
+      "summary_phrase": "Jordan Walsh on team emphasis on one-possession games",
+      "names_mentioned": [
+        "Joe"
+      ],
+      "excerpt": "We feel like we've been playing well, it's just always come down to like a one-possession game.",
+      "quote": "We feel like we've been playing well, it's just always come down to like a one-possession game. So obviously focusing on how to change that one possession, but then also understanding that there's 10, 13 more possessions that we could have won by more than five, six points. Just trying to find those possessions and figure out how we can do them better for next time.",
+      "text_blocks": [],
+      "start_seconds": 157,
+      "end_seconds": 182,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jordan Walsh says the Celtics are focused on winning the small margins in games: We are just trying to find those possessions and figure out how we can do them better for next time.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jordan Walsh addresses the team's focus on executing better during close games to avoid narrow losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jordan Walsh",
+      "timestamp": "03:32",
+      "summary_phrase": "Jordan Walsh on the team's need to improve rebounding",
+      "names_mentioned": [
+        "Mitch"
+      ],
+      "excerpt": "I think we need to rebound better. The last couple of games there's been a lot of offensive rebounds.",
+      "quote": "I think we need to rebound better. The last couple of games there's been a lot of offensive rebounds by other teams, so I think that's definitely one of our emphasis. Obviously you know we have Mitch back now, so that's going to help a lot. So yeah, that's the emphasis, just rebounding. Rebounding is a common theme.",
+      "text_blocks": [],
+      "start_seconds": 212,
+      "end_seconds": 234,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Jordan Walsh identifies rebounding as the main area for improvement for the Celtics: Rebounding is a common theme.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mitchell Robinson"
+        ],
+        "teams": [
+          "BOS",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Jordan Walsh identifies rebounding as a key area for improvement and mentions the return of Mitchell Robinson as a factor.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "TydU41FZnCU",
+  "url": "https://www.youtube.com/watch?v=TydU41FZnCU",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-02T15:57:51Z",
+  "duration_seconds": 271,
+  "processed_at": "2026-12-02T16:06:20Z",
+  "run_id": "2026-12-02T1605Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

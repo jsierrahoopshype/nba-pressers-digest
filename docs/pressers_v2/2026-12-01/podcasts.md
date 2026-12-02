@@ -44,7 +44,17 @@ From: [Reaction to KD getting BENCHED in 4Q of Rockets’ win vs. Lakers 👀 \|
 
 <small>[Clip it](presserclips://clip?v=UrbXyuAS-2s&t=354&q=5) · [Send to Slack](presserclips://clip?v=UrbXyuAS-2s&t=354&q=5&slack=1)</small>
 
-**5. Rachel Nichols — "this situation probably increases the likelihood that Anthony Davis is traded before the end of the year." — Anthony Davis trade likelihood increases after recent coaching changes** [12:25](https://www.youtube.com/watch?v=_DcIx6hYpIY&t=745s)
+**5. Tim MacMahon — "Kevin Durant was dressed and exited the building before JJ Redick entered for his post-game press conference" — Kevin Durant left the arena before the post-game press conference** [05:36](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=336s)
+
+Tim MacMahon: "**Kevin Durant** was dressed and exited the building before **JJ Redick** entered for his post-game press conference. Forget about the locker rooms being open, **Kevin Durant** was gone."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=336s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=336s)
+
+From: [The Rockets Have Our FULL Attention + Lakers Offensive Slump A Concern?](https://www.youtube.com/watch?v=Uu2nRTuYneQ) · *NBA on ESPN*
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=336&q=11) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=336&q=11&slack=1)</small>
+
+**6. Rachel Nichols — "this situation probably increases the likelihood that Anthony Davis is traded before the end of the year." — Anthony Davis trade likelihood increases after recent coaching changes** [12:25](https://www.youtube.com/watch?v=_DcIx6hYpIY&t=745s)
 
 **Chris Mannix:** "This situation probably increases the likelihood that **Anthony Davis** is traded before the end of the year. I don't think **Anthony Davis** is going to opt out of the final year of his contract and I think the Wizards have a lot of leverage here because **Anthony Davis** is going to have a hard time recouping that $60 million per year on the open market."
 
@@ -56,7 +66,7 @@ From: [Wizards Lay Into Brian Keefe at Post-Firing Press Conference \| Chris Man
 
 <small>[Clip it](presserclips://clip?v=_DcIx6hYpIY&t=745&q=4) · [Send to Slack](presserclips://clip?v=_DcIx6hYpIY&t=745&q=4&slack=1)</small>
 
-**6. DeMarcus Cousins** [07:40](https://www.youtube.com/watch?v=mQUhVb0pgAw&t=460s)
+**7. DeMarcus Cousins** [07:40](https://www.youtube.com/watch?v=mQUhVb0pgAw&t=460s)
 
 **DeMarcus Cousins:** "Take the best player off the best team. Like, this we learned this in middle school, man. Like, if you are the best player on the best team, you are going to have an opportunity to be in the MVP conversation. And also, let's not forget, let's never forget, he is still averaging 32 and five right now tonight. 32 and five right now at 10 and 10. He is still going to be in the MVP conversation."
 
@@ -68,7 +78,7 @@ From: [Is It Time to PANIC for FREE FALLING OKC Thunder?!](https://www.youtube.c
 
 <small>[Clip it](presserclips://clip?v=mQUhVb0pgAw&t=460&q=6) · [Send to Slack](presserclips://clip?v=mQUhVb0pgAw&t=460&q=6&slack=1)</small>
 
-**7. Iman Shumpert — "I think that Kevin Durant is in the unk stage. He can get to his spots and play efficient." — Kevin Durant's role and benching in the fourth quarter** [04:12](https://www.youtube.com/watch?v=UrbXyuAS-2s&t=252s)
+**8. Iman Shumpert — "I think that Kevin Durant is in the unk stage. He can get to his spots and play efficient." — Kevin Durant's role and benching in the fourth quarter** [04:12](https://www.youtube.com/watch?v=UrbXyuAS-2s&t=252s)
 
 Iman Shumpert: "I think that **Kevin Durant** is in the unk stage. **Kevin Durant** is one of those guys that can get to his spots and play efficient. If you have a team like this, especially if you're searching for in-game answers, which I think they are, I think that the problem that they had is when we get to the playoffs, if something was to go down or **Kevin Durant** can't carry the load the whole time, who do we make comfortable? And I think that's kind of what the focus is, especially at the end of games. If you're going to bench **Kevin Durant**, it can only be to make other guys understand."
 
@@ -78,7 +88,7 @@ From: [Reaction to KD getting BENCHED in 4Q of Rockets’ win vs. Lakers 👀 \|
 
 <small>[Clip it](presserclips://clip?v=UrbXyuAS-2s&t=252&q=3) · [Send to Slack](presserclips://clip?v=UrbXyuAS-2s&t=252&q=3&slack=1)</small>
 
-**8. Michelle Beadle — "It's always been stupid to just give the MVP to the best player on the best team." — Michelle Beadle shares a critical quote about the Thunder's MVP** [07:05](https://www.youtube.com/watch?v=mQUhVb0pgAw&t=425s)
+**9. Michelle Beadle — "It's always been stupid to just give the MVP to the best player on the best team." — Michelle Beadle shares a critical quote about the Thunder's MVP** [07:05](https://www.youtube.com/watch?v=mQUhVb0pgAw&t=425s)
 
 Michelle Beadle: "This year's Thunder are proving why it's always been stupid to just give the MVP to the best player on the best team. Anyone coming off a pair of MVPs and in their prime shouldn't be going two and eight over a ten-game span and losing to the three and eighteen Bucks regardless of supporting cast."
 
@@ -88,7 +98,7 @@ From: [Is It Time to PANIC for FREE FALLING OKC Thunder?!](https://www.youtube.c
 
 <small>[Clip it](presserclips://clip?v=mQUhVb0pgAw&t=425&q=5) · [Send to Slack](presserclips://clip?v=mQUhVb0pgAw&t=425&q=5&slack=1)</small>
 
-**9. Lou Williams — "When we talk about influence, I'm looking at Allen Iverson, I'm looking at Michael Jordan, I'm looking at Shaq." — Lou Williams ranks James Harden's influence in NBA history** [06:06](https://www.youtube.com/watch?v=wVVXnsnV5G4&t=366s)
+**10. Lou Williams — "When we talk about influence, I'm looking at Allen Iverson, I'm looking at Michael Jordan, I'm looking at Shaq." — Lou Williams ranks James Harden's influence in NBA history** [06:06](https://www.youtube.com/watch?v=wVVXnsnV5G4&t=366s)
 
 Lou Williams: "When we talk about influence, I'm looking at **Allen Iverson**, I'm looking at **Michael Jordan**, I'm looking at **Shaq**. I'm looking at Steph Curry, I'm looking at Kobe. I'm looking at those type of guys. Those are the guys. That's far as influence. And he's better than **Magic Johnson**, not putting me in that trick bag. Depending on the park that you pull up to, Magic going to get picked sometimes, James going to get picked sometimes. It depends how old the guys at the park are. If you pull up to the old head park, they all going with Magic. If you go with the young heads, if it's the YM/CA, they are picking James. That's my point. Whatever, it depends on the pickup run that you go to. **James Harden** changed the officiating, changed the way that you are allowed to defend, hands in the air, but top three, top three is tough."
 
@@ -98,7 +108,7 @@ From: [Are the Grizzlies a LEGIT Playoff Team?!?](https://www.youtube.com/watch?
 
 <small>[Clip it](presserclips://clip?v=wVVXnsnV5G4&t=366&q=4) · [Send to Slack](presserclips://clip?v=wVVXnsnV5G4&t=366&q=4&slack=1)</small>
 
-**10. Stephen A. Smith — "Luka is a really, really good guy. He is tremendous off the court." — Stephen A. Smith on Luka Doncic's competitive intensity** [03:07](https://www.youtube.com/watch?v=D-p7b2dcb7E&t=187s)
+**11. Stephen A. Smith — "Luka is a really, really good guy. He is tremendous off the court." — Stephen A. Smith on Luka Doncic's competitive intensity** [03:07](https://www.youtube.com/watch?v=D-p7b2dcb7E&t=187s)
 
 Stephen A. Smith: "Luka is a really, really good guy. He is tremendous off the court and he does have a great heart. He is a good person. But that high-end competitive will stall also get on the court and competitive fervor and he will take it to you and he will try to cut your heart out. That is who he is. He will try to demoralize you and embarrass you and make you and humble you to the point where you know there is levels to this when it comes to the game of basketball and you ain't on his level."
 
@@ -108,7 +118,7 @@ From: ['Competitive Luka' is a totally DIFFERENT PERSON on the court! - Brian Wi
 
 <small>[Clip it](presserclips://clip?v=D-p7b2dcb7E&t=187&q=2) · [Send to Slack](presserclips://clip?v=D-p7b2dcb7E&t=187&q=2&slack=1)</small>
 
-**11. Richard Jefferson — "The media landscape and how basketball is covered right now, they try to find one thing." — Richard Jefferson on the media's tendency to focus on negativity** [17:27](https://www.youtube.com/watch?v=TEsWUXv57Ak&t=1047s)
+**12. Richard Jefferson — "The media landscape and how basketball is covered right now, they try to find one thing." — Richard Jefferson on the media's tendency to focus on negativity** [17:27](https://www.youtube.com/watch?v=TEsWUXv57Ak&t=1047s)
 
 Richard Jefferson: "We look at how the media landscape and how basketball is covered right now, they try to find one thing. Luka complains too much. That is why we hate him, and we are going to have hours of content about it. **Shai Gilgeous-Alexander** flops, we are going to have hours of content about it. And so they do not spend enough time talking about the greatness of Luka, the greatness of Shai. And so to say that, like, like Shai, when everybody was, it was being critical of him, it was like, he led the league in FGM's, field goals made. If you take away all the free throw attempts, then Shai is the leading scorer in the league and our and had been one of the most dominant players. So I think to Perkins' point, the discourse around basketball, because it is about clickbait, it is because it is about attention, and negativity gets attention. So you look at these great players and you are like, what can we be negative about? Not that Luka has been first team all-NBA the last five years, not that Luka has done all of these things, it is like, where can we, oh, he complains too much. And it is like, is that something that he needs to get control of to reach the best version of himself? Yes, but the discourse around basketball trends to be on the more negative side for attention and clickbait."
 
@@ -118,7 +128,7 @@ From: [Did Houston Find the BLUEPRINT for Beating Luka’s Lakers?](https://www.
 
 <small>[Clip it](presserclips://clip?v=TEsWUXv57Ak&t=1047&q=7) · [Send to Slack](presserclips://clip?v=TEsWUXv57Ak&t=1047&q=7&slack=1)</small>
 
-**12. Chandler Parsons — "They are missing 60% of their team." — Chandler Parsons explains why the Thunder are struggling with injuries** [05:05](https://www.youtube.com/watch?v=ED6RJ_A7GUQ&t=305s)
+**13. Chandler Parsons — "They are missing 60% of their team." — Chandler Parsons explains why the Thunder are struggling with injuries** [05:05](https://www.youtube.com/watch?v=ED6RJ_A7GUQ&t=305s)
 
 Chandler Parsons: "This is a team that we thought was going to come back with a vengeance this year and dominate, and they are missing 60% of their team. So when I see all these trade rumors and this talk and this panic, I am like, what do you expect? I thought the **Jared McCain**s and the Maras and the Chets, I thought they would kind of produce more wins as a team with **Shai Gilgeous-Alexander** still playing with **AJ Mitchell**. I still think they have enough to not be two and eight in their last ten games."
 
@@ -127,6 +137,26 @@ Chandler Parsons: "This is a team that we thought was going to come back with a 
 From: [Did the Celtics trade the WRONG Guy?!?](https://www.youtube.com/watch?v=ED6RJ_A7GUQ) · *Run It Back*
 
 <small>[Clip it](presserclips://clip?v=ED6RJ_A7GUQ&t=305&q=4) · [Send to Slack](presserclips://clip?v=ED6RJ_A7GUQ&t=305&q=4&slack=1)</small>
+
+**14. Dirk Nowitzki — "We had a guy named Gary Trent, his son is obviously in the league now, Gary Trent was a starting power forward." — Dirk Nowitzki on Gary Trent's injury in 2000** [07:33](https://www.youtube.com/watch?v=JofHdERwbYM&t=453s)
+
+Dirk Nowitzki: "We were super lucky. We had a guy named **Gary Trent**, his son is obviously in the league now, **Gary Trent** was a starting power forward and he was clearly better than me. He was a beast, a great player, and then in training camp or one of the preseason games, he tore his hamstring. Everybody was looking at me, 'Hey, you're the only four that we have left on the roster.' So the starting spot was yours and obviously I couldn't guard any fours because I was so weak."
+
+[https://www.youtube.com/watch?v=JofHdERwbYM&t=453s](https://www.youtube.com/watch?v=JofHdERwbYM&t=453s)
+
+From: [Dirk Nowtizki and LeBron James Unpack the 2011 NBA Finals](https://www.youtube.com/watch?v=JofHdERwbYM) · *Mind the Game*
+
+<small>[Clip it](presserclips://clip?v=JofHdERwbYM&t=453&q=3) · [Send to Slack](presserclips://clip?v=JofHdERwbYM&t=453&q=3&slack=1)</small>
+
+**15. Malika Andrews — "My dad went to games with my dad back when it was at Oracle and you could" — Malika Andrews on her father's interaction with Joe Lacob** [25:10](https://www.youtube.com/watch?v=MClnS8aCl0A&t=1510s)
+
+Malika Andrews: "I went to games with my dad back when it was at Oracle and you could get tickets for $25 and we would sit up in the nosebleeds because you couldn't afford to sit closer. And certainly once you guys started getting good, the tickets just got more and more expensive. And so I remember **Monte Ellis** who was the star of the 2008 'We Believe' Warriors team that had **Stephen Jackson** and **Matt Barnes** and **Andris Biedrins** and **Mickael Pietrus**. So the city fell in love with **Monte Ellis** because he's the little guy, the underdog, the little engine that could that willed the Warriors to do something that they weren't supposed to do. So my dad, when **Joe Lacob** traded **Monte Ellis** away from the Warriors, my dad, in that next game that he went to, and he wasn't alone, the entire Oracle Arena fan base, my dad is one of them, stood up. Joe walks in, booze him. I mean, just like the entire arena is booing Joe."
+
+[https://www.youtube.com/watch?v=MClnS8aCl0A&t=1510s](https://www.youtube.com/watch?v=MClnS8aCl0A&t=1510s)
+
+From: [Draymond Green Reacts To Wizards Firing Brian Keefe, Steph Curry's Return + Malika Andrews](https://www.youtube.com/watch?v=MClnS8aCl0A) · *The Draymond Green Show*
+
+<small>[Clip it](presserclips://clip?v=MClnS8aCl0A&t=1510&q=10) · [Send to Slack](presserclips://clip?v=MClnS8aCl0A&t=1510&q=10&slack=1)</small>
 
 ---
 
@@ -387,6 +417,86 @@ DeMarcus Cousins: "I think the biggest downfall for them right now is just the d
 [https://www.youtube.com/watch?v=ED6RJ_A7GUQ&t=545s](https://www.youtube.com/watch?v=ED6RJ_A7GUQ&t=545s)
 
 <small>[Clip it](presserclips://clip?v=ED6RJ_A7GUQ&t=545&q=6) · [Send to Slack](presserclips://clip?v=ED6RJ_A7GUQ&t=545&q=6&slack=1)</small>
+
+---
+
+## Darius Acuff Jr. Leads the Best NBA Rookies (So Far) — *Shump Street*
+
+Source: [https://www.youtube.com/watch?v=Fmk7jvuA8Ws](https://www.youtube.com/watch?v=Fmk7jvuA8Ws)
+
+_Speakers identified: Iman Shumpert_
+
+**1. Iman Shumpert — "Is Darius the best rookie in the league right now? No. He's not." — Darius Acuff Jr. is not the best rookie in the league** [00:06](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=6s)
+
+Iman Shumpert: "**Darius Acuff Jr.** is averaging 24 points, 7 assists and 3 rebounds. Even with the lack of team success and the chucking allegations, is Darius the best rookie in the league right now? No. He's not. He is going to be the most successful in hitting plateaus and what have you because it's sort of set up for his development over there, but oh no, he is not the best rookie."
+
+[https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=6s](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=6s)
+
+<small>[Clip it](presserclips://clip?v=Fmk7jvuA8Ws&t=6&q=1) · [Send to Slack](presserclips://clip?v=Fmk7jvuA8Ws&t=6&q=1&slack=1)</small>
+
+**2. Iman Shumpert — "The best one is probably Cam Boozer." — Cam Boozer is the best rookie based on the eye test** [00:34](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=34s)
+
+Iman Shumpert: "I'm going to keep it funky with you. On the eyeball test, the best one is probably **Cam Boozer**. But we knew that. He got that grown man game to him anyway."
+
+[https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=34s](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=34s)
+
+<small>[Clip it](presserclips://clip?v=Fmk7jvuA8Ws&t=34&q=2) · [Send to Slack](presserclips://clip?v=Fmk7jvuA8Ws&t=34&q=2&slack=1)</small>
+
+**3. Iman Shumpert — "Should the Grizzlies 15 and 6 record count toward Boozer's rookie year class?" — Questioning if Cam Boozer's G-League record counts toward rookie rankings** [00:45](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=45s)
+
+Iman Shumpert: "Should the Grizzlies 15 and 6 record count toward Boozer's rookie year class? Because **Cam Boozer** is sitting at number two averaging 17 and 9 with 5 assists. The records always come into play when I'm making my list. Now, the NBA rookie ladder is probably going to look a lot different, but winning matters over here."
+
+[https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=45s](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=45s)
+
+<small>[Clip it](presserclips://clip?v=Fmk7jvuA8Ws&t=45&q=3) · [Send to Slack](presserclips://clip?v=Fmk7jvuA8Ws&t=45&q=3&slack=1)</small>
+
+**4. Iman Shumpert — "By eyeball test of me watching and weighing everything out, I would say it goes Cam, Yaxel, AJ, then Darius." — Shumpert's personal rookie rankings: Cam, Yaxel, AJ, then Darius** [01:12](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=72s)
+
+Iman Shumpert: "By eyeball test of me watching and weighing everything out, I would say it goes Cam, **Yaxel**, **AJ**, then Darius. And it's tough for Darius because he's in a have-to-do-this-for-his-team mode. I think he shows spurts of shooting it more efficiently, but once he's able to get his three-point percentage up, yeah, he'll definitely be at the top of it because he's got the most opportunity over there in Sacramento."
+
+[https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=72s](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=72s)
+
+<small>[Clip it](presserclips://clip?v=Fmk7jvuA8Ws&t=72&q=4) · [Send to Slack](presserclips://clip?v=Fmk7jvuA8Ws&t=72&q=4&slack=1)</small>
+
+**5. Iman Shumpert — "Aday Mara is averaging 10.7 rebounds and 2 blocks. With the numerous Thunder injuries, how is Mara's increased early season playing time affecting his development?" — Aday Mara's development and his classic big man build** [01:48](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=108s)
+
+Iman Shumpert: "**Aday Mara** is averaging 10.7 rebounds and 2 blocks. With the numerous Thunder injuries, how is Mara's increased early season playing time affecting his development? I think it's great for him, but I think he already had a pro game. He has that classic big man build. He plays big-ten basketball. That's the stick-the-nose-in-there, break-my-nose basketball. You know what I'm saying? That old-school Midwest-ass basketball. Corn-fed boy. Yeah, he's one of them guys. So, I like him. He does some dirty work, but he also is a smarter player than I once thought."
+
+[https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=108s](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=108s)
+
+<small>[Clip it](presserclips://clip?v=Fmk7jvuA8Ws&t=108&q=5) · [Send to Slack](presserclips://clip?v=Fmk7jvuA8Ws&t=108&q=5&slack=1)</small>
+
+**6. Iman Shumpert — "If you can help superstars get done what they're trying to get done, you'll always be able to get paired with somebody." — Aday Mara's ability to help superstars and extend his career** [02:36](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=156s)
+
+Iman Shumpert: "I think he actually has a lot of gifts, especially with understanding his spacing and understanding how he can help superstars. In this league, if you can help superstars get done what they're trying to get done, you'll always be able to get paired with somebody and extend your career for a couple of years. So I think this is all good stuff. Luckily for him, he dropped in the lap of **SGA**, who is a two-time MVP that shouldn't be losing like that. **SGA** has time to turn that around."
+
+[https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=156s](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=156s)
+
+<small>[Clip it](presserclips://clip?v=Fmk7jvuA8Ws&t=156&q=6) · [Send to Slack](presserclips://clip?v=Fmk7jvuA8Ws&t=156&q=6&slack=1)</small>
+
+**7. Iman Shumpert — "Michael Brown Jr. starting to get a little bit more responsibility, but he's got some development things to do." — Michael Brown Jr. needs to adjust to NBA physicality** [02:58](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=178s)
+
+Iman Shumpert: "**Darren Peterson**, **Brayden Burries**, or **Michael Brown Jr.** **Michael Brown Jr.** starting to get a little bit more responsibility, but he's got some development things to do. A lot of it has to do with just his body. His body has to get used to the physicality that they're dealing with and then the amount of games that they're dealing with. Once his body completely adjusts, I think he'll be fine."
+
+[https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=178s](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=178s)
+
+<small>[Clip it](presserclips://clip?v=Fmk7jvuA8Ws&t=178&q=7) · [Send to Slack](presserclips://clip?v=Fmk7jvuA8Ws&t=178&q=7&slack=1)</small>
+
+**8. Iman Shumpert — "Utah is nasty right now. Yucky. I don't know if Utah is a good place for all those personalities." — Utah is a tough environment for young players** [03:21](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=201s)
+
+Iman Shumpert: "**Darren Peterson**, I don't know. Utah is nasty right now. Yucky. I don't know if Utah is a good place for all those personalities. They just yucky. They not watching, like they need to watch **Karl Malone**. You know what I'm saying? Like y'all can't just play in Utah. Like y'all got to watch them old-school fans they used to have, they face purple, with the biker jacket with the with the spikes on it. You know what I'm saying? Like y'all ain't pulling up in motorcycles and shit. Y'all got to embody the city y'all in, bruh."
+
+[https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=201s](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=201s)
+
+<small>[Clip it](presserclips://clip?v=Fmk7jvuA8Ws&t=201&q=8) · [Send to Slack](presserclips://clip?v=Fmk7jvuA8Ws&t=201&q=8&slack=1)</small>
+
+**9. Iman Shumpert — "Get you some Jeff Hornacek in your life. That's how y'all supposed to be playing with that pride." — Young players need to embrace the history of their teams** [04:01](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=241s)
+
+Iman Shumpert: "Get you some **Jeff Hornacek** in your life. That's how y'all supposed to be playing with that pride. Y'all can't, man, when I was playing for the Kings, shorty, I was trying to embody shit. I'm out here with the with the with the with the with the with the the Mike Bibby swag. You hear me? I'm **Bobby Jackson** swag, **Chris Webber** swag. You hear me? I'm embodying for niggas. I'm trying to take the flag further than y'all got to take it on my soul. I feel I feel connected to y'all now. I'm on the squad."
+
+[https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=241s](https://www.youtube.com/watch?v=Fmk7jvuA8Ws&t=241s)
+
+<small>[Clip it](presserclips://clip?v=Fmk7jvuA8Ws&t=241&q=9) · [Send to Slack](presserclips://clip?v=Fmk7jvuA8Ws&t=241&q=9&slack=1)</small>
 
 ---
 
@@ -983,6 +1093,168 @@ Iman Shumpert: "I don't care that he didn't speak to the media at all. I think h
 [https://www.youtube.com/watch?v=UrbXyuAS-2s&t=390s](https://www.youtube.com/watch?v=UrbXyuAS-2s&t=390s)
 
 <small>[Clip it](presserclips://clip?v=UrbXyuAS-2s&t=390&q=6) · [Send to Slack](presserclips://clip?v=UrbXyuAS-2s&t=390&q=6&slack=1)</small>
+
+---
+
+## The Rockets Have Our FULL Attention + Lakers Offensive Slump A Concern? — *NBA on ESPN*
+
+Source: [https://www.youtube.com/watch?v=Uu2nRTuYneQ](https://www.youtube.com/watch?v=Uu2nRTuYneQ)
+
+_Speakers identified: Brian Windhorst, Tim MacMahon, Joe Vardon_
+
+**1. Brian Windhorst — "they're advancing beyond pesky" — The Trail Blazers are playing better than expected this season** [00:34](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=34s)
+
+**Brian Windhorst:** "They're not, they're advancing beyond pesky."
+
+**Tim MacMahon:** "Fair enough, fair enough. Time to take the Trail Blazers seriously."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=34s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=34s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=34&q=1) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=34&q=1&slack=1)</small>
+
+**2. Brian Windhorst — "He's having an incredible season." — Deni Avdija is having an incredible season for the Wizards** [00:49](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=49s)
+
+Brian Windhorst: "I was just looking to see how old **Deni Avdija** is. He's still 25. He is going to turn 26 in about a month. He's only 25, just entering his prime. He's having an incredible season."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=49s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=49s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=49&q=2) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=49&q=2&slack=1)</small>
+
+**3. Brian Windhorst — "he's messing around with 50 percent from the field and 40 percent from three" — Deni Avdija is shooting efficiently from the field and three** [01:14](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=74s)
+
+Brian Windhorst: "He's messing around with 50 percent from the field and 40 percent from three. He's not quite there, but he's messing around with it. The only thing about his season is all of a sudden he's making less free throws. He's still getting to the line a bunch, but his free throw shooting percentage just dropped off a cliff."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=74s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=74s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=74&q=3) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=74&q=3&slack=1)</small>
+
+**4. Brian Windhorst — "It's a real challenging four days for the Lakers" — The Rockets are a tough challenge for the Lakers** [01:36](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=96s)
+
+Brian Windhorst: "It's a real challenging four days for the Lakers. They play in San Antonio, they lose. They play in Memphis, they win on the second night of a back-to-back. They did play an afternoon game, or a day game, in Memphis, so it was a little bit easier, and the flight wasn't super far, but still, it was a back-to-back."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=96s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=96s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=96&q=4) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=96&q=4&slack=1)</small>
+
+**5. Brian Windhorst — "watching the Tari Eason, Amen Thompson duo make life tough on Luka Doncic and Austin Reaves" — The Rockets' duo of Tari Eason and Amen Thompson is impressive** [02:03](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=123s)
+
+Brian Windhorst: "Watching the **Tari Eason**, **Amen Thompson** duo make life tough on **Luka Doncic** and **Austin Reaves**, and watching how **Alperen Sengun** gave the Lakers headache after headache in late-game possessions, to me, that's what this game was really about."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=123s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=123s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=123&q=5) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=123&q=5&slack=1)</small>
+
+**6. Tim MacMahon — "the Rockets are the number one offensive team in the NBA right now" — The Rockets are the best offensive team in the NBA** [02:29](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=149s)
+
+Tim MacMahon: "The Rockets are the number one offensive team in the NBA right now. But they pride themselves on their toughness. They pride themselves on their defense. The defense honestly has been a little disappointing, certainly by **Ime Udoka** standards, so far this season."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=149s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=149s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=149&q=6) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=149&q=6&slack=1)</small>
+
+**7. Brian Windhorst — "their clutch offense is what killed them last year, their clutch defense hasn't been great" — The Rockets' clutch defense has been a major issue** [02:44](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=164s)
+
+Brian Windhorst: "Their clutch offense is what killed them last year, their clutch defense hasn't been great this year."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=164s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=164s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=164&q=7) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=164&q=7&slack=1)</small>
+
+**8. Tim MacMahon — "JJ Redick also raised complaints about the football rules that Luka Doncic is being ref by" — JJ Redick is complaining about the officiating** [03:12](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=192s)
+
+Tim MacMahon: "**JJ Redick** also raised complaints about the football rules that **Luka Doncic** is being ref by these days."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=192s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=192s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=192&q=8) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=192&q=8&slack=1)</small>
+
+**9. Tim MacMahon — "Fred VanVleet has become the bullseye for teams" — Fred VanVleet has become a defensive anchor for the Rockets** [03:47](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=227s)
+
+Tim MacMahon: "**Fred VanVleet** has become the bullseye for teams. And boy, **Fred VanVleet** is a proud dude. He understands he's up there in the years, coming off an ACL, he's not a tall gentleman, but basically **Fred VanVleet**'s attitude is like, please pick on me. I want that fight."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=227s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=227s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=227&q=9) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=227&q=9&slack=1)</small>
+
+**10. Brian Windhorst — "Kevin Durant sat most of the fourth quarter of this game" — Kevin Durant played limited minutes in the fourth quarter** [04:40](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=280s)
+
+Brian Windhorst: "**Kevin Durant** sat most of the fourth quarter of this game. He didn't play that much in the fourth quarter."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=280s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=280s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=280&q=10) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=280&q=10&slack=1)</small>
+
+**11. Tim MacMahon — "Kevin Durant was dressed and exited the building before JJ Redick entered for his post-game press conference" — Kevin Durant left the arena before the post-game press conference** [05:36](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=336s)
+
+Tim MacMahon: "**Kevin Durant** was dressed and exited the building before **JJ Redick** entered for his post-game press conference. Forget about the locker rooms being open, **Kevin Durant** was gone."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=336s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=336s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=336&q=11) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=336&q=11&slack=1)</small>
+
+**12. Brian Windhorst — "I've spoken to Kevin at length about trying to guess or surmise what's going on" — Brian Windhorst has spoken to Kevin Durant about his mindset** [08:24](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=504s)
+
+Brian Windhorst: "I've spoken to Kevin at length about trying to guess or surmise what's going on in his head. I'm not going to do it. So I am going to just say he didn't speak to the media, put a pair, put a period on it and move on to the next sentence because that's just"
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=504s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=504s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=504&q=12) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=504&q=12&slack=1)</small>
+
+**13. Brian Windhorst — "I think their offensive rating in the clutch is something like 153" — The Lakers' offensive rating in the clutch is concerning** [14:38](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=878s)
+
+Brian Windhorst: "I think their offensive rating in the clutch is something like 153. And that's basically an indication, I mean, all of the Austin Reaves too, but that's a Luka generated stat."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=878s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=878s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=878&q=13) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=878&q=13&slack=1)</small>
+
+**14. Brian Windhorst — "Luka has been in a bit of a slump" — Luka Doncic is currently in a shooting slump** [15:16](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=916s)
+
+Brian Windhorst: "Luka has been in a bit of a slump. So here's the last six games. So the last six games the Lakers are three and three. He's only shooting 40 percent overall, 23 percent on threes, and hoisting a lot of them."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=916s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=916s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=916&q=14) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=916&q=14&slack=1)</small>
+
+**15. Brian Windhorst — "he's only averaging 29 in that stretch" — Luka Doncic's shooting slump is affecting the Lakers' offense** [16:19](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=979s)
+
+Brian Windhorst: "He's only averaging 29 in that stretch. So we're talking about a guy who was messing around close to 40 point average when the Lakers have the number one offense in the last six games, the Lakers' offense is 27th."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=979s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=979s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=979&q=15) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=979&q=15&slack=1)</small>
+
+**17. Brian Windhorst — "Joe and I have co-written a book that covers LeBron's entire career" — Brian Windhorst and Joe Vardon co-wrote a book about LeBron James** [37:15](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=2235s)
+
+Brian Windhorst: "Joe and I have co-written a book that covers LeBron's entire career. Although I guess it's not, that's not really accurate because it's still going on. It's still going on. And it's going to be published by HarperCollins in April. And Joe, what is the name of the book that I decided on and nobody could talk me out of?"
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=2235s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=2235s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=2235&q=17) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=2235&q=17&slack=1)</small>
+
+**18. Joe Vardon — "The name of the book is The King James Bible" — The book is titled 'The King James Bible'** [37:21](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=2241s)
+
+Joe Vardon: "The name of the book is The King James Bible, The Greatest NBA Story Ever Told."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=2241s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=2241s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=2241&q=18) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=2241&q=18&slack=1)</small>
+
+**19. Brian Windhorst — "This is definitely the most complete look at his career that's ever been attempted" — The book covers LeBron James' entire career in detail** [40:27](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=2427s)
+
+Brian Windhorst: "This is definitely the most complete look at his career that's ever been attempted. We'll see what happens when he retires and he tries to do his own stuff because he's got cameras who have been following him around for a decade. But that was my experience with it and I was really happy. I couldn't have done it without you."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=2427s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=2427s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=2427&q=19) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=2427&q=19&slack=1)</small>
+
+**20. Brian Windhorst — "The King James Bible by Harper Collins, it's on for pre-sale now" — The book is available for pre-order and will be released in April** [41:06](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=2466s)
+
+Brian Windhorst: "The King James Bible by **Harper Collins**, it's on for pre-sale now wherever you get your books and it's coming out in April. And I'm sad to say I'll probably hear more about this between now and then, but that was my experience with it and I was really happy. I couldn't have done it without you. You were in the bubble, for example, you were with him every step of the way in Cleveland, all of those huge moments."
+
+[https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=2466s](https://www.youtube.com/watch?v=Uu2nRTuYneQ&t=2466s)
+
+<small>[Clip it](presserclips://clip?v=Uu2nRTuYneQ&t=2466&q=20) · [Send to Slack](presserclips://clip?v=Uu2nRTuYneQ&t=2466&q=20&slack=1)</small>
 
 ---
 

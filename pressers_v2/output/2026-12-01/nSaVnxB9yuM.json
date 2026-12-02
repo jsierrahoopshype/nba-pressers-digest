@@ -1,0 +1,151 @@
+{
+  "video_title": "Head Coach Jordan Ott Postgame Media Availability  | 11-29-26",
+  "speakers_seen": [
+    "Jordan Ott"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:10",
+      "summary_phrase": "Jordan Ott on Jusuf Nurkic's impact on team dynamics",
+      "names_mentioned": [
+        "Jusuf Nurkic"
+      ],
+      "excerpt": "his ability to pass changes the dynamic",
+      "quote": "I think a little bit there early, playing through Jusuf Nurkic with the back cuts, his ability to pass changes the dynamic. And then I thought after that we adjusted on that specific piece of it. I think it felt like we were contesting some of those shots and they had one of those nights and we couldn't turn it quite off fast enough. Then it comes down to a couple plays late in the fourth quarter and credit to them, they made them tonight.",
+      "text_blocks": [],
+      "start_seconds": 10,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jordan Ott says playing through Jusuf Nurkic with back cuts changes the dynamic for the opposing offense and makes it difficult to contain their movement.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jusuf Nurkic"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Jordan Ott discusses how Jusuf Nurkic's passing ability and back cuts impacted the team's defensive dynamic during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:58",
+      "summary_phrase": "Jordan Ott on defensive execution and offensive rebounding",
+      "names_mentioned": [
+        "George",
+        "Josh Green",
+        "Keon Ellis"
+      ],
+      "excerpt": "I think it was the offensive rebound kickout to George",
+      "quote": "I think it was the offensive rebound kickout to George. I think it was tied up, maybe 103-103 at that time. We got to get that one. I think it was a small, I think Josh Green was down there and we had two guys around him, we didn't come up with it. They saved it, saved it to right to Keon Ellis and Keon Ellis hit the shot. That was a big one I think with about 60 seconds left.",
+      "text_blocks": [],
+      "start_seconds": 58,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott points to a critical missed defensive rebound late in the game as a turning point in the loss to the Kings.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Josh Green",
+          "Keon Ellis"
+        ],
+        "teams": [
+          "PHX",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Jordan Ott breaks down a critical defensive rebounding sequence involving Josh Green and Keon Ellis late in the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Ott",
+      "timestamp": "01:32",
+      "summary_phrase": "Jordan Ott on defending elite three-point shooting teams",
+      "names_mentioned": [],
+      "excerpt": "This is the NBA. Any night someone can shoot 54% from three",
+      "quote": "We understand it's an NBA game, ultra-talented. And then the dynamic of them getting some layups early, getting some flow early. We talked about at halftime, just got to get a better impact, try to force them to miss. And then there's stretches there where we need everything because they are in such a great flow. We weren't quite able to even disrupt them. They had nine turnovers in the first half, second half they did a better job of taking care of it. We got to put a ton of pressure, especially when their fives have the basketball.",
+      "text_blocks": [],
+      "start_seconds": 92,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the defensive struggle against a high powered offense: We were not quite able to disrupt them and need to put more pressure on their fives when they have the basketball.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott reflects on the defensive challenges of containing an elite offensive team and the need for better pressure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:09",
+      "summary_phrase": "Jordan Ott on the defensive challenge of Jusuf Nurkic",
+      "names_mentioned": [
+        "Jusuf Nurkic"
+      ],
+      "excerpt": "the different change up piece that they have",
+      "quote": "That's the different change up piece that they have. They can throw it to him, all the back door cuts kind of relieves the pressure and you're not able to physically be able to contain those guys. Just the free and I think he had tough ones, even that last one in front of our bench. He's so shifty, but when you play out of handoffs a little bit more, it's harder to just get into the basketball like we were able to do in the first game.",
+      "text_blocks": [],
+      "start_seconds": 189,
+      "end_seconds": 223,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jordan Ott explains that Jusuf Nurkic creates a unique challenge because his ability to play out of handoffs makes it harder for the defense to pressure the ball.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jusuf Nurkic"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott explains the tactical difficulty of defending Jusuf Nurkic when he operates out of handoffs and back door cuts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "nSaVnxB9yuM",
+  "url": "https://www.youtube.com/watch?v=nSaVnxB9yuM",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-01T20:56:38Z",
+  "duration_seconds": 255,
+  "processed_at": "2026-12-02T16:06:50Z",
+  "run_id": "2026-12-02T1605Z-20utc",
+  "is_one_off": false
+}

@@ -1,0 +1,293 @@
+{
+  "video_title": "PRACTICE SOUND: COACH SWEENEY & KEVIN PORTER JR. BY SAS",
+  "speakers_seen": [
+    "Jamahl Mosley",
+    "Kevin Porter Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:06",
+      "summary_phrase": "Kevin Porter Jr.'s early progression and conditioning with the team",
+      "names_mentioned": [
+        "Kevin Porter Jr."
+      ],
+      "excerpt": "He's done a really good job of trying to understand how we're trying to play",
+      "quote": "He's done a really good job so far. He's done a really good job of trying to understand how we're trying to play while still being himself here in these practices. His conditioning, he's been ramping it up, and so he's done a good job so far.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 24,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says Kevin Porter Jr. is doing a good job understanding the Magic system while ramping up his conditioning in practice.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kevin Porter Jr."
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Jamahl Mosley discusses Kevin Porter Jr.'s progress and conditioning during team practices.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:26",
+      "summary_phrase": "Jamahl Mosley on reducing turnovers and maintaining defensive communication",
+      "names_mentioned": [],
+      "excerpt": "We had too many unforced errors, I thought, but in general these last two games",
+      "quote": "Coming out of the last game, the turnovers is something that we would like to do a better job of, certainly. We had too many unforced errors, I thought, but in general these last two games, I thought we did a great job of really looking to be aggressive, to attack, make great decisions when we had the basketball. Defensively, we've done a really good job with our communication. Guys are on a string a little bit more here, so we like that. And then the offensive rebounding has been great.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the Magic need to cut down on unforced errors after recent games but likes the teams defensive communication and offensive rebounding.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Jamahl Mosley reflects on the team's recent performance regarding turnovers and defensive communication.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:01",
+      "summary_phrase": "Jamahl Mosley on the team's willingness to pass and spacing",
+      "names_mentioned": [],
+      "excerpt": "It starts with the willingness. The players are really willing to pass the ball",
+      "quote": "It starts with the willingness. The players are really willing to pass the ball, and that speaks to how we want to play. From there, you have to have outlets. Even if you want to pass it, we've got to be in the right spots, so that speaks to our spacing. And then I think the last couple games, we've done a really good job of creating advantages, and then when we have gotten those advantages, taking our time and making great decisions.",
+      "text_blocks": [],
+      "start_seconds": 61,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley credits the Magic players willingness to pass and improved spacing for their recent ability to create advantages on offense.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Jamahl Mosley explains the importance of player willingness to pass and proper spacing in the team's offensive system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:24",
+      "summary_phrase": "Jamahl Mosley on defensive transition and Wendell Carter Jr.'s impact",
+      "names_mentioned": [
+        "Wendell Carter Jr."
+      ],
+      "excerpt": "It starts with trying to do a good job of getting back in transition",
+      "quote": "It starts with trying to do a good job of getting back in transition. We've been really aggressive to get our guys back in transition, make sure we're ready. And then from there, our big guys have done a really good job. Wendell's been phenomenal. Goga last game did a great job of trying to be in the right spots, whether he was on a center or a perimeter player, and then the collective want to has been there, and that's been great.",
+      "text_blocks": [],
+      "start_seconds": 84,
+      "end_seconds": 116,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley praises Wendell Carter Jr. for his phenomenal play and notes the team is focused on being aggressive in transition defense.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Wendell Carter Jr.",
+          "Goga Bitadze"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Jamahl Mosley highlights the team's transition defense and the contributions of big men Wendell Carter Jr. and Goga Bitadze.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:55",
+      "summary_phrase": "Jamahl Mosley's expectations for Kevin Porter Jr. in his debut",
+      "names_mentioned": [
+        "Kevin Porter Jr."
+      ],
+      "excerpt": "The biggest thing is just be aggressive, be yourself and impact winning on both sides",
+      "quote": "The biggest thing is just be aggressive, be yourself and impact winning on both sides, impact your teammates positively.",
+      "text_blocks": [],
+      "start_seconds": 115,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on his expectations for Kevin Porter Jr. in his debut: just be aggressive, be yourself and impact winning on both sides of the floor.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kevin Porter Jr."
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Jamahl Mosley outlines his expectations for Kevin Porter Jr. as he prepares for his debut.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "02:14",
+      "summary_phrase": "Kevin Porter Jr. on his transition and integration into the team",
+      "names_mentioned": [],
+      "excerpt": "Right when I came in, they just opened me up to the family",
+      "quote": "First, I'm just happy to be here. I've been in the league for a little bit so I know some of the guys that's over here. Right when I came in, they just opened me up to the family, what it means to be over here, and the identity, and what they're trying to build, and I feel like I fit right in. It's just been a good environment to come in, so it's been an easy transition.",
+      "text_blocks": [],
+      "start_seconds": 134,
+      "end_seconds": 164,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kevin Porter Jr. says his transition to the Magic has been easy because the team opened him up to the family and the identity they are building.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Kevin Porter Jr. describes his experience integrating into the Orlando Magic organization and team culture.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "02:44",
+      "summary_phrase": "Kevin Porter Jr. on the team's winning mentality and culture",
+      "names_mentioned": [
+        "Jamahl Mosley"
+      ],
+      "excerpt": "What I learned in a short time is that everyone's bought in",
+      "quote": "What I learned in a short time is that everyone's bought in. No matter what, we're going to have fun, we're going to enjoy being here, but we're all here to work and grind. Each and every day has been day by day, and it's been the same. It's a part of our routine, and I like it. I like the winning mentality, and Coach Mosley, he's a good one, so he's building something great.",
+      "text_blocks": [],
+      "start_seconds": 164,
+      "end_seconds": 193,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kevin Porter Jr. says he likes the winning mentality in Orlando and believes Coach Mosley is building something great.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jamahl Mosley"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Kevin Porter Jr. shares his observations on the team's work ethic and his positive impression of head coach Jamahl Mosley.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "03:10",
+      "summary_phrase": "Kevin Porter Jr. on his conditioning and game readiness",
+      "names_mentioned": [],
+      "excerpt": "I believe I got to get thrown out there at the end of the day",
+      "quote": "I believe I got to get thrown out there at the end of the day. I can be in the best shape working out, feeling good, but it's nothing like game shape when you got to play a couple games. As far as my condition, I feel good. I've been ramping up slowly, but I feel good. When I get thrown out there a couple games, then I'll really be in condition, but I feel good.",
+      "text_blocks": [],
+      "start_seconds": 190,
+      "end_seconds": 219,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kevin Porter Jr. says he feels good physically but knows there is nothing like game shape: I believe I got to get thrown out there at the end of the day.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Kevin Porter Jr. discusses his current physical conditioning and his readiness to return to game action.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "03:32",
+      "summary_phrase": "Kevin Porter Jr. on his defensive development as an underrated skill",
+      "names_mentioned": [],
+      "excerpt": "Probably my defense. Offensively, I've been gifted. I can score, I can playmake",
+      "quote": "Probably my defense. Offensively, I've been gifted. I can score, I can playmake, I can pass and stuff like that. But I think I really turned up my defense in the last couple years, and I think that's the sleeper of my abilities.",
+      "text_blocks": [],
+      "start_seconds": 212,
+      "end_seconds": 229,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Kevin Porter Jr. says his defense is the sleeper of his abilities: Offensively I have been gifted, but I really turned up my defense in the last couple years.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Kevin Porter Jr. identifies his defensive play as an underrated aspect of his overall skill set.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "tq7rXVDnaOQ",
+  "url": "https://www.youtube.com/watch?v=tq7rXVDnaOQ",
+  "channel_team": "Orlando Magic",
+  "published": "2026-12-01T22:00:05Z",
+  "duration_seconds": 232,
+  "processed_at": "2026-12-02T16:06:37Z",
+  "run_id": "2026-12-02T1605Z-20utc",
+  "is_one_off": false
+}

@@ -1,0 +1,202 @@
+{
+  "video_title": "Collin Gillespie Shootaround Media Availability | 12-1-26",
+  "speakers_seen": [
+    "Collin Gillespie"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Collin Gillespie",
+      "timestamp": "01:18",
+      "summary_phrase": "Collin Gillespie expresses full confidence in Josh Okogie's abilities",
+      "names_mentioned": [
+        "Josh Okogie"
+      ],
+      "excerpt": "We have ultimate confidence in Josh Okogie. Obviously, I just told him going into the Jazz game",
+      "quote": "We have ultimate confidence in Josh Okogie. Obviously, I just told him going into the Jazz game just play hard and go be yourself. I don't worry about him, obviously. I have a ton of confidence in him. I just don't want him to get in his own head. He's an amazing player. He's played in the league for seven years now, and he's done it at an extremely high level. I think we just got to find that synergy between everybody and still figuring it out. We are 20 games into the season, so it will start to come together, but we have a ton of confidence in him.",
+      "text_blocks": [],
+      "start_seconds": 78,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Collin Gillespie says the Suns have ultimate confidence in Josh Okogie and just want him to play his game without getting in his own head.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Josh Okogie"
+        ],
+        "teams": [
+          "PHX",
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Collin Gillespie discusses his teammate Josh Okogie during a media availability session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Collin Gillespie",
+      "timestamp": "02:20",
+      "summary_phrase": "The importance of holding teammates accountable for team success",
+      "names_mentioned": [],
+      "excerpt": "The best teams and the most real teams are always able to hold each other accountable",
+      "quote": "The best teams and the most real teams are always able to hold each other accountable without feeling sorry for each other. If guys on the team see something that I'm doing, I want them to hold me accountable. If we have that relationship with each other, we're going to be better for it. It was just really about that, being able to hold each other accountable, not feeling the type of way about it, knowing that everybody wants to win and we all have the best interest in each other.",
+      "text_blocks": [],
+      "start_seconds": 140,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Collin Gillespie on team culture: The best teams are able to hold each other accountable without anyone feeling sorry for themselves.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Collin Gillespie explains the importance of team accountability during a media availability session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Collin Gillespie",
+      "timestamp": "03:06",
+      "summary_phrase": "The competitive nature of the Western Conference standings",
+      "names_mentioned": [],
+      "excerpt": "That's how tight the West is and that's what it is every night",
+      "quote": "We win against Dallas, we win against Utah, we're in 11th right now, we could be in 7th. So that's how tight the West is and that's what it is every night. It's the NBA, you got to come ready to play every night. Every team is good, every team is capable of winning a game. There's still time to figure it out. Obviously, we got to speed up that process. Nobody wants to fall behind, so we got to speed up that process, be hungry and have a sense of urgency to continue to do better and figure it out sooner rather than later.",
+      "text_blocks": [],
+      "start_seconds": 186,
+      "end_seconds": 226,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Collin Gillespie on the tight Western Conference standings: We are in 11th right now but could be in 7th. We have to speed up the process.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX",
+          "DAL",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Collin Gillespie reflects on the competitive nature of the Western Conference standings.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Collin Gillespie",
+      "timestamp": "04:00",
+      "summary_phrase": "Overcoming self-doubt and maintaining confidence as an NBA player",
+      "names_mentioned": [],
+      "excerpt": "A lot of the best players have delusional confidence and I know he has delusional confidence",
+      "quote": "A lot of the best players have delusional confidence and I know he has delusional confidence. You have to have that to kind of get where you are. But human nature is self-doubt creeping in, so just trying to fight that any way you can. Every night is not going to be perfect. I'm not playing well. I don't feel like I'm playing to my standards that I want to play at, but we have the non-negotiables and we always talk about it, like competing and playing hard every night, whether you're making or missing shots. That is the non-negotiable, that's the standard that we've set for ourselves and we have to maintain that standard.",
+      "text_blocks": [],
+      "start_seconds": 240,
+      "end_seconds": 284,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Collin Gillespie on the mental side of the NBA: A lot of the best players have delusional confidence and you have to have that to get where you are.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Josh Okogie"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Collin Gillespie discusses the mental aspect of playing in the NBA and maintaining confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Collin Gillespie",
+      "timestamp": "06:31",
+      "summary_phrase": "Areas for improvement in team performance and turnover rates",
+      "names_mentioned": [],
+      "excerpt": "Our turnover rate we could get up, our pickup level can be higher, deflections, steals could be higher",
+      "quote": "Our turnover rate we could get up, our pickup level can be higher, deflections, steals could be higher. Obviously, the rebounding is the rebounding. We've talked about, I think we're in 30th, so even just getting to like 26th, just having a little bit of improvement and getting out of 30th is important for us and I think that can help as well. Just those things, obviously picking up the pickup points a little bit, trying to create a little more pressure, wind that clock down for them as they go into their offensive set, so just all those little things.",
+      "text_blocks": [],
+      "start_seconds": 391,
+      "end_seconds": 430,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Collin Gillespie says the Suns need to improve their turnover rate and rebounding to get out of the bottom of the league rankings.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Collin Gillespie identifies specific areas for team improvement including turnovers and rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Collin Gillespie",
+      "timestamp": "07:30",
+      "summary_phrase": "The depth and talent level across all NBA teams",
+      "names_mentioned": [],
+      "excerpt": "The worst teams in the NBA they have guys that average 30",
+      "quote": "I don't think about that at all. Everybody's in the NBA for a reason, everybody's really good. They got really high-level players that can go off on any given night and you got to come out ready to play from the jump or you could get beat on any given night by any team. There's the worst teams in the NBA they have guys that average 30. So everybody has a leading scorer and they're really good players in the league, so you got to be ready to go every night.",
+      "text_blocks": [],
+      "start_seconds": 450,
+      "end_seconds": 482,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Collin Gillespie on the parity of the league: Everyone in the NBA is here for a reason and you have to be ready to play every single night.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Collin Gillespie comments on the high talent level across all teams in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "jT-PhzeP_fo",
+  "url": "https://www.youtube.com/watch?v=jT-PhzeP_fo",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-01T20:57:57Z",
+  "duration_seconds": 482,
+  "processed_at": "2026-12-02T16:06:43Z",
+  "run_id": "2026-12-02T1605Z-20utc",
+  "is_one_off": false
+}

@@ -1,0 +1,268 @@
+{
+  "video_title": "Mike Conley explains how Celtics have handled losing stretch | Celtics Pregame",
+  "speakers_seen": [
+    "Mike Conley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Conley",
+      "timestamp": "00:04",
+      "summary_phrase": "Mike Conley on the Celtics' focus on second-half starts",
+      "names_mentioned": [],
+      "excerpt": "We have been talking a lot about our starts in the second halves.",
+      "quote": "We have been talking a lot about our starts in the second halves. A lot of the games we have been up, the third quarter has been key for us, either win or lose that game. I thought the way we came out with intent, with urgency, playing defense the way we know we can, and guys making effort plays, it showed how much we were thinking about that.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Conley says the Celtics have been focusing on their second half starts to improve their consistency after recent losses.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mike Conley discusses the team's focus on improving their performance during the start of the second half of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Conley",
+      "timestamp": "00:39",
+      "summary_phrase": "Mike Conley on the team's resilience during a tough stretch",
+      "names_mentioned": [],
+      "excerpt": "It still feels like we are just the same team day to day, head down working.",
+      "quote": "It still feels like we are just the same team day to day, head down working. When we were winning, we were the same team; we are losing, we are the same team. Knowing that guys have a lot of resiliency built up, you get tested at different points of the year. Our tests come pretty early, and we have a lot of ball to play yet. We still have a lot of room to grow, so guys handling adversity, you get to find out a lot about yourself in this moment.",
+      "text_blocks": [],
+      "start_seconds": 39,
+      "end_seconds": 74,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Conley on the Celtics recent struggles: We are the same team whether we are winning or losing. We have a lot of room to grow.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mike Conley reflects on the team's resilience and mindset during a challenging stretch of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Conley",
+      "timestamp": "01:23",
+      "summary_phrase": "Mike Conley on the challenges of staying ready in his role",
+      "names_mentioned": [
+        "Joe"
+      ],
+      "excerpt": "Staying ready is not an easy thing, honestly. You always have to be doing extra stuff.",
+      "quote": "Staying ready is not an easy thing, honestly. You always have to be doing extra stuff all the time, not knowing if you are going to play or not. In the morning times after shootaround, you are getting extra conditioning, extra five-on-five work, and just trying to stay as ready as you can because you never know when that moment will be where Joe will call you to put you in the game and start you in the second half or start the game. Who knows? So you just have to be ready to go, and that is my job, just to be ready.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Mike Conley on the difficulty of his current role: Staying ready is not an easy thing. You have to do extra work every day not knowing if you will play.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Mazzulla"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Conley explains the difficulty of staying ready for game action while waiting for instructions from head coach Joe Mazzulla.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Conley",
+      "timestamp": "02:33",
+      "summary_phrase": "Mike Conley on trusting the team's process during losses",
+      "names_mentioned": [],
+      "excerpt": "It is one of those things you talk a lot about is trusting it more than anything.",
+      "quote": "We have stuck to that process pretty well, whether you take your bumps and bruises along the way. It is one of those things you talk a lot about is trusting it more than anything. It is easy to fall and want to break apart from something when you start not doing as well, but then you look back and it is like when we are playing our best, what are the things that got us to that point? That process is a big part of it, so we have to continue to stick to it.",
+      "text_blocks": [],
+      "start_seconds": 153,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Conley says the Celtics are committed to trusting their process despite recent bumps and bruises.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mike Conley emphasizes the importance of the team sticking to their established process despite recent losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Conley",
+      "timestamp": "03:05",
+      "summary_phrase": "Mike Conley on the importance of defensive effort",
+      "names_mentioned": [],
+      "excerpt": "I think it just starts on the defensive end.",
+      "quote": "I think it just starts on the defensive end. The way we have defended, regardless of how our shot-making has been as a team, has shown a lot. We are not losing any effort, we are not losing any detail on that side of the ball. Once shots do fall, those one-two point losses that we were having back-to-back games, we don't think that happens. So you add that together, it is a good process.",
+      "text_blocks": [],
+      "start_seconds": 185,
+      "end_seconds": 214,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Conley believes the Celtics defensive effort remains high and that the team is close to turning those close losses into wins once shots start falling.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mike Conley discusses how the team's defensive effort remains consistent even when their shots are not falling.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mike Conley",
+      "timestamp": "03:48",
+      "summary_phrase": "Mike Conley on his leadership role and desire to win",
+      "names_mentioned": [
+        "Peyton"
+      ],
+      "excerpt": "I am the same guy I have always been, but I am also the guy that wants to win.",
+      "quote": "I am the same guy I have always been, but I am also the guy that wants to win regardless of my individual situation. If I am playing or not, I am going to be the same person every day. I am going to be a leader, I am going to be a coach, I am going to be whatever I can be to help the team thrive. But at the same time, it is giving me some juice. I love coming in every day to work and get better, working with Peyton, just learning from different guys, taking parts of their games, and even at my age, learning different things from people and trying to get better no matter what.",
+      "text_blocks": [],
+      "start_seconds": 228,
+      "end_seconds": 275,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "Mike Conley on his leadership role: I am going to be a leader, I am going to be a coach, I am going to be whatever I can be to help the team thrive.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Peyton Pritchard"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mike Conley describes his leadership approach and his experience working with teammate Peyton Pritchard.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mike Conley",
+      "timestamp": "04:50",
+      "summary_phrase": "Mike Conley on maximizing his minutes on the court",
+      "names_mentioned": [],
+      "excerpt": "It is about maximizing the time. I usually have been a guy that can kind of coast.",
+      "quote": "It is about maximizing the time. I usually have been a guy that can kind of coast through the first three or four minutes and get guys involved and just play a slower game, knowing that I play a little bit longer. Now, not knowing how long I am going to play, I just kind of have to go get it right away, be aggressive. I have a shot, shoot it. If not, make a play for guys, get downhill, be aggressive defensively, and when I go out, I go out.",
+      "text_blocks": [],
+      "start_seconds": 290,
+      "end_seconds": 325,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Conley on adjusting his playstyle: I cannot coast anymore. I have to go get it right away and be aggressive.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mike Conley explains how he has adjusted his playing style to be more aggressive due to his uncertain rotation minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Mike Conley",
+      "timestamp": "05:29",
+      "summary_phrase": "Mike Conley on preparing for the Charlotte Hornets",
+      "names_mentioned": [
+        "Brandon Miller",
+        "Kobe White",
+        "Naz Reid"
+      ],
+      "excerpt": "We can't assume that any night is going to be an easy night.",
+      "quote": "We can't assume that any night is going to be an easy night. Everybody gets up to play the Celtics, regardless of who or what is going on in their locker room or what their record is. So they are going to be ready to play, especially after the way we played in Charlotte last time we played them. So we expect them to bring that aggressive effort. They are a guard-led team, Brandon Miller, Kobe White, Naz Reid, they all can put up numbers, they all can score, they all can make plays, so we have to be ready to match their intensity.",
+      "text_blocks": [],
+      "start_seconds": 329,
+      "end_seconds": 361,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Conley says the Celtics expect a tough game against Charlotte: We cannot assume any night is going to be an easy night.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brandon Miller",
+          "Coby White",
+          "Naz Reid"
+        ],
+        "teams": [
+          "BOS",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Mike Conley previews the upcoming game against the Charlotte Hornets and highlights the need to match their intensity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "rIiNqhSpbzw",
+  "url": "https://www.youtube.com/watch?v=rIiNqhSpbzw",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-02T15:52:14Z",
+  "duration_seconds": 361,
+  "processed_at": "2026-12-02T16:06:21Z",
+  "run_id": "2026-12-02T1605Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,235 @@
+{
+  "video_title": "Philadelphia 76ers Postgame Media Availability 🎙️ | VJ Edgecombe & Dominick Barlow | 12.01.26",
+  "speakers_seen": [
+    "VJ Edgecombe",
+    "Dominick Barlow"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "VJ Edgecombe",
+      "speakers": [
+        "VJ Edgecombe",
+        "Dominick Barlow"
+      ],
+      "timestamp": "00:03",
+      "summary_phrase": "Dominick Barlow sets the defensive tone for the 76ers",
+      "names_mentioned": [
+        "Dominick Barlow",
+        "Tyrese Maxey",
+        "Branden Rice"
+      ],
+      "excerpt": "Dominick Barlow set the tone defensively. Picking up, playing hard, and Nurse challenged us in the huddle.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "VJ Edgecombe",
+          "text": "Dominick Barlow set the tone defensively. Picking up, playing hard, and Nurse challenged us in the huddle to pick up a little bit. Everyone being in rotation, Branden Rice being in rotation, so yeah, he set the tone for sure."
+        },
+        {
+          "speaker": "Dominick Barlow",
+          "text": "Yeah, I guess ever since we've been back, you just see we made an emphasis on so many different areas. I was happy I was able to get some stops in the fourth. I thought the first three quarters defensively I wasn't very good, so it's good to close games like that."
+        }
+      ],
+      "start_seconds": 3,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "VJ Edgecombe credits Dominick Barlow for setting the defensive tone in the fourth quarter, noting that the team made a clear emphasis on improving their defensive effort down the stretch.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dominick Barlow",
+          "Branden Rice",
+          "Nick Nurse"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates",
+          "coaching decisions"
+        ],
+        "context": "VJ Edgecombe discusses the defensive effort and team adjustments following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dominick Barlow",
+      "timestamp": "01:15",
+      "summary_phrase": "Dominick Barlow on comparisons to VJ Edgecombe",
+      "names_mentioned": [
+        "VJ Edgecombe"
+      ],
+      "excerpt": "VJ is better than me. We do some similar things. We both throughout the year going to guard.",
+      "quote": "VJ is better than me. We do some similar things. We both throughout the year going to guard the other team's best player, so I think defensively we both kind of dogs on that end, and athleticism-wise, finishing above the rim and doing some stuff like that. He gets the ball in late game situations, I stand and watch VJ score.",
+      "verbatim_original_language": "",
+      "start_seconds": 75,
+      "end_seconds": 98,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Dominick Barlow on his teammate VJ Edgecombe: VJ is better than me. We both guard the other team's best player and are dogs on that end, but I just stand and watch VJ score in late game situations.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "VJ Edgecombe"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dominick Barlow compares his defensive role and playing style to teammate VJ Edgecombe.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dominick Barlow",
+      "timestamp": "02:54",
+      "summary_phrase": "Dominick Barlow on the 76ers' evolving team culture",
+      "names_mentioned": [],
+      "excerpt": "The goal is to always keep building. We want to kind of build on that.",
+      "quote": "The coach has been good. You always, I think the goal is to always keep building. Last year we were able to win a playoff series and we want to kind of build on that, and obviously we've gotten reinforcements for our team. But I think the standard every day is to come in, work hard, and everybody has to sacrifice in a way and be selfless, and we're playing for each other right now and I think we have a good environment.",
+      "verbatim_original_language": "",
+      "start_seconds": 174,
+      "end_seconds": 206,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dominick Barlow says the 76ers are focused on building on last year's playoff success by emphasizing a selfless culture where everyone works hard and sacrifices for the team.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Dominick Barlow reflects on the team culture and the importance of selflessness during the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dominick Barlow",
+      "timestamp": "03:45",
+      "summary_phrase": "Dominick Barlow on defending quick guards",
+      "names_mentioned": [],
+      "excerpt": "I got to use my length to my advantage with some of the quicker guards.",
+      "quote": "I got to use my length to my advantage with some of the quicker guards, but my foot speed is there, so I'm not scared of guys just blowing by me. It comes down to pride at the end of the day, but there's tricks and stuff that I could use.",
+      "verbatim_original_language": "",
+      "start_seconds": 225,
+      "end_seconds": 245,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Dominick Barlow on defending quick guards: I have to use my length to my advantage, but my foot speed is there. It comes down to pride at the end of the day.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Dominick Barlow explains his defensive strategy when guarding quicker players on the perimeter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "VJ Edgecombe",
+      "timestamp": "06:17",
+      "summary_phrase": "VJ Edgecombe on the importance of hustle plays",
+      "names_mentioned": [
+        "Dominick Barlow"
+      ],
+      "excerpt": "It comes down to games coming down to those little rebounds, those little things.",
+      "quote": "It comes down to games coming down to those little rebounds, those little things, and someone got to do it. And I take pride in doing that, Dominick Barlow takes pride in doing that. We will go get a rebound. He had a big block towards the end of the game, just little things. Offensive rebound, fatigue starts to kick in at the end and just take that little extra juice or something just to push through.",
+      "verbatim_original_language": "",
+      "start_seconds": 377,
+      "end_seconds": 407,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "VJ Edgecombe on the importance of hustle plays: Games come down to those little rebounds and little things. I take pride in doing that and Dominick Barlow takes pride in doing that.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dominick Barlow"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "VJ Edgecombe highlights the importance of hustle plays and rebounding in close game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "VJ Edgecombe",
+      "timestamp": "07:18",
+      "summary_phrase": "VJ Edgecombe on the 76ers' collective effort",
+      "names_mentioned": [
+        "Dominick Barlow",
+        "Branden Rice"
+      ],
+      "excerpt": "Everyone contributed towards the end. And that's the beauty of this team.",
+      "quote": "Everyone contributed towards the end. And that's the beauty of this team. Dominick Barlow scored like four, six points down the stretch. He also had a big block. Branden Rice scored, assists, Tyrese Edgecombe got a steal, Dominick Barlow contested shots at the rim. Everyone is on the floor doing something, and it kind of helps with our chemistry. Towards the end of the game, we were all kind of on a string. It's one move, the next one will move. We were connected.",
+      "verbatim_original_language": "",
+      "start_seconds": 438,
+      "end_seconds": 470,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "VJ Edgecombe on the 76ers chemistry: Everyone is on the floor doing something. Towards the end of the game, we were all kind of on a string. It is one move, the next one will move. We were connected.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dominick Barlow",
+          "Branden Rice",
+          "Tyrese Edgecombe"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "VJ Edgecombe praises the collective effort and chemistry of his teammates during the final minutes of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "v8_iECt9YUw",
+  "url": "https://www.youtube.com/watch?v=v8_iECt9YUw",
+  "channel_team": "Philadelphia 76ers",
+  "published": "2026-12-02T15:05:02Z",
+  "duration_seconds": 529,
+  "processed_at": "2026-12-02T16:06:27Z",
+  "run_id": "2026-12-02T1605Z-20utc",
+  "is_one_off": false
+}
