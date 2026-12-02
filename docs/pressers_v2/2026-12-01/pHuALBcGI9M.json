@@ -1,0 +1,357 @@
+{
+  "video_title": "Steve Kerr, Warriors players react to Golden State’s loss to Jazz | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Steve Kerr",
+    "Brandin Podziemski",
+    "Yaxel Lendeborg"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Steve Kerr",
+      "timestamp": "00:11",
+      "summary_phrase": "Steve Kerr on the Warriors' second-quarter collapse against the Jazz",
+      "names_mentioned": [],
+      "excerpt": "the game shifted late second quarter, that's when we lost the game",
+      "quote": "The game shifted late second quarter, that's when we lost the game. We had everything flowing, and they were out of sorts. They had 17 turnovers in the first half, Utah. We had a chance to extend the lead and we got really loose and wild. We turned it into a pickup game of sorts, so we go into the half up 13 instead of 25.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Steve Kerr says the Warriors lost their focus late in the second quarter against the Jazz, turning a potential 25 point lead into a much smaller one by playing like it was a pickup game.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Steve Kerr discusses the Warriors' second-quarter collapse in their loss to the Jazz.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "yDyW2K43axg",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Steve Kerr",
+      "timestamp": "00:46",
+      "summary_phrase": "Steve Kerr on the competitive nature of the modern NBA",
+      "names_mentioned": [],
+      "excerpt": "the modern game, it's so different now. 21 is nothing. Every team can shoot threes",
+      "quote": "The modern game, it's so different now. 21 is nothing. Every team can shoot threes, every team plays with pace. It doesn't matter what your record is. We were a little out of sorts that end of the second quarter, and I just couldn't get them into a rhythm in the third and fourth. I didn't coach a very good game.",
+      "text_blocks": [],
+      "start_seconds": 46,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Steve Kerr took accountability for the Warriors loss to Utah, admitting he did not coach a very good game and struggled to get his team into a rhythm in the second half.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Steve Kerr reflects on his own coaching performance during the Warriors' loss to the Jazz.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Steve Kerr",
+      "timestamp": "01:58",
+      "summary_phrase": "Steve Kerr on the decision to bench Draymond Green",
+      "names_mentioned": [
+        "Draymond Green"
+      ],
+      "excerpt": "it was a weird second half. We had no flow, no rhythm",
+      "quote": "It was a weird second half. We had no flow, no rhythm. I didn't do a good job of helping them find their spirit and their confidence, so I just made the decision to go with a different lineup.",
+      "text_blocks": [],
+      "start_seconds": 118,
+      "end_seconds": 133,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Steve Kerr explains his decision to bench Draymond Green during the second half of the loss to the Jazz, citing a lack of flow and rhythm from the team.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Draymond Green"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Steve Kerr explains his decision to change the lineup during the second half of the game against the Jazz.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Steve Kerr",
+      "timestamp": "02:20",
+      "summary_phrase": "Steve Kerr on the upcoming schedule and Stephen Curry's return",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "Steph will be a full go in the two practices Friday, Saturday",
+      "quote": "I'm going to give these guys the next couple of days off, and then we'll have two good practices. Steph will be a full go in the two practices Friday, Saturday. We have a chance to reset and re-energize.",
+      "text_blocks": [],
+      "start_seconds": 140,
+      "end_seconds": 155,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "Good news for Warriors fans. Steve Kerr confirms Stephen Curry will be a full go for practice this Friday and Saturday as the team looks to reset.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Steve Kerr provides an update on the team's practice schedule and Stephen Curry's return to the court.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "yDyW2K43axg",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Steve Kerr",
+      "timestamp": "04:39",
+      "summary_phrase": "Steve Kerr on Brandin Podziemski's struggles as a rookie",
+      "names_mentioned": [
+        "Brandin Podziemski"
+      ],
+      "excerpt": "I thought he tried to do too much tonight. And that's the balance without Steph, without Jimmy",
+      "quote": "I thought he tried to do too much tonight. And that's the balance without Steph, without Jimmy. We're putting the ball in Brandin's hands and asking him to do a lot, and as a rookie, that's not easy. You see the six turnovers tonight. Some of that is the burden we're putting on him, and then some of it is just growing pains.",
+      "text_blocks": [],
+      "start_seconds": 279,
+      "end_seconds": 303,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Steve Kerr discusses the growing pains of Brandin Podziemski, noting that the rookie is currently carrying a heavy burden with Stephen Curry out of the lineup.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Brandin Podziemski",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Steve Kerr discusses the challenges rookie Brandin Podziemski faces while filling in for injured teammates.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "yDyW2K43axg",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "10:00",
+      "summary_phrase": "Brandin Podziemski on the Warriors' second-half performance",
+      "names_mentioned": [],
+      "excerpt": "we just started messing around with the game of basketball and when you do that",
+      "quote": "I don't think it was the second half, I think it was the back half of the second quarter. We just started messing around with the game of basketball and when you do that, the basketball gods usually don't reward you when you need it to reward you.",
+      "text_blocks": [],
+      "start_seconds": 600,
+      "end_seconds": 618,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Brandin Podziemski says the Warriors lost their way against the Jazz by messing around with the game of basketball, adding that the basketball gods usually do not reward that kind of play.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski shares his perspective on when the Warriors lost control of the game against the Jazz.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "cBfItW2Upkw",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "11:15",
+      "summary_phrase": "Brandin Podziemski on the team's lack of consistency",
+      "names_mentioned": [],
+      "excerpt": "I think we just need to play with more force and pace",
+      "quote": "I think our pace slows down. We're all kind of just looking at each other to get the energy moving again. I think we just need to play with more force and pace and just live with those results instead of being timid when another team makes a run.",
+      "text_blocks": [],
+      "start_seconds": 675,
+      "end_seconds": 694,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Brandin Podziemski on the Warriors recent struggles, saying the team needs to play with more force and pace instead of becoming timid when opponents make a run.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski explains the team's need for better pace and energy during games.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "cBfItW2Upkw",
+        "rank": 7
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "11:53",
+      "summary_phrase": "Yaxel Lendeborg on the team's frustrating loss",
+      "names_mentioned": [],
+      "excerpt": "tonight was frustrating. We weren't supposed to lose that. We kind of gave that, threw it away",
+      "quote": "Tonight was frustrating. We weren't supposed to lose that. We kind of gave that, threw it away. But we're all excited that Steph's coming back, so we're going to get like our engine back. We were just barely floating above water.",
+      "text_blocks": [],
+      "start_seconds": 713,
+      "end_seconds": 729,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Yaxel Lendeborg admits the Warriors are just barely floating above water but says the team is excited to get their engine back once Stephen Curry returns to the lineup.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Yaxel Lendeborg expresses frustration over the loss and looks forward to Stephen Curry returning to the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "12:51",
+      "summary_phrase": "Yaxel Lendeborg on the challenge of being a primary target",
+      "names_mentioned": [],
+      "excerpt": "it makes me feel a little more timid about being as aggressive as I usually am",
+      "quote": "It makes me feel a little more timid about being as aggressive as I usually am. It makes me like kind of second-guess my shots as well. I feel like I kind of been growing out of that a little bit with more and more games that came. But I feel like it's going to be a lot easier now with Steph there.",
+      "text_blocks": [],
+      "start_seconds": 771,
+      "end_seconds": 795,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Yaxel Lendeborg admits he has been second guessing his shots while playing without Stephen Curry, but expects things to get much easier for him once the star returns.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Yaxel Lendeborg discusses how his personal aggressiveness on the court will be aided by Stephen Curry's return.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "17:05",
+      "summary_phrase": "Yaxel Lendeborg on the team's defensive intensity",
+      "names_mentioned": [],
+      "excerpt": "we had a couple games that we could have won. Just we started off all those games",
+      "quote": "We had a couple games that we could have won. Just we started off all those games that we lost by 50, 70. We started off really, really bad. And that had nothing to do with Steph. It was all heart by us, no defensive intensity in those games. And we were getting demoralized a lot.",
+      "text_blocks": [],
+      "start_seconds": 1025,
+      "end_seconds": 1047,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Yaxel Lendeborg says the Warriors recent losses were not about missing Stephen Curry, but rather a lack of heart and defensive intensity from the players on the floor.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg addresses the team's lack of defensive intensity in recent losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "pHuALBcGI9M",
+  "url": "https://www.youtube.com/watch?v=pHuALBcGI9M",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-02T07:59:07Z",
+  "duration_seconds": 1182,
+  "processed_at": "2026-12-02T12:27:48Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

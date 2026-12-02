@@ -1,0 +1,237 @@
+{
+  "video_title": "Brandin Podziemski implores Warriors to play with more ‘force’ | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Brandin Podziemski"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "00:27",
+      "summary_phrase": "Brandin Podziemski on the impact of Stephen Curry's return",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "obviously he makes our team a lot better than it is.",
+      "quote": "It's always anticipation, getting a guy back like that. He'll help us in a lot of ways and obviously he makes our team a lot better than it is.",
+      "text_blocks": [],
+      "start_seconds": 27,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Brandin Podziemski on the return of Stephen Curry: It is always anticipation getting a guy back like that. He will help us in a lot of ways and obviously he makes our team a lot better than it is.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandin Podziemski discusses the impact of Stephen Curry returning to the Golden State Warriors lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "01:05",
+      "summary_phrase": "Brandin Podziemski on learning from Stephen Curry and Jimmy Butler",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Jimmy Butler"
+      ],
+      "excerpt": "makes the game a lot easier when Stephen Curry and Jimmy Butler do come back",
+      "quote": "It helps me prepare. It makes the game a lot easier when Stephen Curry and Jimmy Butler do come back and I got the fourth or fifth best guy on me. It's just giving me opportunities that hopefully I'll see down the road in the years from now, but just getting that experience, there's no way you can simulate that.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Brandin Podziemski says playing alongside stars like Stephen Curry and Jimmy Butler makes the game much easier for him because he gets to face the fourth or fifth best defender on the floor.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry",
+          "Jimmy Butler"
+        ],
+        "teams": [
+          "GSW",
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandin Podziemski explains how playing alongside Stephen Curry and Jimmy Butler helps his own development.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "01:33",
+      "summary_phrase": "Brandin Podziemski assesses his performance in his first 20 games",
+      "names_mentioned": [],
+      "excerpt": "Some good, some bad. A lot of room to get better.",
+      "quote": "Some good, some bad. A lot of room to get better. It's kind of where I think I'm at.",
+      "text_blocks": [],
+      "start_seconds": 93,
+      "end_seconds": 100,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Brandin Podziemski assesses his first 20 games of the season: Some good, some bad. A lot of room to get better.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski reflects on his performance during his first 20 games with the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "01:53",
+      "summary_phrase": "Brandin Podziemski on the parity of the current NBA",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Jimmy Butler"
+      ],
+      "excerpt": "it's just a league nowadays, anybody can beat anybody with whomever is out on the floor.",
+      "quote": "It's just a league nowadays, anybody can beat anybody with whomever is out on the floor. Today was a good example of it. Their two best players were out, our two best were out. We got up early and then folded late. Anybody is capable of being anybody, so we just got to figure out 48 minutes how we can keep putting it together.",
+      "text_blocks": [],
+      "start_seconds": 113,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Brandin Podziemski on the current state of the NBA: It is just a league nowadays, anybody can beat anybody with whomever is out on the floor. We just have to figure out 48 minutes how we can keep putting it together.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski discusses the parity in the NBA following a loss where both teams were missing key players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "02:23",
+      "summary_phrase": "Brandin Podziemski on the Warriors' second-quarter struggles",
+      "names_mentioned": [],
+      "excerpt": "we just started messing around with the game of basketball",
+      "quote": "I don't think it was the second half, I think it was the back half of the second quarter. We just started messing around with the game of basketball and when you do that, the basketball gods usually don't reward you when you need it to reward you.",
+      "text_blocks": [],
+      "start_seconds": 143,
+      "end_seconds": 161,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Brandin Podziemski on the Warriors second quarter struggles: We just started messing around with the game of basketball and when you do that, the basketball gods usually do not reward you.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski identifies a lapse in focus during the second quarter as a reason for the Warriors' struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "02:51",
+      "summary_phrase": "Brandin Podziemski on the Warriors' high volume of three-point attempts",
+      "names_mentioned": [],
+      "excerpt": "it's just a matter of a make or miss it.",
+      "quote": "It's probably going to be around that number all the time. It's just a matter of a make or miss it. We had a lot of clean looks that we missed, so it's going to happen at times, but that's not the reason why we lost.",
+      "text_blocks": [],
+      "start_seconds": 171,
+      "end_seconds": 189,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Brandin Podziemski on the Warriors high volume of three point attempts: It is just a matter of a make or miss. We had a lot of clean looks that we missed, but that is not the reason why we lost.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski addresses the team's high volume of three-point attempts and missed shots.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "03:35",
+      "summary_phrase": "Brandin Podziemski on the need for more force and pace",
+      "names_mentioned": [],
+      "excerpt": "I think we just need to play with more force and pace",
+      "quote": "I think where our pace slows down, we're all kind of just looking at each other to kind of get the energy moving again. I think we just need to play with more force and pace and just live with those results instead of being timid when another team makes a run.",
+      "text_blocks": [],
+      "start_seconds": 215,
+      "end_seconds": 235,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Brandin Podziemski says the Warriors need to stop being timid when opponents make a run: I think we just need to play with more force and pace and just live with those results.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski suggests that the Warriors need to play with more force and pace to maintain energy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "cBfItW2Upkw",
+  "url": "https://www.youtube.com/watch?v=cBfItW2Upkw",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-02T06:49:22Z",
+  "duration_seconds": 239,
+  "processed_at": "2026-12-02T12:28:19Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

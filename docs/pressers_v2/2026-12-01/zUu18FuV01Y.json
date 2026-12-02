@@ -1,0 +1,351 @@
+{
+  "video_title": "“We Know The West Is Tough. Every Night Is A Battle.“ | Bones Hyland Postgame Sound | 12.01.26",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Bones Hyland"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Bones Hyland on the importance of tiebreakers in the Western Conference",
+      "names_mentioned": [],
+      "excerpt": "I feel like that made us lock in even more. Things come down to the end of the season.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Bones, are you guys aware of the tiebreaker situation going into this one and did that make it a bigger game?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "Yeah, for sure. Coach told us before the game it was a tiebreaker situation for us. I feel like that made us lock in even more. Not to say we wouldn't be locked in, but obviously, things come down to the end of the season, you need these tiebreakers. So that meant everything to us. We had to come out and win, for sure."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Bones Hyland says the Timberwolves were specifically locked in on tonight's game because of the tiebreaker implications in the Western Conference standings.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland explains that the coaching staff emphasized the importance of a tiebreaker situation against their opponent before the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:21",
+      "summary_phrase": "Bones Hyland on the competitive nature of the Western Conference standings",
+      "names_mentioned": [],
+      "excerpt": "We know the West is tough. Every night is a battle.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How much are you paying attention to the teams like Portland that are right there with you in the standings?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "We pay attention a little bit. We know the West is tough. Every night is a battle. So we got to put our hard hats on and go out there and compete every night. We know what's at stake for us. We know how many guys are down, so that doesn't really mean too much for us, but going in with the soldiers we got, we can come out with the win."
+        }
+      ],
+      "start_seconds": 21,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Bones Hyland on the state of the West: We know the West is tough. Every night is a battle. So we got to put our hard hats on and go out there and compete every night.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Portland Trail Blazers"
+        ],
+        "teams": [
+          "MIN",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Bones Hyland discusses the competitive nature of the Western Conference and the team's mindset despite having multiple players sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:43",
+      "summary_phrase": "Bones Hyland on the team's collective competitiveness and connectivity",
+      "names_mentioned": [],
+      "excerpt": "The honest answer is the connectivity I think we got as a group.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Bones, just the overall competitiveness of this group. How do you sustain that even when you're short-handed?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "The honest answer is the connectivity I think we got as a group. Bodies keep dropping, but we go into every game like we can win this game. We got bodies that are dropping, yeah, like I said, we go into every game knowing we can win this game."
+        }
+      ],
+      "start_seconds": 43,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bones Hyland credits the team's connectivity for their ability to stay competitive despite the number of players currently out of the lineup.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Bones Hyland reflects on how the team maintains competitiveness and connectivity despite dealing with multiple player absences.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "01:08",
+      "summary_phrase": "Bones Hyland on maintaining focus after a difficult first shift",
+      "names_mentioned": [],
+      "excerpt": "For me honestly, it's always two halves to the basketball game.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Your first shift didn't go as well as anyone wanted, but how did you flush that and get back out there making a real impact?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "For me honestly, it's always two halves to the basketball game. And I know with me, I can get going and snap of a finger. The amount of two minutes, one minute, I've been going on crazy runs by myself to get myself going, or even get myself going with getting my teammates into it. Swing-swing passes, try to get in there, get a couple of snack rebounds, push the pace a little bit. So I always know it's two halves to the basketball game."
+        }
+      ],
+      "start_seconds": 68,
+      "end_seconds": 110,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Bones Hyland on his ability to bounce back from a slow start: I know with me, I can get going in a snap of a finger.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland describes his approach to recovering from a poor start to a game and finding his rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "01:48",
+      "summary_phrase": "Bones Hyland on his aggressive rim attacks and dunking",
+      "names_mentioned": [],
+      "excerpt": "I ain't gonna lie, nobody was on me for the first time out there.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "We don't see you at the rim for putbacks a lot. What kind of got into you? What did you see on that?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "I ain't gonna lie, nobody was on me for the first time out there. So I'm like, well I'm dead open. I felt like I just crashed to the rim. I seen it come off the backboard and I wanted to come on the other side because I was gonna try to dunk it with my right hand. But I just tapped it in with my left. I'm gonna count that as a dunk though, they better put that as a dunk."
+        }
+      ],
+      "start_seconds": 108,
+      "end_seconds": 148,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Bones Hyland is demanding credit for his putback: I'm gonna count that as a dunk though, they better put that as a dunk.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland explains his decision-making process during a specific play where he attacked the rim for a putback.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "02:13",
+      "summary_phrase": "Bones Hyland on the positive impact of a fiery team culture",
+      "names_mentioned": [],
+      "excerpt": "I think it just shows that you're ready as a team.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "This is a fiery group. You got the connectivity, all that. What does that do in a positive way for you?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "I think it just shows that you're ready as a team. When you got guys that's fire, going out there and playing aggressively, getting the crowd into it, I think that gives my teammates confidence. I feel like for myself when I'm out there just playing with that joy, that passion, swag, I think it gives my teammates that confidence too. It gets our bench into it, gets our coaches into it. We feed off of each other and that's helping us a lot."
+        }
+      ],
+      "start_seconds": 133,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Bones Hyland on the team's fiery culture: When you got guys that are playing with that joy, that passion, and that swag, I think it gives my teammates confidence.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bones Hyland discusses how his aggressive playstyle and passion positively influence his teammates and the team culture.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "02:52",
+      "summary_phrase": "Bones Hyland on the team's ability to handle physical play",
+      "names_mentioned": [
+        "JK"
+      ],
+      "excerpt": "Sometimes we can get a little rowdy, but I think we handle physicality really well.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "JK talked about poise in games like that where it's a little physical. What do you think about your team's performance with being poised?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "Sometimes we can get a little rowdy, but I think we handle physicality really well. Sometimes we may get a tech and hop out of line sometimes, but it's all good. I think that just shows that we into the game, that we locked into the game. But yeah, basketball is a physical sport. It's a man's sport. You got to go out there and compete every possession, and that's what we do."
+        }
+      ],
+      "start_seconds": 172,
+      "end_seconds": 209,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Bones Hyland on the team's occasional technical fouls: Sometimes we can get a little rowdy, but I think that just shows that we are into the game and locked in.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland reacts to a question about the team's ability to maintain poise while playing a physical brand of basketball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "03:22",
+      "summary_phrase": "Bones Hyland on his rhythm-based playstyle and attacking the rim",
+      "names_mentioned": [],
+      "excerpt": "I'm a rhythm player. I've always been that way.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You're a completely different player when you're going to somewhere with the dribble versus making it a complex play at the line of scrimmage. What makes you play that way?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "I'm a rhythm player. I've always been that way. But just, he's right, trying to go somewhere, but I feel like I got an ISO and I'm on the line of scrimmage, maybe I got it. And you seen tonight I had a line of scrimmage and I stepped off and you seen what happened with that. So at the end of the day, I'm a rhythm player."
+        }
+      ],
+      "start_seconds": 202,
+      "end_seconds": 240,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Bones Hyland on his playstyle: I am a rhythm player. I have always been that way.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland describes his playstyle as being rhythm-based when attacking the defense off the dribble.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "zUu18FuV01Y",
+  "url": "https://www.youtube.com/watch?v=zUu18FuV01Y",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-02T08:10:50Z",
+  "duration_seconds": 252,
+  "processed_at": "2026-12-02T12:27:37Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

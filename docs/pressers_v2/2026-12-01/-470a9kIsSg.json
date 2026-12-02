@@ -1,0 +1,115 @@
+{
+  "video_title": "Rick Carlisle, Aaron Nesmith, Tyrese Haliburton, Pascal Siakam after Indiana Pacers beat Cavaliers",
+  "speakers_seen": [
+    "Rick Carlisle",
+    "Aaron Nesmith",
+    "Tyrese Haliburton"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:28",
+      "summary_phrase": "Aaron Nesmith's return provides a significant boost to the Pacers' identity",
+      "names_mentioned": [
+        "Aaron Nesmith"
+      ],
+      "excerpt": "The game is different when he's out there, and you know we'll build on it from here.",
+      "quote": "Great to have Aaron Nesmith back. Very uplifting. Even if it's just for one half, I thought he played well. He looks great. The game is different when he's out there, and you know we'll build on it from here.",
+      "text_blocks": [],
+      "start_seconds": 28,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Rick Carlisle says having Aaron Nesmith back is uplifting for the Pacers. The game is different when he is out there.",
+      "team": "Tony East: Indiana Pacers + Indiana Fever coverage"
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "02:44",
+      "summary_phrase": "The Pacers' identity is built on hard-playing, defense-first basketball",
+      "names_mentioned": [
+        "Roland Beech",
+        "Tony"
+      ],
+      "excerpt": "Our identity has become hard-playing, defense-first team. To those podcasters who are out there preaching we don't have an identity, Tony.",
+      "quote": "Our identity has become hard-playing, defense-first team. To those podcasters who are out there preaching we don't have an identity, Tony. And the stats prove it. In fact, I got a message from a guy named Roland Beech who has a site, had a site called 82 Games for a lot of years. He became our analytics guy with the Mavericks when we won the championship. He texted me the day of the Chicago game telling me that he had started a website that looks at physicality and hard play. Before that game, our team was number seven in physicality and number nine in hard play. So there's our identity, Tony.",
+      "text_blocks": [],
+      "start_seconds": 164,
+      "end_seconds": 207,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 7,
+      "social_post": "Rick Carlisle is pushing back on the narrative that the Pacers lack an identity. He cited analytics on physicality and hard play to prove the team has a clear defensive identity.",
+      "team": "Tony East: Indiana Pacers + Indiana Fever coverage"
+    },
+    {
+      "rank": 3,
+      "speaker": "Aaron Nesmith",
+      "timestamp": "06:58",
+      "summary_phrase": "Aaron Nesmith on the importance of building team chemistry",
+      "names_mentioned": [],
+      "excerpt": "It's good to get back out there with that five and build that chemistry back up.",
+      "quote": "It's good to get back out there with that five and build that chemistry back up, but you know it's going to come with time.",
+      "text_blocks": [],
+      "start_seconds": 418,
+      "end_seconds": 428,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Aaron Nesmith says it is good to be back on the floor with the starting five to begin building chemistry again.",
+      "team": "Tony East: Indiana Pacers + Indiana Fever coverage"
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "08:47",
+      "summary_phrase": "Tyrese Haliburton on managing his return to play",
+      "names_mentioned": [],
+      "excerpt": "It's something that we've communicated as how this month is going to go probably for me.",
+      "quote": "It's something that we've communicated as how this month is going to go probably for me is just taking it game at a time. Back-to-backs are continuity. A conversation as the month goes on, probably a conversation that I don't win for the whole month, which is okay. I'm understanding of that and like we've talked about many times, organization's job is to protect me from me and they're doing a good job of that.",
+      "text_blocks": [],
+      "start_seconds": 527,
+      "end_seconds": 556,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 4,
+      "social_post": "Tyrese Haliburton says the Pacers are managing his workload throughout the month. He admits the organization is doing a good job of protecting him from himself.",
+      "team": "Tony East: Indiana Pacers + Indiana Fever coverage"
+    },
+    {
+      "rank": 5,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "09:36",
+      "summary_phrase": "Tyrese Haliburton on Pascal Siakam's dominant performance",
+      "names_mentioned": [
+        "Pascal Siakam",
+        "TJ"
+      ],
+      "excerpt": "He's a guy who dominates mismatches. He always has done that.",
+      "quote": "That's just who he is. I think he's a guy who dominates mismatches. He always has done that. I thought he did a great job of just letting the game come to him. I never felt like he forced anything. I think if you ask him in the Chicago game, I feel like he probably thinks he let a couple possessions go, especially late there, but I thought he did a great job of punishing mismatches all night and just taking what the defense gave him and just playing the right way.",
+      "text_blocks": [],
+      "start_seconds": 576,
+      "end_seconds": 611,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tyrese Haliburton praised Pascal Siakam for his performance against the Cavaliers, noting that Siakam did a great job of punishing mismatches all night.",
+      "team": "Tony East: Indiana Pacers + Indiana Fever coverage"
+    }
+  ],
+  "content_type": "oneoff",
+  "content_type_source": "yt-quotes one-off",
+  "source": "hoopshype-yt-quotes",
+  "format": "ytq-1",
+  "video_id": "-470a9kIsSg",
+  "url": "https://www.youtube.com/watch?v=-470a9kIsSg",
+  "channel_team": "Tony East: Indiana Pacers + Indiana Fever coverage",
+  "published": "2026-12-02T04:15:01Z",
+  "duration_seconds": 881,
+  "processed_at": "2026-12-02T12:26:11Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": true
+}

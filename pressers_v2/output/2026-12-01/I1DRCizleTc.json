@@ -1,0 +1,344 @@
+{
+  "video_title": "Steve Kerr ‘thrilled’ NBA rewarded Yaxel Lendeborg with award | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Steve Kerr"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Steve Kerr",
+      "timestamp": "00:18",
+      "summary_phrase": "Steve Kerr praises Yaxel Lendeborg for winning Rookie of the Month",
+      "names_mentioned": [
+        "Yaxel Lendeborg"
+      ],
+      "excerpt": "I’m really thrilled for him, he deserves it, taking on the load with Steph out especially.",
+      "quote": "I’m really thrilled for him, he deserves it, taking on the load with Steph out especially, but he’s played so well, clearly one of the best rookies in the league and I think him getting that award shows that the league values winning too. We’re winning enough games here, hanging in there with all the injuries and Yaxel is a huge part of that and I’m thrilled that the league rewarded him for the team’s success.",
+      "verbatim_original_language": "",
+      "start_seconds": 18,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Steve Kerr says Yaxel Lendeborg winning Rookie of the Month shows that the league values winning. He credits Lendeborg for helping the Warriors stay afloat while Steph Curry is out.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Yaxel Lendeborg"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr discusses Yaxel Lendeborg winning the NBA Rookie of the Month award.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Steve Kerr",
+      "timestamp": "01:36",
+      "summary_phrase": "Steve Kerr explains how the Warriors remain competitive despite significant injuries",
+      "names_mentioned": [
+        "Yaxel Lendeborg"
+      ],
+      "excerpt": "Yaxel is such a huge part of all this because he fit the spot we needed anyway.",
+      "quote": "We still have good players, we have a lot of depth and I think Yaxel is such a huge part of all this because he fit the spot we needed anyway, even if we were healthy. When you look at the groups we’re putting out there, we still have a chance every night. We’ve had some bad losses, but we’re winning a lot of close games and our guys are really connected. There’s a karma to everything and I think our guys put in a ton of work in the off-season and they’re also connected and committed to each other.",
+      "verbatim_original_language": "",
+      "start_seconds": 96,
+      "end_seconds": 134,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Steve Kerr on the Warriors staying competitive despite injuries: We still have good players and a lot of depth. Our guys are really connected and committed to each other.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Yaxel Lendeborg"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Steve Kerr explains how the Warriors remain competitive despite injuries by relying on team depth and Yaxel Lendeborg.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Steve Kerr",
+      "timestamp": "02:45",
+      "summary_phrase": "Steve Kerr on Yaxel Lendeborg's growth and comfort level",
+      "names_mentioned": [
+        "Yaxel Lendeborg"
+      ],
+      "excerpt": "He looks relaxed here the last few games. He’s settled into the season a little bit more.",
+      "quote": "He looks relaxed here the last few games. He’s settled into the season a little bit more and understood the length of the season, the number of games. But he’s such a skilled, talented guy at his size that if he just plays, he’s going to make a big impact and that’s what I’m seeing, just he’s just settling down and playing.",
+      "verbatim_original_language": "",
+      "start_seconds": 165,
+      "end_seconds": 189,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Steve Kerr says Yaxel Lendeborg has settled into the season and is playing with more comfort. He believes Lendeborg's skill set at his size allows him to make a big impact.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Yaxel Lendeborg"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr comments on Yaxel Lendeborg settling into the length of the NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Steve Kerr",
+      "timestamp": "03:22",
+      "summary_phrase": "Steve Kerr evaluates Darren Pearson's skill set and confidence",
+      "names_mentioned": [
+        "Darren Pearson"
+      ],
+      "excerpt": "He’s got the ability to create his own shot and hit tough shots, got a lot of speed.",
+      "quote": "Really skilled, he’s got the ability to create his own shot and hit tough shots, got a lot of speed and quickness and a lot of confidence for a young guy. He’s very impressive.",
+      "verbatim_original_language": "",
+      "start_seconds": 202,
+      "end_seconds": 215,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Steve Kerr on Darren Pearson: He has the ability to create his own shot and hit tough shots. He has a lot of speed and quickness and a lot of confidence for a young guy.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darren Pearson"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr evaluates the skill set and confidence of rookie Darren Pearson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Steve Kerr",
+      "timestamp": "04:10",
+      "summary_phrase": "Steve Kerr on the team's resilience after losing a key player",
+      "names_mentioned": [],
+      "excerpt": "At the beginning of that trip, when we lost him in Houston, we immediately were set on our heels.",
+      "quote": "At the beginning of that trip, when we lost him in Houston, we immediately were set on our heels and got blown out several times on that trip and we were a little staggered when we came back. So I think that Boston game was really important for us and the guys really responded well and to win, I guess three out of four since we returned from the trip, was really meaningful.",
+      "verbatim_original_language": "",
+      "start_seconds": 250,
+      "end_seconds": 278,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Steve Kerr reflects on the team's resilience after a rough road trip: The Boston game was really important for us and the guys really responded well.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Steve Kerr reflects on the team's resilience and the importance of a recent win against Boston.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Steve Kerr",
+      "timestamp": "05:02",
+      "summary_phrase": "Steve Kerr praises Yaxel Lendeborg's brilliant pass against the Clippers",
+      "names_mentioned": [
+        "Yaxel Lendeborg"
+      ],
+      "excerpt": "Yaxel’s pass the other night, that was absolutely brilliant.",
+      "quote": "Yaxel’s pass the other night, that was absolutely brilliant. It’s not a pass that most players in the league, including All-Stars, are going to be able to see and recognize and put the pace that was needed on the ball to ensure that he would get the ball off in time.",
+      "verbatim_original_language": "",
+      "start_seconds": 302,
+      "end_seconds": 322,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Steve Kerr on Yaxel Lendeborg's pass against the Clippers: That was absolutely brilliant. It is not a pass that most players in the league, including All-Stars, are going to be able to see and recognize.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Yaxel Lendeborg"
+        ],
+        "teams": [
+          "GSW",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Steve Kerr praises a specific pass made by Yaxel Lendeborg during a game against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Steve Kerr",
+      "timestamp": "07:21",
+      "summary_phrase": "Steve Kerr on Yaxel Lendeborg taking on tough defensive assignments",
+      "names_mentioned": [
+        "Yaxel Lendeborg"
+      ],
+      "excerpt": "With Steph out, Yaxel is getting the best defender night in and night out.",
+      "quote": "With Steph out, Yaxel is getting the best defender night in and night out. Like Portland had Kamara on him the other night and Kamara would have guarded Steph if Steph were healthy. And so what both BP and Yaxel are getting is they’re getting the A-list treatment defensively and they’re seeing how hard it is to handle that night to night, but they’re growing within that.",
+      "verbatim_original_language": "",
+      "start_seconds": 441,
+      "end_seconds": 467,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Steve Kerr notes that Yaxel Lendeborg is getting the A-list treatment defensively while Steph Curry is out. He says the young players are seeing how hard it is to handle that night to night.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry",
+          "Yaxel Lendeborg",
+          "Toumani Camara"
+        ],
+        "teams": [
+          "GSW",
+          "POR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Steve Kerr discusses how Yaxel Lendeborg and Darren Pearson are handling increased defensive attention while Stephen Curry is injured.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Steve Kerr",
+      "timestamp": "09:15",
+      "summary_phrase": "Steve Kerr on the importance of rookie duties in the NBA",
+      "names_mentioned": [],
+      "excerpt": "Doesn’t matter if you win Rookie of the Month or not, you’re definitely going to have to carry out your rookie duties.",
+      "quote": "Historically here, it’s bring donuts on the plane, carry the speaker, sometimes carry the poker chips. I haven’t paid attention to it, but I know that whoever is a rookie, doesn’t matter if you win Rookie of the Month or not, you’re definitely going to have to carry out your rookie duties. So it’s a time-honored tradition in the NBA.",
+      "verbatim_original_language": "",
+      "start_seconds": 555,
+      "end_seconds": 578,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "Steve Kerr on rookie duties: It does not matter if you win Rookie of the Month or not, you are definitely going to have to carry out your rookie duties. It is a time-honored tradition in the NBA.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr discusses the tradition of rookie duties within the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Steve Kerr",
+      "timestamp": "10:03",
+      "summary_phrase": "Steve Kerr on mentoring Yaxel Lendeborg through mental struggles",
+      "names_mentioned": [
+        "Yaxel Lendeborg"
+      ],
+      "excerpt": "How important it is as a young player to be able to move forward off of a good game or a bad game.",
+      "quote": "Just small conversations here and there, talking about the length of the season, how important it is as a young player to be able to move forward off of a good game or a bad game and shared some of my own experiences. I said something early on, well, we got like 77 games left, so don’t get too bummed out and he said, I don’t really like that, coach, and I don’t look at it that way. And I said, well, you need to, because you’re going to burn yourself out if you take it so hard when you play poorly.",
+      "verbatim_original_language": "",
+      "start_seconds": 603,
+      "end_seconds": 642,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Steve Kerr shares a story about mentoring Yaxel Lendeborg: I told him not to get too bummed out because we have 77 games left, and he told me he does not look at it that way.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Yaxel Lendeborg"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr shares a conversation he had with Yaxel Lendeborg about managing the mental toll of a long season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Steve Kerr",
+      "timestamp": "11:45",
+      "summary_phrase": "Steve Kerr on Draymond Green's defensive impact",
+      "names_mentioned": [
+        "Draymond Green"
+      ],
+      "excerpt": "It was the best defense of Draymond’s impact that I’ve ever seen from anyone.",
+      "quote": "It was the best defense of Draymond’s impact that I’ve ever seen from anyone, whether player, coach, general manager, TV pundit, didn’t matter. It was a brilliant defense of his teammate. And you factor stuff like that in with the humor, with the joy he brings every day and then the skill, great three-point shooter, great passer, connects every lineup, you never have to worry about putting him in into the wrong lineup, he just makes everybody better.",
+      "verbatim_original_language": "",
+      "start_seconds": 705,
+      "end_seconds": 735,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Steve Kerr praises Draymond Green: He connects every lineup and you never have to worry about putting him into the wrong lineup. He just makes everybody better.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Draymond Green"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr praises Draymond Green for his defensive impact and his ability to make teammates better.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "I1DRCizleTc",
+  "url": "https://www.youtube.com/watch?v=I1DRCizleTc",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-02T01:59:35Z",
+  "duration_seconds": 778,
+  "processed_at": "2026-12-02T12:30:03Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

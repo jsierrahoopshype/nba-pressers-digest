@@ -1,0 +1,186 @@
+{
+  "video_title": "Bones Hyland Postgame Interview After Win Against Portland Trail Blazers | 12.2.26",
+  "speakers_seen": [
+    "Bones Hyland",
+    "Ashley Shahahmadi"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:02",
+      "summary_phrase": "Bones Hyland on Timberwolves' defensive identity and late-game execution",
+      "names_mentioned": [],
+      "excerpt": "We hang our hat on the defensive end. That's our identity. That's what we come in every game.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "A classic Timberwolves win, winning it by the little things, winning it defensively. How did you guys just make it so difficult for them to score down the stretch?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "We hang our hat on the defensive end. That's our identity. That's what we come in every game and we hang our hat on that. Whether the shots are falling or not, we hang our hat on the defensive end, so that wins us games and you see what happened tonight."
+        }
+      ],
+      "start_seconds": 2,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Bones Hyland says the Timberwolves identity is built on the defensive end. He notes that regardless of whether shots are falling, their defensive intensity is what wins them games.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland discusses the Timberwolves defensive identity following their win against the Portland Trail Blazers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:21",
+      "summary_phrase": "Bones Hyland credits coach for second-half turnaround",
+      "names_mentioned": [],
+      "excerpt": "My coach got on me. I wasn't myself first half. He yelled at me in the back.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Bones, you turned on another level in this second half. How did you just deliver exactly what your team needed?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "My coach got on me. I wasn't myself first half. He yelled at me in the back and I got tough skin, you know what I'm saying? That got me going, so it was good for me."
+        }
+      ],
+      "start_seconds": 21,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 8,
+      "social_post": "Bones Hyland says his second half turnaround against Portland was sparked by his coach yelling at him in the back. He says he has tough skin and it was exactly what he needed to get going.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Bones Hyland explains that his second-half performance was motivated by his coach yelling at him during halftime.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:38",
+      "summary_phrase": "Bones Hyland explains the origin of his Skelly-Selly celebration",
+      "names_mentioned": [],
+      "excerpt": "I wanted to have some connection with the fans back in Minny, and ever since then it just took over.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "I got to ask you about this Skelly-Selly, your celebration. That's something that I think happened here in Minnesota. Can you describe it a little bit?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "It happened last year during preseason. I don't know, man. I just had a wave. I wanted to have some connection with the fans back in Minny, and ever since then it just took over. It's starting in colleges now, around the league now too, so yeah, the Skelly-Selly is worldwide."
+        }
+      ],
+      "start_seconds": 38,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Bones Hyland explains the origin of his Skelly-Selly celebration. He says it started during preseason last year to connect with Minnesota fans and it has since gone worldwide.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland describes the origin of his Skelly-Selly celebration during a postgame interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "01:01",
+      "summary_phrase": "Bones Hyland on the Timberwolves' depth and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "We're a deep team, man. Our connectivity is very strong. We believe in one another.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Last thing, the depth of this team is talked about so much. To win on the road like this, how much fun are you having with this group and to be able to do what you guys have been able to do?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "It's fun. We got a lot of bodies that keep dropping, but we're a deep team, man. Our connectivity is very strong. We believe in one another. It could be anybody's night, but like I said, we hang our head on the defensive end and everything else just falls through. We're an unselfish team and it keeps showing up for us. As long as we keep playing Timberwolves basketball, we're going to be in a very good spot."
+        }
+      ],
+      "start_seconds": 61,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Bones Hyland credits the Timberwolves depth and strong team connectivity for their recent success. He says they are an unselfish team that believes in one another regardless of who has the hot hand.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bones Hyland talks about the depth and team chemistry of the Timberwolves roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "uTwfaE07jug",
+  "url": "https://www.youtube.com/watch?v=uTwfaE07jug",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-02T06:42:35Z",
+  "duration_seconds": 95,
+  "processed_at": "2026-12-02T12:28:18Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

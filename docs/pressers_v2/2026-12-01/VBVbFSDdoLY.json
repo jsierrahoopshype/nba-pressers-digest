@@ -1,0 +1,247 @@
+{
+  "video_title": "YouTube title: Erik Spoelstra Talks Giannis Player of the Month, Miami Getting All Star Game, Heat Impact From Klay",
+  "speakers_seen": [
+    "Erik Spoelstra"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "00:13",
+      "summary_phrase": "Erik Spoelstra on Giannis Antetokounmpo's impact and adaptation in Miami",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "He is playing at an extremely high level and he is really finding his spots.",
+      "quote": "Obviously I am just super grateful that we have him here in a Miami Heat uniform. I have really enjoyed this early part of the season and competing and trying to figure this all out. He is playing at an extremely high level and he is really finding his spots where he can impose his brutality and physicality and doing it from different areas on the floor, which I think the diversity of his attack is stimulating him at this point in his career. He is conquering new horizons. I think that would be fun at that age, coming to a new organization, new responsibilities, new teammates. It has really brought him to life.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Erik Spoelstra on the addition of Giannis Antetokounmpo to the Heat: It has really brought him to life. He is conquering new horizons.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MIA",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses Giannis Antetokounmpo's performance and adaptation after joining the Miami Heat.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "01:38",
+      "summary_phrase": "Erik Spoelstra on the winning impact of Bam Adebayo",
+      "names_mentioned": [
+        "Bam Adebayo"
+      ],
+      "excerpt": "He is defined by being a winning player, impacting all the intangibles and winning things.",
+      "quote": "He is defined by being a winning player, impacting all the intangibles and winning things. I have found over the course of my career that guys that do that also tend to make big plays offensively down the stretch. You have to look past whatever the percentages may be. If you are a winning player, you are going to do something winning.",
+      "text_blocks": [],
+      "start_seconds": 98,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Erik Spoelstra on Bam Adebayo: He is defined by being a winning player. You have to look past whatever the percentages may be.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bam Adebayo"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra praises Bam Adebayo for his winning impact and ability to make clutch plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "02:48",
+      "summary_phrase": "Erik Spoelstra on the conditioning similarities between Klay Thompson and Ray Allen",
+      "names_mentioned": [
+        "Klay Thompson",
+        "Ray Allen",
+        "Stephen Curry"
+      ],
+      "excerpt": "The ability to run forever. Klay is getting his legs under him and he has really been working.",
+      "quote": "The ability to run forever. Klay is getting his legs under him and he has really been working on strengthening and conditioning. If you just watch some of the highlights from either one of those guys fully in their prime, they were logging more miles than anybody in the league. I mean Klay and Steph were doing that for Golden State and that is the way Ray used to play. He would just windshield wipe from one side of the floor to the other. The level of difficulty of shot making coming off full speed screens, there is just not a lot of guys that can do that.",
+      "text_blocks": [],
+      "start_seconds": 168,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Erik Spoelstra compares Klay Thompson to Ray Allen: The level of difficulty of shot making coming off full speed screens, there is just not a lot of guys that can do that.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Klay Thompson",
+          "Ray Allen",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "MIA",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra compares the conditioning and playing style of Klay Thompson to Ray Allen and Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "04:25",
+      "summary_phrase": "Erik Spoelstra on the challenges of international players missing World Cup windows",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "It feels like that they are missing great moments. You want all the best players out there.",
+      "quote": "It feels like that they are missing great moments. You want all the best players out there and that is not taking away from anything of the guys that play, but that is happening to everybody. None of the best players in the world are playing for their teams and that is disappointing. I think the fans would love to see it. The tournaments are harrowing. They really are. They are so competitive. It is a different brand of basketball. That is why it is always important to try to get and gain experience from these tournaments, from the World Cup, translate that to the Olympics, because it is a different game.",
+      "text_blocks": [],
+      "start_seconds": 265,
+      "end_seconds": 308,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Erik Spoelstra on international basketball: It feels like they are missing great moments. You want all the best players out there.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra shares his thoughts on international players missing World Cup windows and the importance of tournament experience.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "06:59",
+      "summary_phrase": "Erik Spoelstra on the analytics-driven identity of the Atlanta Hawks",
+      "names_mentioned": [],
+      "excerpt": "They are the analytics team. They really are. They beat you on possessions.",
+      "quote": "You look at their blueprint, whether it is by design or not, I am sure it is. They are the analytics team. They really are. They beat you on possessions, they beat you at the three-point line, or try to beat you in these areas where the math just won't add up. The second chance opportunities, they pounded two of the better rebounding teams in this league. Getting 30 second chance points, I thought it was a misprint against the Knicks and then 27 against Detroit. Their perimeter players are crashing.",
+      "text_blocks": [],
+      "start_seconds": 419,
+      "end_seconds": 454,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Erik Spoelstra on the Hawks: They are the analytics team. They beat you on possessions, they beat you at the three-point line, or try to beat you in these areas where the math just won't add up.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA",
+          "ATL",
+          "NYK",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra analyzes the analytics-driven playstyle and rebounding success of the Atlanta Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "08:20",
+      "summary_phrase": "Erik Spoelstra on the importance of offensive versatility in clutch situations",
+      "names_mentioned": [
+        "Bam Adebayo",
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "It is all about the diversity of your menu and can you access different parts of the game.",
+      "quote": "It is all about the diversity of your menu and can you access different parts of the game based on what may be needed at that point of the game. Maybe if this game is close tonight, maybe we go to that, maybe we don't. But you want to have as much versatility offensively and we are developing that so much more than where we were three weeks ago where it was pretty obvious what we were trying to do. Since then, in all these clutch games, we have actually accessed different parts of the menu in each game.",
+      "text_blocks": [],
+      "start_seconds": 500,
+      "end_seconds": 538,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Erik Spoelstra on offensive strategy: It is all about the diversity of your menu and can you access different parts of the game based on what may be needed.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra explains the importance of offensive versatility and having a diverse menu of plays in clutch situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "10:35",
+      "summary_phrase": "Erik Spoelstra on Miami hosting the 2028 NBA All-Star Game",
+      "names_mentioned": [
+        "Pat Riley"
+      ],
+      "excerpt": "It is really exciting. I think the city of Miami is just really blooming right now.",
+      "quote": "It is really exciting. I think the city of Miami is just really blooming right now, booming right now. And we feel like our organization is booming and blooming right now. It has already been an exciting start to the season and that GTA night was really fun to be a part of. We are an event town, we are an event organization. We want to be the leaders in that. It is a blessing and also really enjoyable to be part of an organization like this.",
+      "text_blocks": [],
+      "start_seconds": 635,
+      "end_seconds": 668,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Erik Spoelstra on Miami hosting the 2028 All-Star Game: We are an event town, we are an event organization. We want to be the leaders in that.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra expresses excitement about Miami hosting the 2028 NBA All-Star Game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "VBVbFSDdoLY",
+  "url": "https://www.youtube.com/watch?v=VBVbFSDdoLY",
+  "channel_team": "Miami Heat",
+  "published": "2026-12-01T23:15:35Z",
+  "duration_seconds": 701,
+  "processed_at": "2026-12-02T12:30:19Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

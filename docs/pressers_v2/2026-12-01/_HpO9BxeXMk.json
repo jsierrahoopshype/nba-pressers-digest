@@ -1,0 +1,237 @@
+{
+  "video_title": "Scottie Barnes | Post Game vs Houston Rockets | December 01, 2026",
+  "speakers_seen": [
+    "Scottie Barnes",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Scottie Barnes",
+      "timestamp": "00:00",
+      "summary_phrase": "Scottie Barnes discusses his knee injury during the game",
+      "names_mentioned": [],
+      "excerpt": "I felt like I had a straight leg fell. I was scared.",
+      "quote": "It was pretty solid. I felt like I had a straight leg fell. I was scared. Anytime I pretty much get hurt, I get a little shaken up. We'll see how it feels tomorrow. I'm not feeling too much pain right now though.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 17,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "Scottie Barnes says he felt scared after his knee injury tonight. He is not feeling much pain right now but will see how it feels tomorrow.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Scottie Barnes describes his knee injury sustained during the game against the Houston Rockets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified speaker",
+        "Scottie Barnes"
+      ],
+      "timestamp": "00:27",
+      "summary_phrase": "Scottie Barnes addresses the officiating and his physical play",
+      "names_mentioned": [
+        "Dillon Brooks",
+        "Kevin Durant",
+        "Jamal Murray",
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "The numbers do look kind of crazy, I'm not going to lie.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You play a physical brand of basketball, you're attacking like we've never seen. Dillon Brooks was just in here, obviously, gets like this maybe once a year, gets pretty upset about the whistle that you didn't get. What do you think about that and did you feel like Dillon Brooks got a point?"
+        },
+        {
+          "speaker": "Scottie Barnes",
+          "text": "The numbers do look kind of crazy, I'm not going to lie. Dillon Brooks said it, man, to be honest. I don't know if I can say much after that."
+        }
+      ],
+      "start_seconds": 27,
+      "end_seconds": 59,
+      "speaker_confidence": "inferred",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Scottie Barnes reacts to Dillon Brooks complaining about the officiating. When asked if Brooks had a point about the free throw numbers, Barnes said the numbers look crazy and he does not know if he can say much after that.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dillon Brooks"
+        ],
+        "teams": [
+          "TOR",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes reacts to comments made by Dillon Brooks regarding the officiating during their game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified reporter",
+        "Scottie Barnes"
+      ],
+      "timestamp": "01:10",
+      "summary_phrase": "Scottie Barnes on his offensive role and free throw shooting",
+      "names_mentioned": [
+        "Kevin Durant",
+        "Jamal Murray",
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "I'm just trying to play the game and help our team win.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "The way you're scoring, you're in that echelon of Kevin Durant, Jamal Murray, Shai Gilgeous-Alexander, and they get to the line a lot. Is there something you feel you can learn or need to do to add a higher free throw total to your practice?"
+        },
+        {
+          "speaker": "Scottie Barnes",
+          "text": "I'm just trying to play the game and help our team win. So whatever that is, if I don't get it, I'm just going to keep trying to play through it and figure out ways to keep attacking, keep being aggressive."
+        }
+      ],
+      "start_seconds": 70,
+      "end_seconds": 103,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on his approach to drawing fouls and getting to the free throw line. He says he is just trying to play the game and help the team win regardless of the whistle.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevin Durant",
+          "Jamal Murray",
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes is asked about his offensive playstyle and free throw rate in comparison to other star players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified reporter",
+        "Scottie Barnes"
+      ],
+      "timestamp": "01:56",
+      "summary_phrase": "Scottie Barnes on the Rockets' double-big lineup adjustment",
+      "names_mentioned": [
+        "Kevin Durant"
+      ],
+      "excerpt": "We had some turnovers, let them some transition buckets.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What was it about the double-big lineup that they went to in the third quarter where Kevin Durant was able to get a couple good shots off that affected you all tonight?"
+        },
+        {
+          "speaker": "Scottie Barnes",
+          "text": "We had some turnovers, let them some transition buckets. We helped some, he got some threes. I think he got a transition three, he got to the free throw line a couple times off the threes. Just got to be more solid, get back in transition, load up our defense."
+        }
+      ],
+      "start_seconds": 116,
+      "end_seconds": 148,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Scottie Barnes breaks down the defensive struggles against the Rockets double big lineup. He says the team needs to be more solid and get back in transition to prevent easy buckets.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevin Durant"
+        ],
+        "teams": [
+          "TOR",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes explains how the Rockets' defensive adjustments and transition play impacted the Raptors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified speaker",
+        "Scottie Barnes"
+      ],
+      "timestamp": "02:28",
+      "summary_phrase": "Scottie Barnes on his performance despite the injury",
+      "names_mentioned": [],
+      "excerpt": "I definitely think I could have, after I came back in, I know I could have.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Earlier in the night, you get injured, you just continue to succeed. This was your fifth game with more than 30 points. Despite the loss, can you just put into words how you're still able to kind of get to that next level and show up?"
+        },
+        {
+          "speaker": "Scottie Barnes",
+          "text": "I definitely think I could have, after I came back in, I know I could have had a little dry spell. On that, I think I did a good job of just trying to be aggressive, put pressure on the rim, and just put my head down and just try to attack. We needed buckets to score, just trying to keep us in the game."
+        }
+      ],
+      "start_seconds": 148,
+      "end_seconds": 191,
+      "speaker_confidence": "inferred",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Scottie Barnes on his mindset after returning from his injury. He says he focused on being aggressive and putting pressure on the rim to keep the team in the game.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes reflects on his ability to remain aggressive and score points after returning from his injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "_HpO9BxeXMk",
+  "url": "https://www.youtube.com/watch?v=_HpO9BxeXMk",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-02T05:18:39Z",
+  "duration_seconds": 211,
+  "processed_at": "2026-12-02T12:28:33Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

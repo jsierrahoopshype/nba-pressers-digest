@@ -1,0 +1,168 @@
+{
+  "video_title": "“We Have A Great Team.“ | Jonathan Kuminga Postgame Sound | 12.01.26",
+  "speakers_seen": [
+    "Jonathan Kuminga"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jonathan Kuminga",
+      "timestamp": "00:00",
+      "summary_phrase": "Jonathan Kuminga on the depth and versatility of the Timberwolves roster",
+      "names_mentioned": [],
+      "excerpt": "We have all these guys that could play on both ends, and I think overall, just the contribution.",
+      "quote": "We have a great team. We have all these guys that could play on both ends, and I think overall, just the contribution of these guys that are coming off the bench, going out there and playing, I think that's what's been carrying over.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 17,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jonathan Kuminga on the Timberwolves depth: We have a great team. We have all these guys that could play on both ends and the contribution of the guys coming off the bench is what has been carrying over.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga discusses the depth and versatility of the Timberwolves roster following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jonathan Kuminga",
+      "timestamp": "00:43",
+      "summary_phrase": "Jonathan Kuminga on the challenge of defending against elite players",
+      "names_mentioned": [],
+      "excerpt": "It's a challenge. He's one of the good players in this league, so you got to stay disciplined.",
+      "quote": "It's a challenge. He's one of the good players in this league, so you got to stay disciplined with him, show hands. He's a very strong guy. When it comes downhill, full speed, it's not that easy to deal with. I can't do it all by myself, and that's why I got the guys back there helping me as much as they can.",
+      "verbatim_original_language": "",
+      "start_seconds": 43,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Defending elite players is a challenge says Jonathan Kuminga. He notes that when they come downhill at full speed it is not easy to deal with and he relies on his teammates for help.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga explains the difficulty of defending elite players and the importance of team help defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jonathan Kuminga",
+      "timestamp": "01:37",
+      "summary_phrase": "Jonathan Kuminga on maintaining composure while defending aggressive opponents",
+      "names_mentioned": [],
+      "excerpt": "I get hit as much as anybody in this league. I don't shoot threes all the time.",
+      "quote": "I get hit as much as anybody in this league. I keep explaining to them, I don't shoot threes all the time. My strength is going downhill and playing and defending as much as I can. I would shoot when I'm open, but most of the time I get hit in the paint. Sometimes it don't look like I'm getting hit because I'm trying to go finish strong.",
+      "verbatim_original_language": "",
+      "start_seconds": 97,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Jonathan Kuminga says he gets hit as much as anybody in the league. He explains that because he tries to finish strong in the paint, the contact often does not look like a foul to the officials.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga addresses the physical nature of his playstyle and the lack of foul calls he receives in the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jonathan Kuminga",
+      "timestamp": "02:52",
+      "summary_phrase": "Jonathan Kuminga on the importance of offensive rebounding to team success",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "I think that's what we're trying to establish as much as we can.",
+      "quote": "I think that's what we're trying to establish as much as we can because the last couple games were not that good, and I think off the gate, you got Rudy and Trey, they're all crashing all the time. We wouldn't win this game without them having that type of energy, because we feed off energy on this team.",
+      "verbatim_original_language": "",
+      "start_seconds": 172,
+      "end_seconds": 195,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jonathan Kuminga credits Rudy Gobert and Trey Murphy for their offensive rebounding energy. He says the team would not have won without that effort on the glass.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert",
+          "Trey Murphy III"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jonathan Kuminga highlights the importance of offensive rebounding from teammates Rudy Gobert and Trey Murphy III to the team's success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jonathan Kuminga",
+      "timestamp": "04:30",
+      "summary_phrase": "Jonathan Kuminga on the team's collective 'next man up' mentality",
+      "names_mentioned": [],
+      "excerpt": "I think if you just see us as a group of guys that are all put together.",
+      "quote": "I think if you just see us as a group of guys that are all put together, I think everybody could play, everybody could defend, everybody could play offense. We're trying to accomplish something. That's a long way to go, but we're all trying to win. I think we have a bunch of winners that really wants to win.",
+      "verbatim_original_language": "",
+      "start_seconds": 270,
+      "end_seconds": 293,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jonathan Kuminga on the Timberwolves mindset: We have a bunch of winners that really want to win. Everyone on this roster can play and defend and we are all trying to accomplish something together.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga reflects on the team's collective mentality and their shared goal of winning.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "h5Hphba6jZo",
+  "url": "https://www.youtube.com/watch?v=h5Hphba6jZo",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-02T07:44:52Z",
+  "duration_seconds": 339,
+  "processed_at": "2026-12-02T12:27:52Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

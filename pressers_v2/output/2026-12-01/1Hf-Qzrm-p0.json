@@ -1,0 +1,230 @@
+{
+  "video_title": "Davion Mitchell Post-Game Interview vs Hawks | 12/01/2026",
+  "speakers_seen": [
+    "Davion Mitchell"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Davion Mitchell",
+      "timestamp": "00:19",
+      "summary_phrase": "Davion Mitchell on the importance of defensive intensity in close games",
+      "names_mentioned": [
+        "Giannis Antetokounmpo",
+        "Clint Capela"
+      ],
+      "excerpt": "I don't think we can hang our hat on just trying to outscore people.",
+      "quote": "I mean, shots go in. We have turnovers, they are a really good disruptive team. I don't think we can hang our hat on just trying to outscore people. I think that our calm, despite the shots we create, the shots that Giannis Antetokounmpo creates, Clint Capela creates, everyone creates, we just make the right shots. We shoot the right shots, and if they go in, they go in, if they don't, we have to hang our hat on defense.",
+      "text_blocks": [],
+      "start_seconds": 19,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Davion Mitchell says the team cannot rely on outscoring opponents and must hang their hat on defense to win close games",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Clint Capela"
+        ],
+        "teams": [
+          "MIL",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Davion Mitchell discusses the team's defensive strategy and the importance of making the right shots during a post-game interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Davion Mitchell",
+      "timestamp": "01:37",
+      "summary_phrase": "Davion Mitchell on learning from the leadership of Giannis Antetokounmpo",
+      "names_mentioned": [
+        "Giannis Antetokounmpo",
+        "Clint Capela"
+      ],
+      "excerpt": "Especially Giannis's mentality, you learn a lot from it, how focused he is.",
+      "quote": "It is fun. You learn a lot from it. Especially Giannis's mentality, you learn a lot from it, how focused he is, and how just intentional on detail he is. He is a leader out there. So it is just fun to play with them, but also it just makes us really dangerous because everyone knows they are great too, especially Clint Capela creating so many disadvantages. You don't understand that even if he misses the shot, we have good rebounders because they are trying to jump out on Clint Capela and we have Bam and Giannis getting the rebound probably most of the time.",
+      "text_blocks": [],
+      "start_seconds": 97,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Davion Mitchell on playing with Giannis Antetokounmpo and Clint Capela: It makes the team really dangerous because everyone knows they are great",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Clint Capela",
+          "Bam Adebayo"
+        ],
+        "teams": [
+          "MIL",
+          "ATL",
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Davion Mitchell describes the experience of playing with and learning from the leadership and mentality of Giannis Antetokounmpo and Clint Capela.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Davion Mitchell",
+      "timestamp": "02:26",
+      "summary_phrase": "Davion Mitchell on the team's collective defensive effort and physicality",
+      "names_mentioned": [],
+      "excerpt": "We rotated, trying to take charges, we just there for each other.",
+      "quote": "They just made some tough shots, and we have to live with that, tip our hat off to them. But we rotated, trying to take charges, we just there for each other. It wasn't like no miscommunications. A lot, obviously, there is going to be some, a little bit, but it wasn't like over and over. I think that we was physical, obviously they scored 100 points, I think we did a really good job on that.",
+      "text_blocks": [],
+      "start_seconds": 146,
+      "end_seconds": 176,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Davion Mitchell says the team was physical and there were not many miscommunications on defense despite the opponent scoring 100 points",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Davion Mitchell reflects on the team's defensive physicality and communication during their game against the Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Davion Mitchell",
+      "timestamp": "03:14",
+      "summary_phrase": "Davion Mitchell on Giannis Antetokounmpo's defensive impact and rebounding",
+      "names_mentioned": [
+        "Giannis Antetokounmpo",
+        "Bam Adebayo",
+        "Nick Richards",
+        "Walker Kessler"
+      ],
+      "excerpt": "He has a knack for just getting all the offensive rebounds around the rim.",
+      "quote": "The screen where Giannis rolls to the rim, he creates so much when he rolls hard. I thought the ball fake was going to get him, and it kind of did. He blocked it and Giannis is there, just, I mean, because he has a knack for just getting all the offensive rebounds around the rim, him just being aggressive. And defensively, he sat down, that's what great do, they play both sides of the ball. I think that he just did a really good job there, but throughout the game he was doing a really good job just helping his teammates and playing defense. Then on the other side, Giannis being able to switch and kind of close out the game going in that ISO against Nick Richards and Walker Kessler.",
+      "text_blocks": [],
+      "start_seconds": 194,
+      "end_seconds": 245,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Davion Mitchell praises Giannis Antetokounmpo for playing both sides of the ball and his ability to switch and close out games",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Nick Richards",
+          "Walker Kessler"
+        ],
+        "teams": [
+          "MIL",
+          "CHA",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Davion Mitchell breaks down Giannis Antetokounmpo's impact on both ends of the floor, including his defensive switches against specific opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Davion Mitchell",
+      "timestamp": "04:05",
+      "summary_phrase": "Davion Mitchell on Bam Adebayo's leadership and defensive presence",
+      "names_mentioned": [
+        "Bam Adebayo"
+      ],
+      "excerpt": "Him being a leader on the back end, him going for offensive rebounding.",
+      "quote": "Obviously, I think Bam just talking, him being a leader on the back end, him going for offensive rebounding, and him being physical in the paint where they got to double him and we get advantages by on the two-on-one back side, we do a lot of times with that. His presence, him just being aggressive, just makes us a better team. I think that every time they double, and it is always going to be five-on-four the whole time. So I think that he does a really good job with that and obviously Giannis is just a force of nature throughout the whole game.",
+      "text_blocks": [],
+      "start_seconds": 245,
+      "end_seconds": 285,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Davion Mitchell highlights Bam Adebayo as a leader on the back end and says his presence makes the team better",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bam Adebayo",
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MIA",
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Davion Mitchell explains how Bam Adebayo's leadership and physical presence in the paint create offensive advantages for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Davion Mitchell",
+      "timestamp": "05:00",
+      "summary_phrase": "Davion Mitchell on the team's goal to play in transition",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "Our goal is to try to get 30 plus in transition every game.",
+      "quote": "Our goal is to try to get 30 plus in transition every game. And those plays where it is a miss and he is kind of up a little bit and I can pitch it ahead, it is automatically going to be a transition. They are going to swarm, he is going to make the right plays, he is going to dunk it, honestly. So I mean that is our goal. We want to play in transition, and I think a little bit tonight they kind of slowed us down, especially, I think that they did a really good job of just like finding me because especially when they were missing shots, just not letting me get the ball because obviously when I get the ball we get in transition.",
+      "text_blocks": [],
+      "start_seconds": 300,
+      "end_seconds": 350,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Davion Mitchell reveals the team goal is to get 30 plus points in transition every game",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Davion Mitchell discusses the team's offensive goal of generating transition points and how the Hawks attempted to slow them down.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "1Hf-Qzrm-p0",
+  "url": "https://www.youtube.com/watch?v=1Hf-Qzrm-p0",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-02T03:53:56Z",
+  "duration_seconds": 438,
+  "processed_at": "2026-12-02T12:29:20Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

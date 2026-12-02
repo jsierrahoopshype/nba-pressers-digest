@@ -1,0 +1,189 @@
+{
+  "video_title": "Clippers vs. Suns | Postgame Interviews | Dec. 1, 2026 | LA Clippers",
+  "speakers_seen": [
+    "Tyronn Lue",
+    "Darius Garland"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:02",
+      "summary_phrase": "Tyronn Lue on the Clippers' mental toughness against the Suns",
+      "names_mentioned": [],
+      "excerpt": "just had to stay mentally strong, mentally tough, and a team like this they're going to make a run",
+      "quote": "How we kept our composure, having a big lead again, they came back to tie it up or even go up two, I can't remember, and then just staying the course. Just staying with it and just had to stay mentally strong, mentally tough, and a team like this they're going to make a run, so they're at home and so we had to just take care of business and I thought our guys really buckled down and got the win for us tonight.",
+      "text_blocks": [],
+      "start_seconds": 2,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyronn Lue credited the Clippers for staying mentally tough and composed after the Suns made a late run to take the lead in tonight's game.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue discusses the team's mental toughness during the Clippers' win against the Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:34",
+      "summary_phrase": "Tyronn Lue praises Darius Garland's late-game performance",
+      "names_mentioned": [
+        "Darius Garland"
+      ],
+      "excerpt": "I thought DG was great down the stretch, two big threes, floater, couple good passes",
+      "quote": "I thought DG was great down the stretch, two big threes, floater, couple good passes. I thought it was huge down the stretch for us.",
+      "text_blocks": [],
+      "start_seconds": 34,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Tyronn Lue praised Darius Garland for his clutch performance down the stretch, highlighting two big threes and his ability to get to his spots.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tyronn Lue praises Darius Garland for his performance in the closing minutes of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:48",
+      "summary_phrase": "Tyronn Lue on Darius Garland's spacing and offensive role",
+      "names_mentioned": [
+        "Darius Garland",
+        "Brook Lopez",
+        "Baba",
+        "Isaiah"
+      ],
+      "excerpt": "having more space, more spacing. I thought we opened it up a little bit by adjusting to Brook popping",
+      "quote": "Having more space, more spacing. I thought we opened it up a little bit by adjusting to Brook popping in the second half, gave him more room and then when Baba and Isaiah came in, I thought the roll really allowed him to get downhill and get to his spots and so that was good for us.",
+      "text_blocks": [],
+      "start_seconds": 48,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyronn Lue explained that offensive adjustments, including better spacing and rolling actions, were key to helping Darius Garland get downhill tonight.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Garland",
+          "Brook Lopez",
+          "Brandon Boston Jr.",
+          "Isaiah Hartenstein"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tyronn Lue explains how tactical adjustments created better spacing for Darius Garland to operate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyronn Lue",
+      "timestamp": "01:36",
+      "summary_phrase": "Tyronn Lue evaluates Brandon Boston Jr.'s rhythm and playmaking",
+      "names_mentioned": [
+        "Brandon Boston Jr."
+      ],
+      "excerpt": "he got to his spots and he missed some shots that he normally makes",
+      "quote": "He got to his spots and he missed some shots that he normally makes and he came to me and said, 'Ty, I ain't going to keep missing those.' I said, 'I know, I understand.' And just with more pace, I thought he got to his spots with more pace and then just, he's an elite passer. He can see over the defense, he can make the right read in the right plays and I thought he did it all night long.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tyronn Lue on Brandon Boston Jr: He missed some shots he normally makes, but his pace and elite passing ability allowed him to make the right reads all night.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Brandon Boston Jr."
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tyronn Lue evaluates Brandon Boston Jr.'s playmaking ability and his rhythm throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darius Garland",
+      "timestamp": "02:41",
+      "summary_phrase": "Darius Garland maintains faith in the team's development process",
+      "names_mentioned": [],
+      "excerpt": "no matter the result, I always have faith in what's going to turn out for what we got going on",
+      "quote": "No matter the result, I always have faith in what's going to turn out for what we got going on. We all knew, all new teammates, so it's going to take some time to figure it out, but we put some things on display tonight that we can do over and over and we can build on.",
+      "text_blocks": [],
+      "start_seconds": 161,
+      "end_seconds": 183,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Darius Garland says the team is still learning to play together but believes they showed enough tonight to build on as they continue to develop.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darius Garland reflects on the team's chemistry and development process following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "4LaH4gD6Ysk",
+  "url": "https://www.youtube.com/watch?v=4LaH4gD6Ysk",
+  "channel_team": "LA Clippers",
+  "published": "2026-12-02T06:51:25Z",
+  "duration_seconds": 184,
+  "processed_at": "2026-12-02T12:28:04Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

@@ -1,0 +1,260 @@
+{
+  "video_title": "Klay Thompson Talks Miami Heat Win v Hawks, Nearing Ray Allen, Loves Playing w/ Giannis and for Spo",
+  "speakers_seen": [
+    "Klay Thompson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Klay Thompson",
+      "timestamp": "00:05",
+      "summary_phrase": "Klay Thompson on the team's chemistry and goals",
+      "names_mentioned": [],
+      "excerpt": "I think our chemistry gets better with each week that passes.",
+      "quote": "I did see it coming, it's all of the above. We are only a quarter way through the season, none of us are content. We have really big goals, but we are taking it week by week and I think our chemistry gets better with each week that passes.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 24,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Klay Thompson says the Heat are not content a quarter of the way through the season and are focused on taking things week by week as their chemistry continues to improve.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Klay Thompson discusses the team's current progress and chemistry early in the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Klay Thompson",
+      "timestamp": "00:48",
+      "summary_phrase": "Klay Thompson on his admiration for Ray Allen and Reggie Miller",
+      "names_mentioned": [
+        "Ray Allen",
+        "Reggie Miller"
+      ],
+      "excerpt": "Ray Allen is the greatest shooter that I ever seen when I was growing up.",
+      "quote": "Ray Allen is the greatest shooter that I ever seen when I was growing up watching NBA basketball. It was him and Reggie Miller who I really molded my game after, so to be in the same conversation as those two is really a dream come true.",
+      "text_blocks": [],
+      "start_seconds": 48,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Klay Thompson says being in the same conversation as Ray Allen and Reggie Miller is a dream come true. He credits both legends for helping him mold his game growing up.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ray Allen",
+          "Reggie Miller"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Klay Thompson reflects on his admiration for Ray Allen and Reggie Miller as influences on his game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Klay Thompson",
+      "timestamp": "01:14",
+      "summary_phrase": "Klay Thompson on the importance of winning with defense",
+      "names_mentioned": [
+        "Davion Mitchell",
+        "Bam Adebayo",
+        "Giannis Antetokounmpo",
+        "Andrew Wiggins"
+      ],
+      "excerpt": "I tell the guys every day you got to win ugly in this league.",
+      "quote": "I tell the guys every day you got to win ugly in this league. There can be nights where you shoot the ball inefficiently from the field, but you can always control your effort on that side of the ball. We got some really great all-world defenders. Between Davion, Bam, and Giannis and then throwing in Pella and Wiggins, so many great long active guys who can make a difference nightly.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Klay Thompson emphasizes the importance of winning with defense. He says you have to win ugly in this league and notes the team has great long active guys who can make a difference nightly.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Davion Mitchell",
+          "Bam Adebayo",
+          "Giannis Antetokounmpo",
+          "Pella",
+          "Andrew Wiggins"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Klay Thompson emphasizes the importance of defensive effort and praises his teammates' defensive capabilities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Klay Thompson",
+      "timestamp": "01:52",
+      "summary_phrase": "Klay Thompson on Giannis Antetokounmpo's performance",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "He is one of the greatest interior scorers I have ever seen.",
+      "quote": "Just how great he is when he gets near the rim. He is one of the greatest interior scorers I have ever seen and he made some really great shots on the perimeter. We are such so lucky to have Giannis on our team. He is such a hard worker and that trickles down to every person in the organization.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 135,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Klay Thompson calls Giannis Antetokounmpo one of the greatest interior scorers he has ever seen and says the team is lucky to have his work ethic trickling down to everyone in the organization.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Klay Thompson praises Giannis Antetokounmpo for his interior scoring ability and work ethic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Klay Thompson",
+      "timestamp": "02:37",
+      "summary_phrase": "Klay Thompson on the benefits of playing with Giannis and Bam",
+      "names_mentioned": [
+        "Giannis Antetokounmpo",
+        "Bam Adebayo"
+      ],
+      "excerpt": "They both get me wide open looks.",
+      "quote": "It is amazing. They both get me wide open looks and then when their defender jumps out, it is an easy pocket pass and then it is just the domino effect of finding the open player. Those guys are so good in the paint that one of us on the perimeter is going to be the beneficiary of that.",
+      "text_blocks": [],
+      "start_seconds": 157,
+      "end_seconds": 180,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Klay Thompson explains how playing with Giannis and Bam creates a domino effect for the offense, noting that their gravity in the paint consistently leads to wide open looks for perimeter players.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Bam Adebayo"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Klay Thompson explains how playing alongside Giannis Antetokounmpo and Bam Adebayo creates open scoring opportunities for him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Klay Thompson",
+      "timestamp": "04:00",
+      "summary_phrase": "Klay Thompson on Erik Spoelstra's coaching style",
+      "names_mentioned": [
+        "Erik Spoelstra"
+      ],
+      "excerpt": "Spo is an amazing communicator. He is clear with his messaging with his schemes.",
+      "quote": "Spo is an amazing communicator. He is clear with his messaging with his schemes and he has been awesome to play for. I see why he was named one of the top 15 coaches in NBA history. He has really earned the respect I think from his peers around the league.",
+      "text_blocks": [],
+      "start_seconds": 240,
+      "end_seconds": 260,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Klay Thompson praises Erik Spoelstra as an amazing communicator, saying he understands why Spoelstra was named one of the top 15 coaches in NBA history.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Erik Spoelstra"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Klay Thompson shares his thoughts on playing for head coach Erik Spoelstra.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Klay Thompson",
+      "timestamp": "04:29",
+      "summary_phrase": "Klay Thompson on his recovery and return to form",
+      "names_mentioned": [],
+      "excerpt": "I knew that I had a chance to bounce back and play meaningful basketball again.",
+      "quote": "There are so many athletes who have been through similar situations like myself and I couldn't feel sorry for myself because I knew that I had a chance to bounce back and play meaningful basketball again. There were really hard times, I can't lie to you where I did feel sorry for myself, but I kept that at every day and I am still hooping at a high level in year 16.",
+      "text_blocks": [],
+      "start_seconds": 269,
+      "end_seconds": 297,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 8,
+      "social_post": "Klay Thompson opens up on his recovery journey, admitting there were hard times where he felt sorry for himself but he kept working and is proud to still be hooping at a high level in year 16.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Klay Thompson reflects on his recovery process and his ability to continue playing at a high level in his 16th season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "cxe3yBLEdTU",
+  "url": "https://www.youtube.com/watch?v=cxe3yBLEdTU",
+  "channel_team": "Miami Heat",
+  "published": "2026-12-02T04:25:26Z",
+  "duration_seconds": 311,
+  "processed_at": "2026-12-02T12:28:48Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

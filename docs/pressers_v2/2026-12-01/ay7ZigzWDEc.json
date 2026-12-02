@@ -1,0 +1,114 @@
+{
+  "video_title": "Giannis Antetokounmpo Talks Miami Heat v Hawks, Praises Klay Thompson Nearing Ray Allen, 0-4 Mindset",
+  "speakers_seen": [
+    "Giannis Antetokounmpo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "02:37",
+      "summary_phrase": "Giannis Antetokounmpo on playing alongside teammate Klay Thompson",
+      "names_mentioned": [
+        "Klay Thompson",
+        "Ray Allen"
+      ],
+      "excerpt": "I'm happy that I'm his teammate. I grew up watching him play when I came to the NBA.",
+      "quote": "I'm happy that I'm his teammate. I grew up watching him play when I came to the NBA. He knew the Golden State era and dynasty, and just to be able to be a part of his legacy, part of his journey, it feels good. He's one of those guys that just makes the game easier for us. There's going to be some times we get stuck offensively, he just comes off a pin down and knocks down a shot and it just gets us going. He's probably in the best shape of his career. You guys see how he's running, you see how he's shooting shot after shot after shot. So we need him to keep on being aggressive and hopefully next game he can break the record. He probably will break the record next game.",
+      "verbatim_original_language": "",
+      "start_seconds": 157,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Giannis Antetokounmpo says Klay Thompson is in the best shape of his career and believes he will break the Ray Allen record next game. He adds that having Klay as a teammate makes the game much easier for the rest of the squad.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Klay Thompson"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Giannis Antetokounmpo discusses his experience playing alongside Klay Thompson and praises his current physical conditioning and shooting ability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "05:30",
+      "summary_phrase": "Giannis Antetokounmpo on the importance of team culture after 0-4 start",
+      "names_mentioned": [],
+      "excerpt": "The culture that we built, our training camp, we were really, really good.",
+      "quote": "The culture that we built, our training camp, we were really, really good. We worked hard, we played with one another, we played the right way. The season started and we weren't able to score over 100. We were scoring 105, 100 points, and it did not look the same. You tend to not panic, you kind of worry, but at the end of the day you fall back to the work that we've put in.",
+      "verbatim_original_language": "",
+      "start_seconds": 330,
+      "end_seconds": 359,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Giannis Antetokounmpo on the team starting 0-4 and struggling to score. He admits that while you tend to worry when things do not look the same as training camp, the team is focused on falling back on the work they have put in.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo reflects on the team's offensive struggles following an 0-4 start to the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "06:39",
+      "summary_phrase": "Giannis Antetokounmpo on maintaining a desperate mindset throughout the season",
+      "names_mentioned": [],
+      "excerpt": "We remember that feeling, we got to stay desperate, that's the most important thing.",
+      "quote": "As a team, we don't want to be there. Obviously, we're not going to win every game. We might lose two in a row, three in a row, four in a row, whatever, but we remember that feeling. We got to stay desperate, that's the most important thing.",
+      "verbatim_original_language": "",
+      "start_seconds": 399,
+      "end_seconds": 417,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Giannis Antetokounmpo says the team needs to stay desperate throughout the season. He acknowledges they will not win every game but emphasizes that remembering the feeling of losing streaks is key to their mindset.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo explains the importance of maintaining a desperate mindset to improve the team's performance after early season losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "ay7ZigzWDEc",
+  "url": "https://www.youtube.com/watch?v=ay7ZigzWDEc",
+  "channel_team": "Miami Heat",
+  "published": "2026-12-02T04:17:14Z",
+  "duration_seconds": 482,
+  "processed_at": "2026-12-02T12:28:58Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

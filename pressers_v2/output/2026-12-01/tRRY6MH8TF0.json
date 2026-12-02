@@ -1,0 +1,154 @@
+{
+  "video_title": "How Charles Bassey takes advantage of starting Warriors role | NBC Sports BA",
+  "speakers_seen": [
+    "Charles Bassey",
+    "Kerith Burke"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Charles Bassey",
+      "speakers": [
+        "Unidentified reporter",
+        "Charles Bassey"
+      ],
+      "timestamp": "00:25",
+      "summary_phrase": "Charles Bassey on his opportunity as a Golden State starter",
+      "names_mentioned": [
+        "Charles Bassey",
+        "Kerith Burke"
+      ],
+      "excerpt": "I never know how long I'm going to keep starting for, but as long as I keep starting",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Charles, in your seven straight games as a starter, you're getting 24 minutes a game, 67% from the field. What do you think about this opportunity that you have?"
+        },
+        {
+          "speaker": "Charles Bassey",
+          "text": "It's a great opportunity, it's a big one. I'm using it to my advantage. I was telling one of my teammates yesterday, I just got to do everything I got to do. I never know how long I'm going to keep starting for, but as long as I keep starting, I'm just going to keep giving my heart to the team."
+        }
+      ],
+      "start_seconds": 25,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Charles Bassey on his current starting role with the Warriors: I never know how long I am going to keep starting for, but as long as I keep starting, I am just going to keep giving my heart to the team.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Charles Bassey discusses his mindset regarding his current role as a starter for the Golden State Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Charles Bassey",
+      "speakers": [
+        "Unidentified reporter",
+        "Charles Bassey"
+      ],
+      "timestamp": "00:53",
+      "summary_phrase": "Charles Bassey on his connection to fans in Nigeria",
+      "names_mentioned": [
+        "Charles Bassey",
+        "Kerith Burke"
+      ],
+      "excerpt": "They watch my game every time, even when they post my highlights and stuff like that.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "It feels like your whole story is one of opportunity, coming from Lagos, Nigeria. And as basketball tries to expand its footprints in Africa and beyond, are you hearing from people back home watching you?"
+        },
+        {
+          "speaker": "Charles Bassey",
+          "text": "Oh yeah, of course. You know, that WhatsApp video call every game, after the game, WhatsApp text and stuff like that. Yeah, they watch my game every time, even when they post my highlights and stuff like that. It's a testament to what I'm doing out here."
+        }
+      ],
+      "start_seconds": 53,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Charles Bassey says he stays connected with fans back home in Nigeria through WhatsApp after every game: They watch my game every time, even when they post my highlights and stuff like that. It is a testament to what I am doing out here.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Charles Bassey describes the support he receives from people in Nigeria who watch his games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Charles Bassey",
+      "speakers": [
+        "Unidentified reporter",
+        "Charles Bassey"
+      ],
+      "timestamp": "01:40",
+      "summary_phrase": "Charles Bassey on his focus during the upcoming schedule",
+      "names_mentioned": [
+        "Charles Bassey",
+        "Kerith Burke"
+      ],
+      "excerpt": "I'm probably going to watch most of my game film, see what I could get better on.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "After this game, it's an interesting stretch on the schedule. It's two games in nine days, which means lots of time to practice, lots of time to rest. What do you want to work on?"
+        },
+        {
+          "speaker": "Charles Bassey",
+          "text": "Obviously, for me, I'm probably going to watch most of my game film. I'm going to watch bits and pieces of that and see what I could get better on with this stretch of nine days. I know we play New Orleans next week, probably see what I got to get better on, get more of my shooting in, and just get better."
+        }
+      ],
+      "start_seconds": 100,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "With a light schedule ahead, Charles Bassey plans to use the time to focus on his development: I am probably going to watch most of my game film, see what I could get better on, get more of my shooting in, and just get better.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Charles Bassey explains his plans to use the upcoming break in the schedule to study film and improve his game before facing New Orleans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "tRRY6MH8TF0",
+  "url": "https://www.youtube.com/watch?v=tRRY6MH8TF0",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-02T02:57:59Z",
+  "duration_seconds": 155,
+  "processed_at": "2026-12-02T12:29:33Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

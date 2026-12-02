@@ -1,0 +1,247 @@
+{
+  "video_title": "Cavs vs Pacers | Sam Merrill Post Game | 12.01.2026",
+  "speakers_seen": [
+    "Sam Merrill"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Sam Merrill",
+      "timestamp": "00:08",
+      "summary_phrase": "Sam Merrill on the Cavaliers' defensive struggles and pace",
+      "names_mentioned": [],
+      "excerpt": "we got to find a way to get some stops. That's the story for us right now",
+      "quote": "We got to find a way to get some stops. That's the story for us right now. We know kind of what they do and the pace that they play with and we weren't able to stay with them. That's obviously our challenge right now, we got to find a way to get some stops.",
+      "verbatim_original_language": "",
+      "start_seconds": 8,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Sam Merrill on the Cavaliers defensive struggles after the loss to Indiana: We got to find a way to get some stops. That is the story for us right now.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Sam Merrill discusses the Cavaliers' defensive struggles and inability to match the pace of the Pacers after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Sam Merrill",
+      "timestamp": "00:30",
+      "summary_phrase": "Sam Merrill on improving defensive activity and paint protection",
+      "names_mentioned": [],
+      "excerpt": "trying to keep the ball out of the paint. I'm assuming we weren't very good with that",
+      "quote": "I mean it's a lot. I think we've been working on and talking through a lot of stuff over the last couple weeks and it feels like we've improved in some of those areas. Our activity, trying to keep the ball out of the paint. I'm assuming we weren't very good with that tonight, but we've been better with that. Right now it's not translating, but we got to find a way to be as connected as we can and not let teams go on big quick runs and just find a way to be better defensively for sure.",
+      "verbatim_original_language": "",
+      "start_seconds": 30,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 1,
+      "social_post": "Sam Merrill says the Cavs are working on defensive activity and keeping the ball out of the paint but admits it is not translating to games yet.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Sam Merrill explains the team's efforts to improve defensive activity and paint protection despite recent poor results.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Sam Merrill",
+      "timestamp": "01:10",
+      "summary_phrase": "Sam Merrill on his increased offensive role and ball handling",
+      "names_mentioned": [],
+      "excerpt": "felt like we were playing with really good pace there in the first half",
+      "quote": "I don't know, we were just felt like we were playing with really good pace there in the first half and some of the second half as well. Just trying to get to the next action and get to our cutting principles and whatnot, and so the ball was able to find me.",
+      "verbatim_original_language": "",
+      "start_seconds": 70,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Sam Merrill on his offensive rhythm: We were playing with really good pace and just trying to get to our cutting principles and the ball was able to find me.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Sam Merrill reflects on his offensive performance and how the team's ball movement helped him find scoring opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Sam Merrill",
+      "timestamp": "01:39",
+      "summary_phrase": "Sam Merrill on the contagious nature of playing good defense",
+      "names_mentioned": [],
+      "excerpt": "some guy plays well then another guy picks up after that or or not",
+      "quote": "Yeah, I think so. And you know that's I think also part of our part of what we're trying to do better is each guy being connected with each other and you know it's the NBA, it's a long game. Guys are going to make mistakes. Can we cover for each other? Can we make multiple efforts? All that type of stuff. I know it doesn't feel like it, I know it doesn't show it, but it does feel like in the film and whatnot that we have been making some progress, but obviously there's still a ways to go.",
+      "verbatim_original_language": "",
+      "start_seconds": 99,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Sam Merrill says the Cavs are focused on being connected defensively and making multiple efforts to cover for each other despite recent struggles.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Sam Merrill emphasizes the importance of defensive connectivity and making multiple efforts to cover for teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Sam Merrill",
+      "timestamp": "02:20",
+      "summary_phrase": "Sam Merrill on the team's struggle with consistency",
+      "names_mentioned": [],
+      "excerpt": "it's not like this group hasn't done it before, but that's that's our challenge right now",
+      "quote": "That's that's the question. And it's not like this group hasn't done it before, but that's that's our challenge right now. It's not we're not playing good enough basketball right now and I think the good news is you know we we do know that this group has done it before and we can and so we just we got to keep working and trusting in what we're doing and trusting in the character of our locker room and just find a way to work through it.",
+      "verbatim_original_language": "",
+      "start_seconds": 140,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Sam Merrill on the Cavs current inconsistency: We are not playing good enough basketball right now but we know this group has done it before.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Sam Merrill addresses the team's current lack of consistency and the need to trust their established character.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Sam Merrill",
+      "timestamp": "02:57",
+      "summary_phrase": "Sam Merrill on the Pacers' increased physicality in the second half",
+      "names_mentioned": [],
+      "excerpt": "they definitely picked up their physicality and they they have the ability with some of those guys",
+      "quote": "I think they they they definitely picked up their physicality and they they have the ability with some of those guys to really get into the ball and defeat screens and kind of make it tough to create separation. So I thought they did a really good job with that in the second half.",
+      "verbatim_original_language": "",
+      "start_seconds": 177,
+      "end_seconds": 198,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Sam Merrill credits the Pacers for their second half adjustment: They definitely picked up their physicality and did a really good job making it tough to create separation.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Sam Merrill credits the Pacers for increasing their defensive physicality during the second half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Sam Merrill",
+      "timestamp": "03:20",
+      "summary_phrase": "Sam Merrill on maintaining belief despite ongoing struggles",
+      "names_mentioned": [],
+      "excerpt": "you don't want to have the you know the it's one of 82 mindset",
+      "quote": "It's hard. I mean it's we have a competitive group, but you don't want to have the you know the it's one of 82 mindset because you you know you're trying to build habits and you're trying to win games and put yourself in a good spot, but we still got 60 whatever more of these. So you know the world's the world's not ending. Like we we understand we got a lot of work to do, but there's you know things can things can flip pretty quickly in this league and you know we talked just just after the game about keeping your head up. Like there's dips, all that stuff within the course of a season. Ours is early and it doesn't look good, but like trusting in who we are, what we do and again the character of the guys we have here and we'll we'll find a way to figure it out.",
+      "verbatim_original_language": "",
+      "start_seconds": 200,
+      "end_seconds": 260,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Sam Merrill on the Cavs early season struggles: The world is not ending. We have a lot of work to do but things can flip pretty quickly in this league.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Sam Merrill discusses maintaining a positive mindset and perspective during the team's early-season struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Sam Merrill",
+      "timestamp": "04:17",
+      "summary_phrase": "Sam Merrill on the team's confidence in turning things around",
+      "names_mentioned": [],
+      "excerpt": "this is a group that's you know been through ups and downs before",
+      "quote": "High. Again, like I said, this is a group that's you know been through ups and downs before. We've won a lot of games together and you know we got some new guys and some young guys that are you know playing really good basketball for us and so you just got to you got to have trust, I always say trust your work and I think we're putting in the work in the film room, on the court, whatever. We're covering all that stuff. Just got to keep fighting.",
+      "verbatim_original_language": "",
+      "start_seconds": 257,
+      "end_seconds": 292,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Sam Merrill says the confidence in the Cavaliers locker room remains high despite the recent ups and downs: You just have to trust your work.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Sam Merrill expresses confidence in the team's ability to turn things around based on their past experience and work ethic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "-5wDoO1J3es",
+  "url": "https://www.youtube.com/watch?v=-5wDoO1J3es",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-02T02:56:20Z",
+  "duration_seconds": 292,
+  "processed_at": "2026-12-02T12:29:39Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

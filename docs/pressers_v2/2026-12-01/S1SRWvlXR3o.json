@@ -1,0 +1,161 @@
+{
+  "video_title": "Analyzing Kings rookie Darius Acuff Jr.’s first 20 NBA games | Deuce's Deep Dive | NBCSCA",
+  "speakers_seen": [
+    "Deuce Mason"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Deuce Mason",
+      "timestamp": "00:17",
+      "summary_phrase": "Darius Acuff Jr. faces pressure to prove he is a winning player",
+      "names_mentioned": [
+        "Darius Acuff Jr."
+      ],
+      "excerpt": "Well, time will tell, but it's worth noting he's not the first lottery pick to deal with some tough circumstances.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Darius Acuff Jr. is dealing with something he hasn't dealt with for an extended period of time, that is losing game after game after game. Naturally, people start wondering if he impacts winning. Is he a winning player?"
+        },
+        {
+          "speaker": "Deuce Mason",
+          "text": "Well, time will tell, but it's worth noting he's not the first lottery pick to deal with some tough circumstances."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Deuce Mason"
+      ],
+      "reporter_split": true,
+      "start_seconds": 17,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darius Acuff Jr is facing real pressure for the first time in his career. Deuce Mason notes that while people are questioning if he is a winning player, it is worth remembering he is not the first lottery pick to deal with tough circumstances.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darius Acuff Jr."
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Deuce Mason discusses the pressure on rookie Darius Acuff Jr. as he navigates a losing streak early in his career.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Deuce Mason",
+      "timestamp": "00:43",
+      "summary_phrase": "Comparing Darius Acuff Jr.'s early struggles to other lottery picks",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "Cade Cunningham",
+        "LeBron James",
+        "Darius Acuff Jr."
+      ],
+      "excerpt": "They started 4 and 16. And Wolves, LeBron's Cavs, 5 and 15 in their first 20 games.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Let's go over some of the guys, including the front runner for MVP this year. Victor Wembanyama's Spurs started 3 and 17 in his first 20 games. Who could forget Cade Cunningham and his rookie year with the Pistons?"
+        },
+        {
+          "speaker": "Deuce Mason",
+          "text": "They started 4 and 16. And Wolves, LeBron's Cavs, 5 and 15 in their first 20 games."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Deuce Mason"
+      ],
+      "reporter_split": true,
+      "start_seconds": 43,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Early struggles for lottery picks are common. Deuce Mason points out that Victor Wembanyama, Cade Cunningham, and LeBron James all had teams that started with similar records through their first 20 games.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darius Acuff Jr.",
+          "Victor Wembanyama",
+          "Cade Cunningham",
+          "LeBron James"
+        ],
+        "teams": [
+          "SAC",
+          "SAS",
+          "DET",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Deuce Mason compares the early season struggles of Darius Acuff Jr. to the rookie records of other notable NBA players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Deuce Mason",
+      "timestamp": "01:02",
+      "summary_phrase": "Darius Acuff Jr. achieves rare rookie scoring milestone",
+      "names_mentioned": [
+        "Michael Jeffrey Jordan",
+        "Darius Acuff Jr."
+      ],
+      "excerpt": "He became the first rookie since Michael Jeffrey Jordan to score 500 plus points",
+      "quote": "What has Acuff shown us in his first 20 games? Well, he became the first rookie since Michael Jeffrey Jordan to score 500 plus points in his first 20 games. Nine players have done that. Eight of nine of those players went on to become Hall of Famers. And how about this, he is the fastest player to reach 500 plus points, 100 plus assists since Oscar Robertson did it in 19 games.",
+      "verbatim_original_language": "",
+      "start_seconds": 62,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Darius Acuff Jr is in elite company. He is the first rookie since Michael Jordan to score 500 plus points in his first 20 games and the fastest to reach 500 points and 100 assists since Oscar Robertson.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darius Acuff Jr.",
+          "Michael Jordan",
+          "Oscar Robertson"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Deuce Mason highlights the historical scoring and assist milestones achieved by Darius Acuff Jr. in his first 20 NBA games.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "default",
+  "format": "ytq-1",
+  "video_id": "S1SRWvlXR3o",
+  "url": "https://www.youtube.com/watch?v=S1SRWvlXR3o",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-02T01:58:55Z",
+  "duration_seconds": 104,
+  "processed_at": "2026-12-02T12:29:52Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

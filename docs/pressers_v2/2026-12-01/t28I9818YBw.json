@@ -1,0 +1,269 @@
+{
+  "video_title": "Ja Morant Postgame Interview | Portland Trail Blazers 112,  New Orleans Pelicans 109 | Nov. 29, 2026",
+  "speakers_seen": [
+    "Ja Morant"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ja Morant",
+      "timestamp": "00:06",
+      "summary_phrase": "Ja Morant on his performance and turnovers against the Pelicans",
+      "names_mentioned": [],
+      "excerpt": "I got to be for sure better, stronger on drives, more decisive, stay on the ground on passes.",
+      "quote": "That's definitely unacceptable. Nine assists to the other team, that ain't good. I got to be for sure better, stronger on drives, more decisive, stay on the ground on passes. Can't have that, and that's why we was in a position we in. So for us going down early and stuff, I take responsibility for that.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Ja Morant takes accountability for his performance against the Pelicans saying his nine turnovers were unacceptable and that he needs to be stronger on his drives and more decisive with his passing",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Ja Morant discusses his performance and high turnover count following the game against the New Orleans Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ja Morant",
+      "timestamp": "00:45",
+      "summary_phrase": "Ja Morant on his performance and team win",
+      "names_mentioned": [],
+      "excerpt": "I'm pleased with the win, my performance no.",
+      "quote": "I'm pleased with the win, my performance no. I do that, bro. That's why we got the whole selly for it. That's nothing new for me. I know I'm about to hear this from my pops at the crib too.",
+      "text_blocks": [],
+      "start_seconds": 45,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 8,
+      "social_post": "Ja Morant on his performance after the win against Portland: I know I am about to hear this from my pops at the crib too",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Ja Morant reacts to his individual performance and the team victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ja Morant",
+      "timestamp": "01:09",
+      "summary_phrase": "Ja Morant on his physical condition and leg health",
+      "names_mentioned": [],
+      "excerpt": "I felt good. Felt pretty good. Obviously was trying to make the most of my minutes.",
+      "quote": "I felt good. Felt pretty good. Obviously was trying to make the most of my minutes, make sure I was helping the team out in the best way I can. Obviously early on, turnovers and stuff didn't go, but as far as all the other play, running up and down, moving, I felt pretty good. Actually more surprised than anything, being able to stick out there for a while.",
+      "text_blocks": [],
+      "start_seconds": 69,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ja Morant says he felt good physically during his return to the court and was actually surprised he was able to stay out there for as long as he did",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Ja Morant describes how he felt physically while playing in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ja Morant",
+      "timestamp": "01:47",
+      "summary_phrase": "Ja Morant on his turnovers and game management",
+      "names_mentioned": [],
+      "excerpt": "I wouldn't think it's no rust. It's just being stronger with the ball, being decisive.",
+      "quote": "I wouldn't think it's no rust. It's just being stronger with the ball, being decisive. Obviously some of my turnovers came from jump passes, some of them driving, some of them was uncontrollable. Refs actually told me they look at a couple of the plays and apologized, but I can't bank on that. I can't bank on them to make a call. So just got to take care of the ball regardless, and as I got in to the fourth quarter, it was pretty much winning time.",
+      "text_blocks": [],
+      "start_seconds": 107,
+      "end_seconds": 140,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ja Morant says he does not believe his turnovers were caused by rust but rather a need to be more decisive with the ball adding that he cannot rely on refs to apologize for missed calls",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Ja Morant addresses his turnovers and the officiating during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ja Morant",
+      "timestamp": "02:29",
+      "summary_phrase": "Ja Morant on team defensive adjustments and stops",
+      "names_mentioned": [],
+      "excerpt": "Really just starting getting stops. Coming in, turnovers was a big thing.",
+      "quote": "Really just starting getting stops. Coming in, turnovers was a big thing, them getting out in transition. So that's why I'm really actually frustrated because I pretty much allowed them to play the game we try to take away from them with my turnovers. And defensively, I feel like we stuck with what we know, we started communicating a little better through mixed coverages at them, and then just finishing with a rebound. That's really our only problem. Our defense is very good on first shots, we just got to limit them to one shot only.",
+      "text_blocks": [],
+      "start_seconds": 149,
+      "end_seconds": 186,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Ja Morant says the team defense is good on first shots but they must focus on finishing possessions with a rebound to limit opponents to one shot",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Ja Morant explains the defensive adjustments the team made to secure the win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ja Morant",
+      "timestamp": "03:21",
+      "summary_phrase": "Ja Morant on his relationship with Trendon Watford and Cedi Osman",
+      "names_mentioned": [
+        "Trendon Watford",
+        "Cedi Osman"
+      ],
+      "excerpt": "That's just us. We brothers, we a team.",
+      "quote": "That's just us. We brothers, we a team. Trendon even said the same thing. He apologized to me for not coming over there and I'm like, bro, it wasn't, I didn't think it was too much. I was actually trying to hold him up at first so he wouldn't fall and I get like a flagrant, because it was like a wrap up type hard foul. So if I throw him to the ground or anything, obviously. So I think he took it a different way and so be it. I pay Cedi tech and we leave that behind us.",
+      "text_blocks": [],
+      "start_seconds": 201,
+      "end_seconds": 239,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 9,
+      "social_post": "Ja Morant on the physical play involving Trendon Watford and Cedi Osman: That is just us. We brothers, we a team. I pay Cedi tech and we leave that behind us",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Trendon Watford",
+          "Cedi Osman"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ja Morant clarifies a physical interaction with Trendon Watford and Cedi Osman during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Ja Morant",
+      "timestamp": "03:59",
+      "summary_phrase": "Ja Morant on the team's recent performance and player contributions",
+      "names_mentioned": [
+        "Cedi Osman",
+        "Drew Eubanks",
+        "Micah Potter"
+      ],
+      "excerpt": "Guys stepping up. Guys being ready when their number call, guys delivering.",
+      "quote": "Guys stepping up. Guys being ready when their number call, guys delivering. Like today, obviously we seen that with Cedi, Drew, they've been very good for us and Micah actually getting a shot to get in the last two games and been very productive. So, Scoot played big time for us today when we was down, it kept us afloat within arm reaching. That's really it. My job now is just come to make sure everything flow good, still be aggressive, but make everybody's shots easier.",
+      "text_blocks": [],
+      "start_seconds": 239,
+      "end_seconds": 272,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ja Morant praises the contributions of Cedi Osman, Drew Eubanks, and Micah Potter for stepping up and keeping the team afloat while he was managing his minutes",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cedi Osman",
+          "Drew Eubanks",
+          "Micah Potter",
+          "Scoot Henderson"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ja Morant praises the contributions of his teammates who stepped up during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Ja Morant",
+      "timestamp": "04:43",
+      "summary_phrase": "Ja Morant on his hamstring recovery and playing time",
+      "names_mentioned": [],
+      "excerpt": "Hamstrings are tricky, so I don't know. I just got to stick with my rehab recovery stuff.",
+      "quote": "Hamstrings are tricky, so I don't know. I just got to stick with my rehab recovery stuff to say that I didn't feel my hamstring this whole game is a good thing, but you still got to stick on top of that stuff. You never know. I don't want to go out and re-injured it and be out another amount of time where we trying to make our run.",
+      "text_blocks": [],
+      "start_seconds": 283,
+      "end_seconds": 310,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Ja Morant on his hamstring recovery: Hamstrings are tricky. I do not want to go out and re-injured it and be out another amount of time where we are trying to make our run",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Ja Morant provides an update on his hamstring recovery and his approach to managing the injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "t28I9818YBw",
+  "url": "https://www.youtube.com/watch?v=t28I9818YBw",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-02T01:58:44Z",
+  "duration_seconds": 334,
+  "processed_at": "2026-12-02T12:30:01Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

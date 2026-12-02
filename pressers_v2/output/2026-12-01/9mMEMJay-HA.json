@@ -1,0 +1,233 @@
+{
+  "video_title": "“Every Night We Expect To Win.“ | Rudy Gobert Postgame Sound | 12.01.26",
+  "speakers_seen": [
+    "Rudy Gobert"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rudy Gobert",
+      "timestamp": "00:12",
+      "summary_phrase": "Rudy Gobert on the Timberwolves' physical defensive identity",
+      "names_mentioned": [],
+      "excerpt": "It's just raising the physicality and me being a better presence.",
+      "quote": "It's just raising the physicality and me being a better presence. Those two things made their life a little more difficult and forced them to finish over length and forced them to have to use physicality to get to the paint.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Rudy Gobert on the Timberwolves defensive identity: It is about raising the physicality and me being a better presence to force teams to finish over length.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert explains how his defensive presence and increased physicality made it difficult for the opposing team to score in the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rudy Gobert",
+      "timestamp": "00:44",
+      "summary_phrase": "Rudy Gobert on the team's consistent goal to win every night",
+      "names_mentioned": [],
+      "excerpt": "Regardless of who's out, who's in, the goal is still the same.",
+      "quote": "Because we have a goal. We have a goal and regardless of who's out, who's in, the goal is still the same and every night we expect to win.",
+      "text_blocks": [],
+      "start_seconds": 44,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Rudy Gobert on the Timberwolves mindset: Regardless of who is out or who is in, the goal is still the same and every night we expect to win.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert discusses the Timberwolves' mindset of expecting to win every game regardless of the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rudy Gobert",
+      "timestamp": "01:07",
+      "summary_phrase": "Rudy Gobert on his increased offensive aggression and rhythm",
+      "names_mentioned": [],
+      "excerpt": "Being aggressive, creating opportunities for my teammates, for myself, putting pressure on the defense.",
+      "quote": "Being aggressive, creating opportunities for my teammates, for myself, putting pressure on the defense. I think it's something that I'm doing more and more and definitely finding more rhythm.",
+      "text_blocks": [],
+      "start_seconds": 67,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rudy Gobert says he is finding more rhythm by being aggressive and creating opportunities for himself and his teammates.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert reflects on his improved offensive rhythm and his efforts to create scoring opportunities for himself and his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rudy Gobert",
+      "timestamp": "01:49",
+      "summary_phrase": "Rudy Gobert on the importance of winning tiebreaker games",
+      "names_mentioned": [],
+      "excerpt": "If we want to be a great team, championship team, we have to take those games.",
+      "quote": "We knew it was a big game because of our tiebreaker. If we want to be a great team, championship team, we have to take those games.",
+      "text_blocks": [],
+      "start_seconds": 109,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Rudy Gobert on the importance of tiebreaker games: If we want to be a great team, a championship team, we have to take those games.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert emphasizes the importance of winning games that could impact tiebreaker scenarios for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rudy Gobert",
+      "timestamp": "02:35",
+      "summary_phrase": "Rudy Gobert on his chemistry with Jaden McDaniels",
+      "names_mentioned": [
+        "Jaden McDaniels",
+        "Pablo Prigioni"
+      ],
+      "excerpt": "I got a connection with JK. I sense energy. That was for Pablo Prigioni though.",
+      "quote": "I got a connection with JK. I sense energy. That was for Pablo Prigioni though. I made a pass that he never made in his career.",
+      "text_blocks": [],
+      "start_seconds": 155,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Rudy Gobert on his chemistry with Jaden McDaniels: I made a pass that Pablo Prigioni never made in his career.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels",
+          "Pablo Prigioni"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rudy Gobert comments on his chemistry with Jaden McDaniels and a specific pass he made during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Rudy Gobert",
+      "timestamp": "02:59",
+      "summary_phrase": "Rudy Gobert on the importance of making plays for teammates",
+      "names_mentioned": [],
+      "excerpt": "Making plays for the teammates comes a long way and it's contagious.",
+      "quote": "I try to get my teammates going as much as I can, try to make the right play as much as I can. Making plays for the teammates comes a long way and it's contagious. We make plays for one another and sometimes it's almost better to turn the ball over while trying to pass to your teammates than trying to go one against two or one against three. It's what we need.",
+      "text_blocks": [],
+      "start_seconds": 179,
+      "end_seconds": 207,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rudy Gobert on team play: Making plays for teammates is contagious and sometimes it is better to turn the ball over trying to pass than going one against three.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rudy Gobert discusses the team's philosophy of prioritizing ball movement and making plays for teammates over individual scoring attempts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Rudy Gobert",
+      "timestamp": "03:54",
+      "summary_phrase": "Rudy Gobert on Jaden McDaniels' composure and impact",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "The most important thing is to keep his composure.",
+      "quote": "He's a baller in his core. For him, the most important thing is to keep his composure. I keep trying to put cold water on him during the game to keep his head cold. He just gets heated, he's a competitor, and when he keeps it simple and just plays his game, it's huge for us. Tonight he gave us some big buckets when we needed them in the third, kept us in the game, and then he made some winning plays also in the fourth.",
+      "text_blocks": [],
+      "start_seconds": 234,
+      "end_seconds": 267,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Rudy Gobert on Jaden McDaniels: He is a baller in his core. I keep trying to put cold water on him during the game to keep his head cold because he gets heated.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rudy Gobert praises Jaden McDaniels' competitive nature and discusses the importance of him maintaining composure during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "9mMEMJay-HA",
+  "url": "https://www.youtube.com/watch?v=9mMEMJay-HA",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-02T08:05:35Z",
+  "duration_seconds": 289,
+  "processed_at": "2026-12-02T12:27:32Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

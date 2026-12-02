@@ -1,0 +1,249 @@
+{
+  "video_title": "Davion Mitchell Talks Miami Heat win vs Hawks, Team Defense Improving, Giannis in 4Q, Block on Dort",
+  "speakers_seen": [
+    "Davion Mitchell"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Davion Mitchell",
+      "timestamp": "00:13",
+      "summary_phrase": "Davion Mitchell on the Heat's need to prioritize team defense",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "I don't think we can hang our hat on just trying to outscore people.",
+      "quote": "I mean, I think that shots go in. We have turnovers, they're a really good disruptive team, but I don't think we can hang our hat on just trying to outscore people. I think that will come despite the shots we create, the shots that Giannis Antetokounmpo creates, Clay creates, everyone creates. We just make the right shots. We shoot the right shots and if they go in, they go in. If they don't, we got to hang our hat on defense.",
+      "verbatim_original_language": "",
+      "start_seconds": 13,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Davion Mitchell says the Heat cannot rely on outscoring teams and must prioritize defense to win games. We cannot just hang our hat on trying to outscore people he noted.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Davion Mitchell discusses the importance of prioritizing team defense over offensive output following a win against the Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Davion Mitchell",
+      "timestamp": "01:31",
+      "summary_phrase": "Davion Mitchell on learning from Giannis Antetokounmpo's leadership and focus",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "You learn a lot from it, especially Giannis's mentality, how focused he is and how intentional on detail he is.",
+      "quote": "You learn a lot from it, especially Giannis's mentality, you learn a lot from it, how focused he is and how intentional on detail he is. He's a leader out there, so it's just fun to play with them. But also it makes us really dangerous because everyone knows they're great too, especially Clay creating so many disadvantages. He doesn't understand that even if he missed the shot, we got good rebounders because they're trying to jump out on Clay and we got Bam and Giannis getting the rebound probably most of the time. So he does so much for our team that people don't even know.",
+      "verbatim_original_language": "",
+      "start_seconds": 91,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Davion Mitchell on playing with Giannis Antetokounmpo and Bam Adebayo. He says Giannis does so much for the team that people do not even know and calls him a force of nature.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Davion Mitchell praises the leadership and focus that Giannis Antetokounmpo brings to the Heat.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Davion Mitchell",
+      "timestamp": "02:20",
+      "summary_phrase": "Davion Mitchell on the team's defensive rotation and physicality",
+      "names_mentioned": [],
+      "excerpt": "We rotated, trying to take charges, we were just there for each other.",
+      "quote": "They just made some tough shots and we got to live with that, tip our hat off to them. But we rotated, trying to take charges, we were just there for each other. It wasn't like no miscommunications. Like a lot, obviously there's going to be some a little bit, but it wasn't like over and over. I think that we were physical, obviously they only scored 100 points, so I think we did a really good job on that.",
+      "verbatim_original_language": "",
+      "start_seconds": 140,
+      "end_seconds": 171,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Davion Mitchell credits the defensive effort after holding the opponent to 100 points. He noted that the team was physical and there were not many miscommunications on the floor.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Davion Mitchell reflects on the team's defensive rotations and physicality during the game against the Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Davion Mitchell",
+      "timestamp": "03:10",
+      "summary_phrase": "Davion Mitchell on Giannis Antetokounmpo's impact and defensive versatility",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "He has a knack for just getting all those offensive rebounds around the rim.",
+      "quote": "The screen where Giannis rolls to the rim, he creates so much when he rolls hard. Honestly, I thought the ball fake was going to get him and it kind of did, and I honestly I don't even know how he recovered. I got to watch that, but he blocked it and Giannis is there. Just because he has a knack for just getting all those offensive rebounds around the rim, him just being aggressive and in the defensive end, he just sat down. That's what greats do, they play both sides of the ball and I think that he just did a really good job there. But throughout the game, he was doing a really good job just helping his teammates and playing defense.",
+      "verbatim_original_language": "",
+      "start_seconds": 190,
+      "end_seconds": 238,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Davion Mitchell on Giannis Antetokounmpo playing both sides of the ball. He says he does not even know how Giannis recovered for that block but that is what greats do.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Davion Mitchell highlights a specific defensive play where Giannis Antetokounmpo recovered to record a block.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Davion Mitchell",
+      "timestamp": "04:00",
+      "summary_phrase": "Davion Mitchell on Bam Adebayo's leadership and defensive presence",
+      "names_mentioned": [
+        "Bam Adebayo"
+      ],
+      "excerpt": "Bam just talking, him being a leader on the back end, him going for offensive rebounding.",
+      "quote": "Bam just talking, him being a leader on the back end, him going for offensive rebounding and him being physical in the paint where they got to double him and we get advantages on the two-on-one back side. We did a lot of times with that. His presence, him just being aggressive, just makes us a better team. I think that every time they double and it's always going to be four-on-four the whole time. So I think that he does a really good job of that and obviously Giannis is just a force of nature throughout the whole game. That's just who he is, the physicality, he loves it and he's made for it.",
+      "verbatim_original_language": "",
+      "start_seconds": 240,
+      "end_seconds": 284,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Davion Mitchell highlights the impact of Bam Adebayo as a leader on the back end of the defense and his ability to draw doubles to create advantages for the rest of the team.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bam Adebayo",
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Davion Mitchell explains how the leadership and physical presence of Bam Adebayo and Giannis Antetokounmpo improve the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Davion Mitchell",
+      "timestamp": "04:54",
+      "summary_phrase": "Davion Mitchell on finding Giannis Antetokounmpo in transition",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "Our goal is to try to get 30 plus in transition every game.",
+      "quote": "Our goal is to try to get 30 plus in transition every game and I think that those plays where it's a miss and he's kind of up a little bit and I can pitch it ahead, it's automatically going to be a transition. They're going to swarm and he's going to make the right players, he's going to dunk it honestly. So I mean that's kind of our goal. We want to play in transition and I think a little bit tonight they kind of slowed us down. Especially, I think Dyson Daniels did a really good job of just finding me because especially when we're missing, whenever we're missing shots, just not letting me get the ball because obviously when I get the ball, we get in transition. So he did a really good job with that and slowing us down, so I think we got to do a better job of that.",
+      "verbatim_original_language": "",
+      "start_seconds": 294,
+      "end_seconds": 354,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Davion Mitchell says the goal is to get 30 plus points in transition every game but admits the opponent did a good job of slowing them down tonight.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Dyson Daniels"
+        ],
+        "teams": [
+          "MIA",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Davion Mitchell discusses the team's transition offense goals and how Dyson Daniels effectively slowed them down.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Davion Mitchell",
+      "timestamp": "05:43",
+      "summary_phrase": "Davion Mitchell on the importance of defensive stops in the fourth quarter",
+      "names_mentioned": [],
+      "excerpt": "Those plays win us the game. Those plays change the momentum of the game.",
+      "quote": "Everyone made plays, especially defensively, on especially the fourth quarter, but I think those plays win us the game. Those plays change the momentum of the game and I think that obviously we had the momentum for the most part, but they were kind of hitting tough shots and kind of like switching the momentum and I think that block kind of changed the energy of the game honestly.",
+      "verbatim_original_language": "",
+      "start_seconds": 343,
+      "end_seconds": 370,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Davion Mitchell says defensive stops in the fourth quarter changed the momentum of the game and ultimately helped the Heat secure the win.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Davion Mitchell explains how defensive stops and a key block in the fourth quarter shifted the momentum against the Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "L4ksyu2rzG0",
+  "url": "https://www.youtube.com/watch?v=L4ksyu2rzG0",
+  "channel_team": "Miami Heat",
+  "published": "2026-12-02T04:28:40Z",
+  "duration_seconds": 430,
+  "processed_at": "2026-12-02T12:28:44Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

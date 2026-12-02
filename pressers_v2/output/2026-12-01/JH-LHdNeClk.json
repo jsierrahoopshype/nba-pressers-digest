@@ -1,0 +1,365 @@
+{
+  "video_title": "Will Hardy talks about Ace’s defense on Yaxel, taking care of the ball vs. Warriors",
+  "speakers_seen": [
+    "Will Hardy"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Will Hardy",
+      "timestamp": "00:00",
+      "summary_phrase": "Will Hardy on the team's sloppy ball-handling and turnovers",
+      "names_mentioned": [],
+      "excerpt": "It's really hard to play coherent team offense or defense when you're turning it over that much.",
+      "quote": "It's really a tale of two halves. Obviously the first half was pretty sloppy from a ball-handling standpoint. We had 17 turnovers, 14 of them were live ball turnovers, jumping off one foot to pass, swipe downs by secondary defenders where we're not passing the ball early enough. It's really hard to play coherent team offense or defense when you're turning it over that much.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Will Hardy on the Jazz turnover issues against the Warriors: It is really hard to play coherent team offense or defense when you are turning it over that much.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Will Hardy discusses the team's high turnover count during the first half of their game against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Will Hardy",
+      "timestamp": "01:07",
+      "summary_phrase": "Will Hardy praises Ace's defensive performance on Yaxel",
+      "names_mentioned": [
+        "Ace",
+        "Yaxel"
+      ],
+      "excerpt": "I thought Ace's defense on Yaxel as the game went on was tremendous.",
+      "quote": "I thought Ace's defense on Yaxel as the game went on was tremendous. He got away from us early in the game and I thought Ace did a really good job as the game went on. It's a big team win and being down that much in the first half, the guys kept their heads and just stayed with it.",
+      "text_blocks": [],
+      "start_seconds": 67,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Will Hardy praised Ace for his defensive effort on Yaxel as the game went on: I thought Ace's defense on Yaxel as the game went on was tremendous.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ace",
+          "Yaxel"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Will Hardy praises Ace for his defensive effort against Yaxel during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Will Hardy",
+      "timestamp": "01:34",
+      "summary_phrase": "Will Hardy on the connection between offense and defense",
+      "names_mentioned": [],
+      "excerpt": "We've had some moments this year where our offense has really hurt our defense.",
+      "quote": "We've had some moments this year where our offense has really hurt our defense. As much as coaches would like for the two things to be separate and live in separate worlds, it's just not how it works. Similarly, you have to rebound the ball well and get some stops to be able to play offense against an unset defense.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 117,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Will Hardy on the link between offense and defense: We have had some moments this year where our offense has really hurt our defense. It is just not how it works.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy explains the relationship between offensive performance and defensive success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Will Hardy",
+      "timestamp": "02:25",
+      "summary_phrase": "Will Hardy on navigating screens and defensive adjustments",
+      "names_mentioned": [],
+      "excerpt": "At halftime we talked a lot about how we were dying on too many screens.",
+      "quote": "At halftime we talked a lot about how we were dying on too many screens. I thought the Warriors did a really good job in the first half creating advantages with their screening and in the second half I thought we navigated much better. We were able to get some rearview contests, side view contests, and then as always, team defense takes multiple efforts.",
+      "text_blocks": [],
+      "start_seconds": 145,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Will Hardy on defensive adjustments against the Warriors: At halftime we talked a lot about how we were dying on too many screens. In the second half I thought we navigated much better.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Will Hardy discusses defensive adjustments made at halftime to better navigate screens set by the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Will Hardy",
+      "timestamp": "03:34",
+      "summary_phrase": "Will Hardy on the causes of the team's turnovers",
+      "names_mentioned": [],
+      "excerpt": "A lot of it was sloppy lazy passes, taking catches for granted.",
+      "quote": "A lot of it was sloppy lazy passes, taking catches for granted. You can't take any catch for granted against that team. You have to fight for your space and be strong, go catch it with two hands. The guys did a much better job in the second half.",
+      "text_blocks": [],
+      "start_seconds": 214,
+      "end_seconds": 233,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Will Hardy on the team's ball security: A lot of it was sloppy lazy passes, taking catches for granted. You cannot take any catch for granted against that team.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy elaborates on the causes of the team's sloppy passing and turnovers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Will Hardy",
+      "timestamp": "03:57",
+      "summary_phrase": "Will Hardy on Bryce's offensive impact off the bench",
+      "names_mentioned": [
+        "Bryce"
+      ],
+      "excerpt": "Bryce is such an offensive threat. He's just had such a good pace about him.",
+      "quote": "Bryce is such an offensive threat. He's just had such a good pace about him when he's not sped up, and his ability to shoot obviously is a big separator for him. I thought his teammates did a good job of finding him when he was open, getting him a couple of catch and shoots, which ultimately got him going. Those mid-range drive, bump, turnaround fades, that's just Bryce being Bryce.",
+      "text_blocks": [],
+      "start_seconds": 237,
+      "end_seconds": 264,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Will Hardy on Bryce's offensive impact: Bryce is such an offensive threat. He has just had such a good pace about him when he is not sped up, and his ability to shoot obviously is a big separator for him.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bryce"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Will Hardy discusses the offensive impact Bryce provided off the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Will Hardy",
+      "timestamp": "04:37",
+      "summary_phrase": "Will Hardy on Darren's efficient offensive performance",
+      "names_mentioned": [
+        "Darren"
+      ],
+      "excerpt": "I thought Darren showed a ton of poise in the second half. I don't think he forced it.",
+      "quote": "I thought Darren showed a ton of poise in the second half. I don't think he forced it at all. He's picking his spots really well. Obviously he hit a big three late, well two of them, he hit the three and then he had the and-one. For him to only take eight shots and end up with 19 points, the ability to get to the free throw line is always big for young players as well. He's doing a much better job of playing in straight lines.",
+      "text_blocks": [],
+      "start_seconds": 277,
+      "end_seconds": 311,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Will Hardy on Darren's efficiency: I thought Darren showed a ton of poise in the second half. For him to only take eight shots and end up with 19 points, the ability to get to the free throw line is always big.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darren"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Will Hardy comments on Darren's efficient scoring performance and poise.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Will Hardy",
+      "timestamp": "05:31",
+      "summary_phrase": "Will Hardy on Cam's energy and role as a scorer",
+      "names_mentioned": [
+        "Cam",
+        "Nerk"
+      ],
+      "excerpt": "Cam's a scorer by nature, but he also understands that the threat of his scoring will draw second defenders.",
+      "quote": "Cam's a scorer by nature, but he also understands that the threat of his scoring will draw second defenders and we just want him to keep making good choices. I love the play in particular where he came off the re-screen with Nerk and threw it to him in the pocket. Cam's a scorer by nature, but he also understands that the threat of his scoring will draw second defenders and we just want him to keep making good choices.",
+      "text_blocks": [],
+      "start_seconds": 331,
+      "end_seconds": 362,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Will Hardy on Cam's development: Cam is a scorer by nature, but he also understands that the threat of his scoring will draw second defenders and we just want him to keep making good choices.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cam",
+          "Nerk"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Will Hardy discusses Cam's role as a scorer and his decision-making on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Will Hardy",
+      "timestamp": "06:22",
+      "summary_phrase": "Will Hardy on the backcourt combination of Darren, Key, and Ace",
+      "names_mentioned": [
+        "Darren",
+        "Key",
+        "Ace",
+        "Jaren",
+        "Lowry"
+      ],
+      "excerpt": "It doesn't matter. Some of that's matchup dependent and some of it's play call dependent, but we need both of",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Darren and Key play off of each other. We're treating them like a backcourt, the old school backcourt. Who's the point guard, who's the two guard?"
+        },
+        {
+          "speaker": "Will Hardy",
+          "text": "It doesn't matter. Some of that's matchup dependent and some of it's play call dependent, but we need both of them to handle the responsibilities of getting the ball up the court and getting us into our offense. I think Ace is turning into a really, really good two-way player."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Will Hardy"
+      ],
+      "reporter_split": true,
+      "start_seconds": 382,
+      "end_seconds": 411,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Will Hardy on the Darren and Key backcourt: We are treating them like a backcourt, the old school backcourt. Who is the point guard, who is the two guard? It does not matter.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darren",
+          "Key",
+          "Ace"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Will Hardy describes how the team utilizes Darren, Key, and Ace within the backcourt rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Will Hardy",
+      "timestamp": "07:28",
+      "summary_phrase": "Will Hardy on managing player health during a busy stretch",
+      "names_mentioned": [
+        "Nerk"
+      ],
+      "excerpt": "We're going to have to balance as a staff what we need to get done on the court.",
+      "quote": "We're going to have to balance as a staff what we need to get done on the court. We also have a bunch of guys that are a little bit banged up and we've got Nerk coming back from an injury. We need to make sure that we manage the guys' bodies really well in that stretch as well. We'll meet with our medical team as always, we'll try to figure out where the group is physically.",
+      "text_blocks": [],
+      "start_seconds": 448,
+      "end_seconds": 478,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Will Hardy on managing the roster: We have a bunch of guys that are a little bit banged up and we have got Nerk coming back from an injury. We need to make sure that we manage the guys' bodies really well.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nerk"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Will Hardy discusses the need to manage player health and workload for the team, including Nerk's return from injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "JH-LHdNeClk",
+  "url": "https://www.youtube.com/watch?v=JH-LHdNeClk",
+  "channel_team": "Utah Jazz",
+  "published": "2026-12-02T06:54:05Z",
+  "duration_seconds": 512,
+  "processed_at": "2026-12-02T12:28:09Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

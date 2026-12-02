@@ -1,0 +1,503 @@
+{
+  "video_title": "Cavs vs Pacers | Donovan Mitchell & Peyton Watson Post Game | 12.01.2026",
+  "speakers_seen": [
+    "Donovan Mitchell",
+    "Peyton Watson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Donovan Mitchell",
+      "speakers": [],
+      "timestamp": "00:06",
+      "summary_phrase": "Donovan Mitchell on the team's defensive struggles and easy buckets",
+      "names_mentioned": [],
+      "excerpt": "I think the biggest thing for us is our defense, just giving up easy buckets.",
+      "quote": "I think the biggest thing for us is our defense, just giving up easy buckets. Especially after makes, and that's what's tough. I don't know the exact numbers, quarter by quarter. We had 20 in the first, and I think it was 35 in the second. That can't happen.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Donovan Mitchell on the Cavs defensive struggles: We are giving up easy buckets especially after makes and that is what is tough. We had 20 in the first and 35 in the second. That cannot happen.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell discusses the team's defensive struggles and the issue of giving up easy baskets after opponent makes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Donovan Mitchell",
+      "speakers": [],
+      "timestamp": "00:48",
+      "summary_phrase": "Donovan Mitchell on his responsibility as a team leader",
+      "names_mentioned": [],
+      "excerpt": "I have to do a better job in all facets. If there's anywhere to look, look to me.",
+      "quote": "I have to do a better job in all facets. If there's anywhere to look right now, look to me. I just have to be better, and I mean that in every facet. It's my job as a leader of this team. I don't mean I have to just go score 50, I mean I have to be better in every facet, whether it's a box out, a defensive lapse, a turnover, a shot. As a leader, you go through a stretch like this, you look at me, and I have to be better for the group, and I will be.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 48,
+      "end_seconds": 87,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 6,
+      "social_post": "Donovan Mitchell takes accountability for the Cavs recent slide: If there is anywhere to look right now look to me. I just have to be better in every facet. It is my job as a leader of this team.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell reflects on his personal responsibility and leadership role during the team's current losing stretch.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Donovan Mitchell",
+      "speakers": [],
+      "timestamp": "01:38",
+      "summary_phrase": "Donovan Mitchell on the team's difficulty maintaining high-level play",
+      "names_mentioned": [
+        "Chris"
+      ],
+      "excerpt": "I do have to be better for the group as a leader, and then I think we'll all be better.",
+      "quote": "I think the biggest thing for us is, it's going to put it on me, Chris. I do have to be better for the group as a leader, and then I think we'll all be better.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 98,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Donovan Mitchell reiterates his responsibility as a leader: I do have to be better for the group as a leader and then I think we will all be better.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell reiterates his need to perform better as a leader to help the group improve.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Donovan Mitchell",
+      "speakers": [],
+      "timestamp": "01:58",
+      "summary_phrase": "Donovan Mitchell's confidence in the team turning things around",
+      "names_mentioned": [],
+      "excerpt": "I definitely believe in everybody in this locker room, we believe in each other.",
+      "quote": "I definitely believe in everybody in this locker room, we believe in each other. I have no doubt that this won't continue. Right now it sucks, it feels shitty. I don't think I've, we've lost this many games in a row in a long time, if ever, I don't remember. But you really test it on who you are when things like this happen. It's just a matter of finding a way.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 118,
+      "end_seconds": 146,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 9,
+      "social_post": "Donovan Mitchell on the current losing streak: Right now it sucks it feels shitty. I do not think we have lost this many games in a row in a long time if ever. You really test it on who you are when things like this happen.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell expresses his belief in the locker room despite the team's recent string of losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Donovan Mitchell",
+      "speakers": [],
+      "timestamp": "03:19",
+      "summary_phrase": "Donovan Mitchell on his defensive lapses against the Pacers",
+      "names_mentioned": [
+        "Kelly Oubre",
+        "Siakam",
+        "Tyrese"
+      ],
+      "excerpt": "I could have closed out closer to Kelly Oubre in the corner three.",
+      "quote": "Sure, the guys hit shots, but I could have closed out closer to Kelly Oubre in the corner three. Siakam late had the floater, I didn't want to foul so I backed off. The same play Tyrese had a few games ago where he was muscling up Siakam and didn't let him get to his right hand, I can be better there. Siakam outrunning me in the first half to get a layup, those are seven points right there.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 199,
+      "end_seconds": 229,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Donovan Mitchell breaks down his defensive lapses against the Pacers: I could have closed out closer to Kelly Oubre. Siakam outrunning me in the first half to get a layup those are seven points right there.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kelly Oubre",
+          "Pascal Siakam",
+          "Tyrese Haliburton"
+        ],
+        "teams": [
+          "CLE",
+          "PHI",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell breaks down specific defensive lapses he had against individual opponents during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Donovan Mitchell",
+      "speakers": [],
+      "timestamp": "04:12",
+      "summary_phrase": "Donovan Mitchell on his role as a vocal leader",
+      "names_mentioned": [],
+      "excerpt": "As for vocally, I'm phenomenal. I think I'm doing a shitty job, whatever that means.",
+      "quote": "As for vocally, I'm phenomenal. I think I'm doing a shitty job, whatever that means. For me, and I get it, this is a team sport for sure, I get it, I'm not naive to that. But at the end of the day, there's a reason why this hasn't happened since we've put this team together, and that starts here.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 252,
+      "end_seconds": 275,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Donovan Mitchell on his leadership: I think I am doing a shitty job. I am not naive to that. But at the end of the day there is a reason why this has not happened since we have put this team together and that starts here.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell discusses his effectiveness as a vocal leader and acknowledges the team's current struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Donovan Mitchell",
+      "speakers": [],
+      "timestamp": "05:35",
+      "summary_phrase": "Donovan Mitchell on the Pacers' physicality in the second half",
+      "names_mentioned": [
+        "Pascal Siakam"
+      ],
+      "excerpt": "I think that was just their physicality, more so than anything.",
+      "quote": "I think that was just their physicality, more so than anything. I think when you have a free-flowing offense, the one way to combat that is to be more physical. And now it's kind of tougher to do the things on a consistent basis. You got to give them credit on that. But then like I said, I put it on myself, that's where I got to realize, okay, cool, to be more physical, I got to put some better actions or communicate that to the group.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 335,
+      "end_seconds": 368,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Donovan Mitchell on the Pacers physicality: When you have a free flowing offense the one way to combat that is to be more physical. I have to realize okay cool to be more physical I have to put some better actions.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell credits the Pacers for their physicality and discusses his need to communicate better to counter it.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Donovan Mitchell",
+      "speakers": [],
+      "timestamp": "06:13",
+      "summary_phrase": "Donovan Mitchell on the mental challenge of the team's struggles",
+      "names_mentioned": [
+        "Sam",
+        "Tyrese",
+        "Malik",
+        "P-Wat",
+        "Jaylen"
+      ],
+      "excerpt": "I think the biggest thing is knowing the talent and the potential and not seeing it.",
+      "quote": "I think the biggest thing is knowing the talent and the potential and not seeing it. I think that's a burden. And then also having a lot of the process, like we go about things the right way as a group. But it's not like we're coming in here on BS as a group. That's why it's like, damn. Because we're coming out and, you know, we're seeing good things. Like Sam was phenomenal tonight, Tyrese has been phenomenal, Malik has been phenomenal, P-Wat, like he said, he's been going, Jaylen's got getting better. Like we're doing all these different things, but it's not translating to wins.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 373,
+      "end_seconds": 414,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Donovan Mitchell on the frustration of the Cavs season: Knowing the talent and the potential and not seeing it. I think that is a burden. We are doing all these different things but it is not translating to wins.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Sam Merrill",
+          "Tyrese Haliburton",
+          "Malik Beasley",
+          "Peyton Watson",
+          "Jaylen Brown"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Donovan Mitchell discusses the frustration of seeing individual talent and effort not translating into team wins.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Peyton Watson",
+      "speakers": [],
+      "timestamp": "07:29",
+      "summary_phrase": "Peyton Watson on the team's second-quarter defensive breakdown",
+      "names_mentioned": [],
+      "excerpt": "It was a slippery slope that second quarter and we just kept sliding.",
+      "quote": "It was a slippery slope that second quarter and we just kept sliding. I feel like after our efforts in the first quarter, it was unacceptable for us to come out like that in the second quarter. And those things come back to bite you. I think their guys got going with that and they carried that momentum throughout halftime.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 449,
+      "end_seconds": 472,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Peyton Watson on the second quarter collapse: It was a slippery slope that second quarter and we just kept sliding. I feel like after our efforts in the first quarter it was unacceptable for us to come out like that.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson describes the team's poor second-quarter performance as a slippery slope that allowed the opponent to gain momentum.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Peyton Watson",
+      "speakers": [],
+      "timestamp": "08:16",
+      "summary_phrase": "Peyton Watson on the need to stay together during losses",
+      "names_mentioned": [],
+      "excerpt": "I think the biggest thing we need to correct is just continuing to stay together as a team.",
+      "quote": "I think the biggest thing we need to correct is just continuing to stay together as a team when we get punched in the mouth and not compartmentalizing. I think that we're really, really strong together and we got a lot of great guys on the team, but we've got to find ways to channel energy positively and just continue to push one another and hold one another accountable.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 496,
+      "end_seconds": 523,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Peyton Watson on the team dynamic: The biggest thing we need to correct is just continuing to stay together as a team when we get punched in the mouth and not compartmentalizing.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson emphasizes the importance of the team staying together and holding each other accountable during difficult games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Peyton Watson",
+      "speakers": [],
+      "timestamp": "08:51",
+      "summary_phrase": "Peyton Watson on his aggressive play in the first half",
+      "names_mentioned": [],
+      "excerpt": "I feel like I was getting a lot of opportunities to attack early on in the clock.",
+      "quote": "I feel like I was getting a lot of opportunities to attack early on in the clock, just through kick-aheads and things of that nature. And I think the ball was really flowing and moving in that first half and I think in the second half we kind of diverted from that a little bit.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 531,
+      "end_seconds": 552,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Peyton Watson on the offensive flow: I feel like I was getting a lot of opportunities to attack early on in the clock. In the second half we kind of diverted from that a little bit.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson explains his aggressive play in the first half and the team's deviation from that style later.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Peyton Watson",
+      "speakers": [],
+      "timestamp": "10:20",
+      "summary_phrase": "Peyton Watson on the importance of ball and player movement",
+      "names_mentioned": [],
+      "excerpt": "It's important to every team's success. When you look at the teams that are the most successful.",
+      "quote": "It's huge. I think it's important to every team's success. When you look at the teams that are the most successful, I think a lot of them have that style of play where the ball's moving, players are moving, bodies are moving, you're tiring out the opposition. And I think that that's just always been the name of the game since as long as I can remember, it's applying pressure to the other team.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 620,
+      "end_seconds": 648,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Peyton Watson on team style: When you look at the teams that are the most successful I think a lot of them have that style of play where the ball is moving players are moving bodies are moving you are tiring out the opposition.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson discusses the importance of ball and player movement as a fundamental part of successful team basketball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Peyton Watson",
+      "speakers": [],
+      "timestamp": "11:16",
+      "summary_phrase": "Peyton Watson on the team's health and consistency issues",
+      "names_mentioned": [],
+      "excerpt": "We've been up and down health-wise, so I think that can sometimes mess with the continuity.",
+      "quote": "We've been up and down health-wise, so I think that can sometimes mess with the continuity. But I think that the group of guys that went out there today, we approached the game the right way. I just don't think that we maintained that consistency throughout, and I think that that's the name of the game with our season.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 676,
+      "end_seconds": 699,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Peyton Watson on health and consistency: We have been up and down health wise so I think that can sometimes mess with the continuity. I just do not think that we maintained that consistency throughout.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Peyton Watson notes that health issues have impacted the team's continuity and consistency throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Peyton Watson",
+      "speakers": [],
+      "timestamp": "12:56",
+      "summary_phrase": "Peyton Watson on the missing elements of a winning team",
+      "names_mentioned": [],
+      "excerpt": "I think grit, determination, applying pressure, playing the right way, utilizing everybody, utilizing our strengths.",
+      "quote": "I think grit, determination, applying pressure, playing the right way, utilizing everybody, utilizing our strengths, and then also covering up for one another's weaknesses. I think that that's how we string together those good stretches. But I think that everybody's head is geared towards trying to help the team, and that should be all of our number one priority.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 776,
+      "end_seconds": 799,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Peyton Watson on what the team is missing: Grit determination applying pressure playing the right way utilizing everybody utilizing our strengths and then also covering up for one another's weaknesses.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson outlines the necessary elements like grit and determination required for the team to string together successful stretches.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Peyton Watson",
+      "speakers": [],
+      "timestamp": "15:09",
+      "summary_phrase": "Peyton Watson on why the team's record is unacceptable",
+      "names_mentioned": [],
+      "excerpt": "The word unacceptable I think for me comes from a place of knowing how good we can be.",
+      "quote": "The word unacceptable I think for me comes from a place of knowing how good we can be, and the pieces that we have in this locker room, the character that we have in this locker room. So to me, our record does not reflect the team that we are and that is unacceptable.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 909,
+      "end_seconds": 930,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Peyton Watson on the Cavs record: The word unacceptable comes from a place of knowing how good we can be. To me our record does not reflect the team that we are and that is unacceptable.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson explains why he considers the team's current record unacceptable given the talent and character in the locker room.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "iESX_EM3l_k",
+  "url": "https://www.youtube.com/watch?v=iESX_EM3l_k",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-02T03:54:42Z",
+  "duration_seconds": 932,
+  "processed_at": "2026-12-02T12:29:24Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

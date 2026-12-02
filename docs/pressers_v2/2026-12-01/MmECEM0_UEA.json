@@ -1,0 +1,153 @@
+{
+  "video_title": "Can Warriors capitalize on upcoming stretch? 🤔 | NBC Sports BA",
+  "speakers_seen": [
+    "Stephen Curry",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Stephen Curry",
+      "timestamp": "00:00",
+      "summary_phrase": "Stephen Curry on the Warriors' upcoming schedule challenges",
+      "names_mentioned": [],
+      "excerpt": "New Orleans is the next checkpoint that hopefully I can have a legit shot at",
+      "quote": "New Orleans is the next checkpoint that hopefully I can have a legit shot at, and if not, Denver, and if not, the next game.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 10,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Stephen Curry says he is targeting a return against New Orleans, but if not then, he will look toward the Denver game.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "NOP",
+          "DEN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry discusses his potential return timeline from injury for upcoming games against New Orleans or Denver.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified speaker",
+        "Unidentified speaker"
+      ],
+      "timestamp": "00:08",
+      "summary_phrase": "Warriors need to avoid taking opponents lightly without Stephen Curry",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "you can't really take any team lightly when you're without the Chef, Stephen Curry",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "This is good, good news and the schedule lightens up a bit, right? You get the Utah Jazz on Tuesday, but we know from watching last night that you can't really take any team lightly when you're without the Chef, Stephen Curry."
+        },
+        {
+          "speaker": "Unidentified speaker",
+          "text": "This is a great time for the Warriors to start to get some separation from that 500 mark and again, stack wins here."
+        }
+      ],
+      "start_seconds": 8,
+      "end_seconds": 33,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "The Warriors need to avoid taking opponents lightly while Stephen Curry is sidelined, as recent games show no team can be overlooked.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "An analyst discusses the importance of the Warriors winning games while Stephen Curry is sidelined with an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified speaker",
+        "Unidentified speaker"
+      ],
+      "timestamp": "00:34",
+      "summary_phrase": "Warriors benefit from extra practice time after NBA Cup exit",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Al Horford",
+        "Draymond Green",
+        "Brandin Podziemski"
+      ],
+      "excerpt": "it's absolutely a silver lining to not advance in the NBA Cup",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "It's absolutely a silver lining to not advance in the NBA Cup. Now they get an extended run of practices and actually being able to really go through, okay, how do we want to attack this kind of defense? What are we seeing from our defense that might be leaking out right now? How do we become more and more of a cohesive unit, continue to build that continuity? So those extra practice days, that space in between now of these games, extra time for Stephen Curry, extra time on the practice court, it actually worked out pretty perfectly for this Warriors team."
+        },
+        {
+          "speaker": "Unidentified speaker",
+          "text": "It's like an All-Star break in the middle of the season. And then you get the Chef back where he gets to ease himself back in. Everybody else gets extra rest, Al Horford, Draymond Green, Yaxel, who's going through his first 20 games as an NBA player, Brandin Podziemski, who's playing heavy minutes. This is a blessing in disguise to not advance in the NBA Cup."
+        }
+      ],
+      "start_seconds": 34,
+      "end_seconds": 93,
+      "speaker_confidence": "inferred",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Missing out on the NBA Cup might be a blessing in disguise for the Warriors, allowing for extra practice time and rest for veterans like Draymond Green.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Stephen Curry",
+          "Al Horford",
+          "Draymond Green",
+          "Brandin Podziemski"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "An analyst explains how the Warriors benefit from extra practice time following their elimination from the NBA Cup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "default",
+  "format": "ytq-1",
+  "video_id": "MmECEM0_UEA",
+  "url": "https://www.youtube.com/watch?v=MmECEM0_UEA",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-02T01:08:17Z",
+  "duration_seconds": 93,
+  "processed_at": "2026-12-02T12:30:04Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

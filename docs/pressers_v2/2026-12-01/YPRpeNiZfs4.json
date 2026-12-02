@@ -1,0 +1,291 @@
+{
+  "video_title": "“It Was A Lot Of Great Defense.” | Chris Finch Postgame Sound | 12.01.26",
+  "speakers_seen": [
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "timestamp": "00:06",
+      "summary_phrase": "Chris Finch on the team's offensive rebounding and second-chance points",
+      "names_mentioned": [],
+      "excerpt": "We did a great job on the offensive glass. We got second shots with 21 offensive rebounds.",
+      "quote": "A lot of great defense really. Offense was scattered. We did a great job on the offensive glass. We got second shots with 21 offensive rebounds. We dug things out of nothing and were able to convert those. Just enough timely plays and if we make our free throws, it's not even a close game down the stretch.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch on the Timberwolves win: We did a great job on the offensive glass with 21 offensive rebounds. We dug things out of nothing and were able to convert those.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the team's offensive rebounding performance and overall offensive execution following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "01:19",
+      "summary_phrase": "Chris Finch on the team's resilience and bench contribution",
+      "names_mentioned": [
+        "Bones"
+      ],
+      "excerpt": "He's been a big part of what we've been doing and off the bench he's been great.",
+      "quote": "He's been a big part of what we've been doing and off the bench he's been great. This is a team when you play these guys you got to go somewhere. They play a bend but don't break defense. You got to go somewhere, you got to put them under pressure and I don't think Bones was going anywhere. I got on him at halftime and he did a good job of responding. When he goes somewhere, he's just a whole another player and it takes our offense to a whole another level.",
+      "text_blocks": [],
+      "start_seconds": 79,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch on his halftime message to Bones: I got on him at halftime and he did a good job of responding. When he goes somewhere he is just a whole another player and it takes our offense to a whole another level.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bones Hyland"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Chris Finch explains his halftime conversation with Bones Hyland regarding his aggressiveness on the court.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "02:07",
+      "summary_phrase": "Chris Finch on Rudy Gobert's effectiveness on the offensive glass",
+      "names_mentioned": [
+        "Rudy"
+      ],
+      "excerpt": "He got himself going on the offensive glass. I think he had five of them in the first half.",
+      "quote": "He got himself going on the offensive glass. I think he had five of them in the first half, most of them probably even in the first quarter. That's what got him going. I know he was super hyped to play today. You could see the energy all throughout the day. He was really locked in and knew how big this game was. This is a tiebreaker game for us and the way the West is going to be all season long, you're going to use many tiebreakers as you can get when it's all said and done.",
+      "text_blocks": [],
+      "start_seconds": 127,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch on the importance of tonight's win: This is a tiebreaker game for us and the way the West is going to be all season long you are going to use many tiebreakers as you can get when it is all said and done.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch praises Rudy Gobert for his energy and effectiveness on the offensive glass during a tiebreaker game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "02:46",
+      "summary_phrase": "Chris Finch on the balance of Rudy Gobert's aggressive offensive play",
+      "names_mentioned": [
+        "Rudy"
+      ],
+      "excerpt": "It seemed to maybe be his most effective at doing that.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "He's been aggressive to his shot all season, more like off the dribble sort of trying to finish with finesse."
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "It seemed to maybe be his most effective at doing that. Where's that balance and what's important to sort of strike that balance? Well, I think what he did a good job of is attacking, clinging and getting to his body. You can't just let him play back there in his deep drop and roam around. Maybe you softened him up a little bit by putting his body on him and that aggressiveness. I thought at times in the game he did a really good job of kicking out from that and created some open looks."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Chris Finch"
+      ],
+      "reporter_split": true,
+      "start_seconds": 166,
+      "end_seconds": 211,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch on Rudy Gobert's offensive approach: You cannot just let him play back there in his deep drop and roam around. Maybe you softened him up a little bit by putting his body on him and that aggressiveness.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the balance in Rudy Gobert's offensive game and his ability to attack the opponent's defensive drop.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "03:43",
+      "summary_phrase": "Chris Finch on Rudy Gobert's developing offensive aggression",
+      "names_mentioned": [
+        "Rudy"
+      ],
+      "excerpt": "Rudy is slowly finding his aggressiveness on offense. If he keeps playing this way, his touch will come back.",
+      "quote": "Rudy is slowly finding his aggressiveness on offense. If he keeps playing this way, his touch and his finishing will come back too because that's just not right there yet. But he's putting the work in now the way he needs to put the work in.",
+      "text_blocks": [],
+      "start_seconds": 223,
+      "end_seconds": 241,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch on Rudy Gobert: Rudy is slowly finding his aggressiveness on offense. If he keeps playing this way his touch and his finishing will come back too because that is just not right there yet.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch comments on the ongoing development of Rudy Gobert's offensive aggression and finishing ability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "04:03",
+      "summary_phrase": "Chris Finch on Jaden McDaniels' defensive performance",
+      "names_mentioned": [
+        "Jaden McDaniels",
+        "Danny"
+      ],
+      "excerpt": "He's a tough cover, he gets a mountain of whistle and he did a great job.",
+      "quote": "He's a tough cover, he gets a mountain of whistle and he did a great job just making everything really, really hard for him. He got to the line 13 times, most of those in the third quarter. He's a tough guy to play because he drives hard and he flops a lot, so it's tough to be able to guard that with composure.",
+      "text_blocks": [],
+      "start_seconds": 243,
+      "end_seconds": 268,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Chris Finch on defending against tough matchups: He is a tough guy to play because he drives hard and he flops a lot so it is tough to be able to guard that with composure.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch evaluates Jaden McDaniels' defensive effort against a tough opponent who drew many fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Chris Finch",
+      "timestamp": "04:33",
+      "summary_phrase": "Chris Finch on Zion Williamson's performance",
+      "names_mentioned": [
+        "Zion"
+      ],
+      "excerpt": "Again, built on his performance in SAC, played really short and sharp, strong both ends of the floor.",
+      "quote": "Again, built on his performance in SAC, played really short and sharp, strong both ends of the floor. Exactly what we need. He's just got to keep layering that every time he's out there.",
+      "text_blocks": [],
+      "start_seconds": 273,
+      "end_seconds": 286,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch on Zion Williamson: Built on his performance in SAC, played really short and sharp, strong both ends of the floor. Exactly what we need. He just has to keep layering that every time he is out there.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "MIN",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Chris Finch comments on Zion Williamson's strong performance and the need for him to maintain that level of play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Chris Finch",
+      "timestamp": "04:52",
+      "summary_phrase": "Chris Finch on the team's ability to start quarters strong",
+      "names_mentioned": [],
+      "excerpt": "Guys are taking the message and getting out there and self-correcting some things too.",
+      "quote": "Guys are taking the message and getting out there and self-correcting some things too. I think by the time we get even to the huddle, they know where they got to be better. Our bench is really helping us. I thought the unit that finished the third, started the fourth was the key unit. Trey Lyles was really, really good. He made a million plays just all kinds.",
+      "text_blocks": [],
+      "start_seconds": 292,
+      "end_seconds": 318,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch on the bench unit: I thought the unit that finished the third, started the fourth was the key unit. Trey Lyles was really, really good. He made a million plays just all kinds.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Trey Lyles"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Chris Finch highlights the impact of the bench unit and Trey Lyles' contribution to the game's outcome.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "YPRpeNiZfs4",
+  "url": "https://www.youtube.com/watch?v=YPRpeNiZfs4",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-02T07:20:26Z",
+  "duration_seconds": 344,
+  "processed_at": "2026-12-02T12:28:06Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

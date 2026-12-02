@@ -1,0 +1,122 @@
+{
+  "video_title": "Hawks vs. Heat Postgame Press Conference: Head Coach Quin Snyder",
+  "speakers_seen": [
+    "Quin Snyder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Quin Snyder",
+      "timestamp": "01:33",
+      "summary_phrase": "Quin Snyder explains the late-game offensive breakdown against the Heat",
+      "names_mentioned": [
+        "Onyeka Okongwu"
+      ],
+      "excerpt": "Onyeka was not able to get his body turned to screen.",
+      "quote": "Onyeka was not able to get his body turned to screen, so the initial part of the play, I mean, they're in a situation where there's time on the clock and we have to be poised. We weren't spaced real well and those are situations where you have time to make a pass, to peel, to try to create some confusion and some hesitation with the defense. Even when we took the shot, we had five seconds left. We've been pretty good late in the game, and we've done that a lot of times with our defense. So even before the last possession, there were a few possessions that got down that we need to execute better.",
+      "text_blocks": [],
+      "start_seconds": 93,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Quin Snyder breaks down the late game offensive execution against the Heat noting the team was not spaced well and failed to create the necessary confusion for the defense to get a better look",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Onyeka Okongwu"
+        ],
+        "teams": [
+          "ATL",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Quin Snyder discusses the team's late-game offensive execution and spacing during the loss to the Heat.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Quin Snyder",
+      "timestamp": "03:58",
+      "summary_phrase": "Quin Snyder on the value of secondary side drives by Trae Young",
+      "names_mentioned": [
+        "Trae Young"
+      ],
+      "excerpt": "It means we're moving the ball to the other side, which is crucial for us.",
+      "quote": "It means we're moving the ball to the other side, which is crucial for us because we get to attack a closeout. Those situations when you've broken the defense down, it's easier for us to get to the offensive glass. If we're stagnant, they know where you are and it's harder to rebound a miss. That's something Trae has done a great job of. One of the things that he's done is when he makes those drives, he's going to the rim with force, but he's also doing a good job reading and playing off two feet. Whether it's a finish or kicking it out, it's something that we've talked a lot about.",
+      "text_blocks": [],
+      "start_seconds": 238,
+      "end_seconds": 281,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quin Snyder praises Trae Young for his secondary side drives noting that his ability to attack closeouts and play off two feet is helping the Hawks generate better offensive rebounding opportunities",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Trae Young"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder explains the tactical importance of Trae Young driving to the rim and moving the ball to the secondary side.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Quin Snyder",
+      "timestamp": "05:44",
+      "summary_phrase": "Quin Snyder evaluates the defensive growth of Jalen Johnson",
+      "names_mentioned": [
+        "Jalen Johnson",
+        "Bam Adebayo",
+        "Giannis Antetokounmpo",
+        "Onyeka Okongwu"
+      ],
+      "excerpt": "He's got great base, he's got length and lateral quickness.",
+      "quote": "He's got great base, he's got length and lateral quickness. I think one of the crucial things on that for us is when our bigs are out on the floor because they've switched, it becomes harder to rebound. But at least we've put out the initial fire and he's done a good job of that. Onyeka has too.",
+      "text_blocks": [],
+      "start_seconds": 344,
+      "end_seconds": 366,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Quin Snyder highlights the defensive growth of Jalen Johnson pointing to his length and lateral quickness as key factors in the team's ability to put out the initial fire when switching on defense",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Johnson",
+          "Onyeka Okongwu"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder evaluates the defensive performance and rebounding challenges of Jalen Johnson and Onyeka Okongwu.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "NwcQ2SXPxk0",
+  "url": "https://www.youtube.com/watch?v=NwcQ2SXPxk0",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-02T03:37:17Z",
+  "duration_seconds": 394,
+  "processed_at": "2026-12-02T12:29:26Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

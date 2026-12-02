@@ -1,0 +1,105 @@
+{
+  "video_title": "Deuce analyzes Kings rookie Darius Acuff Jr.'s first 20 NBA games | NBC Sports California",
+  "speakers_seen": [
+    "Deuce Mason"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Deuce Mason",
+      "timestamp": "00:16",
+      "summary_phrase": "Darius Acuff Jr.'s performance during the Kings' difficult losing streak",
+      "names_mentioned": [
+        "Darius Acuff Jr."
+      ],
+      "excerpt": "Well, time will tell, but it's worth noting he's not the first lottery pick to deal with some tough circumstances.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Darius Acuff Jr. is dealing with something he hasn't dealt with for an extended period of time, that is losing game after game after game. Naturally, people start wondering if he impacts winning. Is he a winning player?"
+        },
+        {
+          "speaker": "Deuce Mason",
+          "text": "Well, time will tell, but it's worth noting he's not the first lottery pick to deal with some tough circumstances."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Deuce Mason"
+      ],
+      "reporter_split": true,
+      "start_seconds": 16,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Deuce Mason on Darius Acuff Jr. struggling with the Kings losing streak. It is a tough adjustment for a rookie, but Mason notes he is not the first lottery pick to face these circumstances early in his career.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darius Acuff Jr."
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Deuce Mason discusses how rookie Darius Acuff Jr. is handling the challenges of a losing streak during his first NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Deuce Mason",
+      "timestamp": "01:01",
+      "summary_phrase": "Darius Acuff Jr. joins elite company with his scoring milestone",
+      "names_mentioned": [
+        "Darius Acuff Jr.",
+        "Michael Jordan",
+        "Oscar Robertson"
+      ],
+      "excerpt": "He became the first rookie since Michael Jeffrey Jordan to score 500 plus points",
+      "quote": "He became the first rookie since Michael Jeffrey Jordan to score 500 plus points in his first 20 games. Nine players have done that. Eight of nine of those players went on to become Hall of Famers. And how about this, he is the fastest player to reach 500 plus points, 100 plus assists since Oscar Robertson did it in 19 games.",
+      "text_blocks": [],
+      "start_seconds": 61,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Darius Acuff Jr. is in elite company. He is the first rookie since Michael Jordan to score 500 plus points in his first 20 games and the fastest to reach 500 points and 100 assists since Oscar Robertson.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darius Acuff Jr.",
+          "Michael Jordan",
+          "Oscar Robertson"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Deuce Mason highlights the historical scoring and assist milestones achieved by Darius Acuff Jr. in his first 20 games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "default",
+  "format": "ytq-1",
+  "video_id": "A3XAGordi-Q",
+  "url": "https://www.youtube.com/watch?v=A3XAGordi-Q",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-02T02:07:17Z",
+  "duration_seconds": 103,
+  "processed_at": "2026-12-02T12:29:43Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

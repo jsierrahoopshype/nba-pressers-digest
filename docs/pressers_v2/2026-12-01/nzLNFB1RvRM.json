@@ -1,0 +1,164 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Post Game vs Houston Rockets | December 01, 2026",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Scottie Barnes"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Unidentified speaker",
+      "timestamp": "00:14",
+      "summary_phrase": "Coach criticizes officiating disparity in loss to Houston Rockets",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "I think it was not fair game. I think it's very hard to play a game five versus eight.",
+      "quote": "I think it was not fair game. I think it's very hard to play a game five versus eight. And when Scottie Barnes gets three two-shots in a game and he gets only three free throws in a game and we got 14 free throws versus their 39, I don't know what we are talking about over here. I really don't know what we are talking about over here. Talking about, talking about we cannot play five versus eight. I think this is complete BS. This is unacceptable. This is unacceptable.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 49,
+      "speaker_confidence": "inferred",
+      "news_score": 9,
+      "social_score": 8,
+      "social_post": "Raptors head coach calls out the officiating in the loss to Houston, saying it is impossible to play five versus eight and calling the free throw disparity complete BS.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "The Toronto Raptors head coach expresses frustration regarding the officiating disparity during the post-game press conference following a loss to the Houston Rockets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Scottie Barnes",
+      "timestamp": "00:55",
+      "summary_phrase": "Scottie Barnes discusses knee injury and impact on game",
+      "names_mentioned": [],
+      "excerpt": "I felt like I kind of straight-leg fell. I was kind of scared.",
+      "quote": "It's pretty solid. I felt like I kind of straight-leg fell. I was kind of scared. Anytime I pretty much get hurt, you know, I kind of get a little shaken up. We'll see how it feels tomorrow. Not feeling too much pain right now though.",
+      "text_blocks": [],
+      "start_seconds": 55,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 4,
+      "social_post": "Scottie Barnes says he felt scared after a straight-leg fall during the game against Houston. He is not feeling much pain right now but will see how the knee feels tomorrow.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Scottie Barnes provides an update on his knee injury after falling during the game against the Houston Rockets.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "_HpO9BxeXMk",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Scottie Barnes",
+      "timestamp": "01:43",
+      "summary_phrase": "Scottie Barnes addresses officiating complaints following loss",
+      "names_mentioned": [
+        "Darko Rajakovic"
+      ],
+      "excerpt": "Numbers do look kind of crazy, I'm not going to lie. Darko said it, man.",
+      "quote": "Numbers do look kind of crazy, I'm not going to lie. Darko said it, man, to be honest. I don't know if I can say much after that.",
+      "text_blocks": [],
+      "start_seconds": 103,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Scottie Barnes reacts to the free throw disparity in the loss to Houston, admitting the numbers look crazy and backing his coach's postgame comments.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes reacts to his coach's comments about the officiating during the post-game media availability.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "_HpO9BxeXMk",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Scottie Barnes",
+      "timestamp": "02:51",
+      "summary_phrase": "Scottie Barnes analyzes defensive lapses against Houston's double-big lineup",
+      "names_mentioned": [
+        "Kevin Durant",
+        "Jamal Murray",
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "I think we had some turnovers, let some transition buckets.",
+      "quote": "I think we had some turnovers, let some transition buckets. He got some, we helped some, he got some threes. I think he got a transition three, he got to the free throw line a couple times off the threes. Just got to be more solid, get back in transition, load up our defense. The way we're scoring, we're kind of in that echelon of your Kevin Durants, your Jamal Murrays, Shai Gilgeous-Alexanders, these kind of guys, and they get to the line a lot. Just got to be more solid, get back in transition, load up our defense.",
+      "text_blocks": [],
+      "start_seconds": 171,
+      "end_seconds": 209,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Scottie Barnes breaks down the defensive lapses against Houston, noting the team needs to be more solid in transition and load up the defense to stop the opponent from getting to the line.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevin Durant",
+          "Jamal Murray",
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "TOR",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes analyzes the team's defensive performance and transition struggles against the Houston Rockets.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "_HpO9BxeXMk",
+        "rank": 4
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "nzLNFB1RvRM",
+  "url": "https://www.youtube.com/watch?v=nzLNFB1RvRM",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-02T05:29:00Z",
+  "duration_seconds": 265,
+  "processed_at": "2026-12-02T12:28:33Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

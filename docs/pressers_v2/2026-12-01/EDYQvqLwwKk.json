@@ -1,0 +1,142 @@
+{
+  "video_title": "Micah Nori Postgame Interview |Portland Trail Blazers 104, Minnesota Timberwolves 113 | Dec. 1, 2026",
+  "speakers_seen": [
+    "Micah Nori"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Nori",
+      "timestamp": "00:05",
+      "summary_phrase": "Micah Nori on the team's poor shooting and rebounding performance",
+      "names_mentioned": [
+        "Tumani"
+      ],
+      "excerpt": "I really don't care, we still have a chance to win the basketball game if we just rebound.",
+      "quote": "It was basically the whole game. I think we went one for 11 from three. We couldn't make a shot. I told the guys after that we go eight for 38 from three, two for 28 without Tumani, six for 10. I really don't care, we still have a chance to win the basketball game if we just rebound the ball. 21 offensive rebounds for 30 second chance points. And I told the guys, the credit to them quite honestly, but that's the first time all year that I felt that we got out-hustled and out-efforted. I don't even know if that's a word, but when you give up 21 offensive rebounds, that's more than just missed blockouts, that's more than this, that, that's more than there's not that's just they wanted the ball, they went and got the ball.",
+      "start_seconds": 5,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Micah Nori did not mince words after the loss to Minnesota, saying it was the first time all season he felt the Trail Blazers got out hustled and out efforted on the glass while giving up 21 offensive rebounds.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses the team's poor shooting and rebounding performance following a loss to the Minnesota Timberwolves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Nori",
+      "timestamp": "02:43",
+      "summary_phrase": "Micah Nori explains the decision to play small ball",
+      "names_mentioned": [
+        "Donovan Clingan"
+      ],
+      "excerpt": "Donovan Clingan needed a rest, and I went with the guys that I thought would give us the best chance.",
+      "quote": "Because Donovan Clingan needed a rest, and I went with the guys that I thought would give us the best chance to rebound and play with effort and try to get done what we needed to do. So that's why Donovan just needed a rest. I couldn't continue to play him the whole time. He gets 17 and 13, nine defensive rebounds, four offensive. He gave us everything he had obviously, but we just needed some other guys to help out and we just weren't able to do it tonight.",
+      "start_seconds": 163,
+      "end_seconds": 198,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Micah Nori explains the decision to go small late in the game was purely to give Donovan Clingan a rest after the rookie center logged heavy minutes and finished with 17 points and 13 rebounds.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Clingan"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Micah Nori explains why he substituted Donovan Clingan to manage his rest during the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Nori",
+      "timestamp": "03:26",
+      "summary_phrase": "Micah Nori on Danny's performance and competitive fire",
+      "names_mentioned": [
+        "Danny"
+      ],
+      "excerpt": "The one thing that I love about Danny is his fire, his emotion, the way he plays.",
+      "quote": "The one thing that I love about Danny is his fire, his emotion, the way he plays. As long as it doesn't affect because I don't think that he got too I mean he did have five turnovers but not because of the tech, but I don't think that he got too erratic. He just kept going. Thought he got hit a couple of times and when he gets the tech there, I thought that he after the timeout or after they shot the free throws, he was right back under control. He's a guy that because of his passion, because of his fire, that's what makes him good, so I don't want to quell that too much.",
+      "start_seconds": 206,
+      "end_seconds": 251,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Micah Nori says he does not want to quell the fire and emotion that Danny plays with despite the five turnovers, noting that the passion is exactly what makes him a good player.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Danny"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori comments on the competitive fire and emotional play of Danny following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Micah Nori",
+      "timestamp": "04:42",
+      "summary_phrase": "Micah Nori on his postgame critique of the team's rebounding",
+      "names_mentioned": [],
+      "excerpt": "I yell, I scream, I take timeouts when it happens, and you ask and demand in that type of thing.",
+      "quote": "I yell, I scream, I take timeouts when it happens, and you ask and demand in that type of thing. But after the game, it's over, and not over that we'd forgotten about it, but yelling and screaming at that point doesn't matter. Then it's just talking to them and like you say, at that point you're just the weatherman. Here's what happened. Yeah, we couldn't make any shots, we're eight for 38, but we did enough defensively on the initial, but it's just I hate to say it, rebounding goes back all the way forever since everybody played basketball, who just wants the ball more?",
+      "start_seconds": 282,
+      "end_seconds": 323,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori on his postgame approach to coaching after a tough loss: Yelling and screaming after the game does not matter, so he prefers to just be the weatherman and tell the team exactly what happened on the floor.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori describes his approach to coaching and addressing the team's rebounding issues after a loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "EDYQvqLwwKk",
+  "url": "https://www.youtube.com/watch?v=EDYQvqLwwKk",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-02T07:45:43Z",
+  "duration_seconds": 491,
+  "processed_at": "2026-12-02T12:27:48Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

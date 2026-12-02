@@ -1,0 +1,166 @@
+{
+  "video_title": "Luka Doncic on wanting to retire a Laker, Mavericks trade, chasing a championship & more | NBA Today",
+  "speakers_seen": [
+    "Malika Andrews",
+    "Luka Doncic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Luka Doncic",
+      "speakers": [
+        "Malika Andrews",
+        "Luka Doncic"
+      ],
+      "timestamp": "02:08",
+      "summary_phrase": "Luka Doncic on the Lakers' strong start and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "I think everybody just took it to know each other. We know we're going to be together all the time.",
+      "text_blocks": [
+        {
+          "speaker": "Malika Andrews",
+          "text": "You've gotten off to an incredibly hot start this season. What's different about this group?"
+        },
+        {
+          "speaker": "Luka Doncic",
+          "text": "I really like this group. Obviously going back to the summer, when we were all there in the Slovenian training camp, I think everybody just took it to know each other. We know we're going to be together all the time and everything's going to be about basketball. So I just wanted to bring them out so we can get to know each other outside of basketball."
+        }
+      ],
+      "start_seconds": 128,
+      "end_seconds": 160,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Luka Doncic credits the team chemistry this season to a summer training camp in Slovenia, saying he wanted to bring his new teammates out so they could get to know each other outside of basketball.",
+      "team": "ESPN"
+    },
+    {
+      "rank": 2,
+      "speaker": "Luka Doncic",
+      "speakers": [
+        "Malika Andrews",
+        "Luka Doncic"
+      ],
+      "timestamp": "02:38",
+      "summary_phrase": "Luka Doncic on bringing his new teammates to Slovenia",
+      "names_mentioned": [],
+      "excerpt": "I'm very proud of my country, so I just wanted to show them around.",
+      "text_blocks": [
+        {
+          "speaker": "Malika Andrews",
+          "text": "Why was it so important to bring your team?"
+        },
+        {
+          "speaker": "Luka Doncic",
+          "text": "It's the first time I've done it, but it was very important. Obviously, we had a lot of new guys here. Obviously I knew them because I play against them, but I didn't know them personally. I'm very proud of my country, so I just wanted to show them around."
+        }
+      ],
+      "start_seconds": 158,
+      "end_seconds": 181,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Luka Doncic on why he brought his teammates to Slovenia this summer: I knew them because I play against them, but I didn't know them personally. I'm very proud of my country, so I just wanted to show them around.",
+      "team": "ESPN"
+    },
+    {
+      "rank": 3,
+      "speaker": "Luka Doncic",
+      "speakers": [
+        "Malika Andrews",
+        "Luka Doncic"
+      ],
+      "timestamp": "03:25",
+      "summary_phrase": "Luka Doncic on moving past his trade from Dallas",
+      "names_mentioned": [],
+      "excerpt": "I'm in a great place and I'm happy where I am.",
+      "text_blocks": [
+        {
+          "speaker": "Malika Andrews",
+          "text": "When you left Dallas, you were angry and hurt and sad. Have you let that go?"
+        },
+        {
+          "speaker": "Luka Doncic",
+          "text": "Yeah. You know, I'm in a great place and I'm happy where I am."
+        }
+      ],
+      "start_seconds": 205,
+      "end_seconds": 217,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Luka Doncic says he has moved past the hurt of his trade from Dallas. When asked if he has let that go, he said: I'm in a great place and I'm happy where I am.",
+      "team": "ESPN"
+    },
+    {
+      "rank": 4,
+      "speaker": "Luka Doncic",
+      "speakers": [
+        "Malika Andrews",
+        "Luka Doncic"
+      ],
+      "timestamp": "03:51",
+      "summary_phrase": "Luka Doncic on his desire to retire as a Laker",
+      "names_mentioned": [],
+      "excerpt": "Hopefully I can say that and hopefully it is, honestly.",
+      "text_blocks": [
+        {
+          "speaker": "Malika Andrews",
+          "text": "If it's your choice, are you someone who now wants to say this is the last place that I play?"
+        },
+        {
+          "speaker": "Luka Doncic",
+          "text": "Yeah, I mean, hopefully I can say that and hopefully it is, honestly."
+        }
+      ],
+      "start_seconds": 231,
+      "end_seconds": 244,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "Luka Doncic says he hopes the Lakers are the last team he plays for in his career. When asked if he wants to retire in Los Angeles, he said: Hopefully I can say that and hopefully it is, honestly.",
+      "team": "ESPN"
+    },
+    {
+      "rank": 5,
+      "speaker": "Luka Doncic",
+      "speakers": [
+        "Malika Andrews",
+        "Luka Doncic"
+      ],
+      "timestamp": "04:19",
+      "summary_phrase": "Luka Doncic defines success as winning an NBA championship",
+      "names_mentioned": [],
+      "excerpt": "It's definitely a championship.",
+      "text_blocks": [
+        {
+          "speaker": "Malika Andrews",
+          "text": "What does success look like, knowing the history of this storied franchise?"
+        },
+        {
+          "speaker": "Luka Doncic",
+          "text": "It's definitely a championship."
+        }
+      ],
+      "start_seconds": 259,
+      "end_seconds": 265,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Luka Doncic keeps his goals simple for his time with the Lakers. When asked what success looks like for the storied franchise, he said: It's definitely a championship.",
+      "team": "ESPN"
+    }
+  ],
+  "content_type": "oneoff",
+  "content_type_source": "yt-quotes one-off",
+  "source": "hoopshype-yt-quotes",
+  "format": "ytq-1",
+  "video_id": "pYDkshys1OM",
+  "url": "https://www.youtube.com/watch?v=pYDkshys1OM",
+  "channel_team": "ESPN",
+  "published": "2026-12-01T21:20:25Z",
+  "duration_seconds": 282,
+  "processed_at": "2026-12-02T12:26:30Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": true
+}

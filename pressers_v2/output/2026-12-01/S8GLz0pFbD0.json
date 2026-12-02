@@ -1,0 +1,225 @@
+{
+  "video_title": "Erik Spoelstra Talks Miami Heat Gritty win vs Hawks, Giannis and Bam Setting Tone, Klay Thompson",
+  "speakers_seen": [
+    "Erik Spoelstra"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "01:04",
+      "summary_phrase": "Bam Adebayo and Jimmy Butler's defensive impact down the stretch",
+      "names_mentioned": [
+        "Bam",
+        "D. Mitch"
+      ],
+      "excerpt": "D. Mitch had his fingerprints all over that defense down the stretch, so did Bam.",
+      "quote": "D. Mitch had his fingerprints all over that defense down the stretch, so did Bam. Pella had his moments as well and that's encouraging to see our defense compete like that for the majority of the game.",
+      "text_blocks": [],
+      "start_seconds": 64,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Erik Spoelstra praised the defensive impact of Bam Adebayo and Jimmy Butler down the stretch against Atlanta saying they had their fingerprints all over that defense",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bam Adebayo",
+          "Jimmy Butler"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses the defensive performance of Bam Adebayo and Jimmy Butler during the final minutes of the game against the Atlanta Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "01:34",
+      "summary_phrase": "D. Mitch's offensive impact and defensive versatility",
+      "names_mentioned": [
+        "D. Mitch"
+      ],
+      "excerpt": "D. Mitch was able to loosen things up with his speed and touching the paint.",
+      "quote": "D. Mitch was able to loosen things up with his speed and touching the paint, hit the big three there down the stretch. He's just gaining confidence and everybody's gaining confidence in him and he's making big plays when we need them the most.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Spoelstra on the growth of D. Mitch saying he is gaining confidence and making big plays when the team needs them the most",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Mitchell"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra praises Donovan Mitchell for his offensive contributions and growing confidence during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "02:36",
+      "summary_phrase": "Giannis Antetokounmpo's defensive stops and late-game impact",
+      "names_mentioned": [
+        "Giannis",
+        "Alexander Walker",
+        "Kangu"
+      ],
+      "excerpt": "The two defensive stops where he got the switch and on the baseline forced Alexander Walker.",
+      "quote": "The two defensive stops where he got the switch and on the baseline forced Alexander Walker into a really tough possession and then there at the end where he couldn't get a look off and had to throw it to Kangu. That one-on-one drive was one of the rare times that they didn't have four guys in the paint, but it still was not an easy play.",
+      "text_blocks": [],
+      "start_seconds": 156,
+      "end_seconds": 182,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Spoelstra breaks down the late game defensive stops against Atlanta noting that the team forced tough possessions when it mattered most",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MIA",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra breaks down key defensive stops made by Giannis Antetokounmpo against the Atlanta Hawks late in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "03:37",
+      "summary_phrase": "Managing Clay Thompson's minutes during a long game",
+      "names_mentioned": [
+        "Clay"
+      ],
+      "excerpt": "I wasn't going to play him 14 straight minutes. I played him a couple more minutes.",
+      "quote": "I wasn't going to play him 14 straight minutes. I played him a couple more minutes knowing that it was going to be a long game and I've seen enough of Atlanta, even though we got off to a quick start, that's not going to slow down them and how they play. You just had a feeling that this was going to be a possession game going down the stretch, so I want to make sure that I didn't burn him out in that first quarter.",
+      "text_blocks": [],
+      "start_seconds": 217,
+      "end_seconds": 250,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Spoelstra explains his rotation management for Klay Thompson saying he wanted to ensure he did not burn him out early in a game that felt like it would go down to the wire",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Klay Thompson"
+        ],
+        "teams": [
+          "MIA",
+          "ATL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Erik Spoelstra explains his reasoning for managing Klay Thompson's playing time throughout the game against Atlanta.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "04:55",
+      "summary_phrase": "Bam Adebayo and Giannis Antetokounmpo setting the team's physical tone",
+      "names_mentioned": [
+        "Bam",
+        "Giannis"
+      ],
+      "excerpt": "It's coming from Bam and Giannis for sure. They're setting the tone for that.",
+      "quote": "It's coming from Bam and Giannis for sure. They're setting the tone for that and that's the way it has to be all season long. It has to be ground and pound both sides of the floor and they've really embraced that.",
+      "text_blocks": [],
+      "start_seconds": 295,
+      "end_seconds": 311,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Spoelstra says Bam Adebayo and Giannis Antetokounmpo are setting the physical tone for the Heat this season adding that it has to be ground and pound on both sides of the floor",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bam Adebayo",
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra highlights how Bam Adebayo and Giannis Antetokounmpo are establishing a physical identity for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "06:08",
+      "summary_phrase": "Clay Thompson's green light to shoot the three",
+      "names_mentioned": [
+        "Clay"
+      ],
+      "excerpt": "He lets it go, he lets it fly and I love every part of that.",
+      "quote": "He lets it go, he lets it fly and I love every part of that. He's built a Hall of Fame career off that and he knows when he pushes it a little too far and I'm never going to be one to tell him that because I see the exponential factor when he's playing like a gunslinger and playing super aggressive and freeing the mind.",
+      "text_blocks": [],
+      "start_seconds": 368,
+      "end_seconds": 393,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Spoelstra on Klay Thompson having the green light to shoot saying he loves when Klay plays like a gunslinger and is super aggressive",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Klay Thompson"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses his philosophy regarding Klay Thompson's aggressive shooting style and mindset on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "S8GLz0pFbD0",
+  "url": "https://www.youtube.com/watch?v=S8GLz0pFbD0",
+  "channel_team": "Miami Heat",
+  "published": "2026-12-02T04:27:49Z",
+  "duration_seconds": 497,
+  "processed_at": "2026-12-02T12:28:52Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

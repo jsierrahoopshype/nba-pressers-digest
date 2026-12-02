@@ -1,0 +1,205 @@
+{
+  "video_title": "Erik Spoelstra Post-Game Interview vs Hawks | 12/01/2026",
+  "speakers_seen": [
+    "Erik Spoelstra"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "01:22",
+      "summary_phrase": "Erik Spoelstra on Jimmy Butler's critical role in the win",
+      "names_mentioned": [
+        "Jimmy Butler"
+      ],
+      "excerpt": "37 minutes, plus 23, the threes, the playmaking, the defense.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Jimmy Butler has been really good all season, but how critical was he tonight? It seemed like you almost couldn't take him off the court."
+        },
+        {
+          "speaker": "Erik Spoelstra",
+          "text": "37 minutes, plus 23, the threes, the playmaking, the defense. How critical was he? It was tough to find crevices in the defense. I am sure they are probably saying the same thing. You were not necessarily getting something off that initial attack. Anytime we drove it to the baseline, whether it was a post-up or a drive, they swarmed it off the top, trapped it, rotated to the next guy, and they did a really good job scrambling."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Erik Spoelstra"
+      ],
+      "reporter_split": true,
+      "start_seconds": 82,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Erik Spoelstra on the challenge of facing the Hawks defense tonight: It was tough to find crevices in the defense. Anytime we drove it to the baseline they swarmed it off the top and trapped it.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jimmy Butler"
+        ],
+        "teams": [
+          "MIA",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses Jimmy Butler's performance and the defensive challenges faced against the Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "02:25",
+      "summary_phrase": "Erik Spoelstra on Jimmy Butler's late-game defensive impact",
+      "names_mentioned": [
+        "Jimmy Butler",
+        "Alexander Walker"
+      ],
+      "excerpt": "the two defensive stops where he got the switch on the baseline forced Alexander Walker into",
+      "quote": "The two defensive stops where he got the switch on the baseline forced Alexander Walker into a really tough possession, and then there at the end where he couldn't get a look off and had to throw it to Okongwu. But also that one-on-one drive, it was one of the rare times that they didn't have four guys in the paint, but it still was not an easy play. He side-stepped, Euro-stepped, I do not know how he got to the rim on that one. And then the offensive rebound was just a force of competitive will, just to do whatever he had to do to get us an extra possession.",
+      "text_blocks": [],
+      "start_seconds": 145,
+      "end_seconds": 188,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Erik Spoelstra praised Jimmy Butler for his late game heroics against Atlanta: The offensive rebound was just a force of competitive will just to do whatever he had to do to get us an extra possession.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jimmy Butler",
+          "Nickeil Alexander-Walker",
+          "Onyeka Okongwu"
+        ],
+        "teams": [
+          "MIA",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra breaks down specific defensive plays made by Jimmy Butler against the Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "03:23",
+      "summary_phrase": "Erik Spoelstra on managing Tyler Herro's minutes and rhythm",
+      "names_mentioned": [
+        "Tyler Herro"
+      ],
+      "excerpt": "I was not going to play him 14 straight minutes I played him a couple more minutes",
+      "quote": "I was not going to play him 14 straight minutes. I played him a couple more minutes knowing that it was going to be a long game. I have seen enough of Atlanta, even though we got off to a quick start, that is not going to slow down them and how they play. You just had a feeling that this was going to be a possession game going down the stretch, so I want to make sure that I did not burn him out in that first quarter. He has just been terrific. He is in there right now lifting weights, he is seeing the results from that. He looks spry, he looks fast, and we need it.",
+      "text_blocks": [],
+      "start_seconds": 203,
+      "end_seconds": 249,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Erik Spoelstra on managing Tyler Herro's minutes: I was not going to play him 14 straight minutes. I had a feeling that this was going to be a possession game going down the stretch so I wanted to make sure I did not burn him out.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyler Herro"
+        ],
+        "teams": [
+          "MIA",
+          "ATL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Erik Spoelstra explains his reasoning for managing Tyler Herro's minutes during the game against Atlanta.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "04:40",
+      "summary_phrase": "Erik Spoelstra on the team's physical and rugged identity",
+      "names_mentioned": [
+        "Bam Adebayo",
+        "Jimmy Butler"
+      ],
+      "excerpt": "it is coming from Bam and Jimmy for sure they are setting the tone for that",
+      "quote": "It is coming from Bam Adebayo and Jimmy Butler for sure. They are setting the tone for that, and that is the way it has to be all season long. It has to be ground and pound, both sides of the floor, and they have really embraced that. I think teams now are feeling that and scouting against that. But when your two best players are playing with that level of physicality, it permeates throughout the roster, and other guys start playing physical. This was a physical basketball game tonight, that is an understatement, and an old-school, low-scoring possession game.",
+      "text_blocks": [],
+      "start_seconds": 280,
+      "end_seconds": 318,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Erik Spoelstra on the Heat identity: It has to be ground and pound both sides of the floor. When your two best players are playing with that level of physicality it permeates throughout the roster.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bam Adebayo",
+          "Jimmy Butler"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra praises the physical identity established by Bam Adebayo and Jimmy Butler.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "05:58",
+      "summary_phrase": "Erik Spoelstra on Tyler Herro's freedom to shoot threes",
+      "names_mentioned": [
+        "Tyler Herro"
+      ],
+      "excerpt": "he lets it go he lets it fly and I love every part of that",
+      "quote": "He lets it go, he lets it fly, and I love every part of that. He has built a Hall of Fame career off that. He knows when he pushes it a little too far, and I am never going to be one to tell him that because I see the exponential factor when he is playing like a gunslinger and playing super aggressive and free in the mind. He makes the appropriate plays. He shoots it when we feel like he needs to shoot it, and he passes it when we feel like he needs to pass it.",
+      "text_blocks": [],
+      "start_seconds": 358,
+      "end_seconds": 396,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Erik Spoelstra on Tyler Herro's aggressive playstyle: He lets it fly and I love every part of that. I am never going to be one to tell him that because I see the exponential factor when he is playing like a gunslinger.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyler Herro"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses his coaching philosophy regarding Tyler Herro's aggressive shooting style.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "ZXIrJv5yCmg",
+  "url": "https://www.youtube.com/watch?v=ZXIrJv5yCmg",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-02T03:54:10Z",
+  "duration_seconds": 494,
+  "processed_at": "2026-12-02T12:29:13Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}

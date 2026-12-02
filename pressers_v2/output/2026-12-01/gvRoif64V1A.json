@@ -1,0 +1,183 @@
+{
+  "video_title": "Cavs vs Pacers | Kenny Atkinson Post Game | 12.01.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:14",
+      "summary_phrase": "Kenny Atkinson on the Cavaliers' inability to resist Pascal Siakam",
+      "names_mentioned": [
+        "Pascal Siakam"
+      ],
+      "excerpt": "Siakam just had his way with us. We couldn't ever really resist.",
+      "quote": "It kind of snowballed from there. Siakam just had his way with us. We couldn't ever really resist.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson admits the Cavs had no answer for Pascal Siakam tonight saying Siakam just had his way with them and they could not resist.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Pascal Siakam"
+        ],
+        "teams": [
+          "CLE",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the team's defensive struggles against Pascal Siakam during the post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:46",
+      "summary_phrase": "Kenny Atkinson on the need for more defensive proactivity",
+      "names_mentioned": [],
+      "excerpt": "We got to be more proactive. Not getting enough deflections, not making teams uncomfortable.",
+      "quote": "I don't know. We got to be more proactive. Not getting enough deflections, not making teams uncomfortable. Feel like they're getting to their spots. We got to stand our ground better, quite honestly.",
+      "text_blocks": [],
+      "start_seconds": 46,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavs need to be more proactive defensively noting they are not getting enough deflections or making teams uncomfortable.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson addresses the need for the Cavaliers to be more proactive and physical on the defensive end.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:11",
+      "summary_phrase": "Kenny Atkinson on the Cavaliers' struggle to sustain performance",
+      "names_mentioned": [],
+      "excerpt": "We're not able to sustain for some reason.",
+      "quote": "I agree with that. We're not able to sustain for some reason. Tonight was reminiscent of the Knicks game. We got to figure out how to sustain better. Got to look at everything, got to look at lineups, got to look at stints. If you can't sustain, you got to look for reasons why.",
+      "text_blocks": [],
+      "start_seconds": 71,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson says the Cavs are struggling to sustain their performance and he is now looking at everything including lineups and stints to fix the issue.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "NYK"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson discusses the team's inability to sustain performance and mentions evaluating lineups and stints.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:55",
+      "summary_phrase": "Kenny Atkinson on the Pacers' defensive physicality",
+      "names_mentioned": [
+        "Peyton",
+        "Sam",
+        "Malik",
+        "Donovan"
+      ],
+      "excerpt": "They up their physicality. And you know it's a two-way street, right? Physicality counts on offense too.",
+      "quote": "First of all, give them a lot of credit defensively. I just thought they were running off our spots. We weren't getting catches, they were blowing up the DHOs. They up their physicality. And you know it's a two-way street, right? Physicality counts on offense too. So, screening, winning your spot, all that. They took us out of everything basically. And then Donovan's kind of left on an island there, quite honestly, and we didn't generate anything else in other spots.",
+      "text_blocks": [],
+      "start_seconds": 115,
+      "end_seconds": 146,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson credits the Pacers for their defensive physicality saying they took the Cavs out of everything and left Donovan Mitchell on an island.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Mitchell"
+        ],
+        "teams": [
+          "CLE",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson credits the Pacers' defense for disrupting the Cavaliers' offense and isolating Donovan Mitchell.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:23",
+      "summary_phrase": "Kenny Atkinson on Donovan Mitchell's scoring burden",
+      "names_mentioned": [
+        "Donovan"
+      ],
+      "excerpt": "Listen, Donovan's got a lot on his shoulders. We need Donovan to score.",
+      "quote": "Listen, Donovan's got a lot on his shoulders. Like I said, I thought in the first half we were flowing, we were moving, everybody was touching it. And then they up their physicality and they took us out of stuff. And listen, we need Donovan to score. We need it, especially when we got guys out. So, he's got to be aggressive. Definitely, this is a team thing, and we got to do a better job of screening for him.",
+      "text_blocks": [],
+      "start_seconds": 203,
+      "end_seconds": 234,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson says the Cavs need Donovan Mitchell to be aggressive and score but admits the team must do a better job of screening for him.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Mitchell"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kenny Atkinson explains the need for better screening to support Donovan Mitchell's scoring efforts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "gvRoif64V1A",
+  "url": "https://www.youtube.com/watch?v=gvRoif64V1A",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-02T02:37:35Z",
+  "duration_seconds": 249,
+  "processed_at": "2026-12-02T12:29:41Z",
+  "run_id": "2026-12-02T1225Z-14utc",
+  "is_one_off": false
+}
