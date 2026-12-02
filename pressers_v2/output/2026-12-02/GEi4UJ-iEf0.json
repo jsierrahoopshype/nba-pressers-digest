@@ -1,0 +1,83 @@
+{
+  "video_title": "Devin Vassell on Spurs Staying Confident in Their Shooting",
+  "speakers_seen": [
+    "Devin Vassell"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Devin Vassell",
+      "timestamp": "01:29",
+      "summary_phrase": "Devin Vassell on the Spurs' potential to improve three-point shooting",
+      "names_mentioned": [],
+      "excerpt": "It's going to come. Three-ball is going to go down, as long as we keep getting downhill.",
+      "quote": "It's going to come. Three-ball is going to go down, as long as we keep getting downhill to the basket, getting the open shots and we're taking open shots and everybody's shooting them in rhythm. You see us shooting here all day, we know that those shots are going to go down. It's just a matter of when they want to go down.",
+      "text_blocks": [],
+      "start_seconds": 89,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Vassell remains confident in the Spurs shooting rhythm saying it is just a matter of time before the three balls start falling as long as they keep attacking the basket and taking open shots",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Devin Vassell discusses the team's shooting struggles and their belief that their three-point efficiency will improve.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Devin Vassell",
+      "timestamp": "02:41",
+      "summary_phrase": "Devin Vassell on supporting Jeremy Sochan's shooting confidence",
+      "names_mentioned": [
+        "Jeremy Sochan"
+      ],
+      "excerpt": "I hate when I see him hesitate because at the end of the day that means he's thinking.",
+      "quote": "I was telling him last game to just keep shooting the ball with confidence. I hate when I see him hesitate because at the end of the day that means he's thinking about his shot. Everybody's going through a stretch where it feels like you can't make shots, but as long as you're shooting the ball with confidence and you feel like that shot's going in, eventually the worm starts turning and you start putting confidence into yourself. So as long as he has confidence in himself, which I know he does, we're going to keep preaching it to him.",
+      "text_blocks": [],
+      "start_seconds": 161,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Devin Vassell is preaching confidence to Jeremy Sochan during his shooting slump telling him I hate when I see him hesitate because that means he is thinking about his shot",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jeremy Sochan"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Devin Vassell explains how he encourages his teammate Jeremy Sochan to maintain confidence in his jump shot.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "GEi4UJ-iEf0",
+  "url": "https://www.youtube.com/watch?v=GEi4UJ-iEf0",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-02T20:46:49Z",
+  "duration_seconds": 234,
+  "processed_at": "2026-12-02T22:49:06Z",
+  "run_id": "2026-12-02-overnight",
+  "is_one_off": false
+}

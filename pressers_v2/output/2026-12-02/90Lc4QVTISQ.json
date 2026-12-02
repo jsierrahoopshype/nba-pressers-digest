@@ -1,0 +1,296 @@
+{
+  "video_title": "Head Coach Jordan Ott Postgame Media Availability  | 12-1-26",
+  "speakers_seen": [
+    "Jordan Ott"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:06",
+      "summary_phrase": "Jordan Ott on the Suns' inability to close out close games",
+      "names_mentioned": [],
+      "excerpt": "multiple loose balls, weren't able to come up, they were able to capitalize.",
+      "quote": "We talked about the fight to get back in it, even though it doesn't feel great all the time. We were able to close the gap, tied up I think twice there at 90 and then 92. It was similar to the other night, loose ball, multiple loose balls, weren't able to come up, they were able to capitalize.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the Suns failing to close out tight games: We were able to close the gap and tie it up twice, but we just could not come up with the loose balls when it mattered most.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Head coach Jordan Ott discusses the team's inability to secure loose balls and close out a tight game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:38",
+      "summary_phrase": "Jordan Ott on managing rotation minutes for Jones and Dunn",
+      "names_mentioned": [
+        "Jones",
+        "Dunn"
+      ],
+      "excerpt": "they have two really good ones in Jones and Dunn that they could rotate some minutes on them.",
+      "quote": "I thought early he got some good ones. They have two really good ones in Jones and Dunn that they could rotate some minutes on them. I thought we were able to find some cracks there early, and then late he was able to find a little rhythm down the stretch when we really needed it to be able to get downhill.",
+      "text_blocks": [],
+      "start_seconds": 38,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the rotation: We found some cracks early against Jones and Dunn, and we were able to find a little rhythm down the stretch when we really needed to get downhill.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyus Jones",
+          "Dunn"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jordan Ott explains his rotation strategy regarding Tyus Jones and Dunn during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Ott",
+      "timestamp": "01:30",
+      "summary_phrase": "Jordan Ott on the Suns' defensive struggles against the three-point shot",
+      "names_mentioned": [],
+      "excerpt": "we got to somehow find a way to make them miss from three that's two straight games.",
+      "quote": "We got to make a miss. I think that's a big part of it. We got to somehow find a way to make them miss from three that's two straight games. And even into the fourth in Dallas, we weren't able to get them to miss at opportune times. But offensively, we just weren't able to get out of the mud tonight for sure.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the defensive struggles: We have to find a way to make them miss from three. That is two straight games where we could not get stops at opportune times and offensively we just could not get out of the mud.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Jordan Ott addresses the team's defensive struggles in defending the three-point line over recent games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Ott",
+      "timestamp": "02:26",
+      "summary_phrase": "Jordan Ott on the decision to change the game's energy",
+      "names_mentioned": [
+        "Iga Daro"
+      ],
+      "excerpt": "at some point you got to change the music a little bit, try to find some energy.",
+      "quote": "At some point you got to change the music a little bit, try to find some energy. I think we did for two minutes, then we called a timeout, go back the other way. I think we got it down to five, then it went to 10 again. So yeah, just trying to search.",
+      "text_blocks": [],
+      "start_seconds": 146,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jordan Ott on trying to spark energy: At some point you have to change the music a little bit. We tried to find some energy, got it down to five, but we are just searching right now.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott reflects on his attempts to change the team's energy during the game through timeouts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:00",
+      "summary_phrase": "Jordan Ott on the defensive challenge of guarding Darius",
+      "names_mentioned": [
+        "Darius",
+        "BI"
+      ],
+      "excerpt": "Darius when he starts shooting them off the bounce he shows shifty like you got to try.",
+      "quote": "The BI ones right in front of the bench I thought they were pretty contested. Darius when he starts shooting them off the bounce he shows shifty like you got to try to get him inside the three-point line. When he has some stuff that was kind of in the first half he was able to get into our paint so we're worried about that. His seen more off the bounce and then obviously BI is the catch and shoot so it's always a mix.",
+      "text_blocks": [],
+      "start_seconds": 180,
+      "end_seconds": 213,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on guarding Darius: When he starts shooting off the bounce he is so shifty. You have to try to get him inside the three point line because he was able to get into our paint.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Garland",
+          "Brandon Ingram"
+        ],
+        "teams": [
+          "PHX",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses the defensive challenges of guarding Darius Garland and Brandon Ingram.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jordan Ott",
+      "timestamp": "04:04",
+      "summary_phrase": "Jordan Ott on the Suns' math game and shot quality",
+      "names_mentioned": [],
+      "excerpt": "the math game is if you're not you're going to try to find high quality shots.",
+      "quote": "The math game is if you're not you're going to try to find high quality shots. They take you off the three-point line to try to get you inside. Hopefully you get to the rim or hopefully you get to the free throw line. But another night where we left some points out there at the free throw line again. Those the math equation starts to change, do you win the possession game to overcome it?",
+      "text_blocks": [],
+      "start_seconds": 244,
+      "end_seconds": 273,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the Suns' struggles at the line: We left some points out there at the free throw line again. When you do that, the math equation starts to change and it makes it hard to win the possession game.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott analyzes the team's shot quality and missed opportunities at the free throw line.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jordan Ott",
+      "timestamp": "04:46",
+      "summary_phrase": "Jordan Ott on the Suns' failure to secure loose ball rebounds",
+      "names_mentioned": [
+        "George"
+      ],
+      "excerpt": "they beat you to the loose ball and then we aren't able to assess the situation afterwards.",
+      "quote": "The Utah one's a pretty easy one. We had two guys on one, 6'4, 6'5 wing didn't come up with it. They beat you to the loose ball and then we aren't able to assess the situation afterwards to where we left the guy open. They had a two on three, they swung it to George and we didn't rotate. That one for sure.",
+      "text_blocks": [],
+      "start_seconds": 286,
+      "end_seconds": 311,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on a specific defensive breakdown: We had two guys on one and did not come up with the ball. They beat us to the loose ball and we failed to rotate on the backside.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keyonte George"
+        ],
+        "teams": [
+          "PHX",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Jordan Ott breaks down a specific defensive breakdown involving a loose ball and Keyonte George.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jordan Ott",
+      "timestamp": "06:01",
+      "summary_phrase": "Jordan Ott on maintaining defensive standards for 48 minutes",
+      "names_mentioned": [],
+      "excerpt": "don't let offense change your defensive mentality, you know we obviously have some standards of full court pressure.",
+      "quote": "Don't let offense change your defensive mentality, you know we obviously have some standards of full court pressure. Are we going to the offensive glass? That we can that that's stuff that we can actually calculate, but it's just a feel. It's a feel, it's something that you can see. And then it's not only the vibe of overcoming some poor offensive play by just missing shots, it's the collective unit when that does go bad to become pick yourself up.",
+      "text_blocks": [],
+      "start_seconds": 361,
+      "end_seconds": 392,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott on defensive mentality: Do not let offense change your defensive mentality. It is about the collective unit picking themselves up when things go bad on the other end.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott emphasizes the importance of maintaining defensive intensity regardless of offensive performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jordan Ott",
+      "timestamp": "06:55",
+      "summary_phrase": "Jordan Ott on the Suns' ability to bounce back",
+      "names_mentioned": [],
+      "excerpt": "some of those quick turnarounds is good for this, like you want to get back out and play.",
+      "quote": "Some of those quick turnarounds is good for this, like you want to get back out and play again. I think we've seen some bounce back in the second night of a back-to-back. You have the right guys in the locker room, shown it before, all like-minded to to go out and compete again. I'm sure we'll see that fire again tomorrow night.",
+      "text_blocks": [],
+      "start_seconds": 415,
+      "end_seconds": 436,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jordan Ott on the quick turnaround: You want to get back out and play again. We have the right guys in the locker room to bounce back and I am sure we will see that fire tomorrow night.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott expresses confidence in the team's ability to bounce back in their next game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "90Lc4QVTISQ",
+  "url": "https://www.youtube.com/watch?v=90Lc4QVTISQ",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-02T19:26:22Z",
+  "duration_seconds": 436,
+  "processed_at": "2026-12-02T22:49:23Z",
+  "run_id": "2026-12-02-overnight",
+  "is_one_off": false
+}

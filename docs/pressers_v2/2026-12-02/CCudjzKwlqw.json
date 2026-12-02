@@ -1,0 +1,262 @@
+{
+  "video_title": "Shootaround Media Availability with Bennett Stirtz | December 2, 2026 | OKC Thunder",
+  "speakers_seen": [
+    "Bennett Stirtz"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "00:00",
+      "summary_phrase": "Bennett Stirtz on learning from OKC Thunder team mistakes",
+      "names_mentioned": [],
+      "excerpt": "just learn from our mistakes, switching up coverages, stuff like that",
+      "quote": "Really helpful. That's pretty much all we watch, just the game from last game. So, just learn from our mistakes, switching up coverages, stuff like that. So, yeah, pretty simple.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 12,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bennett Stirtz says the Thunder are focused on reviewing game film and adjusting defensive coverages to correct recent mistakes.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Bennett Stirtz discusses the team's process of reviewing game film to learn from past mistakes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "00:12",
+      "summary_phrase": "Bennett Stirtz on maintaining team identity during deficits",
+      "names_mentioned": [],
+      "excerpt": "staying true to who we are and doing the little things right",
+      "quote": "Staying true to who we are and doing the little things right. Also, if we get down like that, just don't give up, play even harder. We've got some guys coming back too, so that'll help, but yeah, just stick to who we are.",
+      "verbatim_original_language": "",
+      "start_seconds": 12,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bennett Stirtz on the Thunder mindset during deficits: Staying true to who we are and doing the little things right.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Bennett Stirtz explains how the team maintains its identity and effort when facing large deficits.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "00:33",
+      "summary_phrase": "Bennett Stirtz on team poise when trailing by 20 points",
+      "names_mentioned": [],
+      "excerpt": "any lead isn't safe, even if you're up 20, you still got to keep playing hard",
+      "quote": "It's really cool. Guys not being scared of being down 20. It feels like in college, it felt like a 20-point game was a 20-point game, but now it's like anything can happen. That's something that I'm learning is just any lead isn't safe, even if you're up 20, you still got to keep playing hard.",
+      "verbatim_original_language": "",
+      "start_seconds": 33,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Bennett Stirtz on the difference between college and the NBA: In the pros, it feels like any lead is never safe and anything can happen even when down 20.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Bennett Stirtz reflects on the difference in mindset regarding large leads between college and the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "01:01",
+      "summary_phrase": "Bennett Stirtz on balancing team health and personal opportunity",
+      "names_mentioned": [],
+      "excerpt": "you want your teammates to be healthy but it's an opportunity",
+      "quote": "It's tough handling both of those things. You want your teammates to be healthy but it's an opportunity, so it's tough mentally for me, but you just got to step in and not think about that and just play as hard as you can and learn from your mistakes and yeah, just keep playing for your teammates.",
+      "verbatim_original_language": "",
+      "start_seconds": 61,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Bennett Stirtz admits it is mentally tough to balance wanting teammates to be healthy with the personal opportunity that arises when they are out.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Bennett Stirtz describes the mental challenge of balancing personal opportunity with the desire for teammates to return from injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "01:28",
+      "summary_phrase": "Bennett Stirtz on his personal growth and comfort level",
+      "names_mentioned": [],
+      "excerpt": "I'm a little more calm out there, trusting my shot more",
+      "quote": "Probably just my poise out there. I'm a little more calm out there, trusting my shot more, and I think it just comes with the reps. The more games you play, the more comfortable you feel out there.",
+      "verbatim_original_language": "",
+      "start_seconds": 88,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Bennett Stirtz says his personal growth has come down to poise and trusting his shot more as he gets more reps in the NBA.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Bennett Stirtz discusses his personal growth and increased comfort level on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "01:40",
+      "summary_phrase": "Bennett Stirtz on Michael Peavy's defensive impact",
+      "names_mentioned": [
+        "Michael Peavy"
+      ],
+      "excerpt": "he's ready to go guard the best player out there and he's not scared of it",
+      "quote": "He's great. He's ready to go guard the best player out there and he's not scared of it. Even if he misses a couple shots on the offensive end, he's still super confident out there and I think his defense really helps him out throughout the offensive end too.",
+      "verbatim_original_language": "",
+      "start_seconds": 100,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Bennett Stirtz praises Michael Peavy for his defensive intensity, noting that Peavy is never scared to guard the best player on the floor.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Michael Peavy"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bennett Stirtz praises the defensive impact and confidence of teammate Michael Peavy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "02:04",
+      "summary_phrase": "Bennett Stirtz on the return of a center to the lineup",
+      "names_mentioned": [
+        "Kenrich"
+      ],
+      "excerpt": "I think Kenrich is really happy too",
+      "quote": "Oh yeah, for sure. And I think Kenrich is really happy too, and all of our coaches who have been yelling at us about rebounding. I think that's going to help, but we got to help Aday out when he's down there. He might be a little tired tonight, but he's going to help us out tremendously.",
+      "verbatim_original_language": "",
+      "start_seconds": 124,
+      "end_seconds": 146,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Bennett Stirtz says the return of their center will be a huge boost for the Thunder, especially in addressing the rebounding issues the coaches have been emphasizing.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kenrich Williams",
+          "Aday Mara"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Bennett Stirtz discusses the positive impact of Aday Mara returning to the lineup to assist with rebounding.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "02:24",
+      "summary_phrase": "Bennett Stirtz on the floor general skills of a teammate",
+      "names_mentioned": [],
+      "excerpt": "he was really calm out there, led the team with the ball in his hands",
+      "quote": "I think he's a floor general out there. When we were in LA, and it was his first game back, he was really calm out there, led the team with the ball in his hands and he got to his spots in the pick and rolls, so I think that's going to help us out a lot too.",
+      "verbatim_original_language": "",
+      "start_seconds": 144,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Bennett Stirtz calls his teammate a floor general, highlighting his poise and ability to execute in the pick and roll.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bennett Stirtz comments on the floor general skills of a teammate who recently returned from injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "CCudjzKwlqw",
+  "url": "https://www.youtube.com/watch?v=CCudjzKwlqw",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-02T19:33:53Z",
+  "duration_seconds": 168,
+  "processed_at": "2026-12-02T22:49:10Z",
+  "run_id": "2026-12-02-overnight",
+  "is_one_off": false
+}

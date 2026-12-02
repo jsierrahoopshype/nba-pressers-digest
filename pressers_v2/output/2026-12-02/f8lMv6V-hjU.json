@@ -1,0 +1,262 @@
+{
+  "video_title": "NBA Cup Preview with P.J. Washington Jr. | Exclusive Interview",
+  "speakers_seen": [
+    "Dana Larson",
+    "P.J. Washington Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "P.J. Washington Jr.",
+      "timestamp": "00:30",
+      "summary_phrase": "P.J. Washington Jr. on the Mavericks' early season chemistry",
+      "names_mentioned": [],
+      "excerpt": "being this early into the season and finding chemistry with a new group of guys",
+      "quote": "It feels good. Obviously being this early into the season and finding chemistry with a new group of guys, obviously a new coach, and it's just a new feeling in Dallas. So, I think for us it's great. Obviously the last game we just won without Luka, that's big for us, and I just think we're just growing each and every game, and especially in the cup games. I feel like our attention to detail is a lot better.",
+      "text_blocks": [],
+      "start_seconds": 30,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "PJ Washington says the Mavericks are finding their chemistry early in the season and notes that winning without Luka Doncic was a big confidence boost for the group",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "P.J. Washington Jr. discusses the team's early season chemistry and recent performance without Luka Doncic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "P.J. Washington Jr.",
+      "timestamp": "01:06",
+      "summary_phrase": "P.J. Washington Jr. on the team's motivation in the NBA Cup",
+      "names_mentioned": [],
+      "excerpt": "we have some young guys on the team that don't make as much money as the older guys",
+      "quote": "Definitely with more stake, guys want to win regardless. But obviously we have some young guys on the team that don't make as much money as the older guys, so we just want to make sure we're doing our part and just trying to get them a prize as well.",
+      "text_blocks": [],
+      "start_seconds": 66,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 8,
+      "social_post": "PJ Washington says the Mavericks are motivated to win the NBA Cup to help the younger players on the roster earn the prize money",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "P.J. Washington Jr. explains the motivation for the team to win the NBA Cup for the younger players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "P.J. Washington Jr.",
+      "timestamp": "01:44",
+      "summary_phrase": "P.J. Washington Jr. on the team's potential and growth",
+      "names_mentioned": [],
+      "excerpt": "right now we're not even scratching the surface",
+      "quote": "For us it just shows what we can be, and I think right now we're not even scratching the surface. Obviously it's so early in the season that you can't really look at these games and predict where you're going to be at the end of the season. For us it's just taking each stride one day at a time and just trying to get better. So with these cup games, I think it's a step in the positive direction for us.",
+      "text_blocks": [],
+      "start_seconds": 104,
+      "end_seconds": 136,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "PJ Washington believes the Mavericks have not even scratched the surface of their potential yet this season",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "P.J. Washington Jr. shares his perspective on the team's potential and growth during the early stages of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "P.J. Washington Jr.",
+      "timestamp": "02:18",
+      "summary_phrase": "P.J. Washington Jr. on the Spurs rivalry and history",
+      "names_mentioned": [
+        "Dirk Nowitzki",
+        "Tim Duncan"
+      ],
+      "excerpt": "I remember growing up watching Dirk and Tim Duncan and all those guys go at it",
+      "quote": "It's amazing. Obviously you got two great franchises going at it for countless years. So, I mean I remember growing up watching Dirk and Tim Duncan and all those guys go at it. So, just being a part of it now with all the great players on their team and obviously the good players on our team. We lost twice to them this year, so obviously that's on the back of our minds. We want a little bit of revenge and obviously we're just excited to have it at home court.",
+      "text_blocks": [],
+      "start_seconds": 138,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "PJ Washington admits the Mavericks are looking for revenge against the Spurs after losing to them twice already this season",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dirk Nowitzki",
+          "Tim Duncan"
+        ],
+        "teams": [
+          "DAL",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "P.J. Washington Jr. reflects on the historical rivalry between the Mavericks and the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "P.J. Washington Jr.",
+      "timestamp": "02:50",
+      "summary_phrase": "P.J. Washington Jr. on preparing to face Victor Wembanyama",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "you got to bring your A-game. Obviously you know he's one of the best players",
+      "quote": "You got to bring your A-game. Obviously you know he's one of the best players to play the game right now, so he's playing at an all-time level too. And everybody has to pay attention to detail, and you got to do all the little things, and just just fight.",
+      "text_blocks": [],
+      "start_seconds": 170,
+      "end_seconds": 189,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "PJ Washington on facing Victor Wembanyama: You have to bring your A game because he is playing at an all time level right now",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "DAL",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "P.J. Washington Jr. discusses the challenge of preparing to face Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "P.J. Washington Jr.",
+      "timestamp": "03:14",
+      "summary_phrase": "P.J. Washington Jr. on the team's need for better halves",
+      "names_mentioned": [],
+      "excerpt": "we can take some from that game and just try to have better halves",
+      "quote": "We dug ourselves a hole but we got into it in the second half and played a good brand of basketball. But for us, I mean we can take some from that game and just try to have better halves. The first half we kind of just came out there and got punched in the mouth, and in the second half we just kind of had to make up for it. So, if we feel like we can play two halves of of great basketball, it'll be hard for anybody to beat us.",
+      "text_blocks": [],
+      "start_seconds": 194,
+      "end_seconds": 230,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "PJ Washington says the Mavericks need to stop getting punched in the mouth early and start playing two halves of great basketball",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "P.J. Washington Jr. explains the need for the team to play two consistent halves of basketball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "P.J. Washington Jr.",
+      "timestamp": "04:02",
+      "summary_phrase": "P.J. Washington Jr. on feeding off the home crowd's energy",
+      "names_mentioned": [],
+      "excerpt": "we feed off their energy. I love seeing the crowd screaming and cheering for us",
+      "quote": "We feed off their energy. I love seeing the crowd screaming and cheering for us and it it just brings momentum for us. So for me, I like to get the crowd into things. It's it's great, especially the home crowd. I love when they're they're cheering for us and they're and they're just bring energy and effort.",
+      "text_blocks": [],
+      "start_seconds": 242,
+      "end_seconds": 264,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "PJ Washington says he loves getting the home crowd involved because the team feeds off their energy and momentum",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "P.J. Washington Jr. describes how the team relies on the energy from the home crowd.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "P.J. Washington Jr.",
+      "timestamp": "04:45",
+      "summary_phrase": "P.J. Washington Jr. on establishing home court advantage",
+      "names_mentioned": [],
+      "excerpt": "we don't want teams to come in here and think it's easy to beat the Dallas Mavericks",
+      "quote": "Just taking pride. I mean, we don't want teams to come in here and think it's easy to beat the Dallas Mavericks at home. So, we just want to take take pride in playing at home and playing in front of our our beautiful fans, and we just love going out there and putting smiles on their faces by getting Ws.",
+      "text_blocks": [],
+      "start_seconds": 285,
+      "end_seconds": 308,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "PJ Washington says the Mavericks are taking pride in defending their home court and making sure teams do not think it is easy to beat them in Dallas",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "P.J. Washington Jr. emphasizes the importance of taking pride in playing at home.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "f8lMv6V-hjU",
+  "url": "https://www.youtube.com/watch?v=f8lMv6V-hjU",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-02T19:00:10Z",
+  "duration_seconds": 350,
+  "processed_at": "2026-12-02T22:49:25Z",
+  "run_id": "2026-12-02-overnight",
+  "is_one_off": false
+}

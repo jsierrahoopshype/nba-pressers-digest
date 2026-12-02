@@ -1,0 +1,318 @@
+{
+  "video_title": "Why were KAT extension talks paused? What's up with Knicks’ struggles? | The Putback with Ian Begley",
+  "speakers_seen": [
+    "Ian Begley",
+    "Matthew Spendley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ian Begley",
+      "timestamp": "00:13",
+      "summary_phrase": "Karl-Anthony Towns credits Knicks fans for his decision to join New York",
+      "names_mentioned": [
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "part of the reason he came to New York was how the Knicks fans reacted",
+      "quote": "Karl-Anthony Towns did make a Knicks reference. He said part of the reason he came to New York, in addition to the $450 million, was how the Knicks fans reacted to the Knicks winning the title. You give the Knicks a little credit if you're a Met fan and this thing works out.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Karl-Anthony Towns says part of the reason he joined the Knicks was seeing how the city reacted to the team winning the title. He wanted to be part of that energy.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Ian Begley discusses Karl-Anthony Towns' public comments regarding his motivation for joining the New York Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ian Begley",
+      "speakers": [
+        "Ian Begley",
+        "Matthew Spendley"
+      ],
+      "timestamp": "02:16",
+      "summary_phrase": "Mike Brown's rotation decisions during the Knicks' recent losing streak",
+      "names_mentioned": [
+        "Karl-Anthony Towns",
+        "Mike Brown",
+        "Mo Bamba",
+        "Landry Shamet",
+        "James Wiseman"
+      ],
+      "excerpt": "Towns being out, I think he was out for four minutes at the last 5:30.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Ian Begley",
+          "text": "Towns being out, I think he was out for four minutes at the last 5:30. And that surprised me because if I'm in Mike Brown's mind, and I'm not, the Knicks were giving up a ton of threes and it seemed like Towns was struggling to get out there and defend the three. So maybe that was the thinking."
+        },
+        {
+          "speaker": "Matthew Spendley",
+          "text": "It's hard to do what they wanted to do without your second best offensive player. And so it was an interesting decision. Maybe it's just the case of Mike Brown experimenting, looking at different things over the course of the regular season with the postseason in mind. He's talked to the media about that a lot."
+        }
+      ],
+      "start_seconds": 136,
+      "end_seconds": 180,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ian Begley breaks down the Knicks rotation struggles and Mike Brown's decision to pull KAT during key stretches, noting the difficulty of playing without their second best offensive player.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns",
+          "Mike Brown"
+        ],
+        "teams": [
+          "NYK",
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ian Begley analyzes Mike Brown's rotation decisions regarding Karl-Anthony Towns during a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ian Begley",
+      "timestamp": "04:02",
+      "summary_phrase": "Mike Brown's rotation experiments with Pacome Dadiet and Mohammadou Diarra",
+      "names_mentioned": [
+        "Mike Brown",
+        "Pacome Dadiet",
+        "Mohammadou Diarra"
+      ],
+      "excerpt": "they had an opportunity to play those guys because of the injuries.",
+      "quote": "What you saw with the Pacome Dadiet and Mohammadou Diarra minutes, they had an opportunity to play those guys because of the injuries. And Mike Brown said, we're doing this in part because we want to know, come playoff time, if we need help, are these guys able to help us? And so he's got that in mind with these minutes.",
+      "text_blocks": [],
+      "start_seconds": 242,
+      "end_seconds": 265,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mike Brown is using these regular season minutes for Pacome Dadiet and Mohammadou Diarra to see if they can provide help during the playoffs.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Pacome Dadiet",
+          "Mohammadou Diarra",
+          "Mike Brown"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "coaching decisions",
+          "injuries"
+        ],
+        "context": "Ian Begley explains Mike Brown's reasoning for giving minutes to younger players due to current team injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ian Begley",
+      "timestamp": "08:14",
+      "summary_phrase": "Andre Drummond's impact on Knicks rebounding during his recent absence",
+      "names_mentioned": [
+        "Andre Drummond"
+      ],
+      "excerpt": "these three games where he's been out, they've lost the games, the rebounding has been bad.",
+      "quote": "You've seen the value of Andre Drummond to a degree. These three games where he's been out, they've lost the games, the rebounding has been bad. If you look at the numbers, when he's off the floor compared to when he's on, significant difference, particularly in offensive rebounding rate compared to the rest of the bigs in the league. He's at like the 99th percentile there according to Cleaning the Glass.",
+      "text_blocks": [],
+      "start_seconds": 494,
+      "end_seconds": 521,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "The numbers show the Knicks are missing Andre Drummond. The team has struggled on the glass in his absence, with Drummond ranking in the 99th percentile for offensive rebounding rate.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Andre Drummond"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Ian Begley highlights the impact of Andre Drummond's absence on the team's rebounding performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ian Begley",
+      "timestamp": "12:45",
+      "summary_phrase": "Karl-Anthony Towns' willingness to accept a pay cut in extension talks",
+      "names_mentioned": [
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "Karl was public in saying that he's willing to take a discount",
+      "quote": "Karl was public in saying that he's willing to take a discount and he's not thinking about a max contract. Never sure kind of what that number was or where that number was in relation to what the Knicks wanted. And what I heard more recently was there's not a significant gap there. It's not something that's insurmountable.",
+      "text_blocks": [],
+      "start_seconds": 765,
+      "end_seconds": 787,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "There is reportedly not a significant gap between the Knicks and Karl-Anthony Towns regarding a contract extension. Despite public talk of a discount, the numbers are not insurmountable.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Ian Begley reports on the status of contract extension negotiations between Karl-Anthony Towns and the Knicks.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ian Begley",
+      "timestamp": "14:21",
+      "summary_phrase": "Karl-Anthony Towns' contract extension and the Knicks' long-term financial strategy",
+      "names_mentioned": [
+        "Karl-Anthony Towns",
+        "Jalen Brunson",
+        "Nikola Jokic",
+        "Josh Hart"
+      ],
+      "excerpt": "he's going to get his money, whether it's here or somewhere else.",
+      "quote": "Towns, by the way he's playing, he's going to get his money, whether it's here or somewhere else. I mean, he's going to get, assuming he continues to play at this level, he will get max offers if he hits free agency. And the last thing that you can do if you're the Knicks is lose him for nothing. That would be a disaster.",
+      "text_blocks": [],
+      "start_seconds": 861,
+      "end_seconds": 886,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 4,
+      "social_post": "If Karl-Anthony Towns keeps playing at this level, he will command max offers in free agency. The Knicks cannot afford to lose him for nothing.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Ian Begley discusses the Knicks' long-term financial strategy regarding Karl-Anthony Towns' potential free agency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Ian Begley",
+      "timestamp": "17:32",
+      "summary_phrase": "Stephen A. Smith's report on Knicks contract talks with Mitchell Robinson",
+      "names_mentioned": [
+        "Stephen A. Smith",
+        "Mitchell Robinson"
+      ],
+      "excerpt": "Stephen A. is Stephen A., I would never question his reporting",
+      "quote": "Stephen A. is Stephen A., I would never question his reporting, so I'm not here to totally shoot it down. And he was saying it's widely believed that that's the case. I hadn't heard that at the time. I hadn't heard that. At the time, it was more so about just wanting the noise to die down, not wanting to have it play out in public through the media.",
+      "text_blocks": [],
+      "start_seconds": 1052,
+      "end_seconds": 1079,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Ian Begley addresses reports on Mitchell Robinson contract talks, noting the priority was keeping the situation quiet and not letting negotiations play out in the media.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Mitchell Robinson"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Ian Begley addresses reports regarding contract discussions involving Mitchell Robinson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Ian Begley",
+      "timestamp": "26:35",
+      "summary_phrase": "OG Anunoby's shooting preparation and film study habits",
+      "names_mentioned": [
+        "OG Anunoby"
+      ],
+      "excerpt": "he studies very hard, particularly shooting. Like he is maniacal in his film study",
+      "quote": "The only thing that I would know and I would say is he studies very hard, particularly shooting. Like he is maniacal in his film study, I would assume of himself, but also of great shooters. And so I can't tell you if his stroke is different, I don't know, but I know what it looked like in the playoffs and it was just repeatable.",
+      "text_blocks": [],
+      "start_seconds": 1595,
+      "end_seconds": 1620,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "OG Anunoby is described as maniacal in his film study, specifically regarding his shooting mechanics and studying the habits of great shooters.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "OG Anunoby"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Ian Begley describes the work ethic and film study habits of OG Anunoby regarding his shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "content_type": "podcast",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "xrBwxqqdZ10",
+  "url": "https://www.youtube.com/watch?v=xrBwxqqdZ10",
+  "channel_team": "New York Knicks",
+  "published": "2026-12-02T20:50:10Z",
+  "duration_seconds": 2091,
+  "processed_at": "2026-12-02T22:49:17Z",
+  "run_id": "2026-12-02-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
