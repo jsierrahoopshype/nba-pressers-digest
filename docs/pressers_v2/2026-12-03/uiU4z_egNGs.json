@@ -1,0 +1,200 @@
+{
+  "video_title": "Kyle Kuzma Postgame Media Availability | 12.2.26",
+  "speakers_seen": [
+    "Kyle Kuzma"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kyle Kuzma",
+      "timestamp": "00:08",
+      "summary_phrase": "Kyle Kuzma on the team's improved connectivity and defensive performance",
+      "names_mentioned": [],
+      "excerpt": "Just our connectiveness, offensively, defensively, being on the string on both ends.",
+      "quote": "Just our connectiveness, offensively, defensively, being on the string on both ends, whether that was in our off-ball defense, which is pretty phenomenal tonight. Probably one of our better games. Having a low man, which has kind of been an issue for us a little bit all year. And then just offensively, finding a play that works and sticking with it.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kyle Kuzma credits the team's recent success to improved defensive connectivity and better off-ball execution, calling it one of their better games of the season.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kyle Kuzma discusses the team's improved defensive and offensive connectivity following a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kyle Kuzma",
+      "timestamp": "00:35",
+      "summary_phrase": "Kyle Kuzma on the team's strategic focus on Jalen Brunson",
+      "names_mentioned": [
+        "Jalen Brunson"
+      ],
+      "excerpt": "Having a connected plan to kind of put Brunson into a lot of actions.",
+      "quote": "Having a connected plan to kind of put Brunson into a lot of actions, and that allowed us to play with off-advantage. That's what you want to do in playing basketball, play off-advantages.",
+      "text_blocks": [],
+      "start_seconds": 35,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kyle Kuzma says the team's defensive plan against Jalen Brunson was to force him into actions that allowed them to play off-advantage.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "MIL",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Kyle Kuzma explains the defensive strategy used to limit Jalen Brunson during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kyle Kuzma",
+      "timestamp": "00:54",
+      "summary_phrase": "Kyle Kuzma on the team's recent growth and collective buy-in",
+      "names_mentioned": [],
+      "excerpt": "We've taken a lot of growth in that department and I think that it's just we're all buying in.",
+      "quote": "We've taken a lot of growth in that department and I think that it's just we're all buying in. Obviously, probably tired of losing, seeing why we lose a lot and trying something else. There's only going up from here, right? So, I think we've done a great job of trusting what the coaching staff is pointing out to us and what we point out to each other and capitalizing on it.",
+      "text_blocks": [],
+      "start_seconds": 54,
+      "end_seconds": 82,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kyle Kuzma on the team's recent growth: We are all buying in because we are tired of losing and are finally trusting what the coaching staff and each other are pointing out.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kyle Kuzma reflects on the team's recent growth and their commitment to the coaching staff's instructions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kyle Kuzma",
+      "timestamp": "02:35",
+      "summary_phrase": "Kyle Kuzma on the team's execution of advantage basketball",
+      "names_mentioned": [
+        "Ryan"
+      ],
+      "excerpt": "We're just playing that advantage basketball. We have advantage, you got two people on you, you pass it.",
+      "quote": "It was just a testament to what we were trying to build over the past two weeks. You look at those plays, Ryan came off pick-and-roll, hit me. Another pick-and-roll, I think it was Tyler might have hit me or somebody. And we're just playing that advantage basketball. We have advantage, you got two people on you, you pass it and good things happen. So, more credit to them because I was just the beneficiary on the other end.",
+      "text_blocks": [],
+      "start_seconds": 155,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kyle Kuzma explains the team's focus on playing advantage basketball, noting that when the defense commits two to the ball, passing leads to good things.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kyle Kuzma describes the team's execution of advantage basketball and ball movement during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kyle Kuzma",
+      "timestamp": "03:18",
+      "summary_phrase": "Kyle Kuzma on the team's commitment to playing the right way",
+      "names_mentioned": [],
+      "excerpt": "That we can do it. I think that's just the biggest message and we have to continue to do it.",
+      "quote": "That we can do it. I think that's just the biggest message and we have to continue to do it because you just never know what's going to happen during the season. We're a couple games back from playing still, and we're not just looking at it like we're 2-18. Taylor and that coaching staff, they come in every single day like we're trying to go do something and accomplish something. And I think that we all get that vibe and we do a great job from top to bottom of trying to hold each other accountable and playing as hard as we can.",
+      "text_blocks": [],
+      "start_seconds": 198,
+      "end_seconds": 238,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Despite the team's record, Kyle Kuzma says the coaching staff approaches every day like they are trying to accomplish something, and the team is holding each other accountable.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kyle Kuzma discusses the team's mindset and accountability despite their current record.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kyle Kuzma",
+      "timestamp": "04:16",
+      "summary_phrase": "Kyle Kuzma on the impact of Kel's energy and play",
+      "names_mentioned": [
+        "Kel"
+      ],
+      "excerpt": "He's been huge ever since he got the nod to start.",
+      "quote": "He's been huge ever since he got the nod to start. Huge in our past three wins. His energy has changed from the beginning of the season to now. You see him on the boards, you see him blocking shots, he's taking less threes, which is really allowing our offense to really excel at a high level right now because we got a lob threat. We haven't been throwing lobs all season, but somebody put pressure vertically on the rim, it's very, very huge for us and we've been shooting the ball well.",
+      "text_blocks": [],
+      "start_seconds": 256,
+      "end_seconds": 292,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Kyle Kuzma praises the impact of the starting lineup change, noting that having a vertical lob threat has been huge for the team's offensive success.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kel"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kyle Kuzma praises the energy and impact of his teammate Kel since he moved into the starting lineup.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "uiU4z_egNGs",
+  "url": "https://www.youtube.com/watch?v=uiU4z_egNGs",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-03T04:15:07Z",
+  "duration_seconds": 317,
+  "processed_at": "2026-12-03T20:33:48Z",
+  "run_id": "2026-12-03T2032Z-20utc",
+  "is_one_off": false
+}

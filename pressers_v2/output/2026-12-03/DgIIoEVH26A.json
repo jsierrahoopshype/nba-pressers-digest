@@ -1,0 +1,115 @@
+{
+  "video_title": "Hornets at Celtics: Coby White Postgame Media Availability | 12/2/2026",
+  "speakers_seen": [
+    "Coby White"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coby White",
+      "timestamp": "00:03",
+      "summary_phrase": "Coby White on Charlotte's defensive strategy against Boston's offense",
+      "names_mentioned": [],
+      "excerpt": "they're very good offensively, especially off-ball and they create a lot of opportunities especially wide open catch-and-shoot threes",
+      "quote": "We just stayed together. We talked about it before the game started as a team. They're a team that they're very good offensively, especially off-ball and they create a lot of opportunities especially wide open catch-and-shoot threes and they got guys who can shoot off the catch, who also can shoot off the dribble. So at points they're going to make runs, so I think we talked about just handling those runs when they would make a push, just staying together, staying connected, being there for each other and handle it because it's going to happen. They do it, you watch them play, they do it damn near every game. So just got to handle their runs because they're so explosive offensively.",
+      "verbatim_original_language": "",
+      "start_seconds": 3,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coby White on the defensive game plan against Boston: We talked about handling their runs because they are so explosive offensively. We just had to stay together and stay connected.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHO",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Coby White discusses the Hornets defensive strategy to handle offensive runs by the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coby White",
+      "timestamp": "00:44",
+      "summary_phrase": "Coby White on defensive adjustments to limit Jayson Tatum",
+      "names_mentioned": [
+        "Jayson Tatum",
+        "Grayson",
+        "C. Grant"
+      ],
+      "excerpt": "we threw a lot of different coverages at him in terms of switching, in terms of",
+      "quote": "We threw a lot of different coverages at him in terms of switching, in terms of I don't want to give away all our secrets, but we tried to mix it up because against a player like that, he starts seeing the same coverages every time, it's very easy for him to pick up on and he's so talented he can pick that apart. So we try to switch up coverages on him, trying to throw different stuff at him and you know sometimes it works, sometimes it doesn't. We played him early this year and that didn't really work, but like I said, sometimes it works, sometimes it doesn't, but I think our guys did a good job. Grayson, C. Grant did a good job.",
+      "verbatim_original_language": "",
+      "start_seconds": 44,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Coby White on defending Jayson Tatum: We tried to mix it up because if he sees the same coverages every time it is very easy for him to pick that apart. We tried to throw different stuff at him.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "CHO",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Coby White explains the defensive adjustments the Hornets used to limit Jayson Tatum during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coby White",
+      "timestamp": "01:26",
+      "summary_phrase": "Coby White on maintaining consistency and trusting the process",
+      "names_mentioned": [
+        "Lamar"
+      ],
+      "excerpt": "don't let anything derail you from what you're doing, making or missing shots",
+      "quote": "I give thanks to my Lord and Savior, without him this is impossible, I'm nothing. But at the same time, you know just continue to just it's a journey, it's a long season, continue to stay the course, don't let anything derail you from what you're doing, making or missing shots, don't let anything derail you from going in the next day working, recovery, all that type of stuff. It's going to be ups and flows throughout the season, that's kind of how it always goes and so for me it's just I've been through a lot in my career, so just continue to stay with it, stay with it, trust the process and I got good support system around me in terms of my family and then Lamar, my player development coach is really good with me in terms of helping me stay the course and keeping me present.",
+      "verbatim_original_language": "",
+      "start_seconds": 86,
+      "end_seconds": 136,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Coby White on staying consistent through a long season: It is a journey. Don't let anything derail you from what you are doing, making or missing shots, just continue to stay with it and trust the process.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHO"
+        ],
+        "topics": [],
+        "context": "Coby White reflects on maintaining consistency and his personal routine throughout the long NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "DgIIoEVH26A",
+  "url": "https://www.youtube.com/watch?v=DgIIoEVH26A",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-03T03:21:46Z",
+  "duration_seconds": 136,
+  "processed_at": "2026-12-03T20:34:41Z",
+  "run_id": "2026-12-03T2032Z-20utc",
+  "is_one_off": false
+}

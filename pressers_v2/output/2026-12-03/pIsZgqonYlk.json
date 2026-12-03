@@ -1,0 +1,233 @@
+{
+  "video_title": "Tyler Herro Postgame Media Availability | 12.2.26",
+  "speakers_seen": [
+    "Tyler Herro"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyler Herro",
+      "timestamp": "00:07",
+      "summary_phrase": "Tyler Herro on the team's ongoing growth and development process",
+      "names_mentioned": [],
+      "excerpt": "I feel like it's the process of what we've been doing all season.",
+      "quote": "We played three very good teams the last three games. I feel like it's the process of what we've been doing all season. I see it as it hasn't always resulted in wins, but just continue to get better, playing our style of basketball, which is what we've been doing really all year. There's only been a couple of games where we didn't really show up that night, but the last couple of weeks, I feel like we've been playing the right way. Wins or loss, either way, it's been good basketball.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyler Herro on the team recent stretch against tough opponents: It has not always resulted in wins, but we are continuing to get better and playing our style of basketball.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro discusses the team's recent performance and their ongoing development process during a postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyler Herro",
+      "timestamp": "00:41",
+      "summary_phrase": "Tyler Herro on the importance of trust and team organization",
+      "names_mentioned": [
+        "Ryan"
+      ],
+      "excerpt": "Just trusting one another, making sure we're organized, which is on me and Ryan.",
+      "quote": "Just trusting one another, making sure we're organized, which is on me and Ryan. And then from there, just sharing the ball, making the right play, making sure guys are feeling like themselves, being able to play to their strengths, and just continue to build off that.",
+      "text_blocks": [],
+      "start_seconds": 41,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tyler Herro says the focus for him and Ryan is keeping the team organized and ensuring everyone feels comfortable playing to their strengths.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro explains the importance of team organization and trust in their offensive execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyler Herro",
+      "timestamp": "01:10",
+      "summary_phrase": "Tyler Herro on the defensive foundation of recent team success",
+      "names_mentioned": [
+        "Shai"
+      ],
+      "excerpt": "A lot of it starts on the defensive end, being able to get stops.",
+      "quote": "Obviously, things got to go your way. A lot of it starts on the defensive end, being able to get stops. I think we held Shai to two free throws, Brunson to zero free throws. So, it starts on that side of the ball. And then from there, we get stops and we run in transition. In the half court, it is just the simplicity of playing the right way, sharing the ball, making the extra pass, making sure guys feel empowered to be themselves at the same time being aggressive and continuing to build off that.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tyler Herro credits the recent defensive success to limiting star guards like Shai and Brunson at the free throw line, noting that defensive stops are fueling their transition game.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander",
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "MIL",
+          "OKC",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Tyler Herro highlights the team's defensive success in limiting Shai Gilgeous-Alexander and Jalen Brunson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyler Herro",
+      "timestamp": "01:40",
+      "summary_phrase": "Tyler Herro on maintaining team identity during challenging stretches",
+      "names_mentioned": [],
+      "excerpt": "It's probably the mental aspect, the human aspect of things.",
+      "quote": "It's probably the mental aspect, the human aspect of things. If things aren't going your way, you start doing stuff differently. But coach has really installed in all of us to continue to play the right way. And I feel like we've gotten better from October to now, and I said we're going to continue to get better from now till February, February till March, and just continue to grow.",
+      "text_blocks": [],
+      "start_seconds": 100,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyler Herro on maintaining team identity: The mental aspect is key. When things are not going your way, you cannot start doing things differently. You have to continue to play the right way.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro discusses the mental aspect of maintaining the team's identity and playing the right way during difficult stretches.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tyler Herro",
+      "timestamp": "02:29",
+      "summary_phrase": "Tyler Herro on the importance of defensive communication and coverage",
+      "names_mentioned": [],
+      "excerpt": "Being able to have guys on the first, second, third layer of the defense is huge.",
+      "quote": "Just communicating and being there for each other. Obviously, there's a lot of good guards in this league that can break down the point of attack defense, but being able to have guys on the first, second, third layer of the defense is huge. Being able to communicate our coverages, knowing what coverages we're in, and following the game plan.",
+      "text_blocks": [],
+      "start_seconds": 149,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Tyler Herro emphasizes the importance of defensive communication and having multiple layers of support to handle the elite guards in the league.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro emphasizes the necessity of defensive communication and executing the game plan against talented guards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tyler Herro",
+      "timestamp": "03:00",
+      "summary_phrase": "Tyler Herro on Kel'el Ware's growth and impact as a teammate",
+      "names_mentioned": [
+        "Kel"
+      ],
+      "excerpt": "All he needs is someone, people to believe in him.",
+      "quote": "We all feel it. Obviously played with him in Miami and just seeing his growth, continuing to get better every single night. All he needs is someone, people to believe in him. And when people believe in him, he runs with it and he's able to put his fingerprints all over the game. He's a big difference maker in everything we do on both sides of the floor, the way he rolls, shoot the three, and then obviously on defense, his impact there. But yeah, when people believe in him, he gets confident and when he's confident, that's when he can play his game.",
+      "text_blocks": [],
+      "start_seconds": 180,
+      "end_seconds": 220,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Tyler Herro on Kel el Ware: All he needs is for people to believe in him. When he has that confidence, he is a difference maker on both ends of the floor.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kel'el Ware"
+        ],
+        "teams": [
+          "MIL",
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tyler Herro praises the growth and impact of his teammate Kel'el Ware on both ends of the floor.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Tyler Herro",
+      "timestamp": "03:47",
+      "summary_phrase": "Tyler Herro on building team chemistry and camaraderie",
+      "names_mentioned": [],
+      "excerpt": "We're just trying to build, build something special.",
+      "quote": "We're just trying to build, build something special. It's going to take steps, some nights will be better than others, but we just got to continue to grow, continue to get better. I'm obviously rallying around each other. We got a bunch of guys who when we play together, that's when we're at our best. So, it's trying to be together on and off the court.",
+      "text_blocks": [],
+      "start_seconds": 227,
+      "end_seconds": 252,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tyler Herro says the team is focused on building something special and staying together on and off the court as they continue to grow.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro reflects on the team's efforts to build chemistry and camaraderie both on and off the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "pIsZgqonYlk",
+  "url": "https://www.youtube.com/watch?v=pIsZgqonYlk",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-03T04:24:23Z",
+  "duration_seconds": 253,
+  "processed_at": "2026-12-03T20:33:48Z",
+  "run_id": "2026-12-03T2032Z-20utc",
+  "is_one_off": false
+}

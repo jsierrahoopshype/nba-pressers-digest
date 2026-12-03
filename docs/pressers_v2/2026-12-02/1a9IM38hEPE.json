@@ -1,0 +1,460 @@
+{
+  "video_title": "LIVE: Pelicans vs. Lakers Pregame w/ Jamahl Mosley 12/2/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:34",
+      "summary_phrase": "Herb Jones' injury status and progress",
+      "names_mentioned": [
+        "Herb Jones"
+      ],
+      "excerpt": "He'll be out tonight. He made some progress today, was able to go through a little bit of work",
+      "quote": "Not as serious as it may seem. He'll be out tonight. He made some progress today, was able to go through a little bit of work afterwards, but just not being able to go through contact, not just yet.",
+      "verbatim_original_language": "",
+      "start_seconds": 274,
+      "end_seconds": 289,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "Herb Jones will be out tonight against the Lakers. Jamahl Mosley says the injury is not as serious as it may seem and Jones made some progress today, but he is not yet able to go through contact.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Herb Jones"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Pelicans head coach Jamahl Mosley provides an update on Herb Jones' injury status ahead of the game against the Lakers.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:55",
+      "summary_phrase": "Luka Doncic's high-level play and impact",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "what he's doing and how he's playing, just at the highest level, at a high level.",
+      "quote": "Just what he's doing and how he's playing, just at the highest level, at a high level. His scoring, his playmaking, the way he can bend the defense, things he's able to do.",
+      "verbatim_original_language": "",
+      "start_seconds": 295,
+      "end_seconds": 308,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the challenge of facing Luka Doncic: He is playing at the highest level with his scoring and playmaking, and he has a unique ability to bend the defense.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "NOP",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the high level of play and offensive impact of Luka Doncic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "05:15",
+      "summary_phrase": "Austin Reaves' contribution to Lakers' offense",
+      "names_mentioned": [
+        "Austin Reaves"
+      ],
+      "excerpt": "Austin being back playing good basketball",
+      "quote": "Austin being back playing good basketball, guys shooting the ball at a high clip. So we've got to get out to shooters. They space the floor when they go small ball, so being able to communicate how we're covering there, pick and roll coverages, they're going to see over 70 to 80 per game, and I think that's what's going to be important for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 315,
+      "end_seconds": 340,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley emphasizes the importance of communication and pick and roll coverage tonight as the Lakers look to space the floor with small ball lineups.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Austin Reaves"
+        ],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the offensive threat posed by Austin Reaves and the Lakers' small-ball lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "05:40",
+      "summary_phrase": "Luka Doncic's effectiveness in the first quarter",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "he looks to be aggressive early, getting it going, he plays the entire first quarter",
+      "quote": "He's been effective in the first quarter. He leads the league obviously, 13.9, 14 points a game in the first quarter, so he looks to be aggressive early, getting it going, he plays the entire first quarter. And so he has the opportunities, he has the touches, his usage rate is super high.",
+      "verbatim_original_language": "",
+      "start_seconds": 340,
+      "end_seconds": 360,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley notes Luka Doncic's aggressive start to games, averaging nearly 14 points in the first quarter due to his high usage rate and opportunity to play the entire period.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "NOP",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley analyzes Luka Doncic's aggressive scoring and high usage rate during the first quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "06:22",
+      "summary_phrase": "Balancing winning with developing young players",
+      "names_mentioned": [],
+      "excerpt": "It really is a balance of are we doing the right things each time we step on the floor",
+      "quote": "It really is a balance of are we doing the right things each time we step on the floor, no matter who's out there. And I think the younger guys that are working their way into the development and learning how to win games and being in this league, they've got to go through some of these experiences.",
+      "verbatim_original_language": "",
+      "start_seconds": 382,
+      "end_seconds": 404,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on balancing winning and development: It is about doing the right things on the floor regardless of who is playing, as younger guys must go through these experiences to learn how to win.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the challenge of balancing winning games with the development of younger players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "07:15",
+      "summary_phrase": "Defending Luka Doncic without Herb Jones",
+      "names_mentioned": [
+        "Luka Doncic",
+        "Herb Jones"
+      ],
+      "excerpt": "Herb is one of the best defenders I've ever been around. And he'll admit that you don't stop Luka",
+      "quote": "Herb is one of the best defenders I've ever been around. And he'll admit that you don't stop Luka just one-on-one. He's been doing this for a long time. His ability to score, his ability to playmake, what you do is you do it by committee. And I think no matter who you put on him, it's going to be a challenge night in and night out. So it's going to be more so tonight without Herb out there.",
+      "verbatim_original_language": "",
+      "start_seconds": 435,
+      "end_seconds": 465,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "With Herb Jones out, Jamahl Mosley says defending Luka Doncic will be a challenge by committee. He notes that even with one of the league's best defenders, you do not stop a player like Luka one on one.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Herb Jones",
+          "Luka Doncic"
+        ],
+        "teams": [
+          "NOP",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the defensive strategy required to contain Luka Doncic while Herb Jones is sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "07:45",
+      "summary_phrase": "Jeremiah Robinson-Earl's development and decision-making",
+      "names_mentioned": [
+        "Jeremiah Robinson-Earl"
+      ],
+      "excerpt": "And those are all things that you grow through as the season goes on and he's picking and choosing those",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "His mindset and we've talked about this as his development, knowing when and where. When do you attack? When are you aggressive? When are you setting the table?"
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "And those are all things that you grow through as the season goes on and he's picking and choosing those moments to be able to do it, to distribute to his teammates to find the right play."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Jamahl Mosley"
+      ],
+      "reporter_split": true,
+      "start_seconds": 465,
+      "end_seconds": 490,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley on the development of Jeremiah Robinson-Earl: He is learning to pick and choose his moments to be aggressive versus when to set the table and distribute to teammates.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jeremiah Robinson-Earl"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the development of Jeremiah Robinson-Earl and his decision-making on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "08:37",
+      "summary_phrase": "Importance of mental toughness in the NBA",
+      "names_mentioned": [],
+      "excerpt": "your mentality is 80% of it. And these guys all work, but having the the mindset to push through",
+      "quote": "your mentality is 80% of it. And these guys all work, but having the the mindset to push through no matter what's happening, whether you're in a hot streak, a cold streak, you've got to find yourself, find a way to be mentally prepared every single night.",
+      "verbatim_original_language": "",
+      "start_seconds": 517,
+      "end_seconds": 535,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on the mental side of the NBA: Your mentality is 80 percent of it. You have to find a way to be mentally prepared every single night regardless of whether you are in a hot or cold streak.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley emphasizes the importance of mental toughness and mindset for players in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "09:10",
+      "summary_phrase": "Mentoring players through game film and relationships",
+      "names_mentioned": [
+        "Chris Paul",
+        "Fred VanVleet"
+      ],
+      "excerpt": "I'll send him some things here and there. But I think it's part of the relationship that you develop",
+      "quote": "I'll send him some things here and there. But I think it's part of the relationship that you develop and it's also the the bigger side of the game, which we say is the mental side. How do you learn from other pieces and other people? Example of send him things today on a Chris Paul or a VanVleet or a Maxi, these guys that have done it and seen it and have been through what he's going through.",
+      "verbatim_original_language": "",
+      "start_seconds": 550,
+      "end_seconds": 580,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley shares that he mentors players by sending them film of veterans like Chris Paul and Fred VanVleet to help them understand the mental side of the game.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Chris Paul",
+          "Fred VanVleet",
+          "Tyrese Maxey"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley describes how he mentors players by sharing film of veteran guards like Chris Paul and Fred VanVleet.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "09:47",
+      "summary_phrase": "Walker Kessler's defensive impact on the Lakers",
+      "names_mentioned": [
+        "Walker Kessler"
+      ],
+      "excerpt": "they're flying around defensively, you know, they're picking up in the back court, funneling to the basketball",
+      "quote": "They're flying around defensively, you know, they're picking up in the back court, funneling to the basketball, hands swiping and they can do all that because Walker is back there. And then when he's not in the game, they do a great job of, you know, mixing the defenses up, how much they trap you, how much they pick you up full court, how much they'll throw some zone out there.",
+      "verbatim_original_language": "",
+      "start_seconds": 587,
+      "end_seconds": 614,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley breaks down the Lakers defensive scheme, noting how they swarm to the basketball and use Walker Kessler as a rim protector to allow for more aggressive pressure and zone looks.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Walker Kessler"
+        ],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the defensive impact Walker Kessler has on the Lakers' team defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "10:35",
+      "summary_phrase": "JJ Redick's coaching evolution and identity",
+      "names_mentioned": [
+        "JJ Redick"
+      ],
+      "excerpt": "Now it's more noticeable they have that identity of him and where, you know, he has such an incredible work ethic",
+      "quote": "Now it's more noticeable they have that identity of him and where, you know, he has such an incredible work ethic. He's honest, he's tough, he's tenacious in the way he does things, and you can see that. Like we're just talking about their defense, how they're flying around, how they're swarming to the basketball, creating havoc.",
+      "verbatim_original_language": "",
+      "start_seconds": 635,
+      "end_seconds": 657,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on the JJ Redick era in Los Angeles: You can see his identity in the team. They are honest, tough, and tenacious in the way they swarm to the basketball and create havoc.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "JJ Redick"
+        ],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jamahl Mosley shares his observations on the coaching identity and work ethic of JJ Redick.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "11:27",
+      "summary_phrase": "Zion Williamson's rebounding and transition play",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "when he's defensive rebounding, now we're able to get out on the break. That's a big key for us",
+      "quote": "when he's defensive rebounding, now we're able to get out on the break. That's a big key for us because now him coming down court, you know, with a unbalanced court defensively for the other team, it helps out a lot. And so him doing that stops, you know, stops the possession for them, but then it allows our offense to have a great possession on the other end.",
+      "verbatim_original_language": "",
+      "start_seconds": 687,
+      "end_seconds": 714,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley highlights the importance of Zion Williamson defensive rebounding to trigger the transition game, noting that it creates unbalanced defensive situations for the opposition.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the importance of Zion Williamson's defensive rebounding to the team's transition offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "12:01",
+      "summary_phrase": "Luka Doncic's growth and leadership maturity",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "he's always been fiery, he's always been an ultra competitor. I think his demeanor as of late has been incredible",
+      "quote": "He's always been fiery, he's always been an ultra competitor. I think his demeanor as of late has been incredible. I think he's the way he's controlling the team, the way he's getting guys involved, you can see his on-court rapport with guys. It just you can see the growth there, like like being a ultimate leader of that group.",
+      "verbatim_original_language": "",
+      "start_seconds": 721,
+      "end_seconds": 744,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on the evolution of Luka Doncic: He has always been an ultra competitor, but his demeanor and on court rapport with teammates show his growth into an ultimate leader.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "NOP",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley comments on the growth and leadership maturity he has observed in Luka Doncic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "1a9IM38hEPE",
+  "url": "https://www.youtube.com/watch?v=1a9IM38hEPE",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-02T23:26:50Z",
+  "duration_seconds": 811,
+  "processed_at": "2026-12-03T20:35:06Z",
+  "run_id": "2026-12-03T2032Z-20utc",
+  "is_one_off": false
+}

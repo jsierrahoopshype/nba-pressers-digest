@@ -1,0 +1,259 @@
+{
+  "video_title": "Taylor Jenkins Postgame Press Conference | 12.2.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:14",
+      "summary_phrase": "Bucks' defensive and offensive connection in recent games",
+      "names_mentioned": [],
+      "excerpt": "stay connected defensively, stay connected offensively from transition to one-on-one ISO",
+      "quote": "I've been telling the team, stay connected, stay connected throughout all this. I told them those specific words at halftime. I said, hey, great first half, a lot of good things. It's clean up a couple things, keep doing this. But the biggest thing is just stay connected defensively, stay connected offensively from transition to one-on-one ISO. They were hurting us in the paint the first quarter. Our shifts got better throughout the game, did a much better job on the boards, winning the rebounding battle there was big for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 14,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins emphasizes the importance of staying connected on both ends of the floor as the Bucks look to maintain their recent momentum.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the importance of team connection on both ends of the floor during his postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:44",
+      "summary_phrase": "Defensive strategy against Jalen Brunson and protecting the paint",
+      "names_mentioned": [
+        "Jalen Brunson"
+      ],
+      "excerpt": "not giving up any free throws to Brunson, that is a very tall task",
+      "quote": "It was trusting our help rotations. He's so crafty, he's still going to find a way to get in the paint. They did a lot of small-small actions. When he was able to turn the corner, guys immediately showed their hands. They didn't try to get off that straight-line path and bump him. And then when he got to the rim, we had great length. He's an unbelievable playmaker too, end up with nine assists. We can still do a better job knowing that, hey, we got that first line of defense coming in help, we got to have that second line of defense a little bit better. Not giving up any free throws to Brunson, that is a very tall task. I don't know how often that happens, but winning that department going into the game, a lot of that's predicated on individual and team defense.",
+      "verbatim_original_language": "",
+      "start_seconds": 104,
+      "end_seconds": 161,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins on the defensive game plan against Jalen Brunson: trusting help rotations and using team length to contest shots in the paint.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "MIL",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins explains the defensive game plan used to contain Jalen Brunson during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "03:00",
+      "summary_phrase": "Team resilience and execution in close games",
+      "names_mentioned": [
+        "Mikal Bridges"
+      ],
+      "excerpt": "we're trying to sustain how we want to play for longer periods of the game",
+      "quote": "Our guys are trying to sustain how we want to play for longer periods of the game. You're building to that 48 minutes. Luckily we've gotten victories in the last three games. Even having a lead at halftime, they went on a run, had to use some timeouts. Our guys just found another way to continue to build a lead or keep a lead. We ended up winning the third quarter, even though I think it got back to a tied game. I think Mikal Bridges goes on a little run there, hits a couple of threes, we may go down one, and we just keep chipping away. We just keep staying the course. We're not trying to press. There were a couple moments there where maybe forced the issue a little bit, but more often than not we just kept trusting how we wanted to play on offense, dialed up some execution late in the game, some big-time plays.",
+      "verbatim_original_language": "",
+      "start_seconds": 180,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins credits the team for staying the course and executing late in games during their recent three game winning streak.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mikal Bridges"
+        ],
+        "teams": [
+          "MIL",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins reflects on the team's resilience and execution during a close game against Mikal Bridges and his team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "04:16",
+      "summary_phrase": "Impact of bench depth on team success",
+      "names_mentioned": [],
+      "excerpt": "I've always been a big believer of the depth of teams",
+      "quote": "It's huge. I've always been a big believer of the depth of teams and where your bench units, as we've obviously adjusted things over the course of the season. We've had different guys playing those bench units. We've had guys that have been out for stretches of the season and then get called into action recently, staying ready, staying the course. And I'm a huge believer, no matter who's in the game, we still have the same standard. We don't change our style of play. Yeah, we may create our advantages in different ways at times, but the collective nature of how we play offensively and defensively, these guys understanding what they can do on both sides of the floor, no matter what their role is. So it's a huge boost for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 256,
+      "end_seconds": 307,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins highlights the importance of bench depth and maintaining the same standard of play regardless of who is on the floor.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the importance of bench depth and maintaining a consistent team standard regardless of the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "05:25",
+      "summary_phrase": "Defensive impact of big men on the wing",
+      "names_mentioned": [
+        "Kuzma"
+      ],
+      "excerpt": "What have you been working on with him or asking of him lately to what's clicking defensively?",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "It can be tricky to get a big man to play well defense on the wing."
+        },
+        {
+          "speaker": "Taylor Jenkins",
+          "text": "What have you been working on with him or asking of him lately to what's clicking defensively? I think he's just had a jolt. I think his defensive impact's really kind of aided his offense. Obviously, I think he's made huge strides on the offensive side, the pick-and-roll game, being a threat at the rim, offensive rebounding. Teams switch, now he's getting rebounds against those guys. Guy has drive. He's a nice target to throw the ball to for sure. Steps up, makes big free throws. But the biggest thing is it starts with the defense. I think him understanding the anchor he can be for us. I see him being more vocal out there."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Taylor Jenkins"
+      ],
+      "reporter_split": true,
+      "start_seconds": 325,
+      "end_seconds": 375,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins praises his big man for making strides on both ends of the floor and becoming a more vocal anchor for the team defense.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the defensive growth and offensive contributions of a player on his roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "06:12",
+      "summary_phrase": "Defensive versatility against diverse lineups",
+      "names_mentioned": [
+        "Wiseman",
+        "Diawara",
+        "Harden",
+        "Anunoby",
+        "Bridges"
+      ],
+      "excerpt": "he can execute different coverages, but you see the ground he can cover",
+      "quote": "Tonight, they've got Wiseman and they got Diawara, then they're playing small ball with Harden and Anunoby and Bridges and he can execute different coverages, but you see the ground he can cover saying, hey, I still got to prioritize taking away the paint and the rim. But if I got to fly out and go block a shot or contest Diawara who's knocking down threes, he had some great contest late and then still try to get back in the play and come up with a big rebound. Credits to him. We give him the vision of how we want him to play in our system and he's the one that's going and executing it and finding more consistency on that side of the floor and making a tremendous impact.",
+      "verbatim_original_language": "",
+      "start_seconds": 372,
+      "end_seconds": 422,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins discusses the defensive versatility required to guard diverse lineups and the importance of prioritizing the paint while still contesting shooters.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "James Wiseman",
+          "Moussa Diabate",
+          "James Harden",
+          "OG Anunoby",
+          "Mikal Bridges"
+        ],
+        "teams": [
+          "MIL",
+          "DET",
+          "LAC",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins praises a player for their defensive versatility and execution against various opponents during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "06:53",
+      "summary_phrase": "Maintaining team spirit and togetherness during losing streaks",
+      "names_mentioned": [],
+      "excerpt": "that's a sign of togetherness, that's a sign of fight and no give up",
+      "quote": "We're going to control what we can control every single day. That's going to be our spirit and our energy. We don't know who our opponents can be. The schedule's the schedule and got to travel and practice. These guys come in and they put the work in every single day, but they've come in with a positive attitude. We've had some hard, honest conversations as a team for sure, but that's a sign of togetherness, that's a sign of fight and no give up and despite that long losing streak to come out and who knows what happens in the next game, I just continue to tell them, hey, channel this, harness this. We're going to be off tomorrow, let's have a great practice on Friday, keep building, keep building.",
+      "verbatim_original_language": "",
+      "start_seconds": 413,
+      "end_seconds": 463,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins reflects on the team's resilience following a losing streak: we have had some hard honest conversations as a team and that is a sign of fight.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins talks about maintaining team spirit and a positive attitude following a difficult losing streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "MkdvgAtaFS4",
+  "url": "https://www.youtube.com/watch?v=MkdvgAtaFS4",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-03T04:10:02Z",
+  "duration_seconds": 496,
+  "processed_at": "2026-12-03T20:34:06Z",
+  "run_id": "2026-12-03T2032Z-20utc",
+  "is_one_off": false
+}

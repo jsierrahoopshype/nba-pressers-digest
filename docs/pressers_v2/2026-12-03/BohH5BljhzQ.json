@@ -1,0 +1,180 @@
+{
+  "video_title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs Grizzlies   12.02.26 #NBA",
+  "speakers_seen": [
+    "J.B. Bickerstaff"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:08",
+      "summary_phrase": "J.B. Bickerstaff on the team's ability to respond to adversity",
+      "names_mentioned": [],
+      "excerpt": "they knew how to respond. We weren't pleased at halftime with the way we were playing.",
+      "quote": "They could figure it out. Also that they knew how to respond. We weren't pleased at halftime with the way we were playing. The message was received and I thought we came out much better in the second half.",
+      "verbatim_original_language": "",
+      "start_seconds": 8,
+      "end_seconds": 23,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff says the Pistons were not pleased with their first half performance against the Grizzlies but felt the message was received as the team came out much better in the second half.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Head coach J.B. Bickerstaff discusses the team's halftime adjustment and response to adversity during the post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:21",
+      "summary_phrase": "J.B. Bickerstaff on the resilience and confidence of Danis Jenkins",
+      "names_mentioned": [
+        "Danis Jenkins"
+      ],
+      "excerpt": "He's got a belief in himself. His teammates have belief in him, they trust him, and he's courageous.",
+      "quote": "He just is who he is. He's got a belief in himself. His teammates have belief in him, they trust him, and he's courageous. He knows we need him, we need him, and he does what's necessary.",
+      "verbatim_original_language": "",
+      "start_seconds": 21,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "JB Bickerstaff praises Danis Jenkins for his growth and courage saying he is a player who teammates trust and who does exactly what is necessary for the team to win.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Danis Jenkins"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "J.B. Bickerstaff praises the confidence and trust the team has in Danis Jenkins.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:44",
+      "summary_phrase": "J.B. Bickerstaff on Danis Jenkins' development as a lead guard",
+      "names_mentioned": [
+        "Danis Jenkins"
+      ],
+      "excerpt": "He's learning and getting better. Teams throw different coverages at him, his responsibilities change nightly.",
+      "quote": "Game by game, he's learning and getting better. Teams throw different coverages at him, his responsibilities change nightly. Sometimes teams are more aggressive, he needs to facilitate early. Sometimes he needs to score early. I think he's learning how to pick and choose. But again, he's just doing what the team needs him to do and he's showing up time and time again when necessary.",
+      "verbatim_original_language": "",
+      "start_seconds": 44,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on the development of Danis Jenkins as a lead guard noting that he is learning how to pick and choose when to facilitate and when to score based on the defensive coverages he faces.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Danis Jenkins"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff evaluates the ongoing development of Danis Jenkins as a lead guard.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:21",
+      "summary_phrase": "J.B. Bickerstaff on the team's defensive rebounding and grit",
+      "names_mentioned": [],
+      "excerpt": "When we start to rebound the ball the way we want to, we're going to be really hard to score on.",
+      "quote": "When we start to rebound the ball the way we want to, we're going to be really hard to score on. But again, our guys scrap to hold that team to 89 points in this today's NBA isn't easy to do. But our guys, they're elite defensively. Again, it's something we'll just continue to work on and we'll get better at it.",
+      "verbatim_original_language": "",
+      "start_seconds": 81,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff credits the Pistons defensive effort for holding the Grizzlies to 89 points saying that when the team rebounds the way they want to they are going to be really hard to score on.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff comments on the team's defensive performance and rebounding efforts after holding the opponent to 89 points.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:57",
+      "summary_phrase": "J.B. Bickerstaff on the team's collective identity and versatility",
+      "names_mentioned": [
+        "Duce",
+        "JD",
+        "Duncan"
+      ],
+      "excerpt": "We're a team first, and that's the best thing about our group and our best players.",
+      "quote": "We're a team first, and that's the best thing about our group and our best players. Our best players allow us to be a team, and they don't separate themselves from the team. So if there's nights that they're not there, they haven't suffocated guys and taking guys' confidence away that they can't do the things that they're capable of doing. And that's from top to bottom. Duce is that way, JD, Duncan, like you go top to bottom and all our guys do is breed life into one another. And if your best players allow you to be a team first, you can do things like this when guys aren't necessarily present or injured or whatever it may be. But that's the strength of our group. Our leadership allows everybody to flourish and doesn't take away from each other.",
+      "verbatim_original_language": "",
+      "start_seconds": 117,
+      "end_seconds": 171,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "JB Bickerstaff says the strength of the Pistons is that their best players allow the team to be a team first and do not suffocate the confidence of others even when key players are missing or injured.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Duce",
+          "JD",
+          "Duncan"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff explains the team's collective identity and how their leadership allows all players to flourish.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "BohH5BljhzQ",
+  "url": "https://www.youtube.com/watch?v=BohH5BljhzQ",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-03T03:22:01Z",
+  "duration_seconds": 180,
+  "processed_at": "2026-12-03T20:34:50Z",
+  "run_id": "2026-12-03T2032Z-20utc",
+  "is_one_off": false
+}

@@ -1,0 +1,201 @@
+{
+  "video_title": "Charles Lee on Why Teams BLITZ Jayson Tatum | Celtics vs Hornets Pregame",
+  "speakers_seen": [
+    "Charles Lee"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Charles Lee",
+      "timestamp": "00:00",
+      "summary_phrase": "Charles Lee on Hornets' defensive execution against Davis and Young",
+      "names_mentioned": [
+        "Davis",
+        "Young"
+      ],
+      "excerpt": "especially defensive execution was really good, being mindful of Davis and Young's tendencies",
+      "quote": "especially defensive execution was really good, being mindful of Davis and Young's tendencies, understanding that on the break they started to try to play a little bit faster and I thought that we were a little bit more aware of that with some urgency and guys not running to their own defensively and then finishing possessions in game two. We fouled a ton shooters and then last game obviously to hold those guys to limited free throws was exactly what we did in game one and helps you win a game.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Charles Lee on the Hornets defensive focus against Davis and Young: We were more aware of their tendencies and played with more urgency to finish possessions.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anthony Davis",
+          "Trae Young"
+        ],
+        "teams": [
+          "BOS",
+          "CHA",
+          "LAL",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Hornets head coach Charles Lee discusses the team's defensive execution against Anthony Davis and Trae Young in a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Charles Lee",
+      "timestamp": "00:44",
+      "summary_phrase": "Charles Lee on Kobe Bufkin's businesslike mindset and team growth",
+      "names_mentioned": [
+        "Kobe"
+      ],
+      "excerpt": "he's just thinking every day how can he get better, how can he help our team",
+      "quote": "I think big picture for Kobe, he's just thinking every day how can he get better, how can he help our team keep getting better and trying to build winning habits. It was great to break a losing streak. I thought that we played the right way, but he comes into the building every day with that mindset of not being complacent, but how do we just keep getting better. Obviously celebrating the win, celebrating his teammates, always trying to elevate those guys, but also what's next, how can we get better.",
+      "text_blocks": [],
+      "start_seconds": 44,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Charles Lee praises Kobe Bufkin for his daily mindset: He comes into the building every day with the mindset of not being complacent and always trying to elevate his teammates.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kobe Bufkin"
+        ],
+        "teams": [
+          "BOS",
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Charles Lee praises Kobe Bufkin for his professional mindset and his commitment to building winning habits.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Charles Lee",
+      "timestamp": "01:20",
+      "summary_phrase": "Charles Lee on Dennis Schroder's injury recovery progress",
+      "names_mentioned": [
+        "Dennis Schroder"
+      ],
+      "excerpt": "he's making some progress. He's been involved in more team activities now, which is good to see",
+      "quote": "He's making some progress. He's been involved in more team activities now, which is good to see, whether it be shootaround, whether it be some things that involve contact during practice. I know his individual workouts have started to scale up as well too. So he's making really good progress and after this game, obviously we get a couple days before our next game in Toronto and we'll see where he is and how he keeps responding to the added workload.",
+      "text_blocks": [],
+      "start_seconds": 80,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Dennis Schroder injury update from Charles Lee: He is making good progress, involved in more team activities and contact during practice. We will see where he is after the next couple of days.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dennis Schroder"
+        ],
+        "teams": [
+          "BOS",
+          "CHA",
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Charles Lee provides an update on Dennis Schroder's recovery progress and his involvement in team practice activities.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Charles Lee",
+      "timestamp": "01:53",
+      "summary_phrase": "Charles Lee on why teams blitz Jayson Tatum",
+      "names_mentioned": [
+        "Jayson Tatum",
+        "George"
+      ],
+      "excerpt": "they're doing it because he's a damn good player and he scores the ball at a high clip",
+      "quote": "I definitely have noticed more teams are doing it. They're doing it because he's a damn good player and he scores the ball at a high clip, a really high clip for them. He's kind of like the engine that helps them go and I think that he's actually shown great growth over the years in terms of not allowing that to frustrate him at times and trusting his teammates. And I think it helps that he's been around a lot of these guys for a really long time and he's got a lot of dynamic shooters and playmakers on the backside too and adding George to that group has really helped as well. So I think he's handled it pretty well and we'll see how it goes tonight.",
+      "text_blocks": [],
+      "start_seconds": 113,
+      "end_seconds": 163,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Charles Lee on why teams blitz Jayson Tatum: They do it because he is a damn good player and the engine that makes them go. He has shown great growth in not letting it frustrate him and trusting his teammates.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jayson Tatum",
+          "George"
+        ],
+        "teams": [
+          "BOS",
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Charles Lee explains why opposing teams use blitzing defensive strategies against Jayson Tatum and how Tatum has evolved to handle them.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Charles Lee",
+      "timestamp": "02:47",
+      "summary_phrase": "Charles Lee on defending Jayson Tatum with physicality",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "early on when you were going against him, you wanted to be physical",
+      "quote": "Again, early on when you were going against him, you wanted to be physical. You knew that that would play a mental game with him and he had to feel that contact, he couldn't get comfortable. It definitely bothered him, but he's gotten stronger, he understands how to get to his spots. I think offensively they do some good things to kind of get people off of his bodies. I also think that you thought you could double team him and again, if you took away his field goal attempts, he wasn't going to have the same impact or he was going to take an extra dribble and it would allow your rotations or you to get deflections and steals and stuff and I think that he's learned how to use his size, his basketball IQ to beat it.",
+      "text_blocks": [],
+      "start_seconds": 167,
+      "end_seconds": 220,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Charles Lee on defending Jayson Tatum: Early on you wanted to be physical to bother him, but he has gotten stronger and learned how to use his size and basketball IQ to beat the double team.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Charles Lee discusses the evolution of defending Jayson Tatum with physicality and how Tatum has learned to counter defensive pressure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "MyE5cZQb9rg",
+  "url": "https://www.youtube.com/watch?v=MyE5cZQb9rg",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-02T23:15:22Z",
+  "duration_seconds": 228,
+  "processed_at": "2026-12-03T20:35:06Z",
+  "run_id": "2026-12-03T2032Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,82 @@
+{
+  "video_title": "Tuomas Iisalo Press Conference | Grizzlies vs. Pistons",
+  "speakers_seen": [
+    "Tuomas Iisalo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "00:00",
+      "summary_phrase": "Tuomas Iisalo on Grizzlies' defensive improvement and offensive struggles",
+      "names_mentioned": [],
+      "excerpt": "our defense has improved and offense has gotten worse",
+      "quote": "Our defense has improved and offense has gotten worse. Some of it is the lineup changes that have happened. We obviously miss some of the guys a lot at position four, and other stuff is playing against very good competition. Playing against teams that hang their head on defense and execute really well. When I look at our defense, also today for three quarters, excellent job. In the fourth quarter, we gave up too many free throws, but otherwise we're doing a hell of a job on that end. Just need to come up with some buckets.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo says the Grizzlies offense has struggled due to lineup changes and missing key players at the four spot. He notes that while the defense has improved, the team needs to find a way to come up with some buckets.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "DET"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Head coach Tuomas Iisalo discusses the team's recent performance struggles and the impact of lineup changes following the game against the Pistons.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "00:42",
+      "summary_phrase": "Tuomas Iisalo on managing the Grizzlies' demanding travel and game schedule",
+      "names_mentioned": [],
+      "excerpt": "it's just the reality of the NBA we've had a challenging schedule with some hiccups",
+      "quote": "It's just the reality of the NBA we've had a challenging schedule with some hiccups also with the travel every now and then. But I think that's every team and we just got to find a way to compete. I think what our guys are trying to do and you see that also today, but right now it doesn't look very easy for our guys to play together and that's sometimes how it goes. There are always peaks and valleys during the season.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 42,
+      "end_seconds": 74,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo on the Grizzlies current struggles: It does not look very easy for our guys to play together right now. There are always peaks and valleys during the season.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo addresses the challenges of the team's travel schedule and the difficulty of maintaining consistent chemistry throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "hlCBY83f8uo",
+  "url": "https://www.youtube.com/watch?v=hlCBY83f8uo",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-03T03:19:32Z",
+  "duration_seconds": 105,
+  "processed_at": "2026-12-03T20:34:42Z",
+  "run_id": "2026-12-03T2032Z-20utc",
+  "is_one_off": false
+}

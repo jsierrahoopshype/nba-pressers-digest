@@ -1,0 +1,252 @@
+{
+  "video_title": "Kel'el Ware Postgame Media Availability | 12.2.26",
+  "speakers_seen": [
+    "Kel'el Ware"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kel'el Ware",
+      "timestamp": "00:05",
+      "summary_phrase": "Kel'el Ware on his decision-making during the final play",
+      "names_mentioned": [],
+      "excerpt": "I had the same literally fast break, but this time it was more time on the clock",
+      "quote": "The thing is the previous game before, the game was running out. I had the same literally fast break, but this time it was more time on the clock, so I feel like it would be more respectful to do it.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Kel'el Ware explains his decision making on the final play saying he felt it would be more respectful to play it out since there was more time on the clock than the previous game",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware explains his decision-making process during a late-game fast break opportunity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kel'el Ware",
+      "timestamp": "00:22",
+      "summary_phrase": "Kel'el Ware on maintaining the lead and team execution",
+      "names_mentioned": [],
+      "excerpt": "Once we kept that gap, we kept it better no matter if they made shots",
+      "quote": "I feel like we maintained a lead throughout the game, and once we kept that gap, we kept it better no matter if they made shots. They made shots, we came down and still tried to execute.",
+      "text_blocks": [],
+      "start_seconds": 22,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kel'el Ware on the team maintaining their lead against the opponent's shots saying they kept the gap by continuing to execute on the other end",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware discusses how the team maintained their lead and focused on execution against the opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kel'el Ware",
+      "timestamp": "00:52",
+      "summary_phrase": "Kel'el Ware on the importance of defensive scouting reports",
+      "names_mentioned": [],
+      "excerpt": "It comes down to paying attention to the scout report, guarding them how we talked about",
+      "quote": "It comes down to paying attention to the scout report, guarding them how we talked about before the game. Just trust that we will have the big there, like me or Pete, or just anybody. Even another guard, anybody just been there to help, have our back, and you just got to rotate on the next side.",
+      "text_blocks": [],
+      "start_seconds": 52,
+      "end_seconds": 74,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kel'el Ware emphasizes the importance of the defensive scout report and trusting teammates to rotate and help on the back side",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Pete"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware emphasizes the importance of following the defensive scouting report and trusting teammates to provide help defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kel'el Ware",
+      "timestamp": "01:21",
+      "summary_phrase": "Kel'el Ware on his decision to dunk instead of laying up",
+      "names_mentioned": [
+        "Hero"
+      ],
+      "excerpt": "I was tracking the trajectory, I knew it wasn't going to hit the rim, so why not",
+      "quote": "Instead of coming down with it, I was tracking the trajectory. I knew it wasn't going to hit the rim, so I was like, why not? I think it was a tear drop by Hero that was maybe short, and you just did a backward dunk.",
+      "text_blocks": [],
+      "start_seconds": 81,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Kel'el Ware describes his thought process on a highlight play saying he tracked the trajectory of the shot and decided to go for the backward dunk",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyler Herro"
+        ],
+        "teams": [
+          "MIL",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware explains his decision to dunk a missed shot by Tyler Herro instead of attempting a layup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kel'el Ware",
+      "timestamp": "01:37",
+      "summary_phrase": "Kel'el Ware on reading the opponent's late-game offense",
+      "names_mentioned": [],
+      "excerpt": "At that point of the game, you know they're going to want to go for a three",
+      "quote": "At that point of the game, you know they're going to want to go for a three. We were pretty much reading everything, so they set a flare and so I was just like, I know he's going to try to throw it to him, so I just read it.",
+      "text_blocks": [],
+      "start_seconds": 97,
+      "end_seconds": 116,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kel'el Ware breaks down his late game defensive read noting that he knew the opponent was looking for a three and anticipated the flare screen",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware describes how he read the opponent's offensive set during the final moments of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kel'el Ware",
+      "timestamp": "01:59",
+      "summary_phrase": "Kel'el Ware on how defensive stops fuel offensive confidence",
+      "names_mentioned": [],
+      "excerpt": "You get a couple stops, it just gets the energy going, not even for the players",
+      "quote": "You get a couple stops, it just gets the energy going, not even for the players on the court but the players on the bench, because you're doing something right. Eventually, it just brings good energy to the offense, and now you're playing collective, you're playing connected. Everything just falls under the right tree.",
+      "text_blocks": [],
+      "start_seconds": 119,
+      "end_seconds": 140,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kel'el Ware explains how defensive stops fuel the team's offensive energy and help them play more connected",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware explains how defensive stops generate positive energy and confidence for the team on the offensive end.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kel'el Ware",
+      "timestamp": "02:25",
+      "summary_phrase": "Kel'el Ware on the team's growth and building chemistry",
+      "names_mentioned": [],
+      "excerpt": "It just came to actually figuring it out, playing through each other, trusting each other",
+      "quote": "We know what we could do. It just came to actually figuring it out, playing through each other, trusting each other, and just playing with more energy. That's what it comes down to.",
+      "text_blocks": [],
+      "start_seconds": 145,
+      "end_seconds": 158,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kel'el Ware says the team's recent success comes down to trusting each other and playing with more energy",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware reflects on the team's growth and the importance of building chemistry through trust and energy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Kel'el Ware",
+      "timestamp": "02:59",
+      "summary_phrase": "Kel'el Ware on the team's resilience through early season struggles",
+      "names_mentioned": [],
+      "excerpt": "We've been through a lot, the first couple games, just the downs of it",
+      "quote": "We've been through a lot, the first couple games, just the downs of it. When you're finally feeling the rise of it all and traveling uphill, it brings you together even closer than you would even imagine. As long as we continue to play like that and bring that and stay collected around each other, we'll be good.",
+      "text_blocks": [],
+      "start_seconds": 179,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Kel'el Ware on the team's growth after early season struggles saying that traveling uphill together has brought the group closer than they imagined",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware discusses how overcoming early season struggles has brought the team closer together.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "v6InE_GUg_4",
+  "url": "https://www.youtube.com/watch?v=v6InE_GUg_4",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-03T04:14:17Z",
+  "duration_seconds": 206,
+  "processed_at": "2026-12-03T20:34:03Z",
+  "run_id": "2026-12-03T2032Z-20utc",
+  "is_one_off": false
+}

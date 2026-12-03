@@ -1,0 +1,291 @@
+{
+  "video_title": "Mitch Johnson Previews Spurs’ Matchup Against the Toronto Raptors",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:26",
+      "summary_phrase": "Mitch Johnson on Julian Champagnie's injury risk and player management",
+      "names_mentioned": [
+        "Julian Champagnie"
+      ],
+      "excerpt": "I don't want him putting himself a bigger risk for something like that.",
+      "quote": "It factors into it for me just in terms of I don't want him putting himself a bigger risk for something like that. But I also trust his judgment and that's what's hard in this line of work that you're hurt more than you're not. So the line between hurt and injured can be hard to read at times and probably hard to feel for them as the players that are going through it.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on managing Julian Champagnie's injury status: The line between hurt and injured can be hard to read at times and probably hard to feel for them as the players that are going through it.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Julian Champagnie"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson discusses the challenge of managing Julian Champagnie's physical health and distinguishing between being hurt and injured.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:07",
+      "summary_phrase": "Mitch Johnson praises Julian Champagnie's maturity and growth",
+      "names_mentioned": [
+        "Julian Champagnie"
+      ],
+      "excerpt": "Julian's streak is ridiculous and it's a testament to a lot of things in terms of his maturity.",
+      "quote": "Julian's streak is ridiculous and it's a testament to a lot of things in terms of his maturity, growth, along with obviously toughness and a lot of preparation and things that are going into that that are not during the bright lights.",
+      "text_blocks": [],
+      "start_seconds": 67,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Mitch Johnson credits Julian Champagnie's recent streak to his maturity and preparation: It is a testament to a lot of things in terms of his maturity and growth along with obviously toughness.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Julian Champagnie"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson praises Julian Champagnie for his maturity and consistent preparation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:25",
+      "summary_phrase": "Mitch Johnson on De'Aaron Fox's recent shooting struggles",
+      "names_mentioned": [
+        "De'Aaron Fox"
+      ],
+      "excerpt": "I've watched De'Aaron Fox long enough that I'm going to trust in his work and the history.",
+      "quote": "I've watched De'Aaron Fox long enough that I'm going to trust in his work and the history of his game. I see a guy that's missing a lot of shots that he's made for his career and that happens. We've been through it with Devin and with Victor and with Julian and with Steph.",
+      "text_blocks": [],
+      "start_seconds": 85,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on De'Aaron Fox's shooting struggles: I have watched him long enough that I am going to trust in his work and the history of his game. I see a guy that is missing a lot of shots that he has made for his career.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "De'Aaron Fox"
+        ],
+        "teams": [
+          "SAS",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson comments on De'Aaron Fox's recent shooting struggles and expresses confidence in his career history.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:33",
+      "summary_phrase": "Mitch Johnson on Victor Wembanyama's injury and workload",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "He's had a heavy lift for a minute now.",
+      "quote": "He's had a heavy lift for a minute now. Again as other guys go out sometimes we take for granted or forget that that means someone's volume of output is going up and his output is already at the top of the list so anything added on to his is quite a bit.",
+      "text_blocks": [],
+      "start_seconds": 153,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Mitch Johnson on Victor Wembanyama's heavy workload: He has had a heavy lift for a minute now. As other guys go out we forget that means someone's volume of output is going up and his output is already at the top of the list.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson discusses the heavy workload Victor Wembanyama has been carrying for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:31",
+      "summary_phrase": "Mitch Johnson on the defensive burden of Victor Wembanyama and Scottie Barnes",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "Scottie Barnes"
+      ],
+      "excerpt": "I'd say Victor and I would argue Scottie Barnes have maybe two of the heaviest lifts defensively.",
+      "quote": "Among the guys who are among the leading scorers in the NBA, I'd say Victor and I would argue Scottie Barnes have maybe two of the heaviest lifts defensively as well. It's extremely difficult just by the output of energy when you're guarding the main guys offensively in this league and asked to be at the forefront of a defensive attack because offenses have become so dynamic with speed and distance and skill.",
+      "text_blocks": [],
+      "start_seconds": 211,
+      "end_seconds": 239,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Mitch Johnson argues Victor Wembanyama and Scottie Barnes have the heaviest defensive lifts in the NBA: It is extremely difficult just by the output of energy when you are guarding the main guys offensively.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama",
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "SAS",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson compares the defensive energy requirements for Victor Wembanyama and Scottie Barnes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "05:05",
+      "summary_phrase": "Mitch Johnson on Chris Kent's G League coaching success",
+      "names_mentioned": [
+        "Chris Kent"
+      ],
+      "excerpt": "He hasn't lost, so he's off to a good start.",
+      "quote": "He hasn't lost, so he's off to a good start. Just keep doing that. The G League is such a life of unexpected variables and circumstances and environments that you find yourself in. To be able to have any consistent success screams to a level of just real fiber of the program, real consistent in character of the people that are the main voices and participants in that operation.",
+      "text_blocks": [],
+      "start_seconds": 305,
+      "end_seconds": 332,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on G League coach Chris Kent's undefeated start: To be able to have any consistent success screams to a level of just real fiber of the program.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Chris Kent"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson comments on the early coaching success of Chris Kent in the G League.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mitch Johnson",
+      "timestamp": "06:34",
+      "summary_phrase": "Mitch Johnson on Billy Donovan's impact on the bench",
+      "names_mentioned": [
+        "Billy Donovan"
+      ],
+      "excerpt": "He's a Hall of Fame coach that has been head coaching in this league for two different teams.",
+      "quote": "To my eyes, it's the perspective is just a fact. He's a Hall of Fame coach that has been head coaching in this league for two different teams and a head coach for spanning over decades. So the knowledge that he has, the experience, and just the acumen over time, and then the thing that doesn't get discussed a lot of times you talk about a coach is just his character. Great guy. The fact that he's even here under the circumstances of who he is and what he could do or doesn't need to do goes without saying.",
+      "text_blocks": [],
+      "start_seconds": 394,
+      "end_seconds": 432,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on Billy Donovan's presence on the bench: The knowledge that he has and the experience and just the acumen over time goes without saying.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Billy Donovan"
+        ],
+        "teams": [
+          "SAS",
+          "CHI"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson discusses the experience and character of Billy Donovan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Mitch Johnson",
+      "timestamp": "07:47",
+      "summary_phrase": "Mitch Johnson on Jakob Poeltl's role in the Spurs' culture",
+      "names_mentioned": [
+        "Jakob Poeltl",
+        "Trey Jones",
+        "Derrick White"
+      ],
+      "excerpt": "He was always one of the probably most unsung favorite players in the locker room.",
+      "quote": "He was here with those guys and Jakob was always one of the probably most unsung favorite players in the locker room that was a little bit of maybe not quite as outwardly known to casual fans and what not. But I think he was consistent, tough as nails, did whatever for the team and again a lot of qualities that we were trying to establish at the time that weren't necessarily into as many wins as we wanted, but understood that we wanted those types of guys and his ability to be about the program and the team in the best ways were a huge part.",
+      "text_blocks": [],
+      "start_seconds": 467,
+      "end_seconds": 508,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Mitch Johnson reflects on Jakob Poeltl's time with the Spurs: He was always one of the most unsung favorite players in the locker room. He was consistent and tough as nails.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jakob Poeltl"
+        ],
+        "teams": [
+          "SAS",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on Jakob Poeltl's past contributions and character during his time with the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "oJ1Y7mMc2zo",
+  "url": "https://www.youtube.com/watch?v=oJ1Y7mMc2zo",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-03T00:29:39Z",
+  "duration_seconds": 525,
+  "processed_at": "2026-12-03T20:34:58Z",
+  "run_id": "2026-12-03T2032Z-20utc",
+  "is_one_off": false
+}

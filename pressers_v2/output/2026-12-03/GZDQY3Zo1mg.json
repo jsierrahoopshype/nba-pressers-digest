@@ -1,0 +1,177 @@
+{
+  "video_title": "Payton Pritchard on His BIG Night: \"I Just Said F It\" | Celtics vs Hornets Postgame",
+  "speakers_seen": [
+    "Payton Pritchard"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Payton Pritchard",
+      "timestamp": "00:00",
+      "summary_phrase": "Payton Pritchard on finding his mental edge and playing aggressively",
+      "names_mentioned": [],
+      "excerpt": "I'm just going to go out and just play mad aggressive and get the spots",
+      "quote": "I think a lot of things. I think just finally freeing my mind and just saying f it in a way. I'm just going to go out and just play mad aggressive and get the spots and just try to get back to what I know best.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 18,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 7,
+      "social_post": "Payton Pritchard on his big night for the Celtics: I just said f it. I am just going to go out and play mad aggressive and get back to what I know best.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Payton Pritchard discusses his mindset and aggressive play style following the Celtics game against the Hornets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Payton Pritchard",
+      "timestamp": "00:20",
+      "summary_phrase": "Payton Pritchard on overcoming mental slumps and regaining confidence",
+      "names_mentioned": [],
+      "excerpt": "you got to try to find a way to just get that swagger back",
+      "quote": "I don't know, it's a lot of things. Probably just mentally in my head a little bit and you got to try to find a way to just get that swagger back and that kind of belief. Sometimes you go through it, I've been through it a bunch, but today, the second half was a step in the right direction.",
+      "text_blocks": [],
+      "start_seconds": 20,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Payton Pritchard on finding his rhythm: You have to try to find a way to get that swagger back and that kind of belief. Sometimes you go through it, I have been through it a bunch.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Payton Pritchard reflects on overcoming a mental slump and regaining his confidence during the second half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Payton Pritchard",
+      "timestamp": "01:12",
+      "summary_phrase": "Payton Pritchard on the necessity of aggressive shot-taking for success",
+      "names_mentioned": [],
+      "excerpt": "I need to be in a space where I have that belief that I can make those shots",
+      "quote": "It's just playing aggressive and sometimes the shots I take for a lot of people probably aren't great shots and I need to be in a space where I have that belief that I can make those shots and I can change the game and that's the way I have to play to be successful at times. I got to carry that and just come in and be ultra aggressive and that doesn't mean shooting, that just means playing aggressive downhill, attacking.",
+      "text_blocks": [],
+      "start_seconds": 72,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Payton Pritchard on his mindset: The shots I take for a lot of people probably are not great shots, but I need to be in a space where I have that belief that I can make those shots and change the game.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Payton Pritchard explains why he needs to maintain an aggressive approach to his shot selection and playmaking to be successful.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Payton Pritchard",
+      "timestamp": "02:10",
+      "summary_phrase": "Payton Pritchard on handling tough stretches and maintaining perspective",
+      "names_mentioned": [],
+      "excerpt": "sometimes going through tough times you come out better",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Did I maybe have a slide? Yeah, for sure. Has it been disappointing?"
+        },
+        {
+          "speaker": "Payton Pritchard",
+          "text": "For sure. And the stretch has been tough, but like I said, sometimes going through tough times you come out better. I've done it before. My junior year in college, I went through the worst stretch of basketball and I thought about quitting and then out of the blue it changed and then the next year I became a first-round pick."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Payton Pritchard"
+      ],
+      "reporter_split": true,
+      "start_seconds": 130,
+      "end_seconds": 158,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Payton Pritchard reflects on a tough stretch: My junior year in college I went through the worst stretch of basketball and I thought about quitting and then out of the blue it changed and I became a first round pick.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Payton Pritchard discusses how he handles difficult stretches in his career by drawing on past experiences from college.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Payton Pritchard",
+      "timestamp": "03:20",
+      "summary_phrase": "Payton Pritchard on the mental challenges of navigating modern NBA scrutiny",
+      "names_mentioned": [],
+      "excerpt": "it's a lot of critics, a lot of people think they know the game at a high level",
+      "quote": "This isn't an easy journey and when you're trying to become your best self and become great, you go through a lot and it's a lot of ups and downs. Especially in today's world, it's not easy. It's a lot of critics, a lot of people think they know the game at a high level and saying things, so you got to navigate that and stay mentally strong.",
+      "text_blocks": [],
+      "start_seconds": 200,
+      "end_seconds": 226,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Payton Pritchard on dealing with NBA critics: It is a lot of critics, a lot of people think they know the game at a high level and saying things, so you have to navigate that and stay mentally strong.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Payton Pritchard talks about the mental challenges of navigating external criticism and scrutiny while playing in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "GZDQY3Zo1mg",
+  "url": "https://www.youtube.com/watch?v=GZDQY3Zo1mg",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-03T03:50:27Z",
+  "duration_seconds": 273,
+  "processed_at": "2026-12-03T20:34:17Z",
+  "run_id": "2026-12-03T2032Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

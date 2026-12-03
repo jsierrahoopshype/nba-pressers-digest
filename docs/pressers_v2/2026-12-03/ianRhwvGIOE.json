@@ -1,0 +1,144 @@
+{
+  "video_title": "Post Game Press Conference l Paul Reed l Pistons vs Grizzlies   12.02.26 #NBA",
+  "speakers_seen": [
+    "Paul Reed"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Paul Reed",
+      "timestamp": "00:06",
+      "summary_phrase": "Paul Reed on facing Isaiah Stewart in a game setting",
+      "names_mentioned": [
+        "Isaiah Stewart"
+      ],
+      "excerpt": "reminded me how physical he can be",
+      "quote": "It was fun. It has been a minute since I had to go against him and you know, reminded me how physical he can be. But yeah, it was fun.",
+      "verbatim_original_language": "",
+      "start_seconds": 6,
+      "end_seconds": 18,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Paul Reed on facing Isaiah Stewart: It was fun. It has been a minute since I had to go against him and you know, reminded me how physical he can be.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Isaiah Stewart"
+        ],
+        "teams": [
+          "DET",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Paul Reed discusses his experience playing against Isaiah Stewart during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Paul Reed",
+      "timestamp": "00:39",
+      "summary_phrase": "Paul Reed on maintaining composure during team runs",
+      "names_mentioned": [],
+      "excerpt": "it was just about staying composed, not trying to sink down to that level",
+      "quote": "For us, it was just about staying composed, not trying to sink down to that level and end up fighting and stuff like that. I think we just all wanted to make sure we kept it about basketball.",
+      "verbatim_original_language": "",
+      "start_seconds": 39,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Paul Reed on maintaining composure during the game: It was just about staying composed, not trying to sink down to that level and end up fighting and stuff like that. We just all wanted to make sure we kept it about basketball.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Paul Reed explains the team's mindset regarding maintaining composure during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Paul Reed",
+      "timestamp": "01:14",
+      "summary_phrase": "Paul Reed on the importance of offensive possessions",
+      "names_mentioned": [],
+      "excerpt": "it's extremely important to have good offensive possessions, get the shots that we want",
+      "quote": "It's extremely important to have good offensive possessions, get the shots that we want. I think that's the main focus of our group, and we did a better job of that in the second half, so that's something we're looking to grow off of.",
+      "verbatim_original_language": "",
+      "start_seconds": 74,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Paul Reed on the Pistons second half offensive improvements: It is extremely important to have good offensive possessions, get the shots that we want. I think that is the main focus of our group.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Paul Reed reflects on the importance of executing better offensive possessions in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Paul Reed",
+      "timestamp": "01:34",
+      "summary_phrase": "Paul Reed on the development of Jalen Duren",
+      "names_mentioned": [
+        "Jalen Duren"
+      ],
+      "excerpt": "he's looking more confident out there in my eyes",
+      "quote": "He's looking more confident out there in my eyes. We all trust him way more. We know that he can help us get wins and you know, we want to put the ball in his hands. So for me, being out there with him, I'm trying to get him open as much as I can.",
+      "verbatim_original_language": "",
+      "start_seconds": 94,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Paul Reed on Jalen Duren: He is looking more confident out there in my eyes. We all trust him way more. We know that he can help us get wins and we want to put the ball in his hands.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Duren"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Paul Reed shares his observations on the growth and increased confidence of teammate Jalen Duren.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "ianRhwvGIOE",
+  "url": "https://www.youtube.com/watch?v=ianRhwvGIOE",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-03T03:23:54Z",
+  "duration_seconds": 152,
+  "processed_at": "2026-12-03T20:34:32Z",
+  "run_id": "2026-12-03T2032Z-20utc",
+  "is_one_off": false
+}

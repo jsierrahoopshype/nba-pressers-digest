@@ -1,0 +1,152 @@
+{
+  "video_title": "Bones Hyland Hits GAME-WINNER In Los Angeles | Full UNCUT Postgame | Minnesota Timberwolves",
+  "speakers_seen": [
+    "Bones Hyland",
+    "Unidentified reporter"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "02:20",
+      "summary_phrase": "Bones Hyland on the Timberwolves' 24-point comeback victory",
+      "names_mentioned": [
+        "Bones Hyland"
+      ],
+      "excerpt": "This was the second largest team comeback in history down 24 in the first half.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Bones, thank you so much. Bones in the last 24 hours, we have seen the Skelly-Selly a few times if you will. This was the second largest team comeback in history down 24 in the first half. And ET told me at halftime the physicality was not up to our standard. How did you guys crank it up?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "Coach got on us, man. I think you know, that's the beauty of having a coach like that. We are not playing our best basketball, we are messing up coverages. We are the number one defensive team in the league for a reason, that's where we hang our hat at. So, second half, our offense to get going, but we hang our hat on defense and that's what we did. Coach got on us and then showed the night."
+        }
+      ],
+      "start_seconds": 140,
+      "end_seconds": 193,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Bones Hyland on the Timberwolves comeback win: Coach got on us at halftime because we were not playing our best basketball and messing up coverages. We are the number one defensive team in the league for a reason.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Bones Hyland discusses how the coaching staff motivated the team to improve their defensive intensity during a halftime adjustment.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "03:02",
+      "summary_phrase": "Bones Hyland praises teammate's impact during crucial game moments",
+      "names_mentioned": [
+        "Yohan"
+      ],
+      "excerpt": "He is covering up for a lot, man. Sometimes guys get beat, and Yohan just comes and saves the day.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Both teams on a back-to-back, they were down bodies, you guys were down bodies as well too. You got to talk to me about the way Yohan stepped up in some huge minutes."
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "Man, he is covering up for a lot, man. Sometimes guys get beat, and Yohan just comes and saves the day for us, man. Yohan played his ass off tonight. Excuse my language, I am sorry, but he played his ass off tonight, man. Shout out to Yohan. It was a collective unit. We came here and got the win on the back-to-back like you said with guys that are out, banged up, but man, it just shows that we are resilient."
+        }
+      ],
+      "start_seconds": 182,
+      "end_seconds": 226,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Bones Hyland had high praise for his teammate after the win: Yohan played his ass off tonight. He is covering up for a lot and just comes and saves the day for us.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Yohan Traore"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bones Hyland praises his teammate Yohan Traore for his defensive contributions and effort during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "03:30",
+      "summary_phrase": "Bones Hyland on the team's defensive intensity in the second half",
+      "names_mentioned": [],
+      "excerpt": "We had to up the physicality. I think they only had five points at some point in like fourth quarter.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Lastly for you, that bench unit, you told me in Portland the pride you guys have because you can see the game. What did the game need in the second half?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "Like I said, a lot of physicality. We had to up the physicality. I think they only had five points at some point in like fourth quarter or something like that. We were locking in on that, we started getting our rotations together, and it just showed tonight, man. I am proud of our team, proud of our coaches for getting on us, that's what we need, because we got a hell of a group, man. This just shows what we can be."
+        }
+      ],
+      "start_seconds": 210,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bones Hyland on the second half defensive turnaround: We had to up the physicality. We started getting our rotations together and it just showed tonight. This shows what we can be.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland reflects on the team's defensive performance and collective effort in the second half to secure the comeback win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "4vIq4It35zY",
+  "url": "https://www.youtube.com/watch?v=4vIq4It35zY",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-03T18:43:15Z",
+  "duration_seconds": 575,
+  "processed_at": "2026-12-03T20:33:48Z",
+  "run_id": "2026-12-03T2032Z-20utc",
+  "is_one_off": false
+}

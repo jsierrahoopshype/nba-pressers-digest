@@ -1,0 +1,244 @@
+{
+  "video_title": "Joe Mazzulla Explains HOW Celtics Were Able To Beat Hornets | Celtics vs Hornets Postgame",
+  "speakers_seen": [
+    "Joe Mazzulla"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "00:07",
+      "summary_phrase": "Joe Mazzulla on the Celtics' performance against the Hornets",
+      "names_mentioned": [],
+      "excerpt": "I thought we played pretty well. I think that's just a team that really test the margins.",
+      "quote": "I thought we played pretty well. I think that's just a team that really test the margins. They shot 51 threes, got 15 offensive rebounds, and they test your ability to be in shifts, make them shoot the threes that you want to shoot, also have great closeouts and try and protect the rim. On any given night, if they go 20 for 50, it's a completely different game. So, I thought we did a pretty good job of staying balanced, knowing which ones to take away.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla on the Hornets strategy: They test the margins by shooting 51 threes and grabbing 15 offensive rebounds. It is all about staying balanced and knowing which shots to take away.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "CHO"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla discusses the Celtics' defensive strategy against the Hornets' three-point shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "01:28",
+      "summary_phrase": "Joe Mazzulla on the Celtics' offensive execution and ball movement",
+      "names_mentioned": [],
+      "excerpt": "We wanted to put an emphasis on just multiple drives and multiple attacks and getting the shots.",
+      "quote": "We missed some shots. I thought our defense impacted our offense. I thought we had some deflections and turnovers that we were able to get out and run. They do the best at taking away the paint, and so we wanted to put an emphasis on just multiple drives and multiple attacks and getting the shots that we want. You have to be able to beat your man one-on-one, be able to drive the ball, and they were able to do that for us.",
+      "text_blocks": [],
+      "start_seconds": 88,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mazzulla says the Celtics emphasized multiple drives and attacks to counter the Hornets defense. The goal was to beat their man one on one and create better looks.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "CHO"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla explains how the Celtics' defense created transition opportunities against the Hornets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "02:18",
+      "summary_phrase": "Joe Mazzulla on the importance of team-wide contributions",
+      "names_mentioned": [
+        "Derrick White",
+        "Payton Pritchard",
+        "Jayson Tatum",
+        "Jaylen Brown"
+      ],
+      "excerpt": "We have to rely on all 11 guys that play. Whoever gets in the game, they need to play.",
+      "quote": "We have to rely on all 11 guys that play. Derrick White and Payton Pritchard were great tonight. Payton was great in the second half in particular. In particular, Derrick got off to a really good start and did some great things for us. But whoever gets in the game, they need to play. I don't necessarily feel like we had been relying on one or two guys. I feel like it's just whoever is in the game has to impact winning, and it's different pockets of the game.",
+      "text_blocks": [],
+      "start_seconds": 138,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Joe Mazzulla on the Celtics rotation: I do not feel like we have been relying on one or two guys. Whoever is in the game has to impact winning.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Derrick White",
+          "Payton Pritchard"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joe Mazzulla emphasizes the importance of contributions from all players including Derrick White and Payton Pritchard.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "03:17",
+      "summary_phrase": "Joe Mazzulla on Payton Pritchard's ball pressure and impact",
+      "names_mentioned": [
+        "Payton Pritchard"
+      ],
+      "excerpt": "I thought his ball pressure in the second half was a lot better.",
+      "quote": "I thought his ball pressure in the second half was a lot better. He got two deflections and I can't believe it was him that forced the backcourt violation. Just his ball pressure gets him going in building defense to offense. When we can get stops or force turnovers and the outlet pass goes to him, he can create possessions for himself and for others. I think just the connectivity of his defensive ball pressure and his shot-making.",
+      "text_blocks": [],
+      "start_seconds": 197,
+      "end_seconds": 227,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mazzulla praised Payton Pritchard for his ball pressure in the second half. It is that connectivity of defensive pressure and shot making that gets him going.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Payton Pritchard"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla praises Payton Pritchard for his defensive ball pressure and impact on the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "03:48",
+      "summary_phrase": "Joe Mazzulla on the Celtics' defensive identity and consistency",
+      "names_mentioned": [],
+      "excerpt": "At the end of the day, we have to have a high level of our defensive effort.",
+      "quote": "At the end of the day, we have to have a high level of our defensive effort, intensity, and that's where identity lies. Even through the tough stretch, I think our defensive effort and intensity has maintained, and that's how we have to win. Holding a team like that under 100 and us being able to do that just says a lot how we just continue to work through. It's got to show up every night because you don't have as much control of the offense as you do your defensive effort.",
+      "text_blocks": [],
+      "start_seconds": 228,
+      "end_seconds": 263,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mazzulla on the Celtics defensive identity: You do not have as much control of the offense as you do your defensive effort. That has to show up every night.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla discusses the importance of maintaining a consistent defensive identity for the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "04:41",
+      "summary_phrase": "Joe Mazzulla on Mike Muscala's recent contributions",
+      "names_mentioned": [
+        "Mike Muscala"
+      ],
+      "excerpt": "He just plays with a level of joy that I think people enjoy when he's out there.",
+      "quote": "Just changing the identity and playing a different way. Obviously, made a shot, had a good, got out in transition, had a two-on-one read for a dunk. I think just his presence, he just plays with a level of joy that I think people enjoy when he's out there for us because he can bring a different level of ball pressure, he can bring another ball handler, he can bring the ball up the floor, he can read two-on-ones out of the pick-and-roll, he can step in and make shots. Just another different way for him to lead.",
+      "text_blocks": [],
+      "start_seconds": 281,
+      "end_seconds": 319,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Joe Mazzulla on Mike Muscala: He plays with a level of joy that people enjoy when he is out there. He brings a different way for us to lead.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mike Muscala"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla highlights the positive contributions and versatility Mike Muscala brings to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "05:42",
+      "summary_phrase": "Joe Mazzulla on how opponents defend the Celtics' backcourt",
+      "names_mentioned": [
+        "Aaron Gordon"
+      ],
+      "excerpt": "Those two guys are really good in pick-and-roll and so a lot of the times they'll put.",
+      "quote": "I think they're getting some good looks. I think obviously, if you, some of the teams are putting a bigger guy because of our, we have the ability to really impact. Those two guys are really good in pick-and-roll and so a lot of the times they'll put a bigger guard on them to try to impact the pick-and-roll. Denver put Aaron Gordon on them. Sometimes they have the bigger of the defender to impact their pick-and-roll numbers. So it's just a little bit of creating separation and getting better at some of those reads there. But I think it's just also part of the season. Averages are averages for a reason, and those guys have proven to be able to shoot at a level and you just have to let it play out as well.",
+      "text_blocks": [],
+      "start_seconds": 342,
+      "end_seconds": 382,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mazzulla on how teams defend the Celtics backcourt: Teams are putting bigger guys on them to impact the pick and roll. It is just about creating separation and getting better at those reads.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "BOS",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla explains how opposing teams use larger defenders to guard Celtics players in pick-and-roll situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "LOS2ZoDMkVY",
+  "url": "https://www.youtube.com/watch?v=LOS2ZoDMkVY",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-03T03:35:40Z",
+  "duration_seconds": 382,
+  "processed_at": "2026-12-03T20:34:23Z",
+  "run_id": "2026-12-03T2032Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

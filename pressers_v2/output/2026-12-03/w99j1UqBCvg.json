@@ -1,0 +1,160 @@
+{
+  "video_title": "Hornets at Celtics: Coach Charles Lee Postgame Media Availability | 12/2/2026",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Charles Lee"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Charles Lee",
+      "speakers": [
+        "Unidentified reporter",
+        "Charles Lee"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Charles Lee on the Hornets' collective effort against the Celtics",
+      "names_mentioned": [],
+      "excerpt": "every possession whether it was defensively or offensively, we were connected",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Every single time the Celtics had a run, your team responded. What did you learn about the collective fight of your guys tonight?"
+        },
+        {
+          "speaker": "Charles Lee",
+          "text": "I thought it was great. I thought all night we competed. I talked to them a little bit. I thought every possession whether it was defensively or offensively, we were connected. There was a competitive spirit to everybody. The communication was good. You lose a two-possession game and there were a couple of those offensive rebounds you obviously want back. There were a couple possessions where your red could have been a little bit better and they punished you or even offensively I thought we executed really well at times and created some good shots and you want a couple of those shots back to be able to knock down."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Charles Lee praised the Hornets' collective fight and competitive spirit in a close loss to the Celtics, noting that the team remained connected throughout the game despite a few missed opportunities on the glass.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHO",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Charles Lee discusses the Hornets' competitive effort and team execution during their narrow loss to the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Charles Lee",
+      "speakers": [
+        "Unidentified reporter",
+        "Charles Lee"
+      ],
+      "timestamp": "00:36",
+      "summary_phrase": "Charles Lee on the team's defensive disruption of Jayson Tatum",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "our confidence and obviously one another continues to grow",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Top of the scouting report, Jayson Tatum. How disruptive you guys were with him tonight, how satisfying is that for that group in there?"
+        },
+        {
+          "speaker": "Charles Lee",
+          "text": "Great. I think that our confidence and obviously one another continues to grow. Our ability to go on the road and play one of the top teams in the East and be right there step for step and building leads and winning that first quarter, I think this is a great growth moment for us. I think that we have to continue to build on it. It will be nice to get back home and get a couple practices in, continue to tighten up what we do and hit the road for that Toronto game."
+        }
+      ],
+      "start_seconds": 36,
+      "end_seconds": 82,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Charles Lee calls the Hornets' performance against Jayson Tatum and the Celtics a great growth moment for his team, emphasizing their ability to go on the road and compete step for step with one of the top teams in the East.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "CHO",
+          "BOS",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Charles Lee reflects on the team's defensive performance against Jayson Tatum and the overall growth shown during their road game against the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Charles Lee",
+      "speakers": [
+        "Unidentified reporter",
+        "Charles Lee"
+      ],
+      "timestamp": "01:06",
+      "summary_phrase": "Charles Lee on Christian Anderson's fearless play and development",
+      "names_mentioned": [
+        "Christian Anderson",
+        "Paul George",
+        "Jayson Tatum"
+      ],
+      "excerpt": "there's a fearlessness to him every night defensively",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Speaking of growth, Christian Anderson had a heavy dose of Paul George, had a heavy dose of Jayson Tatum. Where does he continue to impress you?"
+        },
+        {
+          "speaker": "Charles Lee",
+          "text": "His fearlessness. I think that early on he was trying to find his footing and now that he's found it, there's a fearlessness to him every night defensively. He's climbing up into whoever the matchup is. He's trying to be gritty and competitive and active hands and scrapping and our guys love it and I think it adds another competitive joy to our group. And then offensively, I think that he does a heck of a job commanding the offense, getting to his spots. He's not scared to take a shot, shot clock down or early in a possession as he's out there with other great creators and so he adds layers to our offense."
+        }
+      ],
+      "start_seconds": 66,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Charles Lee is impressed by the fearlessness of Christian Anderson, noting that the young guard has found his footing and is bringing a gritty, competitive energy to the Hornets on both ends of the floor.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Christian Anderson",
+          "Paul George",
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "CHO",
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Charles Lee praises Christian Anderson for his fearless play and development while matching up against stars like Paul George and Jayson Tatum.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "w99j1UqBCvg",
+  "url": "https://www.youtube.com/watch?v=w99j1UqBCvg",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-03T03:29:44Z",
+  "duration_seconds": 107,
+  "processed_at": "2026-12-03T20:34:27Z",
+  "run_id": "2026-12-03T2032Z-20utc",
+  "is_one_off": false
+}
