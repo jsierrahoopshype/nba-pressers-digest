@@ -1,0 +1,112 @@
+{
+  "video_title": "Hawks vs. Pacers Postgame Press Conference: Corey Kispert",
+  "speakers_seen": [
+    "Corey Kispert"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Corey Kispert",
+      "timestamp": "00:07",
+      "summary_phrase": "Corey Kispert on the Pacers' unique and challenging offensive style",
+      "names_mentioned": [],
+      "excerpt": "they play a really unique style and they play a different way than really anybody else",
+      "quote": "The credit goes to them. They play a really unique style and they play a different way than really anybody else in the NBA. It puts a lot of pressure on your communication, a lot of pressure on your group defense. We weren't as ready for it as we should have been tonight, and when you give those guys a little bit of daylight, they take advantage of it.",
+      "verbatim_original_language": "",
+      "start_seconds": 7,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Corey Kispert credits the Pacers for their unique offensive style, noting that the Hawks were not as ready for the pressure as they should have been tonight.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Corey Kispert discusses the challenges of defending the Indiana Pacers' unique offensive style following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Corey Kispert",
+      "timestamp": "00:47",
+      "summary_phrase": "Corey Kispert on Dyson Daniels' impact on the team's performance",
+      "names_mentioned": [
+        "Dyson Daniels"
+      ],
+      "excerpt": "he's the oil that makes the engine go",
+      "quote": "He does everything. He brings the ball up the floor, he shares it, he screens, he rebounds, he does all the dirty work. He's the oil that makes the engine go. Anything that you need from Dyson, you just ask and he'll do it. Anytime we can get on the floor with Dyson and he can be available for us, that's great.",
+      "verbatim_original_language": "",
+      "start_seconds": 47,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Corey Kispert on Dyson Daniels impact: He does everything. He brings the ball up, he shares it, he screens, he rebounds, he does all the dirty work. He is the oil that makes the engine go.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dyson Daniels"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Corey Kispert praises Dyson Daniels for his versatile contributions and overall impact on the team's performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Corey Kispert",
+      "timestamp": "01:46",
+      "summary_phrase": "Corey Kispert on his shooting performance and desire for more attempts",
+      "names_mentioned": [],
+      "excerpt": "I'm kind of pissed that I didn't take more shots today",
+      "quote": "I took great shots in Miami. They felt good, the ball just didn't bounce my way. In reality, I'm kind of pissed that I didn't take more shots today. If I'm perfect from the field, it means I didn't really shoot enough.",
+      "verbatim_original_language": "",
+      "start_seconds": 106,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Corey Kispert admits he is frustrated with his shot volume tonight: In reality I am kind of pissed that I did not take more shots today. If I am perfect from the field it means I did not really shoot enough.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Corey Kispert reflects on his shooting performance and expresses a desire to have taken more shots during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "K-XZioKg_4U",
+  "url": "https://www.youtube.com/watch?v=K-XZioKg_4U",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-03T04:37:59Z",
+  "duration_seconds": 143,
+  "processed_at": "2026-12-03T16:37:24Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

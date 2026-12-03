@@ -1,0 +1,224 @@
+{
+  "video_title": "“We're Prideful And Dug Ourselves Out Of A Hole.“ | Joan Beringer Postgame Sound | 12.02.26",
+  "speakers_seen": [
+    "Joan Beringer"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Joan Beringer",
+      "timestamp": "00:11",
+      "summary_phrase": "Joan Beringer on Minnesota Timberwolves' energy after back-to-back games",
+      "names_mentioned": [],
+      "excerpt": "It's just about winning, you know. Back-to-back and we just have to play hard every single game.",
+      "quote": "It's just about winning, you know. Back-to-back and we just have to play hard every single game, and I think that's what we did today.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Joan Beringer on the Timberwolves playing hard during back to back games: It is just about winning and we have to play hard every single game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Joan Beringer discusses the team's effort and mindset during a back-to-back game schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Joan Beringer",
+      "timestamp": "00:44",
+      "summary_phrase": "Joan Beringer on adjusting his free throw form",
+      "names_mentioned": [],
+      "excerpt": "I spent the whole night just shooting free throws, so I changed my form.",
+      "quote": "I had a game against Portland, I had like one for six. After that I spent the whole night just shooting free throws, so I changed my form. It's been, I've been really serious about that.",
+      "text_blocks": [],
+      "start_seconds": 44,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "After a rough night at the line against Portland, Joan Beringer says he spent the whole night changing his free throw form. He says he has been really serious about the adjustment.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Joan Beringer explains that he adjusted his free throw shooting form following a poor performance against Portland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Joan Beringer",
+      "timestamp": "01:34",
+      "summary_phrase": "Joan Beringer on the team's comeback mentality",
+      "names_mentioned": [],
+      "excerpt": "We just try to change the narrative of the game and we just pride.",
+      "quote": "We just try to change the narrative of the game and we just pride. We try to turn the game around and I think we played great together.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Joan Beringer on the Timberwolves comeback mentality: We just try to change the narrative of the game and we just pride. We try to turn the game around and I think we played great together.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Joan Beringer reflects on the team's ability to overcome deficits and play cohesively.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Joan Beringer",
+      "timestamp": "02:26",
+      "summary_phrase": "Joan Beringer on his teammate's performance",
+      "names_mentioned": [],
+      "excerpt": "He's an amazing player and you know he just ready for the big moments.",
+      "quote": "It's amazing. It's an amazing player and you know he just ready for the big moments and he just, he just amazing.",
+      "text_blocks": [],
+      "start_seconds": 146,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Joan Beringer praises his teammate for being ready for the big moments.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joan Beringer praises the performance and composure of an unnamed teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Joan Beringer",
+      "timestamp": "03:00",
+      "summary_phrase": "Joan Beringer on conditioning and managing energy",
+      "names_mentioned": [],
+      "excerpt": "I think just manage better my effort, my energy during the game.",
+      "quote": "I think just manage better my effort, my energy during the game. Don't jump every time and just be smart about my energy.",
+      "text_blocks": [],
+      "start_seconds": 180,
+      "end_seconds": 189,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Joan Beringer says he is focused on managing his energy better during games and being smarter about his effort on the court.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Joan Beringer discusses his focus on managing his energy and playing smarter during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Joan Beringer",
+      "timestamp": "04:08",
+      "summary_phrase": "Joan Beringer on Kevin Garnett's influence",
+      "names_mentioned": [
+        "Kevin Garnett"
+      ],
+      "excerpt": "I saw him beginning of the game, so it was for sure something good for us.",
+      "quote": "I saw him beginning of the game, so it was for sure something good for us, making him proud.",
+      "text_blocks": [],
+      "start_seconds": 248,
+      "end_seconds": 255,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Joan Beringer says seeing Kevin Garnett at the game was a boost for the Timberwolves and the team wanted to make him proud.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevin Garnett"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Joan Beringer mentions seeing Kevin Garnett at the game and wanting to make him proud.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Joan Beringer",
+      "timestamp": "04:34",
+      "summary_phrase": "Joan Beringer on the team's championship aspirations",
+      "names_mentioned": [],
+      "excerpt": "The thing I want the most is to win, win the championship.",
+      "quote": "The thing I want the most is to win, win the championship and I just want to do whatever it takes to win and to help the team to just win every game.",
+      "text_blocks": [],
+      "start_seconds": 274,
+      "end_seconds": 287,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Joan Beringer on his goals for the season: The thing I want the most is to win the championship and I just want to do whatever it takes to help the team win every game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Joan Beringer expresses his personal goal of winning a championship with the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "wUZDNtw8YOs",
+  "url": "https://www.youtube.com/watch?v=wUZDNtw8YOs",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-03T07:16:17Z",
+  "duration_seconds": 335,
+  "processed_at": "2026-12-03T16:34:59Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

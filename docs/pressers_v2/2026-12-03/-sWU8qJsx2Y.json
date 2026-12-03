@@ -1,0 +1,150 @@
+{
+  "video_title": "Bones Hyland Postgame Interview After Win Against the Los Angeles Clippers | 12.2.26",
+  "speakers_seen": [
+    "Bones Hyland",
+    "Unidentified reporter"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:15",
+      "summary_phrase": "Bones Hyland on the Timberwolves' defensive intensity and coaching",
+      "names_mentioned": [],
+      "excerpt": "we the number one defensive team in the league for a reason, that's where we hang our hat",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "ET told me at halftime the physicality was not up to our standard. How did you guys crank it up?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "Coach got on us, man. I think that's the beauty of having a coach like that. We not playing our best basketball, we messing up coverages. We the number one defensive team in the league for a reason, that's where we hang our hat. So, second half, our offense will get going, but we hang our hat on defense at the end. That's what we did, coach got on us, and it showed tonight."
+        }
+      ],
+      "start_seconds": 15,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Bones Hyland says the Timberwolves coaching staff challenged the team to increase their defensive physicality at halftime. He credits that intensity for their second half turnaround against the Clippers.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Bones Hyland discusses how the coaching staff challenged the team to increase their defensive intensity during halftime.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:42",
+      "summary_phrase": "Bones Hyland praises teammate's impact in huge minutes",
+      "names_mentioned": [
+        "Yohan"
+      ],
+      "excerpt": "he just come and save the day for us, man. Yohan played his ass off tonight",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You got to talk to me about the way that Yohan stepped up in some huge minutes."
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "Damn, man. He covering up for a lot, man. Sometimes guys get beat. I may get beat on the drive and Yohan just, you know, he just come and save the day for us, man. Yohan played his ass off tonight. Excuse my language, I'm sorry. But he played his ass off tonight, man. Shout out to Yohan."
+        }
+      ],
+      "start_seconds": 42,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Bones Hyland had high praise for his teammate Yohan after a big defensive performance. He said Yohan played his ass off and was constantly saving the day for the team on the defensive end.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Yohan Traore"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bones Hyland praises his teammate Yohan Traore for his defensive contributions and effort during significant minutes in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "01:14",
+      "summary_phrase": "Bones Hyland on the Timberwolves' second-half defensive adjustments",
+      "names_mentioned": [],
+      "excerpt": "we had to up the physicality. I think they only had five points at some point",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What did the game need in the second half?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "Like I said, a lot of physicality. We had to up the physicality. I think they only had five points at some point in like fourth quarter or something like that. We was locking in on that. We start getting our rotations together and it just showed tonight, man. I'm proud of our team, proud of our coaches for getting on us. That's what we need, because we got a hell of a group, man. This just shows what we can be."
+        }
+      ],
+      "start_seconds": 74,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bones Hyland on the Timberwolves defensive effort in the second half. He says the team locked in on their rotations and physicality to hold the Clippers to a low scoring total in the fourth quarter.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland explains how the team improved their defensive rotations and physicality in the second half to secure the win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "-sWU8qJsx2Y",
+  "url": "https://www.youtube.com/watch?v=-sWU8qJsx2Y",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-03T06:15:47Z",
+  "duration_seconds": 101,
+  "processed_at": "2026-12-03T16:35:28Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

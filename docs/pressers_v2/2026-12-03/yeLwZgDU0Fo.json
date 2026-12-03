@@ -1,0 +1,198 @@
+{
+  "video_title": "“I Just Needed To See One Go In, Then The Net Got Bigger.“ | Bones Hyland Postgame Sound | 12.02.26",
+  "speakers_seen": [
+    "Bones Hyland"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bones Hyland",
+      "timestamp": "00:09",
+      "summary_phrase": "Bones Hyland on the Timberwolves' resilience in a back-to-back",
+      "names_mentioned": [],
+      "excerpt": "I'm more excited for how much we showed resilience on the other end and just not giving up.",
+      "quote": "It was exciting. I'm more excited for how much we showed resilience on the other end and just not giving up. And knowing we had a back-to-back game tonight and not giving in. Guys are banged up, that's all more proud of us.",
+      "verbatim_original_language": "",
+      "start_seconds": 9,
+      "end_seconds": 26,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bones Hyland on the Timberwolves resilience during a back to back game: It was exciting. I am more excited for how much we showed resilience on the other end and just not giving up.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland discusses the Timberwolves' resilience during a back-to-back game despite players being injured.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bones Hyland",
+      "timestamp": "00:33",
+      "summary_phrase": "Bones Hyland on his rhythm-based scoring approach",
+      "names_mentioned": [],
+      "excerpt": "I always say I'm a rhythm player. Once it goes in, the net just gets even bigger.",
+      "quote": "I always say I'm a rhythm player. Once it goes in, the net just gets even bigger and just go off of that. That's been me my whole life since I was a little kid, always been able to, you know, display the talent and score the ball.",
+      "verbatim_original_language": "",
+      "start_seconds": 33,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Bones Hyland on his scoring mentality: I always say I am a rhythm player. Once it goes in, the net just gets even bigger and just go off of that.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland explains his approach to scoring and how he relies on finding a rhythm during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bones Hyland",
+      "timestamp": "01:21",
+      "summary_phrase": "Bones Hyland on his ongoing relationship with former teammates",
+      "names_mentioned": [],
+      "excerpt": "T-Lue is reaching out to me after a lot of the games, even from last year to this year.",
+      "quote": "I had an unbelievable time when I was here. A lot of guys over there, I still to this day talk to. T-Lue is reaching out to me after a lot of the games, even from last year to this year, he reached out to me a lot. So that just showed the love, but the work never stops, man. Putting in the work and it just shows for me.",
+      "verbatim_original_language": "",
+      "start_seconds": 81,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Bones Hyland says he still stays in touch with Tyronn Lue: T Lue is reaching out to me after a lot of the games, even from last year to this year. It just showed the love.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyronn Lue"
+        ],
+        "teams": [
+          "MIN",
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bones Hyland reflects on his time with his former team and his ongoing relationship with coach Tyronn Lue.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Bones Hyland",
+      "timestamp": "01:47",
+      "summary_phrase": "Bones Hyland on the meaning of the 'Skelly' celebration",
+      "names_mentioned": [],
+      "excerpt": "It just showed that I'm locked in as well. Give them a little Skelly wave to them.",
+      "quote": "It's just connection with the fans. It just showed that I'm locked in as well. Give them a little Skelly wave to them, let them know I'm here.",
+      "verbatim_original_language": "",
+      "start_seconds": 107,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 4,
+      "social_post": "Bones Hyland explains his Skelly celebration: It is just connection with the fans. It just showed that I am locked in as well. Give them a little Skelly wave to them, let them know I am here.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland explains the meaning behind his Skelly celebration and his connection with the fans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Bones Hyland",
+      "timestamp": "02:56",
+      "summary_phrase": "Bones Hyland on the Timberwolves' underdog mentality",
+      "names_mentioned": [],
+      "excerpt": "A lot of guys on this team haven't been highly recruited. A lot of guys are underdogs.",
+      "quote": "It's a lot of dogs, man. We never give up. A lot of guys on this team haven't been highly recruited. A lot of guys are underdogs, including myself. Coming into the league, I wasn't highly recruited coming out of college as well. I was a first-round pick, but I feel like I still was an underdog and I feel like I'm still an underdog to this day. Keep proving myself, keep working, and the work will show.",
+      "verbatim_original_language": "",
+      "start_seconds": 176,
+      "end_seconds": 206,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Bones Hyland on the Timberwolves identity: It is a lot of dogs, man. We never give up. A lot of guys on this team have not been highly recruited. A lot of guys are underdogs, including myself.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland describes the underdog mentality shared by himself and his teammates on the Timberwolves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Bones Hyland",
+      "timestamp": "03:33",
+      "summary_phrase": "Bones Hyland on the team's energy shift at halftime",
+      "names_mentioned": [],
+      "excerpt": "He came in here and screamed at us at halftime. I think that picked up the energy.",
+      "quote": "He came in here and screamed at us at halftime. I think that picked up the energy for us right there. Finch be getting on us, man. That's what we love about Finch, though. He ain't going to sugarcoat nothing, and we got a lot of players over here that just thrive off of that. We thrive off that energy.",
+      "verbatim_original_language": "",
+      "start_seconds": 213,
+      "end_seconds": 236,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Bones Hyland on Chris Finch: He came in here and screamed at us at halftime. Finch be getting on us, man. That is what we love about Finch, though. He is not going to sugarcoat nothing.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chris Finch"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Bones Hyland describes how head coach Chris Finch motivated the team with a halftime speech.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "yeLwZgDU0Fo",
+  "url": "https://www.youtube.com/watch?v=yeLwZgDU0Fo",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-03T07:12:44Z",
+  "duration_seconds": 278,
+  "processed_at": "2026-12-03T16:35:23Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

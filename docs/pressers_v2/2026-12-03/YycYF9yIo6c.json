@@ -1,0 +1,364 @@
+{
+  "video_title": "Postgame Media Availability with Coach Daigneault, Shai, and AC | OKC Thunder | December 2, 2026",
+  "speakers_seen": [
+    "Mark Daigneault",
+    "Shai Gilgeous-Alexander",
+    "Alex Caruso"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mark Daigneault",
+      "timestamp": "00:08",
+      "summary_phrase": "Mark Daigneault on OKC's defensive struggles against the Nets",
+      "names_mentioned": [],
+      "excerpt": "their offense was sharper than our defense on a lot of the night",
+      "quote": "I thought we got off to a good start and get into a good flow and rhythm, really both ends of the floor. And then, credit them, I thought they were sharper. Their offense was sharper than our defense on a lot of the night. And that's the kind of game where you get off to a good start, you can drown a team in fundamentals, and we didn't get that done obviously.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on the Thunder defensive effort against the Nets: We got off to a good start but did not drown them in fundamentals when we had the chance.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault discusses the team's defensive performance and loss against the Brooklyn Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mark Daigneault",
+      "timestamp": "02:17",
+      "summary_phrase": "Mark Daigneault on Ousmane Dieng's return and impact",
+      "names_mentioned": [
+        "Ousmane Dieng"
+      ],
+      "excerpt": "he brought good energy. We were trying to manage his minutes to a degree",
+      "quote": "He was gone for five games and over a week, so he's a young player, you never know what you're going to get. I thought he was good. He brought good energy. We were trying to manage his minutes to a degree coming back off of the time off, and I thought he played his minutes well. It's certainly great to have him back.",
+      "text_blocks": [],
+      "start_seconds": 137,
+      "end_seconds": 162,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on Ousmane Dieng returning to the rotation: He was good and brought energy after being out for over a week.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ousmane Dieng"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault comments on Ousmane Dieng's return to the lineup after missing five games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mark Daigneault",
+      "timestamp": "03:08",
+      "summary_phrase": "Mark Daigneault on defending Dillon Brooks' hot shooting night",
+      "names_mentioned": [
+        "Dillon Brooks",
+        "Randle"
+      ],
+      "excerpt": "you got to play the hand you're dealt on a given night",
+      "quote": "You got to play the hand you're dealt on a given night, and we have to understand how the game's going and make that adjustment. I thought we tried to in the second half with him. I thought we tried to be more physical with him. I thought we played him higher up the floor. I thought we reacted to the way that he played in the first half. Some nights are going to be like that. Guys get it going, and you got to adjust, you got to read how the game's going and adjust accordingly. It's an NBA skill to do that.",
+      "text_blocks": [],
+      "start_seconds": 188,
+      "end_seconds": 228,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on adjusting to Dillon Brooks: You have to play the hand you are dealt and make adjustments as the game goes on. It is an NBA skill to do that.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dillon Brooks"
+        ],
+        "teams": [
+          "OKC",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault explains the defensive adjustments made to contain Dillon Brooks during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mark Daigneault",
+      "timestamp": "03:58",
+      "summary_phrase": "Mark Daigneault on maintaining team competitiveness during a rough stretch",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander",
+        "Chet Holmgren",
+        "Alex Caruso",
+        "Kenrich Williams"
+      ],
+      "excerpt": "my concern level is not overly high, mainly as a bet on the locker room",
+      "quote": "I would say my concern level is not overly high, mainly as a bet on the locker room. I think we have really high-level competitors, guys that have a lot of competitive pride, connected competitive pride. We have great leadership, and great leadership right now on the court, between Shai and Chet, AC, Kenrich Williams. Top to bottom, we need it, but those guys are high-level competitors, they're high-level team guys, they're high-level leaders, and that's what you can lean on in tough times.",
+      "text_blocks": [],
+      "start_seconds": 238,
+      "end_seconds": 270,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mark Daigneault is not worried about the Thunder during this rough stretch: My concern level is not overly high because I have a bet on the locker room and our high level competitors.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander",
+          "Chet Holmgren",
+          "Alex Caruso",
+          "Kenrich Williams"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault expresses confidence in the team's leadership and competitive nature during a difficult stretch.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mark Daigneault",
+      "timestamp": "05:45",
+      "summary_phrase": "Mark Daigneault on Jalen Williams' injury status",
+      "names_mentioned": [
+        "Jalen Williams"
+      ],
+      "excerpt": "he was ruled out for the rest of the game",
+      "quote": "He was ruled out for the rest of the game, but other than that, I don't have an update at this point.",
+      "text_blocks": [],
+      "start_seconds": 345,
+      "end_seconds": 353,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "Mark Daigneault says Jalen Williams was ruled out for the rest of the game but has no further update at this time.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Williams"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mark Daigneault provides a brief update on Jalen Williams after he was ruled out of the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "06:42",
+      "summary_phrase": "Shai Gilgeous-Alexander on Ousmane Dieng's return to the rotation",
+      "names_mentioned": [
+        "Ousmane Dieng"
+      ],
+      "excerpt": "he was good in his minutes. Obviously a little bit of rust coming back",
+      "quote": "He was good in his minutes. Obviously a little bit of rust coming back, but he was good in his minutes. Yeah, I expected that from Ousmane. Good player, and he's continuing to grow as he plays.",
+      "text_blocks": [],
+      "start_seconds": 402,
+      "end_seconds": 416,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on Ousmane Dieng: He had a little bit of rust coming back but he was good in his minutes and is continuing to grow.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ousmane Dieng"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Shai Gilgeous-Alexander shares his thoughts on Ousmane Dieng's performance in his return to the rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "07:10",
+      "summary_phrase": "Shai Gilgeous-Alexander on the team's performance after the first quarter",
+      "names_mentioned": [],
+      "excerpt": "we stopped getting stops. Then we're checking the ball out every play",
+      "quote": "We stopped getting stops. Then we're checking the ball out every play, and they're a set defense. It's harder to score against a set defense.",
+      "text_blocks": [],
+      "start_seconds": 430,
+      "end_seconds": 440,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on the struggles after the first quarter: We stopped getting stops and it is harder to score against a set defense.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander explains the team's struggles to score after the first quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "08:38",
+      "summary_phrase": "Shai Gilgeous-Alexander on accountability during a losing streak",
+      "names_mentioned": [],
+      "excerpt": "it's easy to point fingers, but if you want to get better, you got to look in the mirror",
+      "quote": "It's only way you get better. It's easy to point fingers, but if you want to get better, you got to look in the mirror.",
+      "text_blocks": [],
+      "start_seconds": 518,
+      "end_seconds": 528,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Shai Gilgeous-Alexander on the losing streak: It is easy to point fingers but if you want to get better you have to look in the mirror.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander emphasizes the importance of self-accountability for the team to improve.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Alex Caruso",
+      "timestamp": "10:06",
+      "summary_phrase": "Alex Caruso on the team's failure to execute in crunch time",
+      "names_mentioned": [],
+      "excerpt": "we didn't do a good enough job of influencing the game",
+      "quote": "I think in those moments we didn't do a good enough job of influencing the game and kind of hoping that they would bail us out and miss shots and they didn't. Or, you know, we would get the ball to go in and it didn't. So, trying to rely on some of that instead of different parts of the game that you can directly influence.",
+      "text_blocks": [],
+      "start_seconds": 606,
+      "end_seconds": 631,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Alex Caruso on the crunch time loss: We did not do a good enough job of influencing the game and were hoping they would bail us out instead of taking control.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Alex Caruso discusses the team's lack of execution and reliance on luck during crunch time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Alex Caruso",
+      "timestamp": "12:21",
+      "summary_phrase": "Alex Caruso on the team's ability to take accountability",
+      "names_mentioned": [],
+      "excerpt": "being steadfast with your approach and being a professional and showing up to work each day is the key",
+      "quote": "Being steadfast with your approach and being a professional and showing up to work each day is the key. And I think, you know, not trying to get too high or too low because the season is very long. You can lose a couple in a row and you can win a couple in a row, and if you get too far on one side or the other, you kind of lose focus.",
+      "text_blocks": [],
+      "start_seconds": 741,
+      "end_seconds": 769,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Alex Caruso on maintaining focus: The season is very long and if you get too far on one side or the other you lose focus. You have to be a professional and show up to work each day.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Alex Caruso explains the importance of maintaining a professional approach throughout the long NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Alex Caruso",
+      "timestamp": "14:32",
+      "summary_phrase": "Alex Caruso on the mental effort required during a long season",
+      "names_mentioned": [],
+      "excerpt": "one of the challenges of the NBA is showing up every night and being focused",
+      "quote": "One of the challenges of the NBA is showing up every night and being focused and having an attention to detail. These guys, myself included, we got to help each other. If there's one night that someone's not as locked in, like I've probably gotten back-cut more in the last two weeks than I have my entire career here in Oklahoma City. That's just an attention to detail. It has nothing to do with how many shots the other team makes. If we're running our play correctly, it has everything to do with me being locked into the fundamentals of basketball that I know what to do.",
+      "text_blocks": [],
+      "start_seconds": 872,
+      "end_seconds": 913,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Alex Caruso admits his own defensive struggles: I have probably gotten back-cut more in the last two weeks than I have my entire career in Oklahoma City. It is about being locked into the fundamentals.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Alex Caruso reflects on the need for better attention to detail and focus on defensive fundamentals.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "YycYF9yIo6c",
+  "url": "https://www.youtube.com/watch?v=YycYF9yIo6c",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-03T05:01:12Z",
+  "duration_seconds": 944,
+  "processed_at": "2026-12-03T16:37:05Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

@@ -1,0 +1,142 @@
+{
+  "video_title": "Hawks vs. Pacers Postgame Press Conference: Head Coach Quin Snyder",
+  "speakers_seen": [
+    "Quin Snyder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:00",
+      "summary_phrase": "Quin Snyder on defensive breakdowns and transition defense issues",
+      "names_mentioned": [],
+      "excerpt": "we have to defend. That's really what it comes down to.",
+      "quote": "We needed to be better, first of all, in transition and we needed to be better valuing the ball. Those two things gave them a lead. The third quarter, we have to defend. That's really what it comes down to. I don't think there was any singular thing. A lot of times defensively we were a step slow. We had some breakdowns, the communication goes, and they put a lot of pressure on our defense. We were late on our shifts, they were driving the ball and getting in the paint. That's something we've done a really good job of of late, but playing them is different because the ball's moving side to side. It requires us collectively to really be on the same page.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Quin Snyder says the Hawks defensive struggles against Indiana came down to being a step slow and failing to communicate on shifts. He noted that the team needs to be better at valuing the ball and staying on the same page collectively.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Head coach Quin Snyder discusses the team's defensive struggles and transition defense issues following the game against the Pacers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Quin Snyder",
+      "timestamp": "01:19",
+      "summary_phrase": "Quin Snyder on Indiana's physicality and Atlanta's turnovers",
+      "names_mentioned": [],
+      "excerpt": "us being more precise for one thing. We can't make mistakes that aren't forced.",
+      "quote": "They were physical to begin with, and there was some that were forced and some that were unforced. Us being more precise for one thing. We can't make mistakes that aren't forced. And equally important, as I mentioned, the balls getting thrown long and we don't have an awareness of the ball, which is basically the same type of turnover where it's leading to a basket. And then as I said, being able to play offense through their defense, I think we're going to continue more and more to understand that moving the ball side to side loosens the defense.",
+      "text_blocks": [],
+      "start_seconds": 79,
+      "end_seconds": 117,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quin Snyder on the Hawks turnover issues against the Pacers: We need to be more precise. He emphasized that the team must cut down on unforced errors and move the ball side to side to loosen up the defense.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Quin Snyder addresses the team's turnover issues and the need for better ball movement against Indiana's physical defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Quin Snyder",
+      "timestamp": "03:19",
+      "summary_phrase": "Quin Snyder on team fatigue and lack of urgency",
+      "names_mentioned": [],
+      "excerpt": "we weren't as urgent as we needed to be.",
+      "quote": "They played last night, so you can't cave into that. We weren't as urgent as we needed to be. So wherever that, whether it's you're fatigued physically or we didn't seem sharp mentally, that's really noticeable when a team's playing multiple actions against you and they're driving the ball. You have to be shifted, you have to be ready to help, and you have to play throughout their entire possession. We might have, sometimes we didn't get there to begin with, but even when we did make plays, you've got to keep playing throughout the possession. There, that's something they do well. They force you to do that, and eventually you have a breakdown.",
+      "text_blocks": [],
+      "start_seconds": 199,
+      "end_seconds": 243,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Quin Snyder on the Hawks lack of urgency: We weren't as sharp mentally as we needed to be. He noted that even when the team made initial plays, they failed to play through the entire possession against a high pressure Pacers offense.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Quin Snyder explains the team's lack of mental sharpness and defensive urgency during the loss to the Pacers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Quin Snyder",
+      "timestamp": "04:43",
+      "summary_phrase": "Quin Snyder on Corey Kispert's consistent approach and impact",
+      "names_mentioned": [
+        "Corey Kispert"
+      ],
+      "excerpt": "he's been so consistent with his focus",
+      "quote": "He's been so consistent with his focus, whether he's having a great shooting night, a good shooting night, a shooting night that he's probably feeling like he could shoot better. But regardless of what's happened to him, whether he's playing, not playing, how much he's playing, I've mentioned this before, you have to respect his approach. And I certainly do, and his teammates do. And when you're a good player and you're a really good shooter, if you have that frame of mind, the ball goes in the basket. I've been really happy with how he's guarded, how he's communicated. He's able to lift the players that are on the court with him. It's not just him making a shot, but he's a connected force for us on the floor.",
+      "text_blocks": [],
+      "start_seconds": 283,
+      "end_seconds": 333,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Quin Snyder praised Corey Kispert for his consistent approach and focus. Snyder called him a connected force on the floor, noting that his impact goes beyond just shooting and includes his defensive effort and communication.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Corey Kispert"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Quin Snyder praises the consistent approach and impact of Corey Kispert on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "yqqby5aqZWw",
+  "url": "https://www.youtube.com/watch?v=yqqby5aqZWw",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-03T04:37:14Z",
+  "duration_seconds": 369,
+  "processed_at": "2026-12-03T16:37:33Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

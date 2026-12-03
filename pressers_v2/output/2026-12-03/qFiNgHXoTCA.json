@@ -1,0 +1,438 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Post Game at San Antonio Spurs | December 02, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic",
+    "Allen Graves",
+    "Jamal Shead"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:43",
+      "summary_phrase": "Gradey Dick gaining valuable experience in his first NBA minutes",
+      "names_mentioned": [
+        "Nate",
+        "Victor Wembanyama"
+      ],
+      "excerpt": "It's a great experience for a lot of young guys to be out there",
+      "quote": "It's a great experience for a lot of young guys to be out there. Some of the guys like Nate getting for the first time his NBA minutes and right away going and playing against Wembanyama. I think that was really positive for us.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says getting young players like Nate minutes against a talent like Wembanyama is a positive experience for the Raptors development.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nate",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the experience gained by young players like Nate while playing against Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "l_2Cz5yPoHA",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:55",
+      "summary_phrase": "Allen Gray's continued growth and development as a player",
+      "names_mentioned": [
+        "Allen Gray"
+      ],
+      "excerpt": "He's just continuing to grow day by day, week by week",
+      "quote": "I thought that Allen Gray with his 25 points and eight rebounds, five offensive rebounds, he's just continuing to grow day by day, week by week. He's continuing to grow.",
+      "text_blocks": [],
+      "start_seconds": 55,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Darko Rajakovic is impressed with Allen Gray's progress after a 25 point and 8 rebound performance against the Spurs.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Allen Gray"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic comments on the ongoing development and performance of Allen Gray after the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "l_2Cz5yPoHA",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:07",
+      "summary_phrase": "Jamal's effective floor generalship and efficient scoring",
+      "names_mentioned": [
+        "Jamal"
+      ],
+      "excerpt": "Jamal had really good control of the game",
+      "quote": "I thought that Jamal had really good control of the game and touching the paint, finding his teammates, being efficient scoring. A lot of positive stuff, and this is another step in us to continue to build, another breaking stone.",
+      "text_blocks": [],
+      "start_seconds": 67,
+      "end_seconds": 82,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic praises Jamal for his floor generalship and efficient scoring in the Raptors latest outing.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamal"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic praises Jamal for his floor generalship and efficient scoring during the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "l_2Cz5yPoHA",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:50",
+      "summary_phrase": "Allen Gray's consistent rebounding and defensive playmaking",
+      "names_mentioned": [
+        "Allen Gray"
+      ],
+      "excerpt": "We are seeing very consistent rebounding, especially offensive rebounding",
+      "quote": "I think we are seeing very consistent rebounding, especially offensive rebounding. We see consistency with his great hands; he had three steals tonight. Everything else is learning for him. We are trying to have in mind that he was five in college, and now we are putting him in situations that he is doing much more.",
+      "text_blocks": [],
+      "start_seconds": 110,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic notes the learning curve for Allen Gray as the team asks him to do much more than he did playing the five in college.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Allen Gray"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic highlights the consistent rebounding and defensive playmaking of Allen Gray.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "l_2Cz5yPoHA",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Allen Graves",
+      "timestamp": "02:46",
+      "summary_phrase": "Allen Graves focusing on defensive growth and screen navigation",
+      "names_mentioned": [],
+      "excerpt": "It's been a lot of defensive focus, learning how to get through screens",
+      "quote": "It's been a lot of defensive focus, learning how to get through screens, learning how to guard the ball. Just things like that, things I didn't have to do in college, even in high school. I was able to just stay in the paint, block shots, stuff like that, but college played the five. So really just guarding the ball, and I feel like, you know, just continue to get better at that each and every game.",
+      "text_blocks": [],
+      "start_seconds": 166,
+      "end_seconds": 196,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Gradey Dick says he is focused on defensive growth and learning how to guard the ball and navigate screens at the NBA level.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Gradey Dick explains his personal focus on improving his defensive skills and screen navigation.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Itgsx75-YF4",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 6,
+      "speaker": "Allen Graves",
+      "timestamp": "03:38",
+      "summary_phrase": "Allen Graves's rapid development through increased playing time",
+      "names_mentioned": [
+        "Darko"
+      ],
+      "excerpt": "The more minutes I get, the more experience I have under my belt",
+      "quote": "The more minutes I get, the more experience I have under my belt, the better I'm going to be. I've always been one to grow and adapt on the fly. I feel like I learn things at a very fast pace, so if you throw me out there, I'm going to make a couple mistakes, but I'm going to fix it. This has been very beneficial to me, obviously rookie year, just being able to go out there and Darko and them giving me the freedom to make mistakes and learn from them.",
+      "text_blocks": [],
+      "start_seconds": 218,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Gradey Dick appreciates the freedom to make mistakes and learn on the fly during his rookie season with the Raptors.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Gradey Dick reflects on how increased playing time and freedom to make mistakes are accelerating his development.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Itgsx75-YF4",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 7,
+      "speaker": "Allen Graves",
+      "timestamp": "04:50",
+      "summary_phrase": "Allen Graves's assessment of Wembanyama's unique talent",
+      "names_mentioned": [
+        "Wemby"
+      ],
+      "excerpt": "He's different. I never felt small before, but that's first time",
+      "quote": "He's different. I never felt small before, but that's first time. Obviously, he can do a lot of different things. I feel like his versatility on the court is his best asset, just being able to shoot the ball, being able to play off the dribble, and then obviously he's a force on the glass. Just got to try to keep him off, but he's a definitely a great player. It's cool being able to play against him.",
+      "text_blocks": [],
+      "start_seconds": 290,
+      "end_seconds": 320,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 9,
+      "social_post": "Gradey Dick on facing Victor Wembanyama: I never felt small before but that is the first time. He is different.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Gradey Dick shares his thoughts on playing against Victor Wembanyama and his unique versatility.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Itgsx75-YF4",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 8,
+      "speaker": "Jamal Shead",
+      "timestamp": "05:44",
+      "summary_phrase": "Jamal Shead on team mentality despite roster injuries",
+      "names_mentioned": [
+        "Allen",
+        "Yacob"
+      ],
+      "excerpt": "Our mentalities have been awesome this year",
+      "quote": "Our mentalities have been awesome this year, even with unexpected losing of players. Guys step up and guys step up to the plate. I think Allen was amazing today. His composure on offensive end and then taking the task of being all over the place on the defensive end, he was awesome. Yacob was awesome. Just stepping up to the plate, so a lot of guys use that as an opportunity and they take full opportunity and try to make something of it.",
+      "text_blocks": [],
+      "start_seconds": 344,
+      "end_seconds": 376,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Davion Mitchell credits the Raptors mentality and the way guys have stepped up to the plate despite the team dealing with unexpected injuries.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Allen Gray",
+          "Yacob"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Davion Mitchell discusses the team's mentality and individual performances following roster injuries.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Tp0LhZTfXn0",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 9,
+      "speaker": "Jamal Shead",
+      "timestamp": "06:33",
+      "summary_phrase": "Jamal Shead on the team's chemistry and adaptable lineups",
+      "names_mentioned": [
+        "Elijah",
+        "Jacoby",
+        "Jameson",
+        "Allen",
+        "Yac",
+        "Malachi",
+        "Nate",
+        "Kyle"
+      ],
+      "excerpt": "The lineups weren't really unfamiliar to be honest",
+      "quote": "The lineups weren't really unfamiliar to be honest. I think I've played a lot of minutes with Elijah, with Jacoby, Jameson, Allen, and Yac. Malachi is really, really easy; he understands the game, he's easy to play with on the court. Nate coming back in, Kyle's really smart. So just a lot of guys that are willing passers, willing movers, and willing good basketball players. So it wasn't really hard to play and figure out how to use them in the offense.",
+      "text_blocks": [],
+      "start_seconds": 393,
+      "end_seconds": 425,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Davion Mitchell says the Raptors lineups are not unfamiliar because the roster is full of willing passers and high IQ players.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Elijah",
+          "Jacoby",
+          "Jameson",
+          "Allen Gray",
+          "Yacob",
+          "Malachi",
+          "Nate",
+          "Kyle"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Davion Mitchell explains how the team maintains chemistry and adapts to various lineup combinations.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Tp0LhZTfXn0",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 10,
+      "speaker": "Jamal Shead",
+      "timestamp": "07:13",
+      "summary_phrase": "Jamal Shead's pride in the team's professional response to adversity",
+      "names_mentioned": [],
+      "excerpt": "Everybody played their tail off tonight",
+      "quote": "Everybody played their tail off tonight, coming off of a back-to-back versus a good team and then coming back and playing another really good team is pretty hard, but that's our job. Everybody understands that. They were really professional, took care of their bodies last night, and we came to play. So I'm super proud of the guys that came and stepped up to the plate.",
+      "text_blocks": [],
+      "start_seconds": 433,
+      "end_seconds": 458,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Davion Mitchell is proud of how the Raptors handled a tough back to back schedule with professionalism.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Davion Mitchell expresses pride in the team's professional approach during a difficult back-to-back schedule.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Tp0LhZTfXn0",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 11,
+      "speaker": "Jamal Shead",
+      "timestamp": "07:49",
+      "summary_phrase": "Jamal Shead praising Elijah's competitive drive and versatility",
+      "names_mentioned": [
+        "Elijah"
+      ],
+      "excerpt": "Elijah is a dog, man. Offensively, defensively, when he gets the chance, he's going to play his heart out",
+      "quote": "Elijah is a dog, man. Offensively, defensively, when he gets the chance, he's going to play his heart out every single time. Big shout out to him. I think that him being able to turn it on whenever and really be ready for his opportunity whenever it's called, I think that's a really good trait to have in this league.",
+      "text_blocks": [],
+      "start_seconds": 469,
+      "end_seconds": 492,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Davion Mitchell on Elijah: Elijah is a dog. When he gets the chance he is going to play his heart out every single time.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Elijah"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Davion Mitchell praises Elijah for his competitive drive and readiness to contribute when called upon.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Tp0LhZTfXn0",
+        "rank": 4
+      },
+      "speaker_source": "single-speaker video"
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "qFiNgHXoTCA",
+  "url": "https://www.youtube.com/watch?v=qFiNgHXoTCA",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-03T05:16:08Z",
+  "duration_seconds": 492,
+  "processed_at": "2026-12-03T16:36:03Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

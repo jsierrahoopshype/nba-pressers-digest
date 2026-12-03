@@ -1,0 +1,221 @@
+{
+  "video_title": "“It's Beautiful Seeing Your Brother [Bones] Winning.“ | Ayo Dosunmu Postgame Sound | 12.02.26",
+  "speakers_seen": [
+    "Ayo Dosunmu"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ayo Dosunmu",
+      "timestamp": "00:08",
+      "summary_phrase": "Ayo Dosunmu on his close relationship with Bones Hyland",
+      "names_mentioned": [
+        "Bones"
+      ],
+      "excerpt": "It was beautiful. As a brother, you always want to see your brother win, see your brother succeed.",
+      "quote": "It was beautiful. As a brother, you always want to see your brother win, see your brother succeed, and what Bones did tonight showcased that. That's why you have a team, that's why you believe in one another, because every night might not be your night, but you have to have belief. We have belief one through 15 on our roster.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Ayo Dosunmu on Bones Hyland after his big night: It is beautiful seeing your brother winning. As a brother you always want to see your brother succeed.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bones Hyland"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ayo Dosunmu discusses his close relationship with teammate Bones Hyland following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ayo Dosunmu",
+      "timestamp": "00:50",
+      "summary_phrase": "Ayo Dosunmu on the team's poor first-half approach",
+      "names_mentioned": [],
+      "excerpt": "We had a decision to make tonight, and to start the game off, we made the wrong decision.",
+      "quote": "We had a decision to make tonight, and to start the game off, we made the wrong decision. Getting in last night at 3:30 in the morning, throughout the whole day, construction, banging on the doors, not giving us the opportunity to take a nap, you know, normal distractions. When you want to be great, there's always distractions along the way, but we had two options and the first half we took the wrong option, we took the wrong approach. We were giving in to the excuses, giving in to the 'we're on a back-to-back', 'we got in at 3:30 in the morning', whatever the case may be.",
+      "text_blocks": [],
+      "start_seconds": 50,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Ayo Dosunmu says the team struggled early because they were making excuses about their travel schedule: We were giving in to the excuses and we took the wrong approach.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Ayo Dosunmu reflects on the team's poor first-half performance and the excuses made regarding their travel schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ayo Dosunmu",
+      "timestamp": "01:32",
+      "summary_phrase": "Coach Finch's halftime message to the team",
+      "names_mentioned": [
+        "Finch"
+      ],
+      "excerpt": "Coach Finch came in here and he kept it pretty simple with us.",
+      "quote": "Coach Finch came in here and he kept it pretty simple with us. He told us that this is not who we've been and it's the wrong approach we're taking. We took it to heart and we gave it our all the last half.",
+      "text_blocks": [],
+      "start_seconds": 92,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ayo Dosunmu on the halftime message from Chris Finch: Coach Finch kept it pretty simple with us. He told us that this is not who we have been and it is the wrong approach we are taking.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chris Finch"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ayo Dosunmu describes the halftime message delivered by head coach Chris Finch to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ayo Dosunmu",
+      "timestamp": "02:10",
+      "summary_phrase": "Ayo Dosunmu on Bones Hyland's versatility as a player",
+      "names_mentioned": [
+        "Bones"
+      ],
+      "excerpt": "He's whatever he puts his mind to. He can accomplish all things.",
+      "quote": "He's whatever he puts his mind to. He can accomplish all things. He can do all through Christ who strengthens him. He shows he's capable. This is not his first 30-point game, I know he did it multiple times in his career, and he's a scoring machine. NBA players are so good, so talented, that whenever you see one, two, three go in, that bucket turns to an ocean. He was in flow state, he was making big shot after big shot.",
+      "text_blocks": [],
+      "start_seconds": 130,
+      "end_seconds": 162,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Ayo Dosunmu on Bones Hyland: He is a scoring machine. When you see one or two go in that bucket turns to an ocean. He was in flow state.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bones Hyland"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Ayo Dosunmu praises the scoring ability and versatility of Bones Hyland after his performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ayo Dosunmu",
+      "timestamp": "02:59",
+      "summary_phrase": "Ayo Dosunmu on the team's resilience and winning culture",
+      "names_mentioned": [
+        "JK",
+        "Bones",
+        "TJ"
+      ],
+      "excerpt": "It's the beauty in the struggle. Each and every night in the long 82-game season.",
+      "quote": "It's the beauty in the struggle. Each and every night in the long 82-game season, you're not going to have nights where you're super-efficient, you're not going to have nights where you make a ton of shots. It's all about staying the course, not getting too high, not getting too low, understanding that there's always room for improvement the next game and always being a teammate who can encourage the next person. Yesterday the team picked us up, JK picked us up, picked me up. Today, Bones picked us up, TJ picked us up, and it's all about that. That's what's all about.",
+      "text_blocks": [],
+      "start_seconds": 179,
+      "end_seconds": 219,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Ayo Dosunmu on the team culture: It is the beauty in the struggle. It is all about staying the course and not getting too high or too low.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jonathan Kuminga",
+          "Bones Hyland",
+          "T.J. McConnell"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ayo Dosunmu talks about the importance of teammates supporting each other throughout the long NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ayo Dosunmu",
+      "timestamp": "04:29",
+      "summary_phrase": "Ayo Dosunmu on the need for leadership during tough stretches",
+      "names_mentioned": [
+        "Finch"
+      ],
+      "excerpt": "You definitely don't want to play with fire and just be going down at the half.",
+      "quote": "You definitely don't want to play with fire and just be going down at the half and needing a rah-rah speech, but at the same time, the NBA is the NBA, the travel is the travel. Certain circumstances are going to be certain circumstances. You're going to have tough back-to-backs, you're going to have three games in four nights. Those things are going to happen, so you definitely are going to need a leader to steer us in the right direction. Coach Finch did a great job of that tonight, and it's all about picking one another up.",
+      "text_blocks": [],
+      "start_seconds": 269,
+      "end_seconds": 307,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ayo Dosunmu on the reality of the NBA schedule: You are going to have tough back to backs and three games in four nights. You definitely are going to need a leader to steer us in the right direction.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chris Finch"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ayo Dosunmu explains the need for leadership during difficult stretches of the schedule and credits Chris Finch.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "2jf-nOHRuQc",
+  "url": "https://www.youtube.com/watch?v=2jf-nOHRuQc",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-03T07:20:16Z",
+  "duration_seconds": 338,
+  "processed_at": "2026-12-03T16:34:56Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

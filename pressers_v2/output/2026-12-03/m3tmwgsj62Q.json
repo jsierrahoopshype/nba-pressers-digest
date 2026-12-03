@@ -1,0 +1,195 @@
+{
+  "video_title": "Devin Booker Postgame Media Availability | 12-2-26",
+  "speakers_seen": [
+    "Devin Booker",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Devin Booker",
+      "timestamp": "01:32",
+      "summary_phrase": "Devin Booker on the trade of Jalen to the Pelicans",
+      "names_mentioned": [
+        "Jalen",
+        "Murray"
+      ],
+      "excerpt": "I wish him the best moving forward. That's a brother of mine that I'll remain in contact with.",
+      "quote": "It's the hardest part of the league because you develop relationships with these guys. I always said Jalen came in, his intention was right. He wanted to learn, he wanted to make it work. We simply just couldn't, and we kept trying. So I wish him the best moving forward. That's a brother of mine that I'll remain in contact with, and you pray for a better opportunity for him to show his talent off that we know he has, and I'm sure he will.",
+      "text_blocks": [],
+      "start_seconds": 92,
+      "end_seconds": 125,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Devin Booker reflects on the trade of Jalen to the Pelicans. Booker calls him a brother and says it is the hardest part of the league because of the relationships built with teammates.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen"
+        ],
+        "teams": [
+          "PHX",
+          "NOP"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Devin Booker discusses the trade of his teammate Jalen to the New Orleans Pelicans.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Devin Booker",
+      "timestamp": "02:30",
+      "summary_phrase": "Devin Booker on the potential of Dejounte Murray as a facilitator",
+      "names_mentioned": [
+        "Chris",
+        "Rubio",
+        "Murray"
+      ],
+      "excerpt": "It's tough to make a comment on that right now. We'll let the time tell.",
+      "quote": "It's tough to make a comment on that right now. We'll let the time tell. Get him acquainted with the team first, but right now we want to wish the best for Jalen moving forward. He never pouted about the situations even when his minutes went down and he was out of rotation. A lot of guys in that position could easily play the victim role and try to blame other people, and he never did that. He came in every day and wanted to get better and wanted to learn a position and role that he's never played in his career.",
+      "text_blocks": [],
+      "start_seconds": 150,
+      "end_seconds": 189,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Devin Booker praises Jalen for his professionalism despite being out of the rotation. Booker says he never played the victim role and always came in ready to learn.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dejounte Murray",
+          "Jalen"
+        ],
+        "teams": [
+          "PHX",
+          "NOP"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Devin Booker comments on the arrival of Dejounte Murray and reflects on the professional attitude of the recently traded Jalen.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Devin Booker",
+      "timestamp": "03:29",
+      "summary_phrase": "Devin Booker on his loyalty to the Phoenix community",
+      "names_mentioned": [],
+      "excerpt": "I've been embraced since I was 18 years old, literally a kid living in Tempe.",
+      "quote": "I've been embraced since I was 18 years old, literally a kid living in Tempe when I first got here. I feel like I went to Arizona State and just continued to grow through a rebuild. When times were tough, the fans still came and they showed out. Just the respect throughout the community when I'm off the court, touching different hubs of Phoenix too, and trying to make my rounds there. It's just been unconditional love from the beginning, so I try to communicate to the new guys that come in and love the weather. I just say love the community and love the people here because through ups and downs they're going to be with us.",
+      "text_blocks": [],
+      "start_seconds": 209,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Devin Booker on his long tenure in Phoenix. He credits the community for the unconditional love he has received since he was 18 years old.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker reflects on his long-term relationship with the Phoenix community and the fans since he was drafted.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Devin Booker",
+      "timestamp": "04:56",
+      "summary_phrase": "Devin Booker on the team's plan to integrate Dejounte Murray",
+      "names_mentioned": [
+        "Dejounte"
+      ],
+      "excerpt": "He wasn't a guy that was disrupting the locker room when things were going bad.",
+      "quote": "We're obviously going to reach out to him, everyone's going to talk with him. I said he wasn't a guy that was disrupting the locker room when things were going bad. Even when his name was being thrown around in trade talks with no truth to him, he still came in and wanted to learn. So he's a person that I can always reach out to me and vice versa. Whenever he gets here, we've obviously got to run through the sets, run through the culture that Coach has built, and just communicate that and try to get him up to date the quickest possible.",
+      "text_blocks": [],
+      "start_seconds": 296,
+      "end_seconds": 336,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Devin Booker on the team plan to integrate Dejounte Murray. Booker says the focus is on running through the sets and the culture that the coach has built to get him up to speed.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dejounte Murray"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker discusses the team's plan to integrate new acquisition Dejounte Murray into the Suns' culture and system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Devin Booker",
+      "timestamp": "06:24",
+      "summary_phrase": "Devin Booker on the chemistry issues with Jalen last season",
+      "names_mentioned": [
+        "Jalen",
+        "Dylan",
+        "Miles"
+      ],
+      "excerpt": "We have enough of a sample size so far to see that it just wasn't working.",
+      "quote": "Injuries are tough. I mean we stayed by him through that last year. He was checking all boxes trying to get back on the court, but I think it's just fit. Me, him, Dylan, and Miles, we have enough of a sample size so far to see that it just wasn't working. I keep stressing it because it's important that nobody had hard feelings towards each other, and we had sit-downs with just us four trying to figure it out. It didn't mesh. There was chemistry there off the court, once we got on the court there was some type of disconnect that we continued to try to figure out.",
+      "text_blocks": [],
+      "start_seconds": 384,
+      "end_seconds": 426,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Devin Booker admits there was a disconnect on the court between the core group. He says they held sit downs to try and figure it out but ultimately it just did not mesh.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen",
+          "Dylan",
+          "Miles"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Devin Booker explains the on-court chemistry issues that led to the decision to move on from Jalen.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "m3tmwgsj62Q",
+  "url": "https://www.youtube.com/watch?v=m3tmwgsj62Q",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-03T06:38:25Z",
+  "duration_seconds": 441,
+  "processed_at": "2026-12-03T16:35:13Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

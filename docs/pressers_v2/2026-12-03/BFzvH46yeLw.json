@@ -1,0 +1,279 @@
+{
+  "video_title": "“At Half We Made Adjustments That Paid Off In The End.“ | Chris Finch Postgame Sound | 12.02.26",
+  "speakers_seen": [
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "timestamp": "00:23",
+      "summary_phrase": "Chris Finch on the team's lack of energy and halftime adjustments",
+      "names_mentioned": [],
+      "excerpt": "every night there's a 20-point comeback in this league now. It's not unusual.",
+      "quote": "We looked sloppy and disinterested at times. We rallied at halftime and started exactly the way we needed to. We told the guys at halftime that every night there's a 20-point comeback in this league now. It's not unusual. But we had to change the way the game looked and we had to get back to playing more defense and giving ourselves a chance because our defense was not there in the first half.",
+      "text_blocks": [],
+      "start_seconds": 23,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch on the Timberwolves slow start tonight: We looked sloppy and disinterested at times. We told the guys at halftime that every night there is a 20 point comeback in this league now.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the team's poor first-half performance and the halftime adjustments made to improve their defensive intensity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "00:50",
+      "summary_phrase": "Chris Finch praises Nickeil Alexander-Walker's performance and late-game impact",
+      "names_mentioned": [
+        "Nickeil Alexander-Walker"
+      ],
+      "excerpt": "He was special tonight for sure. I mean, really, really, really special.",
+      "quote": "He was special tonight for sure. I mean, really, really, really special. To regroup from the big turnover too, to be able to come back and every confidence slowing the game down and just putting it in his hands. He was able to get to good things all night long, whether it was be himself or set up his teammates. He really had the walk-in was really going for him.",
+      "text_blocks": [],
+      "start_seconds": 50,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Chris Finch on Nickeil Alexander-Walker after his big performance: He was special tonight for sure. Really, really, really special.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nickeil Alexander-Walker"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch praises Nickeil Alexander-Walker for his performance and composure during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "01:33",
+      "summary_phrase": "Chris Finch on the organization's role in Nickeil Alexander-Walker's development",
+      "names_mentioned": [
+        "Nickeil Alexander-Walker"
+      ],
+      "excerpt": "We've had a number of guys like him who've been able to come to us.",
+      "quote": "Proud of him. Everyone's journey is different. We've had a number of guys like him who've been able to come to us and we've been able to find something in them and they found something in us. We've needed them as much as anything else. We've needed Nickeil Alexander-Walker. From the moment he came to us, he was great. We brought him in, I think it was a two-way, and we just told him that year, get to know the system, get to know the people, you're definitely part of our future. Then he waited through his time last year and was ready when it came, and he's largely just gone from strength to strength.",
+      "text_blocks": [],
+      "start_seconds": 93,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Chris Finch on the development of Nickeil Alexander-Walker: From the moment he came to us he was great. We just told him get to know the system, get to know the people, you are definitely part of our future.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nickeil Alexander-Walker"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch reflects on the development of Nickeil Alexander-Walker since he joined the organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "02:40",
+      "summary_phrase": "Chris Finch on Jalen McDaniels' energy and defensive impact",
+      "names_mentioned": [
+        "Jalen McDaniels",
+        "Jaden McDaniels"
+      ],
+      "excerpt": "He was unbelievable. I mean, just end-to-end energy, challenging everything, made a couple huge blocks.",
+      "quote": "He was unbelievable. I mean, just end-to-end energy, challenging everything, made a couple huge blocks, finishing around the hoop. I think early on, there was confusion around the pick-and-roll defense, that was on us coaches more than them. But once he kind of settled into the rhythm of what that looked like and we did a better job on the ball, his presence was felt kind of everywhere. Jaden McDaniels did a really good job of finding him around the hoop, he finished extremely well, made his free throws when it mattered in clutch time, and not a lot of bricks, and avoided foul trouble.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 200,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch on Jalen McDaniels' impact: He was unbelievable. Just end to end energy, challenging everything, made a couple huge blocks, finishing around the hoop.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen McDaniels",
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates",
+          "coaching decisions"
+        ],
+        "context": "Chris Finch discusses the impact of Jalen McDaniels and the coaching staff's role in defensive adjustments.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "03:24",
+      "summary_phrase": "Chris Finch on the value of players with a chip on their shoulder",
+      "names_mentioned": [],
+      "excerpt": "I love guys with chip on their shoulder, you know, it kind of gives them an edge.",
+      "quote": "This is a basketball game, right? It's not life or death or anything like this, but if you don't play it with that intention, if you don't play it like you have something to lose every single night, whether it's your career you're trying to resurrect or you feel disrespected by somebody somewhere or something, again, these are guys that we need. We've needed to come into our environment and needed to produce and given them the platform to do it. I love guys with chip on their shoulder, you know, it kind of gives them an edge. They play a little angry, they're motivated and you can channel it in the right ways and they've been able to do that through maturity too, understanding what that means.",
+      "text_blocks": [],
+      "start_seconds": 204,
+      "end_seconds": 253,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Chris Finch on why he values players with a chip on their shoulder: I love guys with a chip on their shoulder. It gives them an edge. They play a little angry, they are motivated and you can channel it in the right ways.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch shares his thoughts on the value of players who play with a chip on their shoulder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "04:25",
+      "summary_phrase": "Chris Finch on overcoming a difficult back-to-back schedule",
+      "names_mentioned": [
+        "Jalen McDaniels",
+        "Nickeil Alexander-Walker",
+        "Zion Williamson",
+        "Cody Zeller"
+      ],
+      "excerpt": "I try to use myself as a barometer, and how I feel, maybe the team must feel worse.",
+      "quote": "We never complain about the schedule. We never do. It's one of our things that we always talk about. But this was a particularly tough back-to-back. A very, very big game last night, very physical, get to the hotel late. It's not unusual, it happens all the time in the league. I try to use myself as a barometer, and how I feel, maybe the team must feel worse. I was just dragging my ass all day today, you know, it was just a lot of tired. And guys like Jalen McDaniels and Nickeil Alexander-Walker and Zion Williamson and, you know, those guys really stepped up. And Zion and Cody Zeller and his, like those guys who maybe didn't log as many heavy minutes last night, really, really stepped up tonight. And that's what you need.",
+      "text_blocks": [],
+      "start_seconds": 265,
+      "end_seconds": 317,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Chris Finch on playing through a tough back to back: I try to use myself as a barometer, and how I feel, maybe the team must feel worse. I was just dragging my ass all day today.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen McDaniels",
+          "Nickeil Alexander-Walker",
+          "Zion Williamson",
+          "Cody Zeller"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the challenges of a back-to-back schedule and praises the bench players who stepped up.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Chris Finch",
+      "timestamp": "05:55",
+      "summary_phrase": "Chris Finch on the team's grit and defensive identity",
+      "names_mentioned": [],
+      "excerpt": "We're rooted in defense, you know, that gives you a chance to win every night.",
+      "quote": "Our staff does a great job of preparing our guys, but more than that, our guys love to play basketball. They love to play with each other. There's a great spirit on this team and we felt that since day one. We're rooted in defense, you know, that gives you a chance to win every night, no matter what the circumstances are. You saw the difference between when we don't play it in the first half and when we do play it in the second half. It's been remarkable. These guys, there's a lot of good players in the league, you can only play so many of them on a given night and when these guys' time comes, they're really good players and they have the ability to step up.",
+      "text_blocks": [],
+      "start_seconds": 355,
+      "end_seconds": 405,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Chris Finch on the Timberwolves identity: We are rooted in defense, that gives you a chance to win every night, no matter what the circumstances are.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch comments on the team's defensive identity and the spirit of the group.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Chris Finch",
+      "timestamp": "07:12",
+      "summary_phrase": "Chris Finch on Nickeil Alexander-Walker's development and work ethic",
+      "names_mentioned": [
+        "Nickeil Alexander-Walker",
+        "Anthony Edwards"
+      ],
+      "excerpt": "He's like a sponge, you know, he came to us so raw and ready.",
+      "quote": "He's like a sponge, you know, he came to us so raw and ready. And he actually has pretty good feel, he learns quick. And it's a good combination to develop fast. He knows who he is. I think this is one of the most important things to developing as a player, like he knows exactly who he is, he knows who he needs to be and he knows who he is trying to be. And those are all in a line. He just puts energy behind everything. The game's slowed down for him now. As he gets more reps and learns the league and learns the personnel, then the nuance will come. That's probably not there quite yet and that's probably the thing that has to come next and that'll take a couple years for him to really master that. But he's very intelligent, has a high care factor and he learns quick.",
+      "text_blocks": [],
+      "start_seconds": 432,
+      "end_seconds": 491,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Chris Finch on Nickeil Alexander-Walker: He is like a sponge. He knows exactly who he is, he knows who he needs to be and he knows who he is trying to be. And those are all in a line.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nickeil Alexander-Walker"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch evaluates the growth and learning process of Nickeil Alexander-Walker as a player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "BFzvH46yeLw",
+  "url": "https://www.youtube.com/watch?v=BFzvH46yeLw",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-03T07:24:53Z",
+  "duration_seconds": 508,
+  "processed_at": "2026-12-03T16:34:54Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

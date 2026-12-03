@@ -1,0 +1,203 @@
+{
+  "video_title": "Cooper Flagg Postgame Interview | Dallas Mavericks vs. Orlando Magic",
+  "speakers_seen": [
+    "Cooper Flagg"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cooper Flagg",
+      "timestamp": "00:16",
+      "summary_phrase": "Cooper Flagg on the controversial technical foul call",
+      "names_mentioned": [],
+      "excerpt": "I felt two hands in my chest and I got pushed, so I was just going to be a little bit of a reaction.",
+      "quote": "I haven't seen that. I actually don't even think I've seen one of those in person yet. Whatever the refs saw, it is what it is. I felt two hands in my chest and I got pushed, so I was just going to be a little bit of a reaction. But whatever the refs saw, they saw. It definitely gave them a little momentum, his three-point, but we got to be able to keep it pushing and get down and get stops down the stretch.",
+      "text_blocks": [],
+      "start_seconds": 16,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on the controversial technical foul call during tonight's loss: I felt two hands in my chest and I got pushed so I was just going to be a little bit of a reaction. But whatever the refs saw they saw.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg discusses a technical foul called against him during the game against the Orlando Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cooper Flagg",
+      "timestamp": "01:17",
+      "summary_phrase": "Cooper Flagg on the team's effort despite the loss",
+      "names_mentioned": [],
+      "excerpt": "I thought tonight we played really hard, we played with a lot of energy.",
+      "quote": "Any team anywhere, when the shots aren't going in, it's going to be a tough night to win. Honestly, we've talked a lot about competing and playing really hard all year long, and that being the reason for some of our losses. But I thought tonight we played really hard, we played with a lot of energy. I thought we made a lot of really good winning plays, and we didn't make shots, but we gave ourselves a chance to get some stops down the stretch and win the game, and it just went the other way tonight.",
+      "text_blocks": [],
+      "start_seconds": 77,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on the team's effort despite the loss: We have talked a lot about competing and playing really hard all year long. I thought tonight we played really hard and we played with a lot of energy.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg reflects on the team's effort and energy despite their inability to make shots in the loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cooper Flagg",
+      "timestamp": "02:04",
+      "summary_phrase": "Cooper Flagg on defending against hot-shooting opponents",
+      "names_mentioned": [
+        "Desmond Bane"
+      ],
+      "excerpt": "He's been shooting the ball really well all year long and we knew that coming in.",
+      "quote": "Seven for seven, that's a big-time night. Obviously, he's been shooting the ball really well all year long and we knew that coming in. So we got to do a better job on a guy like that. Obviously, he got it going, but just finding him and he's relocating every possession, every time the ball goes to the paint, looking for him and spraying out. Some of those are tough, but you can't let a guy get going.",
+      "text_blocks": [],
+      "start_seconds": 124,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on defending hot shooters: You cannot let a guy get going. We have to do a better job on a guy like that. Some of those are tough but you cannot let a guy get going.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg addresses the defensive challenges of guarding an opponent who shot seven for seven from the field.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cooper Flagg",
+      "timestamp": "02:32",
+      "summary_phrase": "Cooper Flagg on Desmond Bane's performance",
+      "names_mentioned": [
+        "Desmond Bane"
+      ],
+      "excerpt": "He's hunting them and for 14 threes combined between the two of those guys is a big-time shooting night.",
+      "quote": "He's hunting them and for 14 threes combined between the two of those guys is a big-time shooting night. Like I said, we got to do a better job. When guys get hot, we got to be able to stay with them better and I think Desmond Bane made a couple of tough ones that ran him off the line, side steps. Some of those are tough, but you can't let a guy get going.",
+      "text_blocks": [],
+      "start_seconds": 152,
+      "end_seconds": 181,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on Desmond Bane's performance: 14 threes combined between the two of those guys is a big time shooting night. We have to do a better job when guys get hot.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Desmond Bane"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg evaluates the defensive performance against Desmond Bane after his high-volume three-point shooting night.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cooper Flagg",
+      "timestamp": "03:09",
+      "summary_phrase": "Cooper Flagg on maintaining composure during opponent runs",
+      "names_mentioned": [],
+      "excerpt": "You got to stay level-headed. Teams are going to make runs, hit some tough shots.",
+      "quote": "You got to stay level-headed. Teams are going to make runs, hit some tough shots, and they really locked in on the offensive glass and got some extra possessions early when they had that lead. So just got to eliminate some of those rebounds and I think it could look a lot different.",
+      "text_blocks": [],
+      "start_seconds": 189,
+      "end_seconds": 209,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on maintaining composure: You have to stay level headed. Teams are going to make runs and hit some tough shots. We just have to eliminate some of those rebounds.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg explains the need for composure and better defensive rebounding when facing opponent runs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Cooper Flagg",
+      "timestamp": "03:49",
+      "summary_phrase": "Cooper Flagg on defending Franz Wagner's playmaking",
+      "names_mentioned": [
+        "Franz Wagner"
+      ],
+      "excerpt": "He's been great all year long for them, just creating a lot of good looks.",
+      "quote": "He's been great all year long for them, just creating a lot of good looks, getting in the paint, and then making the right play. Honestly, I thought we didn't do a horrible job on him tonight. I thought we stayed in front of him pretty well, but yeah, it's just got to eliminate some of the playmaking he does when he gets in the paint and then fan out better.",
+      "text_blocks": [],
+      "start_seconds": 229,
+      "end_seconds": 256,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on defending Franz Wagner: I thought we did not do a horrible job on him tonight. We stayed in front of him pretty well but we have to eliminate some of the playmaking he does when he gets in the paint.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Franz Wagner"
+        ],
+        "teams": [
+          "DAL",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg discusses the defensive strategy used to contain the playmaking ability of Franz Wagner.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "SHb7l3u55c8",
+  "url": "https://www.youtube.com/watch?v=SHb7l3u55c8",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-03T04:42:52Z",
+  "duration_seconds": 271,
+  "processed_at": "2026-12-03T16:37:11Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

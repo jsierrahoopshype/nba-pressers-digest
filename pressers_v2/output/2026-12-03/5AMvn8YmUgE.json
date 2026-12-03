@@ -1,0 +1,90 @@
+{
+  "video_title": "Devin Booker on Jalen Green being traded",
+  "speakers_seen": [
+    "Devin Booker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Devin Booker",
+      "timestamp": "00:00",
+      "summary_phrase": "Devin Booker on the difficulty of losing teammates to trades",
+      "names_mentioned": [
+        "Jalen Green"
+      ],
+      "excerpt": "It's the hardest part of the league because you develop relationships with these guys.",
+      "quote": "It's the hardest part of the league because you develop relationships with these guys. I always said Jalen came in, his intention was right. He wanted to learn, he wanted to make it work. We simply just couldn't, and we kept trying. I wish him the best moving forward. That's a brother of mine that I'll remain in contact with, and you pray for a better opportunity for him to show his talent off that we know he has, and I'm sure he will.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Devin Booker on the trade of Jalen Green: It is the hardest part of the league because you develop relationships with these guys. I wish him the best moving forward. That is a brother of mine that I will remain in contact with.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Green"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "trades",
+          "teammates"
+        ],
+        "context": "Devin Booker discusses the personal impact of Jalen Green being traded away from the team.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Devin Booker",
+      "timestamp": "01:08",
+      "summary_phrase": "Devin Booker praises Jalen Green's professionalism during difficult times",
+      "names_mentioned": [
+        "Jalen Green"
+      ],
+      "excerpt": "He never pouted about the situations even when his minutes went down and he was out of rotation.",
+      "quote": "He never pouted about the situations even when his minutes went down and he was out of rotation. A lot of guys in that position could easily play the victim role and try to blame other people, and he never did that. He came in every day and wanted to get better and wanted to learn a position and role that he's never played in his career. That's a tough spot to be in, we were all aware of it, so we wish the best for him moving forward.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Devin Booker praises Jalen Green for his professionalism: He never pouted about the situations even when his minutes went down. A lot of guys in that position could easily play the victim role and try to blame other people, and he never did that.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Green"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Devin Booker reflects on Jalen Green maintaining a positive attitude despite losing his spot in the rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "5AMvn8YmUgE",
+  "url": "https://www.youtube.com/watch?v=5AMvn8YmUgE",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-03T15:24:01Z",
+  "duration_seconds": 97,
+  "processed_at": "2026-12-03T16:34:19Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

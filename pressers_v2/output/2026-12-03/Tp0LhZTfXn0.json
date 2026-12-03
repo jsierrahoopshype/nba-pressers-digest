@@ -1,0 +1,169 @@
+{
+  "video_title": "Jamal Shead | Post Game at San Antonio Spurs | December 02, 2026",
+  "speakers_seen": [
+    "Jamal Shead"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamal Shead",
+      "timestamp": "00:18",
+      "summary_phrase": "Jamal Shead on the team's resilient mentality despite player absences",
+      "names_mentioned": [
+        "Allen",
+        "Yakup"
+      ],
+      "excerpt": "our mentality has been awesome this year, even with unexpected losing of players, guys step up",
+      "quote": "Our mentality has been awesome this year, even with unexpected losing of players, guys step up and guys step up to the plate. I think Allen was amazing today. His composure on the offensive end and then taking the task of being all over the place on the defensive end, he was awesome. Yakup was awesome. Just stepping up to the plate. So a lot of guys use that as opportunity and they take full opportunity and try to make something of it.",
+      "verbatim_original_language": "",
+      "start_seconds": 18,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamal Shead credits the Raptors depth and mentality for stepping up despite the team dealing with unexpected player absences lately.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Allen",
+          "Yakup"
+        ],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamal Shead discusses the team's performance and individual contributions during a post-game interview following a game against the San Antonio Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamal Shead",
+      "timestamp": "01:07",
+      "summary_phrase": "Jamal Shead on the team's familiarity with diverse lineup combinations",
+      "names_mentioned": [
+        "Elijah",
+        "Jakobe",
+        "Jameson",
+        "Allen",
+        "Yakup",
+        "Malachi",
+        "Nate",
+        "Kyle"
+      ],
+      "excerpt": "the lineups weren't really unfamiliar to be honest. I think I've played a lot of minutes",
+      "quote": "The lineups weren't really unfamiliar to be honest. I think I've played a lot of minutes with Elijah, with Jakobe, Jameson, Allen and Yak. Malachi is really, really easy. He understands the game, he's easy to play with on the court. Nate coming back in, Kyle is really smart. So just a lot of guys that are willing passers, willing movers and willing good basketball players. So it wasn't really hard to play and figure out how to use them in the offense.",
+      "verbatim_original_language": "",
+      "start_seconds": 67,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamal Shead says the Raptors rotation has had no issues adjusting to new lineups because the roster is full of willing passers and smart basketball players.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Elijah",
+          "Jakobe",
+          "Jameson",
+          "Allen",
+          "Yakup",
+          "Malachi",
+          "Nate",
+          "Kyle"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamal Shead explains how the team maintains offensive chemistry despite frequent changes to the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamal Shead",
+      "timestamp": "01:46",
+      "summary_phrase": "Jamal Shead on the team's professional response to injury challenges",
+      "names_mentioned": [],
+      "excerpt": "everybody played their tail off tonight, coming off of a back-to-back versus a good team",
+      "quote": "Everybody played their tail off tonight, coming off of a back-to-back versus a good team and then coming back and playing another really good team is pretty hard, but that's our job. And I think everybody understands that. They're really professional, took care of their bodies last night and we came to play. So I'm super proud of the guys that came and stepped up to the plate.",
+      "verbatim_original_language": "",
+      "start_seconds": 106,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamal Shead praises the professionalism of his teammates for how they handled the physical toll of a back to back set against two high quality opponents.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jamal Shead reflects on the team's professional approach to playing on the second night of a back-to-back schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamal Shead",
+      "timestamp": "02:23",
+      "summary_phrase": "Jamal Shead praises Allen's resilient playstyle and professional approach",
+      "names_mentioned": [
+        "Allen"
+      ],
+      "excerpt": "Allen is a dog, man. Offensively, defensively, when he gets the chance, he's going to play",
+      "quote": "Allen is a dog, man. Offensively, defensively, when he gets the chance, he's going to play his heart out every single time. So big shout out to him. And I think that him being able to turn it on whenever and really be ready for his opportunity whenever it's called, I think that's a really good trait to have in this league.",
+      "verbatim_original_language": "",
+      "start_seconds": 143,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "Jamal Shead calls Allen a dog for his high energy play on both ends of the floor and his ability to stay ready whenever his number is called.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Allen"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamal Shead praises Allen for his consistent effort and readiness to contribute whenever his number is called.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "Tp0LhZTfXn0",
+  "url": "https://www.youtube.com/watch?v=Tp0LhZTfXn0",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-03T05:10:48Z",
+  "duration_seconds": 165,
+  "processed_at": "2026-12-03T16:36:20Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

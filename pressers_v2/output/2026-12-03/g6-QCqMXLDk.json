@@ -1,0 +1,221 @@
+{
+  "video_title": "Victor Wembanyama on His Double-Double Night Against the Raptors",
+  "speakers_seen": [
+    "Victor Wembanyama"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "00:11",
+      "summary_phrase": "Victor Wembanyama on Dylan Windler's performance and opportunity",
+      "names_mentioned": [
+        "Dylan Windler"
+      ],
+      "excerpt": "I would just call this him being himself and having the right amount of opportunities.",
+      "quote": "I don't know, I mean you can call it a glimpse. I don't know that that is why I would call it. I would just call this him being himself and having the right amount of opportunities. And even then, he could have had even more.",
+      "verbatim_original_language": "",
+      "start_seconds": 11,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on Dylan Windler's recent performance: I would just call this him being himself and having the right amount of opportunities.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dylan Windler"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama discusses Dylan Windler's performance and his potential for more opportunities on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "01:12",
+      "summary_phrase": "Victor Wembanyama on his own steady growth and development",
+      "names_mentioned": [],
+      "excerpt": "I feel like it's a steady progression and I just want to keep trending that way.",
+      "quote": "Everything is part of his growth, but I don't think that's an area where he needs to grow the most. He's already good at it. Of course, he can get better at it, just like at everything, but it's one of his best traits, one of his best qualities already. I feel like it's a steady progression and I just want to keep trending that way because it doesn't get easier. Teams guard harder and harder, so we need to keep going and even get better.",
+      "verbatim_original_language": "",
+      "start_seconds": 72,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on his own development: It is a steady progression and I just want to keep trending that way because it does not get easier. Teams guard harder and harder.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama reflects on his own steady progression and the challenge of facing increasingly difficult defensive coverage.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "02:32",
+      "summary_phrase": "Victor Wembanyama on De'Aaron Fox's steady presence",
+      "names_mentioned": [
+        "De'Aaron Fox"
+      ],
+      "excerpt": "He was a steady force for us as you said, and as always a guy we know.",
+      "quote": "There was just him, there was just De'Aaron Fox. He was a steady force for us as you said, and as always a guy we know we can put the ball in his hands.",
+      "verbatim_original_language": "",
+      "start_seconds": 152,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on De'Aaron Fox: He was a steady force for us and as always a guy we know we can put the ball in his hands.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "De'Aaron Fox"
+        ],
+        "teams": [
+          "SAS",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama praises De'Aaron Fox for his steady presence and reliability as a primary ball handler.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "03:10",
+      "summary_phrase": "Victor Wembanyama on the importance of winning every game",
+      "names_mentioned": [
+        "Dylan Windler"
+      ],
+      "excerpt": "I mean to to get that to get it back as as Yeah, it is for sure.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Dylan Windler used the word redemption as far as the NBA Cup goes. Is it something that's really important to you guys?"
+        },
+        {
+          "speaker": "Victor Wembanyama",
+          "text": "I mean to to get that to get it back as as Yeah, it is for sure. It is. We want to win every game."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Victor Wembanyama"
+      ],
+      "reporter_split": true,
+      "start_seconds": 190,
+      "end_seconds": 208,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on the importance of the NBA Cup: We want to win every game.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama responds to a question about the importance of winning games during the NBA Cup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "03:47",
+      "summary_phrase": "Victor Wembanyama on Cooper Flagg as an example for young players",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "For me, it's a good example especially for the young that arrive, so that they are not yet NBA.",
+      "quote": "For me, it's a good example especially for the young that arrive, so that they are not yet NBA, so that they who play basketball in general. I find that it's a good example. I find that he stands out by his qualities of the other players of his generation, of my generation and the generations to come.",
+      "verbatim_original_language": "Pour moi c'est un bon exemple surtout pour les jeunes qui arrivent, soit qui sont pas encore NBA, soit qui qui jouent au basket en général. Je trouve que c'est un bon exemple, je trouve qu'il se démarque par ses qualités, des autres joueurs de sa génération, de ma génération et des générations à venir.",
+      "start_seconds": 227,
+      "end_seconds": 249,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Victor Wembanyama on Cooper Flagg: I find that he stands out by his qualities of the other players of his generation and the generations to come.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama identifies Cooper Flagg as a positive example for young basketball players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "04:33",
+      "summary_phrase": "Victor Wembanyama on learning to reduce turnovers",
+      "names_mentioned": [],
+      "excerpt": "Naturally with the experience, I tend of less and less of things random.",
+      "quote": "Naturally with the experience, I tend of less and less of things random. And I'm less and less in the situations that I've not seen and that I've not known. That doesn't get worked directly on the not to lose the not to lose the ball. That gets worked in playing and in having the ball, and I have a lot the ball this year.",
+      "verbatim_original_language": "Naturellement avec l'expérience, je tente de moins en moins de choses aléatoires. Et je suis de moins en moins dans les situations que j'ai pas vues et que j'ai pas connues. Donc ça se bosse pas directement dans le de pas perdre de pas perdre de balles. Ça se bosse en jouant et en ayant la balle et j'ai beaucoup la balle cette année.",
+      "start_seconds": 273,
+      "end_seconds": 298,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on reducing turnovers: Naturally with the experience I tend to do less and less random things. That gets worked in playing and in having the ball.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama explains how he is learning to reduce turnovers through experience and increased ball handling time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "g6-QCqMXLDk",
+  "url": "https://www.youtube.com/watch?v=g6-QCqMXLDk",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-03T05:10:06Z",
+  "duration_seconds": 303,
+  "processed_at": "2026-12-03T16:36:37Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

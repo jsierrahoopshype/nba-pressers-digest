@@ -1,0 +1,154 @@
+{
+  "video_title": "Darko Rajakovic | Post Game at San Antonio Spurs | December 02, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:41",
+      "summary_phrase": "Nate Bilal's first NBA minutes against Victor Wembanyama",
+      "names_mentioned": [
+        "Nate Bilal",
+        "Victor Wembanyama"
+      ],
+      "excerpt": "some of the guys like Nate Bilal getting for the first time his NBA minutes",
+      "quote": "It's a great experience for a lot of young guys to be out there. Some of the guys like Nate Bilal getting for the first time his NBA minutes and right away going and playing against Victor Wembanyama. I think that was really positive for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 41,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on Nate Bilal getting his first NBA minutes against Victor Wembanyama: It is a great experience for a lot of young guys to be out there and right away going and playing against Wembanyama.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nate Bilal",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the experience of rookie Nate Bilal playing his first NBA minutes against Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:55",
+      "summary_phrase": "Allen Gray's continued growth and rebounding performance",
+      "names_mentioned": [
+        "Allen Gray"
+      ],
+      "excerpt": "Allen Gray with his 25 points and eight rebounds, he's just continuing to grow day by day",
+      "quote": "I thought that Allen Gray with his 25 points and eight rebounds, five offensive rebounds, he's just continuing to grow day by day, week by week. He's continuing to grow.",
+      "verbatim_original_language": "",
+      "start_seconds": 55,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Darko Rajakovic praised Allen Gray after his 25 point and 8 rebound performance against the Spurs: He is just continuing to grow day by day, week by week.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Allen Gray"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic praises Allen Gray for his performance and ongoing development after a game against the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:07",
+      "summary_phrase": "Jamal's court control and efficient scoring",
+      "names_mentioned": [
+        "Jamal"
+      ],
+      "excerpt": "Jamal had really good control of the game and touching the paint, finding his teammates",
+      "quote": "I thought that Jamal had really good control of the game and touching the paint, finding his teammates, being efficient scoring. A lot of positive stuff, and this is another step in us to continue to build, another breaking stone.",
+      "verbatim_original_language": "",
+      "start_seconds": 67,
+      "end_seconds": 82,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on Jamal: I thought that Jamal had really good control of the game and touching the paint, finding his teammates, being efficient scoring.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamal"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic evaluates Jamal's performance regarding his court vision and scoring efficiency during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:50",
+      "summary_phrase": "Allen Gray's consistent rebounding and defensive development",
+      "names_mentioned": [
+        "Allen Gray"
+      ],
+      "excerpt": "we are seeing very consistent rebounding, especially offensive rebounding. We see consistency with his great hands",
+      "quote": "I think we are seeing very consistent rebounding, especially offensive rebounding. We see consistency with his great hands. He had three steals tonight, and everything else is learning for him. We are trying to have in mind that he was five in college, and now we are putting him in situations that he is doing much more. Tonight was opportunity for us to put him in situations where he is going to come off some DHOs and pick and rolls and to attack, and see what we got there and see how we can continue to build on those things.",
+      "verbatim_original_language": "",
+      "start_seconds": 110,
+      "end_seconds": 148,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on the development of Allen Gray: We are trying to have in mind that he was a five in college, and now we are putting him in situations that he is doing much more.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Allen Gray"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darko Rajakovic discusses the tactical development of Allen Gray and the new offensive situations the team is testing for him.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "l_2Cz5yPoHA",
+  "url": "https://www.youtube.com/watch?v=l_2Cz5yPoHA",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-03T05:10:31Z",
+  "duration_seconds": 161,
+  "processed_at": "2026-12-03T16:36:20Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

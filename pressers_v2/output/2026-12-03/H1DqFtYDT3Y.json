@@ -1,0 +1,479 @@
+{
+  "video_title": "Lakers vs Pelicans | Postgame Interviews x Highlights: December 2, 2026",
+  "speakers_seen": [
+    "JJ Redick",
+    "Walker Kessler",
+    "Luka Doncic",
+    "Austin Reaves",
+    "Ziaire Williams"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "JJ Redick",
+      "timestamp": "00:00",
+      "summary_phrase": "JJ Redick praises Luka Doncic's defensive performance and versatility",
+      "names_mentioned": [
+        "Luka Doncic",
+        "Misi",
+        "Derrick Queen"
+      ],
+      "excerpt": "on-ball tonight he was fantastic",
+      "quote": "On-ball tonight he was fantastic. We had a lot of trouble with containment across the board with our guys. We talked about it before the game, number one in rim rate, number one in paint touch percentage, so they have a very clear identity about getting to the basket and putting pressure on. I felt pretty good about how we walked low and had him protecting. He did an unbelievable job tonight, but because we were not containing, he goes to block a shot and then Misi has a runway or Derrick Queen has a runway, and so that gave us a lot of issues.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JJ Redick praised Luka Doncic for his defensive effort tonight, noting that while he did an unbelievable job protecting the rim, the team struggled with containment across the board.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses the defensive performance and rim protection provided by Luka Doncic during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "01:26",
+      "summary_phrase": "JJ Redick discusses Ziaire Williams' offensive impact and shot-making",
+      "names_mentioned": [
+        "Ziaire Williams",
+        "Walker"
+      ],
+      "excerpt": "Ziaire was just unbelievable in that third",
+      "quote": "Ziaire was just unbelievable in that third. I actually have drawn up a couple plays for him. Generally, it is to get him some sort of off-ball screen to then slip to the basket. Tonight was the first play I have run an off-ball for him to bang a three, and good execution from our guys. I think Walker set a fantastic screen there. Even the one where he gets fouled on the three on a broken play, I love that mentality that he had tonight. If the shot is there, take the shot, and he shot with a ton of confidence.",
+      "text_blocks": [],
+      "start_seconds": 86,
+      "end_seconds": 125,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "JJ Redick on Ziaire Williams after his big night: I have started drawing up plays for him to bang a three. I love the mentality he had tonight. If the shot is there, take the shot, and he shot with a ton of confidence.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ziaire Williams",
+          "Walker Kessler"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick explains the offensive plays drawn up for Ziaire Williams and praises the screen set by Walker Kessler.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "JJ Redick",
+      "timestamp": "03:08",
+      "summary_phrase": "JJ Redick addresses technical fouls and lack of defensive freedom",
+      "names_mentioned": [
+        "Austin",
+        "Walker",
+        "Luka",
+        "Zion Williamson",
+        "Derrick Queen",
+        "Vando"
+      ],
+      "excerpt": "very clear fouls on Austin in particular with some frustration trying to drive to the basket",
+      "quote": "Very clear fouls on Austin in particular with some frustration trying to drive to the basket. My technical was because Zion Williamson literally two-hand body shoves him on a drive and AR then uses his off-arm and they call that a foul, and that is fine if that is a foul, that is a foul. I thought it was a foul on Zion first, and then Derrick Queen just does the same exact thing to Vando and it is like, just have some consistency. I am not going to read too much into it. I think that is my second of the year and frankly, we have had a run of frustrating games in some capacity.",
+      "text_blocks": [],
+      "start_seconds": 188,
+      "end_seconds": 233,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "JJ Redick on his technical foul: I thought it was a foul on Zion first, and then Derrick Queen does the same exact thing to Vando and it is like, just have some consistency. I am not going to read too much into it.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Austin Reaves",
+          "Zion Williamson",
+          "Derrick Queen",
+          "Jarred Vanderbilt"
+        ],
+        "teams": [
+          "LAL",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "JJ Redick explains his technical foul and expresses frustration regarding officiating consistency during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "JJ Redick",
+      "timestamp": "04:01",
+      "summary_phrase": "JJ Redick provides injury update on Mates",
+      "names_mentioned": [
+        "Mates"
+      ],
+      "excerpt": "left the game in the first half and then left the game in the second half",
+      "quote": "Mates left the game in the first half and then left the game in the second half and did not return with a right rib injury. I think it was when he got cracked.",
+      "text_blocks": [],
+      "start_seconds": 241,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "JJ Redick provides an injury update: Mates left the game in the first half and then left the game in the second half and did not return with a right rib injury.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mates"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "JJ Redick provides an injury update on Mates who left the game with a right rib injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "JJ Redick",
+      "timestamp": "06:30",
+      "summary_phrase": "JJ Redick evaluates Adoo's performance and impact on team plus-minus",
+      "names_mentioned": [
+        "Adoo"
+      ],
+      "excerpt": "Adoo's minutes it kind of got a little wonky with his plus-minus",
+      "quote": "Adoo's minutes it kind of got a little wonky with his plus-minus because you look at it and those three minutes in the first half it was minus-eight, but none of that was literally his fault. It was our inability to contain the basketball, and I thought he was really good in that second half.",
+      "text_blocks": [],
+      "start_seconds": 390,
+      "end_seconds": 411,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JJ Redick defends Adoo's plus-minus: It kind of got a little wonky, but none of that was literally his fault. It was our inability to contain the basketball, and I thought he was really good in that second half.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Adoo"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick evaluates the performance of Adoo and explains why his plus-minus statistics were misleading.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Walker Kessler",
+      "timestamp": "07:13",
+      "summary_phrase": "Walker Kessler on defensive challenges and rebounding struggles",
+      "names_mentioned": [
+        "JJ",
+        "Luka"
+      ],
+      "excerpt": "it is tough to get those rebounds when I am kind of contesting out of the play",
+      "quote": "It is tough to get those rebounds when I am kind of contesting out of the play, the backside guy. We got to do a better job of cracking down, but there were offensive rebounds that I gave up as well. So you know, it is just an overall team effort to try to do better on the backside, boxing out the rim roller and rebounder.",
+      "text_blocks": [],
+      "start_seconds": 433,
+      "end_seconds": 458,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Walker Kessler on the team's rebounding struggles: It is tough to get those rebounds when I am contesting out of the play. It is just an overall team effort to try to do better on the backside, boxing out the rim roller and rebounder.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Walker Kessler discusses the team's defensive struggles and the need for better rebounding efforts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Luka Doncic",
+      "timestamp": "11:14",
+      "summary_phrase": "Luka Doncic on team motivation and bouncing back from losses",
+      "names_mentioned": [],
+      "excerpt": "we just wanted to end the road trip on a good note",
+      "quote": "We just wanted to end the road trip on a good note. We had two tough losses, so we just wanted to bounce back and that is what drove us in the fourth quarter.",
+      "text_blocks": [],
+      "start_seconds": 674,
+      "end_seconds": 687,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Luka Doncic on bouncing back: We just wanted to end the road trip on a good note. We had two tough losses, so we just wanted to bounce back and that is what drove us in the fourth quarter.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Luka Doncic explains the team's motivation to finish their road trip with a win after recent losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Luka Doncic",
+      "timestamp": "12:24",
+      "summary_phrase": "Luka Doncic on defensive reads and anticipating opponent coverage",
+      "names_mentioned": [],
+      "excerpt": "I see a lot of different coverage",
+      "quote": "I see a lot of different coverage. I probably saw all the coverages that you can get in the game, so that just helps me through the defense and then it is also a scouting report, you know, what some players like, what they don't, so just trying to read the game what they are going to do.",
+      "text_blocks": [],
+      "start_seconds": 744,
+      "end_seconds": 766,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Luka Doncic on reading defenses: I probably saw all the coverages that you can get in the game, so that just helps me through the defense and then it is also a scouting report, just trying to read the game what they are going to do.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Luka Doncic describes how he uses scouting reports and reads defensive coverages during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Luka Doncic",
+      "timestamp": "13:06",
+      "summary_phrase": "Luka Doncic on his leadership role and team effort",
+      "names_mentioned": [],
+      "excerpt": "as one of the leaders of the team you know, got to make that push",
+      "quote": "As one of the leaders of the team you know, got to make that push and I think today I helped them a lot, but there was everybody that was on the court. You know, I think we were playing really hard and that is why we won the game.",
+      "text_blocks": [],
+      "start_seconds": 786,
+      "end_seconds": 805,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Luka Doncic on his leadership: As one of the leaders of the team you know, got to make that push. I think today I helped them a lot, but there was everybody that was on the court. We were playing really hard.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Luka Doncic reflects on his leadership role and the collective effort of the team in securing the win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Luka Doncic",
+      "timestamp": "14:47",
+      "summary_phrase": "Luka Doncic on the need for rest after a busy November",
+      "names_mentioned": [],
+      "excerpt": "I want to rest first of all",
+      "quote": "I want to rest first of all. It has been a lot of games. I think November has been a lot of games, so I think we deserve some rest, but then obviously we got stuff we have to work on, so I think we have like maybe two or three practices the whole season, so we are going to get in the gym and then get better.",
+      "text_blocks": [],
+      "start_seconds": 887,
+      "end_seconds": 913,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Luka Doncic on the grind of the season: I want to rest first of all. It has been a lot of games. We are going to get in the gym and then get better.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Luka Doncic discusses the need for rest and practice time following a busy month of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Austin Reaves",
+      "timestamp": "15:44",
+      "summary_phrase": "Austin Reaves on team resilience and high-character players",
+      "names_mentioned": [
+        "Luka",
+        "Zair"
+      ],
+      "excerpt": "when you have high-character guys that care about the right thing, they stay the course",
+      "quote": "When you have high-character guys that care about the right thing, they stay the course and like I said, Zair was one of our biggest players, best players tonight, and then obviously Luka doing what he does. So yeah, it is good to have good players.",
+      "text_blocks": [],
+      "start_seconds": 944,
+      "end_seconds": 962,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Austin Reaves on the team's resilience: When you have high-character guys that care about the right thing, they stay the course. It is good to have good players.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ziaire Williams",
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Austin Reaves praises the character and performance of teammates Ziaire Williams and Luka Doncic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Austin Reaves",
+      "timestamp": "17:05",
+      "summary_phrase": "Austin Reaves on team depth and Luka Doncic's leadership",
+      "names_mentioned": [
+        "Luka"
+      ],
+      "excerpt": "Luka is the head of the snake",
+      "quote": "I think it just shows that we have multiple guys that can help win those games. Obviously, Luka is the head of the snake and he is going to do what he does. I mean, he is averaging 30-something for the year, obviously going to be a big part of what we do offensively. But on a night-to-night basis, anybody can step up and have a game like that and he stayed the course. He had not shot the ball great recently, but he does the work and he cares about the right things and was a big performer tonight for us.",
+      "text_blocks": [],
+      "start_seconds": 1025,
+      "end_seconds": 1064,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Austin Reaves on Luka Doncic: Luka is the head of the snake. He had not shot the ball great recently, but he does the work and he cares about the right things and was a big performer tonight for us.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Austin Reaves discusses the team's depth and the leadership impact of Luka Doncic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Ziaire Williams",
+      "timestamp": "17:36",
+      "summary_phrase": "Ziaire Williams on his rhythm and trust from teammates",
+      "names_mentioned": [
+        "Q"
+      ],
+      "excerpt": "just shooting when I am open",
+      "quote": "Just shooting when I am open. Trusting my work. You know the coaches and all my teammates, they always, they believe in me and you know they always tell me to shoot. Avoid Q found me a couple times, you know what I am saying? So yeah, I was just letting it fly, luckily they went in.",
+      "text_blocks": [],
+      "start_seconds": 1056,
+      "end_seconds": 1078,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ziaire Williams on his shooting night: Just shooting when I am open. Trusting my work. You know the coaches and all my teammates, they always believe in me and you know they always tell me to shoot.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Ziaire Williams discusses his shooting confidence and the trust he receives from his coaches and teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Ziaire Williams",
+      "timestamp": "18:20",
+      "summary_phrase": "Ziaire Williams on Luka Doncic's elite status and high expectations",
+      "names_mentioned": [
+        "Luka"
+      ],
+      "excerpt": "best player in the world",
+      "quote": "That is unbelievable man. Best player in the world. And the expectations are so high for him like you know if he has 34 and we feel like, people feel like he is playing bad, you know which is insane. But yeah, he made the right play, was aggressive down the stretch and you know made the extra pass and yeah just best player in the world man, so got to have him on our team.",
+      "text_blocks": [],
+      "start_seconds": 1100,
+      "end_seconds": 1129,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 9,
+      "social_post": "Ziaire Williams on Luka Doncic: Best player in the world. The expectations are so high for him like you know if he has 34 and we feel like people feel like he is playing bad, which is insane.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ziaire Williams expresses his admiration for Luka Doncic and the high expectations placed upon him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "H1DqFtYDT3Y",
+  "url": "https://www.youtube.com/watch?v=H1DqFtYDT3Y",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-03T05:47:08Z",
+  "duration_seconds": 1157,
+  "processed_at": "2026-12-03T16:36:01Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

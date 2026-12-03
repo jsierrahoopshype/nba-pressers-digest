@@ -1,0 +1,164 @@
+{
+  "video_title": "Bryce McGowens | Pelicans vs. Lakers Postgame Interview 12/2/26",
+  "speakers_seen": [
+    "Bryce McGowens"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bryce McGowens",
+      "timestamp": "00:09",
+      "summary_phrase": "Bryce McGowens on Pelicans' fourth-quarter execution and transition defense",
+      "names_mentioned": [],
+      "excerpt": "I think the details on some things. I think they beat us in transition points.",
+      "quote": "I think the effort was there. I think we played hard. I think the details on some things. I think they beat us in transition points. I think they had 19 at halftime. So just in between the margins, it kind of got us, especially against a team like that who can get hot at any time. I feel like we failed in that aspect of the game, but I thought our effort was there.",
+      "text_blocks": [],
+      "start_seconds": 9,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Bryce McGowens says the Pelicans failed to execute in transition against the Lakers, noting that the team gave up 19 transition points in the first half alone.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Bryce McGowens discusses the Pelicans' defensive struggles and transition points allowed in the loss to the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bryce McGowens",
+      "timestamp": "01:52",
+      "summary_phrase": "Bryce McGowens on personal composure and reducing unforced errors",
+      "names_mentioned": [],
+      "excerpt": "I feel like it's a composure thing, being detailed, being smart throughout 48 minutes.",
+      "quote": "I feel like it's a composure thing, being detailed, being smart throughout 48 minutes. I picked up a couple of silly fouls, touch fouls, undisciplined fouls. So just little things like that, go back and watch film and hope to be better next time out.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 129,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bryce McGowens admits he needs to be more disciplined after picking up several silly fouls in the loss to the Lakers.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Bryce McGowens reflects on his personal performance and the need to reduce undisciplined fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bryce McGowens",
+      "timestamp": "02:16",
+      "summary_phrase": "Bryce McGowens on his approach to the starting lineup role",
+      "names_mentioned": [],
+      "excerpt": "I grind, do anything I can. Behind closed doors, I'm working hard.",
+      "quote": "I grind, do anything I can. Behind closed doors, I'm working hard. I put my trust in the Lord, be ready for any moment. So just work, trust from the coaching staff, players, myself. That's all I try to bring to the table.",
+      "text_blocks": [],
+      "start_seconds": 136,
+      "end_seconds": 153,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Bryce McGowens on his mindset while in the starting lineup: I grind, do anything I can. Behind closed doors, I am working hard.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Bryce McGowens describes his work ethic and mindset while adjusting to his role in the starting lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Bryce McGowens",
+      "timestamp": "02:40",
+      "summary_phrase": "Bryce McGowens on maintaining team morale through consecutive losses",
+      "names_mentioned": [],
+      "excerpt": "As long as we're able to string games together, I think that's good for the morality.",
+      "quote": "We got 82 games. As long as we're able to string games together, we're going to take some hits of course, it's the NBA, but when we're able to string games together, I think that's good for the morality of the group and like I said, this is one I wish we had.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 180,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Bryce McGowens remains focused on the long season despite the recent losses, saying that stringing games together will be key for the morale of the group.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Bryce McGowens discusses maintaining team morale following a loss during the long NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Bryce McGowens",
+      "timestamp": "03:46",
+      "summary_phrase": "Bryce McGowens on team chemistry and trust in the roster",
+      "names_mentioned": [],
+      "excerpt": "We have a great overall team. All the guys believe in each other, trust in each other.",
+      "quote": "We have a great overall team. All the guys believe in each other, trust in each other, as you can see, just people stepping up on a nightly basis. But yeah, we do have a great group of guys and we got some ball players on our team, man, so we just got to figure it out.",
+      "text_blocks": [],
+      "start_seconds": 226,
+      "end_seconds": 248,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Bryce McGowens says the Pelicans have a great group of guys and believes the team just needs to figure it out as they continue to rely on different players stepping up.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bryce McGowens expresses confidence in the Pelicans' roster chemistry and belief in his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "H5waJtigVw8",
+  "url": "https://www.youtube.com/watch?v=H5waJtigVw8",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-03T05:16:38Z",
+  "duration_seconds": 250,
+  "processed_at": "2026-12-03T16:35:45Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

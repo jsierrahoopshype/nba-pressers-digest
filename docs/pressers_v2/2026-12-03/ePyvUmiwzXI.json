@@ -1,0 +1,205 @@
+{
+  "video_title": "Philadelphia 76ers Postgame Media Availability 🎙️ | Adem Bona | 12.02.26",
+  "speakers_seen": [
+    "Adem Bona"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Adem Bona",
+      "timestamp": "00:12",
+      "summary_phrase": "Adem Bona on his performance against Nikola Jokic",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "I try use my speed and explosiveness against him.",
+      "quote": "I just try to get advantage of the teams that do well. I try use my speed and explosiveness against him. Yeah, and just stick to the game plan defensively and offensively. Try to crash the board as much as I can. So, just stick to the game plan and use my advantage.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Adem Bona on matching up with Nikola Jokic: I try to use my speed and explosiveness against him and just stick to the game plan.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "PHI",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Adem Bona discusses his strategy for defending and playing against Nikola Jokic during the postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Adem Bona",
+      "timestamp": "00:50",
+      "summary_phrase": "Adem Bona on the team's confidence boost while shorthanded",
+      "names_mentioned": [],
+      "excerpt": "It's kind of give like a little confidence boost.",
+      "quote": "It's awesome. It's kind of give like a little confidence boost. We knew we were going to be a little bit shorthanded today, even before today, even before the weekend. So, it's kind of getting the mental preparation before the game. I just think it's a great opportunity for everyone on the team to just get a little confidence boost and bring a little smile on everyone's face too, so that's awesome.",
+      "text_blocks": [],
+      "start_seconds": 50,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Adem Bona says playing shorthanded has been a great opportunity for the team to get a confidence boost and bring a smile to everyone face.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Adem Bona reflects on how the team maintained confidence despite being shorthanded for the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Adem Bona",
+      "timestamp": "01:21",
+      "summary_phrase": "Adem Bona on his success on the offensive glass",
+      "names_mentioned": [],
+      "excerpt": "Follow every shot like I see it to miss.",
+      "quote": "Like I said, we just crash as hard as we can. Follow every shot like I see it to miss. So, I think that's the mindset we're going in and just to success.",
+      "text_blocks": [],
+      "start_seconds": 81,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Adem Bona on the 76ers rebounding mindset: We just crash as hard as we can and follow every shot like I see it to miss.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Adem Bona explains the team mindset regarding crashing the offensive glass.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Adem Bona",
+      "timestamp": "01:46",
+      "summary_phrase": "Adem Bona on his recovery from a neck injury",
+      "names_mentioned": [],
+      "excerpt": "It's been up and down, just trying to get a little consistency on my game.",
+      "quote": "It's been up and down, just trying to get a little consistency on my game. Obviously, the season started with an injury, then playing, then injury again. So, just trying to get a little consistency, trying to get like a little base flow, limit the downs, and try to keep it steady.",
+      "text_blocks": [],
+      "start_seconds": 106,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Adem Bona on his recovery from neck injuries: It has been up and down. I am just trying to get a little consistency and keep it steady.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Adem Bona describes his struggle to find consistency while dealing with recurring injuries this season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Adem Bona",
+      "timestamp": "02:24",
+      "summary_phrase": "Adem Bona on Aaron Gordon's physical play",
+      "names_mentioned": [
+        "Aaron Gordon"
+      ],
+      "excerpt": "Aaron Gordon was just, I don't know what he was doing.",
+      "quote": "I like that, you know, we're standing up for his teammates. Aaron Gordon was just, I don't know what he was doing. It just shows a little togetherness, like standing up for his teammate. I think it kind of gave me a little fire under him, like let's go, you know. So, I like that.",
+      "text_blocks": [],
+      "start_seconds": 144,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 7,
+      "social_post": "Adem Bona on the physical play against Aaron Gordon: It shows a little togetherness standing up for his teammate. It gave me a little fire under me.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "PHI",
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Adem Bona comments on Aaron Gordon's physical play and the importance of teammates standing up for each other.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Adem Bona",
+      "timestamp": "03:32",
+      "summary_phrase": "Adem Bona on his mindset returning from injury",
+      "names_mentioned": [],
+      "excerpt": "Coming back from injury, it's a chance for me to prove myself.",
+      "quote": "Basketball is not just physical. So, you're just going every day with a mindset of like another day, another opportunity. Coming back from injury, it's a chance for me to prove myself. So, I just go into every game, every practice, every trip, with the mindset of another opportunity to prove myself.",
+      "text_blocks": [],
+      "start_seconds": 212,
+      "end_seconds": 232,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Adem Bona on returning from injury: Basketball is not just physical. Every game and every practice is just another opportunity to prove myself.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Adem Bona discusses his mental approach to returning to the court after recovering from an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "ePyvUmiwzXI",
+  "url": "https://www.youtube.com/watch?v=ePyvUmiwzXI",
+  "channel_team": "Philadelphia 76ers",
+  "published": "2026-12-03T14:36:25Z",
+  "duration_seconds": 234,
+  "processed_at": "2026-12-03T16:34:32Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

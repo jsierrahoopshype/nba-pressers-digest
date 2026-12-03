@@ -1,0 +1,173 @@
+{
+  "video_title": "P.J. Washington Postgame Interview | Dallas Mavericks vs. Orlando Magic",
+  "speakers_seen": [
+    "P.J. Washington"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "P.J. Washington",
+      "timestamp": "00:08",
+      "summary_phrase": "P.J. Washington on the Mavericks' three-point shooting struggles",
+      "names_mentioned": [],
+      "excerpt": "I just feel like they weren't falling. I thought we played hard the whole game.",
+      "quote": "I thought we got good looks. I just feel like they weren't falling. I thought we played hard the whole game. We got open shots. Sometimes they just don't fall, and that's just part of it.",
+      "verbatim_original_language": "",
+      "start_seconds": 8,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "PJ Washington on the Mavericks shooting struggles tonight: I thought we got good looks. I just feel like they weren't falling. Sometimes they just don't fall and that is just part of it.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "P.J. Washington discusses the Dallas Mavericks' inability to convert open three-point shots during their game against the Orlando Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "P.J. Washington",
+      "timestamp": "00:31",
+      "summary_phrase": "P.J. Washington on defending Franz Wagner's offensive performance",
+      "names_mentioned": [
+        "Franz Wagner"
+      ],
+      "excerpt": "He's been shooting at a really good clip this year. A lot of his threes were open.",
+      "quote": "He's been shooting at a really good clip this year. That's on us. I feel like a lot of his threes were open. Our drives and we just collapsing and not refinding him. He's finding open space and hitting shots. He was definitely on a scouting report. I think we shoot for it, he's shooting for it before the game, so I mean it's expected for him to hit a couple, but we got to do a better job of contesting and just not letting him get them off.",
+      "verbatim_original_language": "",
+      "start_seconds": 31,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "PJ Washington admits the Mavs failed to execute their defensive game plan against Franz Wagner: We got to do a better job of contesting and just not letting him get them off.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Franz Wagner"
+        ],
+        "teams": [
+          "DAL",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "P.J. Washington explains the defensive lapses that allowed Franz Wagner to find open space and hit three-pointers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "P.J. Washington",
+      "timestamp": "01:36",
+      "summary_phrase": "P.J. Washington on his role coming off the bench",
+      "names_mentioned": [],
+      "excerpt": "I feel like I'm coming out and I have a lot of mismatches.",
+      "quote": "I feel like when I'm coming out I have a lot of mismatches. Just playing against the second group, I feel like whether it's a smaller guy or versus a bigger big, I can play in a pick and roll or pick and pop and just score that way or make passes that way. Tonight I just wanted to come out, be aggressive, defend at a high level, and hopefully hit shots. For me it's just trying to be consistent every night and being a very defensive player and a connector out there and just making the game easier for my teammates.",
+      "verbatim_original_language": "",
+      "start_seconds": 96,
+      "end_seconds": 135,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "PJ Washington on his role coming off the bench: I feel like when I am coming out I have a lot of mismatches. For me it is just trying to be consistent every night and being a very defensive player and a connector.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "P.J. Washington describes his approach to playing against second-unit lineups and his focus on being a connector for his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "P.J. Washington",
+      "timestamp": "03:03",
+      "summary_phrase": "P.J. Washington on improving team rebounding consistency",
+      "names_mentioned": [],
+      "excerpt": "If our rebounding can stay consistent and we can beat teams on the offensive boards.",
+      "quote": "If our rebounding can stay consistent and we can beat teams on the offensive boards, we have a lot better chance to get a lot of wins each and every night. That's the one area I feel like we need to be better at. I feel like when Coach tells us before the game, we're I think 7-0 when we beat teams on the glass, so that's an emphasis for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 183,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 1,
+      "social_post": "PJ Washington highlights the importance of rebounding for the Mavericks: We are 7-0 when we beat teams on the glass so that is an emphasis for us.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "P.J. Washington highlights the importance of winning the rebounding battle to increase the team's chances of winning games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "P.J. Washington",
+      "timestamp": "03:52",
+      "summary_phrase": "P.J. Washington on Franz Wagner's ability to get to the rim",
+      "names_mentioned": [
+        "Franz Wagner"
+      ],
+      "excerpt": "They were trying to hunt mismatches. They were getting downhill.",
+      "quote": "I think they were trying to hunt mismatches. They were getting downhill. He was using his pump fakes. He gets to the line a lot, so I mean he was 8-for-21, so technically we played good defense, but outside of the free throws, I think he had a good game. He was facilitating the ball, getting people open, so I mean I just think we got to do a better job of staying down and just being able to fan out on shooters.",
+      "verbatim_original_language": "",
+      "start_seconds": 232,
+      "end_seconds": 264,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "PJ Washington on defending Franz Wagner: He was using his pump fakes. He gets to the line a lot. We got to do a better job of staying down and just being able to fan out on shooters.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Franz Wagner"
+        ],
+        "teams": [
+          "DAL",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "P.J. Washington analyzes Franz Wagner's offensive performance, specifically noting his ability to hunt mismatches and draw fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "KAcY21DoyMo",
+  "url": "https://www.youtube.com/watch?v=KAcY21DoyMo",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-03T04:43:28Z",
+  "duration_seconds": 286,
+  "processed_at": "2026-12-03T16:37:02Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

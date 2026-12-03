@@ -1,0 +1,123 @@
+{
+  "video_title": "What Doug Christie saw from Maxime Raynaud in Kings return | NBC Sports California",
+  "speakers_seen": [
+    "Doug Christie"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Doug Christie",
+      "timestamp": "01:11",
+      "summary_phrase": "Doug Christie on Maxime Raynaud's return to the court",
+      "names_mentioned": [
+        "Maxime Raynaud"
+      ],
+      "excerpt": "just the fact to see him out there. There wasn't any one thing. I think there's going to be rhythm",
+      "quote": "I thought first of all, I think he got a little winded, a little heavy-legged, but just the fact to see him out there. There wasn't any one thing. I think there's going to be rhythm, timing, all those things that you can practice with our team, with the G League, all those things, but you just can't manufacture what you feel in the game. But good to see him out there, high-level communicator, high-skilled, and we'll be better for it for sure.",
+      "verbatim_original_language": "",
+      "start_seconds": 71,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Doug Christie on Maxime Raynaud returning to the court: He was a little heavy legged but it is good to see him out there. He is a high level communicator and high skilled and we will be better for it for sure.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Maxime Raynaud"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Assistant coach Doug Christie discusses Maxime Raynaud returning to the court after a period of absence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Doug Christie",
+      "timestamp": "01:50",
+      "summary_phrase": "Maxime Raynaud's potential as a pick-and-roll option",
+      "names_mentioned": [
+        "Maxime Raynaud",
+        "Darius"
+      ],
+      "excerpt": "he presents a different pick-and-roll option as well for Darius, the ability to play in the pocket",
+      "quote": "I think that he presents a different pick-and-roll option as well for Darius, the ability to play in the pocket, hit those shots, skillful and can spray the ball as well. I'm thinking that eventually as he continues to develop, we can play through him in the post a little bit because he does have the ability to finish down there. And that's one of those rhythm things, like he got the ball knocked away from him, and then the high-level communication on the defensive end, and being seven feet, just give us verticality at the rim.",
+      "verbatim_original_language": "",
+      "start_seconds": 110,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Doug Christie sees potential in Maxime Raynaud as a pick and roll option for the Kings: He has the ability to play in the pocket, hit those shots, and be skillful. Eventually we can play through him in the post.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Maxime Raynaud",
+          "Darius"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Doug Christie evaluates the tactical versatility Maxime Raynaud provides as a pick-and-roll option for the Kings.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Doug Christie",
+      "timestamp": "02:22",
+      "summary_phrase": "Domantas Sabonis's consistency and impact on team play",
+      "names_mentioned": [
+        "Domantas Sabonis"
+      ],
+      "excerpt": "it's the consistency at which we split, how much energy and force we apply to our cuts",
+      "quote": "I think more than anything, just the ability that he's healthy and he's getting to play and find that rhythm, but playing through him at the same time at the elbows, sometimes at the top of the floor and even in the post. But it's the consistency at which we split, how much energy and force we apply to our cuts, because when he's in there, he can make those plays for us, but we also got to put pressure on the paint, pressure on the rim.",
+      "verbatim_original_language": "",
+      "start_seconds": 142,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Doug Christie on the impact of Domantas Sabonis: It is the consistency at which we split and how much energy and force we apply to our cuts. When he is in there he can make those plays for us.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Domantas Sabonis"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Doug Christie explains the importance of Domantas Sabonis's health and his role in facilitating the team's offensive rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "IFddNDdjfpI",
+  "url": "https://www.youtube.com/watch?v=IFddNDdjfpI",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-03T05:25:53Z",
+  "duration_seconds": 184,
+  "processed_at": "2026-12-03T16:35:40Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

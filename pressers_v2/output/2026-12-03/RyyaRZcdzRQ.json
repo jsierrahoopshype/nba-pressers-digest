@@ -1,0 +1,213 @@
+{
+  "video_title": "Jamahl Mosley | Pelicans vs. Lakers Postgame Interview 12/2/26",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:23",
+      "summary_phrase": "Jamahl Mosley on the defensive lapses that cost the game",
+      "names_mentioned": [],
+      "excerpt": "I'm not mistaken, you lose that game by six points. Those are the margins.",
+      "quote": "There was a period within that second quarter, throw ahead, transition layup, free throw line, throw ahead, transition layup, not getting back, another transition layup. That's six points. If I'm not mistaken, you lose that game by six points. Those are the margins. We always talk about the fourth quarter. Again, they scored 15 points in that first five minutes, but it starts earlier on. When you have no resistance and you have no sense of urgency getting back in transition, a team that is one of the slowest-paced teams in the league has 20 fast-break points on you. That's a sense of urgency that we have to play with.",
+      "text_blocks": [],
+      "start_seconds": 23,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley points to transition defense as the reason for the loss. He notes that allowing 20 fast-break points to one of the slowest teams in the league is a lack of urgency that cost them the game.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley discusses the defensive lapses and lack of urgency in transition that led to a loss against the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:13",
+      "summary_phrase": "Jamahl Mosley on Bryce McGowens' impact and team-first playstyle",
+      "names_mentioned": [
+        "Bryce McGowens"
+      ],
+      "excerpt": "Bryce has been excellent. I think he just plays a style of basketball that says, 'What can I do?'",
+      "quote": "Bryce has been excellent. I think he just plays a style of basketball that says, 'What can I do to help this team win?' Guards the best players, two nights, two games in a row, knocking shots down, making the right play, attacking the basket, getting to the free throw line. I think those are big keys for him, and that's what he has to do anytime he touches the floor, and he's done a great job of that for us.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jamahl Mosley praises Bryce McGowens for his team-first approach, noting he has been excellent at guarding the best players and making the right plays to help the team win.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bryce McGowens"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Jamahl Mosley praises Bryce McGowens for his team-first playstyle and defensive effort over the last two games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:11",
+      "summary_phrase": "Jamahl Mosley on the defensive challenge of containing Luka Doncic",
+      "names_mentioned": [
+        "Luka Doncic",
+        "Ziaire Williams"
+      ],
+      "excerpt": "Luka can't have 45, 11 and 12, and then other people have 20s here, 14 there, 19 here.",
+      "quote": "Luka can't have 45, 11 and 12, and then other people have 20s here, 14 there, 19 here. If he's going to do that, we got to make him have to beat us, but not the others. We were trying to get the ball out of Luka's hands down the stretch. Ziaire Williams had big-time shots down the stretch as that ball is coming out of his hands. So you talk about somebody else beating you.",
+      "text_blocks": [],
+      "start_seconds": 131,
+      "end_seconds": 160,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Jamahl Mosley on the defensive game plan against Luka Doncic: If he is going to put up 45, 11, and 12, the team has to ensure others are not beating them. He credits Ziaire Williams for hitting big shots when the ball came out of Luka's hands.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic",
+          "Ziaire Williams"
+        ],
+        "teams": [
+          "NOP",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley explains the defensive strategy used to contain Luka Doncic and the impact of Ziaire Williams during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:25",
+      "summary_phrase": "Jamahl Mosley on evaluating Ziaire Williams' recent offensive performance",
+      "names_mentioned": [
+        "Ziaire Williams"
+      ],
+      "excerpt": "I'm going to sit down and watch it, just to see exactly the different opportunities.",
+      "quote": "I'm going to sit down and watch it, just to see exactly the different opportunities, the different timing of pass versus shot. I think we'll just continue to look at that and see what we can find within the game to create an easier flow for all of us. Especially in the fourth quarter, because there's times that it moves, it pops, we touch the paint, we spray it, we get open looks.",
+      "text_blocks": [],
+      "start_seconds": 145,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says he plans to review the film to evaluate Ziaire Williams' decision-making and timing, aiming to create better offensive flow in the fourth quarter.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ziaire Williams"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley discusses his plan to review game film to improve offensive flow and decision-making for Ziaire Williams and the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:31",
+      "summary_phrase": "Jamahl Mosley on coaching expectations for Dereck Lively II",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "Defensively, continue to be an anchor for our defense, protecting shots, protecting the rim.",
+      "quote": "When I talked to Dereck today, it was just continue to be aggressive. When you get it down there, go through a guy's chest. I think that's a big key for him there. And then the screening, we got to keep finding him in the pocket to go out and go open and finish. But more than anything, defensively, continue to be an anchor for our defense, protecting shots, protecting the rim, getting shots blocked at the rim so we can get out in transition and to get easy baskets.",
+      "text_blocks": [],
+      "start_seconds": 211,
+      "end_seconds": 246,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on Dereck Lively II: The focus is on being more aggressive, finishing through contact, and continuing to serve as the anchor for the team's defense at the rim.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Head coach Jamahl Mosley outlines his expectations for Dereck Lively II regarding aggression, screening, and defensive rim protection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:26",
+      "summary_phrase": "Jamahl Mosley on managing frustration after a tough loss",
+      "names_mentioned": [],
+      "excerpt": "I don't like losing. I don't think there's any other way for me to put it.",
+      "quote": "I don't like losing. I don't think there's any other way for me to put it. I don't. And you lose to a team that, when you talk about a scouting report, this is one of the slowest teams in the league, and they beat you with 28 fast-break points. That creates a level of frustration to say, 'We can be better,' and we have to be better.",
+      "text_blocks": [],
+      "start_seconds": 266,
+      "end_seconds": 292,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Jamahl Mosley is clearly frustrated after the loss, stating simply: I don't like losing. He emphasized that allowing 28 fast-break points to a slow-paced team is unacceptable.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley expresses his frustration regarding the team's defensive performance and failure to execute the scouting report against a slow-paced opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "RyyaRZcdzRQ",
+  "url": "https://www.youtube.com/watch?v=RyyaRZcdzRQ",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-03T05:14:12Z",
+  "duration_seconds": 491,
+  "processed_at": "2026-12-03T16:36:17Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

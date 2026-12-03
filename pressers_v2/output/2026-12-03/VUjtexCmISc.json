@@ -1,0 +1,146 @@
+{
+  "video_title": "Mitch Johnson on Dylan Harper's Performance Against the Raptors",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:12",
+      "summary_phrase": "Mitch Johnson on Dylan Harper's advanced skill set at age 20",
+      "names_mentioned": [
+        "Dylan Harper"
+      ],
+      "excerpt": "he's 20 years old, he's extremely advanced and elite with the basketball in his hands",
+      "quote": "We just saw it. He's 20 years old, he's extremely advanced and elite with the basketball in his hands in terms of his skill set, his processing, and just the ability to execute plays, whether that's a play call or just playing.",
+      "verbatim_original_language": "",
+      "start_seconds": 12,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mitch Johnson is high on Dylan Harper, calling the 20 year old extremely advanced and elite with the basketball in his hands regarding his skill set and processing.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan Harper"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the advanced skill set and basketball processing of Dylan Harper.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:46",
+      "summary_phrase": "Mitch Johnson on Dylan Harper's rare, innate finishing ability",
+      "names_mentioned": [
+        "Dylan Harper"
+      ],
+      "excerpt": "he has an innate ability to do that that I haven't seen except from a very select few",
+      "quote": "I can only explain what I see. He has an innate ability to do that that I haven't seen except from a very select few people that I sometimes hesitate to even say those names because it's pretty rare air. But he has shown an ability that feels like he may be in that very exclusive club.",
+      "verbatim_original_language": "",
+      "start_seconds": 46,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Mitch Johnson says Dylan Harper has an innate finishing ability that puts him in very rare air, noting he has shown skills that belong in a very exclusive club.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan Harper"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson comments on the rare and innate finishing ability displayed by Dylan Harper.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:17",
+      "summary_phrase": "Mitch Johnson critiques team's lack of defensive physicality against Raptors",
+      "names_mentioned": [],
+      "excerpt": "it was a pretty frustrating game. I thought that we weren't putting our energy into the right places",
+      "quote": "It was a pretty frustrating game. I thought that we weren't putting our energy into the right places in terms of defensive physicality, resistance on and off the basketball, game plan execution in terms of staying out on shot fakes, strong hand drives, and let a team that plays very physical and aggressive kind of dictate the tempo and set the tone.",
+      "verbatim_original_language": "",
+      "start_seconds": 77,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mitch Johnson expressed frustration with the Spurs defensive effort against the Raptors, saying the team failed to provide enough resistance and allowed the opponent to dictate the tempo.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson expresses frustration regarding the team's lack of defensive physicality and game plan execution against the Raptors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:41",
+      "summary_phrase": "Mitch Johnson praises Dylan Harper's offensive consistency despite foul trouble",
+      "names_mentioned": [
+        "Dylan Harper"
+      ],
+      "excerpt": "probably one of the most consistent things tonight was him offensively in terms of getting to spots",
+      "quote": "I thought he did a good job. I thought he was probably one of the most consistent things tonight was him offensively in terms of getting to spots with what not. I thought he got fouled quite a bit too and didn't get rewarded for it, and I thought he did a good job playing through that.",
+      "verbatim_original_language": "",
+      "start_seconds": 221,
+      "end_seconds": 233,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson praised Dylan Harper for his offensive consistency against the Raptors, noting that he played well through foul trouble and felt he was not rewarded for the contact he took.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan Harper"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson praises Dylan Harper for maintaining offensive consistency while playing through foul trouble.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "VUjtexCmISc",
+  "url": "https://www.youtube.com/watch?v=VUjtexCmISc",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-03T04:58:54Z",
+  "duration_seconds": 233,
+  "processed_at": "2026-12-03T16:36:54Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

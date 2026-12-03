@@ -1,0 +1,311 @@
+{
+  "video_title": "POSTGAME SOUND: ORLANDO MAGIC VS. DALLAS MAVERICKS | COACH SWEENEY, DA SILVA, & BANE",
+  "speakers_seen": [
+    "Coach Sweeney",
+    "Tristan da Silva",
+    "Jett Howard"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:05",
+      "summary_phrase": "Coach Sweeney on Orlando's second-half competitive response",
+      "names_mentioned": [
+        "Tristan da Silva",
+        "Franz Wagner",
+        "Paolo Banchero",
+        "Nikola Vucevic"
+      ],
+      "excerpt": "I thought our disposition, our competitive response when we did have some issues was really strong.",
+      "quote": "The second half, I thought our disposition to play tougher, to play more together, to compete regardless of what took place was really strong. We didn't even start the second half the way we wanted to, but I thought our disposition, our competitive response when we did have some issues was really strong. Tristan da Silva, first half, struggled at times. Second half, I think he was a plus-eight, really gave us a boost there. Franz, the way he closed the game, second half was strong. Paolo, you saw him able to impact the game in all these different areas. The stat sheet reflects that. And then guys like Tristan, how he performed in that second half as a screen setter, knocking down shots, and then defensively, collective unit. Vucevic gave us a long stretch there, really did a good job. So across the board, the performances, those guys had the disposition we wanted, and even when it didn't start the way we wanted it to, they did a good job of sticking with it and walking the game down.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 74,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney praised the Magic for their competitive response in the second half against Dallas, noting the team's ability to stick with it even when things did not start the way they wanted.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tristan da Silva",
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Nikola Vucevic"
+        ],
+        "teams": [
+          "ORL",
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Coach Sweeney discusses the team's second-half competitive response and individual player performances following the game against Dallas.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:06",
+      "summary_phrase": "Coach Sweeney on holding Dallas under 100 points",
+      "names_mentioned": [
+        "Dorian Finney-Smith",
+        "Kyrie Irving"
+      ],
+      "excerpt": "Going against two big-time players in Dorian Finney-Smith and obviously Kyrie Irving, an all-time, all-time great.",
+      "quote": "Holding them under 100 points, yeah, it was phenomenal. I thought the second half, 20 in the third, 20 in the fourth, and going against two big-time players in Dorian Finney-Smith and obviously Kyrie Irving, an all-time, all-time great. I thought we did a really good job of making it hard. You can't stop guys like that, but trying to make it difficult on those guys, and then just collectively our effort to get on the boards in the second half, I thought was great.",
+      "text_blocks": [],
+      "start_seconds": 66,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Sweeney credited the Magic defense for holding Dallas under 100 points, specifically highlighting the collective effort to make things difficult for Kyrie Irving and Dorian Finney-Smith.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dorian Finney-Smith",
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "ORL",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney reflects on the defensive effort required to hold the Dallas Mavericks under 100 points.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:38",
+      "summary_phrase": "Coach Sweeney on Tristan da Silva's elite shooting",
+      "names_mentioned": [
+        "Tristan da Silva"
+      ],
+      "excerpt": "He's an elite shooter and he can shoot it on the catch, he can shoot it on the move.",
+      "quote": "He's an elite shooter and he can shoot it on the catch, he can shoot it on the move, he can shoot it off the dribble, he can shoot it left to right, he can shoot it right to left. He can shoot it as a screen setter, all different ways. The list goes on with how well he can shoot the basketball. And then he's got the shooter's mindset. He's down and ready. If he misses one, which he didn't tonight, he's ready to take the next one. He's got a short memory and he's aggressive to hunt those shots when they're there for him.",
+      "text_blocks": [],
+      "start_seconds": 98,
+      "end_seconds": 139,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Coach Sweeney called Tristan da Silva an elite shooter, noting his ability to shoot off the catch, on the move, and off the dribble with a short memory and aggressive mindset.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tristan da Silva"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney praises the shooting versatility and mindset of Tristan da Silva.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tristan da Silva",
+      "timestamp": "04:31",
+      "summary_phrase": "Tristan da Silva on team energy and effort",
+      "names_mentioned": [
+        "Jett Howard"
+      ],
+      "excerpt": "Just our energy and effort, playing with some emotion out there and having fun.",
+      "quote": "Just our energy and effort, playing with some emotion out there and having fun. I think that's a big thing. Jett Howard really was adamant about it after the first quarter and obviously during halftime too, and the group responded.",
+      "text_blocks": [],
+      "start_seconds": 271,
+      "end_seconds": 286,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Tristan da Silva credited Jett Howard for being adamant about the team playing with more emotion and energy during the halftime break, which helped the group respond.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jett Howard"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tristan da Silva credits Jett Howard for emphasizing energy and effort during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tristan da Silva",
+      "timestamp": "05:01",
+      "summary_phrase": "Tristan da Silva on coaching staff and teammate trust",
+      "names_mentioned": [],
+      "excerpt": "I think just the trust that the coaching staff and and my teammates put into me.",
+      "quote": "I think just the trust that the coaching staff and my teammates put into me and shooting it with confidence, and then obviously working on the details every day, working on my shot every day, and trying to keep it as as consistent as possible, no matter what situation I'm in. It just feels good.",
+      "text_blocks": [],
+      "start_seconds": 301,
+      "end_seconds": 322,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tristan da Silva says the trust from the coaching staff and his teammates is the key to him shooting with confidence and maintaining consistency in his daily work.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Tristan da Silva discusses the importance of trust from the coaching staff and teammates in his shooting confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tristan da Silva",
+      "timestamp": "06:08",
+      "summary_phrase": "Tristan da Silva on team resilience and mental toughness",
+      "names_mentioned": [],
+      "excerpt": "I feel like it speaks volumes about the resilience that this group has and the mental toughness.",
+      "quote": "I feel like it speaks volumes about the resilience that this group has and the mental toughness that it takes to, especially in a game like this where you fall behind early and the game is kind of sluggish, you turn the ball over and the other team gets going a little bit, to drag yourself out of that mud and refocus, regroup, and take over the game ultimately. That speaks for itself.",
+      "text_blocks": [],
+      "start_seconds": 368,
+      "end_seconds": 396,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tristan da Silva says the Magic's ability to drag themselves out of the mud after a sluggish start and take over the game speaks volumes about the group's resilience and mental toughness.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Tristan da Silva comments on the team's resilience and mental toughness after a slow start to the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jett Howard",
+      "timestamp": "08:15",
+      "summary_phrase": "Jett Howard on the importance of taking care of the ball",
+      "names_mentioned": [],
+      "excerpt": "Took care of the ball. We knew they were going to be aggressive, gambling.",
+      "quote": "Took care of the ball. We knew they were going to be aggressive, gambling, and we didn't do a good enough job taking care of the ball. Two days off, we came in a little lethargic, I thought. I didn't think our energy was there till that second quarter. That's on me. Make sure that we're ready to play from the jump, but for the most part, how we played from the second quarter on was much better.",
+      "text_blocks": [],
+      "start_seconds": 495,
+      "end_seconds": 525,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jett Howard took responsibility for the team's lethargic start, saying he needs to make sure the group is ready to play from the jump after having two days off.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jett Howard reflects on the team's struggles with ball security and energy levels early in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jett Howard",
+      "timestamp": "09:11",
+      "summary_phrase": "Jett Howard on Tristan da Silva's development",
+      "names_mentioned": [
+        "Tristan da Silva"
+      ],
+      "excerpt": "I've been with him for almost two years now, and we compete in shooting drills.",
+      "quote": "I've been with him for almost two years now, and we compete in shooting drills, and you know, I get a chance to watch him work out and practice, and it's easy to see when somebody's going to be a good player just by how they approach the game, their consistency with their work, and he's consistent. He's in there and it's intentional every time he's in the gym, and when you work like that, you usually get results. So super happy for him, proud of him, he's playing great ball, he's really changing our team.",
+      "text_blocks": [],
+      "start_seconds": 551,
+      "end_seconds": 588,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jett Howard says Tristan da Silva is really changing the team, noting that his intentional approach in the gym and consistency in practice make it easy to see why he is becoming a good player.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tristan da Silva"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jett Howard discusses his observations of Tristan da Silva's work ethic and development over the past two years.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jett Howard",
+      "timestamp": "09:58",
+      "summary_phrase": "Jett Howard on learning the team's system",
+      "names_mentioned": [],
+      "excerpt": "I think it's just learning our system. We know our playstyle, we know where our shots are coming from.",
+      "quote": "I think it's just learning our system. We know our playstyle, we know where our shots are coming from. Our teammates have confidence in us, our coaching staff has confidence in us, and that's allowing us to step into them with rhythm and confidence.",
+      "text_blocks": [],
+      "start_seconds": 598,
+      "end_seconds": 615,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jett Howard says learning the team's system and knowing where shots are coming from has allowed him and his teammates to step into their shots with more rhythm and confidence.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jett Howard explains how understanding the team's system and playstyle contributes to player confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "B5-_NZMkXmM",
+  "url": "https://www.youtube.com/watch?v=B5-_NZMkXmM",
+  "channel_team": "Orlando Magic",
+  "published": "2026-12-03T04:32:55Z",
+  "duration_seconds": 712,
+  "processed_at": "2026-12-03T16:37:38Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

@@ -1,0 +1,419 @@
+{
+  "video_title": "Head Coach Jordan Ott Postgame Media Availability | 12-2-26",
+  "speakers_seen": [
+    "Jordan Ott"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:09",
+      "summary_phrase": "Jordan Ott on the Suns' defensive pressure and offensive rhythm",
+      "names_mentioned": [],
+      "excerpt": "It always starts with defense and I don't want to ever skip that fact.",
+      "quote": "It always starts with defense and I don't want to ever skip that fact. I just thought our pressure was great from the jump. It was a little clunky at times offensively, throwing the ball all over the place. We just can't waste possessions, but I thought we were able to flip the script as soon as we do turn that over and have a semi-bad possession, we were able to still keep our defensive mindset and our focus.",
+      "verbatim_original_language": "",
+      "start_seconds": 9,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the Suns defensive focus: It always starts with defense and I dont want to ever skip that fact. I just thought our pressure was great from the jump.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Head coach Jordan Ott discusses the team's defensive intensity and offensive rhythm following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:52",
+      "summary_phrase": "Jordan Ott on Collin Gillespie's defensive impact in his first start",
+      "names_mentioned": [
+        "Collin Gillespie"
+      ],
+      "excerpt": "He set the tone there defensively, he's always been trying to make the right play.",
+      "quote": "He set the tone there defensively, he's always been trying to make the right play. And then we're going to continue to get him out of his comfort zone and keep pushing him to be more aggressive offensively. He's added so many things even in the summer that we know we can unlock and keep growing.",
+      "verbatim_original_language": "",
+      "start_seconds": 52,
+      "end_seconds": 74,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jordan Ott on Collin Gillespie: He set the tone there defensively. Were going to continue to get him out of his comfort zone and keep pushing him to be more aggressive offensively.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Collin Gillespie"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott evaluates Collin Gillespie's performance and defensive impact in his first start for the Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Ott",
+      "timestamp": "01:13",
+      "speakers": [
+        "Unidentified reporter",
+        "Jordan Ott"
+      ],
+      "summary_phrase": "Jordan Ott on the Suns' ball movement and high-quality shot selection",
+      "names_mentioned": [
+        "Dwayne"
+      ],
+      "excerpt": "It doesn't matter if it's early in the clock or late in the clock, you're just searching for a high-quality shot.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Coach, when you just look at how the offense moved the ball, you mentioned obviously the assists, what's standing out as far as the manner in which and how you guys got the assists tonight?"
+        },
+        {
+          "speaker": "Jordan Ott",
+          "text": "Dwayne's like, it doesn't matter if it's early in the clock or late in the clock, you're just searching for a high-quality shot. At times when the ball is moving, there's a little bit more rhythm and flow to it. But again, we'd love those possessions that have zero pass possessions if we can just go get a layup. So, I thought at times in the half-court we really did move it. The thing again tonight was the pick-and-roll defense that they played was more aggressive on Booker, so then they put two on the ball and we were able to find closeouts on that backside."
+        }
+      ],
+      "start_seconds": 73,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the Suns offense: It doesnt matter if its early in the clock or late in the clock, youre just searching for a high-quality shot.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott explains the team's offensive ball movement and how they handled defensive pressure on Devin Booker.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Ott",
+      "timestamp": "02:27",
+      "summary_phrase": "Jordan Ott on Cam Johnson's double-double and defensive growth",
+      "names_mentioned": [
+        "Cam Johnson",
+        "DJ"
+      ],
+      "excerpt": "That's an All-Star center that he has to go against.",
+      "quote": "We continue to talk about defensive rebounding but the offensive glass and then just his compete battle. That's an All-Star center that he has to go against. It's easy to say to him, hey, he's going to get to his left hand and then you go for a pump fake and then you go for another pump fake. Those are good lessons that he's learning on the fly.",
+      "verbatim_original_language": "",
+      "start_seconds": 147,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jordan Ott on Cam Johnson: Its easy to say to him, hey, hes going to get to his left hand and then you go for a pump fake and then you go for another pump fake. Those are good lessons that hes learning on the fly.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cam Johnson"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses Cam Johnson's performance, specifically his rebounding and defensive growth against an opposing center.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordan Ott",
+      "timestamp": "02:58",
+      "summary_phrase": "Jordan Ott on defensive intensity and the 'wear down' effect",
+      "names_mentioned": [],
+      "excerpt": "We want guys to come in the building and feel as soon as that ball is jumped.",
+      "quote": "We want guys to come in the building and feel as soon as that ball is jumped, there's going to be someone on them, especially a guy like that at the top of the scouting report.",
+      "verbatim_original_language": "",
+      "start_seconds": 178,
+      "end_seconds": 192,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott on defensive intensity: We want guys to come in the building and feel as soon as that ball is jumped, theres going to be someone on them.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott describes the defensive mindset he wants his players to maintain throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:30",
+      "summary_phrase": "Jordan Ott on the importance of off-ball movement and screening",
+      "names_mentioned": [
+        "Goody",
+        "Gillespie",
+        "Devin",
+        "Ryan",
+        "Book",
+        "Luke"
+      ],
+      "excerpt": "Some of those things just organically happen when everyone has the right intent to be sacrificial.",
+      "quote": "A lot of the guard-guard screens that you're seeing from Goody and Gillespie in particular with Devin felt like they stood out today. Some of those things just organically happen when everyone has the right intent to be sacrificial. And sometimes that's Book screening for Ryan Dunn and then Book made the one extra to Luke. So, those are things that we'll continue to try with our half-court offense just to keep it from stagnating.",
+      "verbatim_original_language": "",
+      "start_seconds": 210,
+      "end_seconds": 239,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott on team chemistry: Some of those things just organically happen when everyone has the right intent to be sacrificial.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Collin Gillespie",
+          "Devin Booker",
+          "Ryan Dunn"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott highlights the importance of off-ball movement and screening actions involving specific players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jordan Ott",
+      "timestamp": "04:27",
+      "summary_phrase": "Jordan Ott on Cam Johnson's vertical spacing and shooting development",
+      "names_mentioned": [
+        "Cam Johnson"
+      ],
+      "excerpt": "His vertical spacing, his ability to finish, catch-finish, which he's taken steps with and then the free throws.",
+      "quote": "Obviously it's a little bit their pick-and-roll coverage, but that's just trust developing over time. And that's a place where we have struggled. Last year we did, this year to start I think we're bottom five in hitting a roller. His vertical spacing, his ability to finish, catch-finish, which he's taken steps with and then the free throws, all of it equates to higher quality shots is what we're seeking.",
+      "verbatim_original_language": "",
+      "start_seconds": 267,
+      "end_seconds": 294,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on offensive development: Were bottom five in hitting a roller. His vertical spacing, his ability to finish, catch-finish, all of it equates to higher quality shots is what were seeking.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cam Johnson"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses the development of Cam Johnson's vertical spacing and his role in the pick-and-roll offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jordan Ott",
+      "timestamp": "05:03",
+      "summary_phrase": "Jordan Ott on Dylan's technical foul and maintaining composure",
+      "names_mentioned": [
+        "Dylan"
+      ],
+      "excerpt": "Need his edge, go to it. Don't crossover. We felt that last year.",
+      "quote": "That'll be talked about as his teammates try to hit him there. It's always the same. Need his edge, go to it. Don't crossover. We felt that last year, even in the game that he had to sit out. Yeah, we don't want that to happen.",
+      "verbatim_original_language": "",
+      "start_seconds": 303,
+      "end_seconds": 321,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jordan Ott on Dylan's technical foul: Need his edge, go to it. Dont crossover. We felt that last year, even in the game that he had to sit out. Yeah, we dont want that to happen.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan Windler"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott addresses a technical foul committed by Dylan Windler and the need for him to maintain composure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jordan Ott",
+      "timestamp": "05:35",
+      "summary_phrase": "Jordan Ott on the rotation strategy involving Cam Johnson and Josh Green",
+      "names_mentioned": [
+        "Cam Johnson",
+        "Green"
+      ],
+      "excerpt": "Everyone has elite skills, their superpowers that we talk a lot about.",
+      "quote": "I think that's kind of what we're trying to figure out, it's like the whole grouping in general. Everyone has elite skills, their superpowers that we talk a lot about. How it all meshes together. We've tried some of that, starting the second quarter with some of those guys that start the game. We'll continue to tinker around. That's why it's nice to have these three days to really try to hammer some stuff out and then get some reps even in practice that we can see and try to come up with a clear picture coming out of it.",
+      "verbatim_original_language": "",
+      "start_seconds": 335,
+      "end_seconds": 373,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on rotation tinkering: Everyone has elite skills, their superpowers that we talk a lot about. How it all meshes together. We'll continue to tinker around.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cam Johnson",
+          "Josh Green"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jordan Ott explains the ongoing process of determining the team's rotation and how different players mesh together.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jordan Ott",
+      "timestamp": "06:17",
+      "summary_phrase": "Jordan Ott on managing player egos and team chemistry",
+      "names_mentioned": [
+        "Jaylen"
+      ],
+      "excerpt": "We need everyone, every night. You never know whose night it's going to be.",
+      "quote": "We need everyone, every night. You never know whose night it's going to be. We'll continue to stay on it, stack these days day-by-day, and I'm excited for the next three days of practice.",
+      "verbatim_original_language": "",
+      "start_seconds": 377,
+      "end_seconds": 390,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jordan Ott on team mindset: We need everyone, every night. You never know whose night its going to be.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott speaks about the importance of team chemistry and managing player contributions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Jordan Ott",
+      "timestamp": "06:56",
+      "summary_phrase": "Jordan Ott on Ryan Dunn's injury status",
+      "names_mentioned": [
+        "Ryan"
+      ],
+      "excerpt": "It looked like he was all right afterwards. It was the back there on that fall.",
+      "quote": "It looked like he was all right afterwards. It was the back there on that fall. Again, I think you talk about stacking days, that guy has stacked days and every time he's on the court he impacts us positively. So, he's heading in the right direction, these three days will be good for him.",
+      "verbatim_original_language": "",
+      "start_seconds": 416,
+      "end_seconds": 437,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Jordan Ott on Ryan Dunn: It looked like he was all right afterwards. It was the back there on that fall. He is heading in the right direction.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ryan Dunn"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jordan Ott provides an update on Ryan Dunn's status after he took a fall during the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Jordan Ott",
+      "timestamp": "07:23",
+      "summary_phrase": "Jordan Ott on building team relationships in high-stakes environments",
+      "names_mentioned": [
+        "Dwayne"
+      ],
+      "excerpt": "When you're in these high-stakes environments, you want to have incredible relationships built before something comes up.",
+      "quote": "When you're in these high-stakes environments, you want to have incredible relationships built before something comes up. And yes, we had a little rough patch, but I think being consistent across those days, our staff and continue to just build, build and celebrate some of the good things and teach and have honest conversations on the back that can't be just one day. It can't be just 24 hours. So, just doing that every single day, they know where you're coming from. We have the right intent in that locker room and we'll keep building.",
+      "verbatim_original_language": "",
+      "start_seconds": 443,
+      "end_seconds": 480,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott on team culture: When youre in these high-stakes environments, you want to have incredible relationships built before something comes up.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses the importance of building consistent relationships and communication within the team locker room.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "nBVqOK_Ej_g",
+  "url": "https://www.youtube.com/watch?v=nBVqOK_Ej_g",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-03T06:33:00Z",
+  "duration_seconds": 495,
+  "processed_at": "2026-12-03T16:35:27Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

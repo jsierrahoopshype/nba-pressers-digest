@@ -1,0 +1,113 @@
+{
+  "video_title": "Hawks vs. Pacers Postgame Press Conference: Dyson Daniels",
+  "speakers_seen": [
+    "Dyson Daniels"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dyson Daniels",
+      "timestamp": "00:15",
+      "summary_phrase": "Dyson Daniels on his aggressive approach against the Pacers",
+      "names_mentioned": [],
+      "excerpt": "It wasn't prioritizing scoring, it was just prioritizing being aggressive.",
+      "quote": "It wasn't prioritizing scoring, it was just prioritizing being aggressive. I can't shoot one shot in the game, play 35 minutes or whatever, I got to be better than that. It was just about being aggressive, trying to, whether that's getting in the paint, finding my teammates, getting to my spot, getting to the free-throw line, whatever it is, just trying to be a bit more aggressive.",
+      "verbatim_original_language": "",
+      "start_seconds": 15,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dyson Daniels on his offensive mindset against the Pacers: It was not prioritizing scoring, it was just prioritizing being aggressive. I can not shoot one shot in the game, play 35 minutes or whatever, I got to be better than that.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Dyson Daniels discusses his personal approach to being aggressive on the court during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dyson Daniels",
+      "timestamp": "00:43",
+      "summary_phrase": "Dyson Daniels on the Pacers' transition offense and defensive communication",
+      "names_mentioned": [],
+      "excerpt": "They destroyed us in transition. They just got out and ran.",
+      "quote": "They destroyed us in transition. They just got out and ran. I feel like we've been really good in the half-court defensively, but I feel that's how teams might try to exploit us, is to get out and run a little bit, throw the ball ahead. That's what they did. They got it out quick, they kicked it ahead. In that third quarter, they came out and they were really prioritizing getting the ball, getting early shots, getting it off the rim, whatever it may be. So, we got to be better in transition defensively, we got to mark the ball so that they can't fly up and down the court. We just got to communicate better, we had a lot of miscommunications tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 43,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Dyson Daniels says the Pacers destroyed the Hawks in transition. He notes the team needs to communicate better defensively and mark the ball to stop teams from flying up and down the court.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Dyson Daniels explains the defensive struggles the Hawks faced against the Pacers in transition.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dyson Daniels",
+      "timestamp": "01:25",
+      "summary_phrase": "Dyson Daniels on his role as a screener for Jalen Johnson",
+      "names_mentioned": [
+        "Jalen Johnson"
+      ],
+      "excerpt": "I am in a lot of screening actions as a guard.",
+      "quote": "I am in a lot of screening actions as a guard. Depending on how they're playing me is kind of how I screen. If they're really far off, it's about getting cracks, getting guys looks. If they're up in shows and golds and switches, it's about getting out quick, getting in the roll and stuff like that. And then sometimes it's about peeling as well. Just knowing which screen to do at which time, I feel like I'm starting to learn that a little more. And I think playing with Jalen Johnson, he loves to find me over the top and stuff. So, just trying to figure out ways to get in those situations more. I take pride in my screening and just knowing how they're guarding me, how I how I screen is going to be different every night.",
+      "verbatim_original_language": "",
+      "start_seconds": 85,
+      "end_seconds": 139,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dyson Daniels says he takes pride in his screening as a guard. He is working on reading how defenses play him and finding ways to get into those situations more while playing alongside Jalen Johnson.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Johnson"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dyson Daniels describes his role as a screener and his chemistry with teammate Jalen Johnson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "XISh29txjDY",
+  "url": "https://www.youtube.com/watch?v=XISh29txjDY",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-03T04:39:47Z",
+  "duration_seconds": 158,
+  "processed_at": "2026-12-03T16:37:19Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}

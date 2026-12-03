@@ -1,0 +1,189 @@
+{
+  "video_title": "Dusty May Postgame Interview | Dallas Mavericks vs. Orlando Magic",
+  "speakers_seen": [
+    "Dusty May"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:04",
+      "summary_phrase": "Dusty May on the team's inability to overcome three-point shooting",
+      "names_mentioned": [
+        "Da Silva",
+        "Bane"
+      ],
+      "excerpt": "when you have the plus-10 from the three-point line in this league, it's tough to overcome that",
+      "quote": "Disappointed. We're disappointed that we weren't able to come out here with the win tonight, but we competed at a high level and just lost our shooters and credited to Da Silva and Bane and those guys. They made big ones and on the other end, when you have the plus-10 from the three-point line in this league, it's tough to overcome that. We just got to find a way to come in here, get a little bit better tomorrow, and then be ready to compete on Friday night versus the Spurs.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on the loss to Orlando: When you are minus 10 from the three point line in this league it is tough to overcome that",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tristan da Silva",
+          "Desmond Bane"
+        ],
+        "teams": [
+          "DAL",
+          "ORL",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the team's loss and the impact of the opponent's three-point shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "00:37",
+      "summary_phrase": "Dusty May on the team's interior scoring and paint touches",
+      "names_mentioned": [
+        "Cade Cunningham"
+      ],
+      "excerpt": "it's tough to turn down paint touch kick-out threes",
+      "quote": "We just in our own way, encourage the guys to keep getting to the rim, stay aggressive. I'm going to have to look at the film, but I felt like Cade got 28 and 10 when there's 8 or 10 feet in the paint on a lot of his drives. He's finding the space and finding a way. It's tough to turn down paint touch kick-out threes and so if we can't make those in this league, then it's going to be tough to win on a nightly basis. We don't overthink it, we don't overtalk about it. Obviously, we want certain guys shooting as much as possible, but we were encouraging them to continue getting to the rim as much as possible.",
+      "verbatim_original_language": "",
+      "start_seconds": 37,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May on the offensive struggles: If we cannot make paint touch kick out threes in this league then it is going to be tough to win on a nightly basis",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cade Cunningham"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May evaluates the team's interior scoring and Cade Cunningham's performance in the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "01:19",
+      "summary_phrase": "Dusty May on the technical foul call as a momentum changer",
+      "names_mentioned": [
+        "Cade Cunningham"
+      ],
+      "excerpt": "it was definitely a turning point and a momentum changer",
+      "quote": "Yeah, I don't know what the finding is in the NBA, but it was definitely a turning point and a momentum changer. You have that type of lead and then I didn't see what happened, but I think it's the first one we've seen this year, so obviously not great timing for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 79,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dusty May admitted the technical foul call was a turning point and momentum changer in the loss to the Magic",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May comments on a technical foul that shifted the momentum of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "01:44",
+      "summary_phrase": "Dusty May on defensive coverage against corner threes",
+      "names_mentioned": [
+        "Franz Wagner",
+        "Da Silva"
+      ],
+      "excerpt": "we definitely didn't want to allow Da Silva open corner threes",
+      "quote": "No, we definitely didn't want to allow Da Silva open corner threes. He does a great job of relocating and they were getting to their spots and they were incredibly patient down there. They found the seams and they knocked them down. But no, definitely not the game plan to let Da Silva buy three late like that. Just mistakes on our part.",
+      "verbatim_original_language": "",
+      "start_seconds": 104,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on the defensive breakdown: It was definitely not the game plan to let Da Silva have open corner threes late like that",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tristan da Silva"
+        ],
+        "teams": [
+          "DAL",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Dusty May explains the defensive failure to contain Tristan da Silva on corner three-point attempts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "02:35",
+      "summary_phrase": "Dusty May on rotation decisions and player substitution patterns",
+      "names_mentioned": [
+        "PJ Washington"
+      ],
+      "excerpt": "I do wish we would have found some minutes for him",
+      "quote": "There's a number of decisions with every substitution pattern. I'd rather not go into specifics, but in hindsight, when you lose a game, you question every decision and you're resulting. I do wish we would have found some minutes for him. PJ was playing well the majority of the game and that's typically who he subs in for. To be honest, I didn't think we got enough rest enough minutes either. He was playing well and so just the way the game was going, we went with the starters longer than usual.",
+      "verbatim_original_language": "",
+      "start_seconds": 155,
+      "end_seconds": 189,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on his rotation decisions: When you lose a game you question every decision and you are resulting",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "PJ Washington"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dusty May addresses his rotation decisions and the choice to keep starters on the floor longer than usual.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "7vkWbj1i0wk",
+  "url": "https://www.youtube.com/watch?v=7vkWbj1i0wk",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-03T04:42:08Z",
+  "duration_seconds": 189,
+  "processed_at": "2026-12-03T16:37:18Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

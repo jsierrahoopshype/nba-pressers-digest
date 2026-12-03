@@ -1,0 +1,290 @@
+{
+  "video_title": "Philadelphia 76ers Postgame Media Availability 🎙️ | Tacko Fall | 12.02.26",
+  "speakers_seen": [
+    "Tacko Fall"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tacko Fall",
+      "timestamp": "00:11",
+      "summary_phrase": "Tacko Fall on seizing rotation opportunities and contributing to the team",
+      "names_mentioned": [],
+      "excerpt": "When these opportunities come, it's just about seizing them and help the team as much as possible.",
+      "quote": "It means a lot. That's really all you want. Putting in a lot of work. God gave me this opportunity for a reason and I feel like I'm ready. So when these opportunities come, it's just about seizing them and help the team as much as possible.",
+      "verbatim_original_language": "",
+      "start_seconds": 11,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tacko Fall on his recent rotation minutes: God gave me this opportunity for a reason and I feel like I am ready. When these opportunities come it is just about seizing them and helping the team as much as possible.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Tacko Fall discusses his mindset regarding seizing rotation opportunities and contributing to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tacko Fall",
+      "timestamp": "00:41",
+      "summary_phrase": "Tacko Fall on the importance of game reps for defensive improvement",
+      "names_mentioned": [],
+      "excerpt": "The more games, the more reps we get, people start to realize all you got to do.",
+      "quote": "It's just more reps, especially for me. I missed a lot of time in the beginning of the season. So the more games, the more reps we get, people start to realize all you got to do is just funnel everything towards the pain and just let me do my job. As the more games we play, the more guys is going to get comfortable and it requires a lot of effort, especially from the guys in the perimeter. We have a lot of guys that are very athletic and very quick and it makes my job even easier.",
+      "verbatim_original_language": "",
+      "start_seconds": 41,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tacko Fall says the key to his defensive impact is teammates funneling players toward the paint: The more games we play the more guys are going to get comfortable and it requires a lot of effort from the guys on the perimeter.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Tacko Fall explains how increased game reps help his teammates adjust to his defensive presence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tacko Fall",
+      "timestamp": "01:21",
+      "summary_phrase": "Tacko Fall on his mindset during career-high scoring performance",
+      "names_mentioned": [],
+      "excerpt": "I don't really try to pay attention to that. I just try to make plays.",
+      "quote": "I don't really try to pay attention to that. I just try to make plays when they are available. I saw the opportunity and I just went for it.",
+      "verbatim_original_language": "",
+      "start_seconds": 81,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tacko Fall on his mindset during his career high scoring night: I do not really try to pay attention to that. I just try to make plays when they are available. I saw the opportunity and I just went for it.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Tacko Fall describes his approach to scoring opportunities during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tacko Fall",
+      "timestamp": "01:44",
+      "summary_phrase": "Tacko Fall on defensive strategy against Nikola Jokic",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "Use my size as much as possible. I'm the tallest guy in the NBA.",
+      "quote": "Use my size as much as possible. I'm the tallest guy in the NBA. I pretty much think I hold a lot of the records as far as length too. So just be me, be big out there, try to make his life as hard as possible. It's Nikola Jokic, he's a great player. So just be me and try to be as big as possible and bother him as much as possible.",
+      "verbatim_original_language": "",
+      "start_seconds": 104,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Tacko Fall on his defensive strategy against Nikola Jokic: Use my size as much as possible. I am the tallest guy in the NBA. Just be me, be big out there, and try to make his life as hard as possible.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "PHI",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Tacko Fall discusses his defensive strategy for playing against Nikola Jokic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tacko Fall",
+      "timestamp": "02:21",
+      "summary_phrase": "Tacko Fall on Nick Nurse's early implementation of zone defense",
+      "names_mentioned": [
+        "Nick Nurse"
+      ],
+      "excerpt": "Nick is a great coach. That's something that I guess he picked up very early.",
+      "quote": "Nick is a great coach. That's something that I guess he picked up very early. We used to come in every week before training camp and have some good runs and that's when he implemented it. It looked pretty good back then, so I guess he saw it and he's like, 'Maybe we got something here,' and just kept working on it.",
+      "verbatim_original_language": "",
+      "start_seconds": 141,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tacko Fall says Nick Nurse started implementing the Sixers zone defense during training camp runs: It looked pretty good back then, so I guess he saw it and was like maybe we got something here and just kept working on it.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nick Nurse"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tacko Fall explains how Nick Nurse implemented the team's zone defense during training camp.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tacko Fall",
+      "timestamp": "03:06",
+      "summary_phrase": "Tacko Fall on the unique challenge of catching high lobs",
+      "names_mentioned": [
+        "V.J. Edgecombe"
+      ],
+      "excerpt": "A lot of times I catch the ball and I'm at rim level.",
+      "quote": "It's weird because a lot of times I catch the ball and I'm at rim level. So a lot of lobs, they have to throw it really, really high for me to feel like I have to jump to go get it. Or else it's like I can just catch the ball with my feet on the ground. And with V.J. Edgecombe, we're talking about it. He's like, 'I just throw it up there.' And I tell the guys a lot, it's like, when Victor Wembanyama first came into the league, guys weren't used to playing with somebody that size. And now they realize all you got to do is just throw it by the rim and he will do the rest. And I feel like it's kind of the same with me.",
+      "verbatim_original_language": "",
+      "start_seconds": 186,
+      "end_seconds": 237,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Tacko Fall on the unique challenge of throwing him lobs: A lot of times I catch the ball and I am at rim level. I tell the guys all you have to do is just throw it by the rim and I will do the rest.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "V.J. Edgecombe",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "PHI",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tacko Fall discusses the unique challenge of catching lobs due to his height compared to other players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Tacko Fall",
+      "timestamp": "04:25",
+      "summary_phrase": "Tacko Fall on the team's professional mindset and staying ready",
+      "names_mentioned": [],
+      "excerpt": "Mentally, we have professionals. Guys that come in regardless of whether we're going to play or not.",
+      "quote": "Mentally, we have professionals. Guys that come in regardless of whether we're going to play or not, coming in in the gym and do the work that they're supposed to do. And like you say, in this business, you just never know when your opportunity is going to show. So you always got to be prepared physically and be prepared mentally. And for me, that's really what I've tried to focus on. Especially now I'm older, right? So there's a lot of things that I understand now. I probably didn't understand when I in my younger days in the league and my time away has made me realize a lot of that. And I'm very grateful like I say that God has given me this opportunity again to come and produce here.",
+      "verbatim_original_language": "",
+      "start_seconds": 265,
+      "end_seconds": 316,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tacko Fall on his growth as a veteran: There are a lot of things that I understand now that I probably did not understand in my younger days in the league. My time away has made me realize a lot of that.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Tacko Fall reflects on the importance of maintaining a professional mindset and staying ready for opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Tacko Fall",
+      "timestamp": "05:11",
+      "summary_phrase": "Tacko Fall on the defensive impact of his rim presence",
+      "names_mentioned": [],
+      "excerpt": "I'm very rare, right? So it's not like guys play against someone my size night in, night out.",
+      "quote": "I'm very rare, right? So it's not like guys play against someone my size night in, night out. So when I get on the court it's like, 'Oh wow, you're growing in the rim and you see my hands there.' That's normal. And for me, I just want to go out there and make sure that defensively I'm as impactful as possible.",
+      "verbatim_original_language": "",
+      "start_seconds": 311,
+      "end_seconds": 335,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Tacko Fall on his defensive presence: I am very rare. It is not like guys play against someone my size night in and night out. When I get on the court it is like oh wow, you are growing in the rim.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Tacko Fall discusses the defensive impact of his unique size on opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Tacko Fall",
+      "timestamp": "06:04",
+      "summary_phrase": "Tacko Fall on the Philadelphia fan base's support",
+      "names_mentioned": [],
+      "excerpt": "The fact that they appreciate me and appreciate my talent, it means the world.",
+      "quote": "It has and it means a lot. The fact that they appreciate me and appreciate my talent, it means the world and I can feel it. I can feel it every time I step on the court. I can feel it even just being around the city. It's been amazing. They've shown me really nothing but love since I got to Philly and I want them to know that I see it and I'm very appreciative of it.",
+      "verbatim_original_language": "",
+      "start_seconds": 364,
+      "end_seconds": 394,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 4,
+      "social_post": "Tacko Fall on the Philadelphia fan base: The fact that they appreciate me and appreciate my talent means the world. They have shown me nothing but love since I got to Philly and I want them to know that I see it.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Tacko Fall expresses his appreciation for the support he has received from Philadelphia fans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "_PJoD6eNi4Q",
+  "url": "https://www.youtube.com/watch?v=_PJoD6eNi4Q",
+  "channel_team": "Philadelphia 76ers",
+  "published": "2026-12-03T14:35:53Z",
+  "duration_seconds": 414,
+  "processed_at": "2026-12-03T16:34:40Z",
+  "run_id": "2026-12-03T1632Z-14utc",
+  "is_one_off": false
+}
