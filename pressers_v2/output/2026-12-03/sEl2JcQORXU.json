@@ -1,0 +1,174 @@
+{
+  "video_title": "What to expect from Steph Curry’s long-awaited Warriors return | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Dalton Johnson",
+    "Monte Poole"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Monte Poole",
+      "speakers": [
+        "Unidentified reporter",
+        "Monte Poole"
+      ],
+      "timestamp": "00:07",
+      "summary_phrase": "Warriors' realistic expectations without Steph Curry",
+      "names_mentioned": [
+        "Steph Curry",
+        "Jimmy",
+        "Moses"
+      ],
+      "excerpt": "If they can just stay a few games above 500 until Jimmy and Moses get back",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What do you think about Steph Curry getting to the point where he can now scrimmage with the Warriors on Friday and Saturday?"
+        },
+        {
+          "speaker": "Monte Poole",
+          "text": "It is going to help them. Obviously going to be a better team, but this team is still they were on pace to win 59 games before Steph went down. Come on, was that realistic? No. So, back to the beginning of the season, what did we say though? If they can just stay a few games above 500 until Jimmy and Moses get back, they will probably be okay."
+        }
+      ],
+      "start_seconds": 7,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Monte Poole on the Warriors outlook: The team was on pace for 59 wins before Steph Curry went down, but that was never realistic. The goal remains staying above 500 until the roster is fully healthy.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Monte Poole discusses the impact of Stephen Curry returning to practice and the team's performance during his absence.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dalton Johnson",
+      "speakers": [
+        "Dalton Johnson",
+        "Monte Poole",
+        "Dalton Johnson"
+      ],
+      "timestamp": "01:20",
+      "summary_phrase": "Warriors' over-reliance on Steph Curry's offensive production",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "They can only score and win in one way right now. They're still so Steph dependent",
+      "text_blocks": [
+        {
+          "speaker": "Dalton Johnson",
+          "text": "He is a savior, but he cannot be the savior of all saviors at the same time. I think about the fact though, Monte, that they are 11 and 10 now, they are guaranteed to be at least a 500 team by the time that he is back is huge. Like that Boston win feels even more monumental than that. No matter how ugly that game was, the fact that they beat the Celtics I think was huge without Steph Curry."
+        },
+        {
+          "speaker": "Monte Poole",
+          "text": "I agree."
+        },
+        {
+          "speaker": "Dalton Johnson",
+          "text": "But yeah, I mean you look at just the game against the Jazz and they're still they can only score and win in one way right now. They're still so Steph dependent offensively and then it is, okay, well, hopefully our three-pointers just keep going down. And we saw in that Jazz game, if you don't make an adjustment, it is going to bite you in the butt eventually."
+        }
+      ],
+      "start_seconds": 80,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dalton Johnson notes the Warriors are still too dependent on Steph Curry offensively. If the three-pointers stop falling, the team lacks the playmakers to win in other ways.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW",
+          "BOS",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Dalton Johnson and Monte Poole discuss the Warriors' reliance on Stephen Curry and the significance of recent wins against Boston and Utah.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dalton Johnson",
+      "speakers": [
+        "Dalton Johnson",
+        "Monte Poole",
+        "Dalton Johnson"
+      ],
+      "timestamp": "02:22",
+      "summary_phrase": "Warriors' inability to make in-game adjustments",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "How aren't they able to make an in-game adjustment and that is the difference that Steph does make",
+      "text_blocks": [
+        {
+          "speaker": "Dalton Johnson",
+          "text": "I mean how aren't they able to make an in-game adjustment and that is the difference that Steph does make though at the same time where he puts the pressure on the defense. It is gravity. It is actually being like, hey, maybe I will drive a little bit and dribble and see what I can do after that. The Warriors just don't have those playmakers. They don't have the guys that beat you off the dribble."
+        },
+        {
+          "speaker": "Monte Poole",
+          "text": "That is true."
+        },
+        {
+          "speaker": "Dalton Johnson",
+          "text": "So, he can't patch every single hole. He can't. But man, it just seems like what a difference it is going to make also too."
+        }
+      ],
+      "start_seconds": 142,
+      "end_seconds": 182,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dalton Johnson highlights the Warriors lack of playmakers who can beat defenders off the dribble, noting that Steph Curry's gravity is the only thing that consistently puts pressure on opposing defenses.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dalton Johnson explains how Stephen Curry provides offensive gravity and playmaking that the rest of the Warriors roster currently lacks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "default",
+  "format": "ytq-1",
+  "video_id": "sEl2JcQORXU",
+  "url": "https://www.youtube.com/watch?v=sEl2JcQORXU",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-03T21:03:18Z",
+  "duration_seconds": 184,
+  "processed_at": "2026-12-04T02:03:00Z",
+  "run_id": "2026-12-04-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
