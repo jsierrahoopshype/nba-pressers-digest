@@ -1,0 +1,182 @@
+{
+  "video_title": "Klay Thompson Post-Game Interview vs Wizards | 12/03/2026",
+  "speakers_seen": [
+    "Klay Thompson",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Klay Thompson",
+      "timestamp": "00:09",
+      "summary_phrase": "Klay Thompson on his slow start and second-half turnaround",
+      "names_mentioned": [],
+      "excerpt": "I was really tight in that first half. Once I got to halftime, I got to settle my nerves.",
+      "quote": "I was really tight in that first half. Once I got to halftime, I got to settle my nerves. It was just basketball in the second half and it was a huge milestone for myself. This is something I never even could have dreamt of when I was 18 years old. To do it in this uniform is just poetic justice.",
+      "verbatim_original_language": "",
+      "start_seconds": 9,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Klay Thompson on his second half turnaround after a slow start: It was just basketball in the second half and it was a huge milestone for myself. This is something I never even could have dreamt of when I was 18 years old.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Klay Thompson reflects on his performance and personal milestones following the game against the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Klay Thompson",
+      "timestamp": "00:39",
+      "summary_phrase": "Klay Thompson credits the bench for the win over Wizards",
+      "names_mentioned": [],
+      "excerpt": "For our bench to carry us over the top like they did tonight, I'm very grateful.",
+      "quote": "It is so much better and I have so much respect for what our bench did. As starters, we were just in a funk throughout the game, but for our bench to carry us over the top like they did tonight, I'm very grateful for that.",
+      "verbatim_original_language": "",
+      "start_seconds": 39,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Klay Thompson credits the bench for the win over the Wizards: As starters we were just in a funk throughout the game but for our bench to carry us over the top like they did tonight I am very grateful for that.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "WAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Klay Thompson discusses the contribution of the bench players in the win against the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Klay Thompson",
+      "timestamp": "01:08",
+      "summary_phrase": "Klay Thompson on Brandin Podziemski's bright future",
+      "names_mentioned": [
+        "Brandin Podziemski"
+      ],
+      "excerpt": "Very bright future, Brandin Podziemski. He's still out here playing at a high level.",
+      "quote": "Very bright future, Brandin Podziemski. He is still out here playing at a high level and despite everything going on, I'm still very hungry. I want to win another championship. I know it's a long way to go, but we'll roll with the third, second in the playoffs, so it's a big milestone to be where we are.",
+      "verbatim_original_language": "",
+      "start_seconds": 68,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Klay Thompson remains hungry for another championship: I am still very hungry. I want to win another championship. I know it is a long way to go but we will roll with the third second in the playoffs so it is a big milestone to be where we are.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brandin Podziemski"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Klay Thompson praises the potential of his teammate Brandin Podziemski during his post-game media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Klay Thompson",
+      "timestamp": "01:44",
+      "summary_phrase": "Klay Thompson on the team's triangle offense and ball movement",
+      "names_mentioned": [
+        "Bam Adebayo"
+      ],
+      "excerpt": "It's classic hoops right there, triangle basketball. Use your big man to get over it.",
+      "quote": "It's classic hoops right there, triangle basketball. Use your big man to get over it. You get the shot, you take it. If not, you keep moving. I got a nice couple cuts to the rim because of it and a nice jumper off the right wing because of it. I think we're really building off that. It's amazing and that just shows the confidence the coach has in them.",
+      "verbatim_original_language": "",
+      "start_seconds": 104,
+      "end_seconds": 131,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Klay Thompson on the team implementing triangle basketball: It is classic hoops right there. Use your big man to get over it. You get the shot you take it. If not you keep moving.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Klay Thompson explains the team's offensive execution and the confidence shown by the coaching staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Klay Thompson",
+      "timestamp": "02:50",
+      "summary_phrase": "Klay Thompson praises Bam Adebayo's development and impact",
+      "names_mentioned": [
+        "Bam Adebayo"
+      ],
+      "excerpt": "How great Bam Adebayo has been for us. He's our floor general.",
+      "quote": "It's been such a nice development to see how great Bam Adebayo has been for us. He's our floor general, his tenacity on defense, his ability to create offense as a big man. I think he's up there in total assists on the season and what a job he's done finding guys for open shots. It's so gratifying to see the results on the floor because I see what he does behind the scenes.",
+      "verbatim_original_language": "",
+      "start_seconds": 170,
+      "end_seconds": 198,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Klay Thompson praises Bam Adebayo as the team floor general: He is our floor general his tenacity on defense his ability to create offense as a big man. It is so gratifying to see the results on the floor because I see what he does.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bam Adebayo"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Klay Thompson discusses the development and impact of his teammate Bam Adebayo on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "l-MXzwa1wzo",
+  "url": "https://www.youtube.com/watch?v=l-MXzwa1wzo",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-04T04:23:08Z",
+  "duration_seconds": 215,
+  "processed_at": "2026-12-04T04:45:11Z",
+  "run_id": "2026-12-04-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,195 @@
+{
+  "video_title": "Giannis Antetokounmpo Post-Game Interview vs Wizards | 12/03/2026",
+  "speakers_seen": [
+    "Giannis Antetokounmpo",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "00:09",
+      "summary_phrase": "Giannis Antetokounmpo on the team's late-game execution against the Wizards",
+      "names_mentioned": [
+        "Bam Adebayo",
+        "Clay"
+      ],
+      "excerpt": "You got to be poised, especially when you have Bam Adebayo hitting the open in the elbow.",
+      "quote": "You got to be poised, especially when you have Bam Adebayo hitting the open in the elbow, that's the sweet spot. He didn't go one-on-one at any point anymore. Then you got to chase Clay over the pin down. And then after that, you can go to Bam. Clay the game, you can see that they want to go out of the video of them and then get back to the short roll. And then after that, the ball goes up, I'm under the rim, I'm under the rim, I'm going to go for it or defend it, but you see, you just got to be poised.",
+      "text_blocks": [],
+      "start_seconds": 9,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Giannis Antetokounmpo on the importance of late game poise and defensive execution against the Wizards",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bam Adebayo",
+          "Clay"
+        ],
+        "teams": [
+          "MIL",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo discusses the team's late-game execution and defensive strategy against the Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "01:57",
+      "summary_phrase": "Giannis Antetokounmpo on Clay being one of the best shooters globally",
+      "names_mentioned": [
+        "Clay"
+      ],
+      "excerpt": "That's why he's the best, one of the best shooters in the world.",
+      "quote": "That's why he's the best, one of the best shooters in the world. That's crazy. That's crazy when you say that. Yeah, it doesn't matter, because those off the sixes, he'll keep shooting. And I feel like that's the difference.",
+      "text_blocks": [],
+      "start_seconds": 117,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Giannis Antetokounmpo calls his teammate one of the best shooters in the world and praises his confidence to keep shooting",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Clay"
+        ],
+        "teams": [
+          "MIL",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo praises Clay's shooting ability and persistence during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "03:43",
+      "summary_phrase": "Giannis Antetokounmpo on Ryan's performance as player of the game",
+      "names_mentioned": [
+        "Ryan",
+        "Bam Adebayo",
+        "Clay"
+      ],
+      "excerpt": "Ryan was absolutely incredible for us, player of the game by far.",
+      "quote": "Ryan was absolutely incredible for us, player of the game by far. He changed the pace of the game, the energy. He got deflections, he hit big shots. He was incredible. Bam came in, Bam was incredible, made two, two, yeah, two, right? Two tough threes. Ryan, Ryan was absolutely incredible for us, player of the game by far. He changed the pace of the game, the energy. He got deflections, he hit big shots.",
+      "text_blocks": [],
+      "start_seconds": 223,
+      "end_seconds": 252,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Giannis Antetokounmpo praises Ryan as the player of the game for his energy and impact on the pace",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ryan",
+          "Bam Adebayo"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Giannis Antetokounmpo highlights the impactful performance of his teammates Ryan and Bam Adebayo following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "04:13",
+      "summary_phrase": "Giannis Antetokounmpo on the maturity and decision-making of Bam Adebayo",
+      "names_mentioned": [
+        "Bam Adebayo"
+      ],
+      "excerpt": "He's so mature as a player. We trust him, we trust the decision he makes.",
+      "quote": "That's what Bam is, sticking to the game plan. And he's so mature as a player. We trust him, we trust the decision he makes. Down the stretch, he's going to find the right, the right look, he's going to find the right match up. Sometimes he's going to be him, so he's got to take the shot, make the play. But like, as I say, we trust the decision he makes, early in the game and down the stretch as well.",
+      "text_blocks": [],
+      "start_seconds": 253,
+      "end_seconds": 285,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Giannis Antetokounmpo on the maturity of Bam Adebayo and why the team trusts his decision making down the stretch",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bam Adebayo"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Giannis Antetokounmpo discusses the maturity and decision-making skills of his teammate Bam Adebayo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "04:41",
+      "summary_phrase": "Giannis Antetokounmpo on the athleticism of rookie AJ",
+      "names_mentioned": [
+        "AJ"
+      ],
+      "excerpt": "I think he has a bright future in this league.",
+      "quote": "It was amazing. I think he has a bright future in this league. He can get to his spot, he can knock down shots, he's athletic. At the level that he's at right now, he knows how to read the game.",
+      "text_blocks": [],
+      "start_seconds": 281,
+      "end_seconds": 297,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Giannis Antetokounmpo says rookie AJ has a bright future in the league due to his athleticism and ability to read the game",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "AJ"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Giannis Antetokounmpo comments on the potential and athleticism of rookie teammate AJ.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "U-0hR4cDyVk",
+  "url": "https://www.youtube.com/watch?v=U-0hR4cDyVk",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-04T04:22:26Z",
+  "duration_seconds": 307,
+  "processed_at": "2026-12-04T04:45:14Z",
+  "run_id": "2026-12-04-overnight",
+  "is_one_off": false
+}

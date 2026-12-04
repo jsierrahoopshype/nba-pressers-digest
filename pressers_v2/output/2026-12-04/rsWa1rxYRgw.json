@@ -1,0 +1,235 @@
+{
+  "video_title": "Erik Spoelstra Post-Game Interview vs Wizards | 12/03/2026",
+  "speakers_seen": [
+    "Erik Spoelstra"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "01:25",
+      "summary_phrase": "Erik Spoelstra praises the second unit's energy and impact",
+      "names_mentioned": [
+        "Caleb Martin"
+      ],
+      "excerpt": "Caleb got the game ball because of the historic moment but everybody else got the player of the game.",
+      "quote": "I was impressed with our second unit. Basically, Caleb got the game ball because of the historic moment but everybody else got the player of the game. That was the whole second unit. They were inspiring tonight, even in the first half. That was our best unit. They were playing with great motor and energy, flying around, trying to do the right thing.",
+      "text_blocks": [],
+      "start_seconds": 85,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Erik Spoelstra says the Heat second unit was the most impressive part of tonight win against the Wizards, noting they were playing with great motor and energy throughout the game.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses the performance of the second unit following the Miami Heat victory against the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "02:41",
+      "summary_phrase": "Spoelstra discusses the chemistry between Bam, Giannis, and Clay",
+      "names_mentioned": [
+        "Bam Adebayo",
+        "Giannis Antetokounmpo",
+        "Klay Thompson"
+      ],
+      "excerpt": "It all goes back to some of those kind of actions. It's a nod to one of my heroes, Jack Ramsey.",
+      "quote": "It all goes back to some of those kind of actions. It's a nod to one of my heroes, Jack Ramsey. That was kind of an action that he used to run for the Portland Trail Blazers back in the day. When he was doing ESPN, he scribbled that on a piece of paper that unfortunately is gone now due to the fire, but it was one of my treasured things. We brought that out tonight and we were able to run a few of those actions, different options out of that. But again, it only works when you have three guys that command a lot of respect. It was initially Bam as the passer, Giannis as the post-up player, and Clay as the shooter, and we were able to get some good actions out of that.",
+      "text_blocks": [],
+      "start_seconds": 161,
+      "end_seconds": 214,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Erik Spoelstra reveals he drew up a play tonight based on a sketch from legendary coach Jack Ramsey, utilizing the chemistry between Bam Adebayo, Giannis, and Klay Thompson.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bam Adebayo",
+          "Giannis Antetokounmpo",
+          "Klay Thompson"
+        ],
+        "teams": [
+          "MIA",
+          "POR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Erik Spoelstra explains the origin and execution of an offensive play involving Bam Adebayo, Giannis Antetokounmpo, and Klay Thompson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "04:12",
+      "summary_phrase": "Spoelstra on Klay Thompson's mental toughness and impact",
+      "names_mentioned": [
+        "Klay Thompson"
+      ],
+      "excerpt": "He's the most mentally tough kid that he's ever coached.",
+      "quote": "He has some moxie to him. I've spent a lot of time trying to figure him out and I just know, it just rings in my ear what his college coach had texted me even before we drafted him. He just said he's the most mentally tough kid that he's ever coached. There's you get a lot of things from coaches, but that one just really stuck with me. He didn't say a lot of other things, talent or shot-making or all this stuff. He just said mentally tough and he has the makeup of a really good basketball player and that's what he has.",
+      "text_blocks": [],
+      "start_seconds": 252,
+      "end_seconds": 292,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Erik Spoelstra on Klay Thompson: I still remember what his college coach told me before we drafted him, that he is the most mentally tough kid he has ever coached.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Klay Thompson"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra reflects on Klay Thompson's mental toughness and the scouting report he received before the draft.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "05:07",
+      "summary_phrase": "Spoelstra provides injury updates on Pella and Myron",
+      "names_mentioned": [
+        "Pella",
+        "Myron"
+      ],
+      "excerpt": "The first thing we don't know about Pella, it wasn't rolled over a foot, but he did roll it.",
+      "quote": "The first thing we don't know about Pella, it wasn't rolled over a foot, but he did roll it, so it's a sprained ankle. And then Myron is built for those kind of things. He's just throwing there and creates some havoc, but he's really been preparing behind the scenes and you can see how he's evolved and improved where he's not just going in there and just hacking people or just crashing into people. He's gaining more discipline to his defensive tenacity and the effort is undeniable.",
+      "text_blocks": [],
+      "start_seconds": 307,
+      "end_seconds": 341,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "Erik Spoelstra confirms Pella suffered a sprained ankle after rolling it during tonight game against the Wizards.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Pella",
+          "Myron"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Erik Spoelstra provides an update on Pella's ankle injury and comments on Myron's defensive development.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "06:12",
+      "summary_phrase": "Spoelstra on the physical and mental maturity of young players",
+      "names_mentioned": [
+        "Debonta"
+      ],
+      "excerpt": "Certainly not how I looked when I was 19.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "I just can't believe how physically and mentally mature these kids are coming into this league now. Physically, he's a bully already and he's a teenager. How does that happen?"
+        },
+        {
+          "speaker": "Erik Spoelstra",
+          "text": "Certainly not how I looked when I was 19. But then the skill level and then ability to read how guys are defending you, that's just that's an elite level. That's a number one pick that you're not wondering like why he's a number one pick."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Erik Spoelstra"
+      ],
+      "reporter_split": true,
+      "start_seconds": 372,
+      "end_seconds": 401,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Erik Spoelstra on the current generation of rookies: I just cannot believe how physically and mentally mature these kids are coming into this league now. He is a bully already and he is a teenager.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra shares his observations on the physical and mental maturity of young players entering the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "08:22",
+      "summary_phrase": "Spoelstra on Bam Adebayo's development as a shot creator",
+      "names_mentioned": [
+        "Bam Adebayo"
+      ],
+      "excerpt": "He can just get two feet in the paint no matter what.",
+      "quote": "Last year that really helped. We weren't really running actions and he was one of the major beneficiaries to what we were doing last year. He can just get two feet in the paint no matter what. And it wasn't a coverage, it wasn't a scheme. He just can get in the paint and then quietly, while nobody was paying attention, he was developing 20 paint touch reads a game, 25, 30 a game and that just became information for him and he's gotten so much better while nobody was watching.",
+      "text_blocks": [],
+      "start_seconds": 502,
+      "end_seconds": 537,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Erik Spoelstra praises Bam Adebayo for his development as a shot creator, noting that he has quietly been developing his ability to read paint touches while nobody was watching.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bam Adebayo"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses the growth of Bam Adebayo as a shot creator and his ability to read defenses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "rsWa1rxYRgw",
+  "url": "https://www.youtube.com/watch?v=rsWa1rxYRgw",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-04T04:15:30Z",
+  "duration_seconds": 673,
+  "processed_at": "2026-12-04T04:45:26Z",
+  "run_id": "2026-12-04-overnight",
+  "is_one_off": false
+}

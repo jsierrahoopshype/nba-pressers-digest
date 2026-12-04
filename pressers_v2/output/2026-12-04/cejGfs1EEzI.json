@@ -1,0 +1,278 @@
+{
+  "video_title": "Media Availability: Head Coach Adam Caporn and AJ Dybantsa | 12.3.26",
+  "speakers_seen": [
+    "Adam Caporn",
+    "AJ Dybantsa"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:00",
+      "summary_phrase": "Adam Caporn on defensive struggles and Klay Thompson's impact",
+      "names_mentioned": [
+        "Klay Thompson"
+      ],
+      "excerpt": "Klay Thompson hit those threes, we were just overreacted and made some errors on that play.",
+      "quote": "We weren't good enough defensively in the second half. We couldn't, they went small, they were in that zone running out of it and we couldn't quite find them. Some of them were just errors to be honest. I thought we, effort was good, we played really hard and did a lot good. But Klay Thompson hit those threes, we were just overreacted and made some errors on that play. And it's, you know, some of those shots are super tough but that's what he does. He's going to make some of those. We combined that with just the three-point line in the second half, a lot of errors I thought, closeouts, not through lack of effort, so that's a positive.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Coach Adam Caporn on the defensive lapses against Klay Thompson: We were just overreacting and made some errors on that play. It is tough but that is what he does.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Klay Thompson"
+        ],
+        "teams": [
+          "WAS",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Head coach Adam Caporn discusses the team's defensive struggles in the second half against Klay Thompson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:47",
+      "summary_phrase": "Adam Caporn praises bigs and AJ Dybantsa's rebounding effort",
+      "names_mentioned": [
+        "Anthony Davis",
+        "Alex Sarr",
+        "AJ Dybantsa"
+      ],
+      "excerpt": "AJ Dybantsa with 14 rebounds, I thought rebounding was tremendous and the effort there.",
+      "quote": "I'll give credit to our bigs and Anthony Davis and Alex Sarr, I thought they really competed, protected the rim. And a lot of credit to our wings, AJ Dybantsa with 14 rebounds, I thought rebounding was tremendous and the effort there. That's one of the ways they hurt you. Some errors, but I thought our bigs battled, I was proud of the effort there.",
+      "verbatim_original_language": "",
+      "start_seconds": 47,
+      "end_seconds": 72,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Adam Caporn praised AJ Dybantsa for his effort on the glass tonight: AJ Dybantsa with 14 rebounds, I thought rebounding was tremendous and the effort there.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anthony Davis",
+          "Alex Sarr",
+          "AJ Dybantsa"
+        ],
+        "teams": [
+          "WAS",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Head coach Adam Caporn praises the rebounding and defensive effort of his frontcourt players and AJ Dybantsa.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Adam Caporn",
+      "timestamp": "01:30",
+      "summary_phrase": "Adam Caporn on AJ Dybantsa's special athleticism and development",
+      "names_mentioned": [
+        "AJ Dybantsa"
+      ],
+      "excerpt": "He's special, undoubtedly, special athlete and has a ferocity and energy downhill and at the rim.",
+      "quote": "He's special, undoubtedly, special athlete and has a ferocity and energy downhill and at the rim that is special and we love to see. If he catches in transition, he's a problem. I think he's still improving and he's a player that doesn't have a weakness in my opinion. He's going to be a better and better shooter as his career goes on, he's going to improve as a decision-maker, but I think he's already good at those things combined with that athleticism and the mindset to just take it to people, I think very special.",
+      "verbatim_original_language": "",
+      "start_seconds": 90,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Adam Caporn on AJ Dybantsa: He is special, undoubtedly. He has a ferocity and energy downhill and at the rim that is special. He is a player that does not have a weakness in my opinion.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "AJ Dybantsa"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Head coach Adam Caporn evaluates the athleticism and ongoing development of AJ Dybantsa.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Adam Caporn",
+      "timestamp": "03:14",
+      "summary_phrase": "Adam Caporn on Trey Johnson's shooting and multifaceted game",
+      "names_mentioned": [
+        "Trey Johnson"
+      ],
+      "excerpt": "I think that's the level of shooter he is. It's the other facets of the game contributing.",
+      "quote": "I think that's the level of shooter he is. It's the other facets of the game contributing, rebounding, defensively, that we're just asking more and more from him. And I thought last game, he didn't make shots but he tried to do those things and didn't do them perfect but did them. He's going to get better at them. He did them tonight and he made shots. And we believe in him as a shooter and when he hits a couple, guys are looking for him and yeah, he's, to be our best we need him like that.",
+      "verbatim_original_language": "",
+      "start_seconds": 194,
+      "end_seconds": 232,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Caporn on Trey Johnson: We believe in him as a shooter and when he hits a couple, guys are looking for him and yeah, to be our best we need him like that.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Trey Johnson"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Head coach Adam Caporn discusses the shooting performance and overall contributions of Trey Johnson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Adam Caporn",
+      "timestamp": "03:57",
+      "summary_phrase": "Adam Caporn on Will Riley's potential and competitive spirit",
+      "names_mentioned": [
+        "Will Riley"
+      ],
+      "excerpt": "I think he's a special young player, right mindset, right toughness.",
+      "quote": "I think he's a special young player, right mindset, right toughness. He's not physically where he's going to be, obviously the future will be strong for the NBA yet, but he competes and we saw that. And I would say similarly, he's got a level of confidence and energy that gives us a spark. And then he's improved as a shooter and has good size. So there's just a lot to like, love the way he goes about it, totally believe in him and that's why we're playing him.",
+      "verbatim_original_language": "",
+      "start_seconds": 237,
+      "end_seconds": 271,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Adam Caporn on Will Riley: He is a special young player, right mindset, right toughness. He has got a level of confidence and energy that gives us a spark.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Will Riley"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Head coach Adam Caporn explains why the team is giving playing time to young player Will Riley.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "04:37",
+      "summary_phrase": "AJ Dybantsa on defensive lapses against a playoff team",
+      "names_mentioned": [
+        "Klay Thompson"
+      ],
+      "excerpt": "That's a playoff team, that's what it looks like, so the margin of error is definitely slimmer.",
+      "quote": "That's a playoff team, that's what it looks like, so the margin of error is definitely slimmer. We played defense for three good quarters, he said, and we came out in the fourth and it just got last, you know. You got to play for 48 minutes to be able to win these type of games.",
+      "verbatim_original_language": "",
+      "start_seconds": 277,
+      "end_seconds": 299,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "AJ Dybantsa on the loss: That is a playoff team, that is what it looks like, so the margin of error is definitely slimmer. You have to play for 48 minutes to be able to win these type of games.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa reflects on the team's defensive lapses during the fourth quarter against a playoff-caliber opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "05:12",
+      "summary_phrase": "AJ Dybantsa on Trey Johnson's impact and confidence",
+      "names_mentioned": [
+        "Trey Johnson"
+      ],
+      "excerpt": "Something we needed, to spark that we needed off the bench, something that he needed for confidence.",
+      "quote": "Something we needed, to spark that we needed off the bench, something that he needed for confidence. I think he can continue to give us that, I think it was good for him.",
+      "verbatim_original_language": "",
+      "start_seconds": 312,
+      "end_seconds": 325,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "AJ Dybantsa on Trey Johnson: Something we needed, the spark that we needed off the bench, something that he needed for confidence.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Trey Johnson"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa comments on the impact of Trey Johnson's performance off the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "05:22",
+      "summary_phrase": "AJ Dybantsa on learning from mistakes against playoff teams",
+      "names_mentioned": [],
+      "excerpt": "Take it possession by possession, turnovers are crucial so don't just be careless with the ball.",
+      "quote": "Take it possession by possession, turnovers are crucial so don't just be careless with the ball. Even fouls, you don't want to put good free throw shooters on the free throw line, and being in the bonus too early, and it's just stuff like that.",
+      "verbatim_original_language": "",
+      "start_seconds": 322,
+      "end_seconds": 339,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "AJ Dybantsa on what the team needs to clean up: Take it possession by possession, turnovers are crucial so do not just be careless with the ball.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa discusses the importance of minimizing turnovers and fouls when playing against high-level teams.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "cejGfs1EEzI",
+  "url": "https://www.youtube.com/watch?v=cejGfs1EEzI",
+  "channel_team": "Washington Wizards",
+  "published": "2026-12-04T04:08:47Z",
+  "duration_seconds": 361,
+  "processed_at": "2026-12-04T04:45:36Z",
+  "run_id": "2026-12-04-overnight",
+  "is_one_off": false
+}

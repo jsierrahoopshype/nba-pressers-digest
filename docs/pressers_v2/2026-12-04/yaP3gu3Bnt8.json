@@ -1,0 +1,277 @@
+{
+  "video_title": "Cavs at Bulls | Kenny Atkinson Post Game | 12.03.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:00",
+      "summary_phrase": "Kenny Atkinson on the Cavaliers' defensive mindset and mentality",
+      "names_mentioned": [],
+      "excerpt": "Defensive mindset, defensive mentality. We knew we had to step up, step it up, and we stepped it up.",
+      "quote": "Defensive mindset, defensive mentality. We knew we had to step up, step it up, and we stepped it up.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 7,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Kenny Atkinson on the Cavs defensive effort against the Bulls: We knew we had to step up and we stepped it up.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the team's defensive mindset following the game against the Bulls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:13",
+      "summary_phrase": "Kenny Atkinson praises Jared Allen's performance and impact",
+      "names_mentioned": [
+        "Jared Allen"
+      ],
+      "excerpt": "He was just everywhere, both ends. Just classic JA, knows the moment, knows when we need a big game.",
+      "quote": "He was just everywhere, both ends. Just classic JA, knows the moment, knows when we need a big game. He was great.",
+      "verbatim_original_language": "",
+      "start_seconds": 73,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson praised Jarrett Allen after the win over the Bulls saying he was everywhere on both ends and played a classic game.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jarrett Allen"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson praises Jarrett Allen for his performance on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:25",
+      "summary_phrase": "Kenny Atkinson on Sam Merrill's defensive impact against the Bulls",
+      "names_mentioned": [
+        "Sam Merrill",
+        "Peyton"
+      ],
+      "excerpt": "I thought Sam Merrill was phenomenal, four steals, defensively phenomenal. I think those two and Peyton led the charge.",
+      "quote": "I thought Sam Merrill was phenomenal, four steals, defensively phenomenal. I think those two and Peyton led the charge defensively.",
+      "verbatim_original_language": "",
+      "start_seconds": 85,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson singled out Sam Merrill for his defensive impact against the Bulls noting he was phenomenal with four steals.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Sam Merrill",
+          "Peyton Watson"
+        ],
+        "teams": [
+          "CLE",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson highlights the defensive contributions of Sam Merrill and Peyton Watson against the Bulls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:37",
+      "summary_phrase": "Kenny Atkinson on Jared Allen reaching 9,000 career assists",
+      "names_mentioned": [
+        "Jared Allen"
+      ],
+      "excerpt": "It's an honor to be a part of it. You look back on these things, you're like, wow.",
+      "quote": "It's an honor to be a part of it. You look back on these things, you're like, wow, I was a part of that. I was in a game where he did that. But I hope everybody realizes what a great, great passer he is, and I don't say that lightly. He's a great passer. So it's great to have that number, 11th all-time. I think the general public might think he's a scorer, but he's a great player, a great scorer, and a great passer.",
+      "verbatim_original_language": "",
+      "start_seconds": 97,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Kenny Atkinson says Jarrett Allen is a great passer and hopes people realize it beyond his scoring ability: I do not say that lightly. He is a great passer.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jarrett Allen"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses Jarrett Allen reaching a career milestone in assists.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:26",
+      "summary_phrase": "Kenny Atkinson on the challenge of maintaining defensive consistency",
+      "names_mentioned": [],
+      "excerpt": "That's the challenge, Danny. That's our challenge, that's our next step as a team.",
+      "quote": "That's the challenge, Danny. That's our challenge, that's our next step as a team. You know the slippage that's happened. We got to see if we can back it up.",
+      "verbatim_original_language": "",
+      "start_seconds": 146,
+      "end_seconds": 158,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 1,
+      "social_post": "Kenny Atkinson says the next step for the Cavaliers is maintaining defensive consistency and avoiding the slippage they have seen recently.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson addresses the challenge of maintaining defensive consistency for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:19",
+      "summary_phrase": "Kenny Atkinson on the decision to change the rotation",
+      "names_mentioned": [],
+      "excerpt": "I wanted the main guys to get more minutes. And that's what we did.",
+      "quote": "It was a feel, Danny. I wanted this win and wanted the main guys to get more minutes. And that's what we did. Sometimes you got to really find a way to get a win, and that was part of the thinking. Play our best players longer.",
+      "verbatim_original_language": "",
+      "start_seconds": 199,
+      "end_seconds": 217,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson on his rotation changes against the Bulls: It was a feel. I wanted this win and wanted the main guys to get more minutes. Sometimes you have to find a way to get a win.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson explains his decision to adjust the rotation to prioritize playing key players more minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "04:18",
+      "summary_phrase": "Kenny Atkinson on the defensive responsibility placed on Jared Allen",
+      "names_mentioned": [
+        "Jared Allen",
+        "Evan"
+      ],
+      "excerpt": "He and Evan are at the end of the day, they're our anchors.",
+      "quote": "He and Evan are at the end of the day, they're our anchors. And we're asking a lot of JA right now with Evan out, right? Playing more minutes, got to anchor the defense, and we need him offensively. So it's glad we found him in the pocket a lot tonight. That always helps JA's defensive disposition, so that was part of it too.",
+      "verbatim_original_language": "",
+      "start_seconds": 258,
+      "end_seconds": 283,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says they are asking a lot of Jarrett Allen with Evan Mobley out but notes that finding him in the pocket helps his defensive disposition.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jarrett Allen",
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Kenny Atkinson explains the increased defensive responsibility on Jarrett Allen while Evan Mobley is sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "05:00",
+      "summary_phrase": "Kenny Atkinson on Peyton Watson's adjustment to the team",
+      "names_mentioned": [
+        "Peyton Watson"
+      ],
+      "excerpt": "It's kind of normal, new team, new teammates, new system, very different system from what he was used to.",
+      "quote": "It's kind of normal, new team, new teammates, new system, very different system from what he was used to playing on. So his defense has been great. We got to keep helping him with our offensive concepts, but I feel like he's starting to catch a rhythm right now offensively, grooving a little bit better with what we're doing.",
+      "verbatim_original_language": "",
+      "start_seconds": 300,
+      "end_seconds": 323,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says Peyton Watson is starting to catch a rhythm offensively as he adjusts to the Cavaliers system.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Peyton Watson"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kenny Atkinson discusses Peyton Watson's adjustment to the team's system and his offensive development.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "yaP3gu3Bnt8",
+  "url": "https://www.youtube.com/watch?v=yaP3gu3Bnt8",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-04T04:02:54Z",
+  "duration_seconds": 340,
+  "processed_at": "2026-12-04T04:45:41Z",
+  "run_id": "2026-12-04-overnight",
+  "is_one_off": false
+}

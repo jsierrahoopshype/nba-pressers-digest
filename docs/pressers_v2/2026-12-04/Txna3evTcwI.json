@@ -1,0 +1,220 @@
+{
+  "video_title": "BULLS PREGAME: CAN THE BULLS MAKE IT 5 STRAIGHT?! Josh Giddey & Chicago Face the Cavs | CHGO Bulls",
+  "speakers_seen": [
+    "Matt Peck",
+    "Big Dave"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Big Dave",
+      "timestamp": "04:05",
+      "summary_phrase": "Bulls' improved team play and composure during winning streak",
+      "names_mentioned": [
+        "Josh Giddey"
+      ],
+      "excerpt": "they have a plan when they go out there and they are playing a certain type of basketball",
+      "quote": "It is not just the Bulls' record, the fact that they are winning, it is the way that they are winning. It is not Kramer falling ass-backwards into things kind of winning. It is really they have a plan when they go out there and they are playing a certain type of basketball in a certain kind of way. And it is also a composed kind of way that they are playing, especially in the fourth quarter. You do not see anything get too crazy or too big for the moment from any of those guys, from Josh Giddey on down. The moment is not too big for them, at least that is how they are playing.",
+      "text_blocks": [],
+      "start_seconds": 245,
+      "end_seconds": 290,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Big Dave says the current Bulls winning streak feels different because the team is playing with a clear plan and composure in the fourth quarter rather than just getting lucky",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Josh Giddey"
+        ],
+        "teams": [
+          "CHI",
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Big Dave discusses the Chicago Bulls' recent winning streak and their composed play in the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Big Dave",
+      "timestamp": "09:44",
+      "summary_phrase": "Cleveland Cavaliers' defensive struggles in the fourth quarter",
+      "names_mentioned": [
+        "Donovan Mitchell"
+      ],
+      "excerpt": "they give up 30 and that is good for 29th in the NBA",
+      "quote": "One thing that really stands out for me is their opponent's fourth-quarter points. They give up 30 and that is good for 29th in the NBA. And we know who is number one in that in fourth-quarter points, it is the Chicago Bulls. So that can come to a head for sure for Cleveland, man. Like they have really, really struggled and their offense has been doing a lot of the heavy lifting for them. But when it comes to that fourth quarter, that is usually when teams clamp down, right? They have not been able to do that. Then you see the defense is a problem, then you see the explosion of scoring by other teams, man.",
+      "text_blocks": [],
+      "start_seconds": 584,
+      "end_seconds": 629,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "The Cavaliers are struggling to close out games, ranking 29th in the league in fourth quarter points allowed. Big Dave notes this could be a major issue for them against the Bulls tonight",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Big Dave analyzes the defensive struggles of the Cleveland Cavaliers during the fourth quarter of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Matt Peck",
+      "speakers": [
+        "Matt Peck",
+        "Big Dave"
+      ],
+      "timestamp": "11:24",
+      "summary_phrase": "Evaluating the trade for Peyton Watson and team strategy",
+      "names_mentioned": [
+        "Peyton Watson",
+        "Christian Braun",
+        "Alex Caruso",
+        "Norman Powell",
+        "Bryce McGowens"
+      ],
+      "excerpt": "Peyton Watson is a move you make if your team is trying to contend right now",
+      "text_blocks": [
+        {
+          "speaker": "Matt Peck",
+          "text": "Peyton Watson's name was one that came up for Bulls fans as a possible target. I never really saw the logic in that. Peyton Watson is a move you make if your team is trying to contend right now. The Bulls were not and are not. So it did not make sense to me if you are talking about giving up assets to bring in a player like that. You used cap space to bring in Alex Caruso in that trade and did not lose any players or draft capital. And same thing with Norman Powell. You used cap space. I do not think that Bryce McGowens is at all interested in giving up future assets at this point of the rebuild."
+        },
+        {
+          "speaker": "Big Dave",
+          "text": "What he said. It is a move you make if your team is trying to contend right now."
+        }
+      ],
+      "start_seconds": 684,
+      "end_seconds": 738,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Matt Peck explains why trading for a win now player like Peyton Watson never made sense for the Bulls given their current rebuild status",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Peyton Watson",
+          "Alex Caruso",
+          "Norman Powell",
+          "Bryce McGowens"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Matt Peck evaluates why trading for Peyton Watson would not have made sense for the Chicago Bulls' current rebuilding strategy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Big Dave",
+      "timestamp": "18:29",
+      "summary_phrase": "Josh Giddey's improved mental approach and playmaking",
+      "names_mentioned": [
+        "Josh Giddey",
+        "Jaylen Brunson",
+        "Carl Anthony Towns",
+        "Jaylen Smith",
+        "James Harden"
+      ],
+      "excerpt": "he feels different mentally than what he was with Cleveland",
+      "quote": "What we saw from Josh Giddey, and I am thinking about his last game also because he had six points and was two of nine shooting, but it looked different even with all the assists. It looked different last game. And I am hoping that the Josh Giddey that I saw against the Knicks is the same Josh Giddey that I see here tonight, even with the bad shooting. He feels different mentally than what he was with Cleveland. And again, kudos to Thiago Splitter for understanding his team and pressing the craggy on Josh Giddey and understanding what he needs him to do.",
+      "text_blocks": [],
+      "start_seconds": 1109,
+      "end_seconds": 1149,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Big Dave says Josh Giddey looks different mentally this season, crediting coach Thiago Splitter for understanding how to best utilize his playmaking skills",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Josh Giddey",
+          "Thiago Splitter"
+        ],
+        "teams": [
+          "CHI",
+          "NYK",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Big Dave shares his observations on Josh Giddey's improved mental approach and playmaking under coach Thiago Splitter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Big Dave",
+      "timestamp": "27:16",
+      "summary_phrase": "The importance of the Bulls' bench unit to team culture",
+      "names_mentioned": [
+        "Derek Rose",
+        "Thiago Splitter",
+        "Taj Gibson"
+      ],
+      "excerpt": "one of the consistencies of a Bulls culture since this new iteration has been the bench mob",
+      "quote": "One of the consistencies of a Bulls culture since this new iteration of the Bulls going back to Derek Rose has been the bench mob. They have always had a really good bench. And I do not know what is in the water, I do not know what it is, but they really, it does not matter who is coaching or anything like that, they always have had a good bench. And it is great that now that they have a coach like Thiago Splitter who understands that life, but also a coach like Taj Gibson who really understands that life and what having that unit really means here in the city of Chicago and what it means to that team.",
+      "text_blocks": [],
+      "start_seconds": 1636,
+      "end_seconds": 1683,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Big Dave reflects on the long history of the Bulls bench mob and how having Thiago Splitter and Taj Gibson on the staff helps maintain that culture",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Derek Rose",
+          "Thiago Splitter",
+          "Taj Gibson"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Big Dave discusses the historical importance of the bench unit to the Chicago Bulls' team culture.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "Txna3evTcwI",
+  "url": "https://www.youtube.com/watch?v=Txna3evTcwI",
+  "channel_team": "Chicago Bulls",
+  "published": "2026-12-04T04:03:43Z",
+  "duration_seconds": 1914,
+  "processed_at": "2026-12-04T04:45:45Z",
+  "run_id": "2026-12-04-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
