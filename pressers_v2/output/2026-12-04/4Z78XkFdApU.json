@@ -1,0 +1,215 @@
+{
+  "video_title": "Houston Rockets Practice: Ime Udoka talks Alperen Sengun and double big lineup",
+  "speakers_seen": [
+    "Ime Udoka",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:21",
+      "summary_phrase": "Ime Udoka on the Rockets' familiarity with the Spurs' roster",
+      "names_mentioned": [
+        "Dejounte Murray"
+      ],
+      "excerpt": "A lot of familiarity with guys on both teams, and add Dejounte Murray to the mix.",
+      "quote": "More of the same, some familiarity. Like I said, a lot of familiarity with guys on both teams, and add Dejounte Murray to the mix, who I coached for a while in San Antonio. A competitor and they're probably excited to get back. Both teams are specifically trying to improve their standards and make a change, so definitely ready for that.",
+      "text_blocks": [],
+      "start_seconds": 21,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ime Udoka says the Rockets are leaning into their familiarity with the Spurs roster as they prepare for the matchup, noting that adding Dejounte Murray to the mix makes them a team that is definitely ready to compete.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dejounte Murray"
+        ],
+        "teams": [
+          "HOU",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Ime Udoka discusses the upcoming game against the Spurs and his familiarity with their roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:49",
+      "summary_phrase": "Ime Udoka on the effectiveness of the double big lineup",
+      "names_mentioned": [],
+      "excerpt": "Zone defense is good, specifically with certain guys in the lineup.",
+      "quote": "More of the same over the years, it's been really good for us. Zone defense is good, specifically with certain guys in the lineup. As I said, when Steven Adams is getting increased, we'll be able to do it a little bit more. Even without that, we still like to get to it quite a bit. Teams like Toronto that crash glass really well, we want to deploy those lineups and then we can play more small ball as well. So it's a luxury to have both and gives us more variety.",
+      "text_blocks": [],
+      "start_seconds": 49,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Ime Udoka says the Rockets plan to use more double big lineups as Steven Adams gets more integrated, calling the ability to switch between big and small ball lineups a luxury that gives the team more variety.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Steven Adams"
+        ],
+        "teams": [
+          "HOU",
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ime Udoka explains the strategic benefits of using a double big lineup and how Steven Adams fits into that rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ime Udoka",
+      "timestamp": "01:34",
+      "summary_phrase": "Ime Udoka on Alperen Sengun's improved three-point shooting confidence",
+      "names_mentioned": [
+        "Alperen Sengun"
+      ],
+      "excerpt": "It's more so a mentality shift to be confident to shoot those.",
+      "quote": "It's strictly the percentage. He's put in a lot of work every summer, specifically this summer as well. It's more so a mentality shift to be confident to shoot those. It opens up the court for him for sure. He already has an advantage on the perimeter against most bigs, and that just gives him an added dimension out there. So you see teams start to guard him a little bit more, he's getting his driving angles there. But just happy he had that confidence to shoot. Proud of the work he's put in and he's having good carryover.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Ime Udoka credits a mentality shift for Alperen Sengun's improved three point shooting, noting that Sengun's willingness to shoot from the perimeter is opening up driving angles and adding a new dimension to his game.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alperen Sengun"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka discusses the improvement in Alperen Sengun's three-point shooting confidence and its impact on his overall game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ime Udoka",
+      "timestamp": "02:15",
+      "summary_phrase": "Ime Udoka on Alperen Sengun's response to double teams",
+      "names_mentioned": [
+        "Alperen Sengun",
+        "Jabari Smith Jr.",
+        "Jabari Smith"
+      ],
+      "excerpt": "Continue to play the right way, force teams to double and make those plays.",
+      "quote": "Continue to play the right way, force teams to double and make those plays and get open shots. I think I've mentioned our guys' improvement as far as their vision, touching the paint and making the reads. So the more open shots you get, the more likely those percentages will stay where they're at. You know, you had Jabari Smith or Jabari Smith slump at times last year, but you know, kind of avoid some things by taking the easier shot and not forcing things. And I just think that confidence is really growing. So when you add all those up together, you look at the numbers, we do want to get more attempts up. We're still toward the bottom as far as attempts, so it's a balance of taking those shots and guys making the right plays.",
+      "text_blocks": [],
+      "start_seconds": 135,
+      "end_seconds": 188,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Ime Udoka wants the Rockets to increase their three point attempts, noting that while the team is still near the bottom of the league in volume, he is seeing better vision and decision making from his players when facing double teams.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alperen Sengun",
+          "Jabari Smith Jr."
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka explains how Alperen Sengun should handle double teams and the team's overall approach to shot selection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ime Udoka",
+      "timestamp": "04:01",
+      "summary_phrase": "Ime Udoka on the NBA's challenge system and potential changes",
+      "names_mentioned": [],
+      "excerpt": "I just think that takes a lot of time, and you shouldn't get penalized for getting it right.",
+      "quote": "I just think that takes a lot of time, and you shouldn't get penalized for getting it right, no doubt. But I don't know, there has to be a cap or a limit, or else it extends the games too long.",
+      "text_blocks": [],
+      "start_seconds": 241,
+      "end_seconds": 257,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ime Udoka weighs in on the NBA challenge system, suggesting that while teams should not be penalized for getting calls right, there needs to be a cap or limit to prevent games from being extended too long.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka shares his thoughts on the NBA challenge system and the potential for game delays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ime Udoka",
+      "timestamp": "05:00",
+      "summary_phrase": "Ime Udoka on the benefits of the early season schedule",
+      "names_mentioned": [],
+      "excerpt": "For us, with the heavy schedule early and the back-to-backs we had, it's good to have.",
+      "quote": "You can look at it both ways, as far as momentum kind of being stalled a little bit. But for us, with the heavy schedule early and the back-to-backs we had, it's good to have some two days off in between. Just an obviously extended break, but there's no downside for us to get healthy, reset a little bit, take a look at the things we've done well in the first 22. And so we can hammer those points across and that improve on the areas of weakness. So for us, it's a good thing.",
+      "text_blocks": [],
+      "start_seconds": 300,
+      "end_seconds": 337,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ime Udoka says the current break in the schedule is a good thing for the Rockets, allowing the team to get healthy and reset after a heavy start to the season with multiple back to back games.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Ime Udoka discusses the benefits of the team's early season schedule and the value of having time to get healthy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "4Z78XkFdApU",
+  "url": "https://www.youtube.com/watch?v=4Z78XkFdApU",
+  "channel_team": "Houston Rockets",
+  "published": "2026-12-04T20:54:11Z",
+  "duration_seconds": 430,
+  "processed_at": "2026-12-04T22:00:25Z",
+  "run_id": "2026-12-04T2159Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

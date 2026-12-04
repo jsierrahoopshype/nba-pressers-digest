@@ -1,0 +1,302 @@
+{
+  "video_title": "Rick Carlisle, Jalen Slawson, Larry Nance Jr. & Braden Smith Practice Media Availability",
+  "speakers_seen": [
+    "Rick Carlisle",
+    "Jalen Slawson",
+    "Larry Nance Jr.",
+    "Braden Smith"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:00",
+      "summary_phrase": "Quentin Jackson to miss 10-12 weeks with Jones fracture",
+      "names_mentioned": [
+        "Quentin Jackson"
+      ],
+      "excerpt": "Quentin Jackson is going to miss extended period of time, probably at least 10 to 12 weeks.",
+      "quote": "Quentin Jackson is going to miss extended period of time, probably at least 10 to 12 weeks. He has a Jones fracture, fifth metatarsal, left foot. It happened at half court on the play I think where he stole the ball in the Atlanta game. He is in a boot, he is walking without pain in a boot, but it is something that is going to need to be addressed. We are evaluating options in terms of whether surgery or no surgery, so getting some opinions. We will have more info probably on Monday on that, or maybe Tuesday. It is hard to say, but a big loss.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Rick Carlisle confirms Quentin Jackson will miss 10 to 12 weeks with a Jones fracture in his left foot. A tough blow for the Pacers rotation.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Quentin Jackson"
+        ],
+        "teams": [
+          "IND",
+          "ATL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rick Carlisle announces that Quentin Jackson will miss 10 to 12 weeks due to a Jones fracture in his left foot.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "01:33",
+      "summary_phrase": "Kelly Olynyk dealing with illness, expected back for practice",
+      "names_mentioned": [
+        "Kelly Olynyk"
+      ],
+      "excerpt": "Kelly missed today, he is dealing with an illness. Expect him to be here on Sunday.",
+      "quote": "Kelly missed today, he is dealing with an illness. Expect him to be here on Sunday for practice. He had not felt well the last few days. There was some question as to whether he was going to even play in the Atlanta game, but he pushed through and it was great for us that he was able to because he played a huge role in that win.",
+      "text_blocks": [],
+      "start_seconds": 93,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kelly Olynyk missed practice today due to an illness but Rick Carlisle expects him back on the floor Sunday.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kelly Olynyk"
+        ],
+        "teams": [
+          "IND",
+          "ATL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rick Carlisle provides a status update on Kelly Olynyk who is currently dealing with an illness.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jalen Slawson",
+      "timestamp": "06:37",
+      "summary_phrase": "Jalen Slawson on team adjustments and finding what works",
+      "names_mentioned": [],
+      "excerpt": "We knew that we were going through a rough patch. We are going to continue to work.",
+      "quote": "We knew that we were going through a rough patch. We have said it all year that we have great coaches and that we are going to make adjustments. We are going to continue to work through the adjustments, and some things are going to work and some things maybe not so much. We found some things that work and we are using them to the best of our abilities.",
+      "text_blocks": [],
+      "start_seconds": 397,
+      "end_seconds": 424,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jalen Slawson on the Pacers working through recent adjustments: We found some things that work and we are using them to the best of our abilities.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jalen Slawson discusses the team's process of working through adjustments during a difficult stretch of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jalen Slawson",
+      "timestamp": "08:46",
+      "summary_phrase": "Pascal Siakam's unselfish play and impact on team dynamics",
+      "names_mentioned": [
+        "Pascal Siakam",
+        "Zoos"
+      ],
+      "excerpt": "One of Pascal's most underrated qualities is that he is very unselfish.",
+      "quote": "One of Pascal's most underrated qualities is that he is very unselfish. He demands a lot of attention down there and obviously with Zoos, when most teams double, they are sending a big at Pascal whenever he has his back to the basket. It allows Zoos to have a smaller guy on him at the rim and we have been able to exploit that lately. Pascal is willing to pass, part of what makes him so great, same with Ty, and then obviously Zoos' physical ability makes him a unit down there.",
+      "text_blocks": [],
+      "start_seconds": 526,
+      "end_seconds": 561,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jalen Slawson highlights Pascal Siakam's unselfishness as a key to the Pacers offense, noting how his gravity creates easier looks for teammates at the rim.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Pascal Siakam",
+          "Tyrese Haliburton"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Slawson praises Pascal Siakam for his unselfish play and how it benefits the team's offensive spacing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Larry Nance Jr.",
+      "timestamp": "11:43",
+      "summary_phrase": "Larry Nance Jr. on professional approach and closing games",
+      "names_mentioned": [],
+      "excerpt": "That is part of being a professional. Coach likes to use every bag in his arsenal.",
+      "quote": "That is part of being a professional. Coach likes to use every bag in his arsenal and I show up to him. He felt closing that game defensively, offensively, it gave us a different look. That is not for me to have an opinion on, my job is just going to play hard and do that. I am just out there to give whatever I got, trying to communicate with the guys and leading our defense.",
+      "text_blocks": [],
+      "start_seconds": 703,
+      "end_seconds": 732,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Larry Nance Jr on his role in closing games: My job is just going to play hard and do that. I am just out there to give whatever I got.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Larry Nance Jr. reflects on his role in closing games and his professional approach to the coach's rotation decisions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Larry Nance Jr.",
+      "timestamp": "12:52",
+      "summary_phrase": "Larry Nance Jr. on Crohn's awareness and World Class partnership",
+      "names_mentioned": [],
+      "excerpt": "Crohn's is something that I am at this point proud of.",
+      "quote": "Crohn's is something that I am at this point proud of. The fact that I have 12 years in and gotten to give and do so much in the Crohn's community that I have been able to do with my Foundation Athletes for Crohn's. Getting to partner with World Class, our missions are so aligned in terms of just making sure the world is educated on these type of things. They are very easily preventable if you are aware and educated on the facts. I am excited to partner with them and just kind of create a relationship of education.",
+      "text_blocks": [],
+      "start_seconds": 772,
+      "end_seconds": 810,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Larry Nance Jr discusses his partnership with World Class to raise awareness for Crohn's disease, a cause he has championed throughout his 12 year career.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Larry Nance Jr. discusses his partnership with World Class to raise awareness for Crohn's disease.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Braden Smith",
+      "timestamp": "15:43",
+      "summary_phrase": "Braden Smith on pace changes and defensive stops",
+      "names_mentioned": [],
+      "excerpt": "We have played fast at Purdue, it is just when we got stops and that was our issue.",
+      "quote": "We have played fast at Purdue, it is just when we got stops and that was our issue. Sometimes we did not get stops. Whenever we got stops, they let us go. Being here though, it is every single time, even if there is a bucket, you are still playing fast. For me, it is just a little bit of an adjustment, but overall it is basketball. I am playing fast a lot of the time.",
+      "text_blocks": [],
+      "start_seconds": 943,
+      "end_seconds": 972,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Braden Smith on adjusting to the pace of the professional game: Even if there is a bucket, you are still playing fast. It is a little bit of an adjustment but overall it is basketball.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Braden Smith compares the pace of play between his college experience and his current professional environment.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Braden Smith",
+      "timestamp": "16:21",
+      "summary_phrase": "Braden Smith on learning curve from high school to college",
+      "names_mentioned": [],
+      "excerpt": "The whole Summer League thing, you are learning and trying to figure stuff out.",
+      "quote": "The whole Summer League thing, you are learning and trying to figure stuff out. It is a whole new game, same thing from high school to college. You are just trying to learn and figure out. If anybody expected me to be out there day one doing what I am doing now and then hopefully continuing to be better than that, then crazy. It is basketball, it is part of it.",
+      "text_blocks": [],
+      "start_seconds": 981,
+      "end_seconds": 1008,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Braden Smith on his development curve: If anybody expected me to be out there day one doing what I am doing now, then crazy. It is a whole new game.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Braden Smith discusses the learning curve and adjustments required when transitioning to the professional level.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Braden Smith",
+      "timestamp": "20:24",
+      "summary_phrase": "Braden Smith on defensive technique and learning angles",
+      "names_mentioned": [],
+      "excerpt": "It is just more technique than anything. I feel like physically I am always capable of doing that.",
+      "quote": "It is just more technique than anything. I feel like physically I am always capable of doing that. I was always capable of it. It is just learning technique of how to force and obviously you play with more angles as you get older. Just learning those angles defensively, rather than just me coming off a ball screen. I know what to do to get you off your angle to where I can go manipulate that. So then defensively, you got to figure that and twist it. How can I defensively, if he is doing this, depending on who the player is, how can you manage that.",
+      "text_blocks": [],
+      "start_seconds": 1224,
+      "end_seconds": 1265,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Braden Smith on the defensive learning curve: It is just more technique than anything. I feel like physically I am always capable of doing that. It is just learning technique of how to force.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Braden Smith explains the importance of defensive technique and understanding angles at the professional level.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "6nkQ4qud4Vk",
+  "url": "https://www.youtube.com/watch?v=6nkQ4qud4Vk",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-12-04T20:15:39Z",
+  "duration_seconds": 1350,
+  "processed_at": "2026-12-04T22:00:44Z",
+  "run_id": "2026-12-04T2159Z-14utc",
+  "is_one_off": false
+}

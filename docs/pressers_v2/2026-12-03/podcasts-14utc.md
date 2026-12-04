@@ -1,296 +1,452 @@
 # NBA Podcasts & Shows — 2026-12-03
 
-[Press conferences](digest-14utc.md) · [One-offs](oneoffs-14utc.md)
-
 # Best of the best
 
-**1. Chandler Parsons — "I don't think this team just has a switch to flick to all of a sudden start getting stops." — Chandler Parsons on the need for a trade deadline roster shakeup** [08:00](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=480s)
+**1. Allie Clifton — "Adam Silver is open-minded to shortening the length of NBA games in hopes of reducing player injuries" — Adam Silver considers shortening NBA games to reduce player injuries** [1:00:19](https://www.youtube.com/watch?v=OfR884-oqBM&t=3619s)
 
-Chandler Parsons: "I don't think this team just has a switch to flick to all of a sudden start getting stops. They just don't. That's not who they are, it's not what they will be. So no, I don't think this core, and I do think come trade deadline, I think you really take a look at these guys and see some shakeups. The obvious one is James, I would think just as given his age. I don't think you quite want to give up on **Evan Mobley**. **Donovan Mitchell** is your franchise piece. I think Jaren Allen is attractive to other people just what he provides at the rim and shot-blocking shots. But **James Harden** in my eyes would be the one."
+Allie Clifton: "Not only announcing that the All-Star game to come to Miami in the future, but he also told ESPN that he is open-minded to shortening the length of NBA games in hopes of reducing player injuries, but noted that question remains around how it would be realized. The direct quote: 'The NBA is the only 48-minute basketball game in the world. I'm open-minded about that.'"
 
-[https://www.youtube.com/watch?v=EwSNtOkpf8s&t=480s](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=480s)
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=3619s](https://www.youtube.com/watch?v=OfR884-oqBM&t=3619s)
 
-From: [Boogie - James Harden TRADE was the END of the Cavs!!](https://www.youtube.com/watch?v=EwSNtOkpf8s) · *Run It Back*
+From: [The Sixers Chose VIOLENCE Against Denver + Can the Nuggets Afford to REST Jokić?](https://www.youtube.com/watch?v=OfR884-oqBM) · *Road Trippin*
 
-<small>[Clip it](presserclips://clip?v=EwSNtOkpf8s&t=480&q=7) · [Send to Slack](presserclips://clip?v=EwSNtOkpf8s&t=480&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=3619&q=21) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=3619&q=21&slack=1)</small>
 
-**2. Tracy Morgan — "I did a lot of crying that game. And I got to apologize to my dude, I'm very sorry." — Tracy Morgan on his emotional reaction to the Knicks' playoff run** [08:35](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=515s)
+**2. Richard Jefferson — "Honestly, we could shorten it to like 30 minutes. Everybody just, you know what I'm saying?" — Richard Jefferson proposes shortening NBA games to 30 minutes** [1:00:43](https://www.youtube.com/watch?v=OfR884-oqBM&t=3643s)
 
-**Tracy Morgan:** "You got to understand, I did a lot of crying that game. And I got to apologize to my dude, I'm very sorry, because I seen fans walking out. I think it was the game where we were down like 27 to the Knicks. Yeah, game four. Yeah, and I said, yo, I was with my man Mike, **Mike Gonzalez**, and I said, yo Mike, this is over with. And Mike said, it ain't over until the fat lady suck my dick. Excuse my French, but that's what he said to me."
+**Richard Jefferson:** "Honestly, we could shorten it to like 30 minutes. Everybody just, you know what I'm saying? We could all, honestly, I'm not mad at five-minute quarters, right? We could just do that. I fully support like a five-minute quarter, running clock, no free throws though, because we don't want to burn time. So if you get fouled, you know, one to make two. I think that that's a good idea. I think at that point in time we'd have zero injuries, nobody would ever get hurt."
 
-**Jose Alvarado:** "That's what he said to me."
+**Allie Clifton:** "Yeah, because the game would only be 20 minutes."
 
-**Tracy Morgan:** "And there were people that were in earshot of that huddle, and heard what Brunson and what he said. They said Brunson said, we got to play fast, we got to play fast, because even if we lose this game, it's going to leak into the next game. And then the last thing you heard, they said they heard Alvarado say, come on motherfuckers, let's go."
+**Richard Jefferson:** "Yeah, 100%. I'm all for this, start to finish. There's top to bottom."
 
-[https://www.youtube.com/watch?v=C5ZFlL_VECg&t=515s](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=515s)
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=3643s](https://www.youtube.com/watch?v=OfR884-oqBM&t=3643s)
 
-From: [Jose Alvarado & Tracy Morgan Were Made For New York](https://www.youtube.com/watch?v=C5ZFlL_VECg) · *The Old Man and The Three*
+From: [The Sixers Chose VIOLENCE Against Denver + Can the Nuggets Afford to REST Jokić?](https://www.youtube.com/watch?v=OfR884-oqBM) · *Road Trippin*
 
-<small>[Clip it](presserclips://clip?v=C5ZFlL_VECg&t=515&q=7) · [Send to Slack](presserclips://clip?v=C5ZFlL_VECg&t=515&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=3643&q=22) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=3643&q=22&slack=1)</small>
 
-**3. DeMarcus Cousins — "This feels like a group that's disconnected, a group that's not on the same page." — DeMarcus Cousins on the lack of leadership and chemistry in Cleveland** [00:49](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=49s)
+**3. Tracy Morgan — "I think it was the game we lost when the President came. Brought all that bad energy." — Tracy Morgan on the negative impact of the President's attendance** [00:07](https://www.youtube.com/watch?v=9-O409sU9yU&t=7s)
 
-DeMarcus Cousins: "This feels like a group that's disconnected, a group that's not on the same page from top to bottom. From the GMs to the last guy on the bench, it's a group that doesn't really seem to play for one another. What is their goal this year? Is it a championship this year, or is it just to make the playoffs? I don't really know what this team's goal is. The glaring issue with this group is obviously leadership. Who's that voice in the locker room? Who gathers the troops when things are hard or you're going through adversity? I've yet to see that."
+Tracy Morgan: "I don't think it was Game 4. I think it was the game we lost when the President came. Brought all that bad energy. That morning, me and **Patrick Ewing** did Good Morning America and we gave out a million dollars in tickets to the youth. And the President came and fell asleep in all that dumb shit. We didn't want him there. We didn't want him there. That's why we beat San Antonio so bad, we turked the state blue. We got the Congress into the house."
 
-[https://www.youtube.com/watch?v=EwSNtOkpf8s&t=49s](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=49s)
+[https://www.youtube.com/watch?v=9-O409sU9yU&t=7s](https://www.youtube.com/watch?v=9-O409sU9yU&t=7s)
 
-From: [Boogie - James Harden TRADE was the END of the Cavs!!](https://www.youtube.com/watch?v=EwSNtOkpf8s) · *Run It Back*
+From: [Jose & Tracy Look Back On The Knicks Championship Run](https://www.youtube.com/watch?v=9-O409sU9yU) · *The Old Man and The Three*
 
-<small>[Clip it](presserclips://clip?v=EwSNtOkpf8s&t=49&q=1) · [Send to Slack](presserclips://clip?v=EwSNtOkpf8s&t=49&q=1&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=9-O409sU9yU&t=7&q=1) · [Send to Slack](presserclips://clip?v=9-O409sU9yU&t=7&q=1&slack=1)</small>
+
+**4. Jalen Brunson — "What a coincidence that game four I was never nervous. I was more the fact of upset." — Jalen Brunson on his lack of nerves during Game 4** [03:00](https://www.youtube.com/watch?v=9-O409sU9yU&t=180s)
+
+Jalen Brunson: "I've been nervous before and I've been in games and what a coincidence that game four I was never nervous. I was more the fact of upset how the game was going, more the fact that I think I could do more and then it boom, it happens. Chip by chip, like we stack, we it was no shot that could take 27 points away if we had a chip them down, chip them down, chip them down and that's what we did."
+
+[https://www.youtube.com/watch?v=9-O409sU9yU&t=180s](https://www.youtube.com/watch?v=9-O409sU9yU&t=180s)
+
+From: [Jose & Tracy Look Back On The Knicks Championship Run](https://www.youtube.com/watch?v=9-O409sU9yU) · *The Old Man and The Three*
+
+<small>[Clip it](presserclips://clip?v=9-O409sU9yU&t=180&q=4) · [Send to Slack](presserclips://clip?v=9-O409sU9yU&t=180&q=4&slack=1)</small>
+
+**5. Jon Stewart — "Bill Russell did that in Boston in the 60s. Just built different." — Jon Stewart on the hardships faced by Bill Russell in Boston** [05:48](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=348s)
+
+Jon Stewart: "They came up at a time that we can't imagine, like segregation. They weren't allowed to stay in certain hotels down south. They lived through all that. **Bill Russell** did that in Boston in the 60s. Just built different."
+
+[https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=348s](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=348s)
+
+From: [Jon Stewart’s Hilarious Knicks Championship Night Recap 😂 + Jalen Gets a GIANT Gift](https://www.youtube.com/watch?v=Pmd73yK2Jx8) · *Roommates Show*
+
+<small>[Clip it](presserclips://clip?v=Pmd73yK2Jx8&t=348&q=5) · [Send to Slack](presserclips://clip?v=Pmd73yK2Jx8&t=348&q=5&slack=1)</small>
 
 ---
 
-## Jose Alvarado & Tracy Morgan Were Made For New York — *The Old Man and The Three*
+## Jose & Tracy Look Back On The Knicks Championship Run — *The Old Man and The Three*
 
-Source: [https://www.youtube.com/watch?v=C5ZFlL_VECg](https://www.youtube.com/watch?v=C5ZFlL_VECg)
+Source: [https://www.youtube.com/watch?v=9-O409sU9yU](https://www.youtube.com/watch?v=9-O409sU9yU)
 
-_Speakers identified: Tommy Alter, Tracy Morgan, Jose Alvarado_
+_Speakers identified: Tracy Morgan, Jalen Brunson, Tommy Alter_
 
-**1. Tracy Morgan — "James Harden got cooked again last night with the Braves, what's his name, the point guard for Cleveland?" — Tracy Morgan and Jose Alvarado discuss James Harden's performance against the Celtics** [00:04](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=4s)
+**1. Tracy Morgan — "I think it was the game we lost when the President came. Brought all that bad energy." — Tracy Morgan on the negative impact of the President's attendance** [00:07](https://www.youtube.com/watch?v=9-O409sU9yU&t=7s)
 
-**Tracy Morgan:** "Who are the funniest people in the NBA, you can't say yourself? Who like, **Donovan Mitchell**? Oh, what'd you call him, the guy got cooked again last night with the Braves, what's his name, the point guard for Cleveland?"
+Tracy Morgan: "I don't think it was Game 4. I think it was the game we lost when the President came. Brought all that bad energy. That morning, me and **Patrick Ewing** did Good Morning America and we gave out a million dollars in tickets to the youth. And the President came and fell asleep in all that dumb shit. We didn't want him there. We didn't want him there. That's why we beat San Antonio so bad, we turked the state blue. We got the Congress into the house."
 
-**Jose Alvarado:** "It's somebody, **James Harden**."
+[https://www.youtube.com/watch?v=9-O409sU9yU&t=7s](https://www.youtube.com/watch?v=9-O409sU9yU&t=7s)
 
-**Tracy Morgan:** "**James Harden** got cooked again last night, all boy, he got cooked again last night."
+<small>[Clip it](presserclips://clip?v=9-O409sU9yU&t=7&q=1) · [Send to Slack](presserclips://clip?v=9-O409sU9yU&t=7&q=1&slack=1)</small>
 
-[https://www.youtube.com/watch?v=C5ZFlL_VECg&t=4s](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=4s)
+**2. Tracy Morgan — "I seen fans walking out and I think it was the game where we were down 27." — Tracy Morgan's emotional reaction to the Knicks' Game 4 deficit** [01:02](https://www.youtube.com/watch?v=9-O409sU9yU&t=62s)
 
-<small>[Clip it](presserclips://clip?v=C5ZFlL_VECg&t=4&q=1) · [Send to Slack](presserclips://clip?v=C5ZFlL_VECg&t=4&q=1&slack=1)</small>
+Tracy Morgan: "I seen fans walking out and I think it was the game where we were down 27. I was with my man **Mike Gonzalez**. I said, 'Mike, this is over with.' And Mike said, 'It ain't over until the fat lady suck my dick.' That's what he said to me. And there were people that were in earshot of that huddle and heard what Brunson and what he said. They said Brunson said, 'We got to play fast, we got to play fast, because even if we lose this game, it's going to leak into the next game.'"
 
-**2. Tracy Morgan — "I know what kind of ball player he is, and I knew where he was going to fit in." — Tracy Morgan reflects on Jose Alvarado joining the New York Knicks** [01:42](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=102s)
+[https://www.youtube.com/watch?v=9-O409sU9yU&t=62s](https://www.youtube.com/watch?v=9-O409sU9yU&t=62s)
 
-**Tracy Morgan:** "So when my guy Jose came to New York, we were all excited. I know what kind of ball player he is, and I knew where he was going to fit in, and I knew what was going to happen."
+<small>[Clip it](presserclips://clip?v=9-O409sU9yU&t=62&q=2) · [Send to Slack](presserclips://clip?v=9-O409sU9yU&t=62&q=2&slack=1)</small>
 
-**Jose Alvarado:** "I can't say that I was right because I'm a New York Knicks fan. I can't say that I was right, but we believe long enough for 53 years and that carried us. But I wanted to be the first one to say welcome to New York, welcome to the team, because he's from New York, so it ain't nothing new."
+**3. Tracy Morgan — "They know they wasn't by itself. All the motherfuckers was with them. They was all one." — Tracy Morgan on the team's collective energy and chemistry** [03:24](https://www.youtube.com/watch?v=9-O409sU9yU&t=204s)
 
-**Tracy Morgan:** "No, he was."
+Tracy Morgan: "They know they wasn't by itself. All the motherfuckers was with them. They was all one. So, it wasn't just some by itself. He knew that. And then you look around the state, they feed off our energy. They could tell when we, in New York, the thing about New York fans, sometimes we can be, we can be like, they know. They on the floor."
 
-[https://www.youtube.com/watch?v=C5ZFlL_VECg&t=102s](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=102s)
+[https://www.youtube.com/watch?v=9-O409sU9yU&t=204s](https://www.youtube.com/watch?v=9-O409sU9yU&t=204s)
 
-<small>[Clip it](presserclips://clip?v=C5ZFlL_VECg&t=102&q=2) · [Send to Slack](presserclips://clip?v=C5ZFlL_VECg&t=102&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=9-O409sU9yU&t=204&q=3) · [Send to Slack](presserclips://clip?v=9-O409sU9yU&t=204&q=3&slack=1)</small>
 
-**3. Tracy Morgan — "We needed a pesky defender, and we knew that. We knew that, he became a fan favorite." — Tracy Morgan on why Jose Alvarado was a necessary addition to the team** [02:36](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=156s)
+**4. Jalen Brunson — "What a coincidence that game four I was never nervous. I was more the fact of upset." — Jalen Brunson on his lack of nerves during Game 4** [03:00](https://www.youtube.com/watch?v=9-O409sU9yU&t=180s)
 
-**Tracy Morgan:** "I knew it. I knew it. We needed a pesky defender, and we knew that. We knew that, he became a fan favorite. Like most players on the team, they look to become a fan favorite by doing some goofy stuff and all that with the fans, but he was already in because he's born and raised here."
+Jalen Brunson: "I've been nervous before and I've been in games and what a coincidence that game four I was never nervous. I was more the fact of upset how the game was going, more the fact that I think I could do more and then it boom, it happens. Chip by chip, like we stack, we it was no shot that could take 27 points away if we had a chip them down, chip them down, chip them down and that's what we did."
 
-**Jose Alvarado:** "They made it easy for me, you know, but obviously coming back home was special."
+[https://www.youtube.com/watch?v=9-O409sU9yU&t=180s](https://www.youtube.com/watch?v=9-O409sU9yU&t=180s)
 
-[https://www.youtube.com/watch?v=C5ZFlL_VECg&t=156s](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=156s)
+<small>[Clip it](presserclips://clip?v=9-O409sU9yU&t=180&q=4) · [Send to Slack](presserclips://clip?v=9-O409sU9yU&t=180&q=4&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=C5ZFlL_VECg&t=156&q=3) · [Send to Slack](presserclips://clip?v=C5ZFlL_VECg&t=156&q=3&slack=1)</small>
+**5. Tracy Morgan — "He's a pessy defender. You could put him on anybody and he shoot joints." — Tracy Morgan's high praise for Jalen Brunson's defensive capabilities** [04:44](https://www.youtube.com/watch?v=9-O409sU9yU&t=284s)
 
-**4. Tracy Morgan — "Everything he ever went through was to get him to this point. And now he got a ring." — Tracy Morgan on the sacrifices made to reach the NBA** [03:37](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=217s)
+Tracy Morgan: "He told me day one, **Jalen Brunson** was a great pickup. That was a great, he's a pessy defender. You could put him on anybody and he shoot joints. And he will shoot joints to the dude in Brooklyn all day. He shoot joints. He should have been born in Marcy. He know King Kong died, and we told Godzilla, 'You next, nigga. Come outside.' You the three-headed monster, so y'all could get it. We outside."
 
-**Tracy Morgan:** "Everything he ever went through was to get him to this point. And that's what I think, college, high school, everything, little league, everything he ever went through in his life was to get him to this point. And now he got a ring. That's a fact."
+[https://www.youtube.com/watch?v=9-O409sU9yU&t=284s](https://www.youtube.com/watch?v=9-O409sU9yU&t=284s)
 
-**Jose Alvarado:** "That's a fact."
+<small>[Clip it](presserclips://clip?v=9-O409sU9yU&t=284&q=5) · [Send to Slack](presserclips://clip?v=9-O409sU9yU&t=284&q=5&slack=1)</small>
 
-**Tracy Morgan:** "Everything he ever went through in his life was to get him to this point. You think about it. I look at my life, for my career, my father was a musician, he did comedy in Vietnam and all that. My father did all of that just to put the mic in my hand."
+**6. Tracy Morgan — "The second one we lost in Atlanta, I was giving Eddie Murphy his AFI award in Hollywood." — Tracy Morgan on his experience at the Atlanta road game** [06:11](https://www.youtube.com/watch?v=9-O409sU9yU&t=371s)
 
-[https://www.youtube.com/watch?v=C5ZFlL_VECg&t=217s](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=217s)
+Tracy Morgan: "The second one we lost in Atlanta, I was giving **Eddie Murphy** his AFI award in Hollywood, and I saw it while I was there. **Eddie Murphy** on the stage speaking and I'm looking at my phone like this. So I was heated because we lost that. Then the next game we won like we was up by 60. So I said, 'Okay.' And then when we got to Cleveland, I knew we was going to wrap it up."
 
-<small>[Clip it](presserclips://clip?v=C5ZFlL_VECg&t=217&q=4) · [Send to Slack](presserclips://clip?v=C5ZFlL_VECg&t=217&q=4&slack=1)</small>
+[https://www.youtube.com/watch?v=9-O409sU9yU&t=371s](https://www.youtube.com/watch?v=9-O409sU9yU&t=371s)
 
-**7. Tracy Morgan — "I did a lot of crying that game. And I got to apologize to my dude, I'm very sorry." — Tracy Morgan on his emotional reaction to the Knicks' playoff run** [08:35](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=515s)
+<small>[Clip it](presserclips://clip?v=9-O409sU9yU&t=371&q=6) · [Send to Slack](presserclips://clip?v=9-O409sU9yU&t=371&q=6&slack=1)</small>
 
-**Tracy Morgan:** "You got to understand, I did a lot of crying that game. And I got to apologize to my dude, I'm very sorry, because I seen fans walking out. I think it was the game where we were down like 27 to the Knicks. Yeah, game four. Yeah, and I said, yo, I was with my man Mike, **Mike Gonzalez**, and I said, yo Mike, this is over with. And Mike said, it ain't over until the fat lady suck my dick. Excuse my French, but that's what he said to me."
+**7. Tracy Morgan — "Do you know who changed the energy of the game? Wu-Tang." — Tracy Morgan on the impact of Wu-Tang on the Knicks** [07:01](https://www.youtube.com/watch?v=9-O409sU9yU&t=421s)
 
-**Jose Alvarado:** "That's what he said to me."
+Tracy Morgan: "Do you know who changed the energy of the game? Wu-Tang. New York Knicks ain't nothing to mess with."
 
-**Tracy Morgan:** "And there were people that were in earshot of that huddle, and heard what Brunson and what he said. They said Brunson said, we got to play fast, we got to play fast, because even if we lose this game, it's going to leak into the next game. And then the last thing you heard, they said they heard Alvarado say, come on motherfuckers, let's go."
+[https://www.youtube.com/watch?v=9-O409sU9yU&t=421s](https://www.youtube.com/watch?v=9-O409sU9yU&t=421s)
 
-[https://www.youtube.com/watch?v=C5ZFlL_VECg&t=515s](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=515s)
+<small>[Clip it](presserclips://clip?v=9-O409sU9yU&t=421&q=7) · [Send to Slack](presserclips://clip?v=9-O409sU9yU&t=421&q=7&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=C5ZFlL_VECg&t=515&q=7) · [Send to Slack](presserclips://clip?v=C5ZFlL_VECg&t=515&q=7&slack=1)</small>
+**8. Tracy Morgan — "I look out for all my dudes and got them all Rolexes, right? He ain't getting one." — Tracy Morgan on his efforts to support Knicks players** [09:07](https://www.youtube.com/watch?v=9-O409sU9yU&t=547s)
 
-**8. Tracy Morgan — "I was a fan since I was little. We went through a lot of years of almost winning." — Tracy Morgan on the emotional toll of being a sports fan** [10:07](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=607s)
+Tracy Morgan: "I look out for all my dudes and got them all Rolexes, right? He ain't getting one. He the opp. You want to go to Boston, homie? You sit over there. Let somebody over there get your Rolex. I'm not getting the opp a Rolex."
 
-**Tracy Morgan:** "Yo man, you got to understand, I was a fan since I was little. I was a fan since I was little. We went through a lot of years of almost winning. When we finally get it, we couldn't believe it. I still can't believe it. You remember how he said, like prepare you for all that, game four made all that emotion, how the high roller coasters, almost winning, for me, worth it. You know what I'm saying?"
+[https://www.youtube.com/watch?v=9-O409sU9yU&t=547s](https://www.youtube.com/watch?v=9-O409sU9yU&t=547s)
 
-**Jose Alvarado:** "You know, like."
+<small>[Clip it](presserclips://clip?v=9-O409sU9yU&t=547&q=8) · [Send to Slack](presserclips://clip?v=9-O409sU9yU&t=547&q=8&slack=1)</small>
 
-[https://www.youtube.com/watch?v=C5ZFlL_VECg&t=607s](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=607s)
+**9. Tracy Morgan — "The day Carl Towns got married, that day I got inducted into the Super Fan Hall of Fame." — Tracy Morgan's induction into the Super Fan Hall of Fame** [10:46](https://www.youtube.com/watch?v=9-O409sU9yU&t=646s)
 
-<small>[Clip it](presserclips://clip?v=C5ZFlL_VECg&t=607&q=8) · [Send to Slack](presserclips://clip?v=C5ZFlL_VECg&t=607&q=8&slack=1)</small>
+Tracy Morgan: "The day Carl Towns got married, that day I got inducted into the Super Fan Hall of Fame with **Spike Lee**. I couldn't be there. I'm going to go to my man's wedding. So I made a film of the acceptance speech."
 
-**9. Tracy Morgan — "They feel off our energy. They could tell when we, in New York, the thing about New York fans." — Tracy Morgan on the team's collective energy and fan connection** [11:05](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=665s)
+[https://www.youtube.com/watch?v=9-O409sU9yU&t=646s](https://www.youtube.com/watch?v=9-O409sU9yU&t=646s)
 
-**Tracy Morgan:** "And for me, I was, I would be sitting in my seat, I would just be looking over there at them, and they weren't this, they was this. He know he wasn't by himself. All the motherfuckers was with him. They was all, they was all one. So, it wasn't just some by itself. He knew that. And then you look around, they feel off our energy. They could tell when we, in New York, the thing about New York fans, we, we, sometimes we can be, we can be like, they know. They on the floor, and I've asked other people like, when we, when last year when they were away, you know who would be in my house? Steph, Tim, a **Bernard King**. We all be, all boy, we all be in my living room."
+<small>[Clip it](presserclips://clip?v=9-O409sU9yU&t=646&q=9) · [Send to Slack](presserclips://clip?v=9-O409sU9yU&t=646&q=9&slack=1)</small>
 
-[https://www.youtube.com/watch?v=C5ZFlL_VECg&t=665s](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=665s)
+**10. Jalen Brunson — "Seeing my parents get to celebrate this, it was something that I couldn't never really put in words." — Jalen Brunson on the importance of his parents' support** [18:15](https://www.youtube.com/watch?v=9-O409sU9yU&t=1095s)
 
-<small>[Clip it](presserclips://clip?v=C5ZFlL_VECg&t=665&q=9) · [Send to Slack](presserclips://clip?v=C5ZFlL_VECg&t=665&q=9&slack=1)</small>
+Jalen Brunson: "Seeing my parents get to celebrate this, it was something that I couldn't never really put in words because, you know, as a father or you know as a parent, you want to see your son, all your kids be successful regardless what it is, right? Obviously I got successful to be something I've been dreaming my whole life and not only they cheer for their favorite team, but they favorite player and then they favorite team wins with their favorite player on the team."
 
-**10. Tracy Morgan — "The second one we lost in Atlanta, I was giving Eddie Murphy his AFI award in Hollywood." — Tracy Morgan on the Atlanta series and Eddie Murphy's AFI award** [13:52](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=832s)
+[https://www.youtube.com/watch?v=9-O409sU9yU&t=1095s](https://www.youtube.com/watch?v=9-O409sU9yU&t=1095s)
 
-**Tracy Morgan:** "The second one we lost in Atlanta, I was giving **Eddie Murphy** his AFI award in Hollywood, and I saw it while I was there. **Eddie Murphy** on the stage speaking, and I'm looking at my phone like this. So I was heated because we lost that."
-
-**Jose Alvarado:** "Yeah, yeah."
-
-**Tracy Morgan:** "Then the next game we won like, we were up by 60. So I said, okay. And then when, when, when we got the, the Cleveland, I knew we were going to wrap it up."
-
-[https://www.youtube.com/watch?v=C5ZFlL_VECg&t=832s](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=832s)
-
-<small>[Clip it](presserclips://clip?v=C5ZFlL_VECg&t=832&q=10) · [Send to Slack](presserclips://clip?v=C5ZFlL_VECg&t=832&q=10&slack=1)</small>
-
-**11. Tracy Morgan — "The team was on another level. They wasn't stratosphere, they was over LaGuardia." — Tracy Morgan on the team's atmosphere at Madison Square Garden** [14:28](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=868s)
-
-**Tracy Morgan:** "The team was on another level. They wasn't stratosphere, they was over LaGuardia. I think they was on dust, they was getting high with the, would you know who changed the game? Wu-Tang."
-
-**Jose Alvarado:** "That's it, that's it."
-
-**Tracy Morgan:** "New York Knicks ain't nothing to mess with."
-
-[https://www.youtube.com/watch?v=C5ZFlL_VECg&t=868s](https://www.youtube.com/watch?v=C5ZFlL_VECg&t=868s)
-
-<small>[Clip it](presserclips://clip?v=C5ZFlL_VECg&t=868&q=11) · [Send to Slack](presserclips://clip?v=C5ZFlL_VECg&t=868&q=11&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=9-O409sU9yU&t=1095&q=10) · [Send to Slack](presserclips://clip?v=9-O409sU9yU&t=1095&q=10&slack=1)</small>
 
 ---
 
-## Boogie - James Harden TRADE was the END of the Cavs!! — *Run It Back*
+## The Sixers Chose VIOLENCE Against Denver + Can the Nuggets Afford to REST Jokić? — *Road Trippin*
 
-Source: [https://www.youtube.com/watch?v=EwSNtOkpf8s](https://www.youtube.com/watch?v=EwSNtOkpf8s)
+Source: [https://www.youtube.com/watch?v=OfR884-oqBM](https://www.youtube.com/watch?v=OfR884-oqBM)
 
-_Speakers identified: Michelle Beadle, Chandler Parsons, DeMarcus Cousins, Lou Williams_
+_Speakers identified: Kendrick Perkins, Richard Jefferson, Channing Frye, Allie Clifton_
 
-**1. DeMarcus Cousins — "This feels like a group that's disconnected, a group that's not on the same page." — DeMarcus Cousins on the lack of leadership and chemistry in Cleveland** [00:49](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=49s)
+**1. Kendrick Perkins — "I can't play 48 minutes every single game. Give me some help." — Kendrick Perkins on Nikola Jokić's need for more help** [00:17](https://www.youtube.com/watch?v=OfR884-oqBM&t=17s)
 
-DeMarcus Cousins: "This feels like a group that's disconnected, a group that's not on the same page from top to bottom. From the GMs to the last guy on the bench, it's a group that doesn't really seem to play for one another. What is their goal this year? Is it a championship this year, or is it just to make the playoffs? I don't really know what this team's goal is. The glaring issue with this group is obviously leadership. Who's that voice in the locker room? Who gathers the troops when things are hard or you're going through adversity? I've yet to see that."
+Kendrick Perkins: "It is historically bad. And so Jokić, being the leader he is, is saying, 'Look, I can't play 48 minutes every single game. Give me some help.'"
 
-[https://www.youtube.com/watch?v=EwSNtOkpf8s&t=49s](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=49s)
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=17s](https://www.youtube.com/watch?v=OfR884-oqBM&t=17s)
 
-<small>[Clip it](presserclips://clip?v=EwSNtOkpf8s&t=49&q=1) · [Send to Slack](presserclips://clip?v=EwSNtOkpf8s&t=49&q=1&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=17&q=1) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=17&q=1&slack=1)</small>
 
-**2. Chandler Parsons — "When they go to James and Donovan Mitchell and Merrill on the floor, they're one of the worst defensive teams." — Chandler Parsons on the Cavaliers' poor defensive performance and lack of identity** [02:03](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=123s)
+**2. Channing Frye — "The Nuggets have the worst bench historically in the history of the NBA." — Channing Frye on the Nuggets' historically poor bench** [10:03](https://www.youtube.com/watch?v=OfR884-oqBM&t=603s)
 
-Chandler Parsons: "When they go to James and **Donovan Mitchell** and Merrill on the floor, they're one of the worst defensive teams ever. They still think they're 26th or 27th regardless, even with **Evan Mobley**, who's a really good defensive player. But he's only played 12 games, so he's missed some time. **Peyton Watson** really hasn't been that X-factor signing that I thought they'd be yet. There's just a lot of questions here. When I watch this team play, they're missing something. They don't play hard, they don't defend, they're not a scrappy team, and I feel like they need to be playing a certain style that they're not."
+Channing Frye: "The Nuggets have the worst bench historically in the history of the NBA. If I'm the Nuggets and I'm the starters, I go, 'No matter what we get up, no matter what I do, the minute I sit down on the bench, that team goes from up 10 to down 12.' It is nasty work. So the minute that **Jamal Murray** goes to sit down, **Aaron Gordon** goes to sit down, that team goes from up 10 to down 12."
 
-[https://www.youtube.com/watch?v=EwSNtOkpf8s&t=123s](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=123s)
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=603s](https://www.youtube.com/watch?v=OfR884-oqBM&t=603s)
 
-<small>[Clip it](presserclips://clip?v=EwSNtOkpf8s&t=123&q=2) · [Send to Slack](presserclips://clip?v=EwSNtOkpf8s&t=123&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=603&q=2) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=603&q=2&slack=1)</small>
 
-**3. Lou Williams — "The fact that you're telling me that tells me it's a disconnected locker room." — Lou Williams on how a silent locker room signals deep team dysfunction** [03:49](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=229s)
+**3. Kendrick Perkins — "I think Luka has a bigger workload than Jokić does." — Kendrick Perkins argues Luka Dončić has a bigger workload than Jokić** [12:49](https://www.youtube.com/watch?v=OfR884-oqBM&t=769s)
 
-**Michelle Beadle:** "It was reported that after that third straight loss that happened over the weekend, that that locker room was awfully silent. There's no music, nobody was talking to each other outside of Mitchell and Allen and **Thomas Bryant** who were whispering in a corner. What does that mean to you?"
+Kendrick Perkins: "I think Luka has a bigger workload than Jokić does. All I'm saying is this, we had the same conversation about Donovan Mitchell, right? We had the same like when guys are out or you feel like you don't have enough or whatever, you're not supposed to lose that game last night."
 
-**Lou Williams:** "The fact that you're telling me that tells me it's a disconnected locker room because that information shouldn't even come outside of the locker room in such detail. It tells me you got guys in there that don't trust each other. It tells me that you got clicks. And if you have a locker room with a bunch of clicks, that is a disconnected basketball team."
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=769s](https://www.youtube.com/watch?v=OfR884-oqBM&t=769s)
 
-[https://www.youtube.com/watch?v=EwSNtOkpf8s&t=229s](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=229s)
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=769&q=3) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=769&q=3&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=EwSNtOkpf8s&t=229&q=3) · [Send to Slack](presserclips://clip?v=EwSNtOkpf8s&t=229&q=3&slack=1)</small>
+**4. Richard Jefferson — "When you have a good team, it doesn't matter who's in and who's out, you win." — Richard Jefferson on the importance of team depth** [13:30](https://www.youtube.com/watch?v=OfR884-oqBM&t=810s)
 
-**4. Lou Williams — "You're top five in offensive rating, which means that you got guys that know how to score." — Lou Williams on the Cavaliers' defensive struggles despite offensive talent** [04:39](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=279s)
+Richard Jefferson: "When you have a good team, it doesn't matter who's in and who's out, you win."
 
-Lou Williams: "You're top five in offensive rating, which means that you got guys that know how to score the basketball, but your bottom five in defensive rating. And the same guys that you're relying on to score the basketball at a high clip, those are the guys that you have to play high minutes and hope that they get enough stops for you to win a basketball game, and it hasn't been working like that for Cleveland. I've worked with **Kenny Atkinson** for years on end. I credit him for getting my career back on track. I don't know who he is as a head coach. I know he's a quality man, though, and I know he's a good leader."
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=810s](https://www.youtube.com/watch?v=OfR884-oqBM&t=810s)
 
-[https://www.youtube.com/watch?v=EwSNtOkpf8s&t=279s](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=279s)
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=810&q=4) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=810&q=4&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=EwSNtOkpf8s&t=279&q=4) · [Send to Slack](presserclips://clip?v=EwSNtOkpf8s&t=279&q=4&slack=1)</small>
+**5. Kendrick Perkins — "They have a lot of young guys that they drafted. Why are those guys not bringing energy?" — Kendrick Perkins criticizes the lack of effort from young Nuggets players** [15:05](https://www.youtube.com/watch?v=OfR884-oqBM&t=905s)
 
-**5. Chandler Parsons — "They didn't go get the Thaddeus Youngs, they didn't go get the Ziaire Williams." — Chandler Parsons on the Cavaliers' failure to acquire necessary role players** [05:28](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=328s)
+Kendrick Perkins: "They have a lot of young guys that they drafted. Why are those guys not bringing energy that's needed? Is the accountability not being brought up, or is it not an accountability partner in the locker room? Those are real questions."
 
-Chandler Parsons: "When the Lakers went and they knew they were going to have holes defensively right with Luka and **Austin Reaves**, the Cavs had to have known that. And **Peyton Watson** I thought would be better here, but they didn't go get the **Thaddeus Young**s, they didn't go get the **Ziaire Williams**. They didn't go get those role players that can relieve the pressure off **Donovan Mitchell** and **James Harden** and allow them to do what they do offensively and cover them on the other end. So I think just their roster, they went and signed **Mario Hezonja** who came back overseas, but he hasn't really been that. **Jalen Tyson** I thought had a great year last year."
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=905s](https://www.youtube.com/watch?v=OfR884-oqBM&t=905s)
 
-[https://www.youtube.com/watch?v=EwSNtOkpf8s&t=328s](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=328s)
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=905&q=5) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=905&q=5&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=EwSNtOkpf8s&t=328&q=5) · [Send to Slack](presserclips://clip?v=EwSNtOkpf8s&t=328&q=5&slack=1)</small>
+**6. Kendrick Perkins — "Tyrese Maxey has been basically starving for someone in his corner like a LeBron James." — Kendrick Perkins on Tyrese Maxey's growth and need for a star** [17:12](https://www.youtube.com/watch?v=OfR884-oqBM&t=1032s)
 
-**6. Lou Williams — "The problem is the Indiana Pacers last night had six guys in double figures." — Lou Williams on the Cavaliers' defensive inability to stop opponents** [06:11](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=371s)
+Kendrick Perkins: "**Tyrese Maxey** has been basically starving for someone in his corner like a **LeBron James**. You don't think that **Tyrese Maxey** walked into this season with more life, with a different type of switch? You don't think that he's been under LeBron's wing? All this matters."
 
-Lou Williams: "They got five guys in double figures, man. They're getting it done on offense. The rookie's been solid too from **Malik Beasley**, he's been good. The problem is the Indiana Pacers last night had six guys in double figures and they had two more guys with nine points that shot it poorly. They almost let seven guys get in double figures to beat them. That's the problem. You can sign all of these guys that you want to that's going to be able to score the basketball, that's going to be able to push tempo and push pace for you and bring toughness and all of that. At some point, they have to bring it on the defensive end if they want to be one of the top teams in the East."
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=1032s](https://www.youtube.com/watch?v=OfR884-oqBM&t=1032s)
 
-[https://www.youtube.com/watch?v=EwSNtOkpf8s&t=371s](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=371s)
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=1032&q=6) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=1032&q=6&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=EwSNtOkpf8s&t=371&q=6) · [Send to Slack](presserclips://clip?v=EwSNtOkpf8s&t=371&q=6&slack=1)</small>
+**7. Kendrick Perkins — "It makes my skin crawl to watch them defensively. They don't get back in transition." — Kendrick Perkins on the Nuggets' defensive struggles** [18:15](https://www.youtube.com/watch?v=OfR884-oqBM&t=1095s)
 
-**7. Chandler Parsons — "I don't think this team just has a switch to flick to all of a sudden start getting stops." — Chandler Parsons on the need for a trade deadline roster shakeup** [08:00](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=480s)
+Kendrick Perkins: "It makes my skin crawl to watch them defensively. They don't get back in transition, they don't guard the pick and roll well, nobody's out there taking charges, nobody's out there fighting over screens."
 
-Chandler Parsons: "I don't think this team just has a switch to flick to all of a sudden start getting stops. They just don't. That's not who they are, it's not what they will be. So no, I don't think this core, and I do think come trade deadline, I think you really take a look at these guys and see some shakeups. The obvious one is James, I would think just as given his age. I don't think you quite want to give up on **Evan Mobley**. **Donovan Mitchell** is your franchise piece. I think Jaren Allen is attractive to other people just what he provides at the rim and shot-blocking shots. But **James Harden** in my eyes would be the one."
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=1095s](https://www.youtube.com/watch?v=OfR884-oqBM&t=1095s)
 
-[https://www.youtube.com/watch?v=EwSNtOkpf8s&t=480s](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=480s)
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=1095&q=7) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=1095&q=7&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=EwSNtOkpf8s&t=480&q=7) · [Send to Slack](presserclips://clip?v=EwSNtOkpf8s&t=480&q=7&slack=1)</small>
+**8. Richard Jefferson — "Especially for a young player to have that energy. Like he's talking like a vet." — Richard Jefferson on Tyrese Maxey's veteran-like energy** [20:46](https://www.youtube.com/watch?v=OfR884-oqBM&t=1246s)
 
-**8. DeMarcus Cousins — "Donovan Mitchell is one of those guys in this league. He's ultra-talented." — DeMarcus Cousins on Donovan Mitchell's individual talent versus team chemistry** [10:23](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=623s)
+Richard Jefferson: "Especially for a young player to have that energy. Like he's talking like a vet. Oh, I've seen it before. He's in his second year. He's played a hundred games in his life. He's just talking with a focus, with an intensity. I like it. Made him mad. I want to see more of it."
 
-DeMarcus Cousins: "**Donovan Mitchell** is one of those guys in this league. He's ultra-talented. I think he can change any team. He's been a winner since he stepped into this league all the way back to his Utah days. I know he knows how to go out and win games. But if the group around your superstar does not compliment your superstar, it's not going to work. It don't matter how many popular names you put around them. It's a chemistry, it's the flow, it's the team is on one string, and if anybody on that string is off a little bit, it throws everything off."
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=1246s](https://www.youtube.com/watch?v=OfR884-oqBM&t=1246s)
 
-[https://www.youtube.com/watch?v=EwSNtOkpf8s&t=623s](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=623s)
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=1246&q=8) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=1246&q=8&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=EwSNtOkpf8s&t=623&q=8) · [Send to Slack](presserclips://clip?v=EwSNtOkpf8s&t=623&q=8&slack=1)</small>
+**9. Kendrick Perkins — "These young boys that are coming up, they're not coming into the league as fanboys." — Kendrick Perkins on the mentality of young NBA players** [22:04](https://www.youtube.com/watch?v=OfR884-oqBM&t=1324s)
 
-**9. DeMarcus Cousins — "If you got a small guard in your franchise that's non-defensive, why would you go and then put another." — DeMarcus Cousins on the Cavaliers' failed strategy of adding non-defensive guards** [11:21](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=681s)
+Kendrick Perkins: "These young boys that are coming up, they're not coming into the league as fanboys. They want action. They want the smoke. Like **Christian Braun**, he's not a fanboy. Like **Vlatko Čančar**, he's not coming in and saying, 'Oh, I got to go against Anthony Edwards.'"
 
-DeMarcus Cousins: "I remember when we talked about it when the trade first happened with James. Obviously, they were talking about, you know, wanting to cut down the turnovers and have a bigger guard. You corrected that part, but what about everything else that goes into playing basketball? If you got a small guard in your franchise that's non-defensive, why would you go and then put another non-defensive guard next to him as well? It just doesn't make sense. Once they made that move for James, it was all downhill."
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=1324s](https://www.youtube.com/watch?v=OfR884-oqBM&t=1324s)
 
-[https://www.youtube.com/watch?v=EwSNtOkpf8s&t=681s](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=681s)
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=1324&q=9) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=1324&q=9&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=EwSNtOkpf8s&t=681&q=9) · [Send to Slack](presserclips://clip?v=EwSNtOkpf8s&t=681&q=9&slack=1)</small>
+**10. Kendrick Perkins — "How you going to ask somebody to make a meal and you're giving them garbage scraps?" — Kendrick Perkins on the Kings firing Mike Brown** [28:31](https://www.youtube.com/watch?v=OfR884-oqBM&t=1711s)
 
-**10. Lou Williams — "At this point, I just think you clear it and everybody on the table is on the table." — Lou Williams on the necessity of a total roster reset in Cleveland** [12:07](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=727s)
+Kendrick Perkins: "How you going to ask somebody to make a meal and you're giving them garbage scraps and grass shavings? But you know how it is, that's the first person to go always. That team roster is garbage."
 
-Lou Williams: "At this point, I just think you clear it and everybody on the table is on the table for some movement. We're going into like year four of this core group, and now you're telling me in year four instead of this team getting stronger, they're getting weaker. And now you're we're having reports about, you know, the locker room. I ain't been in a lot of dead quiet locker rooms. I've been in locker rooms where it's a few guys that might be quiet, and it's a few guys in there that's like, hey man, y'all, hey, turn the music up. What's up with y'all? What's wrong with y'all?"
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=1711s](https://www.youtube.com/watch?v=OfR884-oqBM&t=1711s)
 
-[https://www.youtube.com/watch?v=EwSNtOkpf8s&t=727s](https://www.youtube.com/watch?v=EwSNtOkpf8s&t=727s)
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=1711&q=10) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=1711&q=10&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=EwSNtOkpf8s&t=727&q=10) · [Send to Slack](presserclips://clip?v=EwSNtOkpf8s&t=727&q=10&slack=1)</small>
+**11. Richard Jefferson — "They had Mike Malone, he got fired without a win a championship. They had Mike Brown, he got fired." — Richard Jefferson on the Kings' organizational challenges** [33:01](https://www.youtube.com/watch?v=OfR884-oqBM&t=1981s)
+
+Richard Jefferson: "They had **Mike Malone**, he got fired without a win a championship. They had **Mike Brown**, he got fired without a win a championship. So for **Doug Christie**, I don't know if this is an indictment on whether or not he can coach. I think it's just an organizational thing that they got to figure out."
+
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=1981s](https://www.youtube.com/watch?v=OfR884-oqBM&t=1981s)
+
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=1981&q=11) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=1981&q=11&slack=1)</small>
+
+**12. Kendrick Perkins — "I know after this season they need to go try to get Anthony Black." — Kendrick Perkins on the need for the Kings to acquire Anthony Black** [33:30](https://www.youtube.com/watch?v=OfR884-oqBM&t=2010s)
+
+Kendrick Perkins: "I know after this season they need to go try to get **Anthony Black**. He's going to be a restricted free agent. They're going to have money. You talk about putting somebody alongside De'Aaron Fox, if you want to start, he's young."
+
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=2010s](https://www.youtube.com/watch?v=OfR884-oqBM&t=2010s)
+
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=2010&q=12) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=2010&q=12&slack=1)</small>
+
+**13. Richard Jefferson — "Tyrese Maxey is a very good point guard, and I think that's what Phoenix has needed." — Richard Jefferson on Tyrese Maxey's role as a point guard** [34:42](https://www.youtube.com/watch?v=OfR884-oqBM&t=2082s)
+
+Richard Jefferson: "**Tyrese Maxey** is a very good point guard, and I think that's what Phoenix has needed the last few years. You look at the one, two, and three, **Dillon Brooks**, **Devin Booker**, and now Tyrese, especially on the defensive end. I like it for them as in like building out a roster."
+
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=2082s](https://www.youtube.com/watch?v=OfR884-oqBM&t=2082s)
+
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=2082&q=13) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=2082&q=13&slack=1)</small>
+
+**14. Richard Jefferson — "They need some scoring in New Orleans. They need like again, Tyrese Maxey, a young talented player." — Richard Jefferson on the need for scoring in New Orleans** [35:07](https://www.youtube.com/watch?v=OfR884-oqBM&t=2107s)
+
+Richard Jefferson: "They need some scoring in New Orleans. They need like again, **Tyrese Maxey**, a young talented player. I like it."
+
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=2107s](https://www.youtube.com/watch?v=OfR884-oqBM&t=2107s)
+
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=2107&q=14) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=2107&q=14&slack=1)</small>
+
+**15. Kendrick Perkins — "The Phoenix Suns have the worst starting unit in the NBA." — Kendrick Perkins on the Suns' starting unit issues** [35:20](https://www.youtube.com/watch?v=OfR884-oqBM&t=2120s)
+
+Kendrick Perkins: "The Phoenix Suns have the worst starting unit in the NBA. They needed, they were desperate to move on from something. **Devin Booker**, I don't know why they keep trying to play **Devin Booker** at the damn point guard spot. That's not what he does, that's not where he plays."
+
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=2120s](https://www.youtube.com/watch?v=OfR884-oqBM&t=2120s)
+
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=2120&q=15) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=2120&q=15&slack=1)</small>
+
+**16. Kendrick Perkins — "They don't get back in transition, they don't guard the pick and roll well." — Kendrick Perkins on the Nuggets' defensive effort** [36:52](https://www.youtube.com/watch?v=OfR884-oqBM&t=2212s)
+
+Kendrick Perkins: "They don't get back in transition, they don't guard the pick and roll well, nobody's out there taking charges, nobody's out there fighting over screens. And you always could tell if a coach have the ears of the locker room by actually watching and see how hard the guys play."
+
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=2212s](https://www.youtube.com/watch?v=OfR884-oqBM&t=2212s)
+
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=2212&q=16) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=2212&q=16&slack=1)</small>
+
+**17. Kendrick Perkins — "If there's one person I believe in, it's Jalen Brunson." — Kendrick Perkins on the importance of Jalen Brunson to the Knicks** [38:02](https://www.youtube.com/watch?v=OfR884-oqBM&t=2282s)
+
+Kendrick Perkins: "If there's one person I believe in, it's **Jalen Brunson**. Like that's one motherfucker I would never doubt in my life. They will win games and find a way."
+
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=2282s](https://www.youtube.com/watch?v=OfR884-oqBM&t=2282s)
+
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=2282&q=17) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=2282&q=17&slack=1)</small>
+
+**18. Richard Jefferson — "They have Jordan Poole, they have Fears, and now they have Jalen Green." — Richard Jefferson on the Pelicans' roster construction** [40:00](https://www.youtube.com/watch?v=OfR884-oqBM&t=2400s)
+
+Richard Jefferson: "They have **Jordan Poole**, they have Fears, and now they have **Jalen Green**. None of them are point guards really in their heart. So I think that they need to make another move, whether that's move on from Zion or go fully."
+
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=2400s](https://www.youtube.com/watch?v=OfR884-oqBM&t=2400s)
+
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=2400&q=18) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=2400&q=18&slack=1)</small>
+
+**19. Kendrick Perkins — "Everybody keep talking about the point guard, the point guard. What is today's point guard?" — Kendrick Perkins on the need for a point guard in New Orleans** [41:08](https://www.youtube.com/watch?v=OfR884-oqBM&t=2468s)
+
+Kendrick Perkins: "Everybody keep talking about the point guard, the point guard. What is today's point guard? **Jalen Brunson**? Which he's a scoring guard. He's a scoring guard. Okay, so **Jalen Brunson**, Jokić, they're not going to lead the league in assists."
+
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=2468s](https://www.youtube.com/watch?v=OfR884-oqBM&t=2468s)
+
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=2468&q=19) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=2468&q=19&slack=1)</small>
+
+**20. Kendrick Perkins — "You bring in somebody who's naturally, you know, a floor leader." — Kendrick Perkins on the Pelicans' need for a floor leader** [41:56](https://www.youtube.com/watch?v=OfR884-oqBM&t=2516s)
+
+Kendrick Perkins: "You bring in somebody who's naturally, you know, a floor leader from last time we saw him, and somebody that you would assume needed, you know, as has said, he needs a new change of scenery. But also, when's the last time we seen **Jalen Green** do something where it's impactful for the team, other than the Hawks? The Hawks, early on, when when Trey, uh, Trey Young wasn't playing, this is what, three years ago."
+
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=2516s](https://www.youtube.com/watch?v=OfR884-oqBM&t=2516s)
+
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=2516&q=20) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=2516&q=20&slack=1)</small>
+
+**21. Allie Clifton — "Adam Silver is open-minded to shortening the length of NBA games in hopes of reducing player injuries" — Adam Silver considers shortening NBA games to reduce player injuries** [1:00:19](https://www.youtube.com/watch?v=OfR884-oqBM&t=3619s)
+
+Allie Clifton: "Not only announcing that the All-Star game to come to Miami in the future, but he also told ESPN that he is open-minded to shortening the length of NBA games in hopes of reducing player injuries, but noted that question remains around how it would be realized. The direct quote: 'The NBA is the only 48-minute basketball game in the world. I'm open-minded about that.'"
+
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=3619s](https://www.youtube.com/watch?v=OfR884-oqBM&t=3619s)
+
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=3619&q=21) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=3619&q=21&slack=1)</small>
+
+**22. Richard Jefferson — "Honestly, we could shorten it to like 30 minutes. Everybody just, you know what I'm saying?" — Richard Jefferson proposes shortening NBA games to 30 minutes** [1:00:43](https://www.youtube.com/watch?v=OfR884-oqBM&t=3643s)
+
+**Richard Jefferson:** "Honestly, we could shorten it to like 30 minutes. Everybody just, you know what I'm saying? We could all, honestly, I'm not mad at five-minute quarters, right? We could just do that. I fully support like a five-minute quarter, running clock, no free throws though, because we don't want to burn time. So if you get fouled, you know, one to make two. I think that that's a good idea. I think at that point in time we'd have zero injuries, nobody would ever get hurt."
+
+**Allie Clifton:** "Yeah, because the game would only be 20 minutes."
+
+**Richard Jefferson:** "Yeah, 100%. I'm all for this, start to finish. There's top to bottom."
+
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=3643s](https://www.youtube.com/watch?v=OfR884-oqBM&t=3643s)
+
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=3643&q=22) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=3643&q=22&slack=1)</small>
+
+**23. Kendrick Perkins — "I don't even think that's coming from Adam. I think that's complaints that he's getting from some of the soft people that are in our league today." — Kendrick Perkins criticizes soft players complaining about NBA game length** [1:01:51](https://www.youtube.com/watch?v=OfR884-oqBM&t=3711s)
+
+Kendrick Perkins: "I don't even think that's coming from Adam. I think that's complaints that he's getting from some of the soft people that are in our league today. It pisses me off. It's amazing that they don't address anything other than how can we change the game versus change the training, change this. We're going to eliminate all this stuff, we're going to eliminate back-to-backs. What else do you want to eliminate from the game we love?"
+
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=3711s](https://www.youtube.com/watch?v=OfR884-oqBM&t=3711s)
+
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=3711&q=23) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=3711&q=23&slack=1)</small>
+
+**24. Kendrick Perkins — "It becomes disrespectful to the all-time greats that paved the way for guys today to be making 40, 50, 60, 70, 80 million dollars." — Kendrick Perkins defends NBA legends against modern game changes** [1:02:32](https://www.youtube.com/watch?v=OfR884-oqBM&t=3752s)
+
+Kendrick Perkins: "It becomes disrespectful to the all-time greats that paved the way for guys today to be making 40, 50, 60, 70, 80 million dollars in the game of basketball. **Larry Bird**, **Magic Johnson**, **Isaiah Thomas** was getting what, a million dollars a year, played all 82, all 48. And then all of a sudden they did what they were supposed to do and passed it on to Jordan and the legend one. They played 48 minutes a game and then they paid went up. And then Kobe, **Shaq**, KG, **Tim Duncan**, all of those guys, they fulfilled and did what they were supposed to do playing 48 minutes and they got paid top dollar and then all of a sudden, LeBron, he did what he was supposed to do, right? That generation, right? And then now all of a sudden we're here."
+
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=3752s](https://www.youtube.com/watch?v=OfR884-oqBM&t=3752s)
+
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=3752&q=24) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=3752&q=24&slack=1)</small>
+
+**25. Richard Jefferson — "If you really want these guys to be injured less, you have to slow the game down." — Richard Jefferson explains why the modern NBA game causes injuries** [1:04:15](https://www.youtube.com/watch?v=OfR884-oqBM&t=3855s)
+
+Richard Jefferson: "The rational thought is the game is fast, right? If you really want these guys to be injured less, you have to slow the game down. When I got drafted in '05, we were still playing post-up play basketball. Now with all the movement, they are running track meets for 48 minutes. If you really want them to get injured less, then change the rules to where now you have to be bigger and stronger, guys got to lift weights. You can't be, think about what they thought about **Kevin Durant** when he first got in the league. They're like, 'Dog, you can't even bench press 185, you're not going to be successful in the NBA,' right? That was because guys were lifting weights, they were bigger, stronger, the game was slower, and injuries weren't as prevalent as they are now."
+
+[https://www.youtube.com/watch?v=OfR884-oqBM&t=3855s](https://www.youtube.com/watch?v=OfR884-oqBM&t=3855s)
+
+<small>[Clip it](presserclips://clip?v=OfR884-oqBM&t=3855&q=25) · [Send to Slack](presserclips://clip?v=OfR884-oqBM&t=3855&q=25&slack=1)</small>
 
 ---
 
-## Deni Avdija Trade WORST Wizards Trade EVER?! Blazers DARK HORSE in the West?! — *Run It Back*
+## Jon Stewart’s Hilarious Knicks Championship Night Recap 😂 + Jalen Gets a GIANT Gift — *Roommates Show*
 
-Source: [https://www.youtube.com/watch?v=yOkJRtSqnP4](https://www.youtube.com/watch?v=yOkJRtSqnP4)
+Source: [https://www.youtube.com/watch?v=Pmd73yK2Jx8](https://www.youtube.com/watch?v=Pmd73yK2Jx8)
 
-_Speakers identified: Lou Williams, Michelle Beadle, Chandler Parsons_
+_Speakers identified: Josh Hart, Jalen Brunson, Matt Hillman, Jon Stewart_
 
-**1. Lou Williams — "A dark horse to come out of the West, I put that label on it." — Portland Trail Blazers as a dark horse contender in the West** [00:16](https://www.youtube.com/watch?v=yOkJRtSqnP4&t=16s)
+**1. Jon Stewart — "I'm going to throw Oscar Robertson in there instead of Duncan. I got to throw Oscar Robertson in." — Jon Stewart's top 10 NBA players list includes Oscar Robertson** [02:06](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=126s)
 
-**Michelle Beadle:** "Is there a chance that Portland is a dark horse to come out of the West? What is the ceiling here?"
+Jon Stewart: "Sure, we'll go LeBron, we'll go Jordan, we'll go Kobe. I'm going to throw **Oscar Robertson** in there instead of Duncan. I got to throw **Oscar Robertson** in."
 
-**Lou Williams:** "A dark horse to come out of the West, I put that label on it. But a dark horse in the West, I'm not saying that. Remember last year in the playoffs when they shook the tree a little bit? I was like, hey, this group is solid. They can go out and get one more guy. I feel like this group is solid. And then they went out and you go get a **Ja Morant**. And mind you, we haven't heard anything but good things from **Ja Morant** since he's been in Portland. He's been a model teammate, everything. It's working out for him out there and it's working out for him as a group."
+[https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=126s](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=126s)
 
-[https://www.youtube.com/watch?v=yOkJRtSqnP4&t=16s](https://www.youtube.com/watch?v=yOkJRtSqnP4&t=16s)
+<small>[Clip it](presserclips://clip?v=Pmd73yK2Jx8&t=126&q=1) · [Send to Slack](presserclips://clip?v=Pmd73yK2Jx8&t=126&q=1&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=yOkJRtSqnP4&t=16&q=1) · [Send to Slack](presserclips://clip?v=yOkJRtSqnP4&t=16&q=1&slack=1)</small>
+**2. Jon Stewart — "I thought he revolutionized basketball when he came out. Before Oscar Robertson, it was just dudes shooting." — Jon Stewart on Oscar Robertson's revolutionary impact on basketball** [02:28](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=148s)
 
-**2. Lou Williams — "I think Avdija is the best player on this team with Dame Lillard coming off the bench." — Deni Avdija as the best player on the Portland Trail Blazers** [01:14](https://www.youtube.com/watch?v=yOkJRtSqnP4&t=74s)
+Jon Stewart: "Because the versatility of his game was so, and his size at the time, I thought he revolutionized basketball when he came out. Before **Oscar Robertson**, it was just dudes that look like me shooting like this. And then **Oscar Robertson** came in and he brought a different flavor to the whole thing."
 
-Lou Williams: "We keep talking about Ja Morant and Dame Lillard. I think Avdija is the best player on this team with Dame Lillard coming off the bench and being on the other side of his career. It's not a slap in the face to say maybe he's a number two guy or a 1A 1B however y'all want to word it up. But this is the guy that's playing the best basketball for this group."
+[https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=148s](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=148s)
 
-[https://www.youtube.com/watch?v=yOkJRtSqnP4&t=74s](https://www.youtube.com/watch?v=yOkJRtSqnP4&t=74s)
+<small>[Clip it](presserclips://clip?v=Pmd73yK2Jx8&t=148&q=2) · [Send to Slack](presserclips://clip?v=Pmd73yK2Jx8&t=148&q=2&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=yOkJRtSqnP4&t=74&q=2) · [Send to Slack](presserclips://clip?v=yOkJRtSqnP4&t=74&q=2&slack=1)</small>
+**3. Jon Stewart — "Oscar Robertson averaged a triple-double before Russell Westbrook ever pulled it off. Oscar Robertson." — Jon Stewart highlights Oscar Robertson's triple-double record** [04:15](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=255s)
 
-**3. Chandler Parsons — "This dude is a Luka 2.0. The way he plays, the way he uses his body." — Deni Avdija's playing style compared to Luka Doncic** [02:26](https://www.youtube.com/watch?v=yOkJRtSqnP4&t=146s)
+Jon Stewart: "**Oscar Robertson** averaged a triple-double before **Russell Westbrook** ever pulled it off. **Oscar Robertson**."
 
-Chandler Parsons: "I don't even think it's a question. I think **Deni Avdija**, I think he's their franchise player. I think he's their best player. This dude is a Luka 2.0. The way he plays, the way he uses his body. I'm not calling him Luka but I am just saying the way he plays, with his handle, the way he throws the skip passes coming out of pick and roll, he's got game."
+[https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=255s](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=255s)
 
-[https://www.youtube.com/watch?v=yOkJRtSqnP4&t=146s](https://www.youtube.com/watch?v=yOkJRtSqnP4&t=146s)
+<small>[Clip it](presserclips://clip?v=Pmd73yK2Jx8&t=255&q=3) · [Send to Slack](presserclips://clip?v=Pmd73yK2Jx8&t=255&q=3&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=yOkJRtSqnP4&t=146&q=3) · [Send to Slack](presserclips://clip?v=yOkJRtSqnP4&t=146&q=3&slack=1)</small>
+**4. Jon Stewart — "His defensive metrics off the charts, nobody came near him. And the nicest person in the world." — Jon Stewart praises Bill Russell's defensive metrics and character** [04:35](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=275s)
 
-**4. Michelle Beadle — "Anybody want to take this as one of the worst trades ever for Washington?" — Evaluating the Deni Avdija trade as a potential worst-ever Wizards move** [03:47](https://www.youtube.com/watch?v=yOkJRtSqnP4&t=227s)
+Jon Stewart: "I might throw up **Bill Russell** for just impact. Nine, I think. Player-coach. His defensive metrics off the charts, nobody came near him. And the nicest person in the world."
 
-**Michelle Beadle:** "I want to stay on the Deni thing. It's always kind of fun to revisit trades a few years later. This one being four years later. Just a reminder, he's averaging 24, almost seven rebounds, almost six assists, and he's the All-Star in Portland. So that trade that got him to Portland was for the rights to **Bub Carrington**, who is averaging four, one, and almost two assists for the Wizards. So you know, got to give credit to some of the bad trades too. Anybody want to take this as one of the worst trades ever for Washington?"
+[https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=275s](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=275s)
 
-**Chandler Parsons:** "It's pretty bad. I don't think anyone expected him to be this good. I wasn't in the gym with him every single day."
+<small>[Clip it](presserclips://clip?v=Pmd73yK2Jx8&t=275&q=4) · [Send to Slack](presserclips://clip?v=Pmd73yK2Jx8&t=275&q=4&slack=1)</small>
 
-**Lou Williams:** "Well, the trade didn't either."
+**5. Jon Stewart — "Bill Russell did that in Boston in the 60s. Just built different." — Jon Stewart on the hardships faced by Bill Russell in Boston** [05:48](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=348s)
 
-**Chandler Parsons:** "Yeah, this is pretty bad. This is up there. You can't even find nothing, Chandler. It's all right."
+Jon Stewart: "They came up at a time that we can't imagine, like segregation. They weren't allowed to stay in certain hotels down south. They lived through all that. **Bill Russell** did that in Boston in the 60s. Just built different."
 
-[https://www.youtube.com/watch?v=yOkJRtSqnP4&t=227s](https://www.youtube.com/watch?v=yOkJRtSqnP4&t=227s)
+[https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=348s](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=348s)
 
-<small>[Clip it](presserclips://clip?v=yOkJRtSqnP4&t=227&q=4) · [Send to Slack](presserclips://clip?v=yOkJRtSqnP4&t=227&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=Pmd73yK2Jx8&t=348&q=5) · [Send to Slack](presserclips://clip?v=Pmd73yK2Jx8&t=348&q=5&slack=1)</small>
 
-**5. DeMarcus Cousins — "I think Klay's emergence has kind of been the X-factor for this group." — Klay Thompson's emergence as the X-factor for the Miami Heat** [05:46](https://www.youtube.com/watch?v=yOkJRtSqnP4&t=346s)
+**6. Jon Stewart — "He never wavered. It was the greatest experience watching in the streets with the people." — Jon Stewart recalls the Knicks' 2004 playoff run** [10:32](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=632s)
 
-DeMarcus Cousins: "I think they're playing much better basketball. I want to continue to shine a light on **Klay Thompson** with how he's been playing as of lately. I really think his play has changed the whole look of this Miami group. We know what we're going to get from Giannis, we know what we're going to get from Bam, but I think Klay's emergence has kind of been the X-factor for this group, which opens up everything for the rest of this offense. He's been nothing but a professional and he's come back out and shown that I still got a lot left in the tank. On top of that, **Davion Mitchell**, I think he's playing All-Star basketball right now."
+Jon Stewart: "Got him right where they want him. He never wavered. It was the greatest experience watching in the streets with the people. My son was there, he's there. I've been taking him to games since he was five years old. And my wife, who just had shoulder surgery, so she's in a sling, and you guys were down 12, and I'm doing my usual, and Nate was like, got him right where they want him. He never wavered. It was the greatest experience watching in the streets with the people."
 
-[https://www.youtube.com/watch?v=yOkJRtSqnP4&t=346s](https://www.youtube.com/watch?v=yOkJRtSqnP4&t=346s)
+[https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=632s](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=632s)
 
-<small>[Clip it](presserclips://clip?v=yOkJRtSqnP4&t=346&q=5) · [Send to Slack](presserclips://clip?v=yOkJRtSqnP4&t=346&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=Pmd73yK2Jx8&t=632&q=6) · [Send to Slack](presserclips://clip?v=Pmd73yK2Jx8&t=632&q=6&slack=1)</small>
+
+**7. Jalen Brunson — "It's all about the little things that make the house feel like a home." — Jalen Brunson and Josh Hart on importance of holiday traditions** [1:00:25](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=3625s)
+
+**Jalen Brunson:** "Some of the best holiday memories happen at home. Being with the family together, watching a movie, everybody hanging out, those are the traditions you look forward to every year."
+
+**Josh Hart:** "It's all about the little things that make the house feel like a home. Kind of like basketball. It's the little things that make all the difference."
+
+[https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=3625s](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=3625s)
+
+<small>[Clip it](presserclips://clip?v=Pmd73yK2Jx8&t=3625&q=7) · [Send to Slack](presserclips://clip?v=Pmd73yK2Jx8&t=3625&q=7&slack=1)</small>
+
+**8. Jalen Brunson — "The holiday season is really what you make of it." — Jalen Brunson and Josh Hart on creating holiday memories for kids** [1:01:27](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=3687s)
+
+**Jalen Brunson:** "I love really just surprising the kids. This time of the year is really the best time, the most magical time for the kids. The holiday season is really what you make of it. So make sure you guys make a lot of core memories, that's what I try to do. Happy memories, traditions. We always go get a Christmas tree, so those kind of things."
+
+**Josh Hart:** "For once I actually agree with you. At this age, kids smile, there's nothing better. We have a traditional tradition where we travel, we get a Jordan ornament, we decorate the tree together. Simple things like that."
+
+[https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=3687s](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=3687s)
+
+<small>[Clip it](presserclips://clip?v=Pmd73yK2Jx8&t=3687&q=8) · [Send to Slack](presserclips://clip?v=Pmd73yK2Jx8&t=3687&q=8&slack=1)</small>
+
+**9. Jalen Brunson — "The boys love it, they get into a fun little competition of who can decorate their side." — Jalen Brunson on holiday movie traditions and family competition** [1:02:08](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=3728s)
+
+Jalen Brunson: "We stream holiday movies while we decorate the tree. The boys love it, they get into a fun little competition of who can decorate their side of the tree better, so it's fun. And Christmas morning, don't even get me started. Nothing better than getting waking up to bright and early, unfortunately, seeing Hazel and Hendrix open up their toys."
+
+[https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=3728s](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=3728s)
+
+<small>[Clip it](presserclips://clip?v=Pmd73yK2Jx8&t=3728&q=9) · [Send to Slack](presserclips://clip?v=Pmd73yK2Jx8&t=3728&q=9&slack=1)</small>
+
+**10. Jalen Brunson — "Some remote control cars, new basketball hoops, you know, just boy stuff." — Jalen Brunson on holiday gifts for his children** [1:02:43](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=3763s)
+
+Jalen Brunson: "Some remote control cars, new basketball hoops, you know, just boy stuff."
+
+[https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=3763s](https://www.youtube.com/watch?v=Pmd73yK2Jx8&t=3763s)
+
+<small>[Clip it](presserclips://clip?v=Pmd73yK2Jx8&t=3763&q=10) · [Send to Slack](presserclips://clip?v=Pmd73yK2Jx8&t=3763&q=10&slack=1)</small>
 
 ---
 

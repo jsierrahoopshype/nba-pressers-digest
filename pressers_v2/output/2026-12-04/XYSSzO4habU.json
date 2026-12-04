@@ -1,0 +1,272 @@
+{
+  "video_title": "Jaime Jaquez Jr. Media Availability | 12.04.26",
+  "speakers_seen": [
+    "Jaime Jaquez Jr.",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jaime Jaquez Jr.",
+      "timestamp": "00:11",
+      "summary_phrase": "Jaime Jaquez Jr. on managing his ankle injury",
+      "names_mentioned": [],
+      "excerpt": "my ankle body telling me like hey, it kind of needs a little bit of rest",
+      "quote": "I rolled my ankle pretty early on this season in the Philadelphia game. I sprained it, I think it was in maybe the second quarter or second half. I continued to play through it, it was feeling good, but knowing that I hadn't really fully recovered, we had a lot of games in a short amount of time. So I think it was just really my ankle body telling me like hey, it kind of needs a little bit of rest and there is a lot of inflammation going on throughout the ankle that was causing a lot of sharp pains when I was running and getting in that deep squat and flexion motion over the ankle, knee over toe kind of thing.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "Jaime Jaquez Jr. explains he has been playing through an ankle injury that caused sharp pains when running and flexing, noting that his body finally told him it needed rest.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jaime Jaquez Jr. explains the nature of his ankle injury and the need for rest.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jaime Jaquez Jr.",
+      "timestamp": "01:30",
+      "summary_phrase": "Jaime Jaquez Jr. on the team's improved ball movement",
+      "names_mentioned": [],
+      "excerpt": "our passing has been tremendous these last three games, we have just been really sharing the ball",
+      "quote": "For us, it is just how well we can move that ball. I think our passing has been tremendous these last three games, we have just been really sharing the ball, finding the open guy, playing simple basketball, which I think has translated to a lot of good things. And then defensively, we have been really guarding as well, taking pride in our schemes, taking pride in the pre-shootaround prep, all that stuff, making sure we are detailed on all of the things that the coaches are trying to tell us and going out and executing.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jaime Jaquez Jr. credits the Bucks recent success to improved ball movement and a renewed focus on defensive schemes.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Jaime Jaquez Jr. discusses the team's recent improvement in ball movement and defensive execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jaime Jaquez Jr.",
+      "timestamp": "02:18",
+      "summary_phrase": "Jaime Jaquez Jr. on the team finding joy and gratitude",
+      "names_mentioned": [],
+      "excerpt": "we are just finding a different joy to go out and compete in these games",
+      "quote": "I think we are just finding a different joy to go out and compete in these games. I think we are all sick and tired of being sick and tired, and eventually something is going to change. And I think for us, we are just coming in with a lot more joy, a lot more gratitude. This Thanksgiving, one of the things we talked about is just being thankful for the position that we have been in and that we are put in every single day to go out there and play basketball.",
+      "text_blocks": [],
+      "start_seconds": 138,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jaime Jaquez Jr. says the Bucks are finding a new sense of joy and gratitude, admitting the team was sick and tired of being sick and tired.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Jaime Jaquez Jr. reflects on the team finding joy and gratitude during the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jaime Jaquez Jr.",
+      "timestamp": "03:13",
+      "summary_phrase": "Jaime Jaquez Jr. on team chemistry and open dialogue",
+      "names_mentioned": [
+        "Koo"
+      ],
+      "excerpt": "we got a lot of great personalities on this team and I think off the court",
+      "quote": "We got a lot of great personalities on this team and I think off the court we have been meshing really well. I know going to dinner is on the road, that is the time for us to get closer together. And I think just coming into practice and having a lot of open dialogue, I know Koo had had a players-only film session where we were talking, excluding the coaches, just communicating what we are seeing as players and on the court and how we can get better. So I thought that was a big moment for us as a team to just come together and talk over what we are seeing.",
+      "text_blocks": [],
+      "start_seconds": 193,
+      "end_seconds": 236,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jaime Jaquez Jr. reveals the Bucks held a players-only film session to address team struggles and improve communication without the coaching staff present.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaime Jaquez Jr. describes how the team is building chemistry through off-court bonding and a players-only film session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jaime Jaquez Jr.",
+      "timestamp": "03:51",
+      "summary_phrase": "Jaime Jaquez Jr. on the leadership of Koo",
+      "names_mentioned": [
+        "Koo"
+      ],
+      "excerpt": "Koo has been great, he has been playing great obviously in this little stretch",
+      "quote": "Koo has been great, he has been playing great obviously in this little stretch that we have going on. It has been a great leader, great voice for us in the locker room, just keeps it real, keeps it honest, and has a great way of bringing guys together.",
+      "text_blocks": [],
+      "start_seconds": 231,
+      "end_seconds": 250,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jaime Jaquez Jr. praises the leadership of Koo, noting that he keeps it real and honest in the locker room.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Koo"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaime Jaquez Jr. praises the leadership and locker room presence of his teammate Koo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jaime Jaquez Jr.",
+      "timestamp": "04:15",
+      "summary_phrase": "Jaime Jaquez Jr. on the growth of Jaime Jaquez Jr.",
+      "names_mentioned": [],
+      "excerpt": "he is a game changer, when he plays well, everyone plays well",
+      "quote": "He is a game changer. When he plays well, everyone plays well. He has just got that much of an impact on the game, and seeing his growth from his rookie year to now has been incredible. He has got a lot of work to do still, but I am still positive and really grateful that he has been able to sustain the ups and downs of the season and still have a positive attitude coming into practice. And like I said, he is a game changer, when he is playing well, it is a scary thing to see.",
+      "text_blocks": [],
+      "start_seconds": 255,
+      "end_seconds": 293,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jaime Jaquez Jr. calls his own growth since his rookie year a work in progress, noting that when he plays well, it is a scary thing to see.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Jaime Jaquez Jr. speaks about his own growth and impact as a player since his rookie season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jaime Jaquez Jr.",
+      "timestamp": "05:15",
+      "summary_phrase": "Jaime Jaquez Jr. on maintaining confidence through the season",
+      "names_mentioned": [],
+      "excerpt": "everyone just staying confident and having that collective idea that listen, things are going to change",
+      "quote": "Things change throughout the season, it is long. I think a lot of guys recognize that. We have had some guys with experience in this league knowing that it can change by one game. And so I think everyone just staying confident and having that collective idea that listen, things are going to change, things can happen. And every single problem that we are having, all 29 other teams have the exact same problems. We talk about moving the ball, I am sure go down the list of every team, they are all saying the exact same thing.",
+      "text_blocks": [],
+      "start_seconds": 315,
+      "end_seconds": 353,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jaime Jaquez Jr. on the long NBA season: Every single problem we are having, all 29 other teams have the exact same problems.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Jaime Jaquez Jr. discusses the importance of maintaining confidence during the long NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jaime Jaquez Jr.",
+      "timestamp": "06:28",
+      "summary_phrase": "Jaime Jaquez Jr. on the importance of self-accountability",
+      "names_mentioned": [],
+      "excerpt": "Well, it starts with you as an individual.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "That is one of the messages I know that I have been relaying, I know the guys also as well, it is like we all want to get better, we all want to change how we are playing. And how does that start?"
+        },
+        {
+          "speaker": "Jaime Jaquez Jr.",
+          "text": "Well, it starts with you as an individual. So I think guys probably took that to heart. When guys play well, you win games. So it is like we all want to play well, we all want to score the ball, we all want to play to the best of our abilities. And how do you do that? And it is like we got to share the ball, continue to move for each other, play collectively, play together."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Jaime Jaquez Jr."
+      ],
+      "reporter_split": true,
+      "start_seconds": 388,
+      "end_seconds": 435,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jaime Jaquez Jr. emphasizes self-accountability as the key to the Bucks turning their season around.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Jaime Jaquez Jr. emphasizes the importance of individual accountability in improving team performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "XYSSzO4habU",
+  "url": "https://www.youtube.com/watch?v=XYSSzO4habU",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-04T20:20:45Z",
+  "duration_seconds": 453,
+  "processed_at": "2026-12-04T22:00:42Z",
+  "run_id": "2026-12-04T2159Z-14utc",
+  "is_one_off": false
+}

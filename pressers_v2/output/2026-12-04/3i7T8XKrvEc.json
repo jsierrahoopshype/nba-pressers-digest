@@ -1,0 +1,113 @@
+{
+  "video_title": "Philadelphia 76ers Practice Media Availability 🎙️ | Joel Embiid | 12.04.26",
+  "speakers_seen": [
+    "Joel Embiid"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Joel Embiid",
+      "timestamp": "00:14",
+      "summary_phrase": "Joel Embiid on Tyrese Maxey's leadership and future with 76ers",
+      "names_mentioned": [
+        "Tyrese Maxey"
+      ],
+      "excerpt": "I said it time and time again, obviously he's the future of this organization.",
+      "quote": "I mean this kid is great. Obviously, you know, you can see the maturity, but I think, you know, the poise, the poise on the court, I said it time and time again, obviously he's the future of this organization and I mean this guy, he's got everything from leadership on and off the court to what he's able to do on the court. I mean this, you can't say it, just on the court, the poise, you know, I like when he has the ball in his hands because I know he's going to make the right play, you know, for himself and for the team.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Joel Embiid on Tyrese Maxey: He is the future of this organization. I like when he has the ball in his hands because I know he is going to make the right play for himself and for the team.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Maxey"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joel Embiid discusses the leadership qualities and future potential of his teammate Tyrese Maxey during a media availability session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Joel Embiid",
+      "timestamp": "01:00",
+      "summary_phrase": "Joel Embiid on the 76ers' success in close games",
+      "names_mentioned": [],
+      "excerpt": "We hit each other. I don't know. I think it's a right mix of players.",
+      "quote": "We hit each other. I don't know. I think it's a right mix of players. I don't want to get too much into that, but we are close. We are, you know, the last the last couple years, it has more to do with me and what I was dealing with, injury-wise, but I would say the only thing I would say is the last couple years I just didn't want to be around basketball. I just didn't want to be around the gym.",
+      "text_blocks": [],
+      "start_seconds": 60,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "Joel Embiid admits the last couple of years were difficult: I just did not want to be around basketball. I just did not want to be around the gym.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Joel Embiid reflects on the team's chemistry and his personal struggles with injuries over the past few seasons.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Joel Embiid",
+      "timestamp": "02:18",
+      "summary_phrase": "Joel Embiid on the 76ers' championship aspirations",
+      "names_mentioned": [],
+      "excerpt": "All we win a championship is if we are all at our best.",
+      "quote": "It hasn't been, obviously we're winning, so I don't want to complain too much, but I think at the end of the day, all we win a championship is if we are all at our best, especially, you know, me, I'm being dominant and, you know, going back to being the best player in the world. So, yeah, I think, you know, the right habits and the right process to get back to that and figure it out. It's been a fun challenge.",
+      "text_blocks": [],
+      "start_seconds": 138,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Joel Embiid on the path to a championship: All we win a championship is if we are all at our best, especially me, being dominant and going back to being the best player in the world.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Joel Embiid discusses the requirements for the 76ers to win a championship and his goal to return to being the best player in the world.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "3i7T8XKrvEc",
+  "url": "https://www.youtube.com/watch?v=3i7T8XKrvEc",
+  "channel_team": "Philadelphia 76ers",
+  "published": "2026-12-04T17:47:32Z",
+  "duration_seconds": 187,
+  "processed_at": "2026-12-04T22:01:09Z",
+  "run_id": "2026-12-04T2159Z-14utc",
+  "is_one_off": false
+}

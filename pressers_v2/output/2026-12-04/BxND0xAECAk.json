@@ -1,0 +1,213 @@
+{
+  "video_title": "Taylor Jenkins Media Availability | 12.04.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:05",
+      "summary_phrase": "Gus's injury recovery and return to full practice participation",
+      "names_mentioned": [
+        "Gus"
+      ],
+      "excerpt": "Full participant in practice, going to continue to stay ready for when the opportunity presents",
+      "quote": "Full participant in practice, going to continue to stay ready for when the opportunity presents. Luckily, all signs were good after the hurt opportunity and was off yesterday but all in today.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 17,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins confirms Gus is a full participant in practice and is staying ready for his return to the lineup.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Gus"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Taylor Jenkins provides an update on Gus's injury recovery and his return to full practice participation.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:14",
+      "summary_phrase": "Team's commitment to daily habits despite difficult recent results",
+      "names_mentioned": [],
+      "excerpt": "They just continue to trust what our habits are on a daily basis outside of what we do",
+      "quote": "They just continue to trust what our habits are on a daily basis outside of what we do on the court. Just how we operate, it's practice opportunity, film opportunity. You see the coaches watching film with these guys, the intent behind everything. They've stayed the course. It's the message I've given these guys after difficult results over a multi-week period.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says the team is staying the course and trusting their daily habits despite a difficult stretch of results over the last few weeks.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the team's commitment to daily habits despite recent difficult results.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "04:35",
+      "summary_phrase": "Kel's defensive impact and growth as a two-way player",
+      "names_mentioned": [
+        "Kel"
+      ],
+      "excerpt": "Kel's had a huge impact for us both sides of the floor, being an anchor for us defensively",
+      "quote": "Kel's had a huge impact for us both sides of the floor, being an anchor for us defensively. I think you see him playing with more activity, more communication on that side. I think he's connecting with his teammates even better. Some of that is offensively, how he's even just taking a huge step offensively. He's sharing credit with his teammates and they're throwing it right back on him.",
+      "text_blocks": [],
+      "start_seconds": 275,
+      "end_seconds": 302,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins praises Kel for his growth as a two way player and his increased communication and activity on the defensive end.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kel"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Taylor Jenkins praises Kel for his defensive impact and his growth as a two-way player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "05:32",
+      "summary_phrase": "Uus's development and versatility as a two-way player",
+      "names_mentioned": [
+        "Uus"
+      ],
+      "excerpt": "Uus's had an interesting road over the first two months plus of the season",
+      "quote": "Uus's had an interesting road over the first two months plus of the season, different roles. Obviously the injury delayed some things. I think he's enjoying the environment that we've created. Our coaches are pouring into him, but he's bringing the work every single day despite some challenges and some setbacks. We just continue to show him where he can make an impact. He can be a two-way player for us. He's unselfish, he's got scoring ability, he's going to continue to develop his body, he's got instincts on both sides of the floor.",
+      "text_blocks": [],
+      "start_seconds": 332,
+      "end_seconds": 368,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins on Uus's development after an injury delayed start to the season: He is bringing the work every single day despite some challenges and setbacks.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Uus"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Taylor Jenkins discusses Uus's development and versatility as a two-way player following his injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "06:46",
+      "summary_phrase": "Kel's multifaceted impact on winning and team success",
+      "names_mentioned": [
+        "Kel",
+        "Miles"
+      ],
+      "excerpt": "His impact on winning comes in a lot of different shapes and forms",
+      "quote": "His impact on winning comes in a lot of different shapes and forms. Sometimes it's knocking down shots, sometimes it's individual defense. He comes over, gets a couple big blocks for us. Last night, that's been Miles and Kel predominantly. Seeing him take on that responsibility off the ball when maybe he wasn't on a primary guy in recent games, that was big.",
+      "text_blocks": [],
+      "start_seconds": 406,
+      "end_seconds": 430,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins highlights the versatility of Kel, noting his ability to impact winning through both his scoring and his defensive responsibility off the ball.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kel",
+          "Miles"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins highlights the defensive contributions and impact on winning provided by Kel and Miles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "08:18",
+      "summary_phrase": "Celebrating team success and the work behind the moments",
+      "names_mentioned": [],
+      "excerpt": "I want them to feel the importance and the magnitude of all that they did",
+      "quote": "I want them to feel the importance and the magnitude of all that they did over the course of that 2:15, 2:30 hour game. The ebbs and flows of a game, the ups and the downs. Obviously, we've gone through some trying times, but it's also the work that goes before that. Usually when I'm making comments, it's about the game, but I always refer back to it's the weeks in advance that led up to this moment. That's the stuff that I want to celebrate.",
+      "text_blocks": [],
+      "start_seconds": 498,
+      "end_seconds": 531,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins emphasizes that team success is built on the weeks of work that happen behind the scenes before the game even starts.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins reflects on the importance of celebrating the team's hard work and preparation leading up to game moments.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "BxND0xAECAk",
+  "url": "https://www.youtube.com/watch?v=BxND0xAECAk",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-04T20:09:25Z",
+  "duration_seconds": 587,
+  "processed_at": "2026-12-04T22:00:58Z",
+  "run_id": "2026-12-04T2159Z-14utc",
+  "is_one_off": false
+}

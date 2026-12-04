@@ -1,0 +1,603 @@
+{
+  "video_title": "PRACTICE SOUND: COACH SWEENEY, WENDELL CARTER JR. & FRANZ WAGNER PRESENTED BY SAS",
+  "speakers_seen": [
+    "Jamahl Mosley",
+    "Wendell Carter Jr.",
+    "Franz Wagner"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:12",
+      "summary_phrase": "Jamahl Mosley on the Magic's defensive consistency and team effort",
+      "names_mentioned": [
+        "Wendell Carter Jr.",
+        "Goga Bitadze",
+        "Nikola Vucevic"
+      ],
+      "excerpt": "the team defense was phenomenal. I thought our three big guys did a great job",
+      "quote": "The defense was strong throughout all three games. We saw high-level execution at times, long stretches of great effort. The team defense was phenomenal. I thought our three big guys did a great job in a number of different areas. Wendell Carter Jr. on the interior and the exterior, Goga Bitadze has shown some real consistency in protecting the rim here, and Nikola Vucevic I thought did a good job in a number of different pick-and-roll situations.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley on the Magic's defensive progress: The team defense has been phenomenal and the execution is improving, but we still have a long ways to go.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Wendell Carter Jr.",
+          "Goga Bitadze",
+          "Nikola Vucevic"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Head coach Jamahl Mosley discusses the defensive performance of his big men during recent games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:44",
+      "summary_phrase": "Jamahl Mosley on offensive improvements and three-point shooting",
+      "names_mentioned": [
+        "Desmond Bane",
+        "Tristan Thompson",
+        "Franz Wagner"
+      ],
+      "excerpt": "we did a really good job of getting the ball up the floor",
+      "quote": "Offensively, we did a really good job of getting the ball up the floor. I think that's been a big point of emphasis trying to get back going here offensively. So we saw that. The three-point shooting from Desmond Bane and Tristan Thompson has stood out. Just individually, Tristan Thompson and Dallas, going seven for seven. Franz Wagner's playmaking has been consistent throughout.",
+      "text_blocks": [],
+      "start_seconds": 44,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley notes the Magic are prioritizing getting the ball up the floor faster as a key offensive adjustment.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Desmond Bane",
+          "Tristan Thompson",
+          "Franz Wagner"
+        ],
+        "teams": [
+          "ORL",
+          "MEM",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley highlights individual offensive performances and playmaking improvements.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:34",
+      "summary_phrase": "Jamahl Mosley on team communication and defensive fundamentals",
+      "names_mentioned": [
+        "Franz Wagner"
+      ],
+      "excerpt": "the way we've communicated as a group I think has helped with getting some improvement",
+      "quote": "The way we've communicated as a group I think has helped with getting some improvement. I don't know that anything necessarily suddenly improved. Often times it's like gradually, then all of a sudden you see it. But in general, we've got a long ways to go. I think our fundamentals and our habits are improving. We've seen some sound technique at times. We still have to do a better job of avoiding some fouls. We've got to clean up guarding the three-point line.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley says the team is focusing on cleaning up defensive fouls and guarding the three-point line better.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the team's ongoing progress with defensive fundamentals and communication.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:33",
+      "summary_phrase": "Jamahl Mosley on the importance of communication in the Detroit game",
+      "names_mentioned": [
+        "Amar'e Stoudemire",
+        "Tristan Thompson",
+        "Dallas",
+        "Franz Wagner"
+      ],
+      "excerpt": "the level of communication was really strong and it was really important",
+      "quote": "I yell at Amar'e Stoudemire, I guess maybe. He is right, the communication has been improving and has been sound here, especially on the road trip. I thought in the Detroit game, the level of communication was really strong and it was really important because of the amount of cutting that they do off the basketball and the awareness that you need. Tristan Thompson, I thought we did a good job of continuing upon that path.",
+      "text_blocks": [],
+      "start_seconds": 153,
+      "end_seconds": 182,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on team communication: I yell at Amar'e Stoudemire, I guess maybe. He is right, the communication has been improving and has been sound here, especially on the road trip.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Amar'e Stoudemire",
+          "Tristan Thompson"
+        ],
+        "teams": [
+          "ORL",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley reflects on the importance of communication during the recent road game against Detroit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:37",
+      "summary_phrase": "Jamahl Mosley on Paolo Banchero's development and progress",
+      "names_mentioned": [
+        "Paolo Banchero"
+      ],
+      "excerpt": "he's progressed well, he's been on the court some, but no timetable necessarily, still just ramping up",
+      "quote": "He's progressed well, he's been on the court some, but no timetable necessarily, still just ramping up.",
+      "text_blocks": [],
+      "start_seconds": 217,
+      "end_seconds": 224,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley provides a brief update on Paolo Banchero: He has progressed well and is on the court, but there is no timetable yet.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Paolo Banchero"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jamahl Mosley provides an update on Paolo Banchero's recovery status.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:46",
+      "summary_phrase": "Jamahl Mosley on the team's competitive response on the road",
+      "names_mentioned": [
+        "Desmond Bane"
+      ],
+      "excerpt": "when a team responds, especially when they don't start the way that we would all like",
+      "quote": "When a team responds, especially when they don't start the way that we would all like, it's what the league is about. Competitive response is a big, big deal and I think our group has shown that. I point to Desmond Bane again with that. His numbers are continuing to improve and his three-point shooting has been phenomenal.",
+      "text_blocks": [],
+      "start_seconds": 226,
+      "end_seconds": 248,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley praises the team's competitive response on the road, noting it is a big deal for the group.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Desmond Bane"
+        ],
+        "teams": [
+          "ORL",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley praises the team's competitive response and individual player performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Wendell Carter Jr.",
+      "timestamp": "06:06",
+      "summary_phrase": "Wendell Carter Jr. on sticking to the process and team success",
+      "names_mentioned": [],
+      "excerpt": "we just continue to believe in the process and now we're starting to see those results",
+      "quote": "Sticking to our process. You know, what that makes it 20 games on the season now. We've had some good moments, we've had some bad moments, but we're starting to lock in on the details, the small things. We weren't getting the results at first, but we just continue to believe in the process and now we're starting to see those results. I'm not saying we're about to win every single game going forward, but now that we understand that it works and we have confidence in it, I think we're going to give ourselves a good chance every night.",
+      "text_blocks": [],
+      "start_seconds": 366,
+      "end_seconds": 404,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Wendell Carter Jr. on the Magic's recent stretch: We weren't getting the results at first, but we just continue to believe in the process and now we're starting to see those results.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Wendell Carter Jr. discusses the team's commitment to their process after twenty games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Wendell Carter Jr.",
+      "timestamp": "07:04",
+      "summary_phrase": "Wendell Carter Jr. on the team's offensive and defensive growth",
+      "names_mentioned": [
+        "Desmond Bane",
+        "Tristan Thompson"
+      ],
+      "excerpt": "collectively as a whole, our offense has been a lot more free flowing",
+      "quote": "Collectively as a whole, our offense has been a lot more free flowing, getting to our spots a lot quicker. Our thing has been getting over with 21 seconds on the clock, give ourselves as much time as possible to get a good shot. And then defensively, we just turned up our intensity. Anyone who's been around this team, around this group of guys, they know our defensive capabilities are out of this world. We just locked in even more on just the fundamentals, the small things.",
+      "text_blocks": [],
+      "start_seconds": 424,
+      "end_seconds": 457,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Wendell Carter Jr. says the Magic's offense is more free flowing and the team has turned up the intensity on the defensive end.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Wendell Carter Jr. explains the team's offensive and defensive growth.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Wendell Carter Jr.",
+      "timestamp": "08:06",
+      "summary_phrase": "Wendell Carter Jr. on Desmond Bane's leadership and belief",
+      "names_mentioned": [
+        "Desmond Bane"
+      ],
+      "excerpt": "he's one of the best believers in himself that anyone I've ever been around",
+      "quote": "His belief. I think he's one of the best believers in himself that anyone I've ever been around. This year and last year, he didn't start off shooting the ball as great, but he's always just stuck to it. He understands what kind of player he is, the amount of work that he puts in. I see him in here every day, getting up shots, making sure his body is good. Last year he played all 82 games throughout the season. He's just the ultimate professional.",
+      "text_blocks": [],
+      "start_seconds": 486,
+      "end_seconds": 519,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Wendell Carter Jr. on Desmond Bane: He is one of the best believers in himself that anyone I've ever been around. He is just the ultimate professional.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Desmond Bane"
+        ],
+        "teams": [
+          "ORL",
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Wendell Carter Jr. discusses the work ethic and professional approach of Desmond Bane.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Wendell Carter Jr.",
+      "timestamp": "09:02",
+      "summary_phrase": "Wendell Carter Jr. on how shot-making impacts defensive transition",
+      "names_mentioned": [],
+      "excerpt": "when you're making shots, now they got to take the ball out",
+      "quote": "When you're making shots, now they got to take the ball out, and we got a chance to get back and get our defense set. And then on top of all that though, with our shot-making, we've been preaching a lot more offensive rebounding. So when those guys take those shots, we're all over the glass, so whether they make it or miss it, it's going to be hard for a lot of teams to get on transition as long as we crash the appropriate way.",
+      "text_blocks": [],
+      "start_seconds": 542,
+      "end_seconds": 575,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Wendell Carter Jr. explains the link between shot-making and transition defense: When you're making shots, we have a chance to get back and get our defense set.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Wendell Carter Jr. explains how shot-making and offensive rebounding help the team's transition defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Wendell Carter Jr.",
+      "timestamp": "09:30",
+      "summary_phrase": "Wendell Carter Jr. on Desmond Bane's leadership by example",
+      "names_mentioned": [
+        "Desmond Bane"
+      ],
+      "excerpt": "he just leads by example. His proof is in the footing",
+      "quote": "He just leads by example. His proof is in the footing. He puts that work in each and every day, so it's only right that you want to follow in behind him. Especially for the young guys, I think he's just the ultimate professional, the guy that you want on your team but hate to go against. He just understands the game at a very high level and plays hard every single night.",
+      "text_blocks": [],
+      "start_seconds": 570,
+      "end_seconds": 598,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Wendell Carter Jr. on Desmond Bane: He is the guy that you want on your team but hate to go against.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Desmond Bane"
+        ],
+        "teams": [
+          "ORL",
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Wendell Carter Jr. describes how Desmond Bane leads the team by example.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Wendell Carter Jr.",
+      "timestamp": "10:25",
+      "summary_phrase": "Wendell Carter Jr. on adjusting to playing alongside Goga Bitadze",
+      "names_mentioned": [
+        "Goga Bitadze"
+      ],
+      "excerpt": "it's been tough, not going to lie at first, like I was just wasn't as used to playing the four",
+      "quote": "It's been tough, not going to lie at first, like I was just wasn't as used to playing the four. I was already trying to get adjusted to playing the new system five, then had to relearn the four. Still some areas I can get better at, just to hold it down to the peak it back. But I think it's been a good thing. Having two fives essentially crashing the boards, it's hard to keep us off the glass.",
+      "text_blocks": [],
+      "start_seconds": 625,
+      "end_seconds": 656,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Wendell Carter Jr. admits adjusting to playing the four alongside Goga Bitadze was tough at first but says having two bigs crashing the boards is a good thing.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Goga Bitadze"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Wendell Carter Jr. discusses the adjustment of playing the power forward position alongside Goga Bitadze.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Wendell Carter Jr.",
+      "timestamp": "11:12",
+      "summary_phrase": "Wendell Carter Jr. on the team's road dog mentality",
+      "names_mentioned": [],
+      "excerpt": "we've embodied that identity, I'd probably say our first playoff series against Cleveland",
+      "quote": "We've embodied that identity, I'd probably say our first playoff series against Cleveland, embodying that road dog mentality, understanding that the wins on the road are a lot more fun when you get to get the quiet the fans down. It gives you a really good feeling for any competitor. So I think that's probably one of the main reasons why we're so good on the road and we just got to be better at home, honestly.",
+      "text_blocks": [],
+      "start_seconds": 672,
+      "end_seconds": 702,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Wendell Carter Jr. on the Magic's road success: Wins on the road are a lot more fun when you get to quiet the fans down. It gives you a really good feeling for any competitor.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Wendell Carter Jr. reflects on the team's road performance and identity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Franz Wagner",
+      "timestamp": "12:08",
+      "summary_phrase": "Franz Wagner on defensive improvement and team effort",
+      "names_mentioned": [],
+      "excerpt": "I thought our defense improved a lot, overall I thought our energy and just effort",
+      "quote": "I thought our defense improved a lot, overall I thought our energy and just effort that we put into the game was really good.",
+      "text_blocks": [],
+      "start_seconds": 728,
+      "end_seconds": 737,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Franz Wagner says the Magic's defensive energy and effort have improved significantly.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Franz Wagner comments on the team's defensive improvement and energy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Franz Wagner",
+      "timestamp": "12:34",
+      "summary_phrase": "Franz Wagner on defensive consistency and offensive spacing",
+      "names_mentioned": [
+        "Troy",
+        "Washington"
+      ],
+      "excerpt": "I thought, you know, last 10 games probably we played better defense",
+      "quote": "I thought, you know, last 10 games probably we played better defense and that was with the two games, you know, where we didn't really play our best against Troy and Washington. And I think obviously when you play good defense, you get a little bit more easy baskets, usually a couple more easy opportunities. And overall, I think our spacing improved, you know, we're getting more and more used to the new rules we're having on our offense and finding little actions just within the flow of the game that fit us.",
+      "text_blocks": [],
+      "start_seconds": 754,
+      "end_seconds": 790,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Franz Wagner notes that better defensive play is leading to more easy baskets and improved offensive spacing for the Magic.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Franz Wagner discusses recent defensive trends and offensive spacing improvements.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Franz Wagner",
+      "timestamp": "13:25",
+      "summary_phrase": "Franz Wagner on team chemistry and learning new systems",
+      "names_mentioned": [
+        "Dallas"
+      ],
+      "excerpt": "I think we have a pretty clear idea, you know what I mean, but every game is a little different",
+      "quote": "I think we have a pretty clear idea, you know what I mean, but every game is a little different. They play obviously different, different coverages, different defenses, and you know we're humans that make mistakes sometimes. So just making sure that those those mistakes in a row aren't aren't too long and I think we've done a better job with that here recently of not letting the the last play affect so much what happens next.",
+      "text_blocks": [],
+      "start_seconds": 805,
+      "end_seconds": 835,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Franz Wagner on team growth: We've done a better job recently of not letting the last play affect so much what happens next.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Franz Wagner talks about team chemistry and managing mistakes during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Franz Wagner",
+      "timestamp": "13:59",
+      "summary_phrase": "Franz Wagner on team communication and rebounding",
+      "names_mentioned": [
+        "Dallas"
+      ],
+      "excerpt": "I think our communication has been really good, I think our rebounding has been really good all year",
+      "quote": "I think our communication has been really good, I think our rebounding has been really good all year and if we continue to clean up our offense, some some bad looks led to, you know, some early fouls in the Dallas game and some easy looks for them in transition. And I think if we clean clean up some of that and, you know, some of the fouls as well like I said, I think we'll we'll be in even better shape.",
+      "text_blocks": [],
+      "start_seconds": 839,
+      "end_seconds": 871,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Franz Wagner says the Magic need to clean up offensive mistakes and fouls to be in even better shape.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Franz Wagner discusses the team's communication and areas for offensive improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Franz Wagner",
+      "timestamp": "14:35",
+      "summary_phrase": "Franz Wagner on the team's road dog mentality and growth",
+      "names_mentioned": [
+        "San Francisco"
+      ],
+      "excerpt": "I think obviously we started off the season rough and, you know, I thought it was that",
+      "quote": "I think obviously we started off the season rough and, you know, I thought it was that that West Coast trip where I think we went two and two, but, you know, that San Francisco game, that Golden State game was where I think we figured out how, you know, how long a game is and, you know, even if you're not everything's going perfect, like I said, to to not let our heads drop and, you know, keep playing and keep looking for for the next play and, you know, I think, you know, we've done a way better job with that in general and, you know, we got to find a way to do a home now too.",
+      "text_blocks": [],
+      "start_seconds": 875,
+      "end_seconds": 910,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Franz Wagner on the team's growth: We figured out how long a game is and even if everything is not going perfect, we don't let our heads drop.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Franz Wagner reflects on the team's growth and mentality since the start of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "NJp5Z8MJ6Pw",
+  "url": "https://www.youtube.com/watch?v=NJp5Z8MJ6Pw",
+  "channel_team": "Orlando Magic",
+  "published": "2026-12-04T21:45:26Z",
+  "duration_seconds": 910,
+  "processed_at": "2026-12-04T22:00:20Z",
+  "run_id": "2026-12-04T2159Z-14utc",
+  "is_one_off": false
+}

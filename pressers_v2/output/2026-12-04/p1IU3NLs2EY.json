@@ -1,0 +1,318 @@
+{
+  "video_title": "Practice Media Availability with Jared and Micah | December 4, 2026 | OKC Thunder",
+  "speakers_seen": [
+    "Jared",
+    "Micah"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jared",
+      "timestamp": "00:17",
+      "summary_phrase": "Jared on overcoming adversity and finding identity as a player",
+      "names_mentioned": [],
+      "excerpt": "do adversity you got to find who you are like as a real person as a player",
+      "quote": "It has been a lot. It is a lot of adversity and of course coach talks about it a lot. We have all talked about it at the team like do adversity you got to find who you are like as a real person as a player. And the bottom line is that we got to compete and I think having these days off, having some time at home, it gives us a lot of time to reflect. I am big on reflection of the past whatever is going on in my life and so I think it is good for us to just kind of figure it out. Figure us out, who do we want to be going forward in this stretch. Obviously it has been tough for us, but I think coach literally said in our meeting today whenever they ask us how do we make it to the NBA, you always bring it back to some adversity you went through or something bad you went through to help you overcome that to make it to the NBA.",
+      "verbatim_original_language": "",
+      "start_seconds": 17,
+      "end_seconds": 86,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Jared on the Thunder using their time off to reflect and find their identity during a tough stretch of the season",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared discusses how the team is using time off to reflect on their identity and overcome recent adversity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jared",
+      "timestamp": "01:15",
+      "summary_phrase": "Jared on his brother's health journey motivating his NBA career",
+      "names_mentioned": [],
+      "excerpt": "he is the reason why I play",
+      "quote": "For me, I think it was probably going back to in high school almost deciding if basketball was for me in a way. My brother had got blood clots and so a lot of focus was trying to get him healthy of course and that kind of motivated me for us to make it for me to make it to the NBA like for for us. And so I always kind of bring it back to that during my draft meetings. I was like the main thing I brought it back to because he is the reason why I play. And so I always bring it back to just like when I am on the court and I feel like I don't have enough energy to go out there tonight or whatever it is, I just think like what would my brother want me to do and I think that helps me get to where I am at now.",
+      "verbatim_original_language": "",
+      "start_seconds": 75,
+      "end_seconds": 136,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 9,
+      "social_post": "Jared shares how his brother's health journey and battle with blood clots motivated him to reach the NBA and keeps him going when he feels like he lacks energy",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared explains how his brother's health struggles motivated his journey to the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jared",
+      "timestamp": "03:13",
+      "summary_phrase": "Jared on the importance of teammates instilling confidence during slumps",
+      "names_mentioned": [],
+      "excerpt": "if the people around you don't believe in you then you don't feel comfortable",
+      "quote": "That is half the battle I think is if the people around you don't believe in you then you don't feel comfortable and if you don't feel comfortable you don't feel like you are yourself. And this organization does a great job of that no matter what it is. However they don't want to change you, they just want to make you a better version of yourself and that is huge in this organization, especially going through tough tough patches of shooting of whatever it is, slumps, still having that confidence and people having it in you to just tell you keep keep going. It is going to come no matter what, you just got to keep shooting, keep working and finding ways to get better at it.",
+      "verbatim_original_language": "",
+      "start_seconds": 193,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Jared credits the Thunder organization for keeping his confidence high during shooting slumps",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jared reflects on the importance of having teammates and an organization that maintain confidence in players during shooting slumps.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Micah",
+      "timestamp": "04:03",
+      "summary_phrase": "Micah on the team's focus on rest and defensive improvement",
+      "names_mentioned": [],
+      "excerpt": "defensively like a lot of the young guys just getting a lot of time to get better",
+      "quote": "I think it is a lot of rest and a lot of guys cleaning up their little bangs and bruises that they have and then just working on all the little things. Defensively like a lot of the young guys just getting a lot of time to get better. Like you said, we haven't had a lot of time to just be in the gym for a long period of time so this is big for us young guys to get better.",
+      "verbatim_original_language": "",
+      "start_seconds": 243,
+      "end_seconds": 275,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah says the Thunder are using their time off to rest and focus on defensive improvements for the young players",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Micah explains how the team is using practice time to rest and help young players improve defensively.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Micah",
+      "timestamp": "04:51",
+      "summary_phrase": "Micah on defensive rotation and helping the helper",
+      "names_mentioned": [],
+      "excerpt": "a big part is like helping the helper on the backside",
+      "quote": "A big part is like helping the helper on the backside. Guys just being ready when when guys get beat. If you get beat that doesn't mean we should get scored on. That is just being the other guys being ready to help that, other guys being able to rotate. It just comes with time. Like I said, this is a great time for us to get better at that.",
+      "verbatim_original_language": "",
+      "start_seconds": 291,
+      "end_seconds": 318,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Micah emphasizes the importance of helping the helper on the defensive end as the team works on rotations",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Micah details the importance of defensive rotations and helping teammates on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Micah",
+      "timestamp": "05:28",
+      "summary_phrase": "Micah on the trust shown by coaching staff and teammates",
+      "names_mentioned": [],
+      "excerpt": "the trust the coaches having me to be out there on a team like this",
+      "quote": "A takeaway is the trust the coaches having me to be out there on a team like this. The players trusting me to be in that first lineup. It is a big deal to start on this team and you know we try to start off games on the right foot and like I said they trust me to be out there so it is big.",
+      "verbatim_original_language": "",
+      "start_seconds": 328,
+      "end_seconds": 353,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Micah discusses the trust he feels from the coaching staff and his teammates after earning a spot in the starting lineup",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Micah expresses gratitude for the trust the coaching staff and teammates have placed in him as a starter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Micah",
+      "timestamp": "06:21",
+      "summary_phrase": "Micah on prioritizing defense over offensive shooting slumps",
+      "names_mentioned": [],
+      "excerpt": "not being too worried about the misses and makes on offense because of what I bring",
+      "quote": "What coach has been talking to me about is just not being too worried about the misses and makes on offense because of what I bring on the defensive end and in my rebounding. Those are the things that those are the reasons why I am out there for the most part. Making a shot is a plus for the team but like I said just handling my business on the defensive side and everything is going to work out.",
+      "verbatim_original_language": "",
+      "start_seconds": 381,
+      "end_seconds": 412,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Micah says his coaches are telling him not to worry about offensive shooting slumps because his value comes from his defense and rebounding",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Micah shares advice from his coach about focusing on defense and rebounding rather than offensive shooting struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Micah",
+      "timestamp": "06:45",
+      "summary_phrase": "Micah on learning from Alex Caruso's defensive leadership",
+      "names_mentioned": [
+        "Alex Caruso"
+      ],
+      "excerpt": "he is not one of the best defenders in the in the NBA right now",
+      "quote": "I ask him so many questions. Just even when he comes to the bench I am like what do you see out there if I haven't been out there yet. Obviously how are the guys moving, what do you see, how do you get in through screens, because he is not one of the best defenders in the in the NBA right now. So I ask him a lot of questions.",
+      "verbatim_original_language": "",
+      "start_seconds": 405,
+      "end_seconds": 432,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Micah on learning from Alex Caruso: I ask him so many questions about how he navigates screens and reads the game",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Alex Caruso"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Micah explains how he learns defensive techniques by asking Alex Caruso questions during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Micah",
+      "timestamp": "07:18",
+      "summary_phrase": "Micah on Alex Caruso's vocal leadership and attention to detail",
+      "names_mentioned": [
+        "Alex Caruso"
+      ],
+      "excerpt": "he is like the main guy that to everybody like when we have timeouts",
+      "quote": "How much he talks and how much everyone listens to him. He is like the main guy that to everybody like when we have timeouts, the coaches are not out the are in the timeout yet, he is the first person to say something. When we are watching film he is the first person to point stuff out. His attention to detail, his focus, it is crazy to see. Like you said it is a great person to learn from.",
+      "verbatim_original_language": "",
+      "start_seconds": 438,
+      "end_seconds": 469,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Micah praises Alex Caruso for his vocal leadership and attention to detail: He is the first person to speak in timeouts and point things out in film",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Alex Caruso"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Micah praises Alex Caruso for his vocal leadership and attention to detail during timeouts and film sessions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Micah",
+      "timestamp": "07:53",
+      "summary_phrase": "Micah on his growth and transition to the NBA",
+      "names_mentioned": [],
+      "excerpt": "it has been good for me for my growth",
+      "quote": "At first I feel it was a little tough because I came here and then it was I hit the ground running. But it has been good for me for my growth. I think it is going to help me in the long run just being able to be thrown out there and being able to play right away. I think it just shows what I can bring to a team right away.",
+      "verbatim_original_language": "",
+      "start_seconds": 473,
+      "end_seconds": 501,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Micah reflects on his transition to the NBA and how being thrown into the fire early has helped his growth",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Micah reflects on his growth and transition to the NBA since joining the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "p1IU3NLs2EY",
+  "url": "https://www.youtube.com/watch?v=p1IU3NLs2EY",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-04T20:32:54Z",
+  "duration_seconds": 519,
+  "processed_at": "2026-12-04T22:00:37Z",
+  "run_id": "2026-12-04T2159Z-14utc",
+  "is_one_off": false
+}

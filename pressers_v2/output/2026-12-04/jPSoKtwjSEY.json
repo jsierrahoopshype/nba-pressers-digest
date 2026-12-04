@@ -1,0 +1,201 @@
+{
+  "video_title": "Coach Charles Lee Practice Media Availability | 12/4/26",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Charles Lee"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Charles Lee",
+      "speakers": [
+        "Unidentified speaker",
+        "Charles Lee"
+      ],
+      "timestamp": "00:50",
+      "summary_phrase": "Charles Lee on sticking to the process during shooting slumps",
+      "names_mentioned": [],
+      "excerpt": "consistency sometimes can be boring, but that consistency is what builds really strong habits for you",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You've talked a lot this year about sticking to the process even when things might not be showing up on the court necessarily, whether it's a shooting slump. How do you fight the temptation, whether it's you or the players, to stick to the process versus trying to do something new when you're still not getting the results or the shots are going in or something like that?"
+        },
+        {
+          "speaker": "Charles Lee",
+          "text": "It's not very hard for a person like myself. I've always heard consistency sometimes can be boring, but that consistency is what builds really strong habits for you during times of adversity. Whenever you are challenged, you're going to fall back on your habits. Within our habits, within our process, we might change some of the things how we teach it, but I think overall we have a specific vision of what we're looking for and an identity that we believe in, and we're going to keep working on it every day, winner lose."
+        }
+      ],
+      "start_seconds": 50,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Charles Lee on the team's shooting struggles: Consistency can sometimes be boring, but that consistency is what builds really strong habits for you during times of adversity. We are going to keep working on it every day.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Charles Lee discusses the importance of maintaining consistent habits and sticking to the team process during periods of shooting struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Charles Lee",
+      "speakers": [
+        "Unidentified speaker",
+        "Charles Lee"
+      ],
+      "timestamp": "01:38",
+      "summary_phrase": "Charles Lee on the motivation behind recent lineup adjustments",
+      "names_mentioned": [
+        "Grayson",
+        "Ceeon",
+        "Dennis"
+      ],
+      "excerpt": "as you get a greater sample size, you figure out who plays well together",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Going back not this past game but the game before against the Wizards, you made some lineup tweaks, putting Grayson in the starting lineup. I know you've done that before, but with as healthy a rotation as you've had in a while, what was some of the motivation behind the lineup adjustments you made?"
+        },
+        {
+          "speaker": "Charles Lee",
+          "text": "As you get a greater sample size, you figure out who plays well together, what are the groupings, what helps your offense, what helps your defensive balance, and also just our rotation balance as well. We saw some things that Grayson could really maybe add to that starting unit while also seeing some benefits that Ceeon gives to that backup unit with some of his intensity defensively, competitiveness, ability to communicate at a really high level without a guy like Dennis out there in those previous games. It just gave us a really good balance of the player personnel that we had."
+        }
+      ],
+      "start_seconds": 98,
+      "end_seconds": 158,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Charles Lee explains his recent lineup tweaks: As you get a greater sample size, you figure out who plays well together. We saw some things Grayson could add to the starting unit and benefits Ceeon gives to the backup unit.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Grayson Allen",
+          "Ceeon",
+          "Dennis Smith Jr."
+        ],
+        "teams": [
+          "CHA",
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Charles Lee explains the reasoning behind recent lineup adjustments and the balance of player personnel in his rotation.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Charles Lee",
+      "speakers": [
+        "Unidentified reporter",
+        "Charles Lee"
+      ],
+      "timestamp": "03:18",
+      "summary_phrase": "Charles Lee on defensive improvements and shot contest execution",
+      "names_mentioned": [],
+      "excerpt": "can we help teams miss maybe a little bit more?",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "When you watch the film of the last couple of games, what stands out to you most about what you guys aren't doing right that you want to go out there and correct in the next couple of games?"
+        },
+        {
+          "speaker": "Charles Lee",
+          "text": "Can we help teams miss maybe a little bit more? As I look at our defensive numbers, we're good defensive rebounding, we're turning teams over at a decent clip, we defend without fouling pretty well. It's like our effective field goal percentage versus us is pretty high. Sometimes that's shot luck, but then also you have to create your own luck. When we close out, can we get a hand up a little bit earlier? Can we be flying to a contest versus certain people? Or can some of our coverage execution be better that we're then not giving up an open catch and shoot three?"
+        }
+      ],
+      "start_seconds": 198,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Charles Lee on defensive improvements: We are good at rebounding and turning teams over, but our effective field goal percentage against us is high. We have to create our own luck by closing out and getting a hand up earlier.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Charles Lee analyzes defensive film and identifies areas for improvement regarding shot contests and coverage execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Charles Lee",
+      "speakers": [
+        "Unidentified reporter",
+        "Charles Lee"
+      ],
+      "timestamp": "05:44",
+      "summary_phrase": "Charles Lee on increasing free throw attempts through aggressive driving",
+      "names_mentioned": [
+        "Kobe",
+        "Brandon",
+        "Naz"
+      ],
+      "excerpt": "how do you drive the ball a little bit more?",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You mentioned free throws, and I believe you guys are among the highest percentage-wise in the NBA shooting free throws, but you aren't getting there as as you'd like, I'm sure. How do you go about getting a little more chance at the free throw line to be able to get those numbers up a little higher for you guys?"
+        },
+        {
+          "speaker": "Charles Lee",
+          "text": "Some of it is, how do you drive the ball a little bit more? I think that Kobe has given that to us, I think Brandon is doing it, I think Naz is doing it. Some of the games we are seeing a difference of driving it to drive it and then driving it with force and purpose and how do I get to the rim. And then also I think some of it's rotationally. We have a couple guys on our roster, if we can get to the bonus, how do they get on the floor maybe a little bit more in those bonus situations because they do drive it with purpose and they do have an ability to kind of create some fouls."
+        }
+      ],
+      "start_seconds": 344,
+      "end_seconds": 415,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Charles Lee on getting to the free throw line: It comes down to driving the ball with force and purpose. We need to drive to get to the rim, and we have guys on the roster who can create fouls if we get them on the floor in bonus situations.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kobe Bufkin",
+          "Brandon Miller",
+          "Naz Reid"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Charles Lee discusses the team's need to increase free throw attempts by driving to the rim with more force and purpose.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "jPSoKtwjSEY",
+  "url": "https://www.youtube.com/watch?v=jPSoKtwjSEY",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-04T21:01:47Z",
+  "duration_seconds": 509,
+  "processed_at": "2026-12-04T22:00:10Z",
+  "run_id": "2026-12-04T2159Z-14utc",
+  "is_one_off": false
+}
