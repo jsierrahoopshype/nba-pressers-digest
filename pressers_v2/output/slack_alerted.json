@@ -3205,6 +3205,22 @@
   }
  },
  "pending": {
+  "232dhUdYxPg": {
+   "channel": "Sacramento Kings",
+   "clip_count": 10,
+   "content_type": "presser",
+   "date": "2026-12-04",
+   "is_one_off": false,
+   "queued_at": "2026-12-04T03:54:04Z",
+   "run_id": "2026-12-04-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-04",
+   "speaker": "Scott Perry",
+   "title": "GM Scott Perry explains why Kings fired coach Doug Christie | NBC Sports California",
+   "top_quote": "It's a very difficult day for me, not only professionally but personally, because I made the decision today to move on from Doug Christie, relieving him of his duties as head coach in Sacramento. We will be elevating Mike Woodson as interim head coach for the remainder of the season.",
+   "video_id": "232dhUdYxPg"
+  },
   "7SUOs8HLfUo": {
    "channel": "Minnesota Timberwolves",
    "clip_count": 7,

@@ -1,0 +1,332 @@
+{
+  "video_title": "GM Scott Perry explains why Kings fired coach Doug Christie | NBC Sports California",
+  "speakers_seen": [
+    "Scott Perry"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Scott Perry",
+      "timestamp": "00:15",
+      "summary_phrase": "Scott Perry explains the decision to fire head coach Doug Christie",
+      "names_mentioned": [
+        "Doug Christie"
+      ],
+      "excerpt": "I made the decision today to move on from Doug Christie, relieving him of his duties",
+      "quote": "It's a very difficult day for me, not only professionally but personally, because I made the decision today to move on from Doug Christie, relieving him of his duties as head coach in Sacramento. We will be elevating Mike Woodson as interim head coach for the remainder of the season.",
+      "verbatim_original_language": "",
+      "start_seconds": 15,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 10,
+      "social_score": 5,
+      "social_post": "Kings GM Scott Perry has fired head coach Doug Christie. Mike Woodson will serve as the interim head coach for the remainder of the season.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Doug Christie",
+          "Mike Woodson"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "GM Scott Perry announces the firing of head coach Doug Christie and the promotion of Mike Woodson to interim head coach.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Scott Perry",
+      "timestamp": "01:48",
+      "summary_phrase": "Scott Perry cites inconsistent team identity as reason for coaching change",
+      "names_mentioned": [],
+      "excerpt": "I wanted to establish an identity and a standard of how we're going to play",
+      "quote": "You've heard me say this from day one, I wanted to establish an identity and a standard of how we're going to play, and quite frankly, we were very inconsistent in that. As that continued to move on during the season, that led to me making that final decision.",
+      "verbatim_original_language": "",
+      "start_seconds": 108,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Scott Perry says the decision to fire Doug Christie came down to inconsistent team identity and standards throughout the season.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Scott Perry explains that inconsistent team identity led to the decision to fire the head coach.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Scott Perry",
+      "timestamp": "02:48",
+      "summary_phrase": "Scott Perry announces promotion of DJ Ham to assistant coach",
+      "names_mentioned": [
+        "DJ Ham",
+        "Darius Acker"
+      ],
+      "excerpt": "We've also elevated DJ Ham from the back of our bench, so he will move to the front",
+      "quote": "We've also elevated DJ Ham from the back of our bench, so he will move to the front of our bench as an assistant coach. DJ has really excelled since coming here to Sacramento as a young coach in developing young players, very well respected by the players, and he's really done a great job quite frankly with Darius Acker in his rookie year too.",
+      "verbatim_original_language": "",
+      "start_seconds": 168,
+      "end_seconds": 193,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "The Kings have promoted DJ Ham to assistant coach. GM Scott Perry praised his work in player development.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "DJ Ham",
+          "Darius Acker"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Scott Perry announces the promotion of DJ Ham to assistant coach and praises his work with rookie Darius Acker.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Scott Perry",
+      "timestamp": "03:23",
+      "summary_phrase": "Scott Perry plans a robust search for a long-term head coach",
+      "names_mentioned": [],
+      "excerpt": "At the end of the season, I'm going to lead a robust search",
+      "quote": "At the end of the season, I'm going to lead a robust search when it comes to looking for the next long-term solution at the head coaching position for the Kings. I'm looking for somebody who's going to be able to develop young players, establish the habits that we need to win consistently, and lead this team the way that us as an organization and this community deserves to be led.",
+      "verbatim_original_language": "",
+      "start_seconds": 203,
+      "end_seconds": 230,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Scott Perry says he will lead a robust search for a long term head coach at the end of the season to focus on player development and winning habits.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Scott Perry discusses his plan to conduct a search for a long-term head coach at the end of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Scott Perry",
+      "timestamp": "05:54",
+      "summary_phrase": "Scott Perry emphasizes the value of having a centerpiece player",
+      "names_mentioned": [],
+      "excerpt": "We have a centerpiece player to build around, and that is hard to come by in this league",
+      "quote": "The big thing what we're able to, we're establishing now is that we have a centerpiece player to build around, and that is hard to come by in this league. All 30 teams don't have one, and so we're fortunate enough we think that we have one that we can build around, and that's going to be a beacon of hope and direction for this franchise to this community.",
+      "verbatim_original_language": "",
+      "start_seconds": 354,
+      "end_seconds": 381,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Scott Perry says the Kings are fortunate to have a centerpiece player to build around, calling it a beacon of hope for the franchise.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Scott Perry emphasizes the importance of having a centerpiece player to build the franchise around.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Scott Perry",
+      "timestamp": "10:25",
+      "summary_phrase": "Scott Perry takes responsibility for the decision to hire Doug Christie",
+      "names_mentioned": [
+        "Doug Christie"
+      ],
+      "excerpt": "I supported the idea of Doug Christie, and I take responsibility for backing him then",
+      "quote": "First of all, I supported the idea of Doug Christie, and I take responsibility for backing him then, but I'm also taking responsibility for making the change now.",
+      "verbatim_original_language": "",
+      "start_seconds": 625,
+      "end_seconds": 636,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Scott Perry takes responsibility for the decision to hire Doug Christie and for the decision to fire him.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Doug Christie"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Scott Perry takes responsibility for both the initial hiring and the subsequent firing of Doug Christie.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Scott Perry",
+      "timestamp": "17:42",
+      "summary_phrase": "Scott Perry on player accountability and refusing to play",
+      "names_mentioned": [],
+      "excerpt": "If you're asked to go into the game, that's your job to go into the game",
+      "quote": "If you're asked to go into the game, that's your job to go into the game, period. So that's not something that is acceptable as a professional, it's just not.",
+      "verbatim_original_language": "",
+      "start_seconds": 1062,
+      "end_seconds": 1074,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 8,
+      "social_post": "Scott Perry on players refusing to enter a game: If you are asked to go into the game that is your job period. It is just not acceptable as a professional.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Scott Perry addresses player accountability regarding the expectation to play when called upon.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Scott Perry",
+      "timestamp": "18:20",
+      "summary_phrase": "Scott Perry on player performance expectations regardless of contract status",
+      "names_mentioned": [],
+      "excerpt": "Whether you're on a short-term deal or on a long-term deal, the expectation is that you perform",
+      "quote": "Whether you're on a short-term deal or on a long-term deal, the expectation is that you perform to the best of your ability. And so that to me doesn't matter. The expectation is that you come and compete, be a professional every single night, and you are here to service the collective and help us win.",
+      "verbatim_original_language": "",
+      "start_seconds": 1100,
+      "end_seconds": 1122,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Scott Perry says contract status does not matter regarding performance expectations: The expectation is that you come and compete and help us win.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Scott Perry states that player performance expectations remain the same regardless of their contract status.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Scott Perry",
+      "timestamp": "26:24",
+      "summary_phrase": "Scott Perry on his approach to GM decision-making",
+      "names_mentioned": [],
+      "excerpt": "I don't make many emotional decisions, so they're very well thought out and planned",
+      "quote": "I don't make many emotional decisions, so they're very well thought out and planned, and what you want to do is you just want to hit on more than you miss on, because there's not a GM that you can take, the best GMs of all time, they will tell you that they can go back on a number of drafts that they maybe have missed a player on or a trade that they thought was the trade that was going to take them over the top that never did.",
+      "verbatim_original_language": "",
+      "start_seconds": 1584,
+      "end_seconds": 1619,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Scott Perry on his GM philosophy: I do not make many emotional decisions. They are very well thought out and planned.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Scott Perry explains his methodical approach to decision-making as a general manager.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Scott Perry",
+      "timestamp": "28:14",
+      "summary_phrase": "Scott Perry on his accountability as GM",
+      "names_mentioned": [],
+      "excerpt": "I'm going to own all these decisions, they're going to be on me",
+      "quote": "At the end of the day, I'm going to make the decision on who I bring to ownership to lead this team, and so that's one thing that, and I've stressed this before, that the fan base needs to understand, community needs to understand, I'm going to own all these decisions, they're going to be on me. And that's what I'm here to do, is to make decisions.",
+      "verbatim_original_language": "",
+      "start_seconds": 1694,
+      "end_seconds": 1720,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Scott Perry on his role as GM: I am going to own all these decisions. They are going to be on me.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Scott Perry reiterates that he takes full accountability for all basketball decisions made for the organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "232dhUdYxPg",
+  "url": "https://www.youtube.com/watch?v=232dhUdYxPg",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-04T03:36:02Z",
+  "duration_seconds": 2048,
+  "processed_at": "2026-12-04T03:51:25Z",
+  "run_id": "2026-12-04-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
