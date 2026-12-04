@@ -1,0 +1,150 @@
+{
+  "video_title": "Toumani Camara Walkoff Interview | Portland Trail Blazers 118, Utah Jazz 109 | Dec. 3, 2026",
+  "speakers_seen": [
+    "Toumani Camara",
+    "Unidentified reporter"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Toumani Camara",
+      "speakers": [
+        "Unidentified reporter",
+        "Toumani Camara"
+      ],
+      "timestamp": "00:09",
+      "summary_phrase": "Toumani Camara on the Trail Blazers' slow start and team resilience",
+      "names_mentioned": [],
+      "excerpt": "we starting kind of slow. And you know we in the NBA, it's a lot of good teams",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "The Jazz were up 18 at one point and they just would not go away. How were you able to find a way to win this one down the stretch?"
+        },
+        {
+          "speaker": "Toumani Camara",
+          "text": "I think it's been throughout a couple of games this year, we starting kind of slow. And you know we in the NBA, it's a lot of good teams everywhere, so the talent is there, they were taking advantage of that. I think we kind of regroup, take it possession by possession and stick to what we do and believe the way we've been coached, the way what's been working for us."
+        }
+      ],
+      "start_seconds": 9,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Toumani Camara on the Blazers overcoming an 18 point deficit against the Jazz: We regrouped, took it possession by possession and stuck to what we do and believed in the way we have been coached.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Toumani Camara explains how the Trail Blazers overcame an early deficit against the Utah Jazz.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Toumani Camara",
+      "speakers": [
+        "Unidentified reporter",
+        "Toumani Camara"
+      ],
+      "timestamp": "00:30",
+      "summary_phrase": "Toumani Camara on his perimeter shooting and offensive versatility",
+      "names_mentioned": [
+        "Danny",
+        "Ja"
+      ],
+      "excerpt": "Every game is going to be different. Some games I'm going to get more shots",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You had six three-pointers last game, you had four tonight. How are you getting the looks that you want from behind the arc?"
+        },
+        {
+          "speaker": "Toumani Camara",
+          "text": "Every game is going to be different. Some games I'm going to get more shots, some games I might get less. Sometimes I might hit my shots, sometimes I won't. So we got a team with a lot of talent. Everybody can be anybody night. Depends on the options that we get and with power offensively with Danny, Ja, Dame, we going to get all different type of looks. So yeah, we just got to be ready to shoot them."
+        }
+      ],
+      "start_seconds": 30,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Toumani Camara on his recent shooting stretch: Every game is going to be different. We have a team with a lot of talent and everybody can be anybody any night. We just have to be ready to shoot them.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Danny",
+          "Ja",
+          "Dame"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Toumani Camara discusses his perimeter shooting and how the team's offensive options create open looks for him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Toumani Camara",
+      "speakers": [
+        "Unidentified reporter",
+        "Toumani Camara"
+      ],
+      "timestamp": "00:57",
+      "summary_phrase": "Toumani Camara on defensive improvements and team rotation",
+      "names_mentioned": [],
+      "excerpt": "I got beat a couple of times one-on-one. I need to be a little better.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Two of your teammates just walked behind you and did of course the Toumani box. How did you feel about your defense tonight?"
+        },
+        {
+          "speaker": "Toumani Camara",
+          "text": "I feel good. I got beat a couple of times one-on-one. I need to be a little better. I feel like our rotation got to be better as a team. But yeah, I'm glad we got a win tonight though."
+        }
+      ],
+      "start_seconds": 57,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Toumani Camara on his defensive performance despite the win: I got beat a couple of times one on one. I need to be a little better. I feel like our rotation has to be better as a team.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Toumani Camara reflects on his individual defensive performance and the need for better team rotations following the win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "-skcHG0mFD0",
+  "url": "https://www.youtube.com/watch?v=-skcHG0mFD0",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-04T05:46:27Z",
+  "duration_seconds": 92,
+  "processed_at": "2026-12-04T06:28:18Z",
+  "run_id": "2026-12-04-overnight",
+  "is_one_off": false
+}

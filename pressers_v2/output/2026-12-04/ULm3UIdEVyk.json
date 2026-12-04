@@ -1,0 +1,260 @@
+{
+  "video_title": "Micah Nori Postgame Interview 109 | Portland Trail Blazers 118 , Utah Jazz | Dec. 3, 2026",
+  "speakers_seen": [
+    "Micah Nori"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Nori",
+      "timestamp": "01:34",
+      "summary_phrase": "Scoot Henderson's impact on the game's momentum",
+      "names_mentioned": [
+        "Scoot Henderson",
+        "Jason Kidd"
+      ],
+      "excerpt": "I thought he was the one guy that turned the whole game for us",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Scoot really had a big second quarter, especially when you guys needed it. 13 points, hit every single shot, 5-for-5, 3-for-3 from three."
+        },
+        {
+          "speaker": "Micah Nori",
+          "text": "Just what were your thoughts on how well he did in that quarter? Yeah, it reminds you of when Jason Kidd was a coach and I had a buddy and they said he needs a break, he's tired. I said, I know, stop looking at him because he was playing so well, quite honestly. We ran him near the whole quarter, but that's what Scoot does. 9-for-15, he had a couple of assists in there, but you're absolutely right. I thought he was the one guy that turned the whole game for us."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Micah Nori"
+      ],
+      "reporter_split": true,
+      "start_seconds": 94,
+      "end_seconds": 139,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Micah Nori on Scoot Henderson turning the game around in the second quarter: He was the one guy that turned the whole game for us.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scoot Henderson"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses Scoot Henderson's performance during the second quarter of the game against the Utah Jazz.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Nori",
+      "timestamp": "02:18",
+      "summary_phrase": "Scoot Henderson's recent performance and development",
+      "names_mentioned": [
+        "Scoot Henderson"
+      ],
+      "excerpt": "he's always leaned into the work, he's the same Scoot every single day",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "When do you think it turned better lately? What have you seen out of him in general over the last week or so?"
+        },
+        {
+          "speaker": "Micah Nori",
+          "text": "You know what, he's always leaned into the work, he's the same Scoot every single day. I don't know if the early on he had some turnovers that he was a little bit playing in a crowd and he wasn't making his shots. And then it's just, it's funny how once he started taking care of it better, I mean I know he had three tonight, but up until this point, I mean you look at his last seven, eight games, done a phenomenal job and his shots going in. He's taking good ones, his feet are set on his three and when that one, when he does that, he's pretty dag-on good and he's playing into the defense. I think he's bought in, just focused on his defense and his offense has followed."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Micah Nori"
+      ],
+      "reporter_split": true,
+      "start_seconds": 138,
+      "end_seconds": 198,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Micah Nori on Scoot Henderson's recent surge: He is taking good shots, his feet are set on his three, and when he does that, he is pretty dag-on good.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scoot Henderson"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori evaluates the recent development and consistency of Scoot Henderson's play over the last week.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Nori",
+      "timestamp": "04:12",
+      "summary_phrase": "Yusuf Nurkic's defensive performance against the Utah Jazz",
+      "names_mentioned": [
+        "Yusuf Nurkic",
+        "Donovan Mitchell"
+      ],
+      "excerpt": "he did a really good job of protecting the paint",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Tonight Yusuf Nurkic was negative 17 in the plus-minus. On a night when you don't have your full complement of centers, how important is it to win those minutes when he was on the floor?"
+        },
+        {
+          "speaker": "Micah Nori",
+          "text": "Yeah, it's very good. And I think we were in here pregame, we were talking about the challenge that it was going to be for Donovan to guard someone like Nurkic that's more of a hub and that type of thing. And I think that he did a really good job of protecting the paint. The one thing that that we have is perimeter defenders and forcing Nurkic to have to make plays essentially, and we were pretty much face-guarding everybody, trying to take away the three, setting everybody to Donovan and a lot of that was both of that. It was Donovan on the ball with Nurkic and then it was the job that we were able to do on the perimeters and not really giving them much airspace to create passing lanes for him to see."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Micah Nori"
+      ],
+      "reporter_split": true,
+      "start_seconds": 252,
+      "end_seconds": 319,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Micah Nori explains the defensive game plan against Yusuf Nurkic: We were pretty much face-guarding everybody, trying to take away the three and forcing Nurkic to have to make plays.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Yusuf Nurkic"
+        ],
+        "teams": [
+          "POR",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Micah Nori explains the defensive strategy used to limit Yusuf Nurkic's impact during the game against the Utah Jazz.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Micah Nori",
+      "timestamp": "05:03",
+      "summary_phrase": "Status of injured players and team depth",
+      "names_mentioned": [
+        "Rob",
+        "Hansen",
+        "Jason Kent",
+        "Michael Potter"
+      ],
+      "excerpt": "I still think Dame is still day-to-day",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How are the guys doing that are out?"
+        },
+        {
+          "speaker": "Micah Nori",
+          "text": "You think you might see any of them on Saturday, Dame or Dame Hansen, Rob? All those guys, I think that, you know, I still think Dame is still day-to-day. I mean he just is. And then and Rob, I would imagine that we will have Rob back for he's the one that I think would be back most likely for sure because he had the illness. He was able to come in today a little bit and just kind of we were able to see him. And I think Hansen is still, I don't my guess is he's he's the furthest away, if you will. But so I don't know. I think the one thing that you guys see regardless of who we have available, the rest of these guys, they just show up, they play. I thought that, you know, Young Blood's back, he knocked the rust off a little bit there seven and then Jason Kent comes in, hits a big three when it's needed, gets himself two rebounds and after playing not at all the first half and six minutes. So all these guys, it's next man mentality. I mean I think you look at what Michael Potter did. Michael Potter came in gets five rebounds and three assists, so we're getting contributions from everybody and that's a sign of a really good basketball team."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Micah Nori"
+      ],
+      "reporter_split": true,
+      "start_seconds": 303,
+      "end_seconds": 394,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Injury update from Micah Nori: Dame remains day-to-day, Rob is likely to return soon after his illness, and Hansen is the furthest away from returning.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Damian Lillard",
+          "Rob Williams"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Micah Nori provides injury updates on several players and discusses the team's next-man-up mentality.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Micah Nori",
+      "timestamp": "07:27",
+      "summary_phrase": "Evaluation of the Utah Jazz's development and roster",
+      "names_mentioned": [
+        "Boozer",
+        "Tai Jerome"
+      ],
+      "excerpt": "they play 10 guys, they really get after it, they don't beat themselves",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What do you remember specifically about that matchup against Memphis earlier this season and what have you seen in terms of their development over the last couple of weeks?"
+        },
+        {
+          "speaker": "Micah Nori",
+          "text": "Memphis? Yeah, I think the one thing Tomo's staff has done a phenomenal job, I think and then Tai Jerome at that time was absolutely rolling and and I think that Boozer, God bless him, now he's been injured, I think he made all of his threes against us to start that game and they got us in a hole and we just were never able to to come back or cut into the deficit and it was it was over rather rather quickly. But the one thing I do know is that that group, a lot like us, quite honestly, they've got they play 10 guys, they really get after it, they don't beat themselves, they share the ball, they move the ball and Tomo and his group really has them playing well and it should be fun. It really should be a good basketball game."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Micah Nori"
+      ],
+      "reporter_split": true,
+      "start_seconds": 447,
+      "end_seconds": 487,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori on the challenge of playing teams like Memphis: They play 10 guys, they really get after it, they do not beat themselves, they share the ball and they move the ball.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Micah Nori reflects on a previous matchup against Memphis and discusses their team's style of play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "ULm3UIdEVyk",
+  "url": "https://www.youtube.com/watch?v=ULm3UIdEVyk",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-04T06:11:42Z",
+  "duration_seconds": 487,
+  "processed_at": "2026-12-04T06:28:09Z",
+  "run_id": "2026-12-04-overnight",
+  "is_one_off": false
+}

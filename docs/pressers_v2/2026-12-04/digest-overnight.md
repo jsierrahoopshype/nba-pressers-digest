@@ -10,7 +10,19 @@ Scott Perry: "It's a very difficult day for me, not only professionally but pers
 
 From: [GM Scott Perry explains why Kings fired coach Doug Christie \| NBC Sports California](https://www.youtube.com/watch?v=232dhUdYxPg) · *Sacramento Kings*
 
-**2. Ryan Conwell — "it's crazy my locker being right next to him and all he is talking about every day" — Ryan Conwell on playing alongside teammate Clay** [01:06](https://www.youtube.com/watch?v=hu48kzIJN9w&t=66s)
+**2. Micah Nori — "I still think Dame is still day-to-day" — Status of injured players and team depth** [05:03](https://www.youtube.com/watch?v=ULm3UIdEVyk&t=303s)
+
+**Unidentified reporter:** "How are the guys doing that are out?"
+
+**Micah Nori:** "You think you might see any of them on Saturday, Dame or Dame **Hansen**, **Rob**? All those guys, I think that, you know, I still think Dame is still day-to-day. I mean he just is. And then and **Rob**, I would imagine that we will have **Rob** back for he's the one that I think would be back most likely for sure because he had the illness. He was able to come in today a little bit and just kind of we were able to see him. And I think **Hansen** is still, I don't my guess is he's he's the furthest away, if you will. But so I don't know. I think the one thing that you guys see regardless of who we have available, the rest of these guys, they just show up, they play. I thought that, you know, Young Blood's back, he knocked the rust off a little bit there seven and then **Jason Kent** comes in, hits a big three when it's needed, gets himself two rebounds and after playing not at all the first half and six minutes. So all these guys, it's next man mentality. I mean I think you look at what **Michael Potter** did. **Michael Potter** came in gets five rebounds and three assists, so we're getting contributions from everybody and that's a sign of a really good basketball team."
+
+[https://www.youtube.com/watch?v=ULm3UIdEVyk&t=303s](https://www.youtube.com/watch?v=ULm3UIdEVyk&t=303s)
+
+From: [Micah Nori Postgame Interview 109 \| Portland Trail Blazers 118 , Utah Jazz \| Dec. 3, 2026](https://www.youtube.com/watch?v=ULm3UIdEVyk) · *Portland Trail Blazers*
+
+<small>[Clip it](presserclips://clip?v=ULm3UIdEVyk&t=303&q=4) · [Send to Slack](presserclips://clip?v=ULm3UIdEVyk&t=303&q=4&slack=1)</small>
+
+**3. Ryan Conwell — "it's crazy my locker being right next to him and all he is talking about every day" — Ryan Conwell on playing alongside teammate Clay** [01:06](https://www.youtube.com/watch?v=hu48kzIJN9w&t=66s)
 
 Ryan Conwell: "It's crazy. It's crazy my locker being right next to him and all he is talking about every day. But just seeing how he approaches every game, how he prepares every single day, I mean it's Hall of Fame work. It's crazy. And then just seeing what he does on the floor, I mean it low-key looks even crazier, just seeing it in my presence and on TV when I was younger. I'm just thankful and it's Hall of Fame work."
 
@@ -20,7 +32,7 @@ From: [Ryan Conwell Post-Game Interview vs Wizards \| 12/03/2026](https://www.yo
 
 <small>[Clip it](presserclips://clip?v=hu48kzIJN9w&t=66&q=2) · [Send to Slack](presserclips://clip?v=hu48kzIJN9w&t=66&q=2&slack=1)</small>
 
-**3. Sam Merrill — "he was awesome, defensively, on the glass, getting to the foul line." — Sam Merrill on Jared Allen's impact on the game** [02:49](https://www.youtube.com/watch?v=lqlA1snN6sg&t=169s)
+**4. Sam Merrill — "he was awesome, defensively, on the glass, getting to the foul line." — Sam Merrill on Jared Allen's impact on the game** [02:49](https://www.youtube.com/watch?v=lqlA1snN6sg&t=169s)
 
 Sam Merrill: "He was awesome, defensively, on the glass, getting to the foul line. He's been really good for us all year, but the more we can get him involved and get him in those situations where he can go get offensive rebounds and what not, he's a really big weapon for us."
 
@@ -30,7 +42,17 @@ From: [Cavs at Bulls \| James Harden & Sam Merrill Post Game \| 12.03.2026](http
 
 <small>[Clip it](presserclips://clip?v=lqlA1snN6sg&t=169&q=5) · [Send to Slack](presserclips://clip?v=lqlA1snN6sg&t=169&q=5&slack=1)</small>
 
-**4. Big Dave — "they give up 30 and that is good for 29th in the NBA" — Cleveland Cavaliers' defensive struggles in the fourth quarter** [09:44](https://www.youtube.com/watch?v=Txna3evTcwI&t=584s)
+**5. Scoot Henderson — "the more aggressive you are, the better the outcome" — Scoot Henderson on Portland's aggressive defensive approach** [00:06](https://www.youtube.com/watch?v=0FtBX1zg6IQ&t=6s)
+
+Scoot Henderson: "Sometimes shots just fall and the more aggressive you are, the better the outcome. At that point, nobody was hitting, nobody had anything rolling, but I feel like I took it upon myself to just lock in on the defensive end and whatever happens on offense happens."
+
+[https://www.youtube.com/watch?v=0FtBX1zg6IQ&t=6s](https://www.youtube.com/watch?v=0FtBX1zg6IQ&t=6s)
+
+From: [Scoot Henderson Postgame Interview 109 \| Portland Trail Blazers 118 , Utah Jazz \| Dec. 3, 2026](https://www.youtube.com/watch?v=0FtBX1zg6IQ) · *Portland Trail Blazers*
+
+<small>[Clip it](presserclips://clip?v=0FtBX1zg6IQ&t=6&q=1) · [Send to Slack](presserclips://clip?v=0FtBX1zg6IQ&t=6&q=1&slack=1)</small>
+
+**6. Big Dave — "they give up 30 and that is good for 29th in the NBA" — Cleveland Cavaliers' defensive struggles in the fourth quarter** [09:44](https://www.youtube.com/watch?v=Txna3evTcwI&t=584s)
 
 Big Dave: "One thing that really stands out for me is their opponent's fourth-quarter points. They give up 30 and that is good for 29th in the NBA. And we know who is number one in that in fourth-quarter points, it is the Chicago Bulls. So that can come to a head for sure for Cleveland, man. Like they have really, really struggled and their offense has been doing a lot of the heavy lifting for them. But when it comes to that fourth quarter, that is usually when teams clamp down, right? They have not been able to do that. Then you see the defense is a problem, then you see the explosion of scoring by other teams, man."
 
@@ -38,7 +60,7 @@ Big Dave: "One thing that really stands out for me is their opponent's fourth-qu
 
 From: [BULLS PREGAME: CAN THE BULLS MAKE IT 5 STRAIGHT?! Josh Giddey & Chicago Face the Cavs \| CHGO Bulls](https://www.youtube.com/watch?v=Txna3evTcwI) · *Chicago Bulls*
 
-**5. Giannis Antetokounmpo — "Ryan was absolutely incredible for us, player of the game by far." — Giannis Antetokounmpo on Ryan's performance as player of the game** [03:43](https://www.youtube.com/watch?v=U-0hR4cDyVk&t=223s)
+**7. Giannis Antetokounmpo — "Ryan was absolutely incredible for us, player of the game by far." — Giannis Antetokounmpo on Ryan's performance as player of the game** [03:43](https://www.youtube.com/watch?v=U-0hR4cDyVk&t=223s)
 
 Giannis Antetokounmpo: "**Ryan** was absolutely incredible for us, player of the game by far. He changed the pace of the game, the energy. He got deflections, he hit big shots. He was incredible. Bam came in, Bam was incredible, made two, two, yeah, two, right? Two tough threes. **Ryan**, **Ryan** was absolutely incredible for us, player of the game by far. He changed the pace of the game, the energy. He got deflections, he hit big shots."
 
@@ -48,7 +70,7 @@ From: [Giannis Antetokounmpo Post-Game Interview vs Wizards \| 12/03/2026](https
 
 <small>[Clip it](presserclips://clip?v=U-0hR4cDyVk&t=223&q=3) · [Send to Slack](presserclips://clip?v=U-0hR4cDyVk&t=223&q=3&slack=1)</small>
 
-**6. Klay Thompson — "I was really tight in that first half. Once I got to halftime, I got to settle my nerves." — Klay Thompson on his slow start and second-half turnaround** [00:09](https://www.youtube.com/watch?v=l-MXzwa1wzo&t=9s)
+**8. Klay Thompson — "I was really tight in that first half. Once I got to halftime, I got to settle my nerves." — Klay Thompson on his slow start and second-half turnaround** [00:09](https://www.youtube.com/watch?v=l-MXzwa1wzo&t=9s)
 
 Klay Thompson: "I was really tight in that first half. Once I got to halftime, I got to settle my nerves. It was just basketball in the second half and it was a huge milestone for myself. This is something I never even could have dreamt of when I was 18 years old. To do it in this uniform is just poetic justice."
 
@@ -57,6 +79,94 @@ Klay Thompson: "I was really tight in that first half. Once I got to halftime, I
 From: [Klay Thompson Post-Game Interview vs Wizards \| 12/03/2026](https://www.youtube.com/watch?v=l-MXzwa1wzo) · *HoopsHype*
 
 <small>[Clip it](presserclips://clip?v=l-MXzwa1wzo&t=9&q=1) · [Send to Slack](presserclips://clip?v=l-MXzwa1wzo&t=9&q=1&slack=1)</small>
+
+**9. Donovon Clingan — "We knew that we had to not let him be a great passer, try to make him a scorer." — Donovon Clingan on the defensive impact of Jusuf Nurkic** [02:08](https://www.youtube.com/watch?v=uggWUjIWri4&t=128s)
+
+Donovon Clingan: "They were two and one in the last three games that he played. He had 11 plus assists and two of those three. He's been a hub; he's been playing really well for them since he came back. We knew that we had to not let him be a great passer, try to make him a scorer, and we were able to do that tonight."
+
+[https://www.youtube.com/watch?v=uggWUjIWri4&t=128s](https://www.youtube.com/watch?v=uggWUjIWri4&t=128s)
+
+From: [Donovon Clingan Postgame Interview 109 \| Portland Trail Blazers 118 , Utah Jazz \| Dec. 3, 2026](https://www.youtube.com/watch?v=uggWUjIWri4) · *Portland Trail Blazers*
+
+<small>[Clip it](presserclips://clip?v=uggWUjIWri4&t=128&q=5) · [Send to Slack](presserclips://clip?v=uggWUjIWri4&t=128&q=5&slack=1)</small>
+
+---
+
+## Toumani Camara Walkoff Interview | Portland Trail Blazers 118, Utah Jazz 109 | Dec. 3, 2026 — *Portland Trail Blazers*
+
+Source: [https://www.youtube.com/watch?v=-skcHG0mFD0](https://www.youtube.com/watch?v=-skcHG0mFD0)
+
+_Speakers identified: Toumani Camara, Unidentified reporter_
+
+**1. Toumani Camara — "we starting kind of slow. And you know we in the NBA, it's a lot of good teams" — Toumani Camara on the Trail Blazers' slow start and team resilience** [00:09](https://www.youtube.com/watch?v=-skcHG0mFD0&t=9s)
+
+**Unidentified reporter:** "The Jazz were up 18 at one point and they just would not go away. How were you able to find a way to win this one down the stretch?"
+
+**Toumani Camara:** "I think it's been throughout a couple of games this year, we starting kind of slow. And you know we in the NBA, it's a lot of good teams everywhere, so the talent is there, they were taking advantage of that. I think we kind of regroup, take it possession by possession and stick to what we do and believe the way we've been coached, the way what's been working for us."
+
+[https://www.youtube.com/watch?v=-skcHG0mFD0&t=9s](https://www.youtube.com/watch?v=-skcHG0mFD0&t=9s)
+
+<small>[Clip it](presserclips://clip?v=-skcHG0mFD0&t=9&q=1) · [Send to Slack](presserclips://clip?v=-skcHG0mFD0&t=9&q=1&slack=1)</small>
+
+**2. Toumani Camara — "Every game is going to be different. Some games I'm going to get more shots" — Toumani Camara on his perimeter shooting and offensive versatility** [00:30](https://www.youtube.com/watch?v=-skcHG0mFD0&t=30s)
+
+**Unidentified reporter:** "You had six three-pointers last game, you had four tonight. How are you getting the looks that you want from behind the arc?"
+
+**Toumani Camara:** "Every game is going to be different. Some games I'm going to get more shots, some games I might get less. Sometimes I might hit my shots, sometimes I won't. So we got a team with a lot of talent. Everybody can be anybody night. Depends on the options that we get and with power offensively with **Danny**, **Ja**, Dame, we going to get all different type of looks. So yeah, we just got to be ready to shoot them."
+
+[https://www.youtube.com/watch?v=-skcHG0mFD0&t=30s](https://www.youtube.com/watch?v=-skcHG0mFD0&t=30s)
+
+<small>[Clip it](presserclips://clip?v=-skcHG0mFD0&t=30&q=2) · [Send to Slack](presserclips://clip?v=-skcHG0mFD0&t=30&q=2&slack=1)</small>
+
+**3. Toumani Camara — "I got beat a couple of times one-on-one. I need to be a little better." — Toumani Camara on defensive improvements and team rotation** [00:57](https://www.youtube.com/watch?v=-skcHG0mFD0&t=57s)
+
+**Unidentified reporter:** "Two of your teammates just walked behind you and did of course the Toumani box. How did you feel about your defense tonight?"
+
+**Toumani Camara:** "I feel good. I got beat a couple of times one-on-one. I need to be a little better. I feel like our rotation got to be better as a team. But yeah, I'm glad we got a win tonight though."
+
+[https://www.youtube.com/watch?v=-skcHG0mFD0&t=57s](https://www.youtube.com/watch?v=-skcHG0mFD0&t=57s)
+
+<small>[Clip it](presserclips://clip?v=-skcHG0mFD0&t=57&q=3) · [Send to Slack](presserclips://clip?v=-skcHG0mFD0&t=57&q=3&slack=1)</small>
+
+---
+
+## Scoot Henderson Postgame Interview 109 | Portland Trail Blazers 118 , Utah Jazz | Dec. 3, 2026 — *Portland Trail Blazers*
+
+Source: [https://www.youtube.com/watch?v=0FtBX1zg6IQ](https://www.youtube.com/watch?v=0FtBX1zg6IQ)
+
+_Speakers identified: Scoot Henderson_
+
+**1. Scoot Henderson — "the more aggressive you are, the better the outcome" — Scoot Henderson on Portland's aggressive defensive approach** [00:06](https://www.youtube.com/watch?v=0FtBX1zg6IQ&t=6s)
+
+Scoot Henderson: "Sometimes shots just fall and the more aggressive you are, the better the outcome. At that point, nobody was hitting, nobody had anything rolling, but I feel like I took it upon myself to just lock in on the defensive end and whatever happens on offense happens."
+
+[https://www.youtube.com/watch?v=0FtBX1zg6IQ&t=6s](https://www.youtube.com/watch?v=0FtBX1zg6IQ&t=6s)
+
+<small>[Clip it](presserclips://clip?v=0FtBX1zg6IQ&t=6&q=1) · [Send to Slack](presserclips://clip?v=0FtBX1zg6IQ&t=6&q=1&slack=1)</small>
+
+**2. Scoot Henderson — "got to just control the controllable, that's giving your all on defense" — Scoot Henderson on maintaining focus during shooting slumps** [00:38](https://www.youtube.com/watch?v=0FtBX1zg6IQ&t=38s)
+
+Scoot Henderson: "You can't stress, especially in the game of basketball. It's a game of runs, it's a game of made shots, a game of missed shots. You got to just control the controllable, that's giving your all on defense, crashing the boards, getting those second chances as you seen we did, and sticking together through those times where nobody's hitting."
+
+[https://www.youtube.com/watch?v=0FtBX1zg6IQ&t=38s](https://www.youtube.com/watch?v=0FtBX1zg6IQ&t=38s)
+
+<small>[Clip it](presserclips://clip?v=0FtBX1zg6IQ&t=38&q=2) · [Send to Slack](presserclips://clip?v=0FtBX1zg6IQ&t=38&q=2&slack=1)</small>
+
+**3. Scoot Henderson — "another opportunity for us to get in that playoff mode" — Scoot Henderson on the importance of the NBA Cup** [02:04](https://www.youtube.com/watch?v=0FtBX1zg6IQ&t=124s)
+
+Scoot Henderson: "Another opportunity for us to get in that playoff mode and playing for something special, playing on a bigger stage in the middle of a season. I think we have a great chance to win it. It's important to me for the reasons of it meaning something right now, kind of giving us that pre-playoff kind of run as we've seen here at Moda Center with the Rip City fans."
+
+[https://www.youtube.com/watch?v=0FtBX1zg6IQ&t=124s](https://www.youtube.com/watch?v=0FtBX1zg6IQ&t=124s)
+
+<small>[Clip it](presserclips://clip?v=0FtBX1zg6IQ&t=124&q=3) · [Send to Slack](presserclips://clip?v=0FtBX1zg6IQ&t=124&q=3&slack=1)</small>
+
+**4. Scoot Henderson — "team has always been resilient, I think that's the biggest thing" — Scoot Henderson on the resilience of the Trail Blazers** [03:17](https://www.youtube.com/watch?v=0FtBX1zg6IQ&t=197s)
+
+Scoot Henderson: "Team has always been resilient, I think that's the biggest thing. Like I said, basketball is a game of runs, you can't get too high, you can't get too low, just got to stay steady in the process, making shots, missing shots, control the controllables."
+
+[https://www.youtube.com/watch?v=0FtBX1zg6IQ&t=197s](https://www.youtube.com/watch?v=0FtBX1zg6IQ&t=197s)
+
+<small>[Clip it](presserclips://clip?v=0FtBX1zg6IQ&t=197&q=4) · [Send to Slack](presserclips://clip?v=0FtBX1zg6IQ&t=197&q=4&slack=1)</small>
 
 ---
 
@@ -213,6 +323,64 @@ Giannis Antetokounmpo: "It was amazing. I think he has a bright future in this l
 [https://www.youtube.com/watch?v=U-0hR4cDyVk&t=281s](https://www.youtube.com/watch?v=U-0hR4cDyVk&t=281s)
 
 <small>[Clip it](presserclips://clip?v=U-0hR4cDyVk&t=281&q=5) · [Send to Slack](presserclips://clip?v=U-0hR4cDyVk&t=281&q=5&slack=1)</small>
+
+---
+
+## Micah Nori Postgame Interview 109 | Portland Trail Blazers 118 , Utah Jazz | Dec. 3, 2026 — *Portland Trail Blazers*
+
+Source: [https://www.youtube.com/watch?v=ULm3UIdEVyk](https://www.youtube.com/watch?v=ULm3UIdEVyk)
+
+_Speakers identified: Micah Nori_
+
+**1. Micah Nori — "I thought he was the one guy that turned the whole game for us" — Scoot Henderson's impact on the game's momentum** [01:34](https://www.youtube.com/watch?v=ULm3UIdEVyk&t=94s)
+
+**Unidentified reporter:** "Scoot really had a big second quarter, especially when you guys needed it. 13 points, hit every single shot, 5-for-5, 3-for-3 from three."
+
+**Micah Nori:** "Just what were your thoughts on how well he did in that quarter? Yeah, it reminds you of when **Jason Kidd** was a coach and I had a buddy and they said he needs a break, he's tired. I said, I know, stop looking at him because he was playing so well, quite honestly. We ran him near the whole quarter, but that's what Scoot does. 9-for-15, he had a couple of assists in there, but you're absolutely right. I thought he was the one guy that turned the whole game for us."
+
+[https://www.youtube.com/watch?v=ULm3UIdEVyk&t=94s](https://www.youtube.com/watch?v=ULm3UIdEVyk&t=94s)
+
+<small>[Clip it](presserclips://clip?v=ULm3UIdEVyk&t=94&q=1) · [Send to Slack](presserclips://clip?v=ULm3UIdEVyk&t=94&q=1&slack=1)</small>
+
+**2. Micah Nori — "he's always leaned into the work, he's the same Scoot every single day" — Scoot Henderson's recent performance and development** [02:18](https://www.youtube.com/watch?v=ULm3UIdEVyk&t=138s)
+
+**Unidentified reporter:** "When do you think it turned better lately? What have you seen out of him in general over the last week or so?"
+
+**Micah Nori:** "You know what, he's always leaned into the work, he's the same Scoot every single day. I don't know if the early on he had some turnovers that he was a little bit playing in a crowd and he wasn't making his shots. And then it's just, it's funny how once he started taking care of it better, I mean I know he had three tonight, but up until this point, I mean you look at his last seven, eight games, done a phenomenal job and his shots going in. He's taking good ones, his feet are set on his three and when that one, when he does that, he's pretty dag-on good and he's playing into the defense. I think he's bought in, just focused on his defense and his offense has followed."
+
+[https://www.youtube.com/watch?v=ULm3UIdEVyk&t=138s](https://www.youtube.com/watch?v=ULm3UIdEVyk&t=138s)
+
+<small>[Clip it](presserclips://clip?v=ULm3UIdEVyk&t=138&q=2) · [Send to Slack](presserclips://clip?v=ULm3UIdEVyk&t=138&q=2&slack=1)</small>
+
+**3. Micah Nori — "he did a really good job of protecting the paint" — Yusuf Nurkic's defensive performance against the Utah Jazz** [04:12](https://www.youtube.com/watch?v=ULm3UIdEVyk&t=252s)
+
+**Unidentified reporter:** "Tonight **Yusuf Nurkic** was negative 17 in the plus-minus. On a night when you don't have your full complement of centers, how important is it to win those minutes when he was on the floor?"
+
+**Micah Nori:** "Yeah, it's very good. And I think we were in here pregame, we were talking about the challenge that it was going to be for Donovan to guard someone like Nurkic that's more of a hub and that type of thing. And I think that he did a really good job of protecting the paint. The one thing that that we have is perimeter defenders and forcing Nurkic to have to make plays essentially, and we were pretty much face-guarding everybody, trying to take away the three, setting everybody to Donovan and a lot of that was both of that. It was Donovan on the ball with Nurkic and then it was the job that we were able to do on the perimeters and not really giving them much airspace to create passing lanes for him to see."
+
+[https://www.youtube.com/watch?v=ULm3UIdEVyk&t=252s](https://www.youtube.com/watch?v=ULm3UIdEVyk&t=252s)
+
+<small>[Clip it](presserclips://clip?v=ULm3UIdEVyk&t=252&q=3) · [Send to Slack](presserclips://clip?v=ULm3UIdEVyk&t=252&q=3&slack=1)</small>
+
+**4. Micah Nori — "I still think Dame is still day-to-day" — Status of injured players and team depth** [05:03](https://www.youtube.com/watch?v=ULm3UIdEVyk&t=303s)
+
+**Unidentified reporter:** "How are the guys doing that are out?"
+
+**Micah Nori:** "You think you might see any of them on Saturday, Dame or Dame **Hansen**, **Rob**? All those guys, I think that, you know, I still think Dame is still day-to-day. I mean he just is. And then and **Rob**, I would imagine that we will have **Rob** back for he's the one that I think would be back most likely for sure because he had the illness. He was able to come in today a little bit and just kind of we were able to see him. And I think **Hansen** is still, I don't my guess is he's he's the furthest away, if you will. But so I don't know. I think the one thing that you guys see regardless of who we have available, the rest of these guys, they just show up, they play. I thought that, you know, Young Blood's back, he knocked the rust off a little bit there seven and then **Jason Kent** comes in, hits a big three when it's needed, gets himself two rebounds and after playing not at all the first half and six minutes. So all these guys, it's next man mentality. I mean I think you look at what **Michael Potter** did. **Michael Potter** came in gets five rebounds and three assists, so we're getting contributions from everybody and that's a sign of a really good basketball team."
+
+[https://www.youtube.com/watch?v=ULm3UIdEVyk&t=303s](https://www.youtube.com/watch?v=ULm3UIdEVyk&t=303s)
+
+<small>[Clip it](presserclips://clip?v=ULm3UIdEVyk&t=303&q=4) · [Send to Slack](presserclips://clip?v=ULm3UIdEVyk&t=303&q=4&slack=1)</small>
+
+**5. Micah Nori — "they play 10 guys, they really get after it, they don't beat themselves" — Evaluation of the Utah Jazz's development and roster** [07:27](https://www.youtube.com/watch?v=ULm3UIdEVyk&t=447s)
+
+**Unidentified reporter:** "What do you remember specifically about that matchup against Memphis earlier this season and what have you seen in terms of their development over the last couple of weeks?"
+
+**Micah Nori:** "Memphis? Yeah, I think the one thing Tomo's staff has done a phenomenal job, I think and then **Tai Jerome** at that time was absolutely rolling and and I think that **Boozer**, God bless him, now he's been injured, I think he made all of his threes against us to start that game and they got us in a hole and we just were never able to to come back or cut into the deficit and it was it was over rather rather quickly. But the one thing I do know is that that group, a lot like us, quite honestly, they've got they play 10 guys, they really get after it, they don't beat themselves, they share the ball, they move the ball and Tomo and his group really has them playing well and it should be fun. It really should be a good basketball game."
+
+[https://www.youtube.com/watch?v=ULm3UIdEVyk&t=447s](https://www.youtube.com/watch?v=ULm3UIdEVyk&t=447s)
+
+<small>[Clip it](presserclips://clip?v=ULm3UIdEVyk&t=447&q=5) · [Send to Slack](presserclips://clip?v=ULm3UIdEVyk&t=447&q=5&slack=1)</small>
 
 ---
 
@@ -432,6 +600,70 @@ Sam Merrill: "I thought it was really productive just talking about what we need
 
 ---
 
+## Will Hardy talks about Darryn Peterson's 6 blocks & defense, Cam Thomas vs. Portland — *Utah Jazz*
+
+Source: [https://www.youtube.com/watch?v=nVNQRmH0g14](https://www.youtube.com/watch?v=nVNQRmH0g14)
+
+_Speakers identified: Will Hardy_
+
+**1. Will Hardy — "the game was decided like from a statistical standpoint at the three-point line" — Will Hardy on Utah's struggle to defend the three-point line** [00:00](https://www.youtube.com/watch?v=nVNQRmH0g14&t=0s)
+
+Will Hardy: "The game was decided like from a statistical standpoint at the three-point line. I think the reason for that tonight was I don't think we did a great job of handling their ball pressure at the point of attack. We were a little bit frantic with the ball. We need to be a little more physical setting up ball screens so that we can create an advantage and then keep making early reads. They shot 13 more threes than we did, they made eight more. I think a lot of the other categories of the game were relatively even."
+
+[https://www.youtube.com/watch?v=nVNQRmH0g14&t=0s](https://www.youtube.com/watch?v=nVNQRmH0g14&t=0s)
+
+<small>[Clip it](presserclips://clip?v=nVNQRmH0g14&t=0&q=1) · [Send to Slack](presserclips://clip?v=nVNQRmH0g14&t=0&q=1&slack=1)</small>
+
+**2. Will Hardy — "One thing we need to get back to though is our crashing" — Will Hardy emphasizes the need for better rebounding and crashing** [01:09](https://www.youtube.com/watch?v=nVNQRmH0g14&t=69s)
+
+Will Hardy: "One thing we need to get back to though is our crashing. It's harder to crash when we shoot shots that are a little bit unexpected. I think if we can do a better job with the ball pressure, generate some cleaner looks on the offensive side, hopefully our crashing can catch back up. Portland, they dominated us on the glass tonight and it's hard to win that way."
+
+[https://www.youtube.com/watch?v=nVNQRmH0g14&t=69s](https://www.youtube.com/watch?v=nVNQRmH0g14&t=69s)
+
+<small>[Clip it](presserclips://clip?v=nVNQRmH0g14&t=69&q=2) · [Send to Slack](presserclips://clip?v=nVNQRmH0g14&t=69&q=2&slack=1)</small>
+
+**3. Will Hardy — "our ability to navigate screens is getting better and better" — Will Hardy on the team's defensive progress navigating screens** [01:34](https://www.youtube.com/watch?v=nVNQRmH0g14&t=94s)
+
+Will Hardy: "In general, I think that our ability to navigate screens is getting better and better. I think our team's understanding of being in early, depending on our coverage and being able to close out in one direction and the urgency they're doing that with has been pretty good. I don't expect the Blazers when we go back to look at all 13 of those first threes for those to all be just because of us, but I do think that the team is doing a much better job of executing defensively."
+
+[https://www.youtube.com/watch?v=nVNQRmH0g14&t=94s](https://www.youtube.com/watch?v=nVNQRmH0g14&t=94s)
+
+<small>[Clip it](presserclips://clip?v=nVNQRmH0g14&t=94&q=3) · [Send to Slack](presserclips://clip?v=nVNQRmH0g14&t=94&q=3&slack=1)</small>
+
+**4. Will Hardy — "Darryn's length on the ball and his timing especially contesting jump shots has been pretty impressive" — Will Hardy praises Darryn Peterson's defensive versatility and shot-blocking** [02:20](https://www.youtube.com/watch?v=nVNQRmH0g14&t=140s)
+
+Will Hardy: "Darryn's length on the ball and his timing especially contesting jump shots has been pretty impressive. He's also doing a pretty good job cracking down on the weak side when he's rotating defensively. We want Darryn to be, like all of our players, seeking to be a two-way player. Stats are nice and stats get talked about a lot, but being able to compete on both sides of the ball is ultimately what wins."
+
+[https://www.youtube.com/watch?v=nVNQRmH0g14&t=140s](https://www.youtube.com/watch?v=nVNQRmH0g14&t=140s)
+
+<small>[Clip it](presserclips://clip?v=nVNQRmH0g14&t=140&q=4) · [Send to Slack](presserclips://clip?v=nVNQRmH0g14&t=140&q=4&slack=1)</small>
+
+**5. Will Hardy — "Cam is a natural scorer, got a great pace to his game" — Will Hardy evaluates Cam Thomas and Jackson's contributions** [03:10](https://www.youtube.com/watch?v=nVNQRmH0g14&t=190s)
+
+Will Hardy: "Cam is a natural scorer, got a great pace to his game, very physical, does a good job of using his body to create driving lanes and separation to get his jump shot off. **Jackson** has been really solid for us this season. He gives us a different look from **Nerk**. I thought his activity as a roller, presenting for drop-offs when **Klingan** went to contest at the rim was great. That's the type of energy that we have seen from **Jackson** far more than not this season. I think he's doing a really good job for us."
+
+[https://www.youtube.com/watch?v=nVNQRmH0g14&t=190s](https://www.youtube.com/watch?v=nVNQRmH0g14&t=190s)
+
+<small>[Clip it](presserclips://clip?v=nVNQRmH0g14&t=190&q=5) · [Send to Slack](presserclips://clip?v=nVNQRmH0g14&t=190&q=5&slack=1)</small>
+
+**6. Will Hardy — "we had multiple guys in the game who we felt like could generate an advantage" — Will Hardy on Bryce's performance and offensive execution** [03:54](https://www.youtube.com/watch?v=nVNQRmH0g14&t=234s)
+
+Will Hardy: "We had multiple guys in the game who we felt like could generate an advantage. **Bryce** had a good matchup and the team did a pretty good job of trying to find him. Again, I think when we go back and look at the game, we're going to feel like we let some possessions get away from us at the point of attack. We've just got to be a little bit more physical with the ball so that we can set up our screens. It's been a real strength of ours the last couple of games and I think there's plenty to learn from tonight."
+
+[https://www.youtube.com/watch?v=nVNQRmH0g14&t=234s](https://www.youtube.com/watch?v=nVNQRmH0g14&t=234s)
+
+<small>[Clip it](presserclips://clip?v=nVNQRmH0g14&t=234&q=6) · [Send to Slack](presserclips://clip?v=nVNQRmH0g14&t=234&q=6&slack=1)</small>
+
+**7. Will Hardy — "the physicality and the ball pressure was a huge part of tonight's game" — Will Hardy on Portland's physical defensive pressure** [05:00](https://www.youtube.com/watch?v=nVNQRmH0g14&t=300s)
+
+Will Hardy: "The physicality and the ball pressure was a huge part of tonight's game. They're a really good team at the point of attack. **Kamara**, **Sissoko**, **Holiday**, **Henderson**, those guys all do a really good job on the ball."
+
+[https://www.youtube.com/watch?v=nVNQRmH0g14&t=300s](https://www.youtube.com/watch?v=nVNQRmH0g14&t=300s)
+
+<small>[Clip it](presserclips://clip?v=nVNQRmH0g14&t=300&q=7) · [Send to Slack](presserclips://clip?v=nVNQRmH0g14&t=300&q=7&slack=1)</small>
+
+---
+
 ## Erik Spoelstra Post-Game Interview vs Wizards | 12/03/2026 — *HoopsHype*
 
 Source: [https://www.youtube.com/watch?v=rsWa1rxYRgw](https://www.youtube.com/watch?v=rsWa1rxYRgw)
@@ -487,6 +719,70 @@ Erik Spoelstra: "Last year that really helped. We weren't really running actions
 [https://www.youtube.com/watch?v=rsWa1rxYRgw&t=502s](https://www.youtube.com/watch?v=rsWa1rxYRgw&t=502s)
 
 <small>[Clip it](presserclips://clip?v=rsWa1rxYRgw&t=502&q=6) · [Send to Slack](presserclips://clip?v=rsWa1rxYRgw&t=502&q=6&slack=1)</small>
+
+---
+
+## Donovon Clingan Postgame Interview 109 | Portland Trail Blazers 118 , Utah Jazz | Dec. 3, 2026 — *Portland Trail Blazers*
+
+Source: [https://www.youtube.com/watch?v=uggWUjIWri4](https://www.youtube.com/watch?v=uggWUjIWri4)
+
+_Speakers identified: Donovon Clingan_
+
+**1. Donovon Clingan — "I feel like we were a little slow to start. We weren't being the Blazers that we've been." — Donovon Clingan on the Blazers' slow start against the Jazz** [00:06](https://www.youtube.com/watch?v=uggWUjIWri4&t=6s)
+
+Donovon Clingan: "I feel like we were a little slow to start. We weren't being the Blazers that we've been to start the season in that first quarter. We were a little flat. Shots weren't falling; we knew we were taking good shots. We knew shots were going to start to fall, but we knew we had to change our energy, our approach. We had to speed it up a little bit, really lock in and realize we had a game today. I feel like we turned it around in that second quarter. Our defense in that second half was really, really good, and I'm just happy we were able to come away with the win today."
+
+[https://www.youtube.com/watch?v=uggWUjIWri4&t=6s](https://www.youtube.com/watch?v=uggWUjIWri4&t=6s)
+
+<small>[Clip it](presserclips://clip?v=uggWUjIWri4&t=6&q=1) · [Send to Slack](presserclips://clip?v=uggWUjIWri4&t=6&q=1&slack=1)</small>
+
+**2. Donovon Clingan — "the defense by Toumani, the big shots by Scoot. Scoot had a heck of a first half." — Donovon Clingan credits team defense and Scoot Henderson for the comeback** [00:48](https://www.youtube.com/watch?v=uggWUjIWri4&t=48s)
+
+Donovon Clingan: "We realized that we had to wake up in order to win this game. I feel like it's just the defense by Toumani, the big shots by Scoot. Scoot had a heck of a first half, second half. He had a great game, but he really guarded and made some big-time shots in that second quarter that really got us going, and he had a great game tonight."
+
+[https://www.youtube.com/watch?v=uggWUjIWri4&t=48s](https://www.youtube.com/watch?v=uggWUjIWri4&t=48s)
+
+<small>[Clip it](presserclips://clip?v=uggWUjIWri4&t=48&q=2) · [Send to Slack](presserclips://clip?v=uggWUjIWri4&t=48&q=2&slack=1)</small>
+
+**3. Donovon Clingan — "Everyone realized that we weren't being who we've been all year, and we had to turn around." — Donovon Clingan on the team's collective effort to improve performance** [01:19](https://www.youtube.com/watch?v=uggWUjIWri4&t=79s)
+
+Donovon Clingan: "Everyone realized that we weren't being who we've been all year, and we had to turn around. It wasn't one person pointing it out. Everyone realized that we had to wake up and play better basketball, and we were able to do that."
+
+[https://www.youtube.com/watch?v=uggWUjIWri4&t=79s](https://www.youtube.com/watch?v=uggWUjIWri4&t=79s)
+
+<small>[Clip it](presserclips://clip?v=uggWUjIWri4&t=79&q=3) · [Send to Slack](presserclips://clip?v=uggWUjIWri4&t=79&q=3&slack=1)</small>
+
+**4. Donovon Clingan — "NBA is hard to win, so whenever you can win, it's nice." — Donovon Clingan on the importance of the win before facing the Grizzlies** [01:45](https://www.youtube.com/watch?v=uggWUjIWri4&t=105s)
+
+Donovon Clingan: "NBA is hard to win, so whenever you can win, it's nice. Especially going into a big game like we have on Saturday, it's good to have a victory. We just got to learn from what we did poorly and get better at what we did well and keep going from there."
+
+[https://www.youtube.com/watch?v=uggWUjIWri4&t=105s](https://www.youtube.com/watch?v=uggWUjIWri4&t=105s)
+
+<small>[Clip it](presserclips://clip?v=uggWUjIWri4&t=105&q=4) · [Send to Slack](presserclips://clip?v=uggWUjIWri4&t=105&q=4&slack=1)</small>
+
+**5. Donovon Clingan — "We knew that we had to not let him be a great passer, try to make him a scorer." — Donovon Clingan on the defensive impact of Jusuf Nurkic** [02:08](https://www.youtube.com/watch?v=uggWUjIWri4&t=128s)
+
+Donovon Clingan: "They were two and one in the last three games that he played. He had 11 plus assists and two of those three. He's been a hub; he's been playing really well for them since he came back. We knew that we had to not let him be a great passer, try to make him a scorer, and we were able to do that tonight."
+
+[https://www.youtube.com/watch?v=uggWUjIWri4&t=128s](https://www.youtube.com/watch?v=uggWUjIWri4&t=128s)
+
+<small>[Clip it](presserclips://clip?v=uggWUjIWri4&t=128&q=5) · [Send to Slack](presserclips://clip?v=uggWUjIWri4&t=128&q=5&slack=1)</small>
+
+**6. Donovon Clingan — "Whenever you lose to anyone, you always remember that next time you go play them." — Donovon Clingan on using past losses as motivation** [02:41](https://www.youtube.com/watch?v=uggWUjIWri4&t=161s)
+
+Donovon Clingan: "Whenever you lose to anyone, you always remember that next time you go play them. NBA Cup on the line, so I'm going to approach it like a regular game, even though it has a little bit more to it. But I'm going to go out there and play my best basketball and try to help my team win."
+
+[https://www.youtube.com/watch?v=uggWUjIWri4&t=161s](https://www.youtube.com/watch?v=uggWUjIWri4&t=161s)
+
+<small>[Clip it](presserclips://clip?v=uggWUjIWri4&t=161&q=6) · [Send to Slack](presserclips://clip?v=uggWUjIWri4&t=161&q=6&slack=1)</small>
+
+**7. Donovon Clingan — "We set a guard, we turned the ball over too much, shots weren't falling." — Donovon Clingan on the team's growth since their first loss** [03:15](https://www.youtube.com/watch?v=uggWUjIWri4&t=195s)
+
+Donovon Clingan: "We set a guard, we turned the ball over too much, shots weren't falling. But I feel like we're deeper into the year, we're starting to realize who we are and what we got to do to win, and we're ready to go."
+
+[https://www.youtube.com/watch?v=uggWUjIWri4&t=195s](https://www.youtube.com/watch?v=uggWUjIWri4&t=195s)
+
+<small>[Clip it](presserclips://clip?v=uggWUjIWri4&t=195&q=7) · [Send to Slack](presserclips://clip?v=uggWUjIWri4&t=195&q=7&slack=1)</small>
 
 ---
 

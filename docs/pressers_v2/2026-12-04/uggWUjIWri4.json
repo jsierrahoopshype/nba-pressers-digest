@@ -1,0 +1,224 @@
+{
+  "video_title": "Donovon Clingan Postgame Interview 109 | Portland Trail Blazers 118 , Utah Jazz | Dec. 3, 2026",
+  "speakers_seen": [
+    "Donovon Clingan"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Donovon Clingan",
+      "timestamp": "00:06",
+      "summary_phrase": "Donovon Clingan on the Blazers' slow start against the Jazz",
+      "names_mentioned": [],
+      "excerpt": "I feel like we were a little slow to start. We weren't being the Blazers that we've been.",
+      "quote": "I feel like we were a little slow to start. We weren't being the Blazers that we've been to start the season in that first quarter. We were a little flat. Shots weren't falling; we knew we were taking good shots. We knew shots were going to start to fall, but we knew we had to change our energy, our approach. We had to speed it up a little bit, really lock in and realize we had a game today. I feel like we turned it around in that second quarter. Our defense in that second half was really, really good, and I'm just happy we were able to come away with the win today.",
+      "start_seconds": 6,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Donovan Clingan says the Blazers were a little flat to start against the Jazz but credited the team for changing their energy and approach in the second quarter to secure the win.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Donovon Clingan discusses the team's slow start and eventual comeback win against the Utah Jazz.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Donovon Clingan",
+      "timestamp": "00:48",
+      "summary_phrase": "Donovon Clingan credits team defense and Scoot Henderson for the comeback",
+      "names_mentioned": [
+        "Scoot Henderson"
+      ],
+      "excerpt": "the defense by Toumani, the big shots by Scoot. Scoot had a heck of a first half.",
+      "quote": "We realized that we had to wake up in order to win this game. I feel like it's just the defense by Toumani, the big shots by Scoot. Scoot had a heck of a first half, second half. He had a great game, but he really guarded and made some big-time shots in that second quarter that really got us going, and he had a great game tonight.",
+      "start_seconds": 48,
+      "end_seconds": 74,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Donovan Clingan praised Scoot Henderson for his performance against Utah saying he had a great game and made some big time shots that really got the team going.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Toumani Camara",
+          "Scoot Henderson"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Donovon Clingan praises the defensive effort of Toumani Camara and the offensive performance of Scoot Henderson during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Donovon Clingan",
+      "timestamp": "01:19",
+      "summary_phrase": "Donovon Clingan on the team's collective effort to improve performance",
+      "names_mentioned": [],
+      "excerpt": "Everyone realized that we weren't being who we've been all year, and we had to turn around.",
+      "quote": "Everyone realized that we weren't being who we've been all year, and we had to turn around. It wasn't one person pointing it out. Everyone realized that we had to wake up and play better basketball, and we were able to do that.",
+      "start_seconds": 79,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Donovan Clingan on the Blazers comeback win against the Jazz: It was not one person pointing it out. Everyone realized that we had to wake up and play better basketball.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Donovon Clingan explains that the team collectively recognized the need to improve their performance during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Donovon Clingan",
+      "timestamp": "01:45",
+      "summary_phrase": "Donovon Clingan on the importance of the win before facing the Grizzlies",
+      "names_mentioned": [],
+      "excerpt": "NBA is hard to win, so whenever you can win, it's nice.",
+      "quote": "NBA is hard to win, so whenever you can win, it's nice. Especially going into a big game like we have on Saturday, it's good to have a victory. We just got to learn from what we did poorly and get better at what we did well and keep going from there.",
+      "start_seconds": 105,
+      "end_seconds": 125,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Donovan Clingan says the Blazers are focused on learning from their mistakes against Utah as they prepare for a big game against the Grizzlies on Saturday.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Donovon Clingan reflects on the importance of securing a win before the upcoming game against the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Donovon Clingan",
+      "timestamp": "02:08",
+      "summary_phrase": "Donovon Clingan on the defensive impact of Jusuf Nurkic",
+      "names_mentioned": [
+        "Jusuf Nurkic"
+      ],
+      "excerpt": "We knew that we had to not let him be a great passer, try to make him a scorer.",
+      "quote": "They were two and one in the last three games that he played. He had 11 plus assists and two of those three. He's been a hub; he's been playing really well for them since he came back. We knew that we had to not let him be a great passer, try to make him a scorer, and we were able to do that tonight.",
+      "start_seconds": 128,
+      "end_seconds": 153,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Donovan Clingan explains the Blazers defensive strategy against Jusuf Nurkic: We knew that we had to not let him be a great passer, try to make him a scorer, and we were able to do that tonight.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jusuf Nurkic"
+        ],
+        "teams": [
+          "POR",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Donovon Clingan describes the defensive game plan used to limit the playmaking ability of Jusuf Nurkic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Donovon Clingan",
+      "timestamp": "02:41",
+      "summary_phrase": "Donovon Clingan on using past losses as motivation",
+      "names_mentioned": [],
+      "excerpt": "Whenever you lose to anyone, you always remember that next time you go play them.",
+      "quote": "Whenever you lose to anyone, you always remember that next time you go play them. NBA Cup on the line, so I'm going to approach it like a regular game, even though it has a little bit more to it. But I'm going to go out there and play my best basketball and try to help my team win.",
+      "start_seconds": 161,
+      "end_seconds": 184,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Donovan Clingan on the upcoming NBA Cup game: I am going to approach it like a regular game, even though it has a little bit more to it. I am going to go out there and play my best basketball.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Donovon Clingan discusses his mindset regarding upcoming games and the motivation derived from previous losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Donovon Clingan",
+      "timestamp": "03:15",
+      "summary_phrase": "Donovon Clingan on the team's growth since their first loss",
+      "names_mentioned": [],
+      "excerpt": "We set a guard, we turned the ball over too much, shots weren't falling.",
+      "quote": "We set a guard, we turned the ball over too much, shots weren't falling. But I feel like we're deeper into the year, we're starting to realize who we are and what we got to do to win, and we're ready to go.",
+      "start_seconds": 195,
+      "end_seconds": 212,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Donovan Clingan says the Blazers are starting to realize who they are as a team as they get deeper into the season.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Donovon Clingan reflects on the team's growth and improved understanding of how to win games as the season progresses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "uggWUjIWri4",
+  "url": "https://www.youtube.com/watch?v=uggWUjIWri4",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-04T06:13:49Z",
+  "duration_seconds": 231,
+  "processed_at": "2026-12-04T06:28:08Z",
+  "run_id": "2026-12-04-overnight",
+  "is_one_off": false
+}

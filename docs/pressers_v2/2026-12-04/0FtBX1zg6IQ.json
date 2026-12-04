@@ -1,0 +1,133 @@
+{
+  "video_title": "Scoot Henderson Postgame Interview 109 | Portland Trail Blazers 118 , Utah Jazz | Dec. 3, 2026",
+  "speakers_seen": [
+    "Scoot Henderson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Scoot Henderson",
+      "timestamp": "00:06",
+      "summary_phrase": "Scoot Henderson on Portland's aggressive defensive approach",
+      "names_mentioned": [],
+      "excerpt": "the more aggressive you are, the better the outcome",
+      "quote": "Sometimes shots just fall and the more aggressive you are, the better the outcome. At that point, nobody was hitting, nobody had anything rolling, but I feel like I took it upon myself to just lock in on the defensive end and whatever happens on offense happens.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 24,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Scoot Henderson on Portland's defensive focus during a shooting slump: I took it upon myself to just lock in on the defensive end and whatever happens on offense happens.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Scoot Henderson explains his focus on defensive intensity during a game where the team struggled to make shots.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Scoot Henderson",
+      "timestamp": "00:38",
+      "summary_phrase": "Scoot Henderson on maintaining focus during shooting slumps",
+      "names_mentioned": [],
+      "excerpt": "got to just control the controllable, that's giving your all on defense",
+      "quote": "You can't stress, especially in the game of basketball. It's a game of runs, it's a game of made shots, a game of missed shots. You got to just control the controllable, that's giving your all on defense, crashing the boards, getting those second chances as you seen we did, and sticking together through those times where nobody's hitting.",
+      "text_blocks": [],
+      "start_seconds": 38,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Scoot Henderson on staying steady during tough shooting nights: You got to just control the controllable, that is giving your all on defense, crashing the boards, and sticking together.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Scoot Henderson discusses the importance of maintaining composure and focusing on controllable aspects like defense during shooting slumps.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Scoot Henderson",
+      "timestamp": "02:04",
+      "summary_phrase": "Scoot Henderson on the importance of the NBA Cup",
+      "names_mentioned": [],
+      "excerpt": "another opportunity for us to get in that playoff mode",
+      "quote": "Another opportunity for us to get in that playoff mode and playing for something special, playing on a bigger stage in the middle of a season. I think we have a great chance to win it. It's important to me for the reasons of it meaning something right now, kind of giving us that pre-playoff kind of run as we've seen here at Moda Center with the Rip City fans.",
+      "text_blocks": [],
+      "start_seconds": 124,
+      "end_seconds": 151,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Scoot Henderson on the NBA Cup: It is an opportunity for us to get in that playoff mode and play for something special. I think we have a great chance to win it.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Scoot Henderson shares his perspective on the significance of the NBA Cup and the team's motivation to compete for it.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Scoot Henderson",
+      "timestamp": "03:17",
+      "summary_phrase": "Scoot Henderson on the resilience of the Trail Blazers",
+      "names_mentioned": [],
+      "excerpt": "team has always been resilient, I think that's the biggest thing",
+      "quote": "Team has always been resilient, I think that's the biggest thing. Like I said, basketball is a game of runs, you can't get too high, you can't get too low, just got to stay steady in the process, making shots, missing shots, control the controllables.",
+      "text_blocks": [],
+      "start_seconds": 197,
+      "end_seconds": 214,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Scoot Henderson on the Blazers identity: This team has always been resilient. You cannot get too high, you cannot get too low, you just have to stay steady in the process.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Scoot Henderson reflects on the resilience of the Trail Blazers and the need to remain steady throughout the ups and downs of a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "0FtBX1zg6IQ",
+  "url": "https://www.youtube.com/watch?v=0FtBX1zg6IQ",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-04T06:22:41Z",
+  "duration_seconds": 216,
+  "processed_at": "2026-12-04T06:28:04Z",
+  "run_id": "2026-12-04-overnight",
+  "is_one_off": false
+}
