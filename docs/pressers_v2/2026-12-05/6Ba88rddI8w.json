@@ -1,0 +1,220 @@
+{
+  "video_title": "Mitch Johnson on Spurs Advancing to NBA Cup Semifinals",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:24",
+      "summary_phrase": "Stephen Curry's work ethic and mechanical consistency",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Dylan Windler"
+      ],
+      "excerpt": "I think he's done a phenomenal job of putting the work in first and foremost.",
+      "quote": "Going back to last year, I think Stephen Curry and Dylan Windler, both, but Stephen Curry just because you asked, I think he's done a phenomenal job of putting the work in first and foremost. In season, out of season, the amount of time that he's put into it. I think he's been maniacal on his mechanics, just in terms of shooting the same shot every way and the consistency of it. A big thing that sometimes gets overlooked, or at least not discussed enough in this league, is understanding where your shots come from. That's part individual, that's part collective, that's part your teammates and your coaches as well. When you have an expectation of where your shots come from over time, to be able to anticipate and prepare for your shots maybe before they get there because you know the spots in these offenses, I think it goes a long way for a young player who's developing.",
+      "text_blocks": [],
+      "start_seconds": 24,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on Stephen Curry: He has been maniacal on his mechanics and understands where his shots come from. It is about anticipating and preparing for shots before they get there.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry",
+          "Dylan Windler"
+        ],
+        "teams": [
+          "SAS",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the work ethic and shooting mechanics of Stephen Curry and Dylan Windler.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:11",
+      "summary_phrase": "Victor Wembanyama's role as a stabilizing force for the Spurs",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "Dylan Windler",
+        "Stephen Curry"
+      ],
+      "excerpt": "Victor Wembanyama has been a stabilizing force for this team.",
+      "quote": "Victor Wembanyama has been a stabilizing force for this team. Again, he has been in a way the base of a lot of this stuff because as he takes a step and Dylan Windler takes a step and Stephen Curry is ultra-aggressive, the pie doesn't get bigger. And so for him to understand how to continue to allocate enough for everybody to eat and to play together and to continue to commit to that, for him to do that with his actions and then still be called upon for what we ask him to do, I just think it gets totally disrespected how much he doesn't get valued in that regard.",
+      "text_blocks": [],
+      "start_seconds": 131,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Mitch Johnson says Victor Wembanyama is a stabilizing force for the Spurs and it gets totally disrespected how much he does not get valued for his ability to help everyone eat and play together.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama",
+          "Dylan Windler",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "SAS",
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mitch Johnson praises Victor Wembanyama for his role as a stabilizing force and his ability to share the ball with teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:19",
+      "summary_phrase": "Addressing the team's shooting struggles and maintaining confidence",
+      "names_mentioned": [
+        "De'Aaron Fox"
+      ],
+      "excerpt": "Stephen Curry's missed shots, we've missed shots this year. It's a fact.",
+      "quote": "Stephen Curry's missed shots, we've missed shots this year. It's a fact. There's no, we don't need to hide from it. It's still noise to us, but we also aren't going to sit here and act like it hasn't happened. I don't think we should sit here either, and that should concern us at all. We feel like we have really good shooters. Stephen Curry is a great shooter. He missed shots tonight. He missed really good shots. We've missed really good shots this year. We're producing very quality shots, and I believe that we're going to continue to produce those shots if we play the right way, and I believe our guys are going to make them.",
+      "text_blocks": [],
+      "start_seconds": 199,
+      "end_seconds": 244,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the team shooting struggles: We have missed really good shots this year. It is still noise to us but we are not going to sit here and act like it has not happened.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "SAS",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson addresses the team's recent shooting struggles and expresses confidence in Stephen Curry and the rest of the roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:51",
+      "summary_phrase": "Victor Wembanyama's physical evolution and impact on the floor",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I do think that there's a real evolution in terms of how he's playing.",
+      "quote": "I don't take it for granted, but I do think that there's a real evolution in terms of how he's playing. He's playing more physical, he's understanding how to use his body. He's being able to be just as effective all over the floor right now more than he ever has been. And I think it really makes it tough in terms of what other teams try to take away now, and it's going to continue to open up things for our team as we continue to learn how to play around him and with him.",
+      "text_blocks": [],
+      "start_seconds": 231,
+      "end_seconds": 268,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on Victor Wembanyama: There is a real evolution in how he is playing. He is playing more physical and understanding how to use his body to be effective all over the floor.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson comments on the physical evolution of Victor Wembanyama and his increased effectiveness on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "04:39",
+      "summary_phrase": "Building a consistent team identity and playing style",
+      "names_mentioned": [],
+      "excerpt": "When you're trying to establish a brand of basketball, a style of playing identity.",
+      "quote": "When you're trying to establish a brand of basketball, a style of playing identity, sometimes you have to commit to things and fly through the fog a little bit so you don't jump around and chase ghosts and get so result-oriented and what's happening right now until you really build a base. And I think last year we really built a base, and I think there were times because that base was so predicated off our pace and playing fast and our defense and offense, there were times that I have admitted I wish I would have put more time into some of the half-court execution.",
+      "text_blocks": [],
+      "start_seconds": 279,
+      "end_seconds": 320,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on building a team identity: Sometimes you have to commit to things and fly through the fog a little bit so you do not jump around and chase ghosts.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on the process of establishing a consistent team identity and playing style.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "05:37",
+      "summary_phrase": "Coaching a young superstar and fostering team success",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "I've seen nothing like it.",
+      "quote": "We got this guy who's in his prime as an All-Star, and he's done nothing but empower a 22-year-old to be, in my opinion, the best player in this league, and a 22 and a 20-year-old to share and take the ball from him at times and be as aggressive as they can. And he's done nothing but support them when they fail and try to enhance and empower them when they succeed, and we still ask a lot of them on top of that. So, I've seen nothing like it.",
+      "text_blocks": [],
+      "start_seconds": 337,
+      "end_seconds": 372,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Mitch Johnson on his star player: He has done nothing but empower a 22 year old to be the best player in this league. I have seen nothing like it.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mitch Johnson praises a veteran player on the roster for his leadership and willingness to empower younger teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "6Ba88rddI8w",
+  "url": "https://www.youtube.com/watch?v=6Ba88rddI8w",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-05T15:04:26Z",
+  "duration_seconds": 425,
+  "processed_at": "2026-12-05T18:08:52Z",
+  "run_id": "2026-12-05-overnight",
+  "is_one_off": false
+}

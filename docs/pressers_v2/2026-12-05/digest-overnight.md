@@ -1,5 +1,7 @@
 # NBA Pressers — 2026-12-05
 
+[Podcasts & shows](podcasts-overnight.md) · [One-offs](oneoffs-overnight.md)
+
 # Best of the best
 
 **1. De'Aaron Fox — "I know what it's got to be. I'm not oblivious to what goes on in the NBA" — De'Aaron Fox on his willingness to take a backseat as a scorer** [02:03](https://www.youtube.com/watch?v=KVedcfJ6A5s&t=123s)
@@ -12,7 +14,19 @@ From: [De'Aaron Fox on Being What the Team Needs and Stepping Up To Challenges](
 
 <small>[Clip it](presserclips://clip?v=KVedcfJ6A5s&t=123&q=4) · [Send to Slack](presserclips://clip?v=KVedcfJ6A5s&t=123&q=4&slack=1)</small>
 
-**2. Austin Reaves — "if you were to ask me in the summer, I would have said he would probably be" — Austin Reaves on Adou Thiero's character and potential** [07:13](https://www.youtube.com/watch?v=1Rj1LaKBOkA&t=433s)
+**2. Victor Wembanyama — "It feels like we get the best lineup in the NBA." — Victor Wembanyama on the Spurs' balanced offensive lineup** [00:34](https://www.youtube.com/watch?v=uq1w5_dTizw&t=34s)
+
+**Unidentified reporter:** "What does it feel like when everything is clicking like that?"
+
+**Victor Wembanyama:** "It feels like we get the best lineup in the NBA. That's what it feels like. That's what the eye test says, but I don't know what the advanced stats say, but that's what it feels like."
+
+[https://www.youtube.com/watch?v=uq1w5_dTizw&t=34s](https://www.youtube.com/watch?v=uq1w5_dTizw&t=34s)
+
+From: [Victor Wembanyama on the Spurs Having Multiple Big Contributions vs. Dallas](https://www.youtube.com/watch?v=uq1w5_dTizw) · *San Antonio Spurs*
+
+<small>[Clip it](presserclips://clip?v=uq1w5_dTizw&t=34&q=2) · [Send to Slack](presserclips://clip?v=uq1w5_dTizw&t=34&q=2&slack=1)</small>
+
+**3. Austin Reaves — "if you were to ask me in the summer, I would have said he would probably be" — Austin Reaves on Adou Thiero's character and potential** [07:13](https://www.youtube.com/watch?v=1Rj1LaKBOkA&t=433s)
 
 Austin Reaves: "If you were to ask me in the summer, I would have said he would probably be a big rotation piece for us. Then kind of had an unfortunate injury and kind of set it back a little bit and then kind of put him in the position that he is now. It is very easy to kind of see it going one way early and then something happening like that and then kind of being in a bad mood and frustrated. He has not shown any of that."
 
@@ -20,7 +34,7 @@ Austin Reaves: "If you were to ask me in the summer, I would have said he would 
 
 From: [Lakers Practice Interview 2026-27 Season: Coach JJ Redick, Austin Reaves, Collin Sexton, Adou Thiero](https://www.youtube.com/watch?v=1Rj1LaKBOkA) · *Los Angeles Lakers*
 
-**3. Collin Sexton — "I usually come in here pretty late a lot of times and we had just landed" — Collin Sexton on his work ethic and late-night gym sessions** [12:17](https://www.youtube.com/watch?v=1Rj1LaKBOkA&t=737s)
+**4. Collin Sexton — "I usually come in here pretty late a lot of times and we had just landed" — Collin Sexton on his work ethic and late-night gym sessions** [12:17](https://www.youtube.com/watch?v=1Rj1LaKBOkA&t=737s)
 
 Collin Sexton: "I usually come in here pretty late a lot of times and we had just landed so I needed to come get some shots up. Just try to get my feel back. I remember waking up super early, going to the gym 4:00. So I usually, if I feel like I need to get more shots, then that is what I am going to do. So when I felt like I needed a few more shots after the game the other day and I came in here right when we landed, got some work in and was back here at 10:00."
 
@@ -28,7 +42,7 @@ Collin Sexton: "I usually come in here pretty late a lot of times and we had jus
 
 From: [Lakers Practice Interview 2026-27 Season: Coach JJ Redick, Austin Reaves, Collin Sexton, Adou Thiero](https://www.youtube.com/watch?v=1Rj1LaKBOkA) · *Los Angeles Lakers*
 
-**4. Dyson Daniels — "LeBron's been doing this for 20 some years, he knows what to do" — Dyson Daniels on the challenge of defending LeBron James** [04:05](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=245s)
+**5. Dyson Daniels — "LeBron's been doing this for 20 some years, he knows what to do" — Dyson Daniels on the challenge of defending LeBron James** [04:05](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=245s)
 
 Dyson Daniels: "Like I said, LeBron's been doing this for 20 some years, he knows what to do, he knows how to get going. Tonight he got going, he made some big shots for them, had some big plays that got their team going. I think the second half we did a really good job and we made his catches tougher, we made him take tough shots. Yeah, the first half he got going for sure."
 
@@ -38,7 +52,7 @@ From: [Hawks vs. 76ers Postgame Press Conference: Jalen Johnson & Dyson Daniels]
 
 <small>[Clip it](presserclips://clip?v=ImCpuv0KjRE&t=245&q=3) · [Send to Slack](presserclips://clip?v=ImCpuv0KjRE&t=245&q=3&slack=1)</small>
 
-**5. Daniel Gafford — "He's with good company for sure. You're doing stuff that Bron used to do when he was young." — Daniel Gafford on playing with Kyrie Irving and Luka Doncic** [02:22](https://www.youtube.com/watch?v=VcdiRwe7mSA&t=142s)
+**6. Daniel Gafford — "He's with good company for sure. You're doing stuff that Bron used to do when he was young." — Daniel Gafford on playing with Kyrie Irving and Luka Doncic** [02:22](https://www.youtube.com/watch?v=VcdiRwe7mSA&t=142s)
 
 Daniel Gafford: "He is in good space right now. He is with good company for sure. You are doing stuff that Bron used to do when he was young, I mean, the sky is the limit for you. I am in awe every night just seeing it, you know, against the league, but beside Kyrie and him, and just seeing that duo kind of play off each other and use their gravity for each other. They are both great players and **Cooper** is just taking every opportunity he gets."
 
@@ -46,7 +60,7 @@ Daniel Gafford: "He is in good space right now. He is with good company for sure
 
 From: [Daniel Gafford Postgame Interview \| Dallas Mavericks vs. San Antonio Spurs](https://www.youtube.com/watch?v=VcdiRwe7mSA) · *Dallas Mavericks*
 
-**6. Cooper Flagg — "every superstar is a different game plan, and him especially it's a different type of game plan" — Cooper Flagg on the defensive game plan against Victor Wembanyama** [00:44](https://www.youtube.com/watch?v=tz3oW-0v1FE&t=44s)
+**7. Cooper Flagg — "every superstar is a different game plan, and him especially it's a different type of game plan" — Cooper Flagg on the defensive game plan against Victor Wembanyama** [00:44](https://www.youtube.com/watch?v=tz3oW-0v1FE&t=44s)
 
 Cooper Flagg: "I wouldn't say he's just another player, but yes, it's just another game with a superstar-level player and every superstar is a different game plan, and him especially it's a different type of game plan. Honestly, I thought we did an okay job. He obviously had 40, but I thought game plan-wise we stuck to what we wanted to do and we got him to take some of the shots that we wanted and he made some tough ones that we were going to live with."
 
@@ -185,6 +199,62 @@ Adou Thiero: "Probably a minute before I checked in the game. He just asked me i
 Adou Thiero: "This is a different environment for sure, so having to go into that game with the crowd into it and everything and going to execute what we need to do as a team, you know, that definitely puts a lot of pressure on me. So I feel like that pressure from last year is nothing like, you know, the pressure now. So it is a lot easier. Now I am more comfortable with what we are doing and everything too, so I am just able to go out there and do what the team needs."
 
 [https://www.youtube.com/watch?v=1Rj1LaKBOkA&t=1241s](https://www.youtube.com/watch?v=1Rj1LaKBOkA&t=1241s)
+
+---
+
+## Mitch Johnson on Spurs Advancing to NBA Cup Semifinals — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=6Ba88rddI8w](https://www.youtube.com/watch?v=6Ba88rddI8w)
+
+_Speakers identified: Mitch Johnson_
+
+**1. Mitch Johnson — "I think he's done a phenomenal job of putting the work in first and foremost." — Stephen Curry's work ethic and mechanical consistency** [00:24](https://www.youtube.com/watch?v=6Ba88rddI8w&t=24s)
+
+Mitch Johnson: "Going back to last year, I think **Stephen Curry** and **Dylan Windler**, both, but **Stephen Curry** just because you asked, I think he's done a phenomenal job of putting the work in first and foremost. In season, out of season, the amount of time that he's put into it. I think he's been maniacal on his mechanics, just in terms of shooting the same shot every way and the consistency of it. A big thing that sometimes gets overlooked, or at least not discussed enough in this league, is understanding where your shots come from. That's part individual, that's part collective, that's part your teammates and your coaches as well. When you have an expectation of where your shots come from over time, to be able to anticipate and prepare for your shots maybe before they get there because you know the spots in these offenses, I think it goes a long way for a young player who's developing."
+
+[https://www.youtube.com/watch?v=6Ba88rddI8w&t=24s](https://www.youtube.com/watch?v=6Ba88rddI8w&t=24s)
+
+<small>[Clip it](presserclips://clip?v=6Ba88rddI8w&t=24&q=1) · [Send to Slack](presserclips://clip?v=6Ba88rddI8w&t=24&q=1&slack=1)</small>
+
+**2. Mitch Johnson — "Victor Wembanyama has been a stabilizing force for this team." — Victor Wembanyama's role as a stabilizing force for the Spurs** [02:11](https://www.youtube.com/watch?v=6Ba88rddI8w&t=131s)
+
+Mitch Johnson: "**Victor Wembanyama** has been a stabilizing force for this team. Again, he has been in a way the base of a lot of this stuff because as he takes a step and **Dylan Windler** takes a step and **Stephen Curry** is ultra-aggressive, the pie doesn't get bigger. And so for him to understand how to continue to allocate enough for everybody to eat and to play together and to continue to commit to that, for him to do that with his actions and then still be called upon for what we ask him to do, I just think it gets totally disrespected how much he doesn't get valued in that regard."
+
+[https://www.youtube.com/watch?v=6Ba88rddI8w&t=131s](https://www.youtube.com/watch?v=6Ba88rddI8w&t=131s)
+
+<small>[Clip it](presserclips://clip?v=6Ba88rddI8w&t=131&q=2) · [Send to Slack](presserclips://clip?v=6Ba88rddI8w&t=131&q=2&slack=1)</small>
+
+**3. Mitch Johnson — "Stephen Curry's missed shots, we've missed shots this year. It's a fact." — Addressing the team's shooting struggles and maintaining confidence** [03:19](https://www.youtube.com/watch?v=6Ba88rddI8w&t=199s)
+
+Mitch Johnson: "Stephen Curry's missed shots, we've missed shots this year. It's a fact. There's no, we don't need to hide from it. It's still noise to us, but we also aren't going to sit here and act like it hasn't happened. I don't think we should sit here either, and that should concern us at all. We feel like we have really good shooters. Stephen Curry is a great shooter. He missed shots tonight. He missed really good shots. We've missed really good shots this year. We're producing very quality shots, and I believe that we're going to continue to produce those shots if we play the right way, and I believe our guys are going to make them."
+
+[https://www.youtube.com/watch?v=6Ba88rddI8w&t=199s](https://www.youtube.com/watch?v=6Ba88rddI8w&t=199s)
+
+<small>[Clip it](presserclips://clip?v=6Ba88rddI8w&t=199&q=3) · [Send to Slack](presserclips://clip?v=6Ba88rddI8w&t=199&q=3&slack=1)</small>
+
+**4. Mitch Johnson — "I do think that there's a real evolution in terms of how he's playing." — Victor Wembanyama's physical evolution and impact on the floor** [03:51](https://www.youtube.com/watch?v=6Ba88rddI8w&t=231s)
+
+Mitch Johnson: "I don't take it for granted, but I do think that there's a real evolution in terms of how he's playing. He's playing more physical, he's understanding how to use his body. He's being able to be just as effective all over the floor right now more than he ever has been. And I think it really makes it tough in terms of what other teams try to take away now, and it's going to continue to open up things for our team as we continue to learn how to play around him and with him."
+
+[https://www.youtube.com/watch?v=6Ba88rddI8w&t=231s](https://www.youtube.com/watch?v=6Ba88rddI8w&t=231s)
+
+<small>[Clip it](presserclips://clip?v=6Ba88rddI8w&t=231&q=4) · [Send to Slack](presserclips://clip?v=6Ba88rddI8w&t=231&q=4&slack=1)</small>
+
+**5. Mitch Johnson — "When you're trying to establish a brand of basketball, a style of playing identity." — Building a consistent team identity and playing style** [04:39](https://www.youtube.com/watch?v=6Ba88rddI8w&t=279s)
+
+Mitch Johnson: "When you're trying to establish a brand of basketball, a style of playing identity, sometimes you have to commit to things and fly through the fog a little bit so you don't jump around and chase ghosts and get so result-oriented and what's happening right now until you really build a base. And I think last year we really built a base, and I think there were times because that base was so predicated off our pace and playing fast and our defense and offense, there were times that I have admitted I wish I would have put more time into some of the half-court execution."
+
+[https://www.youtube.com/watch?v=6Ba88rddI8w&t=279s](https://www.youtube.com/watch?v=6Ba88rddI8w&t=279s)
+
+<small>[Clip it](presserclips://clip?v=6Ba88rddI8w&t=279&q=5) · [Send to Slack](presserclips://clip?v=6Ba88rddI8w&t=279&q=5&slack=1)</small>
+
+**6. Mitch Johnson — "I've seen nothing like it." — Coaching a young superstar and fostering team success** [05:37](https://www.youtube.com/watch?v=6Ba88rddI8w&t=337s)
+
+Mitch Johnson: "We got this guy who's in his prime as an All-Star, and he's done nothing but empower a 22-year-old to be, in my opinion, the best player in this league, and a 22 and a 20-year-old to share and take the ball from him at times and be as aggressive as they can. And he's done nothing but support them when they fail and try to enhance and empower them when they succeed, and we still ask a lot of them on top of that. So, I've seen nothing like it."
+
+[https://www.youtube.com/watch?v=6Ba88rddI8w&t=337s](https://www.youtube.com/watch?v=6Ba88rddI8w&t=337s)
+
+<small>[Clip it](presserclips://clip?v=6Ba88rddI8w&t=337&q=6) · [Send to Slack](presserclips://clip?v=6Ba88rddI8w&t=337&q=6&slack=1)</small>
 
 ---
 
@@ -497,3 +567,61 @@ Cooper Flagg: "Kyrie is Kyrie and he's getting so much gravity and teams are dou
 Cooper Flagg: "Gaff got a little bit of everything. I thought just his energy from the start of the game really got us going and all the way through, just being super physical, crashing, doing all the dirty work. I thought he did a good job rebounding and guarding Wembanyama at times and I just thought his energy was really loud tonight."
 
 [https://www.youtube.com/watch?v=tz3oW-0v1FE&t=298s](https://www.youtube.com/watch?v=tz3oW-0v1FE&t=298s)
+
+---
+
+## Victor Wembanyama on the Spurs Having Multiple Big Contributions vs. Dallas — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=uq1w5_dTizw](https://www.youtube.com/watch?v=uq1w5_dTizw)
+
+_Speakers identified: Victor Wembanyama, Unidentified speaker_
+
+**1. Victor Wembanyama — "We don't expect him to grab 10 rebounds a game, but if he does, that just shows his involvement." — Victor Wembanyama on teammate's unexpected 10-rebound performance** [00:10](https://www.youtube.com/watch?v=uq1w5_dTizw&t=10s)
+
+Victor Wembanyama: "We don't expect him to grab 10 rebounds a game, but if he does, that just shows his involvement all around the floor. We already know he can make shots, we already know he can playmake, we already know he can get downhill. But if he's controlling the offense like this, we're going to be hard to beat."
+
+[https://www.youtube.com/watch?v=uq1w5_dTizw&t=10s](https://www.youtube.com/watch?v=uq1w5_dTizw&t=10s)
+
+<small>[Clip it](presserclips://clip?v=uq1w5_dTizw&t=10&q=1) · [Send to Slack](presserclips://clip?v=uq1w5_dTizw&t=10&q=1&slack=1)</small>
+
+**2. Victor Wembanyama — "It feels like we get the best lineup in the NBA." — Victor Wembanyama on the Spurs' balanced offensive lineup** [00:34](https://www.youtube.com/watch?v=uq1w5_dTizw&t=34s)
+
+**Unidentified reporter:** "What does it feel like when everything is clicking like that?"
+
+**Victor Wembanyama:** "It feels like we get the best lineup in the NBA. That's what it feels like. That's what the eye test says, but I don't know what the advanced stats say, but that's what it feels like."
+
+[https://www.youtube.com/watch?v=uq1w5_dTizw&t=34s](https://www.youtube.com/watch?v=uq1w5_dTizw&t=34s)
+
+<small>[Clip it](presserclips://clip?v=uq1w5_dTizw&t=34&q=2) · [Send to Slack](presserclips://clip?v=uq1w5_dTizw&t=34&q=2&slack=1)</small>
+
+**3. Victor Wembanyama — "40 with good percentage of both field goal, threes and free throws, yeah I'm cool with that." — Victor Wembanyama on his comfort level with mid-range scoring** [01:36](https://www.youtube.com/watch?v=uq1w5_dTizw&t=96s)
+
+Victor Wembanyama: "40 with good percentage of both field goal, threes and free throws, yeah I'm cool with that. And if Dylan is going to score 30 and Tre is going to get a triple-double, I don't know in what scenario that is not a win."
+
+[https://www.youtube.com/watch?v=uq1w5_dTizw&t=96s](https://www.youtube.com/watch?v=uq1w5_dTizw&t=96s)
+
+<small>[Clip it](presserclips://clip?v=uq1w5_dTizw&t=96&q=3) · [Send to Slack](presserclips://clip?v=uq1w5_dTizw&t=96&q=3&slack=1)</small>
+
+**4. Victor Wembanyama — "There's two different kinds of mid-range, depending on the player." — Victor Wembanyama on the two types of mid-range shots** [02:37](https://www.youtube.com/watch?v=uq1w5_dTizw&t=157s)
+
+Victor Wembanyama: "There's two different kinds of mid-range, depending on the player. If I'm getting to my spot, getting an isolation and they're going to play one-on-one, it's a good shot. It's a high points-per-shot. But then there's also the type of shot that I took against **Morris Johnson** and I airballed it. This is the low percentage shots, because they did a good job making me shoot the shot they wanted me to shoot."
+
+[https://www.youtube.com/watch?v=uq1w5_dTizw&t=157s](https://www.youtube.com/watch?v=uq1w5_dTizw&t=157s)
+
+<small>[Clip it](presserclips://clip?v=uq1w5_dTizw&t=157&q=4) · [Send to Slack](presserclips://clip?v=uq1w5_dTizw&t=157&q=4&slack=1)</small>
+
+**5. Victor Wembanyama — "His value has been very high and steady. He's been very consistent for us." — Victor Wembanyama on the consistency of his teammate's value** [04:44](https://www.youtube.com/watch?v=uq1w5_dTizw&t=284s)
+
+Victor Wembanyama: "His value has been very high and steady. He's been very consistent for us. And his presence in the lineups has brought very good shots for us, and especially for me. He's been helping me a lot. The fact that he's dangerous from multiple areas offensively and that he can pass the ball makes it that he creates easy situations for us."
+
+[https://www.youtube.com/watch?v=uq1w5_dTizw&t=284s](https://www.youtube.com/watch?v=uq1w5_dTizw&t=284s)
+
+<small>[Clip it](presserclips://clip?v=uq1w5_dTizw&t=284&q=5) · [Send to Slack](presserclips://clip?v=uq1w5_dTizw&t=284&q=5&slack=1)</small>
+
+**6. Victor Wembanyama — "It's been a real, real chance to have no off-the-court drama, no jealousy of some things." — Victor Wembanyama on the lack of drama within the Spurs** [08:11](https://www.youtube.com/watch?v=uq1w5_dTizw&t=491s)
+
+Victor Wembanyama: "If we're going to use the word brotherhood, for sure we're really tight, not just the area, but everybody. It's been a real, real chance to have no off-the-court drama, no jealousy of some things. But it's also something we got to keep doing and keep sacrificing, yes. But we got to keep making the sacrifices worth it."
+
+[https://www.youtube.com/watch?v=uq1w5_dTizw&t=491s](https://www.youtube.com/watch?v=uq1w5_dTizw&t=491s)
+
+<small>[Clip it](presserclips://clip?v=uq1w5_dTizw&t=491&q=6) · [Send to Slack](presserclips://clip?v=uq1w5_dTizw&t=491&q=6&slack=1)</small>

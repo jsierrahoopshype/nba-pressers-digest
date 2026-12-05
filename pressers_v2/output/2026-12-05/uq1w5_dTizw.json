@@ -1,0 +1,218 @@
+{
+  "video_title": "Victor Wembanyama on the Spurs Having Multiple Big Contributions vs. Dallas",
+  "speakers_seen": [
+    "Victor Wembanyama",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "00:10",
+      "summary_phrase": "Victor Wembanyama on teammate's unexpected 10-rebound performance",
+      "names_mentioned": [],
+      "excerpt": "We don't expect him to grab 10 rebounds a game, but if he does, that just shows his involvement.",
+      "quote": "We don't expect him to grab 10 rebounds a game, but if he does, that just shows his involvement all around the floor. We already know he can make shots, we already know he can playmake, we already know he can get downhill. But if he's controlling the offense like this, we're going to be hard to beat.",
+      "verbatim_original_language": "",
+      "start_seconds": 10,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on his teammates stepping up: We don't expect him to grab 10 rebounds a game, but if he does, that just shows his involvement all around the floor. If he is controlling the offense like this, we are going to be hard to beat.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama discusses a teammate's performance following the Spurs' game against the Dallas Mavericks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Victor Wembanyama",
+      "speakers": [
+        "Unidentified reporter",
+        "Victor Wembanyama"
+      ],
+      "timestamp": "00:34",
+      "summary_phrase": "Victor Wembanyama on the Spurs' balanced offensive lineup",
+      "names_mentioned": [],
+      "excerpt": "It feels like we get the best lineup in the NBA.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What does it feel like when everything is clicking like that?"
+        },
+        {
+          "speaker": "Victor Wembanyama",
+          "text": "It feels like we get the best lineup in the NBA. That's what it feels like. That's what the eye test says, but I don't know what the advanced stats say, but that's what it feels like."
+        }
+      ],
+      "start_seconds": 34,
+      "end_seconds": 52,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Victor Wembanyama on the Spurs clicking: It feels like we get the best lineup in the NBA. That is what it feels like. That is what the eye test says, but I do not know what the advanced stats say.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama describes the feeling of playing in a lineup that is performing at a high level.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "01:36",
+      "summary_phrase": "Victor Wembanyama on his comfort level with mid-range scoring",
+      "names_mentioned": [
+        "Tim Duncan"
+      ],
+      "excerpt": "40 with good percentage of both field goal, threes and free throws, yeah I'm cool with that.",
+      "quote": "40 with good percentage of both field goal, threes and free throws, yeah I'm cool with that. And if Dylan is going to score 30 and Tre is going to get a triple-double, I don't know in what scenario that is not a win.",
+      "verbatim_original_language": "",
+      "start_seconds": 96,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Victor Wembanyama on the Spurs offense: If Dylan is going to score 30 and Tre is going to get a triple-double, I do not know in what scenario that is not a win.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dylan Windler",
+          "Tre Jones"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama comments on the offensive production of his teammates Dylan Windler and Tre Jones.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "02:37",
+      "summary_phrase": "Victor Wembanyama on the two types of mid-range shots",
+      "names_mentioned": [
+        "Morris Johnson"
+      ],
+      "excerpt": "There's two different kinds of mid-range, depending on the player.",
+      "quote": "There's two different kinds of mid-range, depending on the player. If I'm getting to my spot, getting an isolation and they're going to play one-on-one, it's a good shot. It's a high points-per-shot. But then there's also the type of shot that I took against Morris Johnson and I airballed it. This is the low percentage shots, because they did a good job making me shoot the shot they wanted me to shoot.",
+      "verbatim_original_language": "",
+      "start_seconds": 157,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama breaks down his mid-range shot selection: If I am getting to my spot and they are going to play one-on-one, it is a good shot. But there is also the type of shot where they did a good job making me shoot what they wanted.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama explains his perspective on the efficiency of different types of mid-range jump shots.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "04:44",
+      "summary_phrase": "Victor Wembanyama on the consistency of his teammate's value",
+      "names_mentioned": [],
+      "excerpt": "His value has been very high and steady. He's been very consistent for us.",
+      "quote": "His value has been very high and steady. He's been very consistent for us. And his presence in the lineups has brought very good shots for us, and especially for me. He's been helping me a lot. The fact that he's dangerous from multiple areas offensively and that he can pass the ball makes it that he creates easy situations for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 284,
+      "end_seconds": 308,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on his teammate's impact: His value has been very high and steady. The fact that he is dangerous from multiple areas offensively and that he can pass the ball makes it that he creates easy situations for us.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama praises the consistent value and playmaking ability of an unnamed teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "08:11",
+      "summary_phrase": "Victor Wembanyama on the lack of drama within the Spurs",
+      "names_mentioned": [],
+      "excerpt": "It's been a real, real chance to have no off-the-court drama, no jealousy of some things.",
+      "quote": "If we're going to use the word brotherhood, for sure we're really tight, not just the area, but everybody. It's been a real, real chance to have no off-the-court drama, no jealousy of some things. But it's also something we got to keep doing and keep sacrificing, yes. But we got to keep making the sacrifices worth it.",
+      "verbatim_original_language": "",
+      "start_seconds": 491,
+      "end_seconds": 513,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "Victor Wembanyama on the Spurs team culture: It has been a real chance to have no off the court drama, no jealousy of some things. It is something we have to keep doing and keep sacrificing.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama reflects on the team chemistry and the absence of off-court drama within the Spurs organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "uq1w5_dTizw",
+  "url": "https://www.youtube.com/watch?v=uq1w5_dTizw",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-05T15:04:34Z",
+  "duration_seconds": 565,
+  "processed_at": "2026-12-05T18:08:57Z",
+  "run_id": "2026-12-05-overnight",
+  "is_one_off": false
+}
