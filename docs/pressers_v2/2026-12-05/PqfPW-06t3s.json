@@ -1,0 +1,217 @@
+{
+  "video_title": "Dejounte Murray talks joining the Suns and his first days in The Valley",
+  "speakers_seen": [
+    "Dejounte Murray"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dejounte Murray",
+      "timestamp": "00:14",
+      "summary_phrase": "Dejounte Murray thanks the Pelicans and Joe Dumars for the trade",
+      "names_mentioned": [
+        "Joe Dumars"
+      ],
+      "excerpt": "I want to thank Joe Dumars, somebody that I respect, had a lot of conversations with.",
+      "quote": "First, I want to thank Matt, Josh, and BG, and coach JO, and everybody getting on board and making this possible. All the conversations with them have been great. Even on the Pelicans side, Joe Dumars, somebody that I respect, had a lot of conversations with. Even when the trade happened and before I left, I was able to go to the gym and give him a hug in his face. That's the kind of guy I am, so I just want to thank all those people.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Dejounte Murray reflects on his trade to the Suns and shares his appreciation for the Pelicans organization, saying he wanted to make sure he gave Joe Dumars a hug before leaving.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Dumars"
+        ],
+        "teams": [
+          "PHX",
+          "NOP"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Dejounte Murray thanks the New Orleans Pelicans and Joe Dumars following his trade to the Phoenix Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dejounte Murray",
+      "timestamp": "00:53",
+      "summary_phrase": "Dejounte Murray on his fit with the Suns' core players",
+      "names_mentioned": [
+        "Devin Booker",
+        "Kevin Durant",
+        "Bradley Beal"
+      ],
+      "excerpt": "You got great players, obviously leading the show, and Book, just a great player.",
+      "quote": "You got great players, obviously leading the show, and Book, just a great player, somebody I respected and watched a long time. They go down the line, Dylan, Miles, it's everybody. The way they play, play the right way, guard, playing together, accountability is big, not being afraid to talk to your teammates, talk to your coaches. I'm learning the Suns way since I got here, learning what everything is about, and the excitement I got inside out to reading and watching what it's about.",
+      "text_blocks": [],
+      "start_seconds": 53,
+      "end_seconds": 86,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dejounte Murray says he is currently learning the Suns way and emphasizes the importance of accountability and playing the right way as he integrates into the team.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dejounte Murray discusses his initial impressions of his new teammates and the team culture in Phoenix.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dejounte Murray",
+      "timestamp": "02:25",
+      "summary_phrase": "Dejounte Murray on the blessing of being in the NBA",
+      "names_mentioned": [],
+      "excerpt": "At the end of the day, it's a blessing to be in this league, let's make that clear.",
+      "quote": "At the end of the day, it's a blessing to be in this league, let's make that clear. I'm thankful and grateful. I always say you need one team to believe in you, you don't need two, three, four, five. The Phoenix Suns believed in me, and now it's just on me to be great off the floor and be who I am, and then on the floor just come, show what I'm great at, what I could do to contribute.",
+      "text_blocks": [],
+      "start_seconds": 145,
+      "end_seconds": 176,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Dejounte Murray on his new opportunity in Phoenix: You only need one team to believe in you. I am thankful and grateful to be here.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dejounte Murray expresses his gratitude for the opportunity to play for the Phoenix Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dejounte Murray",
+      "timestamp": "04:18",
+      "summary_phrase": "Dejounte Murray on his leadership style and character",
+      "names_mentioned": [],
+      "excerpt": "I'm Dejounte Murray, somebody from Seattle, Washington, and I wear that pride of just being a great person.",
+      "quote": "I am who I am. There was a lot of things out there about locker room and my character. I wish all these cameras could go be in front of all the people that's ever been around me, from outside the league to in the league, to really get to know who I am. And even the leadership part, how I own to help the next person, whether you're older or younger, and then I'm also a sponge. So for me, it's just showing up early, being a pro, working, taking care of my body, always being a sponge to learn, and just helping the next guy and allowing the next guy to help you because we're in it together as one. Leadership is you got it or you don't. I'm not trying to portray to be anybody I'm not. I'm Dejounte Murray, somebody from Seattle, Washington, and I wear that pride of just being a great person and a leader.",
+      "text_blocks": [],
+      "start_seconds": 258,
+      "end_seconds": 320,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Dejounte Murray addresses questions about his character and leadership: I wish cameras could be around the people who have actually been in the locker room with me to really get to know who I am.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dejounte Murray addresses questions regarding his character and leadership style as he joins a new team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dejounte Murray",
+      "timestamp": "06:08",
+      "summary_phrase": "Dejounte Murray on his relationship with Jeremiah Robinson-Earl",
+      "names_mentioned": [
+        "Jeremiah Robinson-Earl"
+      ],
+      "excerpt": "I'm the one that like told coach like, I think you should start Jeremiah.",
+      "quote": "I don't even think it was a plan behind Jeremiah. For all you don't know, I'm the one that like told coach like, I think you should start Jeremiah. And that's all for the character, his smile, his work ethic. Even the conversations me and him had like throughout this process, just letting each other know that it's love and I want to see him be great, he want to see me be great.",
+      "text_blocks": [],
+      "start_seconds": 368,
+      "end_seconds": 396,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Dejounte Murray reveals he was the one who told the coaching staff they should start Jeremiah Robinson-Earl, citing his character and work ethic.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jeremiah Robinson-Earl"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions",
+          "teammates"
+        ],
+        "context": "Dejounte Murray reveals he recommended that the coaching staff start Jeremiah Robinson-Earl.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dejounte Murray",
+      "timestamp": "09:23",
+      "summary_phrase": "Dejounte Murray on playing with Devin Booker",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "Me and Book been talking since the All-Star game in Cleveland in the locker room together.",
+      "quote": "Me and Book been talking since the All-Star game in Cleveland in the locker room together, and we always just like, man, we want to play with each other. He's great, he's a great person, come from a great family, his work ethic is second to none, his resume speaks for itself. And I'm just excited to push him, allow him to push me. I told him, man, we need you to take that step, we need you to be that MVP caliber guy. I believe you can be, and I think I'm here to help that, and then I know it's only going to help me and the rest of the guys.",
+      "text_blocks": [],
+      "start_seconds": 563,
+      "end_seconds": 606,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Dejounte Murray says he and Devin Booker have wanted to play together since the All-Star game and he is pushing Booker to reach an MVP level this season.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dejounte Murray discusses his long-standing relationship with Devin Booker and his expectations for their partnership.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "PqfPW-06t3s",
+  "url": "https://www.youtube.com/watch?v=PqfPW-06t3s",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-05T20:01:48Z",
+  "duration_seconds": 609,
+  "processed_at": "2026-12-05T21:53:36Z",
+  "run_id": "2026-12-05T2152Z-14utc",
+  "is_one_off": false
+}

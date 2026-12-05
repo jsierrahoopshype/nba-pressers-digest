@@ -1,0 +1,428 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Practice | December 5, 2026",
+  "speakers_seen": [
+    "Scottie Barnes",
+    "RJ Barrett",
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Scottie Barnes",
+      "timestamp": "01:19",
+      "summary_phrase": "Scottie Barnes on the team's identity without Kawhi Leonard",
+      "names_mentioned": [
+        "Kawhi Leonard"
+      ],
+      "excerpt": "We're always going to be a young, pesky team.",
+      "quote": "We're always going to be a young, pesky team. Obviously, we foul a bit right now, but that's something that we're working on. Play super hard, try to be the hardest playing team every time we step out on the floor. Obviously, when he comes back, our offense is going to be better, but we're going to do what this program has been building.",
+      "text_blocks": [],
+      "start_seconds": 79,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on the Raptors identity: We are always going to be a young pesky team. We are working on the fouling but we try to be the hardest playing team every time we step out on the floor.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kawhi Leonard"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes discusses the team's identity and future performance once Kawhi Leonard returns to the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Scottie Barnes",
+      "timestamp": "02:19",
+      "summary_phrase": "Scottie Barnes on the team's high foul rate",
+      "names_mentioned": [],
+      "excerpt": "It's okay until it gets to about the fourth quarter when we need stops.",
+      "quote": "It's okay until it gets to about the fourth quarter when we need stops, and then teams are in the bonus with like six minutes left to go in the fourth quarter. Some of them are questionable calls, but I feel like a lot of them are our fault, which I think that we just have to do a better job. If someone makes a tough shot, you just make a tough shot. Sometimes when guys are going to the rim, every guy in this league today wants to do a low pick up every time. So just got to be aware of those situations.",
+      "text_blocks": [],
+      "start_seconds": 139,
+      "end_seconds": 179,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on the Raptors foul trouble: It is okay until the fourth quarter when we need stops. Some are questionable calls but I feel like a lot of them are our fault. We just have to do a better job.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes explains the team's struggles with high foul rates during the fourth quarter of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Scottie Barnes",
+      "timestamp": "03:32",
+      "summary_phrase": "Scottie Barnes on the impact of the Bucks game on team physicality",
+      "names_mentioned": [],
+      "excerpt": "I would say the Bucks game really had an effect of our physicality.",
+      "quote": "I would say the Bucks game really had an effect of our physicality. I feel like other games we were pretty much physical. It depends on certain groups too. We got a couple guys on the team that just be fouling, so it depends on the groups too that we can kind of get away from that one person fouling, but I feel like we just got to do better all around.",
+      "text_blocks": [],
+      "start_seconds": 212,
+      "end_seconds": 240,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Scottie Barnes says the Bucks game really affected the teams physicality. He notes that certain groups on the roster are fouling more than others and they need to do better all around.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes reflects on how the recent game against the Milwaukee Bucks impacted the team's physicality.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Scottie Barnes",
+      "timestamp": "04:46",
+      "summary_phrase": "Scottie Barnes on his scoring production this season",
+      "names_mentioned": [],
+      "excerpt": "I definitely think I'm in more actions.",
+      "quote": "I definitely think I'm in more actions. I feel like we got something working on that end, and we're just reading the game throughout the game and what's working and what's not working. But I feel like it's been going good. At some points of the game, I feel like I'm tired. Obviously, I need a sub or something to just get me refreshed, but most of the time I feel like it's nothing too crazy. I feel like I'm doing a great job of being able to set good screens, trying to free up people, and then just taking the shots that the defense gives me.",
+      "text_blocks": [],
+      "start_seconds": 286,
+      "end_seconds": 327,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on his offensive role: I am in more actions and we are reading the game throughout. I feel like I am doing a great job of setting good screens and taking the shots the defense gives me.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes describes his current offensive role and his efforts to manage fatigue during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Scottie Barnes",
+      "timestamp": "06:18",
+      "summary_phrase": "Scottie Barnes on RJ Barrett's development and consistency",
+      "names_mentioned": [
+        "RJ Barrett"
+      ],
+      "excerpt": "It all starts with aggressiveness.",
+      "quote": "It all starts with aggressiveness, wanting to be able to score out of those situations when he does get the opportunities. If he feels like he has a mismatch, don't be ready to pass or allow yourself to be able to get to that rim. And then when the defense has to collapse, then that's when you can make the pass rather than trying to make the pass early. I always think it starts with aggressive.",
+      "text_blocks": [],
+      "start_seconds": 378,
+      "end_seconds": 407,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on RJ Barrett: It all starts with aggressiveness. If he feels like he has a mismatch dont be ready to pass. When the defense has to collapse then that is when you can make the pass.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Scottie Barnes offers advice on how RJ Barrett can improve his decision-making and aggressiveness on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "RJ Barrett",
+      "timestamp": "08:19",
+      "summary_phrase": "RJ Barrett on the team's growth and identity",
+      "names_mentioned": [
+        "Kawhi Leonard"
+      ],
+      "excerpt": "It looks like and it feels like everybody's growing in the right direction.",
+      "quote": "People stepping up in really big ways. Regardless if it's wins, losses, it looks like and it feels like everybody's growing in the right direction. Kawhi is like the probably the best example from this. He's been putting the position to start, and he's been doing a stellar job at it, offensive rebounding, playing his heart out, making shots. He's been really, really helpful in that aspect. I feel like we have that from every guy. We're all trying to figure out our thing, what we need to do to make an impact on the court, and game by game we're getting better at it.",
+      "text_blocks": [],
+      "start_seconds": 499,
+      "end_seconds": 539,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "RJ Barrett on the Raptors growth: Regardless of wins or losses it feels like everybody is growing in the right direction. We are all trying to figure out our thing and what we need to do to make an impact.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kawhi Leonard"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "RJ Barrett praises the growth of his teammates, specifically highlighting the contributions of Kawhi Leonard.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "RJ Barrett",
+      "timestamp": "10:06",
+      "summary_phrase": "RJ Barrett on managing aggression and avoiding fouls",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "There's definitely a middle ground.",
+      "quote": "There's definitely a middle ground. I'm still searching. I'm still looking for that. It's hard to make a switch like that, drastically in season. I'm still figuring it out, you know, when to like it's just like picking and choosing the moments, like when I can just wall up instead of trying to get a steal or trying to go for a block. And granted, we've been talking about this a lot, the offensive fouls have been, you know, it's been getting a lot of us in trouble, I feel like. So limiting, I feel like if we cut those down by half, I feel like our fouling numbers wouldn't be what they are.",
+      "text_blocks": [],
+      "start_seconds": 606,
+      "end_seconds": 650,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "RJ Barrett on the teams foul issues: Im still searching for that middle ground. If we cut the offensive fouls down by half I feel like our fouling numbers would not be what they are.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "RJ Barrett discusses the difficulty of adjusting his defensive approach to avoid committing fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "RJ Barrett",
+      "timestamp": "11:47",
+      "summary_phrase": "RJ Barrett on his off-season weight loss and conditioning",
+      "names_mentioned": [],
+      "excerpt": "I lost the weight and I added it back on.",
+      "quote": "To be honest, I lost the weight and I added it back on. I'm back up to 245. I lost the weight and then it just it gained it back. So it's not like I'm a new person. But definitely wanted to build up differently than last year. Wanted to add more body strength, more endurance. Obviously, I want to play more than I did last year. So that was the main goal, just trying to build up endurance, build up, you know, that resistance to the season.",
+      "text_blocks": [],
+      "start_seconds": 707,
+      "end_seconds": 741,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "RJ Barrett on his weight: I lost the weight and I added it back on. Im back up to 245. It is not like Im a new person but I wanted to add more body strength and endurance to build up resistance to the season.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "RJ Barrett clarifies his physical conditioning and weight management goals for the current season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "17:20",
+      "summary_phrase": "Darko Rajakovic on Scottie Barnes' offensive development",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Immanuel Quickley"
+      ],
+      "excerpt": "He's becoming a huge offensive weapon for us.",
+      "quote": "Scottie is making some huge strides. He's becoming a huge offensive weapon for us. We're finding the best ways how to utilize him. He's been playing really, really well in pick-and-rolls with Immanuel Quickley. He's forcing transition for us, he's finding post-ups. There is definitely areas for him for us to continue growing, but it's something that we need to continue developing and I think he's responding to that really, really well.",
+      "text_blocks": [],
+      "start_seconds": 1040,
+      "end_seconds": 1068,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on Scottie Barnes: Scottie is making some huge strides. Hes becoming a huge offensive weapon for us. We are finding the best ways how to utilize him.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darko Rajakovic evaluates the offensive development of Scottie Barnes and his chemistry with Immanuel Quickley.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "18:18",
+      "summary_phrase": "Darko Rajakovic on the chemistry between Immanuel Quickley and Scottie Barnes",
+      "names_mentioned": [
+        "Immanuel Quickley",
+        "Scottie Barnes"
+      ],
+      "excerpt": "They're really figuring out how to play against different coverages.",
+      "quote": "They are two main offensive engines for us. We're really trying to take advantage of what defenses are doing. Are they switching? Are they hedging? And they're really figuring out how to play against different coverages, how to play off of each other, how to find each other. And I think Immanuel Quickley is doing a really, really good job of being very selfless and very team-oriented and really trying to to help, you know, team and help Scottie in those situations.",
+      "text_blocks": [],
+      "start_seconds": 1098,
+      "end_seconds": 1130,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on the Quickley and Barnes duo: They are two main offensive engines for us. They are really figuring out how to play against different coverages and how to play off of each other.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Immanuel Quickley",
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darko Rajakovic explains how he utilizes Immanuel Quickley and Scottie Barnes as the primary offensive engines.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "19:00",
+      "summary_phrase": "Darko Rajakovic on RJ Barrett's positional adjustment",
+      "names_mentioned": [
+        "RJ Barrett"
+      ],
+      "excerpt": "It's very hard for him because he's playing completely out of his position.",
+      "quote": "He's not 20 years old, RJ, you know, and it's very hard for him because he's playing completely out of his position. You know, he was a backup five in college, he played position five. And that's completely different type of game, offensively and defensively. And over here from day one, we're trying to get him more to his what we believe is his more natural position, which is 4-3. And he is super locked in kid. He's very focused, he's putting a lot of work in and all the stuff that we pretty much throw at him, especially coach Ivo working with him individually, he's capable to to show that on the on the court.",
+      "text_blocks": [],
+      "start_seconds": 1140,
+      "end_seconds": 1185,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on RJ Barrett: Hes playing completely out of his position. We are trying to get him more to his natural position which is 4-3. He is a super locked in kid.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darko Rajakovic discusses the process of transitioning RJ Barrett to his more natural position on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "20:13",
+      "summary_phrase": "Darko Rajakovic on the front office's draft criteria",
+      "names_mentioned": [],
+      "excerpt": "Bobby and his group, they're doing a really, really good job of collecting all the information.",
+      "quote": "For sure, I think that Bobby and his group, they're doing a really, really good job of collecting all the information, you know, from basketball stuff that everybody can see. Everybody can dissect the film and watch that, but intel and making sure that we're getting the right personalities and high character guys, that's very, very important. And we believe that our fan base also is is a very special one, you know, so we want to to bring guys that can identify with our fan base and then play and represent Toronto Raptors to to the highest standards.",
+      "text_blocks": [],
+      "start_seconds": 1213,
+      "end_seconds": 1251,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on Raptors draft philosophy: Intel and making sure we are getting the right personalities and high character guys is very important. We want guys that can identify with our fan base.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic praises the front office for their focus on character and personality when scouting new players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "22:50",
+      "summary_phrase": "Darko Rajakovic on the need to improve defensive rebounding",
+      "names_mentioned": [],
+      "excerpt": "Our biggest thing that we need to improve is is our defensive rebounding.",
+      "quote": "Our biggest thing that we need to improve is is our defensive rebounding, you know, that that's one thing when we allow teams to score a lot with second chance points, then becomes really hard. You know, we don't really have rim protection, so how we guarding the ball, how we helping each other, rotating is something that we need to improve and get better.",
+      "text_blocks": [],
+      "start_seconds": 1370,
+      "end_seconds": 1395,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on the Raptors biggest weakness: Our biggest thing that we need to improve is our defensive rebounding. We dont really have rim protection so how we rotate is something we need to improve.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic identifies defensive rebounding and rim protection as the primary areas for team improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "es31UcMmvgk",
+  "url": "https://www.youtube.com/watch?v=es31UcMmvgk",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-05T21:22:28Z",
+  "duration_seconds": 1522,
+  "processed_at": "2026-12-05T21:53:19Z",
+  "run_id": "2026-12-05T2152Z-14utc",
+  "is_one_off": false
+}

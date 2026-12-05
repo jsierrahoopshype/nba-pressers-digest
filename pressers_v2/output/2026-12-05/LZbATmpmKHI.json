@@ -1,0 +1,256 @@
+{
+  "video_title": "Denver Nuggets Full Practice Media Availability | 12.5.26",
+  "speakers_seen": [
+    "Julian Strawther",
+    "Cam Johnson",
+    "Coach Adelman"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Julian Strawther",
+      "timestamp": "00:30",
+      "summary_phrase": "Julian Strawther on the need for more positive energy",
+      "names_mentioned": [],
+      "excerpt": "we just got to start having fun again. I feel like right now there's no positive energy",
+      "quote": "I think we just got to start having fun again. I feel like right now there's no positive energy on the floor. We're not having fun and I think we've been at our best when everybody's scoring, everybody's sharing it, celebrating each other's successes and things like that. So we just got to get back to having fun out there and I think that'll raise the energy, raise the intensity and all that type of stuff.",
+      "text_blocks": [],
+      "start_seconds": 30,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Julian Strawther says the Nuggets need to get back to having fun to fix their recent struggles. He believes the team is at their best when everyone is scoring and celebrating each other's successes.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Julian Strawther discusses the need for the team to regain positive energy and have fun on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Julian Strawther",
+      "timestamp": "01:12",
+      "summary_phrase": "Julian Strawther on finding ways to impact the game",
+      "names_mentioned": [],
+      "excerpt": "figuring out ways to make impacts on the game, positive impacts whether it be by making a play",
+      "quote": "I think that's what we're struggling with right now, figuring out ways to make impacts on the game, positive impacts whether it be by making a play or just having energy. But like I said, it's really just understanding that the basketball gods are going to repay you for doing the right things in the game and treating the game the right way. And I think if we get back to treating the game right, the game will repay us.",
+      "text_blocks": [],
+      "start_seconds": 72,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Julian Strawther on the team's current mindset: We have to get back to treating the game right and understanding that the basketball gods are going to repay you for doing the right things.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Julian Strawther explains the team's struggle to make positive impacts during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cam Johnson",
+      "timestamp": "05:27",
+      "summary_phrase": "Cam Johnson on the team's focus during practice",
+      "names_mentioned": [],
+      "excerpt": "just getting our spirit and our energy back. That's it, rallying.",
+      "quote": "Just getting our spirit and our energy back. That's it, rallying.",
+      "text_blocks": [],
+      "start_seconds": 327,
+      "end_seconds": 332,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cam Johnson says the focus for the Nuggets in practice right now is simple: getting their spirit and energy back.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Cam Johnson describes the team's focus on regaining their spirit and energy during practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cam Johnson",
+      "timestamp": "06:02",
+      "summary_phrase": "Cam Johnson on the benefits of a structured practice environment",
+      "names_mentioned": [],
+      "excerpt": "getting back to a practice environment just allows you a chance to kind of open up",
+      "quote": "You get back to a practice environment where you get back to just opening up a little bit. Competition is a little bit different of a beast. For a while you just stay competition, competition, competition. Getting back to practice just allows you a chance to kind of open up and get outside yourself and just find that rhythm.",
+      "text_blocks": [],
+      "start_seconds": 362,
+      "end_seconds": 385,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cam Johnson explains that getting back to a structured practice environment is helping the team open up and find their rhythm again after a period of intense competition.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Cam Johnson discusses how the practice environment helps players find their rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cam Johnson",
+      "timestamp": "07:22",
+      "summary_phrase": "Cam Johnson on the team's struggles with closing games",
+      "names_mentioned": [],
+      "excerpt": "we've closed some games so we haven't really taken glory. We've allowed teams to stick around",
+      "quote": "We've closed some games so we haven't really taken glory. We've allowed teams to stick around when they shouldn't, we've allowed runs, our rebounding hasn't been the best, defensively everything hasn't been the best and our offense isn't what it can be. So there's lots of room for improvement on those fronts and it's also about looking at and addressing and continuing to just move forward.",
+      "text_blocks": [],
+      "start_seconds": 442,
+      "end_seconds": 467,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Cam Johnson admits the Nuggets have struggled with closing games and rebounding, noting that the team has allowed opponents to stick around when they should have put them away.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Cam Johnson addresses the team's ongoing struggles with closing out games and defensive consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Coach Adelman",
+      "timestamp": "13:16",
+      "summary_phrase": "Coach Adelman on the importance of practice and chemistry",
+      "names_mentioned": [],
+      "excerpt": "it was good to get back to like really scripting, really scrimmaging, guys trying to find a rhythm",
+      "quote": "I just think chemistry and stuff, you know, when you struggle, obviously as of late, so it's good to get back to like really scripting, really scrimmaging, guys trying to find a rhythm together. And like I said, we don't get this chance every day, so I was really happy with today. Yesterday was very competitive, less positive, today was very positive. It's good to see the guys get back out there and a much more structured practice where we could do detailed things, things we've been struggling with.",
+      "text_blocks": [],
+      "start_seconds": 796,
+      "end_seconds": 830,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Coach Adelman says the team is using practice to focus on chemistry and scripting after a recent stretch of struggles. He noted that yesterday was very competitive but less positive than today.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Adelman explains the value of structured practice sessions for building team chemistry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Coach Adelman",
+      "timestamp": "14:47",
+      "summary_phrase": "Coach Adelman on the challenge of balancing starters and bench",
+      "names_mentioned": [
+        "Nikola Jokic",
+        "Jamal Murray"
+      ],
+      "excerpt": "if Cam's not getting up 7-8 threes a game and Jokic and Jamal are taking 30 plus shots",
+      "quote": "I think frustration comes from losing. And the starters, that whole thing is hard because if you want to look at the metrics, you know, we're a plus 14 whatever it is with the starters and the bench has not been good, right? But the bench is not been good but the starters too. So I think that's been the real challenge is how do we find a flow that's fair to the starting group who's been a winning group, but then we have to win games. And those other minutes have been such a minus. And that's my job. I've tried a lot of different things with the rotation. I tried the just bench unit that plays together and you hope that you survive that and then the starters take off again. But you know, I think the creativity of the rotations got to continue. And I don't like that there were 40 games and you would think you'd have a comfort level. As opposed to last year we had a comfort level in the first three season games. So it's just a different kind of year. But it's not for the lack of effort and those guys off the bench care. When they don't succeed, they know, they feel like they're letting everybody down and I think it's up to me to find a good group with these guys. But I'll keep I'll keep tinkering, keep trying different things. It's the only way to be consistent. If Cam's not getting up 7-8 threes a game and Jokic and Jamal are taking 30 plus shots each, we're not going to win.",
+      "text_blocks": [],
+      "start_seconds": 887,
+      "end_seconds": 992,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "Coach Adelman addresses the Nuggets rotation issues, admitting the bench has been a major minus and finding a flow that is fair to the starters while winning games remains his biggest challenge.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Adelman discusses the difficulty of managing rotations and the performance gap between starters and the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Coach Adelman",
+      "timestamp": "17:47",
+      "summary_phrase": "Coach Adelman on the team's chemistry and responsibility",
+      "names_mentioned": [],
+      "excerpt": "I think the best players are leading, all do that, because they all understand the responsibility",
+      "quote": "I would argue that I think the best players are leading, all do that, because they all understand the responsibility they have on their shoulders to help themselves out. Their teammates have to come along and I have great confidence that these guys will find that, find their rhythm. You know, we struggled as of late, obviously as a group, but the only way to get out of that rut is to continue to have repetition and confidence. And the confidence comes from your coaches and your best players. And I think that's what's trying to happen.",
+      "text_blocks": [],
+      "start_seconds": 1067,
+      "end_seconds": 1104,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Coach Adelman on the Nuggets leadership: The best players understand the responsibility they have on their shoulders to help themselves and their teammates find their rhythm.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Coach Adelman speaks about the responsibility of the team's best players to lead and build confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "LZbATmpmKHI",
+  "url": "https://www.youtube.com/watch?v=LZbATmpmKHI",
+  "channel_team": "Denver Nuggets",
+  "published": "2026-12-05T21:01:14Z",
+  "duration_seconds": 1384,
+  "processed_at": "2026-12-05T21:53:15Z",
+  "run_id": "2026-12-05T2152Z-14utc",
+  "is_one_off": false
+}

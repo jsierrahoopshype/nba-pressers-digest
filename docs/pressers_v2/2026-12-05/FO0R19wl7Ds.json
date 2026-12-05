@@ -1,0 +1,321 @@
+{
+  "video_title": "“It Shows Resilience As A Team” | Trey Lyles Practice Sound | 12.05.26",
+  "speakers_seen": [
+    "Trey Lyles"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Trey Lyles",
+      "timestamp": "00:00",
+      "summary_phrase": "Trey Lyles on the Timberwolves' defensive growth and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "it helps when you have four other guys out there just doing the same thing",
+      "quote": "For sure. It helps when you have four other guys out there just doing the same thing. It is a connectivity between the group energetically, physically, all facets, and that is why we are number one in defensive rating.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 15,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Trey Lyles credits the Timberwolves' number one defensive rating to the connectivity and energy of the group saying it helps when you have four other guys out there just doing the same thing.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Trey Lyles discusses the team's defensive chemistry and current ranking during a practice media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Trey Lyles",
+      "timestamp": "00:37",
+      "summary_phrase": "Trey Lyles on the team's strategic focus in late-game situations",
+      "names_mentioned": [],
+      "excerpt": "there is a little bit more strategic when you get down to the last two minutes",
+      "quote": "There is a little bit more strategic when you get down to the last two minutes, making sure that you are in the right spots. We have had games that have come down to the wire that have kind of showed that.",
+      "text_blocks": [],
+      "start_seconds": 37,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 1,
+      "social_post": "Trey Lyles on late game execution for the Timberwolves: There is a little bit more strategic when you get down to the last two minutes making sure that you are in the right spots.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Trey Lyles explains the team's strategic approach during the final two minutes of close games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Trey Lyles",
+      "timestamp": "01:10",
+      "summary_phrase": "Trey Lyles on helping Rudy Gobert's defensive development",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "his ability to cover all five spots on the floor and guard all five positions",
+      "quote": "Just talking to him and understanding him as a player. His ability to cover all five spots on the floor and guard all five positions. Just making sure that we keep him out of foul trouble and trying to help him with staying down a little bit more. He is doing a great job. I think he is close to, if not one of the best shot blockers in the league.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Trey Lyles says Rudy Gobert is close to being one of the best shot blockers in the league and emphasizes the importance of helping him stay out of foul trouble.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trey Lyles discusses his efforts to help Rudy Gobert improve his defensive discipline and avoid foul trouble.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Trey Lyles",
+      "timestamp": "01:52",
+      "summary_phrase": "Trey Lyles on Rudy Gobert's improved defensive discipline",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "he is doing a better job just slowing down a little bit better",
+      "quote": "He is doing a better job just slowing down a little bit better and kind of reading his spots defensively. You know it is hard as a big when you have guards coming in you on a block the shots. He is doing a good job of not fouling but also still impacting the game on the defensive end.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 135,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Trey Lyles notes that Rudy Gobert is doing a better job slowing down and reading his spots defensively to avoid fouling while still impacting the game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trey Lyles praises Rudy Gobert for his improved defensive positioning and ability to impact the game without fouling.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Trey Lyles",
+      "timestamp": "02:27",
+      "summary_phrase": "Trey Lyles on the importance of vocal leadership and encouragement",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "it always helps when you have a friendly voice in your ear",
+      "quote": "Whether it is Rudy Gobert or myself, you still have to be vocal with your teammates in an encouraging way. That is the thing I try to do with Rudy Gobert specifically, and everyone overall. It always helps when you have a friendly voice in your ear trying to help you out along the way.",
+      "text_blocks": [],
+      "start_seconds": 147,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Trey Lyles on the importance of vocal leadership: It always helps when you have a friendly voice in your ear trying to help you out along the way.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trey Lyles explains the importance of providing vocal encouragement to teammates like Rudy Gobert during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Trey Lyles",
+      "timestamp": "03:07",
+      "summary_phrase": "Trey Lyles on the team's resilience and offensive rebounding",
+      "names_mentioned": [],
+      "excerpt": "to be able to come back from a deficit like that that shows resilience as a team",
+      "quote": "To be able to come back from a deficit like that that shows resilience as a team. We came out in the third quarter and the first five possessions we had offensive rebounds. We came out with a little bit more fight, a little bit more hunger. It just shows resilience of this squad and what we are able to do even if we are down numbers.",
+      "text_blocks": [],
+      "start_seconds": 187,
+      "end_seconds": 213,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Trey Lyles says the Timberwolves showed resilience coming back from a deficit because they came out with a little bit more fight and hunger in the third quarter.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Trey Lyles reflects on the team's resilience and improved offensive rebounding effort during a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Trey Lyles",
+      "timestamp": "03:38",
+      "summary_phrase": "Trey Lyles on the team's emphasis on offensive rebounding",
+      "names_mentioned": [],
+      "excerpt": "the league is trending towards that way of more teams going towards the offensive glass",
+      "quote": "We believe that we have a lot of guys that can impact the game when it comes to offensive rebounding. The league is trending towards that way of more teams going towards the offensive glass and the amount of length and size that we have should be one of the better things that we are good at.",
+      "text_blocks": [],
+      "start_seconds": 218,
+      "end_seconds": 240,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Trey Lyles believes the Timberwolves should be one of the best teams at offensive rebounding given the length and size on the roster.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Trey Lyles discusses the team's emphasis on utilizing their size to dominate the offensive glass.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Trey Lyles",
+      "timestamp": "04:28",
+      "summary_phrase": "Trey Lyles on the team's depth and professional maturity",
+      "names_mentioned": [],
+      "excerpt": "you have guys that want to compete, guys that weren't getting the opportunity at the beginning",
+      "quote": "You have guys that want to compete, guys that weren't getting the opportunity at the beginning of the season, or 15 games in. Now their opportunity is coming and they are showing that they are capable, they are ready. They have done a good job of staying after, playing one-on-one, playing five-on-five. It just shows the professionalism and the maturity of the group.",
+      "text_blocks": [],
+      "start_seconds": 268,
+      "end_seconds": 292,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Trey Lyles praises the professionalism of the Timberwolves bench players who are staying ready and showing they are capable when their opportunity comes.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Trey Lyles comments on the professionalism and readiness of teammates who have stepped into larger roles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Trey Lyles",
+      "timestamp": "05:02",
+      "summary_phrase": "Trey Lyles on the coaching staff's focus on small details",
+      "names_mentioned": [],
+      "excerpt": "our coaching staff does a good job of pointing out the small details",
+      "quote": "Our coaching staff does a good job of pointing out the small details. It might not be you that scored the bucket, but it is you that set the screen, or is you that set the flare, or is you that did the hard hedge and made something happen defensively. Guys are noticing that and they are noticing that the little things are going to get them more time.",
+      "text_blocks": [],
+      "start_seconds": 302,
+      "end_seconds": 329,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Trey Lyles says the coaching staff is emphasizing small details like setting screens and hard hedges to help players earn more time on the floor.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Trey Lyles describes how the coaching staff emphasizes the importance of small, non-scoring plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Trey Lyles",
+      "timestamp": "05:26",
+      "summary_phrase": "Trey Lyles on his role in filling gaps for the team",
+      "names_mentioned": [],
+      "excerpt": "I just try to fill the voids of things that are needed on the floor",
+      "quote": "I just try to fill the voids of things that are needed on the floor that other guys might not do or are not capable of. I am not really big on the stat sheet, I am more of helping the team win. So whatever that is, that is to lose balls, boxing out, hitting the guys, stuff like that.",
+      "text_blocks": [],
+      "start_seconds": 326,
+      "end_seconds": 349,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Trey Lyles on his role with the Timberwolves: I am not really big on the stat sheet I am more of helping the team win.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Trey Lyles explains his personal approach to contributing to team success through hustle plays rather than statistics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "FO0R19wl7Ds",
+  "url": "https://www.youtube.com/watch?v=FO0R19wl7Ds",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-05T20:34:55Z",
+  "duration_seconds": 395,
+  "processed_at": "2026-12-05T21:53:32Z",
+  "run_id": "2026-12-05T2152Z-14utc",
+  "is_one_off": false
+}

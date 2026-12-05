@@ -1,0 +1,358 @@
+{
+  "video_title": "“I’m Really Proud And Happy For [Bones]” | Chris Finch Practice Sound | 12.05.26",
+  "speakers_seen": [
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "timestamp": "00:13",
+      "summary_phrase": "Timberwolves' offensive balance and allowing players to find their rhythm organically",
+      "names_mentioned": [],
+      "excerpt": "we're as a team kind of allowing it to happen organically and then recognizing",
+      "quote": "We're as a team allowing it to happen organically and then recognizing, doing a good job of recognizing, and that guy's doing a really good job of staying appropriately aggressive, not forcing it for the most part, maybe taking advantage of matchup or situation. Whenever we've come into the game with the mindset of somebody has to step up and score a lot of points, it really hasn't paid dividends for us. But just allowing it to happen organically is probably the biggest key really, and that just comes from ball movement, staying in the flow, and then see who may have the matchup or the flow. And we've done a good job of recognizing that matchup and the flow, not necessarily just trying to single it out, but when the ball has gone to that guy, that guy takes advantage of being aggressive in that moment.",
+      "verbatim_original_language": "",
+      "start_seconds": 13,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch on the Timberwolves offense: Whenever we have come into the game with the mindset of somebody has to step up and score a lot of points it has not paid dividends. Allowing it to happen organically is the biggest key.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the team's offensive philosophy of allowing players to find their rhythm organically rather than forcing specific scoring roles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "01:13",
+      "summary_phrase": "Managing offensive roles for Karl-Anthony Towns and Jaden McDaniels",
+      "names_mentioned": [
+        "Karl-Anthony Towns",
+        "Jaden McDaniels"
+      ],
+      "excerpt": "now the tension that Karl-Anthony Towns and Jaden McDaniels are getting, it's hard to continually just try to jam",
+      "quote": "Now the tension that Karl-Anthony Towns and Jaden McDaniels are getting, it's hard to continually just try to jam the ball to them and expect the same returns. So, yes, I think it's just the only way we really work for us to respond.",
+      "verbatim_original_language": "",
+      "start_seconds": 73,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch on the offensive challenges for Karl-Anthony Towns and Jaden McDaniels: It is hard to continually just try to jam the ball to them and expect the same returns.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Karl-Anthony Towns",
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch explains the difficulty of forcing the ball to Karl-Anthony Towns and Jaden McDaniels due to the defensive attention they receive.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "01:32",
+      "summary_phrase": "Mike Conley's impact and leadership on the Timberwolves' roster",
+      "names_mentioned": [
+        "Mike Conley"
+      ],
+      "excerpt": "When he goes out there and has a 30-point game against the Clippers, how rewarding is it for you as a coach?",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "I've always been very complimentary of Mike Conley and a believer in him and his game."
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "When he goes out there and has a 30-point game against the Clippers, how rewarding is it for you as a coach? For me, it's rewarding because we win and he plays well, but I'm really proud and happy for him, particularly against a former team. The performance is like that, again, to address your question, we don't expect that every night and to try to replicate that every night would probably not be in the betterment of the team, but staying ready for it and being aggressive, I was really pleased with his defense too, so it was a complete game, not just the end-of-game stuff."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Chris Finch"
+      ],
+      "reporter_split": true,
+      "start_seconds": 92,
+      "end_seconds": 139,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Chris Finch on Mike Conley after his 30 point game: I am really proud and happy for him. We do not expect that every night and to try to replicate that every night would probably not be in the betterment of the team.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mike Conley"
+        ],
+        "teams": [
+          "MIN",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Chris Finch expresses pride in Mike Conley's performance against his former team, the Clippers, while noting it is not a sustainable expectation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "02:29",
+      "summary_phrase": "Jaden McDaniels' defensive growth and on-ball pressure",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "he's winning more matchups in the middle of the floor. He's not letting guys get to spots",
+      "quote": "He's winning more matchups in the middle of the floor. He's not letting guys get to spots where it's hard for him to then be physical with them and win that battle. He's defeating screens, his navigation is a lot better than it ever had been. I think just not wanting to let the team down because everyone else is guarding in a similar way. I also feel that he understands in the playoffs, it was really hard to play him in the playoffs because his defense, so he's bound and determined to make sure that that doesn't happen again. And if he keeps winning those battles in the middle of the floor like that, then he's going to have every chance to play no matter what the series matchup might be.",
+      "verbatim_original_language": "",
+      "start_seconds": 149,
+      "end_seconds": 200,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch on Jaden McDaniels defensive growth: He is winning more matchups in the middle of the floor. He understands in the playoffs it was really hard to play him so he is bound and determined to make sure that does not happen again.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch highlights Jaden McDaniels' defensive growth, noting his improved ability to navigate screens and win matchups in the middle of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "03:24",
+      "summary_phrase": "Timberwolves' resilience and high standards during road games",
+      "names_mentioned": [],
+      "excerpt": "there was a built-in excuse to not play well and they decided to take it",
+      "quote": "There was a built-in excuse to not play well and they decided to take it. And then that's not who we've ever been. And so we challenged them on that level and they recognized right away that we expect to win no matter the circumstances, something we preach all the time. And they changed the complexion of the game immediately, which is what you have to do to give yourself a chance to come back from so many down. But we don't want to, we know people would have probably given us a pass, it would have been a good road trip two out of three, but we have bit higher standards than that right now. And we got to keep winning all these games when they're there to be won.",
+      "verbatim_original_language": "",
+      "start_seconds": 204,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch on the Timberwolves road mentality: There was a built in excuse to not play well and they decided to take it. We have bit higher standards than that right now.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch praises the team for rejecting excuses and maintaining high standards during a recent road game comeback.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "04:45",
+      "summary_phrase": "Coaching staff's creative approach to personnel and player development",
+      "names_mentioned": [],
+      "excerpt": "it's fun and it's not going to lie like it's where you get to be creative in coaching",
+      "quote": "It's fun and it's not going to lie like it's where you get to be creative in coaching. You see the work come to fruition, guys that put in a lot of work with these guys alongside in their player development. Now they get the opportunity to come out there and play, watching them grow, keep pushing them to be aggressive. With Zion in particular, the great example, the first few minutes that he got in this run of games, he just wasn't very aggressive. We know he's a very aggressive player, so getting them to be the best version of themselves in those situations is very rewarding for them and for us, but it's the player puts the work in and we just got to give them the right direction and the encouragement.",
+      "verbatim_original_language": "",
+      "start_seconds": 285,
+      "end_seconds": 337,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch on player development: It is where you get to be creative in coaching. You see the work come to fruition. Getting them to be the best version of themselves in those situations is very rewarding.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the rewarding nature of coaching player development, specifically mentioning Zion's growth in aggressiveness.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Chris Finch",
+      "timestamp": "05:39",
+      "summary_phrase": "Navigating roster health and rotation adjustments",
+      "names_mentioned": [
+        "Dante"
+      ],
+      "excerpt": "things change fast. We have no idea when those guys will exactly be back",
+      "quote": "Things change fast. We have no idea when those guys will exactly be back. We have no idea what the rest of our health will be when they get back. So we just be ready for it when it comes and it'll be a navigation of sorts, we'll have to figure it out, there'll be adjustments, and we'll just make those when we go.",
+      "verbatim_original_language": "",
+      "start_seconds": 339,
+      "end_seconds": 364,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Chris Finch on managing roster health: Things change fast. We have no idea when those guys will exactly be back. It will be a navigation of sorts and we will just make those adjustments when we go.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch notes the uncertainty regarding the return of injured players and the need for the team to remain flexible with rotations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Chris Finch",
+      "timestamp": "06:14",
+      "summary_phrase": "Defensive development of Trey Lyles, Karl-Anthony Towns, and Jonathan Kuminga",
+      "names_mentioned": [
+        "Trey Lyles",
+        "Karl-Anthony Towns",
+        "Jonathan Kuminga"
+      ],
+      "excerpt": "I really think it goes back to the very beginning. It goes back to training camp",
+      "quote": "I really think it goes back to the very beginning. It goes back to September, it goes back to training camp. It goes back to when just the expectation to play defense, guard and win your matchup and execute a game plan and make the extra effort. Our fly around early on was a league, we were solving problems before we had even talked about them. So the anticipation was there, the willingness to cover for each other. I just give credit to to Rudy, to Jaden, and to Anthony in particular, those guys, they know that they had to set the tone. We talked about it preseason when we were meeting before things even, we started practicing, like they have to set the tone defensively and that gave those guys nowhere else to hide.",
+      "verbatim_original_language": "",
+      "start_seconds": 374,
+      "end_seconds": 426,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch on defensive culture: I give credit to Rudy, Jaden, and Anthony in particular. They know they had to set the tone defensively and that gave those guys nowhere else to hide.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Trey Lyles",
+          "Karl-Anthony Towns",
+          "Jonathan Kuminga",
+          "Rudy Gobert",
+          "Jaden McDaniels",
+          "Anthony Edwards"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch credits key players for setting a defensive tone during training camp that established the team's identity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Chris Finch",
+      "timestamp": "07:21",
+      "summary_phrase": "Karl-Anthony Towns' recovery progress and return to basketball activities",
+      "names_mentioned": [
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "it's good to get him out here back to doing basketball things",
+      "quote": "It's good to get him out here back to doing basketball things. He went through a very light, very light parts of practice today, is moving well, is headed in the right direction. No definite answer what when we expect, we are fortunate to have a bunch of days off here like or have between games rather, so we're taking full advantage of that.",
+      "verbatim_original_language": "",
+      "start_seconds": 441,
+      "end_seconds": 466,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 4,
+      "social_post": "Chris Finch on Karl-Anthony Towns injury recovery: It is good to get him out here back to doing basketball things. He went through very light parts of practice today and is headed in the right direction.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch provides an update on Karl-Anthony Towns, noting he has returned to light basketball activities but has no set return date.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Chris Finch",
+      "timestamp": "07:47",
+      "summary_phrase": "Evaluating the performance of Bones and Zion",
+      "names_mentioned": [
+        "Bones",
+        "Zion"
+      ],
+      "excerpt": "he really made a lot of plays to kind of keep us in the game",
+      "quote": "He really made a lot of plays to kind of keep us in the game, whether it be game getting really out of hand, and obviously just making like hustle plays on both ends of the floor, momentum plays, finished extremely well around the rim, made all of his free throws, which is really important when you're trying to come back so far down, you don't have that much margin for error. If he goes three for seven around the seven for seven, you probably don't win that game. So there's just he contributed in so many ways. It was probably the best performance of his career on both ends of the floor, certainly through the amount of time that he was on the floor.",
+      "verbatim_original_language": "",
+      "start_seconds": 467,
+      "end_seconds": 515,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Chris Finch on a standout performance: It was probably the best performance of his career on both ends of the floor. He contributed in so many ways and there was not that much margin for error.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bones",
+          "Zion"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch evaluates the performance of Bones, highlighting his hustle plays and efficiency as critical to the team's comeback victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "GcsF8tilrt4",
+  "url": "https://www.youtube.com/watch?v=GcsF8tilrt4",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-05T20:34:52Z",
+  "duration_seconds": 523,
+  "processed_at": "2026-12-05T21:53:35Z",
+  "run_id": "2026-12-05T2152Z-14utc",
+  "is_one_off": false
+}
