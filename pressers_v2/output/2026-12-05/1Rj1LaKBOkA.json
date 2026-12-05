@@ -1,0 +1,353 @@
+{
+  "video_title": "Lakers Practice Interview 2026-27 Season: Coach JJ Redick, Austin Reaves, Collin Sexton, Adou Thiero",
+  "speakers_seen": [
+    "JJ Redick",
+    "Austin Reaves",
+    "Collin Sexton",
+    "Adou Thiero"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "JJ Redick",
+      "speakers": [],
+      "timestamp": "00:00",
+      "summary_phrase": "JJ Redick on managing player health and practice intensity",
+      "names_mentioned": [],
+      "excerpt": "we held him out of live just as a precaution, but he did everything else.",
+      "quote": "He is doing better. He practiced. We held him out of live just as a precaution, but he did everything else.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 8,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "JJ Redick provides an injury update on a Lakers player, noting he practiced today but was held out of live drills as a precaution.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "JJ Redick provides an update on the health status of an unnamed player during a practice interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "speakers": [],
+      "timestamp": "00:26",
+      "summary_phrase": "JJ Redick on building trust with young players",
+      "names_mentioned": [],
+      "excerpt": "we young players, you go that trust up with the coaching staff and the head coach.",
+      "quote": "You have to go that trust up with the coaching staff and the head coach. He has been good in the stay-readies. That was a very specific sort of matchup. I wanted to have a little more athleticism and physicality out there. We were having trouble containing the ball. Zion being out there, I wanted to be able to just have another body.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JJ Redick explains his rotation decisions, emphasizing the need for more athleticism and physicality to help contain the ball.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "LAL",
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick explains his rotation strategy and the reasoning behind his substitution choices during a recent game against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "JJ Redick",
+      "speakers": [],
+      "timestamp": "01:29",
+      "summary_phrase": "JJ Redick on the Lakers' championship culture",
+      "names_mentioned": [
+        "Zion Williams"
+      ],
+      "excerpt": "They have a championship culture. So regardless of who is in the lineup for them.",
+      "quote": "They have a championship culture. So regardless of who is in the lineup for them, they are going to play to a certain standard and they are a challenge every night. Even right now, it is like we were talking on the plane after the game, you look across the league right now and even the teams that do not have great records, there is a lot of talent. Pelicans the other night, they have talented players. They have Zion Williams. They have a former number one pick. They have a bunch of guys that can score the basketball.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 89,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "JJ Redick says the Pelicans are a talented team despite their record, noting the challenge of facing players like Zion Williamson.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "LAL",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses the talent level of the New Orleans Pelicans and the general competitive nature of the league.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "JJ Redick",
+      "speakers": [],
+      "timestamp": "02:44",
+      "summary_phrase": "JJ Redick on balancing rest and work during travel",
+      "names_mentioned": [],
+      "excerpt": "the rest days are rest days. The work days are get better work days.",
+      "quote": "The two things I told the team this morning when we met in the film room, number one, the rest days are rest days. Number two, the work days are get better work days. And so today was a get better work day. Tomorrow with the travel going east, will be more of a rest day. We are going to have the guys come in and shoot in the morning, but that is about it, just because we have to leave earlier because of the time change and the travel time.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 164,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "JJ Redick outlines the Lakers practice schedule, stressing the importance of balancing rest and work during travel.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick outlines the team schedule and his philosophy on balancing rest and practice intensity during travel.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Austin Reaves",
+      "speakers": [],
+      "timestamp": "06:38",
+      "summary_phrase": "Austin Reaves on using practice time to clean up mistakes",
+      "names_mentioned": [
+        "JJ Redick"
+      ],
+      "excerpt": "gives us an opportunity to be in here and practice and clean some things up.",
+      "quote": "It just gives us an opportunity to be in here and practice and clean some things up. JJ mentioned in film we had some slippage in some areas and try to get back to doing those things well and continue to grow.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 398,
+      "end_seconds": 414,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Austin Reaves says the team is using practice time to clean up some slippage in their execution.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves discusses the team's focus on cleaning up mistakes identified in film study during practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Austin Reaves",
+      "speakers": [],
+      "timestamp": "07:13",
+      "summary_phrase": "Austin Reaves on Adou Thiero's character and potential",
+      "names_mentioned": [
+        "Adou Thiero"
+      ],
+      "excerpt": "if you were to ask me in the summer, I would have said he would probably be",
+      "quote": "If you were to ask me in the summer, I would have said he would probably be a big rotation piece for us. Then kind of had an unfortunate injury and kind of set it back a little bit and then kind of put him in the position that he is now. It is very easy to kind of see it going one way early and then something happening like that and then kind of being in a bad mood and frustrated. He has not shown any of that.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 433,
+      "end_seconds": 467,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Austin Reaves praises Adou Thiero for his character, noting he has not shown any frustration despite an injury setback earlier this season.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Adou Thiero"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Austin Reaves praises Adou Thiero for his character and resilience following an injury that impacted his early season role.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Collin Sexton",
+      "speakers": [],
+      "timestamp": "12:17",
+      "summary_phrase": "Collin Sexton on his work ethic and late-night gym sessions",
+      "names_mentioned": [],
+      "excerpt": "I usually come in here pretty late a lot of times and we had just landed",
+      "quote": "I usually come in here pretty late a lot of times and we had just landed so I needed to come get some shots up. Just try to get my feel back. I remember waking up super early, going to the gym 4:00. So I usually, if I feel like I need to get more shots, then that is what I am going to do. So when I felt like I needed a few more shots after the game the other day and I came in here right when we landed, got some work in and was back here at 10:00.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 737,
+      "end_seconds": 776,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Collin Sexton details his intense work ethic, revealing he went to the gym to get shots up immediately after the team landed from a flight.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Collin Sexton describes his personal routine of getting extra shots up in the gym immediately after team travel.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Collin Sexton",
+      "speakers": [],
+      "timestamp": "14:00",
+      "summary_phrase": "Collin Sexton on his work ethic and drive",
+      "names_mentioned": [
+        "Kobe Bryant"
+      ],
+      "excerpt": "I have a different type of drive even when I was younger.",
+      "quote": "I feel like at the end of the day, I have a different type of drive even when I was younger. I feel like the reason why I am here is from my work ethic that I put in when I was in middle school, high school and even just growing up. My dad and my parent and my mom, they instill hard work and at the end of the day if you want something in life you have to go get it. Nothing is going to be earned and I always have that chip on my shoulder whenever I am working out.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 840,
+      "end_seconds": 880,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Collin Sexton credits his parents for instilling a hard work ethic in him, saying he still plays with a chip on his shoulder.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Collin Sexton reflects on the work ethic instilled in him by his parents and his drive to succeed.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Adou Thiero",
+      "speakers": [],
+      "timestamp": "19:04",
+      "summary_phrase": "Adou Thiero on finding out he was in the rotation",
+      "names_mentioned": [
+        "JJ Redick"
+      ],
+      "excerpt": "probably a minute before I checked in the game.",
+      "quote": "Probably a minute before I checked in the game. He just asked me if I was ready to go, ready to, you know, summon the game. I was like, yeah. So, I hopped right up, you know, started warming up and everything and then got out there.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 1144,
+      "end_seconds": 1162,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Adou Thiero says he found out he was entering the rotation just a minute before he checked into the game.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Adou Thiero recounts the moment JJ Redick informed him he would be entering the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Adou Thiero",
+      "speakers": [],
+      "timestamp": "20:41",
+      "summary_phrase": "Adou Thiero on the pressure of playing for a contending team",
+      "names_mentioned": [],
+      "excerpt": "this is a different environment for sure, so having to go into that game with the crowd",
+      "quote": "This is a different environment for sure, so having to go into that game with the crowd into it and everything and going to execute what we need to do as a team, you know, that definitely puts a lot of pressure on me. So I feel like that pressure from last year is nothing like, you know, the pressure now. So it is a lot easier. Now I am more comfortable with what we are doing and everything too, so I am just able to go out there and do what the team needs.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 1241,
+      "end_seconds": 1278,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Adou Thiero discusses the pressure of playing for a contender, saying he feels more comfortable in his role now than he did last year.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Adou Thiero discusses his increased comfort level and how he handles the pressure of playing for a contending team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "1Rj1LaKBOkA",
+  "url": "https://www.youtube.com/watch?v=1Rj1LaKBOkA",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-05T02:56:44Z",
+  "duration_seconds": 1468,
+  "processed_at": "2026-12-05T04:10:03Z",
+  "run_id": "2026-12-05-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

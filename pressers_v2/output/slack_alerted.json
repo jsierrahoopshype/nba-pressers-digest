@@ -3223,6 +3223,38 @@
   }
  },
  "pending": {
+  "-4Epm0YUJFM": {
+   "channel": "Atlanta Hawks",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-05",
+   "is_one_off": false,
+   "queued_at": "2026-12-05T04:10:03Z",
+   "run_id": "2026-12-05-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-05",
+   "speaker": "Quin Snyder",
+   "title": "Hawks vs. 76ers Postgame Press Conference: Head Coach Quin Snyder",
+   "top_quote": "I think collectively there is a lot of pride in that being who we want to be. To say something, you want an identity that is really about what you do. Those guys were committed to it, helping each other. The effort for one thing, it really begins there. The fact that they are connected as a group means that if we are in rotation situations, or really more than anything the defensive glass, those are the things that push it to that level.",
+   "video_id": "-4Epm0YUJFM"
+  },
+  "1Rj1LaKBOkA": {
+   "channel": "Los Angeles Lakers",
+   "clip_count": 10,
+   "content_type": "presser",
+   "date": "2026-12-05",
+   "is_one_off": false,
+   "queued_at": "2026-12-05T04:10:03Z",
+   "run_id": "2026-12-05-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-05",
+   "speaker": "JJ Redick",
+   "title": "Lakers Practice Interview 2026-27 Season: Coach JJ Redick, Austin Reaves, Collin Sexton, Adou Thiero",
+   "top_quote": "He is doing better. He practiced. We held him out of live just as a precaution, but he did everything else.",
+   "video_id": "1Rj1LaKBOkA"
+  },
   "7SUOs8HLfUo": {
    "channel": "Minnesota Timberwolves",
    "clip_count": 7,
@@ -3366,6 +3398,22 @@
    "title": "Myles Turner Postgame Media Availability | 11.23.26",
    "top_quote": "There's really no words for it. It's a testament to a lot of hard work and just a lot of patience and just me being myself. There's no question I've been struggling a bit to start the season, but to have a breakthrough like tonight was really big for my confidence and just a reminder of who I am in this league and what my strengths are.",
    "video_id": "rbN1OSgh3vo"
+  },
+  "sCzHEouTeTA": {
+   "channel": "Sacramento Kings",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-05",
+   "is_one_off": false,
+   "queued_at": "2026-12-05T04:10:03Z",
+   "run_id": "2026-12-05-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-05",
+   "speaker": "Deuce Mason",
+   "title": "How can Kings spark turnaround amid NBA-worst season start? | NBC Sports CA",
+   "top_quote": "It's been an eventful stretch for the Sacramento Kings. They're sitting with the worst record in the NBA, 2 and 19, and they just had a December coaching change. Doug Christie is out, Mike Woodson has been elevated to the interim head coach, and one word has been most prominent coming from the Kings, including Mike Woodson and Kings GM Scott Perry. That's accountability. This is Deuce's Deep Dive.",
+   "video_id": "sCzHEouTeTA"
   },
   "tEWB4xc9VeQ": {
    "channel": "Houston Rockets",

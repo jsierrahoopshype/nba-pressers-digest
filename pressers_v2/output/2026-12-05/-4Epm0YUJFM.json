@@ -1,0 +1,247 @@
+{
+  "video_title": "Hawks vs. 76ers Postgame Press Conference: Head Coach Quin Snyder",
+  "speakers_seen": [
+    "Quin Snyder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:47",
+      "summary_phrase": "Quin Snyder on the Hawks' fourth-quarter defensive intensity",
+      "names_mentioned": [],
+      "excerpt": "I think collectively there is a lot of pride in that being who we want to be.",
+      "quote": "I think collectively there is a lot of pride in that being who we want to be. To say something, you want an identity that is really about what you do. Those guys were committed to it, helping each other. The effort for one thing, it really begins there. The fact that they are connected as a group means that if we are in rotation situations, or really more than anything the defensive glass, those are the things that push it to that level.",
+      "text_blocks": [],
+      "start_seconds": 47,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quin Snyder says the Hawks are building a defensive identity based on collective effort and pride in their rotation and rebounding.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Quin Snyder discusses the Atlanta Hawks defensive identity and effort during their postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Quin Snyder",
+      "timestamp": "01:54",
+      "summary_phrase": "Quin Snyder on the importance of team rebounding",
+      "names_mentioned": [],
+      "excerpt": "That is something we have to do collectively, a gang rebound.",
+      "quote": "That is something we have to do collectively, a gang rebound. I feel like in the first half we could not turn the ball over. They were getting out and we knew they convert as well as anybody in the league. There were some specific things when we got in the lane we did not have as much poise, but I thought they sped us up and we eventually had more composure and were able to make better decisions.",
+      "text_blocks": [],
+      "start_seconds": 114,
+      "end_seconds": 144,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quin Snyder on the Hawks needing a gang rebound approach to limit transition opportunities for the 76ers.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Quin Snyder explains the importance of team rebounding and composure against the Philadelphia 76ers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Quin Snyder",
+      "timestamp": "03:12",
+      "summary_phrase": "Quin Snyder on Aaron Holiday's impact off the bench",
+      "names_mentioned": [
+        "Aaron Holiday"
+      ],
+      "excerpt": "How important is that to have a guy on your bench to be able to come in?",
+      "quote": "Not only myself and the coaching staff, but his teammates have that level of confidence in him. We were trying to do some things for him, but at the same time, guys having to feel that he has got it going and looking for him. We saw guys screening for him, a lot of those things just to give him an advantage. He has got great feel for the game, whether it is getting in the lane, he is elusive. He is shooting off closeouts even when he is contested, and that is really good to see.",
+      "text_blocks": [],
+      "start_seconds": 192,
+      "end_seconds": 229,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Quin Snyder credits Aaron Holiday for his impact off the bench noting that his teammates have full confidence in him to make plays.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aaron Holiday"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Quin Snyder praises Aaron Holiday for his impact off the bench and the confidence his teammates have in him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Quin Snyder",
+      "timestamp": "04:25",
+      "summary_phrase": "Quin Snyder on Zaccharie Risacher guarding LeBron James",
+      "names_mentioned": [
+        "LeBron James",
+        "Zaccharie Risacher"
+      ],
+      "excerpt": "How much of a boost does it give you to have a rookie willing to embrace such a challenge?",
+      "quote": "It is not easy, obviously. I think he is competitive. Sometimes your motor, especially for a guy with a motor, you can get going too fast. I thought he was disciplined, which is really hard to do, particularly against prime. He is not afraid, and when you see him play, he lifts guys. He is able to make plays that you do not really even see happening and all of a sudden he has done something that impacts the game. He is lifting each other up.",
+      "text_blocks": [],
+      "start_seconds": 265,
+      "end_seconds": 298,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Quin Snyder praises Zaccharie Risacher for his discipline and competitive motor while guarding LeBron James.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zaccharie Risacher",
+          "LeBron James"
+        ],
+        "teams": [
+          "ATL",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder evaluates Zaccharie Risacher's defensive performance while guarding LeBron James.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Quin Snyder",
+      "timestamp": "05:24",
+      "summary_phrase": "Quin Snyder on the team's defensive effort against the 76ers",
+      "names_mentioned": [
+        "Tyrese Maxey",
+        "Jalen Brunson"
+      ],
+      "excerpt": "I am really proud of our team and the things that we did tonight.",
+      "quote": "I am really proud of our team and the things that we did tonight. Those are the things we have to do to be successful. They are clutch for a reason. If we get in a half-court game and go toe-to-toe with a team like that, it is hard, no matter how well we are playing. But if we defend and keep running and try to play to our strengths, it feels different. Defending down the stretch is as important as anything.",
+      "text_blocks": [],
+      "start_seconds": 324,
+      "end_seconds": 356,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quin Snyder emphasizes that defending down the stretch was the key to the Hawks success against the 76ers.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Quin Snyder reflects on the team's defensive effort and strategy against the Philadelphia 76ers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Quin Snyder",
+      "timestamp": "07:05",
+      "summary_phrase": "Quin Snyder on managing Jalen Johnson's foul trouble",
+      "names_mentioned": [
+        "Jalen Johnson"
+      ],
+      "excerpt": "You try to get lucky, so you make a decision.",
+      "quote": "You try to get lucky, so you make a decision. If it works out, you made a good decision, and if it does not, you made a bad decision. So you just do the best you can. With Jalen, that is something we talked about. The biggest thing with him is if you are in foul trouble, learning how to play with that is important and learning how to continue to defend when you are in foul trouble is the most important thing.",
+      "text_blocks": [],
+      "start_seconds": 425,
+      "end_seconds": 457,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quin Snyder on Jalen Johnson navigating foul trouble and the importance of learning how to defend while managing personal fouls.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Johnson"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Quin Snyder discusses the challenges of managing Jalen Johnson while he is in foul trouble.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Quin Snyder",
+      "timestamp": "10:10",
+      "summary_phrase": "Quin Snyder on Dalton Knecht's development as a rookie",
+      "names_mentioned": [
+        "Dalton Knecht"
+      ],
+      "excerpt": "First of all, let me say that I love what he is doing.",
+      "quote": "First of all, let me say that I love what he is doing. You try to remind yourself not just that he is a rookie, but he is 19. He is so fast and we want to use his speed, and that makes it even more challenging for him to change speeds and make reads. I think he is doing that. There is going to be times where those reads get harder, but he has got great vision. To the extent that he is thinking about other guys on the floor, that helps our team.",
+      "text_blocks": [],
+      "start_seconds": 610,
+      "end_seconds": 647,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Quin Snyder on Dalton Knecht's development as a rookie noting his speed and vision are key assets for the team.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dalton Knecht"
+        ],
+        "teams": [
+          "ATL",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder shares his thoughts on the development and performance of rookie Dalton Knecht.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "-4Epm0YUJFM",
+  "url": "https://www.youtube.com/watch?v=-4Epm0YUJFM",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-05T03:23:27Z",
+  "duration_seconds": 733,
+  "processed_at": "2026-12-05T04:09:56Z",
+  "run_id": "2026-12-05-overnight",
+  "is_one_off": false
+}
