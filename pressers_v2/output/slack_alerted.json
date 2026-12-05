@@ -349,11 +349,23 @@
    "run_id": "2026-11-26-overnight",
    "slot_date": "2026-11-26"
   },
+  "6AWSzUzOKUU": {
+   "at": "2026-12-05T18:09:15Z",
+   "quote": "cam thomas got a job again i was at the jazz game the other day he played like eight minutes off the bench for the jazz he got good money you can take that he got to get some buckets one way or the ot",
+   "run_id": "2026-12-05-overnight",
+   "slot_date": "2026-12-05"
+  },
   "6AuTtU2ywOs": {
    "at": "2026-11-25T20:00:32Z",
    "quote": "everybody thinks he doesn t shoot he s not going to score so i thought it was going to be easy he gave me problems he made me look really bad",
    "run_id": "2026-11-25-overnight",
    "slot_date": "2026-11-25"
+  },
+  "6Ba88rddI8w": {
+   "at": "2026-12-05T18:09:15Z",
+   "quote": "going back to last year i think stephen curry and dylan windler both but stephen curry just because you asked i think he s done a phenomenal job of putting the work in first and foremost in season out",
+   "run_id": "2026-12-05-overnight",
+   "slot_date": "2026-12-05"
   },
   "6Q6pbv0daLs": {
    "at": "2026-11-22T09:45:01Z",
@@ -938,6 +950,12 @@
    "quote": "i thought we got good looks i just feel like they weren t falling i thought we played hard the whole game we got open shots sometimes they just don t fall and that s just part of it",
    "run_id": "2026-12-03T1632Z-14utc",
    "slot_date": "2026-12-03"
+  },
+  "KKhK_CAmZaQ": {
+   "at": "2026-12-05T18:09:15Z",
+   "quote": "we know that the kroenke family they operate their teams with restraint due to spending i say their teams you can look across the nhl the mls the nba he just bought the los angeles angels i assume tha",
+   "run_id": "2026-12-05-overnight",
+   "slot_date": "2026-12-05"
   },
   "KQNHb_2IUtM": {
    "at": "2026-11-27T19:31:16Z",
@@ -1829,6 +1847,12 @@
    "run_id": "2026-11-24-overnight",
    "slot_date": "2026-11-24"
   },
+  "agN3WOe0EIg": {
+   "at": "2026-12-05T18:09:15Z",
+   "quote": "you only can play one american in the last eight minutes of the game so it s you javale and brandon brandon goodwin yeah he s good",
+   "run_id": "2026-12-05-overnight",
+   "slot_date": "2026-12-05"
+  },
   "ajTb5c4BrIU": {
    "at": "2026-11-28T09:34:15Z",
    "quote": "so many positives tonight obviously having nurk back was nice and i thought the guys competed late game execution was poor and we gave into physicality we didn t change ends gave up too many layups to",
@@ -2705,6 +2729,12 @@
    "run_id": "2026-12-02T1605Z-20utc",
    "slot_date": "2026-12-01"
   },
+  "rJrFtWHtWM4": {
+   "at": "2026-12-05T18:09:15Z",
+   "quote": "i mean i say doug christie was relieved i think that has multiple connotations probably but he was relieved of his duties yesterday i hope in a sense i know it guts him and you know doug i know doug a",
+   "run_id": "2026-12-05-overnight",
+   "slot_date": "2026-12-05"
+  },
   "rNJJaDVpLWc": {
    "at": "2026-11-24T01:39:45Z",
    "quote": "i think it would be fun to play with steve nash i d love those steve nash teams all i know is the best lob thrower andre miller and it s not even close it s like a chess match you throw a punch and he",
@@ -2896,6 +2926,12 @@
    "quote": "just our connectiveness offensively defensively being on the string on both ends whether that was in our off ball defense which is pretty phenomenal tonight probably one of our better games having a l",
    "run_id": "2026-12-03T2032Z-20utc",
    "slot_date": "2026-12-03"
+  },
+  "uq1w5_dTizw": {
+   "at": "2026-12-05T18:09:15Z",
+   "quote": "we don t expect him to grab 10 rebounds a game but if he does that just shows his involvement all around the floor we already know he can make shots we already know he can playmake we already know he ",
+   "run_id": "2026-12-05-overnight",
+   "slot_date": "2026-12-05"
   },
   "v6InE_GUg_4": {
    "at": "2026-12-03T20:35:17Z",
@@ -3109,37 +3145,6 @@
   }
  },
  "pending": {
-  "6AWSzUzOKUU": {
-   "channel": "Sactown Sports 1140",
-   "clip_count": 9,
-   "content_type": "oneoff",
-   "date": "2026-12-04",
-   "is_one_off": true,
-   "queued_at": "2026-12-05T18:09:15Z",
-   "run_id": "2026-12-05-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-05",
-   "speaker": "Anthony Slater",
-   "title": "Anthony Slater Discusses His Report on the Sacramento Kings Dysfunction",
-   "top_quote": "Cam Thomas got a job again. I was at the Jazz game the other day. He played like eight minutes off the bench for the Jazz. He got good money. You can take that. He got to get some buckets one way or the other. He needs to score. Kings have the 30th ranked offense in the league. They need to score.",
-   "video_id": "6AWSzUzOKUU"
-  },
-  "6Ba88rddI8w": {
-   "channel": "San Antonio Spurs",
-   "clip_count": 6,
-   "content_type": "presser",
-   "date": "2026-12-05",
-   "is_one_off": false,
-   "queued_at": "2026-12-05T18:09:15Z",
-   "run_id": "2026-12-05-overnight",
-   "run_slot": "overnight",
-   "single_speaker": true,
-   "slot_date": "2026-12-05",
-   "speaker": "Mitch Johnson",
-   "title": "Mitch Johnson on Spurs Advancing to NBA Cup Semifinals",
-   "top_quote": "Going back to last year, I think Stephen Curry and Dylan Windler, both, but Stephen Curry just because you asked, I think he's done a phenomenal job of putting the work in first and foremost. In season, out of season, the amount of time that he's put into it. I think he's been maniacal on his mechanics, just in terms of shooting the same shot every way and the consistency of it. A big thing that sometimes gets overlooked, or at least not discussed enough in this league, is understanding where your shots come from. That's part individual, that's part collective, that's part your teammates and your coaches as well. When you have an expectation of where your shots come from over time, to be able to anticipate and prepare for your shots maybe before they get there because you know the spots in these offenses, I think it goes a long way for a young player who's developing.",
-   "video_id": "6Ba88rddI8w"
-  },
   "7SUOs8HLfUo": {
    "channel": "Minnesota Timberwolves",
    "clip_count": 7,
@@ -3171,21 +3176,6 @@
    "title": "Taylor Jenkins Postgame Press Conference | 11.23.26",
    "top_quote": "It was great to see our guys put 48 minutes together. I mean, you think you look at the start of the first quarter and the start of the third quarter, we didn't get off to the right starts both quarters there, but our guys just were resilient all night. Obviously, we had a tough one against them in our first game back in Milwaukee, and this was going to be a tough one again. The physicality, obviously, Barnes, heck of a player. I thought we did a great job throughout the game just trying to make him take tough shots, but he's hard to shut down. I thought our rotations, for the most part, were really good, and then just trying to keep them off the boards. I mean, they had 31 second-chance points in the first game. We talked about it at halftime, 14 for the game, that's a big deciding factor.",
    "video_id": "HPcUSVAXQS8"
-  },
-  "KKhK_CAmZaQ": {
-   "channel": "NBA on ESPN",
-   "clip_count": 20,
-   "content_type": "oneoff",
-   "date": "2026-12-05",
-   "is_one_off": true,
-   "queued_at": "2026-12-05T18:09:15Z",
-   "run_id": "2026-12-05-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-05",
-   "speaker": "Brian Windhorst",
-   "title": "Nuggets Possible Trade Deadline Sellers?",
-   "top_quote": "We know that the Kroenke family, they operate their teams with restraint due to spending. I say their teams, you can look across the NHL, the MLS, the NBA. He just bought the Los Angeles Angels. I assume that's the way it'll be for them, Arsenal, Nuggets, Avalanche, what have you. It's the way they operate. They don't do, there's no aprons in other sports, but they wouldn't do it anyway. So they're in the second apron, okay. They have exactly one tradable first-round pick, and that's the pick that they got for trading Peyton Watson to Cleveland.",
-   "video_id": "KKhK_CAmZaQ"
   },
   "KyaBRQEOrY4": {
    "channel": "Cleveland Cavaliers",
@@ -3251,21 +3241,6 @@
    "top_quote": "Jalen, you look, this Pelicans team wouldn't go away. They had a season-high 67 bench points. How were you guys able to lock in and get this one done in overtime? We just had to stay locked in defensively. That's where a lot of our lapses was. It's tough, it's a road game, they're at home. A lot of teams play better when they're at home, and they came out and put out a fight. You can't come out here and just relax. You got to come out and play hard, so that's what we did.",
    "video_id": "UQChnqoeqn8"
   },
-  "agN3WOe0EIg": {
-   "channel": "D'Angelo Russell",
-   "clip_count": 5,
-   "content_type": "oneoff",
-   "date": "2026-12-03",
-   "is_one_off": true,
-   "queued_at": "2026-12-05T18:09:15Z",
-   "run_id": "2026-12-05-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-05",
-   "speaker": "Dion Waiters",
-   "title": "They Weren't Ready For Me in China",
-   "top_quote": "You only can play one American in the last eight minutes of the game. So it's you, JaVale, and Brandon. Brandon Goodwin, yeah, he's good.",
-   "video_id": "agN3WOe0EIg"
-  },
   "cTpWrWnx7to": {
    "channel": "Minnesota Timberwolves",
    "clip_count": 7,
@@ -3298,21 +3273,6 @@
    "top_quote": "He's become much more consistent as a player, not nearly the number of highs and lows. Just a lot of highs. And when something does happen that isn't the greatest thing, he recovers very quickly. It's a maturity thing. He's a great kid. I know his family, I know his dad, and he really wants it bad. By wanting it, he wants to be as good a player as he can be to help his team. He's gained the trust of our veteran players because of how hard he goes, he plays to his strengths, they know what they can expect from him, and they know that he will be there for them.",
    "video_id": "ecLl-7vJcjY"
   },
-  "rJrFtWHtWM4": {
-   "channel": "Sactown Sports 1140",
-   "clip_count": 11,
-   "content_type": "oneoff",
-   "date": "2026-12-04",
-   "is_one_off": true,
-   "queued_at": "2026-12-05T18:09:15Z",
-   "run_id": "2026-12-05-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-05",
-   "speaker": "Carmichael Dave",
-   "title": "Sam Amick on Sacramento Kings head coaching options & mounting front office pressure",
-   "top_quote": "I mean I say Doug Christie was relieved, I think that has multiple connotations probably, but he was relieved of his duties yesterday. I hope in a sense, I know it guts him, and you know Doug, I know Doug, and I think the audience is tired of media members talking about how great of a guy he is, but he is a great guy. But I hope there is a bit of relief here too. I hope Doug takes his beautiful wife and goes to an island somewhere and walks around in bare feet and drinks something with an umbrella or eats whatever health food he is going to eat. Yeah I did. I don't know where to take it other than like you said, I mean two and 19, doesn't matter how popular the coach is with the fan base, the results matter. And I don't know man, it's obviously messy. Coaching changes are always fascinating because you make that choice that seemed inevitable, but do we think it's going to actually give this team a bump? I would be pretty surprised if it does.",
-   "video_id": "rJrFtWHtWM4"
-  },
   "rbN1OSgh3vo": {
    "channel": "Milwaukee Bucks",
    "clip_count": 5,
@@ -3344,22 +3304,6 @@
    "title": "Houston Rockets Postgame: Kevin Durant talks big fourth quarter and win",
    "top_quote": "No, I mean you look at our team. That was our 18th game of the year. They looking at our stats and seeing guys stepping up knocking down shots. You see other teams give up easy shots to try to stop guys in the paint or stop me on a pick and roll. So I felt like they just tried to play solid defense tonight and they did a good job of switching up coverages throughout the possession which threw us off a bit. But I think we got our rhythm.",
    "video_id": "tEWB4xc9VeQ"
-  },
-  "uq1w5_dTizw": {
-   "channel": "San Antonio Spurs",
-   "clip_count": 6,
-   "content_type": "presser",
-   "date": "2026-12-05",
-   "is_one_off": false,
-   "queued_at": "2026-12-05T18:09:15Z",
-   "run_id": "2026-12-05-overnight",
-   "run_slot": "overnight",
-   "single_speaker": true,
-   "slot_date": "2026-12-05",
-   "speaker": "Victor Wembanyama",
-   "title": "Victor Wembanyama on the Spurs Having Multiple Big Contributions vs. Dallas",
-   "top_quote": "We don't expect him to grab 10 rebounds a game, but if he does, that just shows his involvement all around the floor. We already know he can make shots, we already know he can playmake, we already know he can get downhill. But if he's controlling the offense like this, we're going to be hard to beat.",
-   "video_id": "uq1w5_dTizw"
   },
   "vmYnUII1ti4": {
    "channel": "Houston Rockets",
