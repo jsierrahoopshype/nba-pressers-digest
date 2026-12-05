@@ -1,0 +1,168 @@
+{
+  "video_title": "De'Aaron Fox on Being What the Team Needs and Stepping Up To Challenges",
+  "speakers_seen": [
+    "De'Aaron Fox"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "De'Aaron Fox",
+      "timestamp": "00:36",
+      "summary_phrase": "De'Aaron Fox on the growing chemistry of the Kings' starting lineup",
+      "names_mentioned": [],
+      "excerpt": "you definitely see the chemistry building in those five guys being on the court",
+      "quote": "I think just how smooth it's flowing. Obviously, with our five stars, we didn't play a lot together last year, the playoffs we started to play together, but you definitely see the chemistry building in those five guys being on the court for an extended period of time. We knew that would happen. All of us were here last year, but just didn't get a lot of minutes on the court together, but we knew that we would continue to get better together.",
+      "verbatim_original_language": "",
+      "start_seconds": 36,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "De'Aaron Fox says the chemistry among the Kings starting five is growing as they spend more time on the court together. He notes that the group did not get many minutes as a unit last season but is now finding a rhythm.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "De'Aaron Fox discusses the developing chemistry of the Kings' starting lineup after playing more minutes together.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "De'Aaron Fox",
+      "timestamp": "01:12",
+      "summary_phrase": "De'Aaron Fox on the Kings' ideal version of their three-guard lineup",
+      "names_mentioned": [],
+      "excerpt": "whenever we're able to do that, and the ball is moving, that's the best version of us",
+      "quote": "That's the goal. You want to all make sure we're playing at a high level at the same time, at the right time. Whenever we're able to do that, and the ball is moving, guys being able to get downhill, get out in transition, that's the best version of us.",
+      "verbatim_original_language": "",
+      "start_seconds": 72,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "De'Aaron Fox on the Kings three guard lineup: When the ball is moving and guys are getting downhill and out in transition that is the best version of us.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "De'Aaron Fox describes the ideal offensive performance for the Kings' three-guard lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "De'Aaron Fox",
+      "timestamp": "01:37",
+      "summary_phrase": "De'Aaron Fox on the difficulty of beating the Kings when they are clicking",
+      "names_mentioned": [],
+      "excerpt": "it feels like it's hard to beat us",
+      "quote": "I feel like it's hard to beat us. We're able to go on runs, and even when teams go on runs, we feel like we have an answer for it. That's when we get up by 15, 16, 17 points, and just being able to try to be able to sustain that over the course of a game, it's a long game, it's definitely tough, but that's what's made us good this past year in court.",
+      "verbatim_original_language": "",
+      "start_seconds": 97,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "De'Aaron Fox believes the Kings are hard to beat when they are clicking because they have an answer for every opposing run. He says the challenge is sustaining that level of play over the course of a full game.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "De'Aaron Fox explains why the Kings are difficult to defeat when they are playing at their best.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "De'Aaron Fox",
+      "timestamp": "02:03",
+      "summary_phrase": "De'Aaron Fox on his willingness to take a backseat as a scorer",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "Domantas Sabonis"
+      ],
+      "excerpt": "I know what it's got to be. I'm not oblivious to what goes on in the NBA",
+      "quote": "I'm taking less shots than I have since my first or second year. But I know what it was when I got here, not playing with Vic, and then we draft Domantas Sabonis. I know what it's got to be. I'm not oblivious to what goes on in the NBA. I've been doing it for 10 years and I'm not stupid. I try to be what we need, sometimes it's scoring, sometimes getting guys involved, being able to wreak havoc on defense, whatever it is, and try to do that at a high level and be efficient in it. That's a new thing for me, but I'm willing to step up to any challenge that I'm presented.",
+      "verbatim_original_language": "",
+      "start_seconds": 123,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "De'Aaron Fox on his lower shot volume: I am not oblivious to what goes on in the NBA. I try to be what we need. Sometimes it is scoring, sometimes getting guys involved. I am willing to step up to any challenge that I am presented.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Domantas Sabonis"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "De'Aaron Fox explains his willingness to reduce his shot volume to accommodate his teammates and the team's needs.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "De'Aaron Fox",
+      "timestamp": "04:00",
+      "summary_phrase": "De'Aaron Fox on adjusting to a lower shot volume in the modern NBA",
+      "names_mentioned": [],
+      "excerpt": "there's no excuse because I've been in position where I've taken 15 of 22 shots per game",
+      "quote": "There's no excuse because I've been in position where I've taken 15 of 22 shots per game in my career. It's being a professional. You play the cards that you're dealt. We are a good team, and it just doesn't make sense even in my head for me to shoot 20 times a game. For me to take less shots, I need to be better and make the shots that I'm given.",
+      "verbatim_original_language": "",
+      "start_seconds": 240,
+      "end_seconds": 268,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "De'Aaron Fox says it does not make sense for him to shoot 20 times a game given the current Kings roster. He adds that he needs to be better and make the shots he is given to be a professional.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "De'Aaron Fox reflects on the professional adjustment required to maintain efficiency with fewer shot attempts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "KVedcfJ6A5s",
+  "url": "https://www.youtube.com/watch?v=KVedcfJ6A5s",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-05T08:01:25Z",
+  "duration_seconds": 281,
+  "processed_at": "2026-12-05T08:27:00Z",
+  "run_id": "2026-12-05-overnight",
+  "is_one_off": false
+}
