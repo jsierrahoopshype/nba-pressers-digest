@@ -1,0 +1,262 @@
+{
+  "video_title": "Mitch Johnson Looks Ahead to Spurs at Mavericks NBA Cup Quarterfinals Matchup",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:05",
+      "summary_phrase": "Tobias's progress and potential debut timeline",
+      "names_mentioned": [
+        "Tobias"
+      ],
+      "excerpt": "very pleased with the progression. He's obviously participating in quite a bit now on the court",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Mitch with Tobias working out with the Austin guys and then I guess he had full participation today."
+        },
+        {
+          "speaker": "Mitch Johnson",
+          "text": "Is there a firm target date for him to make his debut? No firm target date, but again, very pleased with the progression. He's obviously participating in quite a bit now on the court and so just continuing to see how he feels as he continues to go through what it's like to play a game. It's tough. You got to get healthy, then once you get healthy you got to get in shape, but unfortunately getting in shape doesn't get you ready to play a game."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Mitch Johnson"
+      ],
+      "reporter_split": true,
+      "start_seconds": 5,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says there is no firm target date for a debut yet, but he is pleased with the progress. He notes that getting healthy is only the first step and getting back into game shape is a separate challenge.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tobias"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson provides an update on the recovery and potential debut timeline for Tobias.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:10",
+      "summary_phrase": "The significance of the first game with stakes",
+      "names_mentioned": [],
+      "excerpt": "it was the first time that we experienced playing a game that had more stakes than just one of the 82",
+      "quote": "I think it was the first time that we experienced playing a game that had more stakes than just one of the 82, which is obviously very important and you play great teams and get great players every night, but it was the first game that had parameters on the result other than just going towards the standings.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the NBA Cup experience: It was the first time the team played a game with parameters on the result beyond just the standard 82 game standings.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the unique experience of playing in a high-stakes NBA Cup game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:12",
+      "summary_phrase": "Cooper Flagg's rapid development and work ethic",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "he's a rare talent and obviously he works his butt off",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You got to see Cooper Flagg's very first NBA game in this building about 100 games ago."
+        },
+        {
+          "speaker": "Mitch Johnson",
+          "text": "How much progression do you think there's been with him in that amount of time? Quite a bit. Yeah, he's a rare talent and obviously he works his butt off. You can tell just by how he competes on the court during games, but then also just his progression at a young age before he even got to this league and then getting to this league and what he's done since he's gotten here. That's again some of those very unique combinations of God-given talent and then the work ethic that goes with it. So he's flying in terms of his progression and capabilities."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Mitch Johnson"
+      ],
+      "reporter_split": true,
+      "start_seconds": 132,
+      "end_seconds": 179,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Mitch Johnson on Cooper Flagg: He is a rare talent who works his butt off. Johnson says Flagg has a unique combination of God given talent and work ethic and is flying in terms of his progression.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "SAS",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson comments on the rapid professional development and work ethic of Cooper Flagg.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:14",
+      "summary_phrase": "Spurs' defensive identity and ball movement strategy",
+      "names_mentioned": [
+        "Kyrie Irving",
+        "Cooper Flagg"
+      ],
+      "excerpt": "the brand that Dusty has implemented is quite clear regardless of who's on the court for them",
+      "quote": "When you play teams multiple times, especially in the Western Conference, season's so long unless you play them in a very congested part of the schedule or maybe a small percentage, you're going to get different versions of the teams. The brand that Dusty has implemented is quite clear regardless of who's on the court for them. They're very active defensively, try to turn you over and very disruptive and then obviously offensively they do a great job of moving the ball and playing together and they do a good job of getting Kyrie Irving and Cooper Flagg into some spots on the floor and being able to take advantage of their skill sets.",
+      "text_blocks": [],
+      "start_seconds": 194,
+      "end_seconds": 238,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the Mavericks: The brand Dusty has implemented is clear. They are very active defensively and do a great job of moving the ball and getting Kyrie Irving and Cooper Flagg into their spots.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kyrie Irving",
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "SAS",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson analyzes the defensive and offensive strategies employed by the Mavericks under coach Dusty.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "04:10",
+      "summary_phrase": "Reflecting on Richard Sherman's Hall of Fame nomination",
+      "names_mentioned": [
+        "Richard Sherman",
+        "Sean Kemp",
+        "Gary Payton"
+      ],
+      "excerpt": "he used to play pickup basketball with us when he was about to be an incoming freshman at Stanford",
+      "quote": "You're close with Richard Sherman. Just your thoughts about him being able to get the nomination in his first year? He used to play pickup basketball with us when he was about to be an incoming freshman at Stanford. So to think about that and now see what he's been able to do, and obviously in Seattle for the city that I was from and the organization that I grew up around, just quite remarkable and still being able to be at the forefront of the NFL and the football just in terms of all he's still giving to the sport as an analyst. You can tell he still has quite a passion to educate and help the guys that are still playing, so happy for him and well deserved and well earned.",
+      "text_blocks": [],
+      "start_seconds": 250,
+      "end_seconds": 301,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Mitch Johnson reflects on Richard Sherman's Hall of Fame nomination: It is quite remarkable to see what he has been able to do. Johnson recalls playing pickup basketball with Sherman when he was an incoming freshman at Stanford.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Richard Sherman"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson shares his thoughts on Richard Sherman receiving a Hall of Fame nomination.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "05:32",
+      "summary_phrase": "Remembering the golden era of Seattle basketball",
+      "names_mentioned": [
+        "Shawn Kemp",
+        "Gary Payton"
+      ],
+      "excerpt": "probably the golden era of Seattle basketball in those mid-90s with Shawn Kemp, Gary Payton",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Shawn Kemp, like I said, Shawn Kemp is also nominated."
+        },
+        {
+          "speaker": "Mitch Johnson",
+          "text": "Just your thoughts about the Rain Man finally getting his justice? Yeah, I mean in my lifetime, probably the golden era of Seattle basketball in those mid-90s with Shawn Kemp, Gary Payton, and the Detlef Schrempf and that crew. So some very fond memories as a kid and being able to watch this league in our city. So I don't know if I can say anything else but very fond memories of that."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Mitch Johnson"
+      ],
+      "reporter_split": true,
+      "start_seconds": 332,
+      "end_seconds": 364,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Mitch Johnson on the mid 90s Sonics: It was the golden era of Seattle basketball. He says he has very fond memories of watching that team with Shawn Kemp, Gary Payton, and Detlef Schrempf.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shawn Kemp",
+          "Gary Payton",
+          "Detlef Schrempf"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on his childhood memories of watching the Seattle SuperSonics during the mid-90s.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "rzuBiEHlupk",
+  "url": "https://www.youtube.com/watch?v=rzuBiEHlupk",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-05T02:22:45Z",
+  "duration_seconds": 376,
+  "processed_at": "2026-12-05T02:26:34Z",
+  "run_id": "2026-12-05T0225Z-20utc",
+  "is_one_off": false
+}

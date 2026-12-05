@@ -1,0 +1,698 @@
+{
+  "video_title": "Steve Kerr, Warriors discuss Steph Curry’s return to practice | NBC Sports BA",
+  "speakers_seen": [
+    "Steve Kerr",
+    "Gary Payton II",
+    "Gui Santos"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Steve Kerr",
+      "timestamp": "00:02",
+      "summary_phrase": "Steve Kerr on Steph Curry's return to practice",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "He came out of it fine and we will do it again tomorrow.",
+      "quote": "We had a good practice. He came out of it fine and we will do it again tomorrow. Tomorrow will be more thorough up and down scrimmage. Today we did controlled scrimmage stuff, but tomorrow will be more taxing, but he came out of everything well today.",
+      "verbatim_original_language": "",
+      "start_seconds": 2,
+      "end_seconds": 20,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Steve Kerr says Steph Curry looked good in practice today and will participate in a more thorough scrimmage tomorrow as he works toward his return",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Steve Kerr provides an update on Stephen Curry following his return to practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Steve Kerr",
+      "timestamp": "00:57",
+      "summary_phrase": "Steve Kerr on the Draymond Green and Trayce Jackson-Davis pairing",
+      "names_mentioned": [
+        "Draymond Green",
+        "Trayce Jackson-Davis",
+        "Steph Curry"
+      ],
+      "excerpt": "Everything looks different with Steph. It hasn't been great. I love the concept of it.",
+      "quote": "Everything looks different with Steph, so we have to start with that. It hasn't been great. I love the concept of it, putting Draymond on the best offensive player on the wing and then having Trayce Jackson-Davis to protect the rim. But so far the defense has not been great. We are getting blitzed out of the gate and the momentum has not gone our way to start games. We are considering everything, but obviously Steph has a way of offsetting a lot of different things. We may continue to start that way, we may not, we haven't decided yet.",
+      "verbatim_original_language": "",
+      "start_seconds": 57,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 4,
+      "social_post": "Steve Kerr admits the Draymond Green and Trayce Jackson-Davis pairing has not been great defensively so far and says the team is considering all options for the starting lineup",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Draymond Green",
+          "Trayce Jackson-Davis",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions",
+          "teammates"
+        ],
+        "context": "Steve Kerr discusses the defensive struggles and potential lineup changes involving Draymond Green and Trayce Jackson-Davis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Steve Kerr",
+      "timestamp": "01:45",
+      "summary_phrase": "Steve Kerr on Klay Thompson passing Ray Allen on the three-point list",
+      "names_mentioned": [
+        "Klay Thompson",
+        "Ray Allen"
+      ],
+      "excerpt": "Really happy for Klay. He is playing really well this year.",
+      "quote": "Really happy for Klay. He is playing really well this year. He seems to be in a good groove and having fun, and it's quite a milestone to pass Ray Allen. So, thrilled for him.",
+      "verbatim_original_language": "",
+      "start_seconds": 105,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Steve Kerr on Klay Thompson passing Ray Allen on the all-time three-point list: He is playing really well this year and seems to be in a good groove",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Klay Thompson",
+          "Ray Allen"
+        ],
+        "teams": [
+          "GSW",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Steve Kerr reacts to Klay Thompson passing Ray Allen on the all-time three-point list.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Steve Kerr",
+      "timestamp": "02:14",
+      "summary_phrase": "Steve Kerr on the legacy of Steph Curry, Klay Thompson, and James Harden",
+      "names_mentioned": [
+        "Steph Curry",
+        "Klay Thompson",
+        "James Harden",
+        "Reggie Miller",
+        "Ray Allen"
+      ],
+      "excerpt": "It talks a lot about their longevity, their commitment to the craft, shooting the ball.",
+      "quote": "For those three guys in particular, Steph, Klay, and James Harden, it talks a lot about their longevity, their commitment to the craft, shooting the ball, and speaks to the style of play. They have all not only played in the modern three-point era, but they helped forge it. All three of them are just elite three-point shooters. Both Steph and James shooting a ton of them off the dribble, off high screen and roll, they kind of changed the way a lot of people looked at the three-point shot. And then Klay, same thing with the off-ball stuff, pin-down threes. There weren't a ton of pin-down threes 20 years ago and Klay kind of changed that. You think more about Reggie Miller, Rip Hamilton, guys coming off pin-downs and shooting 17-footers. So the three guys at the top of the list helped shape the modern game and also forged just incredible careers for themselves.",
+      "verbatim_original_language": "",
+      "start_seconds": 134,
+      "end_seconds": 194,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Steve Kerr reflects on the legacy of Steph Curry, Klay Thompson, and James Harden: They have all not only played in the modern three-point era, but they helped forge it",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry",
+          "Klay Thompson",
+          "James Harden"
+        ],
+        "teams": [
+          "GSW",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Steve Kerr reflects on the historical impact and longevity of Stephen Curry, Klay Thompson, and James Harden.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Steve Kerr",
+      "timestamp": "04:38",
+      "summary_phrase": "Steve Kerr on Andrew Wiggins playing through injury",
+      "names_mentioned": [
+        "Andrew Wiggins"
+      ],
+      "excerpt": "Andrew has been awesome just playing through the injury.",
+      "quote": "Andrew has been awesome just playing through the injury. At a time when we had to have him with all the other injuries that we have, and he has been really effective as a crasher, back-cutter, defender. He is a really good kind of jack-of-all-trades player who brings energy and life every single game.",
+      "verbatim_original_language": "",
+      "start_seconds": 278,
+      "end_seconds": 299,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Steve Kerr praises Andrew Wiggins for playing through injury: He has been really effective as a crasher, back-cutter, and defender",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Andrew Wiggins"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Steve Kerr praises Andrew Wiggins for his contributions while playing through an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Steve Kerr",
+      "timestamp": "05:16",
+      "summary_phrase": "Steve Kerr on the team's initial faith in Charles Bassey",
+      "names_mentioned": [
+        "Charles Bassey"
+      ],
+      "excerpt": "I didn't realize he had the touch that he had around the basket.",
+      "quote": "At the end of last year when we got him, I think he was coming off a 10-day contract in Boston. And when we got him, I didn't realize he had the touch that he had around the basket. And so he played some important minutes for us late last year and really impressed us. And a great kid, great young guy, been through a lot, bounced around, and everybody instantly liked him. So we, the whole staff, really wanted him back this last summer. And he came in and had a really good camp and proved that that was not a fluke, what he did at the end of last year. And I think he's really finding his way in a consistent manner this year, where he knows that he's an effective player in this league and he can be one night after night.",
+      "verbatim_original_language": "",
+      "start_seconds": 316,
+      "end_seconds": 372,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Steve Kerr on Charles Bassey: I didn't realize he had the touch that he had around the basket. The whole staff really wanted him back this summer",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Charles Bassey"
+        ],
+        "teams": [
+          "GSW",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Steve Kerr discusses the team's initial interest and development of Charles Bassey.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Steve Kerr",
+      "timestamp": "07:14",
+      "summary_phrase": "Steve Kerr on Charles Bassey's role and development",
+      "names_mentioned": [
+        "Charles Bassey",
+        "Draymond Green"
+      ],
+      "excerpt": "We want to see him continuing to crash.",
+      "quote": "That's all part of being in the rotation for the first time. You're going to have good nights and bad nights and you have to learn from everything. You have to lean into the stuff you do well. In his case, he's a really good offensive rebounder, really good finisher around the rim. So we want to see him continuing to crash. The last couple games he hasn't had offensive rebounds. We have to think about, is that lineup related, or is that just we're spreading him too thin? As you said, you had the turnovers, but that's going to happen. But are we better off playing him with four spacers so that he can be a dive man and have plenty of space to finish? And then the decisions will be a lot easier. Or if we're playing him with Draymond the game is going to be a little more crowded. So all of these things factor in for him and for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 434,
+      "end_seconds": 497,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Steve Kerr discusses the challenges of integrating Charles Bassey into the rotation and the spacing issues when playing him alongside Draymond Green",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Charles Bassey",
+          "Draymond Green"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Steve Kerr explains the factors involved in managing Charles Bassey's role and rotation minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Steve Kerr",
+      "timestamp": "08:55",
+      "summary_phrase": "Steve Kerr on the team's community service commitment",
+      "names_mentioned": [
+        "Gary Payton II",
+        "Steph Curry"
+      ],
+      "excerpt": "We don't always know we're going to have a couple of days.",
+      "quote": "We don't always know we're going to have a couple of days. I mean we just made the decision a few days ago to give them both days off. But we go through this from the beginning of the year. We do have designated days off and our community service people will connect with the players and designate different days where they will go out and be in the community, be at schools, do the types of things that Gary and Steph did the last two days. And it's something we're very proud of, the community commitment and connection. Obviously we want to win games and win championships, but being part of the community is a huge part of the Warriors brand and who we want to be.",
+      "verbatim_original_language": "",
+      "start_seconds": 535,
+      "end_seconds": 584,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Steve Kerr on the Warriors community commitment: Being part of the community is a huge part of the Warriors brand and who we want to be",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Gary Payton II",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr discusses the importance of the team's community service initiatives.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Gary Payton II",
+      "timestamp": "09:44",
+      "summary_phrase": "Gary Payton II on Steph Curry's return to practice",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "That he's playing probably the next game, I think.",
+      "quote": "That he's playing probably the next game, I think.",
+      "verbatim_original_language": "",
+      "start_seconds": 584,
+      "end_seconds": 589,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 4,
+      "social_post": "Gary Payton II expects Steph Curry to be back for the next game",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Gary Payton II shares his expectation regarding Stephen Curry's return to game action.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Gary Payton II",
+      "timestamp": "10:32",
+      "summary_phrase": "Gary Payton II on the impact of Steph Curry's return",
+      "names_mentioned": [
+        "Steph Curry",
+        "Andrew Wiggins"
+      ],
+      "excerpt": "It's unfortunately it's Andrew, so it's night and day. He moves the defense.",
+      "quote": "It's unfortunately it's Andrew, so it's night and day. He moves the defense. It's gravity. With him on the court, with him off the court, there's no gravity. So it's the night and day team with him and night and day team without him. So it's just the nature of it and the nature of having him as what he does and what he brings to the court. So with him, of course, more things open up than they will be when they're when he's not.",
+      "verbatim_original_language": "",
+      "start_seconds": 632,
+      "end_seconds": 665,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Gary Payton II on the impact of Steph Curry: It is night and day with him and night and day without him. He moves the defense. It is gravity",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry",
+          "Andrew Wiggins"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Gary Payton II describes the impact of Stephen Curry's presence on the team's offensive spacing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Gary Payton II",
+      "timestamp": "11:06",
+      "summary_phrase": "Gary Payton II on Steph Curry's vocal presence on the bench",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "You see him he's engaged, you know he's happy for guys.",
+      "quote": "You see him he's engaged, you know he's happy for guys. He comes in and he, you know, he teaches and see what he sees from the from the bench and he vocalizes it, you know, in huddles and what not. So, you know, it's just him being him, a coach when he has to be a coach.",
+      "verbatim_original_language": "",
+      "start_seconds": 666,
+      "end_seconds": 688,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Gary Payton II on Steph Curry on the bench: He teaches and he vocalizes what he sees. It is just him being him, a coach when he has to be a coach",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Gary Payton II comments on Stephen Curry's vocal leadership and engagement while sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Gary Payton II",
+      "timestamp": "11:37",
+      "summary_phrase": "Gary Payton II on the team's community service efforts",
+      "names_mentioned": [
+        "Steph Curry",
+        "Gary Payton II"
+      ],
+      "excerpt": "Anytime we can give back, you know, not on court, give back to community.",
+      "quote": "Anytime we can give back, you know, not on court, give back to community that he's been doing, you know, his whole career here. And of course when I can do it, you know, everything that Oakland gave, has done and and gave to me, you know, growing up and what not and being able to play here. So anytime we get a chance to, I know I know we will.",
+      "verbatim_original_language": "",
+      "start_seconds": 697,
+      "end_seconds": 724,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Gary Payton II on giving back to the community: Everything that Oakland gave and has done for me growing up, anytime we get a chance to give back, I know we will",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Gary Payton II discusses the importance of the team's community outreach efforts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Gary Payton II",
+      "timestamp": "12:05",
+      "summary_phrase": "Gary Payton II on Andrew Wiggins playing through injury",
+      "names_mentioned": [
+        "Andrew Wiggins"
+      ],
+      "excerpt": "There's nothing wrong with your legs, I'm pretty sure he can still go.",
+      "quote": "I know, you know, young guy, young young tendons. They you know, he his tendons grow differently than others. So, you know, there's nothing wrong with your legs, I'm pretty sure he can still go.",
+      "verbatim_original_language": "",
+      "start_seconds": 725,
+      "end_seconds": 738,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Gary Payton II on Andrew Wiggins playing through injury: He is a young guy, young tendons. They grow differently than others. There is nothing wrong with his legs",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Andrew Wiggins"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Gary Payton II comments on Andrew Wiggins' ability to play through his current injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Gary Payton II",
+      "timestamp": "12:28",
+      "summary_phrase": "Gary Payton II on the value of practice time",
+      "names_mentioned": [],
+      "excerpt": "Just to get back to, you know, our normal basis and what we was learning in training camp.",
+      "quote": "Just to get back to, you know, our normal basis and what we was learning in training camp and what not, and getting everybody a couple more days to get their legs under them. So it's it's good, unless, you know, unless you're playing.",
+      "verbatim_original_language": "",
+      "start_seconds": 748,
+      "end_seconds": 765,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Gary Payton II on the value of practice time: It is good to get back to our normal basis and what we were learning in training camp",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Gary Payton II discusses the benefits of having practice time to recover.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Gui Santos",
+      "timestamp": "12:46",
+      "summary_phrase": "Gui Santos on Steph Curry's return to practice",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "Steph look like Steph, you know. He was he was looking good.",
+      "quote": "Steph look like Steph, you know. He was he was looking good. He was moving well, you know. You have that one when you you're getting back, you know, for us, for us practice back. So he was really, you know, really enjoying and looking good out there.",
+      "verbatim_original_language": "",
+      "start_seconds": 766,
+      "end_seconds": 784,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Gui Santos on Steph Curry returning to practice: Steph looked like Steph. He was moving well and really enjoying it",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Gui Santos shares his observations of Stephen Curry's movement during practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Gui Santos",
+      "timestamp": "13:12",
+      "summary_phrase": "Gui Santos on the benefit of practice days",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "It's great for the body, you know. It's great.",
+      "quote": "It's great for the body, you know. It's great. When you play a lot of games in a row and you just be like play, day off, play, play, play, day off, so it's kind of tiring and for the mind this break is great, especially when you know that Steph going to be back soon it's even better.",
+      "verbatim_original_language": "",
+      "start_seconds": 792,
+      "end_seconds": 815,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Gui Santos on the team's practice break: It is great for the body and the mind, especially when you know Steph is going to be back soon",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Gui Santos discusses the physical and mental benefits of the team's practice schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Gui Santos",
+      "timestamp": "14:40",
+      "summary_phrase": "Gui Santos on the support from Brazil and Nigeria",
+      "names_mentioned": [
+        "Charles Bassey"
+      ],
+      "excerpt": "It's amazing, you know, because when you look to the whole Brazilian community and you see everybody supporting you.",
+      "quote": "It's amazing, you know, because when you look to the whole Brazilian community and you see everybody supporting you. I bet that Bassey, you know, he's being through the same thing with the people from Nigeria. So it's great and also the biggest thing is the the kids there see you as example. They want to be like you, they they see you here and they say like, oh, it's possible, you know. I play I play my whole, you know, I never play in in in America before I got to the G League and NBA. So they see that's possible to make the NBA coming from Brazil. So I think the main thing for us is show that for you to achieve to, you know, be a NBA player, to got here where we are right now, we just got to work hard and you just got to be a great person, you know.",
+      "verbatim_original_language": "",
+      "start_seconds": 880,
+      "end_seconds": 940,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Gui Santos on representing Brazil in the NBA: The kids see you as an example. They see that it is possible to make the NBA coming from Brazil",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Charles Bassey"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Gui Santos discusses the importance of representing Brazil and Nigeria in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Gui Santos",
+      "timestamp": "16:14",
+      "summary_phrase": "Gui Santos on the growth of basketball in Brazil",
+      "names_mentioned": [],
+      "excerpt": "Definitely it's growing and I would see the NBA is big part of that.",
+      "quote": "Definitely it's growing and I would see the NBA is big part of that, you know. The NBA is making basketball grow a lot in Brazil, I'll say. Maybe the only basketball player like from Brazil in NBA right now, it's one thing that is good but also it's not the best, you know, because I wish that we have more players here. There was a time that we had 9 to 12 players playing NBA from Brazil. And now they see me here and just me as example, so that helps a little bit more, you know, like people to watch basketball.",
+      "verbatim_original_language": "",
+      "start_seconds": 974,
+      "end_seconds": 1014,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Gui Santos on the growth of basketball in Brazil: The NBA is making basketball grow a lot in Brazil. I wish we had more players here",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Gui Santos reflects on the growth of basketball in Brazil and his role as a representative.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Gui Santos",
+      "timestamp": "17:39",
+      "summary_phrase": "Gui Santos on Jimmy Butler's social media activity",
+      "names_mentioned": [
+        "Jimmy Butler",
+        "Steph Curry",
+        "Bill"
+      ],
+      "excerpt": "He been using the AI a lot this this last year.",
+      "quote": "Yes, yes, we always, not just that, but I would say like the other day I saw a post of him, Mel, and Bill. They were like in the high school team, right? So yeah, he been using the AI a lot this this last year. He just draw everything for Steph and was drawing on the board like pass to Steph, you know. So that was easy easy work for him, but, you know, he's a great guy to be around. He's like always bringing a great vibe. Even when he's not on a court with us, he find a way to help us.",
+      "verbatim_original_language": "",
+      "start_seconds": 1059,
+      "end_seconds": 1099,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Gui Santos on Steph Curry's AI usage: He has been using the AI a lot this last year. He was drawing on the board like pass to Steph. That was easy work for him",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Gui Santos discusses how the team uses technology and humor to stay connected.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 20,
+      "speaker": "Gui Santos",
+      "timestamp": "19:07",
+      "summary_phrase": "Gui Santos on playing against Steph Curry in practice",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "The fact that you have Steph around you, make everything easier for you.",
+      "quote": "It's easier, you know, like I always say that, but the fact that you have Steph around you, make everything easier for you. Either like today we were playing against him, so, you know, I was in the opposite side. That was not easy, it was more, you know, harder to guard him and everything, but just to have him there and you got the confidence in the whole team that, you know, like our, I would say like this, our hero is coming back, you know. So that's how how we see him.",
+      "verbatim_original_language": "",
+      "start_seconds": 1147,
+      "end_seconds": 1183,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Gui Santos on practicing against Steph Curry: It was harder to guard him, but just to have him there gives the whole team confidence that our hero is coming back",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Gui Santos describes the experience of practicing against Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "9-jvLdncrOQ",
+  "url": "https://www.youtube.com/watch?v=9-jvLdncrOQ",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-04T22:58:43Z",
+  "duration_seconds": 1189,
+  "processed_at": "2026-12-05T02:26:52Z",
+  "run_id": "2026-12-05T0225Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

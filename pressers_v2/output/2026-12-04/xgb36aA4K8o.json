@@ -1,0 +1,376 @@
+{
+  "video_title": "Media Availability (12/4/26) | LA Clippers",
+  "speakers_seen": [
+    "Tyronn Lue",
+    "Rui Hachimura",
+    "Terance Mann"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:00",
+      "summary_phrase": "Tyronn Lue on Clippers' recurring third-quarter struggles",
+      "names_mentioned": [],
+      "excerpt": "we just got to be better coming out in the third quarters",
+      "quote": "We just got to be better coming out in the third quarters. We build up these leads, we play good basketball, we put ourselves in position to win a game, and then we come out in the third quarters and just not have a good quarter.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 18,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tyronn Lue says the Clippers need to be better coming out of halftime as third quarter struggles continue to hurt the team all season long",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue discusses the team's recurring struggles during the third quarter of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:35",
+      "summary_phrase": "Tyronn Lue on potential lineup changes to boost energy",
+      "names_mentioned": [],
+      "excerpt": "if we got to sub early, we got to start somebody else different in the third quarter",
+      "quote": "If we got to sub early, we got to start somebody else different in the third quarter, just to bring in some energy and juice. We need to do that because I feel bad for our players. They put us in position to win games and the third quarters have been hurting us all season long.",
+      "text_blocks": [],
+      "start_seconds": 35,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Tyronn Lue is considering lineup changes to start the third quarter to bring more energy and juice to the team",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tyronn Lue considers making lineup changes to start the third quarter to improve team energy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyronn Lue",
+      "timestamp": "01:04",
+      "summary_phrase": "Tyronn Lue on defensive adjustments against James Harden",
+      "names_mentioned": [
+        "James Harden"
+      ],
+      "excerpt": "teams are adjusting more so not leaving his body, staying with him so he's not getting open shots",
+      "quote": "Teams are adjusting more so not leaving his body, staying with him so he's not getting open shots and things like that. The offense creates the shots, and he's not really an ISO player or pick-and-roll player, so the team is standing next to him and closer to him, it's hard for him to get shots off in the second half.",
+      "text_blocks": [],
+      "start_seconds": 64,
+      "end_seconds": 87,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tyronn Lue explains that teams are playing tighter defense on James Harden to prevent him from getting open shots in the second half",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "James Harden"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue explains how opposing teams are adjusting their defensive coverage against James Harden.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyronn Lue",
+      "timestamp": "02:51",
+      "summary_phrase": "Tyronn Lue on players who provide energy off the bench",
+      "names_mentioned": [
+        "Isaiah Hartenstein",
+        "Avery Bradley"
+      ],
+      "excerpt": "Isaiah Hartenstein, Avery Bradley, those guys, and usually that's how it is, guys come off the bench",
+      "quote": "Isaiah Hartenstein, Avery Bradley, those guys, and usually that's how it is, guys come off the bench, you be the ones that bring all the energy. But in that third quarter, it's just disappointing how we come out time and time again, so we got to do something different.",
+      "text_blocks": [],
+      "start_seconds": 171,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyronn Lue says it is disappointing how the team comes out in the third quarter and admits they have to do something different",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Isaiah Hartenstein",
+          "Avery Bradley"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tyronn Lue discusses the role of bench players in providing energy to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rui Hachimura",
+      "timestamp": "03:10",
+      "summary_phrase": "Rui Hachimura on his hamstring injury against the Suns",
+      "names_mentioned": [],
+      "excerpt": "during the game against the Suns, I just extend my leg and hamstring, I think I hurt myself",
+      "quote": "During the game against the Suns, I just extend my leg and hamstring, I think I hurt myself. But yeah, I'll be fine.",
+      "text_blocks": [],
+      "start_seconds": 190,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Rui Hachimura confirms he hurt his hamstring during the game against the Suns but says he will be fine",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC",
+          "PHX"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rui Hachimura explains how he sustained a hamstring injury during a game against the Phoenix Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Rui Hachimura",
+      "timestamp": "04:13",
+      "summary_phrase": "Rui Hachimura on the need for a consistent second-half mindset",
+      "names_mentioned": [],
+      "excerpt": "our mindset should be the second half is start 0-0 again",
+      "quote": "Our mindset should be the second half is start 0-0 again. I think that's the mindset that we need and that when we did that, we won those games. So we got to keep just keep building and be consistent.",
+      "text_blocks": [],
+      "start_seconds": 253,
+      "end_seconds": 268,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rui Hachimura says the team needs to adopt a mindset that the second half is a fresh start at 0-0 to regain consistency",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Rui Hachimura discusses the importance of maintaining a consistent mindset when starting the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Rui Hachimura",
+      "timestamp": "05:32",
+      "summary_phrase": "Rui Hachimura on adapting to the team's offensive flow",
+      "names_mentioned": [],
+      "excerpt": "basketball is a sport where the flow goes up and down",
+      "quote": "Basketball is a sport where the flow goes up and down. In the middle of that, reading the flow is something I'm good at, so I think about that and talk to the coach, and I want to play more in that flow. Sometimes it's not about set plays, and doing that helps me get into a rhythm.",
+      "text_blocks": [],
+      "start_seconds": 332,
+      "end_seconds": 354,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rui Hachimura says he wants to play more in the flow of the game rather than relying strictly on set plays to find his rhythm",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Rui Hachimura talks about his ability to read the flow of the game and his communication with the coach.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Rui Hachimura",
+      "timestamp": "07:03",
+      "summary_phrase": "Rui Hachimura on the team's defensive focus",
+      "names_mentioned": [],
+      "excerpt": "for me, I think it's defense, we focus on the defense now",
+      "quote": "For me, I think it's defense, we focus on the defense now. Our pick-and-roll defense is not good right now. We are all over the place, so we have to organize. We do a lot of walk-through and we go through a lot of stuff, but in the game, we hesitate. We have to be more clear and we have to be able to execute whatever we do.",
+      "text_blocks": [],
+      "start_seconds": 423,
+      "end_seconds": 449,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Rui Hachimura admits the team is all over the place defensively and needs to be more organized and clear in their execution",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Rui Hachimura addresses the team's current struggles with defensive execution and pick-and-roll coverage.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Terance Mann",
+      "timestamp": "09:49",
+      "summary_phrase": "Terance Mann on his role as a young player",
+      "names_mentioned": [],
+      "excerpt": "I feel like it's something that being young, I'm able to bring to the table immediately",
+      "quote": "I feel like it's something that being young, I'm able to bring to the table immediately, so I'm ready. It's something that I've improved on throughout the years, and I feel like it's something I'll do pretty well.",
+      "text_blocks": [],
+      "start_seconds": 589,
+      "end_seconds": 604,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Terance Mann says he is ready to bring energy to the table as a young player",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Terance Mann reflects on his development as a young player and the skills he brings to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Terance Mann",
+      "timestamp": "10:18",
+      "summary_phrase": "Terance Mann on staying ready for playing opportunities",
+      "names_mentioned": [],
+      "excerpt": "I just got to stay ready, the coaches help us a lot",
+      "quote": "I just got to stay ready, the coaches help us a lot, whether it's working out on off days just to stay conditioned, working on our game, just to make sure that when our opportunity comes, we're sharp and we're ready to go. And then it's our responsibility to go out there and try to do a good job.",
+      "text_blocks": [],
+      "start_seconds": 618,
+      "end_seconds": 641,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Terance Mann discusses the importance of staying conditioned and sharp on off days to be ready when his number is called",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Terance Mann discusses the importance of staying conditioned and ready for playing opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Terance Mann",
+      "timestamp": "10:53",
+      "summary_phrase": "Terance Mann on making a positive impact on the floor",
+      "names_mentioned": [],
+      "excerpt": "being able to play and try to make a positive impact",
+      "quote": "Being able to play and try to make a positive impact, whether trying to make my teammates better on offense or bringing energy on defense. At the end of the day, our goal is to try to win games, so anything that I can do out there to achieve that is something I'm trying to do every time.",
+      "text_blocks": [],
+      "start_seconds": 653,
+      "end_seconds": 675,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Terance Mann says his goal is to make a positive impact by making teammates better and bringing defensive energy",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Terance Mann describes his focus on making a positive impact through defense and playmaking.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Terance Mann",
+      "timestamp": "11:21",
+      "summary_phrase": "Terance Mann on learning from crucial game errors",
+      "names_mentioned": [],
+      "excerpt": "I feel like I made a few crucial errors in the clutch moments",
+      "quote": "I feel like I made a few crucial errors in the clutch moments. I feel like I just got to slow down and try to slow down the game, make better decisions, and be more sound. It's something that I'm going to learn from, watch film with the coaches, and improve.",
+      "text_blocks": [],
+      "start_seconds": 681,
+      "end_seconds": 701,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Terance Mann admits he made crucial errors in clutch moments and needs to slow down the game to make better decisions",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Terance Mann reflects on his recent performance and the need to improve his decision-making in clutch moments.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "xgb36aA4K8o",
+  "url": "https://www.youtube.com/watch?v=xgb36aA4K8o",
+  "channel_team": "LA Clippers",
+  "published": "2026-12-05T00:16:40Z",
+  "duration_seconds": 758,
+  "processed_at": "2026-12-05T02:26:41Z",
+  "run_id": "2026-12-05T0225Z-20utc",
+  "is_one_off": false
+}

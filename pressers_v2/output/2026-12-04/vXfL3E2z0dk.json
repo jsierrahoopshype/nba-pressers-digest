@@ -1,0 +1,315 @@
+{
+  "video_title": "Dillon Brooks Practice Media Availability | 12-4-26",
+  "speakers_seen": [
+    "Dillon Brooks"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dillon Brooks",
+      "timestamp": "00:16",
+      "summary_phrase": "Dillon Brooks on the impact of recent roster trades",
+      "names_mentioned": [],
+      "excerpt": "Ultimately with trades we hope when a player leaves from us that they do the best.",
+      "quote": "I think overall, that trades and all that is a touchy subject. But you know what the part of the game, it happens and you know ultimately with trades we hope when a player leaves from us that they do the best, they are in a better position and they are able to excel.",
+      "verbatim_original_language": "",
+      "start_seconds": 16,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Dillon Brooks on recent roster moves: Trades are a touchy subject but it is part of the game and you hope players end up in a better position where they are able to excel.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Dillon Brooks discusses his perspective on how players handle being traded during his media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dillon Brooks",
+      "timestamp": "01:00",
+      "summary_phrase": "Dillon Brooks on the team's need for unselfish play",
+      "names_mentioned": [],
+      "excerpt": "Just trying to be unselfish as possible, trying to create that dialogue so people can understand.",
+      "quote": "Just trying to be unselfish as possible, trying to create that dialogue so people can understand or us three or all of us, all four, understand how we can win games, how we can affect the game and you know it just didn't come together.",
+      "verbatim_original_language": "",
+      "start_seconds": 60,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dillon Brooks says the team is still working on creating the right dialogue to understand how to win games and affect the game together.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dillon Brooks talks about the team's need to improve communication and unselfish play to win games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dillon Brooks",
+      "timestamp": "01:31",
+      "summary_phrase": "Dillon Brooks on the value of a vocal, defensive-minded guard",
+      "names_mentioned": [],
+      "excerpt": "He's vocal, he understands the game, playing for a long time like you said and he's a dog.",
+      "quote": "He's vocal, he understands the game, playing for a long time like you said and he's a dog. We need that. We need a dog, we need a guard that's going to come out there and control the pace, the defense as well and you know I think overall with our team he's going to be a good piece.",
+      "verbatim_original_language": "",
+      "start_seconds": 91,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Dillon Brooks on the team's new addition: We need a dog. We need a guard that is going to come out there and control the pace and the defense.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dillon Brooks describes the value of a new defensive-minded guard joining the Phoenix Suns roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dillon Brooks",
+      "timestamp": "02:12",
+      "summary_phrase": "Dillon Brooks on the team's need to improve transition defense",
+      "names_mentioned": [],
+      "excerpt": "He's led the league in steals a couple years, high two steals a game.",
+      "quote": "He's led the league in steals a couple years, high two steals a game. That's what kind of we've been missing with stealing the basketball. We were like top five last year and now we're like on the bottom half, so I feel like with him you're going to have that piece and you know our transition is going to be great. He's quick, he's fast and he's confident in his game.",
+      "verbatim_original_language": "",
+      "start_seconds": 132,
+      "end_seconds": 160,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dillon Brooks believes the team's transition defense will improve with their new addition, noting they have fallen to the bottom half of the league in steals.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dillon Brooks explains how a new teammate's defensive skills will help the team's transition defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dillon Brooks",
+      "timestamp": "03:09",
+      "summary_phrase": "Dillon Brooks on his process for integrating new teammates",
+      "names_mentioned": [],
+      "excerpt": "I try to make the first call, talk to them, welcome him with open arms.",
+      "quote": "I try to make the first call, talk to them, welcome him with open arms, try to get in the gym, stuff like that and then ultimately you know just hang out, get to know somebody because you know once you get to know somebody at their core, most of the time they'll do anything for you and likewise, vice versa.",
+      "verbatim_original_language": "",
+      "start_seconds": 189,
+      "end_seconds": 212,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Dillon Brooks on integrating new teammates: I try to make the first call, welcome them with open arms, and get to know them at their core so we can do anything for each other.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dillon Brooks explains his personal process for welcoming and integrating new players into the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dillon Brooks",
+      "timestamp": "04:22",
+      "summary_phrase": "Dillon Brooks on the team's lack of a definitive offensive identity",
+      "names_mentioned": [],
+      "excerpt": "We didn't have a definitive answer to figure out how to attack it.",
+      "quote": "We didn't have a definitive answer to figure out how to attack it and you know if you don't have a definitive answer you're going to have to make changes.",
+      "verbatim_original_language": "",
+      "start_seconds": 262,
+      "end_seconds": 274,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Dillon Brooks admits the team lacked a definitive offensive identity: If you don't have a definitive answer to figure out how to attack, you are going to have to make changes.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dillon Brooks reflects on the team's struggle to find an offensive identity and the potential need for changes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dillon Brooks",
+      "timestamp": "04:56",
+      "summary_phrase": "Dillon Brooks on the potential of young players on the roster",
+      "names_mentioned": [],
+      "excerpt": "There's a lot of potential, promising young player who can make a lot of things happen.",
+      "quote": "There's a lot of potential, promising young player who can make a lot of things happen on the basketball court and you know it's like I said before, it's part of the game. It's a sad thing but you know in this NBA there's always trying to get better each and every day.",
+      "verbatim_original_language": "",
+      "start_seconds": 296,
+      "end_seconds": 316,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dillon Brooks on the young players on the roster: There is a lot of potential, but in this NBA there is always an effort to get better each and every day.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dillon Brooks comments on the potential of young players on the roster amidst team changes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Dillon Brooks",
+      "timestamp": "06:05",
+      "summary_phrase": "Dillon Brooks on the importance of being coachable",
+      "names_mentioned": [],
+      "excerpt": "Being positive, being coachable as well when you get to your new team.",
+      "quote": "Being positive, being coachable as well when you get to your new team and you know ultimately just working on your game so there's no excuses for when you step on that floor.",
+      "verbatim_original_language": "",
+      "start_seconds": 365,
+      "end_seconds": 378,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Dillon Brooks says the key for players joining a new team is being positive, coachable, and working on their game so there are no excuses when they step on the floor.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dillon Brooks discusses the importance of being coachable and maintaining a positive attitude for new players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Dillon Brooks",
+      "timestamp": "06:34",
+      "summary_phrase": "Dillon Brooks on the team's plug-and-play roster philosophy",
+      "names_mentioned": [],
+      "excerpt": "It's plug and play, so he's a good enough basketball player to understand.",
+      "quote": "It's plug and play, so he's a good enough basketball player to understand like you have a lot of same plays as other teams, so he'll catch it quick and then you know play free and play your game and you know we'll figure it out.",
+      "verbatim_original_language": "",
+      "start_seconds": 394,
+      "end_seconds": 412,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dillon Brooks on the team's plug and play philosophy: He is a good enough basketball player to understand that you have a lot of the same plays as other teams, so he will catch on quick.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dillon Brooks explains the team's plug-and-play philosophy regarding new players adjusting to the system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Dillon Brooks",
+      "timestamp": "07:11",
+      "summary_phrase": "Dillon Brooks on his evolving role and recent shooting success",
+      "names_mentioned": [],
+      "excerpt": "I guess I kind of slowed my way into trying to figure out what my role was.",
+      "quote": "I guess I kind of slowed my way into trying to figure out what my role was, how I can affect the game in different ways than just scoring and now you know found that rhythm, I found that flow and now I'm back to making shots.",
+      "verbatim_original_language": "",
+      "start_seconds": 431,
+      "end_seconds": 449,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Dillon Brooks on his recent performance: I slowed down to figure out how I can affect the game in ways other than just scoring, and now I have found that rhythm and I am back to making shots.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dillon Brooks describes how he has adjusted his role and found his rhythm in recent games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "vXfL3E2z0dk",
+  "url": "https://www.youtube.com/watch?v=vXfL3E2z0dk",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-04T22:07:37Z",
+  "duration_seconds": 458,
+  "processed_at": "2026-12-05T02:26:50Z",
+  "run_id": "2026-12-05T0225Z-20utc",
+  "is_one_off": false
+}
