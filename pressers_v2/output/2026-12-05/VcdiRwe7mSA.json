@@ -1,0 +1,208 @@
+{
+  "video_title": "Daniel Gafford Postgame Interview | Dallas Mavericks vs. San Antonio Spurs",
+  "speakers_seen": [
+    "Daniel Gafford"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Daniel Gafford",
+      "timestamp": "00:00",
+      "summary_phrase": "Daniel Gafford on his defensive effort and rebounding improvements",
+      "names_mentioned": [],
+      "excerpt": "I feel like I took that next step tonight. Besides the outcome of the game, I feel like I did.",
+      "quote": "Whether it is rebounding, my effort on the defensive end, just going out and playing all out, that is really where I feel like that is my role at the end of the day. My team needs me on a night-to-night basis, so I want to be able to find ways to make an impact and help them out. I feel like I took that next step tonight. Besides the outcome of the game, I feel like I did.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Daniel Gafford on his role with the Mavericks: Whether it is rebounding or my effort on the defensive end, just going out and playing all out, that is really where I feel like that is my role at the end of the day.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Daniel Gafford discusses his personal defensive performance and rebounding impact following the game against the San Antonio Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Daniel Gafford",
+      "timestamp": "01:14",
+      "summary_phrase": "Daniel Gafford on his three-point shooting and offensive role",
+      "names_mentioned": [
+        "Dusty"
+      ],
+      "excerpt": "I don't want to just hunt unnecessary ones that I feel like I'm not going to make.",
+      "quote": "I had a conversation with Dusty at the beginning of the season. It was one of those where I want to be a high-percentage three-point shooting guy, and I don't want to just hunt unnecessary ones that I feel like I'm not going to make. I don't want to throw myself into that void where I can take this shot, but I want to keep having the flow of offense and see if we can get something else besides me just jacking up one.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Daniel Gafford says he wants to be a high-percentage three-point shooter but is focused on not hunting unnecessary shots: I don't want to throw myself into that void where I can take this shot, but I want to keep having the flow of offense.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Daniel Gafford explains his approach to three-point shooting after discussing his offensive role with coach Dusty May.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Daniel Gafford",
+      "timestamp": "02:22",
+      "summary_phrase": "Daniel Gafford on playing with Kyrie Irving and Luka Doncic",
+      "names_mentioned": [
+        "Kyrie Irving",
+        "Luka Doncic",
+        "Cooper"
+      ],
+      "excerpt": "He's with good company for sure. You're doing stuff that Bron used to do when he was young.",
+      "quote": "He is in good space right now. He is with good company for sure. You are doing stuff that Bron used to do when he was young, I mean, the sky is the limit for you. I am in awe every night just seeing it, you know, against the league, but beside Kyrie and him, and just seeing that duo kind of play off each other and use their gravity for each other. They are both great players and Cooper is just taking every opportunity he gets.",
+      "text_blocks": [],
+      "start_seconds": 142,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Daniel Gafford on playing alongside Luka Doncic and Kyrie Irving: I am in awe every night just seeing it. Seeing that duo play off each other and use their gravity for each other, they are both great players.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kyrie Irving",
+          "Luka Doncic",
+          "LeBron James"
+        ],
+        "teams": [
+          "DAL",
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Daniel Gafford shares his admiration for playing alongside teammates Kyrie Irving and Luka Doncic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Daniel Gafford",
+      "timestamp": "03:52",
+      "summary_phrase": "Daniel Gafford on the team's three-game losing streak",
+      "names_mentioned": [],
+      "excerpt": "With the last three that we lost, we could have came in tonight and really laid down.",
+      "quote": "With the last three that we lost, we could have came in tonight and really laid down, but I feel like we fought all the way to the end. Of course, you don't want to have those, you know, just simple, just a simple loss, of course. It's just like you don't want those type of just small wins in certain areas, but this should give us confidence that we really can go head-to-head with a lot of teams in this league if we just put in the effort.",
+      "text_blocks": [],
+      "start_seconds": 232,
+      "end_seconds": 266,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Daniel Gafford on the team fighting through a losing streak: We could have came in tonight and really laid down, but I feel like we fought all the way to the end. This should give us confidence that we can go head-to-head with a lot of teams.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Daniel Gafford reflects on the team's effort and mindset following a recent three-game losing streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Daniel Gafford",
+      "timestamp": "05:35",
+      "summary_phrase": "Daniel Gafford on his experience in the NBA Cup",
+      "names_mentioned": [],
+      "excerpt": "Ever since the NBA Cup started, I haven't really been this far.",
+      "quote": "Ever since the NBA Cup started, I haven't really been this far. This is the furthest that I have been, for me, honestly. I don't know about any other guys on the team, but it's a good experience. Just kind of like to have that, I would say, pressure of just like win or go home. So, of course, it was money on the line, but I'm not going to always say it's money on the line. I come in and play, it's just another game on the schedule and I'm going to have that mentality just coming out trying to win.",
+      "text_blocks": [],
+      "start_seconds": 335,
+      "end_seconds": 374,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Daniel Gafford on his first deep run in the NBA Cup: It is a good experience. Just kind of like to have that pressure of win or go home. I come in and play, it is just another game on the schedule and I am going to have that mentality.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Daniel Gafford describes his experience participating in the NBA Cup tournament.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Daniel Gafford",
+      "timestamp": "06:14",
+      "summary_phrase": "Daniel Gafford on coaching feedback regarding his three-point attempts",
+      "names_mentioned": [
+        "Dusty"
+      ],
+      "excerpt": "Dusty gives me as much confidence in certain areas of just like my play.",
+      "quote": "Dusty gives me as much confidence in certain areas of just like my play. It would be an insult to them to not do it. So, he is giving me the go-ahead to do it, so whenever it comes to the flow of the offense, whenever I feel comfortable with taking it, I want to do that.",
+      "text_blocks": [],
+      "start_seconds": 374,
+      "end_seconds": 396,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Daniel Gafford says coach Dusty May gives him the green light to shoot threes: It would be an insult to them to not do it. He is giving me the go-ahead to do it, so whenever I feel comfortable with taking it, I want to do that.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Daniel Gafford discusses the confidence and green light he receives from coach Dusty May regarding his shot selection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "VcdiRwe7mSA",
+  "url": "https://www.youtube.com/watch?v=VcdiRwe7mSA",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-05T06:14:01Z",
+  "duration_seconds": 459,
+  "processed_at": "2026-12-05T06:44:30Z",
+  "run_id": "2026-12-05-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

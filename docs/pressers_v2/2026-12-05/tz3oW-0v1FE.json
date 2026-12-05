@@ -1,0 +1,305 @@
+{
+  "video_title": "Cooper Flagg Postgame Interview | Dallas Mavericks vs. San Antonio Spurs",
+  "speakers_seen": [
+    "Cooper Flagg"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cooper Flagg",
+      "timestamp": "00:07",
+      "summary_phrase": "Cooper Flagg on the high-energy atmosphere during the game",
+      "names_mentioned": [],
+      "excerpt": "that was probably the best atmosphere I've felt so far in my career",
+      "quote": "It was great energy. The fans brought it, big time tonight. All the way down to the end they were up supporting and being loud and that was probably the best atmosphere I've felt so far in my career.",
+      "verbatim_original_language": "",
+      "start_seconds": 7,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on the atmosphere in Dallas tonight: That was probably the best atmosphere I have felt so far in my career.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg reflects on the high-energy atmosphere during the game against the San Antonio Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cooper Flagg",
+      "timestamp": "00:25",
+      "summary_phrase": "Cooper Flagg on the late-game execution against the Spurs",
+      "names_mentioned": [],
+      "excerpt": "they made the big plays, they're a really good battle-tested team",
+      "quote": "There was just some tough shots down the stretch. They made the big plays, they're a really good battle-tested team that's gone through all these moments before and we're a group that just hasn't had that yet. So I think the collective experience and some tough shots going in for them helped them down the stretch.",
+      "verbatim_original_language": "",
+      "start_seconds": 25,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on the loss to the Spurs: They made the big plays, they are a really good battle tested team that has gone through all these moments before and we are a group that just has not had that yet.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg discusses the team's late-game execution and the experience gap compared to the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cooper Flagg",
+      "timestamp": "00:44",
+      "summary_phrase": "Cooper Flagg on the defensive game plan against Victor Wembanyama",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "every superstar is a different game plan, and him especially it's a different type of game plan",
+      "quote": "I wouldn't say he's just another player, but yes, it's just another game with a superstar-level player and every superstar is a different game plan, and him especially it's a different type of game plan. Honestly, I thought we did an okay job. He obviously had 40, but I thought game plan-wise we stuck to what we wanted to do and we got him to take some of the shots that we wanted and he made some tough ones that we were going to live with.",
+      "verbatim_original_language": "",
+      "start_seconds": 44,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Cooper Flagg on defending Victor Wembanyama: He obviously had 40, but I thought game plan wise we stuck to what we wanted to do and we got him to take some of the shots that we wanted.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "DAL",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg explains the defensive game plan used to contain Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cooper Flagg",
+      "timestamp": "01:52",
+      "summary_phrase": "Cooper Flagg on the team's second-half offensive improvement",
+      "names_mentioned": [],
+      "excerpt": "just getting back to what we wanted to do, I thought we got a little stagnant",
+      "quote": "Just getting back to what we wanted to do, I thought we got a little stagnant in the second quarter and we didn't get out in transition much. We weren't rebounding the ball particularly well and that's when we're at our best. We just cleaned up some of the first-shot defense, keeping them off the glass, not giving them second-chance points and getting out in transition helped us.",
+      "verbatim_original_language": "",
+      "start_seconds": 112,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Cooper Flagg on the second half adjustments: We just cleaned up some of the first shot defense, keeping them off the glass, not giving them second chance points and getting out in transition helped us.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg describes the adjustments made to improve the team's offensive performance in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cooper Flagg",
+      "timestamp": "02:20",
+      "summary_phrase": "Cooper Flagg on his physical conditioning and endurance",
+      "names_mentioned": [],
+      "excerpt": "I felt good tonight, I went long stretches, played the whole fourth",
+      "quote": "I felt good tonight. I went long stretches, played the whole fourth, but I feel pretty good. Finding time to get my rest when I can and I thought the coach did a good job mixing in a little bit of our 2-3 tonight that kind of helped me catch my breath but also be fresh.",
+      "verbatim_original_language": "",
+      "start_seconds": 140,
+      "end_seconds": 162,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on his conditioning: I went long stretches, played the whole fourth, but I feel pretty good. The coach did a good job mixing in a little bit of our 2-3 tonight that kind of helped me catch my breath.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Cooper Flagg discusses his physical conditioning and how the coach used a zone defense to help him manage his energy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Cooper Flagg",
+      "timestamp": "03:00",
+      "summary_phrase": "Cooper Flagg on the value of playing in the Cup",
+      "names_mentioned": [],
+      "excerpt": "the games simulate a little bit of extra pressure just with what's on the line",
+      "quote": "The Cup is great. I think the games simulate a little bit of extra pressure just with what's on the line and obviously I think tonight was the most beneficial for us just getting to play in that atmosphere. I've never played a playoff game, but to me that's the closest thing that I've had so far in my career to it and it was just a really fun experience.",
+      "verbatim_original_language": "",
+      "start_seconds": 180,
+      "end_seconds": 207,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on the In-Season Tournament: I have never played a playoff game, but to me that is the closest thing that I have had so far in my career to it and it was just a really fun experience.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg shares his thoughts on the high-pressure atmosphere of the NBA Cup games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Cooper Flagg",
+      "timestamp": "03:47",
+      "summary_phrase": "Cooper Flagg on the impact of Dereck Lively II",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "Lively's been great, just being an impact player, knocking down open shots",
+      "quote": "Lively's been great, just being an impact player. He's been knocking down open shots, guarding the best player, stuff like that. Obviously, we had a good rotation going on and had some guys go down with a little bit of an injury and dealt with some stuff that's tough, but we've had guys step up. I thought Max has been coming along and been playing better, I thought Zach's been playing really well, PJ stepping up again, so it'll be great to get him back pretty soon.",
+      "verbatim_original_language": "",
+      "start_seconds": 227,
+      "end_seconds": 260,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on the team rotation: Lively has been great, just being an impact player. We had some guys go down with a little bit of an injury and dealt with some stuff that is tough, but we have had guys step up.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Cooper Flagg praises Dereck Lively II's impact and provides an update on teammates dealing with injuries.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Cooper Flagg",
+      "timestamp": "04:25",
+      "summary_phrase": "Cooper Flagg on the defensive challenges posed by Kyrie Irving",
+      "names_mentioned": [
+        "Kyrie Irving"
+      ],
+      "excerpt": "Kyrie is Kyrie and he's getting so much gravity and teams are doubling him",
+      "quote": "Kyrie is Kyrie and he's getting so much gravity and teams are doubling him, denying the ball, making it really tough and being really physical with him. Nobody's worried about his shots going in or not, he's taking great shots and shots we're all comfortable with him taking and no matter what the percentage looks like, we're all giving him the confidence and confident that he's going to continue to take and make those shots and we're living with the outcome.",
+      "verbatim_original_language": "",
+      "start_seconds": 265,
+      "end_seconds": 296,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on Kyrie Irving: Kyrie is Kyrie and he is getting so much gravity. Nobody is worried about his shots going in or not, he is taking great shots and shots we are all comfortable with him taking.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cooper Flagg discusses the defensive attention Kyrie Irving faces and expresses confidence in his shot selection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Cooper Flagg",
+      "timestamp": "04:58",
+      "summary_phrase": "Cooper Flagg on Daniel Gafford's performance",
+      "names_mentioned": [
+        "Daniel Gafford"
+      ],
+      "excerpt": "Gaff got a little bit of everything, I thought just his energy from the start",
+      "quote": "Gaff got a little bit of everything. I thought just his energy from the start of the game really got us going and all the way through, just being super physical, crashing, doing all the dirty work. I thought he did a good job rebounding and guarding Wembanyama at times and I just thought his energy was really loud tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 298,
+      "end_seconds": 321,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on Daniel Gafford: I thought just his energy from the start of the game really got us going and all the way through, just being super physical, crashing, doing all the dirty work.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Daniel Gafford",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "DAL",
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cooper Flagg highlights Daniel Gafford's physical energy and his defensive effort against Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "tz3oW-0v1FE",
+  "url": "https://www.youtube.com/watch?v=tz3oW-0v1FE",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-05T06:24:21Z",
+  "duration_seconds": 327,
+  "processed_at": "2026-12-05T06:44:30Z",
+  "run_id": "2026-12-05-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
