@@ -1,0 +1,221 @@
+{
+  "video_title": "Hawks vs. 76ers Postgame Press Conference: Aaron Wiggins",
+  "speakers_seen": [
+    "Aaron Wiggins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Aaron Wiggins",
+      "timestamp": "00:33",
+      "summary_phrase": "Aaron Wiggins on the team's confidence in his scoring ability",
+      "names_mentioned": [],
+      "excerpt": "The team's confidence in me, the coach's confidence in me to lead me out there",
+      "quote": "The team's confidence in me, the coach's confidence in me to lead me out there and give me an opportunity to contribute, it's for any player would be awesome. It feels good being out there and happy that we got a win.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Aaron Wiggins on his role with the Hawks: The coach's confidence in me to lead me out there and give me an opportunity to contribute is awesome. It feels good being out there and happy that we got a win.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Aaron Wiggins discusses his appreciation for the confidence shown in him by his coaches and teammates following a win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Aaron Wiggins",
+      "timestamp": "01:03",
+      "summary_phrase": "Aaron Wiggins on the importance of defensive stops for offensive rhythm",
+      "names_mentioned": [],
+      "excerpt": "When we're able to get stops, make them shoot tough shots, grab rebounds and get out",
+      "quote": "When we're able to get stops, make them shoot tough shots, grab rebounds and get out and run, transition is an easy way for us to use our athleticism, find easy buckets, get some threes off. That opens the lid for us to start executing in the half court set, gets us in a rhythm.",
+      "text_blocks": [],
+      "start_seconds": 63,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Aaron Wiggins explains how defensive stops fuel the Hawks offense: When we are able to get stops and get out and run, transition is an easy way for us to use our athleticism and get some threes off.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Aaron Wiggins explains how defensive stops and rebounding help the team generate transition opportunities and offensive rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Aaron Wiggins",
+      "timestamp": "01:55",
+      "summary_phrase": "Aaron Wiggins on maintaining confidence despite early game struggles",
+      "names_mentioned": [],
+      "excerpt": "A big thing for me is just continuing to stick with it, trusting in myself",
+      "quote": "A big thing for me is just continuing to stick with it, trusting in myself, trusting in my work. My teammates have confidence in me, my coaches have confidence in me, and when shots are there, I got to be confident enough to shoot them. If they fall, they fall, and when they don't, I got to believe in myself that I put in the work.",
+      "text_blocks": [],
+      "start_seconds": 115,
+      "end_seconds": 140,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Aaron Wiggins on maintaining his shooting confidence: A big thing for me is just continuing to stick with it, trusting in myself, trusting in my work. When shots are there, I have to be confident enough to shoot them.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Aaron Wiggins describes his mental approach to maintaining confidence in his shot despite early game struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Aaron Wiggins",
+      "timestamp": "03:10",
+      "summary_phrase": "Aaron Wiggins on the evolution of the second unit's chemistry",
+      "names_mentioned": [],
+      "excerpt": "We've done a good job just feeling out the game from the start",
+      "quote": "We've done a good job just feeling out the game from the start, being able to make reads and just see what it is that we can and can't implement into the game. One thing that we do a good job of is understanding that when we get in, we can run, and we live on that.",
+      "text_blocks": [],
+      "start_seconds": 190,
+      "end_seconds": 212,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Aaron Wiggins on the second unit chemistry: We have done a good job just feeling out the game from the start, being able to make reads and understanding that when we get in, we can run, and we live on that.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Aaron Wiggins discusses how the second unit has improved at reading the game and utilizing their speed.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Aaron Wiggins",
+      "timestamp": "04:03",
+      "summary_phrase": "Aaron Wiggins on Corey's defensive impact and versatility",
+      "names_mentioned": [
+        "Corey"
+      ],
+      "excerpt": "Corey's got great size, he's a smart player, so his feel for the game specifically helps our team",
+      "quote": "Corey's got great size, he's a smart player, so his feel for the game specifically helps our team. He's been good defensively, we like to switch, we like to try to guard the ball, and he's been great.",
+      "text_blocks": [],
+      "start_seconds": 243,
+      "end_seconds": 258,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Aaron Wiggins praises Corey for his defensive impact: He has got great size, he is a smart player, so his feel for the game specifically helps our team. He has been good defensively, we like to switch and he has been great.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Corey Kispert"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Aaron Wiggins praises the defensive impact and basketball IQ of his teammate Corey Kispert.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Aaron Wiggins",
+      "timestamp": "04:48",
+      "summary_phrase": "Aaron Wiggins on the mental approach to consistent performance",
+      "names_mentioned": [],
+      "excerpt": "Just sticking with it. That's the work that I put in up to this point in the summers",
+      "quote": "Just sticking with it. That's the work that I put in up to this point in the summers, on off days, practice days. That's the work that I put in. When shots start falling and I get going and have that impact on a game, it's not surprising because when you put in the work, the reward comes.",
+      "text_blocks": [],
+      "start_seconds": 288,
+      "end_seconds": 310,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Aaron Wiggins on his consistency: When shots start falling and I get going and have that impact on a game, it is not surprising because when you put in the work, the reward comes.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Aaron Wiggins reflects on how his offseason work contributes to his consistent performance during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Aaron Wiggins",
+      "timestamp": "05:48",
+      "summary_phrase": "Aaron Wiggins on the Hawks' team identity and chemistry",
+      "names_mentioned": [],
+      "excerpt": "One of the biggest things right now is our chemistry and our understanding of how we can",
+      "quote": "One of the biggest things right now is our chemistry and our understanding of how we can become a really good team that wins games. That's our identity, which is on the defensive end, and together as a group. We did a good job tonight just not fading from the togetherness mentality or the defensive mentality.",
+      "text_blocks": [],
+      "start_seconds": 348,
+      "end_seconds": 370,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Aaron Wiggins on the Hawks team identity: One of the biggest things right now is our chemistry and our understanding of how we can become a really good team that wins games. That is our identity, which is on the defensive end.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Aaron Wiggins discusses the importance of defensive identity and team chemistry in the Hawks' recent success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "QZ8r00_OeKE",
+  "url": "https://www.youtube.com/watch?v=QZ8r00_OeKE",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-05T05:15:28Z",
+  "duration_seconds": 427,
+  "processed_at": "2026-12-05T05:52:49Z",
+  "run_id": "2026-12-05-overnight",
+  "is_one_off": false
+}

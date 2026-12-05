@@ -1,0 +1,192 @@
+{
+  "video_title": "Hawks vs. 76ers Postgame Press Conference: Jalen Johnson & Dyson Daniels",
+  "speakers_seen": [
+    "Jalen Johnson",
+    "Dyson Daniels"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dyson Daniels",
+      "speakers": [],
+      "timestamp": "01:21",
+      "summary_phrase": "Dyson Daniels on the team's defensive adjustments in the second half",
+      "names_mentioned": [],
+      "excerpt": "we really locked down in the half court defense and get stops and get out and run",
+      "quote": "I don't think it was different. We found ourselves in that situation a lot this year and it's taken us a little bit to figure out teams. Once we figure them out, I feel like we really locked down in the half court defense and get stops and get out and run. Once we have momentum, I feel like we're really good at carrying that through the game.",
+      "verbatim_original_language": "",
+      "start_seconds": 81,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dyson Daniels on the Hawks defensive turnaround: Once we figure teams out, I feel like we really locked down in the half court defense and get stops and get out and run.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Dyson Daniels discusses the team's defensive adjustments during the second half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jalen Johnson",
+      "speakers": [],
+      "timestamp": "02:41",
+      "summary_phrase": "Jalen Johnson on Aaron Wiggins' impact off the bench",
+      "names_mentioned": [
+        "Aaron Wiggins"
+      ],
+      "excerpt": "he's a special player and he continues to get better for us",
+      "quote": "It's special. What he did tonight, he does that pretty much every night for us, just coming off the bench, being a spark for us. He was huge for us tonight once again. He had the arena rocking tonight and we fed off that energy that he was bringing. Aaron Wiggins, he's a special player and he continues to get better for us and he's a huge piece for us on a nightly basis.",
+      "verbatim_original_language": "",
+      "start_seconds": 161,
+      "end_seconds": 189,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jalen Johnson praises Aaron Wiggins impact off the bench: He had the arena rocking tonight and we fed off that energy that he was bringing.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Aaron Wiggins"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Johnson praises Aaron Wiggins for his energy and impact coming off the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dyson Daniels",
+      "speakers": [],
+      "timestamp": "04:05",
+      "summary_phrase": "Dyson Daniels on the challenge of defending LeBron James",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "LeBron's been doing this for 20 some years, he knows what to do",
+      "quote": "Like I said, LeBron's been doing this for 20 some years, he knows what to do, he knows how to get going. Tonight he got going, he made some big shots for them, had some big plays that got their team going. I think the second half we did a really good job and we made his catches tougher, we made him take tough shots. Yeah, the first half he got going for sure.",
+      "verbatim_original_language": "",
+      "start_seconds": 245,
+      "end_seconds": 273,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Dyson Daniels on the challenge of defending LeBron James: We made his catches tougher, we made him take tough shots.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LeBron James"
+        ],
+        "teams": [
+          "ATL",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Dyson Daniels reflects on the challenge of defending LeBron James throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dyson Daniels",
+      "speakers": [],
+      "timestamp": "05:12",
+      "summary_phrase": "Dyson Daniels on the team's defensive identity and pace",
+      "names_mentioned": [
+        "Joel Embiid",
+        "LeBron James"
+      ],
+      "excerpt": "playing in the half court's kind of our strength",
+      "quote": "They're a very poised team so they don't turn the ball over much. They play a lot out of the post with Joel Embiid, a lot of actions for that, they try to post LeBron James. So they're a slower paced team but I think for us, playing in the half court's kind of our strength. Obviously we want to turn teams over, but if we're not turning teams over we want to force tough shots and make sure we're getting rebounds and getting transition points that way.",
+      "verbatim_original_language": "",
+      "start_seconds": 312,
+      "end_seconds": 346,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Dyson Daniels breaks down the Hawks defensive strategy against a poised team: If we are not turning teams over we want to force tough shots and make sure we are getting rebounds.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joel Embiid",
+          "LeBron James"
+        ],
+        "teams": [
+          "ATL",
+          "PHI",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Dyson Daniels explains the team's defensive strategy against the opponents' half-court offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jalen Johnson",
+      "speakers": [],
+      "timestamp": "05:56",
+      "summary_phrase": "Jalen Johnson on Zubac's contribution to the team's success",
+      "names_mentioned": [
+        "Zubac"
+      ],
+      "excerpt": "he's a big part of that, what he does on the offensive glass",
+      "quote": "Zubac, they come out with the consistent same energy every night and Zubac's a big part of that, what he does on the offensive glass, creating extra possessions for us. It's just exciting seeing how far he's come already in 20 something games into his rookie season. Just excited for him to continue to grow and continue to build.",
+      "verbatim_original_language": "",
+      "start_seconds": 356,
+      "end_seconds": 379,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jalen Johnson on the development of his teammate: It is just exciting seeing how far he has come already in 20 something games into his rookie season.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ivica Zubac"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Johnson discusses the contributions and growth of teammate Ivica Zubac early in his rookie season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "ImCpuv0KjRE",
+  "url": "https://www.youtube.com/watch?v=ImCpuv0KjRE",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-05T05:15:31Z",
+  "duration_seconds": 528,
+  "processed_at": "2026-12-05T05:52:49Z",
+  "run_id": "2026-12-05-overnight",
+  "is_one_off": false
+}

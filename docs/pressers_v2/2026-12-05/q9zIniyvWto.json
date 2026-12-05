@@ -1,0 +1,83 @@
+{
+  "video_title": "Dusty May Postgame Interview | Dallas Mavericks vs. San Antonio Spurs",
+  "speakers_seen": [
+    "Dusty May"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "01:21",
+      "summary_phrase": "Dusty May on his team's improved three-point shooting performance",
+      "names_mentioned": [],
+      "excerpt": "I take three for three every single night.",
+      "quote": "I take three for three every single night. He's put a lot of time working on it. I think he shot the right ones. Certain nights that shot is going to present itself and he took advantage and made them. When they left his hand, they all felt good. I thought his rim protection and rebounding was really good.",
+      "verbatim_original_language": "",
+      "start_seconds": 81,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May on his player's improved shooting performance: I take three for three every single night. He put a lot of time working on it and tonight he took advantage and made them.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses a player's improved three-point shooting performance and overall impact on rim protection and rebounding during the postgame interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "03:36",
+      "summary_phrase": "Dusty May on Santiago Aldama's impact on team spacing",
+      "names_mentioned": [
+        "Santiago Aldama"
+      ],
+      "excerpt": "I think he helped our spacing.",
+      "quote": "I think he helped our spacing. Obviously when you see the team getting downhill like that, there's some other factors. We haven't been able to create enough space throughout the year and tonight I thought Santiago Aldama's just presence allowed that. He was on loose basketballs on the floor, he rebounded it. I thought his defense was solid. He had a couple possessions I'm sure he wishes he had back, but I thought he competed, he stayed in front of the ball.",
+      "verbatim_original_language": "",
+      "start_seconds": 216,
+      "end_seconds": 248,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May credits Santiago Aldama for the team's improved spacing: I think he helped our spacing. We haven't been able to create enough space throughout the year and tonight I thought Santiago Aldama's just presence allowed that.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Santiago Aldama"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May evaluates Santiago Aldama's contribution to the team's spacing, defensive effort, and overall competitiveness in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "q9zIniyvWto",
+  "url": "https://www.youtube.com/watch?v=q9zIniyvWto",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-05T05:45:07Z",
+  "duration_seconds": 294,
+  "processed_at": "2026-12-05T05:52:44Z",
+  "run_id": "2026-12-05-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

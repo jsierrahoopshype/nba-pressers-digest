@@ -18,13 +18,25 @@ Collin Sexton: "I usually come in here pretty late a lot of times and we had jus
 
 From: [Lakers Practice Interview 2026-27 Season: Coach JJ Redick, Austin Reaves, Collin Sexton, Adou Thiero](https://www.youtube.com/watch?v=1Rj1LaKBOkA) · *Los Angeles Lakers*
 
-**3. Adou Thiero — "probably a minute before I checked in the game." — Adou Thiero on finding out he was in the rotation** [19:04](https://www.youtube.com/watch?v=1Rj1LaKBOkA&t=1144s)
+**3. Dyson Daniels — "LeBron's been doing this for 20 some years, he knows what to do" — Dyson Daniels on the challenge of defending LeBron James** [04:05](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=245s)
 
-Adou Thiero: "Probably a minute before I checked in the game. He just asked me if I was ready to go, ready to, you know, summon the game. I was like, yeah. So, I hopped right up, you know, started warming up and everything and then got out there."
+Dyson Daniels: "Like I said, LeBron's been doing this for 20 some years, he knows what to do, he knows how to get going. Tonight he got going, he made some big shots for them, had some big plays that got their team going. I think the second half we did a really good job and we made his catches tougher, we made him take tough shots. Yeah, the first half he got going for sure."
 
-[https://www.youtube.com/watch?v=1Rj1LaKBOkA&t=1144s](https://www.youtube.com/watch?v=1Rj1LaKBOkA&t=1144s)
+[https://www.youtube.com/watch?v=ImCpuv0KjRE&t=245s](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=245s)
 
-From: [Lakers Practice Interview 2026-27 Season: Coach JJ Redick, Austin Reaves, Collin Sexton, Adou Thiero](https://www.youtube.com/watch?v=1Rj1LaKBOkA) · *Los Angeles Lakers*
+From: [Hawks vs. 76ers Postgame Press Conference: Jalen Johnson & Dyson Daniels](https://www.youtube.com/watch?v=ImCpuv0KjRE) · *Atlanta Hawks*
+
+<small>[Clip it](presserclips://clip?v=ImCpuv0KjRE&t=245&q=3) · [Send to Slack](presserclips://clip?v=ImCpuv0KjRE&t=245&q=3&slack=1)</small>
+
+**4. Aaron Wiggins — "Corey's got great size, he's a smart player, so his feel for the game specifically helps our team" — Aaron Wiggins on Corey's defensive impact and versatility** [04:03](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=243s)
+
+Aaron Wiggins: "**Corey**'s got great size, he's a smart player, so his feel for the game specifically helps our team. He's been good defensively, we like to switch, we like to try to guard the ball, and he's been great."
+
+[https://www.youtube.com/watch?v=QZ8r00_OeKE&t=243s](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=243s)
+
+From: [Hawks vs. 76ers Postgame Press Conference: Aaron Wiggins](https://www.youtube.com/watch?v=QZ8r00_OeKE) · *Atlanta Hawks*
+
+<small>[Clip it](presserclips://clip?v=QZ8r00_OeKE&t=243&q=5) · [Send to Slack](presserclips://clip?v=QZ8r00_OeKE&t=243&q=5&slack=1)</small>
 
 ---
 
@@ -157,6 +169,138 @@ Adou Thiero: "Probably a minute before I checked in the game. He just asked me i
 Adou Thiero: "This is a different environment for sure, so having to go into that game with the crowd into it and everything and going to execute what we need to do as a team, you know, that definitely puts a lot of pressure on me. So I feel like that pressure from last year is nothing like, you know, the pressure now. So it is a lot easier. Now I am more comfortable with what we are doing and everything too, so I am just able to go out there and do what the team needs."
 
 [https://www.youtube.com/watch?v=1Rj1LaKBOkA&t=1241s](https://www.youtube.com/watch?v=1Rj1LaKBOkA&t=1241s)
+
+---
+
+## Hawks vs. 76ers Postgame Press Conference: Jalen Johnson & Dyson Daniels — *Atlanta Hawks*
+
+Source: [https://www.youtube.com/watch?v=ImCpuv0KjRE](https://www.youtube.com/watch?v=ImCpuv0KjRE)
+
+_Speakers identified: Jalen Johnson, Dyson Daniels_
+
+**1. Dyson Daniels — "we really locked down in the half court defense and get stops and get out and run" — Dyson Daniels on the team's defensive adjustments in the second half** [01:21](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=81s)
+
+Dyson Daniels: "I don't think it was different. We found ourselves in that situation a lot this year and it's taken us a little bit to figure out teams. Once we figure them out, I feel like we really locked down in the half court defense and get stops and get out and run. Once we have momentum, I feel like we're really good at carrying that through the game."
+
+[https://www.youtube.com/watch?v=ImCpuv0KjRE&t=81s](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=81s)
+
+<small>[Clip it](presserclips://clip?v=ImCpuv0KjRE&t=81&q=1) · [Send to Slack](presserclips://clip?v=ImCpuv0KjRE&t=81&q=1&slack=1)</small>
+
+**2. Jalen Johnson — "he's a special player and he continues to get better for us" — Jalen Johnson on Aaron Wiggins' impact off the bench** [02:41](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=161s)
+
+Jalen Johnson: "It's special. What he did tonight, he does that pretty much every night for us, just coming off the bench, being a spark for us. He was huge for us tonight once again. He had the arena rocking tonight and we fed off that energy that he was bringing. **Aaron Wiggins**, he's a special player and he continues to get better for us and he's a huge piece for us on a nightly basis."
+
+[https://www.youtube.com/watch?v=ImCpuv0KjRE&t=161s](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=161s)
+
+<small>[Clip it](presserclips://clip?v=ImCpuv0KjRE&t=161&q=2) · [Send to Slack](presserclips://clip?v=ImCpuv0KjRE&t=161&q=2&slack=1)</small>
+
+**3. Dyson Daniels — "LeBron's been doing this for 20 some years, he knows what to do" — Dyson Daniels on the challenge of defending LeBron James** [04:05](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=245s)
+
+Dyson Daniels: "Like I said, LeBron's been doing this for 20 some years, he knows what to do, he knows how to get going. Tonight he got going, he made some big shots for them, had some big plays that got their team going. I think the second half we did a really good job and we made his catches tougher, we made him take tough shots. Yeah, the first half he got going for sure."
+
+[https://www.youtube.com/watch?v=ImCpuv0KjRE&t=245s](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=245s)
+
+<small>[Clip it](presserclips://clip?v=ImCpuv0KjRE&t=245&q=3) · [Send to Slack](presserclips://clip?v=ImCpuv0KjRE&t=245&q=3&slack=1)</small>
+
+**4. Dyson Daniels — "playing in the half court's kind of our strength" — Dyson Daniels on the team's defensive identity and pace** [05:12](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=312s)
+
+Dyson Daniels: "They're a very poised team so they don't turn the ball over much. They play a lot out of the post with **Joel Embiid**, a lot of actions for that, they try to post **LeBron James**. So they're a slower paced team but I think for us, playing in the half court's kind of our strength. Obviously we want to turn teams over, but if we're not turning teams over we want to force tough shots and make sure we're getting rebounds and getting transition points that way."
+
+[https://www.youtube.com/watch?v=ImCpuv0KjRE&t=312s](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=312s)
+
+<small>[Clip it](presserclips://clip?v=ImCpuv0KjRE&t=312&q=4) · [Send to Slack](presserclips://clip?v=ImCpuv0KjRE&t=312&q=4&slack=1)</small>
+
+**5. Jalen Johnson — "he's a big part of that, what he does on the offensive glass" — Jalen Johnson on Zubac's contribution to the team's success** [05:56](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=356s)
+
+Jalen Johnson: "**Zubac**, they come out with the consistent same energy every night and **Zubac**'s a big part of that, what he does on the offensive glass, creating extra possessions for us. It's just exciting seeing how far he's come already in 20 something games into his rookie season. Just excited for him to continue to grow and continue to build."
+
+[https://www.youtube.com/watch?v=ImCpuv0KjRE&t=356s](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=356s)
+
+<small>[Clip it](presserclips://clip?v=ImCpuv0KjRE&t=356&q=5) · [Send to Slack](presserclips://clip?v=ImCpuv0KjRE&t=356&q=5&slack=1)</small>
+
+---
+
+## Hawks vs. 76ers Postgame Press Conference: Aaron Wiggins — *Atlanta Hawks*
+
+Source: [https://www.youtube.com/watch?v=QZ8r00_OeKE](https://www.youtube.com/watch?v=QZ8r00_OeKE)
+
+_Speakers identified: Aaron Wiggins_
+
+**1. Aaron Wiggins — "The team's confidence in me, the coach's confidence in me to lead me out there" — Aaron Wiggins on the team's confidence in his scoring ability** [00:33](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=33s)
+
+Aaron Wiggins: "The team's confidence in me, the coach's confidence in me to lead me out there and give me an opportunity to contribute, it's for any player would be awesome. It feels good being out there and happy that we got a win."
+
+[https://www.youtube.com/watch?v=QZ8r00_OeKE&t=33s](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=33s)
+
+<small>[Clip it](presserclips://clip?v=QZ8r00_OeKE&t=33&q=1) · [Send to Slack](presserclips://clip?v=QZ8r00_OeKE&t=33&q=1&slack=1)</small>
+
+**2. Aaron Wiggins — "When we're able to get stops, make them shoot tough shots, grab rebounds and get out" — Aaron Wiggins on the importance of defensive stops for offensive rhythm** [01:03](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=63s)
+
+Aaron Wiggins: "When we're able to get stops, make them shoot tough shots, grab rebounds and get out and run, transition is an easy way for us to use our athleticism, find easy buckets, get some threes off. That opens the lid for us to start executing in the half court set, gets us in a rhythm."
+
+[https://www.youtube.com/watch?v=QZ8r00_OeKE&t=63s](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=63s)
+
+<small>[Clip it](presserclips://clip?v=QZ8r00_OeKE&t=63&q=2) · [Send to Slack](presserclips://clip?v=QZ8r00_OeKE&t=63&q=2&slack=1)</small>
+
+**3. Aaron Wiggins — "A big thing for me is just continuing to stick with it, trusting in myself" — Aaron Wiggins on maintaining confidence despite early game struggles** [01:55](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=115s)
+
+Aaron Wiggins: "A big thing for me is just continuing to stick with it, trusting in myself, trusting in my work. My teammates have confidence in me, my coaches have confidence in me, and when shots are there, I got to be confident enough to shoot them. If they fall, they fall, and when they don't, I got to believe in myself that I put in the work."
+
+[https://www.youtube.com/watch?v=QZ8r00_OeKE&t=115s](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=115s)
+
+<small>[Clip it](presserclips://clip?v=QZ8r00_OeKE&t=115&q=3) · [Send to Slack](presserclips://clip?v=QZ8r00_OeKE&t=115&q=3&slack=1)</small>
+
+**4. Aaron Wiggins — "We've done a good job just feeling out the game from the start" — Aaron Wiggins on the evolution of the second unit's chemistry** [03:10](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=190s)
+
+Aaron Wiggins: "We've done a good job just feeling out the game from the start, being able to make reads and just see what it is that we can and can't implement into the game. One thing that we do a good job of is understanding that when we get in, we can run, and we live on that."
+
+[https://www.youtube.com/watch?v=QZ8r00_OeKE&t=190s](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=190s)
+
+<small>[Clip it](presserclips://clip?v=QZ8r00_OeKE&t=190&q=4) · [Send to Slack](presserclips://clip?v=QZ8r00_OeKE&t=190&q=4&slack=1)</small>
+
+**5. Aaron Wiggins — "Corey's got great size, he's a smart player, so his feel for the game specifically helps our team" — Aaron Wiggins on Corey's defensive impact and versatility** [04:03](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=243s)
+
+Aaron Wiggins: "**Corey**'s got great size, he's a smart player, so his feel for the game specifically helps our team. He's been good defensively, we like to switch, we like to try to guard the ball, and he's been great."
+
+[https://www.youtube.com/watch?v=QZ8r00_OeKE&t=243s](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=243s)
+
+<small>[Clip it](presserclips://clip?v=QZ8r00_OeKE&t=243&q=5) · [Send to Slack](presserclips://clip?v=QZ8r00_OeKE&t=243&q=5&slack=1)</small>
+
+**6. Aaron Wiggins — "Just sticking with it. That's the work that I put in up to this point in the summers" — Aaron Wiggins on the mental approach to consistent performance** [04:48](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=288s)
+
+Aaron Wiggins: "Just sticking with it. That's the work that I put in up to this point in the summers, on off days, practice days. That's the work that I put in. When shots start falling and I get going and have that impact on a game, it's not surprising because when you put in the work, the reward comes."
+
+[https://www.youtube.com/watch?v=QZ8r00_OeKE&t=288s](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=288s)
+
+<small>[Clip it](presserclips://clip?v=QZ8r00_OeKE&t=288&q=6) · [Send to Slack](presserclips://clip?v=QZ8r00_OeKE&t=288&q=6&slack=1)</small>
+
+**7. Aaron Wiggins — "One of the biggest things right now is our chemistry and our understanding of how we can" — Aaron Wiggins on the Hawks' team identity and chemistry** [05:48](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=348s)
+
+Aaron Wiggins: "One of the biggest things right now is our chemistry and our understanding of how we can become a really good team that wins games. That's our identity, which is on the defensive end, and together as a group. We did a good job tonight just not fading from the togetherness mentality or the defensive mentality."
+
+[https://www.youtube.com/watch?v=QZ8r00_OeKE&t=348s](https://www.youtube.com/watch?v=QZ8r00_OeKE&t=348s)
+
+<small>[Clip it](presserclips://clip?v=QZ8r00_OeKE&t=348&q=7) · [Send to Slack](presserclips://clip?v=QZ8r00_OeKE&t=348&q=7&slack=1)</small>
+
+---
+
+## Dusty May Postgame Interview | Dallas Mavericks vs. San Antonio Spurs — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=q9zIniyvWto](https://www.youtube.com/watch?v=q9zIniyvWto)
+
+_Speakers identified: Dusty May_
+
+**1. Dusty May — "I take three for three every single night." — Dusty May on his team's improved three-point shooting performance** [01:21](https://www.youtube.com/watch?v=q9zIniyvWto&t=81s)
+
+Dusty May: "I take three for three every single night. He's put a lot of time working on it. I think he shot the right ones. Certain nights that shot is going to present itself and he took advantage and made them. When they left his hand, they all felt good. I thought his rim protection and rebounding was really good."
+
+[https://www.youtube.com/watch?v=q9zIniyvWto&t=81s](https://www.youtube.com/watch?v=q9zIniyvWto&t=81s)
+
+**2. Dusty May — "I think he helped our spacing." — Dusty May on Santiago Aldama's impact on team spacing** [03:36](https://www.youtube.com/watch?v=q9zIniyvWto&t=216s)
+
+Dusty May: "I think he helped our spacing. Obviously when you see the team getting downhill like that, there's some other factors. We haven't been able to create enough space throughout the year and tonight I thought **Santiago Aldama**'s just presence allowed that. He was on loose basketballs on the floor, he rebounded it. I thought his defense was solid. He had a couple possessions I'm sure he wishes he had back, but I thought he competed, he stayed in front of the ball."
+
+[https://www.youtube.com/watch?v=q9zIniyvWto&t=216s](https://www.youtube.com/watch?v=q9zIniyvWto&t=216s)
 
 ---
 
