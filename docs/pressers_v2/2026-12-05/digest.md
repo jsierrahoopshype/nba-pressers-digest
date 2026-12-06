@@ -4,7 +4,23 @@
 
 # Best of the best
 
-**1. Chris Finch — "it's good to get him out here back to doing basketball things" — Karl-Anthony Towns' recovery progress and return to basketball activities** [07:21](https://www.youtube.com/watch?v=GcsF8tilrt4&t=441s)
+**1. Stephen Curry — "Low key, the family side of it, that's the only real positive, get to be at home." — Stephen Curry enjoys extra family time during injury recovery** [22:18](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1338s)
+
+Stephen Curry: "Low key, the family side of it, that's the only real positive, get to be at home a little bit more than I am used to. As a parent, getting to see your kids in different ways, they are always asking why aren't you on the road? Why are you watching the game on the TV? And explaining that to them, helping Ayesha with drop-offs in the morning, that's another demand. It's all good, all fun stuff with the family."
+
+[https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1338s](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1338s)
+
+From: [Steph Curry, Steve Kerr and Will Richard extoll star’s return \| NBC Sports Bay Area](https://www.youtube.com/watch?v=Iz6JdXkvIis) · *Golden State Warriors*
+
+**2. Steve Kerr — "he'll be listed as questionable, but he practiced today, made through everything fine." — Stephen Curry's status for upcoming game against New Orleans** [00:06](https://www.youtube.com/watch?v=EtaRAHBWcBg&t=6s)
+
+Steve Kerr: "Steph will be listed as questionable, but he practiced today, made through everything fine. So we'll have him as questionable, but he'll be on the flight with us tomorrow and then we'll make a determination on Monday."
+
+[https://www.youtube.com/watch?v=EtaRAHBWcBg&t=6s](https://www.youtube.com/watch?v=EtaRAHBWcBg&t=6s)
+
+From: [Steve Kerr shares Steph Curry injury update for Warriors game \| NBC Sports Bay Area](https://www.youtube.com/watch?v=EtaRAHBWcBg) · *Golden State Warriors*
+
+**3. Chris Finch — "it's good to get him out here back to doing basketball things" — Karl-Anthony Towns' recovery progress and return to basketball activities** [07:21](https://www.youtube.com/watch?v=GcsF8tilrt4&t=441s)
 
 Chris Finch: "It's good to get him out here back to doing basketball things. He went through a very light, very light parts of practice today, is moving well, is headed in the right direction. No definite answer what when we expect, we are fortunate to have a bunch of days off here like or have between games rather, so we're taking full advantage of that."
 
@@ -14,7 +30,7 @@ From: [“I’m Really Proud And Happy For [Bones]” \| Chris Finch Practice So
 
 <small>[Clip it](presserclips://clip?v=GcsF8tilrt4&t=441&q=9) · [Send to Slack](presserclips://clip?v=GcsF8tilrt4&t=441&q=9&slack=1)</small>
 
-**2. Coach Adelman — "if Cam's not getting up 7-8 threes a game and Jokic and Jamal are taking 30 plus shots" — Coach Adelman on the challenge of balancing starters and bench** [14:47](https://www.youtube.com/watch?v=LZbATmpmKHI&t=887s)
+**4. Coach Adelman — "if Cam's not getting up 7-8 threes a game and Jokic and Jamal are taking 30 plus shots" — Coach Adelman on the challenge of balancing starters and bench** [14:47](https://www.youtube.com/watch?v=LZbATmpmKHI&t=887s)
 
 Coach Adelman: "I think frustration comes from losing. And the starters, that whole thing is hard because if you want to look at the metrics, you know, we're a plus 14 whatever it is with the starters and the bench has not been good, right? But the bench is not been good but the starters too. So I think that's been the real challenge is how do we find a flow that's fair to the starting group who's been a winning group, but then we have to win games. And those other minutes have been such a minus. And that's my job. I've tried a lot of different things with the rotation. I tried the just bench unit that plays together and you hope that you survive that and then the starters take off again. But you know, I think the creativity of the rotations got to continue. And I don't like that there were 40 games and you would think you'd have a comfort level. As opposed to last year we had a comfort level in the first three season games. So it's just a different kind of year. But it's not for the lack of effort and those guys off the bench care. When they don't succeed, they know, they feel like they're letting everybody down and I think it's up to me to find a good group with these guys. But I'll keep I'll keep tinkering, keep trying different things. It's the only way to be consistent. If Cam's not getting up 7-8 threes a game and Jokic and Jamal are taking 30 plus shots each, we're not going to win."
 
@@ -24,7 +40,7 @@ From: [Denver Nuggets Full Practice Media Availability \| 12.5.26](https://www.y
 
 <small>[Clip it](presserclips://clip?v=LZbATmpmKHI&t=887&q=7) · [Send to Slack](presserclips://clip?v=LZbATmpmKHI&t=887&q=7&slack=1)</small>
 
-**3. De'Aaron Fox — "I know what it's got to be. I'm not oblivious to what goes on in the NBA" — De'Aaron Fox on his willingness to take a backseat as a scorer** [02:03](https://www.youtube.com/watch?v=KVedcfJ6A5s&t=123s)
+**5. De'Aaron Fox — "I know what it's got to be. I'm not oblivious to what goes on in the NBA" — De'Aaron Fox on his willingness to take a backseat as a scorer** [02:03](https://www.youtube.com/watch?v=KVedcfJ6A5s&t=123s)
 
 De'Aaron Fox: "I'm taking less shots than I have since my first or second year. But I know what it was when I got here, not playing with Vic, and then we draft **Domantas Sabonis**. I know what it's got to be. I'm not oblivious to what goes on in the NBA. I've been doing it for 10 years and I'm not stupid. I try to be what we need, sometimes it's scoring, sometimes getting guys involved, being able to wreak havoc on defense, whatever it is, and try to do that at a high level and be efficient in it. That's a new thing for me, but I'm willing to step up to any challenge that I'm presented."
 
@@ -34,7 +50,7 @@ From: [De'Aaron Fox on Being What the Team Needs and Stepping Up To Challenges](
 
 <small>[Clip it](presserclips://clip?v=KVedcfJ6A5s&t=123&q=4) · [Send to Slack](presserclips://clip?v=KVedcfJ6A5s&t=123&q=4&slack=1)</small>
 
-**4. Trey Lyles — "to be able to come back from a deficit like that that shows resilience as a team" — Trey Lyles on the team's resilience and offensive rebounding** [03:07](https://www.youtube.com/watch?v=FO0R19wl7Ds&t=187s)
+**6. Trey Lyles — "to be able to come back from a deficit like that that shows resilience as a team" — Trey Lyles on the team's resilience and offensive rebounding** [03:07](https://www.youtube.com/watch?v=FO0R19wl7Ds&t=187s)
 
 Trey Lyles: "To be able to come back from a deficit like that that shows resilience as a team. We came out in the third quarter and the first five possessions we had offensive rebounds. We came out with a little bit more fight, a little bit more hunger. It just shows resilience of this squad and what we are able to do even if we are down numbers."
 
@@ -44,7 +60,7 @@ From: [“It Shows Resilience As A Team” \| Trey Lyles Practice Sound \| 12.05
 
 <small>[Clip it](presserclips://clip?v=FO0R19wl7Ds&t=187&q=6) · [Send to Slack](presserclips://clip?v=FO0R19wl7Ds&t=187&q=6&slack=1)</small>
 
-**5. Jaylon Tyson — "We're top five in offense, top 26 in defense, so we figured out the problem." — Jaylon Tyson on fixing the Cavaliers' defensive struggles** [00:27](https://www.youtube.com/watch?v=JiINvwwUf1U&t=27s)
+**7. Jaylon Tyson — "We're top five in offense, top 26 in defense, so we figured out the problem." — Jaylon Tyson on fixing the Cavaliers' defensive struggles** [00:27](https://www.youtube.com/watch?v=JiINvwwUf1U&t=27s)
 
 Jaylon Tyson: "We're top five in offense, top 26 in defense, so we figured out the problem. We're just trying to find the solutions. So I think that's huge that we talk about defense, we get our defense under control."
 
@@ -54,7 +70,7 @@ From: [Cavs Practice \| Jaylon Tyson Media Availability \| 12.5.2026](https://ww
 
 <small>[Clip it](presserclips://clip?v=JiINvwwUf1U&t=27&q=2) · [Send to Slack](presserclips://clip?v=JiINvwwUf1U&t=27&q=2&slack=1)</small>
 
-**6. Cam Johnson — "we've closed some games so we haven't really taken glory. We've allowed teams to stick around" — Cam Johnson on the team's struggles with closing games** [07:22](https://www.youtube.com/watch?v=LZbATmpmKHI&t=442s)
+**8. Cam Johnson — "we've closed some games so we haven't really taken glory. We've allowed teams to stick around" — Cam Johnson on the team's struggles with closing games** [07:22](https://www.youtube.com/watch?v=LZbATmpmKHI&t=442s)
 
 Cam Johnson: "We've closed some games so we haven't really taken glory. We've allowed teams to stick around when they shouldn't, we've allowed runs, our rebounding hasn't been the best, defensively everything hasn't been the best and our offense isn't what it can be. So there's lots of room for improvement on those fronts and it's also about looking at and addressing and continuing to just move forward."
 
@@ -64,7 +80,7 @@ From: [Denver Nuggets Full Practice Media Availability \| 12.5.26](https://www.y
 
 <small>[Clip it](presserclips://clip?v=LZbATmpmKHI&t=442&q=5) · [Send to Slack](presserclips://clip?v=LZbATmpmKHI&t=442&q=5&slack=1)</small>
 
-**7. Dejounte Murray — "Me and Book been talking since the All-Star game in Cleveland in the locker room together." — Dejounte Murray on playing with Devin Booker** [09:23](https://www.youtube.com/watch?v=PqfPW-06t3s&t=563s)
+**9. Dejounte Murray — "Me and Book been talking since the All-Star game in Cleveland in the locker room together." — Dejounte Murray on playing with Devin Booker** [09:23](https://www.youtube.com/watch?v=PqfPW-06t3s&t=563s)
 
 Dejounte Murray: "Me and Book been talking since the All-Star game in Cleveland in the locker room together, and we always just like, man, we want to play with each other. He's great, he's a great person, come from a great family, his work ethic is second to none, his resume speaks for itself. And I'm just excited to push him, allow him to push me. I told him, man, we need you to take that step, we need you to be that MVP caliber guy. I believe you can be, and I think I'm here to help that, and then I know it's only going to help me and the rest of the guys."
 
@@ -74,7 +90,7 @@ From: [Dejounte Murray talks joining the Suns and his first days in The Valley](
 
 <small>[Clip it](presserclips://clip?v=PqfPW-06t3s&t=563&q=6) · [Send to Slack](presserclips://clip?v=PqfPW-06t3s&t=563&q=6&slack=1)</small>
 
-**8. Donovan Mitchell — "Now you got to double down even more in what we do, whether it's intentionality, how you're working out." — Donovan Mitchell on the team's need to double down on details** [02:13](https://www.youtube.com/watch?v=YC5bL3oTWI4&t=133s)
+**10. Donovan Mitchell — "Now you got to double down even more in what we do, whether it's intentionality, how you're working out." — Donovan Mitchell on the team's need to double down on details** [02:13](https://www.youtube.com/watch?v=YC5bL3oTWI4&t=133s)
 
 Donovan Mitchell: "I think a lot of it too is when we come into a season and we want to, I think everybody here expected to be not where we're at. We need to be top four or whatever it is. But I think for us, all right, cool, we hit a bump in the road. Now you got to double down even more in what we do, whether it's intentionality, how you're working out, how you're sleeping, how you're getting in the weight room, how you're locking out. It could be everything. It's kind of a desperation more so than an intentionality physically."
 
@@ -84,7 +100,7 @@ From: [Cavs Practice \| Donovan Mitchell Media Availability \| 12.05.2026](https
 
 <small>[Clip it](presserclips://clip?v=YC5bL3oTWI4&t=133&q=4) · [Send to Slack](presserclips://clip?v=YC5bL3oTWI4&t=133&q=4&slack=1)</small>
 
-**9. Victor Wembanyama — "It feels like we get the best lineup in the NBA." — Victor Wembanyama on the Spurs' balanced offensive lineup** [00:34](https://www.youtube.com/watch?v=uq1w5_dTizw&t=34s)
+**11. Victor Wembanyama — "It feels like we get the best lineup in the NBA." — Victor Wembanyama on the Spurs' balanced offensive lineup** [00:34](https://www.youtube.com/watch?v=uq1w5_dTizw&t=34s)
 
 **Unidentified reporter:** "What does it feel like when everything is clicking like that?"
 
@@ -96,7 +112,7 @@ From: [Victor Wembanyama on the Spurs Having Multiple Big Contributions vs. Dall
 
 <small>[Clip it](presserclips://clip?v=uq1w5_dTizw&t=34&q=2) · [Send to Slack](presserclips://clip?v=uq1w5_dTizw&t=34&q=2&slack=1)</small>
 
-**10. Rudy Gobert — "I only don't play when I really feel like it's not good for me to play." — Rudy Gobert on his commitment to playing through injuries** [02:56](https://www.youtube.com/watch?v=yYpv1xKQbY4&t=176s)
+**12. Rudy Gobert — "I only don't play when I really feel like it's not good for me to play." — Rudy Gobert on his commitment to playing through injuries** [02:56](https://www.youtube.com/watch?v=yYpv1xKQbY4&t=176s)
 
 Rudy Gobert: "I don't like to do it. It's never easy, regardless of what's happening around. I try to always, like I only don't play when I really feel like it's not good for me to play. I missed about two games this year, and also the goal is to play in June. So, sometimes I have to also tame myself, tame the competitor. The goal is to be at our best throughout the season, keep getting better, and to play until June and be at our best in June, too. So, yeah, it's never easy for me to miss a game. I try when I even when I miss a game to give everything I have to give to the team, to be there with them, and yes, make them feel that my presence is here, even if I'm not on the court."
 
@@ -106,7 +122,7 @@ From: [“We Hold Ourselves And Each Other Accountable” \| Rudy Gobert Practic
 
 <small>[Clip it](presserclips://clip?v=yYpv1xKQbY4&t=176&q=4) · [Send to Slack](presserclips://clip?v=yYpv1xKQbY4&t=176&q=4&slack=1)</small>
 
-**11. Austin Reaves — "if you were to ask me in the summer, I would have said he would probably be" — Austin Reaves on Adou Thiero's character and potential** [07:13](https://www.youtube.com/watch?v=1Rj1LaKBOkA&t=433s)
+**13. Austin Reaves — "if you were to ask me in the summer, I would have said he would probably be" — Austin Reaves on Adou Thiero's character and potential** [07:13](https://www.youtube.com/watch?v=1Rj1LaKBOkA&t=433s)
 
 Austin Reaves: "If you were to ask me in the summer, I would have said he would probably be a big rotation piece for us. Then kind of had an unfortunate injury and kind of set it back a little bit and then kind of put him in the position that he is now. It is very easy to kind of see it going one way early and then something happening like that and then kind of being in a bad mood and frustrated. He has not shown any of that."
 
@@ -114,7 +130,7 @@ Austin Reaves: "If you were to ask me in the summer, I would have said he would 
 
 From: [Lakers Practice Interview 2026-27 Season: Coach JJ Redick, Austin Reaves, Collin Sexton, Adou Thiero](https://www.youtube.com/watch?v=1Rj1LaKBOkA) · *Los Angeles Lakers*
 
-**12. Collin Sexton — "I usually come in here pretty late a lot of times and we had just landed" — Collin Sexton on his work ethic and late-night gym sessions** [12:17](https://www.youtube.com/watch?v=1Rj1LaKBOkA&t=737s)
+**14. Collin Sexton — "I usually come in here pretty late a lot of times and we had just landed" — Collin Sexton on his work ethic and late-night gym sessions** [12:17](https://www.youtube.com/watch?v=1Rj1LaKBOkA&t=737s)
 
 Collin Sexton: "I usually come in here pretty late a lot of times and we had just landed so I needed to come get some shots up. Just try to get my feel back. I remember waking up super early, going to the gym 4:00. So I usually, if I feel like I need to get more shots, then that is what I am going to do. So when I felt like I needed a few more shots after the game the other day and I came in here right when we landed, got some work in and was back here at 10:00."
 
@@ -122,7 +138,7 @@ Collin Sexton: "I usually come in here pretty late a lot of times and we had jus
 
 From: [Lakers Practice Interview 2026-27 Season: Coach JJ Redick, Austin Reaves, Collin Sexton, Adou Thiero](https://www.youtube.com/watch?v=1Rj1LaKBOkA) · *Los Angeles Lakers*
 
-**13. Dyson Daniels — "LeBron's been doing this for 20 some years, he knows what to do" — Dyson Daniels on the challenge of defending LeBron James** [04:05](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=245s)
+**15. Dyson Daniels — "LeBron's been doing this for 20 some years, he knows what to do" — Dyson Daniels on the challenge of defending LeBron James** [04:05](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=245s)
 
 Dyson Daniels: "Like I said, LeBron's been doing this for 20 some years, he knows what to do, he knows how to get going. Tonight he got going, he made some big shots for them, had some big plays that got their team going. I think the second half we did a really good job and we made his catches tougher, we made him take tough shots. Yeah, the first half he got going for sure."
 
@@ -132,13 +148,21 @@ From: [Hawks vs. 76ers Postgame Press Conference: Jalen Johnson & Dyson Daniels]
 
 <small>[Clip it](presserclips://clip?v=ImCpuv0KjRE&t=245&q=3) · [Send to Slack](presserclips://clip?v=ImCpuv0KjRE&t=245&q=3&slack=1)</small>
 
-**14. Daniel Gafford — "He's with good company for sure. You're doing stuff that Bron used to do when he was young." — Daniel Gafford on playing with Kyrie Irving and Luka Doncic** [02:22](https://www.youtube.com/watch?v=VcdiRwe7mSA&t=142s)
+**16. Daniel Gafford — "He's with good company for sure. You're doing stuff that Bron used to do when he was young." — Daniel Gafford on playing with Kyrie Irving and Luka Doncic** [02:22](https://www.youtube.com/watch?v=VcdiRwe7mSA&t=142s)
 
 Daniel Gafford: "He is in good space right now. He is with good company for sure. You are doing stuff that Bron used to do when he was young, I mean, the sky is the limit for you. I am in awe every night just seeing it, you know, against the league, but beside Kyrie and him, and just seeing that duo kind of play off each other and use their gravity for each other. They are both great players and **Cooper** is just taking every opportunity he gets."
 
 [https://www.youtube.com/watch?v=VcdiRwe7mSA&t=142s](https://www.youtube.com/watch?v=VcdiRwe7mSA&t=142s)
 
 From: [Daniel Gafford Postgame Interview \| Dallas Mavericks vs. San Antonio Spurs](https://www.youtube.com/watch?v=VcdiRwe7mSA) · *Dallas Mavericks*
+
+**17. Cooper Flagg — "every superstar is a different game plan, and him especially it's a different type of game plan" — Cooper Flagg on the defensive game plan against Victor Wembanyama** [00:44](https://www.youtube.com/watch?v=tz3oW-0v1FE&t=44s)
+
+Cooper Flagg: "I wouldn't say he's just another player, but yes, it's just another game with a superstar-level player and every superstar is a different game plan, and him especially it's a different type of game plan. Honestly, I thought we did an okay job. He obviously had 40, but I thought game plan-wise we stuck to what we wanted to do and we got him to take some of the shots that we wanted and he made some tough ones that we were going to live with."
+
+[https://www.youtube.com/watch?v=tz3oW-0v1FE&t=44s](https://www.youtube.com/watch?v=tz3oW-0v1FE&t=44s)
+
+From: [Cooper Flagg Postgame Interview \| Dallas Mavericks vs. San Antonio Spurs](https://www.youtube.com/watch?v=tz3oW-0v1FE) · *Dallas Mavericks*
 
 ---
 
@@ -330,6 +354,32 @@ Mitch Johnson: "We got this guy who's in his prime as an All-Star, and he's done
 
 ---
 
+## Steve Kerr shares Steph Curry injury update for Warriors game | NBC Sports Bay Area — *Golden State Warriors*
+
+Source: [https://www.youtube.com/watch?v=EtaRAHBWcBg](https://www.youtube.com/watch?v=EtaRAHBWcBg)
+
+_Speakers identified: Steve Kerr_
+
+**1. Steve Kerr — "he'll be listed as questionable, but he practiced today, made through everything fine." — Stephen Curry's status for upcoming game against New Orleans** [00:06](https://www.youtube.com/watch?v=EtaRAHBWcBg&t=6s)
+
+Steve Kerr: "Steph will be listed as questionable, but he practiced today, made through everything fine. So we'll have him as questionable, but he'll be on the flight with us tomorrow and then we'll make a determination on Monday."
+
+[https://www.youtube.com/watch?v=EtaRAHBWcBg&t=6s](https://www.youtube.com/watch?v=EtaRAHBWcBg&t=6s)
+
+**2. Steve Kerr — "I haven't talked to Rick about it yet, keep in mind he's averaging about 30 minutes a game." — Stephen Curry's potential minutes restriction upon return from injury** [01:47](https://www.youtube.com/watch?v=EtaRAHBWcBg&t=107s)
+
+Steve Kerr: "I haven't talked to **Rick** about it yet. Keep in mind he's averaging about 30 minutes a game, so I wouldn't expect anything more than that. And if it's a little less, given that he's been out, maybe we'll play him in shorter spurts. We haven't really made that decision yet, but we'll see where we are on Monday."
+
+[https://www.youtube.com/watch?v=EtaRAHBWcBg&t=107s](https://www.youtube.com/watch?v=EtaRAHBWcBg&t=107s)
+
+**3. Steve Kerr — "our transition defense is very poor, and that's the first part of being a good defense." — Warriors' need to improve transition defense to win games** [08:53](https://www.youtube.com/watch?v=EtaRAHBWcBg&t=533s)
+
+Steve Kerr: "Our transition defense is very poor, and that's the first part of being a good defense as soon as the ball changes hands. It was a big point of emphasis for us in the off-season, and it's been really sporadic to this point. If there's one thing that we can do better to give us a better chance to win games, it's transition defense."
+
+[https://www.youtube.com/watch?v=EtaRAHBWcBg&t=533s](https://www.youtube.com/watch?v=EtaRAHBWcBg&t=533s)
+
+---
+
 ## “It Shows Resilience As A Team” | Trey Lyles Practice Sound | 12.05.26 — *Minnesota Timberwolves*
 
 Source: [https://www.youtube.com/watch?v=FO0R19wl7Ds](https://www.youtube.com/watch?v=FO0R19wl7Ds)
@@ -508,6 +558,134 @@ Chris Finch: "He really made a lot of plays to kind of keep us in the game, whet
 
 ---
 
+## Practice Media Availability with Bennett Stirtz | December 5, 2026 | OKC Thunder — *Oklahoma City Thunder*
+
+Source: [https://www.youtube.com/watch?v=GlBkup11wuk](https://www.youtube.com/watch?v=GlBkup11wuk)
+
+_Speakers identified: Bennett Stirtz, Unidentified speaker_
+
+**1. Bennett Stirtz — "It feels like college again, just four days off before games, so it's weird, legs feel really good." — Bennett Stirtz on the team's practice schedule and physical recovery** [00:04](https://www.youtube.com/watch?v=GlBkup11wuk&t=4s)
+
+Bennett Stirtz: "Me and some of the guys are talking about it, it feels like college again, just four days off before games. So it's weird, legs feel really good. I was dunking today, so legs feel energized and ready to go for tomorrow."
+
+[https://www.youtube.com/watch?v=GlBkup11wuk&t=4s](https://www.youtube.com/watch?v=GlBkup11wuk&t=4s)
+
+<small>[Clip it](presserclips://clip?v=GlBkup11wuk&t=4&q=1) · [Send to Slack](presserclips://clip?v=GlBkup11wuk&t=4&q=1&slack=1)</small>
+
+**2. Bennett Stirtz — "It's different for the young guys compared to the guys who have been here." — Bennett Stirtz on the team's focus on defensive fundamentals** [00:39](https://www.youtube.com/watch?v=GlBkup11wuk&t=39s)
+
+Bennett Stirtz: "It's different for the young guys compared to the guys who have been here. The guys who have been here, they know what they're doing. On these days off that we haven't had games, it's the young guys coming in and we had team film for them. For us, it's just seeing reps on film and then going and doing walk-throughs and just communicating out there and getting more reps. The young guys who haven't been there, they're not as experienced, we've been doing more reps compared to the older guys."
+
+[https://www.youtube.com/watch?v=GlBkup11wuk&t=39s](https://www.youtube.com/watch?v=GlBkup11wuk&t=39s)
+
+<small>[Clip it](presserclips://clip?v=GlBkup11wuk&t=39&q=2) · [Send to Slack](presserclips://clip?v=GlBkup11wuk&t=39&q=2&slack=1)</small>
+
+**3. Bennett Stirtz — "Especially like with off-the-court stuff, we have a Bible study together when we're on away games." — Bennett Stirtz on the veteran leadership of Cason Wallace** [01:44](https://www.youtube.com/watch?v=GlBkup11wuk&t=104s)
+
+Bennett Stirtz: "**Cason Wallace**, I can always go to. Especially like with off-the-court stuff, we have a Bible study together when we're on away games, when we're in different cities, so that's helped a lot. Always going to him with off-the-court questions, but then during games, going to him with questions like that. He's been in that situation before on a different team with New Orleans, but he's been in that situation before. So it's always nice. And it's not just him, it's AC, Shai, Jalen, so all those guys too, they're always open to us asking questions, so it's been great."
+
+[https://www.youtube.com/watch?v=GlBkup11wuk&t=104s](https://www.youtube.com/watch?v=GlBkup11wuk&t=104s)
+
+<small>[Clip it](presserclips://clip?v=GlBkup11wuk&t=104&q=3) · [Send to Slack](presserclips://clip?v=GlBkup11wuk&t=104&q=3&slack=1)</small>
+
+**4. Bennett Stirtz — "Defense, defense for sure. Just the pace of the games a lot quicker." — Bennett Stirtz on the biggest adjustment to the NBA** [02:24](https://www.youtube.com/watch?v=GlBkup11wuk&t=144s)
+
+Bennett Stirtz: "Defense, defense for sure. Just the pace of the games a lot quicker. Guys on the offensive end are a lot smarter getting fouls, so that's definitely the biggest difference."
+
+[https://www.youtube.com/watch?v=GlBkup11wuk&t=144s](https://www.youtube.com/watch?v=GlBkup11wuk&t=144s)
+
+<small>[Clip it](presserclips://clip?v=GlBkup11wuk&t=144&q=4) · [Send to Slack](presserclips://clip?v=GlBkup11wuk&t=144&q=4&slack=1)</small>
+
+**5. Bennett Stirtz — "His whole career was based off opportunities in LA and Chicago and guys got hurt." — Bennett Stirtz on the leadership style of Shai Gilgeous-Alexander** [02:48](https://www.youtube.com/watch?v=GlBkup11wuk&t=168s)
+
+Bennett Stirtz: "For example, yesterday he was talking to us and he's like his whole career was based off opportunities in LA and Chicago and guys got hurt. And he's like, don't take it for granted. So just the stories he's had in the 10 years he's been in the league, you can't take those for granted. That's what he's been telling us and he's got just a lot of memories in the NBA, so he's helping us out with that."
+
+[https://www.youtube.com/watch?v=GlBkup11wuk&t=168s](https://www.youtube.com/watch?v=GlBkup11wuk&t=168s)
+
+<small>[Clip it](presserclips://clip?v=GlBkup11wuk&t=168&q=5) · [Send to Slack](presserclips://clip?v=GlBkup11wuk&t=168&q=5&slack=1)</small>
+
+**6. Bennett Stirtz — "There's a lot that you don't know in the NBA and knowing that you have guys." — Bennett Stirtz on the humility of learning in the NBA** [03:57](https://www.youtube.com/watch?v=GlBkup11wuk&t=237s)
+
+Bennett Stirtz: "There's a lot that you don't know in the NBA and knowing that you have guys that have been through it, it humbles you a lot, but it also gives you confidence because you can just ask them questions. So yeah, just having to learn that on and just like in training camp, make some mistakes, it just shows you that you are a follower now. It doesn't mean you can't be a leader sometimes when you're out there on the court, but there's guys ahead of you that are leaders and I think you just got to follow and it's not that hard, especially on this team."
+
+[https://www.youtube.com/watch?v=GlBkup11wuk&t=237s](https://www.youtube.com/watch?v=GlBkup11wuk&t=237s)
+
+<small>[Clip it](presserclips://clip?v=GlBkup11wuk&t=237&q=6) · [Send to Slack](presserclips://clip?v=GlBkup11wuk&t=237&q=6&slack=1)</small>
+
+**7. Unidentified speaker — "We've shown we're capable of being a really good defense." — Coach Mark Daigneault on the team's focus on defensive fundamentals** [05:32](https://www.youtube.com/watch?v=GlBkup11wuk&t=332s)
+
+Unidentified speaker: "Obviously, we've shown we're capable of being a really good defense. We showed that in the early part of the season. The defensive end of the floor has slipped the last 10 games or so. The offense has been significantly better the last 10 games. So just trying to iron out, as you mentioned, our fundamentals on both ends of the floor so we can be as consistent as possible on a possession basis. And the amount of days is helpful because it not only gives us the time to practice and stuff like that, but it gives us the time to recover and get our tanks full so that we can put forth the requisite amount of energy that we need to play well."
+
+[https://www.youtube.com/watch?v=GlBkup11wuk&t=332s](https://www.youtube.com/watch?v=GlBkup11wuk&t=332s)
+
+<small>[Clip it](presserclips://clip?v=GlBkup11wuk&t=332&q=7) · [Send to Slack](presserclips://clip?v=GlBkup11wuk&t=332&q=7&slack=1)</small>
+
+**8. Unidentified speaker — "In the NBA, the talent is so high that you have to commit more than one defender." — Coach Mark Daigneault on the necessity of team-based defense** [07:51](https://www.youtube.com/watch?v=GlBkup11wuk&t=471s)
+
+Unidentified speaker: "In the NBA, the talent is so high and the top-end talent is so high that you have to commit more than one defender to those players, no matter who they are. And there's different ways to do that. You can do it early in possessions, you can do it late in possessions. Teams do it differently, but if you just left every player on an island against NBA offensive players, your defense wouldn't be very good. And so you have to be a connected team. Like I said, everybody does that kind of in a different way. We do it our way, but at the end of the day, you've got to have a five-man defense for the top-end talent in the NBA. The best teams in the NBA, that's what gives you the best chance to stop them."
+
+[https://www.youtube.com/watch?v=GlBkup11wuk&t=471s](https://www.youtube.com/watch?v=GlBkup11wuk&t=471s)
+
+<small>[Clip it](presserclips://clip?v=GlBkup11wuk&t=471&q=8) · [Send to Slack](presserclips://clip?v=GlBkup11wuk&t=471&q=8&slack=1)</small>
+
+**9. Unidentified speaker — "The NBA season, the 82-game season, the nature of it comes down to your ability to cut." — Coach Mark Daigneault on navigating the challenges of an 82-game season** [09:11](https://www.youtube.com/watch?v=GlBkup11wuk&t=551s)
+
+Unidentified speaker: "It's a challenge, but the NBA season, the 82-game season, the nature of it comes down to your ability to cut through your headwinds for every team. No teams are going through a schedule and just like rolling through it. They're playing 82 games against 29 other really good teams. Every team deals with injuries, every team deals with shot variance, there's refereeing variance every single night. Those are NBA headwinds and your ability as a team to cut through them dictates your ability to thrive in challenging circumstances."
+
+[https://www.youtube.com/watch?v=GlBkup11wuk&t=551s](https://www.youtube.com/watch?v=GlBkup11wuk&t=551s)
+
+<small>[Clip it](presserclips://clip?v=GlBkup11wuk&t=551&q=9) · [Send to Slack](presserclips://clip?v=GlBkup11wuk&t=551&q=9&slack=1)</small>
+
+**10. Unidentified speaker — "I think Kentavious Caldwell-Pope certainly has an impact on that. He's a good rim protector." — Coach Mark Daigneault on the defensive impact of Kentavious Caldwell-Pope** [10:20](https://www.youtube.com/watch?v=GlBkup11wuk&t=620s)
+
+Unidentified speaker: "I think **Kentavious Caldwell-Pope** certainly has an impact on that. He's a good rim protector, he's a good rim presence, always has been. So the addition of him certainly boosts that. And then they've played very, very tight help this year, more significantly than in the past. You know, they've really been in gaps and off of their man and they make you play in a crowd and if you play slow against them, you're going to be playing against bodies."
+
+[https://www.youtube.com/watch?v=GlBkup11wuk&t=620s](https://www.youtube.com/watch?v=GlBkup11wuk&t=620s)
+
+<small>[Clip it](presserclips://clip?v=GlBkup11wuk&t=620&q=10) · [Send to Slack](presserclips://clip?v=GlBkup11wuk&t=620&q=10&slack=1)</small>
+
+**11. Unidentified speaker — "They're moving him around the floor quite a bit, which I think has always been a thing." — Coach Mark Daigneault on the offensive versatility of Luka Doncic** [11:25](https://www.youtube.com/watch?v=GlBkup11wuk&t=685s)
+
+Unidentified speaker: "They're moving him around the floor quite a bit, which I think has always been a thing with him. Even dating back to when he was in Dallas, they would move him off the ball and they run him around a little bit, even like on side out of bounds, get different stuff to get him into space and get the ball into his hands. I think Kentavious Caldwell-Pope is a particularly good fit for him to give him a roll threat because obviously he's brilliant in the pick-and-roll game."
+
+[https://www.youtube.com/watch?v=GlBkup11wuk&t=685s](https://www.youtube.com/watch?v=GlBkup11wuk&t=685s)
+
+<small>[Clip it](presserclips://clip?v=GlBkup11wuk&t=685&q=11) · [Send to Slack](presserclips://clip?v=GlBkup11wuk&t=685&q=11&slack=1)</small>
+
+**12. Unidentified speaker — "With every player, especially young players, we start with the foundation of their game." — Coach Mark Daigneault on the developmental approach for young players** [12:54](https://www.youtube.com/watch?v=GlBkup11wuk&t=774s)
+
+Unidentified speaker: "With every player, especially young players, we start with the foundation of their game, which is based on fundamentals and those fundamentals are based on the things that happen the most in a basketball game. And so even if you look at, if he down the road is a guy you can throw the ball to on the block, even if you do that a lot, relative to the amount of times you're going to be in transition offense, relative to the amount of times you're going to be in pick-and-roll defense, relative to the amount of times the ball's going to be on the glass for a rebound, it pales in comparison."
+
+[https://www.youtube.com/watch?v=GlBkup11wuk&t=774s](https://www.youtube.com/watch?v=GlBkup11wuk&t=774s)
+
+<small>[Clip it](presserclips://clip?v=GlBkup11wuk&t=774&q=12) · [Send to Slack](presserclips://clip?v=GlBkup11wuk&t=774&q=12&slack=1)</small>
+
+**13. Unidentified speaker — "He's one of those guys that if there's not a role there for him, you make one." — Coach Mark Daigneault on the team's philosophy on player roles** [14:13](https://www.youtube.com/watch?v=GlBkup11wuk&t=853s)
+
+Unidentified speaker: "He's one of those guys that if there's not a role there for him, you make one. And Mitchell was like that too. We had a really deep team, but if a guy comes into training camp and is banging the door down and shows that kind of capacity, you got to move the furniture around a little bit and figure out a way to get him on the court."
+
+[https://www.youtube.com/watch?v=GlBkup11wuk&t=853s](https://www.youtube.com/watch?v=GlBkup11wuk&t=853s)
+
+<small>[Clip it](presserclips://clip?v=GlBkup11wuk&t=853&q=13) · [Send to Slack](presserclips://clip?v=GlBkup11wuk&t=853&q=13&slack=1)</small>
+
+**14. Unidentified speaker — "The days have helped everybody. Around the league, the whole league has got a pseudo-bye week." — Coach Mark Daigneault on the benefits of the mid-season schedule** [14:58](https://www.youtube.com/watch?v=GlBkup11wuk&t=898s)
+
+Unidentified speaker: "The days have helped everybody. Around the league, the whole league has got a pseudo-bye week because of the cup schedule. It condenses your schedule on both ends of it, but when you're in it, it does give you a little bit of a reprieve. We've worked on some fundamental stuff and some practice, but the huge value of these days is really the rest and recovery for every player."
+
+[https://www.youtube.com/watch?v=GlBkup11wuk&t=898s](https://www.youtube.com/watch?v=GlBkup11wuk&t=898s)
+
+<small>[Clip it](presserclips://clip?v=GlBkup11wuk&t=898&q=14) · [Send to Slack](presserclips://clip?v=GlBkup11wuk&t=898&q=14&slack=1)</small>
+
+**15. Unidentified speaker — "We're trying to go get all these games and we're trying to compete every night." — Coach Mark Daigneault on balancing competition and player rest** [15:37](https://www.youtube.com/watch?v=GlBkup11wuk&t=937s)
+
+Unidentified speaker: "We're trying to go get all these games and we're trying to compete every night. And obviously having your highest impact players on the court helps you do that, but you're also trying to win the most games you can over the course of 82 games. And some of that requires some restraint and some discipline to make sure that you've got the gas in the tank that you need to play well all season."
+
+[https://www.youtube.com/watch?v=GlBkup11wuk&t=937s](https://www.youtube.com/watch?v=GlBkup11wuk&t=937s)
+
+<small>[Clip it](presserclips://clip?v=GlBkup11wuk&t=937&q=15) · [Send to Slack](presserclips://clip?v=GlBkup11wuk&t=937&q=15&slack=1)</small>
+
+---
+
 ## Hawks vs. 76ers Postgame Press Conference: Jalen Johnson & Dyson Daniels — *Atlanta Hawks*
 
 Source: [https://www.youtube.com/watch?v=ImCpuv0KjRE](https://www.youtube.com/watch?v=ImCpuv0KjRE)
@@ -553,6 +731,86 @@ Jalen Johnson: "**Zubac**, they come out with the consistent same energy every n
 [https://www.youtube.com/watch?v=ImCpuv0KjRE&t=356s](https://www.youtube.com/watch?v=ImCpuv0KjRE&t=356s)
 
 <small>[Clip it](presserclips://clip?v=ImCpuv0KjRE&t=356&q=5) · [Send to Slack](presserclips://clip?v=ImCpuv0KjRE&t=356&q=5&slack=1)</small>
+
+---
+
+## Steph Curry, Steve Kerr and Will Richard extoll star’s return | NBC Sports Bay Area — *Golden State Warriors*
+
+Source: [https://www.youtube.com/watch?v=Iz6JdXkvIis](https://www.youtube.com/watch?v=Iz6JdXkvIis)
+
+_Speakers identified: Steve Kerr, Stephen Curry_
+
+**2. Steve Kerr — "I think there is still a little bit of an emotional hangover from the Utah loss." — Warriors still feeling emotional hangover from Utah loss** [01:06](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=66s)
+
+Steve Kerr: "I think there is still a little bit of an emotional hangover from the Utah loss. Everybody is upset about not finishing that game with a big lead. But we had a chance these last four days to reset and assess where we are a quarter of the way through the season."
+
+[https://www.youtube.com/watch?v=Iz6JdXkvIis&t=66s](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=66s)
+
+**4. Steve Kerr — "For us to have time as a staff to really assess everything, we did that." — Warriors used break to assess team performance and data** [02:33](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=153s)
+
+Steve Kerr: "For us to have time as a staff to really assess everything, we did that the last three days really. Very valuable to have that kind of time to assess everything and look at film and match the film with information we are getting from the analytics department. So we know what we are doing well, we know what our flaws are, we know what we have to work on."
+
+[https://www.youtube.com/watch?v=Iz6JdXkvIis&t=153s](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=153s)
+
+**5. Steve Kerr — "I am really proud of the guys for the way they responded, coming back and beating Boston." — Warriors responded well to recent difficult losses** [03:27](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=207s)
+
+Steve Kerr: "I am really proud of the guys for the way they responded, coming back and beating Boston. A big win for us, getting a couple more wins in there and keeping our heads above water. The guys have done a great job because obviously it is not just **Stephen Curry** that we are missing, we are missing multiple other guys. So even though we took it on the chin a few times, some big losses, I heard Danny Ainge one time say it is not the Tour de France. We all start at zero tomorrow. We don't start with a two and a half minute deficit. So that is the good news."
+
+[https://www.youtube.com/watch?v=Iz6JdXkvIis&t=207s](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=207s)
+
+**6. Steve Kerr — "He doesn't have to be Superman, but he is our lead guy and that is why." — Stephen Curry's role as the team's lead player** [05:38](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=338s)
+
+Steve Kerr: "We found a pretty good groove when he was healthy at the beginning of the year and that is the formula. He doesn't have to be Superman, but he is our lead guy and that is why those guys are who they are in the NBA. **Stephen Curry** is not going to shy away from this burden or responsibility. That is his job and he is great at it."
+
+[https://www.youtube.com/watch?v=Iz6JdXkvIis&t=338s](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=338s)
+
+**7. Steve Kerr — "It helps quite a bit and it helps BP and Yaxl too. Both those two were handed extra responsibility." — Stephen Curry's return helps role players like Kuminga and Podziemski** [06:18](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=378s)
+
+Steve Kerr: "It helps quite a bit and it helps **BP** and **Yaxl** too. Both those two were handed extra responsibility, which meant they automatically had the two best defenders on them. Now obviously **Stephen Curry** will have the best defender on him and both **BP** and **Yaxl** can play in more of a support role with **Stephen Curry**. The game gets easier for everybody when **Stephen Curry** is out there because people fall into their roles and we fall into our style of play."
+
+[https://www.youtube.com/watch?v=Iz6JdXkvIis&t=378s](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=378s)
+
+**9. Stephen Curry — "I am not sure, I mean, I hope so. I just got to go through the last steps." — Stephen Curry hopeful for Monday return after injury recovery** [14:31](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=871s)
+
+Stephen Curry: "I am not sure, I mean, I hope so. I just got to go through the last steps to make sure it is right and that is the hope."
+
+[https://www.youtube.com/watch?v=Iz6JdXkvIis&t=871s](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=871s)
+
+**10. Stephen Curry — "It was different in the sense that I could do a lot on my feet while it healed." — Stephen Curry details his injury rehabilitation process** [15:02](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=902s)
+
+Stephen Curry: "It was different in the sense that I could do a lot on my feet while it healed, but I had to be very careful of different movements and intensity that you did so that you could let the injury heal. Then it is just a whole lot of basic core mobility stuff to get range of motion and strength back. It is a weird one because it only hurts in very specific positions and directions of movement, so it was kind of just figuring out trial and error every day what I could do, what I couldn't do, and letting the pain kind of guide me."
+
+[https://www.youtube.com/watch?v=Iz6JdXkvIis&t=902s](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=902s)
+
+**11. Stephen Curry — "I am proud of them. That road trip to start was rough and they still found ways." — Stephen Curry proud of Warriors' resilience during road trip** [17:31](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1051s)
+
+Stephen Curry: "I am proud of them. That road trip to start was rough and they still found ways to bounce back, have some wins that we needed along the way, **Boston**, **Clipper** game and **Sacramento**. But it was just a reminder of how everybody says the same thing, how thin the margins are for us. When we are fully healthy, it is believable that we can be a good team, and if we are missing pieces, it puts people in different positions that are tough, but that is the task of the NBA every night."
+
+[https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1051s](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1051s)
+
+**12. Stephen Curry — "I have only been out for a month and him, Jimmy, Moses have been out all half of last year." — Stephen Curry values team support during injury absence** [20:03](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1203s)
+
+Stephen Curry: "I have only been out for a month and him, **Jimmy**, **Moses** have been out all half of last year and these first 20 games. So having them a part of the locker room, the weight room, sitting on the bench, we need all of that energy. Me and them get to talk back and forth, we have a lot of laughs. We try to call out different things that help some of the guys out there with what we see."
+
+[https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1203s](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1203s)
+
+**13. Stephen Curry — "Low key, the family side of it, that's the only real positive, get to be at home." — Stephen Curry enjoys extra family time during injury recovery** [22:18](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1338s)
+
+Stephen Curry: "Low key, the family side of it, that's the only real positive, get to be at home a little bit more than I am used to. As a parent, getting to see your kids in different ways, they are always asking why aren't you on the road? Why are you watching the game on the TV? And explaining that to them, helping Ayesha with drop-offs in the morning, that's another demand. It's all good, all fun stuff with the family."
+
+[https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1338s](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1338s)
+
+**14. Stephen Curry — "I have been thinking about that. It is just part of the stage of your career." — Stephen Curry reflects on injury and basketball mortality** [25:00](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1500s)
+
+Stephen Curry: "I have been thinking about that. It is just part of the stage of your career. Everything you put into it is the appreciation of the moment and the sense of urgency. So to **Mark**'s question, that is the hardest part when you get hurt at this stage. Every game is counting towards what you have left. Not to be morbid at all, but I know I have a lot of time left, but that is always a reflection for sure."
+
+[https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1500s](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1500s)
+
+**15. Stephen Curry — "It was special. You could tell how much it meant to him. He kind of foreshadowed this." — Stephen Curry on his connection with Klay Thompson and Ray Allen** [25:34](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1534s)
+
+Stephen Curry: "It was special. You could tell how much it meant to him. He kind of foreshadowed this before we all knew who **Clay** was. He wanted to play just like **Ray Allen** and he talked about it. So the fact that me, James and now **Clay** are the top three after us chasing **Ray** and **Reggie** for all these years, and especially with what **Clay** has been through and how much he prides himself on being a great shooter and the longevity of it, it was special to see."
+
+[https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1534s](https://www.youtube.com/watch?v=Iz6JdXkvIis&t=1534s)
 
 ---
 

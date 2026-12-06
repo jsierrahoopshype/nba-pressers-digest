@@ -1,0 +1,122 @@
+{
+  "video_title": "Steve Kerr shares Steph Curry injury update for Warriors game | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Steve Kerr"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Steve Kerr",
+      "timestamp": "00:06",
+      "summary_phrase": "Stephen Curry's status for upcoming game against New Orleans",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "he'll be listed as questionable, but he practiced today, made through everything fine.",
+      "quote": "Steph will be listed as questionable, but he practiced today, made through everything fine. So we'll have him as questionable, but he'll be on the flight with us tomorrow and then we'll make a determination on Monday.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 20,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Steve Kerr says Steph Curry will be listed as questionable for Monday's game against New Orleans. Curry practiced today and will travel with the team.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW",
+          "NOP"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Steve Kerr provides an update on Stephen Curry's injury status ahead of the upcoming game against the New Orleans Pelicans.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Steve Kerr",
+      "timestamp": "01:47",
+      "summary_phrase": "Stephen Curry's potential minutes restriction upon return from injury",
+      "names_mentioned": [
+        "Steph Curry",
+        "Rick"
+      ],
+      "excerpt": "I haven't talked to Rick about it yet, keep in mind he's averaging about 30 minutes a game.",
+      "quote": "I haven't talked to Rick about it yet. Keep in mind he's averaging about 30 minutes a game, so I wouldn't expect anything more than that. And if it's a little less, given that he's been out, maybe we'll play him in shorter spurts. We haven't really made that decision yet, but we'll see where we are on Monday.",
+      "text_blocks": [],
+      "start_seconds": 107,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Steve Kerr on Steph Curry's return plan: If he plays, he will likely play in shorter spurts. Kerr says he does not expect Curry to exceed his usual 30 minutes per game.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries",
+          "coaching decisions"
+        ],
+        "context": "Steve Kerr discusses potential minutes restrictions for Stephen Curry once he returns to the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Steve Kerr",
+      "timestamp": "08:53",
+      "summary_phrase": "Warriors' need to improve transition defense to win games",
+      "names_mentioned": [],
+      "excerpt": "our transition defense is very poor, and that's the first part of being a good defense.",
+      "quote": "Our transition defense is very poor, and that's the first part of being a good defense as soon as the ball changes hands. It was a big point of emphasis for us in the off-season, and it's been really sporadic to this point. If there's one thing that we can do better to give us a better chance to win games, it's transition defense.",
+      "text_blocks": [],
+      "start_seconds": 533,
+      "end_seconds": 558,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Steve Kerr says the Warriors' transition defense has been very poor and remains the biggest area for improvement to help the team win games.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr identifies the team's transition defense as a major area for improvement following recent games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "EtaRAHBWcBg",
+  "url": "https://www.youtube.com/watch?v=EtaRAHBWcBg",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-06T00:24:53Z",
+  "duration_seconds": 610,
+  "processed_at": "2026-12-06T01:41:24Z",
+  "run_id": "2026-12-06T0140Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

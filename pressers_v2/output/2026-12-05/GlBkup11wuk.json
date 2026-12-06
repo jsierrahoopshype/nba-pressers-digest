@@ -1,0 +1,469 @@
+{
+  "video_title": "Practice Media Availability with Bennett Stirtz | December 5, 2026 | OKC Thunder",
+  "speakers_seen": [
+    "Bennett Stirtz",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "00:04",
+      "summary_phrase": "Bennett Stirtz on the team's practice schedule and physical recovery",
+      "names_mentioned": [],
+      "excerpt": "It feels like college again, just four days off before games, so it's weird, legs feel really good.",
+      "quote": "Me and some of the guys are talking about it, it feels like college again, just four days off before games. So it's weird, legs feel really good. I was dunking today, so legs feel energized and ready to go for tomorrow.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 20,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Bennett Stirtz says the Thunder practice schedule feels like college again with the recent break. He says his legs feel energized and ready to go for tomorrow.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Bennett Stirtz discusses how the team's current practice schedule feels like college and helps his physical recovery.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "00:39",
+      "summary_phrase": "Bennett Stirtz on the team's focus on defensive fundamentals",
+      "names_mentioned": [],
+      "excerpt": "It's different for the young guys compared to the guys who have been here.",
+      "quote": "It's different for the young guys compared to the guys who have been here. The guys who have been here, they know what they're doing. On these days off that we haven't had games, it's the young guys coming in and we had team film for them. For us, it's just seeing reps on film and then going and doing walk-throughs and just communicating out there and getting more reps. The young guys who haven't been there, they're not as experienced, we've been doing more reps compared to the older guys.",
+      "text_blocks": [],
+      "start_seconds": 39,
+      "end_seconds": 74,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bennett Stirtz on the Thunder development process. He says the team is using the extra practice time to get the young guys more reps while the veterans focus on film and walk-throughs.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Bennett Stirtz explains how the team balances defensive fundamental training between veteran players and younger teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "01:44",
+      "summary_phrase": "Bennett Stirtz on the veteran leadership of Cason Wallace",
+      "names_mentioned": [
+        "Cason Wallace"
+      ],
+      "excerpt": "Especially like with off-the-court stuff, we have a Bible study together when we're on away games.",
+      "quote": "Cason Wallace, I can always go to. Especially like with off-the-court stuff, we have a Bible study together when we're on away games, when we're in different cities, so that's helped a lot. Always going to him with off-the-court questions, but then during games, going to him with questions like that. He's been in that situation before on a different team with New Orleans, but he's been in that situation before. So it's always nice. And it's not just him, it's AC, Shai, Jalen, so all those guys too, they're always open to us asking questions, so it's been great.",
+      "text_blocks": [],
+      "start_seconds": 104,
+      "end_seconds": 142,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Bennett Stirtz credits Cason Wallace for being a key mentor on and off the court, noting they even attend Bible study together during road trips.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cason Wallace",
+          "Shai Gilgeous-Alexander",
+          "Jalen Williams"
+        ],
+        "teams": [
+          "OKC",
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bennett Stirtz discusses how veteran teammates provide guidance and leadership to younger players on the roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "02:24",
+      "summary_phrase": "Bennett Stirtz on the biggest adjustment to the NBA",
+      "names_mentioned": [],
+      "excerpt": "Defense, defense for sure. Just the pace of the games a lot quicker.",
+      "quote": "Defense, defense for sure. Just the pace of the games a lot quicker. Guys on the offensive end are a lot smarter getting fouls, so that's definitely the biggest difference.",
+      "text_blocks": [],
+      "start_seconds": 144,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Bennett Stirtz says the biggest adjustment to the NBA is the defensive pace and how much smarter offensive players are at drawing fouls.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Bennett Stirtz describes the biggest adjustments he has faced transitioning to the pace and defensive demands of the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "02:48",
+      "summary_phrase": "Bennett Stirtz on the leadership style of Shai Gilgeous-Alexander",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "His whole career was based off opportunities in LA and Chicago and guys got hurt.",
+      "quote": "For example, yesterday he was talking to us and he's like his whole career was based off opportunities in LA and Chicago and guys got hurt. And he's like, don't take it for granted. So just the stories he's had in the 10 years he's been in the league, you can't take those for granted. That's what he's been telling us and he's got just a lot of memories in the NBA, so he's helping us out with that.",
+      "text_blocks": [],
+      "start_seconds": 168,
+      "end_seconds": 198,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Bennett Stirtz shares advice from Shai Gilgeous-Alexander: Don't take opportunities for granted. Shai has been sharing stories from his 10 years in the league to help the younger players.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC",
+          "LAL",
+          "CHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bennett Stirtz shares advice he received from Shai Gilgeous-Alexander regarding the importance of not taking opportunities for granted.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "03:57",
+      "summary_phrase": "Bennett Stirtz on the humility of learning in the NBA",
+      "names_mentioned": [],
+      "excerpt": "There's a lot that you don't know in the NBA and knowing that you have guys.",
+      "quote": "There's a lot that you don't know in the NBA and knowing that you have guys that have been through it, it humbles you a lot, but it also gives you confidence because you can just ask them questions. So yeah, just having to learn that on and just like in training camp, make some mistakes, it just shows you that you are a follower now. It doesn't mean you can't be a leader sometimes when you're out there on the court, but there's guys ahead of you that are leaders and I think you just got to follow and it's not that hard, especially on this team.",
+      "text_blocks": [],
+      "start_seconds": 237,
+      "end_seconds": 279,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Bennett Stirtz on his rookie experience: There is a lot you do not know in the NBA, but having veteran leaders on the team makes it easier to learn and stay confident.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Bennett Stirtz reflects on the humility required to learn from experienced teammates during his rookie season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Unidentified speaker",
+      "timestamp": "05:32",
+      "summary_phrase": "Coach Mark Daigneault on the team's focus on defensive fundamentals",
+      "names_mentioned": [],
+      "excerpt": "We've shown we're capable of being a really good defense.",
+      "quote": "Obviously, we've shown we're capable of being a really good defense. We showed that in the early part of the season. The defensive end of the floor has slipped the last 10 games or so. The offense has been significantly better the last 10 games. So just trying to iron out, as you mentioned, our fundamentals on both ends of the floor so we can be as consistent as possible on a possession basis. And the amount of days is helpful because it not only gives us the time to practice and stuff like that, but it gives us the time to recover and get our tanks full so that we can put forth the requisite amount of energy that we need to play well.",
+      "text_blocks": [],
+      "start_seconds": 332,
+      "end_seconds": 380,
+      "speaker_confidence": "inferred",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mark Daigneault admits the Thunder defense has slipped over the last 10 games while the offense has improved, and the team is using this break to iron out fundamentals.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Head coach Mark Daigneault discusses the team's need to improve defensive consistency and the benefits of recent practice time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Unidentified speaker",
+      "timestamp": "07:51",
+      "summary_phrase": "Coach Mark Daigneault on the necessity of team-based defense",
+      "names_mentioned": [],
+      "excerpt": "In the NBA, the talent is so high that you have to commit more than one defender.",
+      "quote": "In the NBA, the talent is so high and the top-end talent is so high that you have to commit more than one defender to those players, no matter who they are. And there's different ways to do that. You can do it early in possessions, you can do it late in possessions. Teams do it differently, but if you just left every player on an island against NBA offensive players, your defense wouldn't be very good. And so you have to be a connected team. Like I said, everybody does that kind of in a different way. We do it our way, but at the end of the day, you've got to have a five-man defense for the top-end talent in the NBA. The best teams in the NBA, that's what gives you the best chance to stop them.",
+      "text_blocks": [],
+      "start_seconds": 471,
+      "end_seconds": 525,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on defending NBA stars: You have to commit more than one defender. If you leave every player on an island against modern talent, your defense will not be very good.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Head coach Mark Daigneault explains the necessity of team-based defensive schemes to contain high-level talent in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Unidentified speaker",
+      "timestamp": "09:11",
+      "summary_phrase": "Coach Mark Daigneault on navigating the challenges of an 82-game season",
+      "names_mentioned": [],
+      "excerpt": "The NBA season, the 82-game season, the nature of it comes down to your ability to cut.",
+      "quote": "It's a challenge, but the NBA season, the 82-game season, the nature of it comes down to your ability to cut through your headwinds for every team. No teams are going through a schedule and just like rolling through it. They're playing 82 games against 29 other really good teams. Every team deals with injuries, every team deals with shot variance, there's refereeing variance every single night. Those are NBA headwinds and your ability as a team to cut through them dictates your ability to thrive in challenging circumstances.",
+      "text_blocks": [],
+      "start_seconds": 551,
+      "end_seconds": 585,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on the 82-game grind: Every team deals with injuries and variance. Your ability to cut through those headwinds dictates your ability to thrive.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Head coach Mark Daigneault discusses the challenges of navigating an 82-game season and overcoming various headwinds.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Unidentified speaker",
+      "timestamp": "10:20",
+      "summary_phrase": "Coach Mark Daigneault on the defensive impact of Kentavious Caldwell-Pope",
+      "names_mentioned": [
+        "Kentavious Caldwell-Pope"
+      ],
+      "excerpt": "I think Kentavious Caldwell-Pope certainly has an impact on that. He's a good rim protector.",
+      "quote": "I think Kentavious Caldwell-Pope certainly has an impact on that. He's a good rim protector, he's a good rim presence, always has been. So the addition of him certainly boosts that. And then they've played very, very tight help this year, more significantly than in the past. You know, they've really been in gaps and off of their man and they make you play in a crowd and if you play slow against them, you're going to be playing against bodies.",
+      "text_blocks": [],
+      "start_seconds": 620,
+      "end_seconds": 651,
+      "speaker_confidence": "inferred",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mark Daigneault praises the impact of Kentavious Caldwell-Pope, noting his rim protection and how he forces opponents to play in a crowd.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kentavious Caldwell-Pope"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Head coach Mark Daigneault evaluates the defensive impact of Kentavious Caldwell-Pope on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Unidentified speaker",
+      "timestamp": "11:25",
+      "summary_phrase": "Coach Mark Daigneault on the offensive versatility of Luka Doncic",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "They're moving him around the floor quite a bit, which I think has always been a thing.",
+      "quote": "They're moving him around the floor quite a bit, which I think has always been a thing with him. Even dating back to when he was in Dallas, they would move him off the ball and they run him around a little bit, even like on side out of bounds, get different stuff to get him into space and get the ball into his hands. I think Kentavious Caldwell-Pope is a particularly good fit for him to give him a roll threat because obviously he's brilliant in the pick-and-roll game.",
+      "text_blocks": [],
+      "start_seconds": 685,
+      "end_seconds": 720,
+      "speaker_confidence": "inferred",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mark Daigneault breaks down the challenge of guarding Luka Doncic, noting how teams move him off the ball to get him into space and utilize his pick-and-roll brilliance.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic",
+          "Kentavious Caldwell-Pope"
+        ],
+        "teams": [
+          "OKC",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Head coach Mark Daigneault analyzes the offensive versatility of Luka Doncic and the fit of Kentavious Caldwell-Pope.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Unidentified speaker",
+      "timestamp": "12:54",
+      "summary_phrase": "Coach Mark Daigneault on the developmental approach for young players",
+      "names_mentioned": [],
+      "excerpt": "With every player, especially young players, we start with the foundation of their game.",
+      "quote": "With every player, especially young players, we start with the foundation of their game, which is based on fundamentals and those fundamentals are based on the things that happen the most in a basketball game. And so even if you look at, if he down the road is a guy you can throw the ball to on the block, even if you do that a lot, relative to the amount of times you're going to be in transition offense, relative to the amount of times you're going to be in pick-and-roll defense, relative to the amount of times the ball's going to be on the glass for a rebound, it pales in comparison.",
+      "text_blocks": [],
+      "start_seconds": 774,
+      "end_seconds": 817,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on player development: We start with the foundation of their game, focusing on the fundamentals that happen most often in a basketball game.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Head coach Mark Daigneault outlines the developmental philosophy for young players, emphasizing a foundation of core basketball fundamentals.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Unidentified speaker",
+      "timestamp": "14:13",
+      "summary_phrase": "Coach Mark Daigneault on the team's philosophy on player roles",
+      "names_mentioned": [],
+      "excerpt": "He's one of those guys that if there's not a role there for him, you make one.",
+      "quote": "He's one of those guys that if there's not a role there for him, you make one. And Mitchell was like that too. We had a really deep team, but if a guy comes into training camp and is banging the door down and shows that kind of capacity, you got to move the furniture around a little bit and figure out a way to get him on the court.",
+      "text_blocks": [],
+      "start_seconds": 853,
+      "end_seconds": 880,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on roster management: If a guy comes into training camp and is banging the door down, you have to move the furniture around and figure out a way to get him on the court.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Head coach Mark Daigneault discusses the team's philosophy on creating roles for players who demonstrate high capacity during training camp.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Unidentified speaker",
+      "timestamp": "14:58",
+      "summary_phrase": "Coach Mark Daigneault on the benefits of the mid-season schedule",
+      "names_mentioned": [],
+      "excerpt": "The days have helped everybody. Around the league, the whole league has got a pseudo-bye week.",
+      "quote": "The days have helped everybody. Around the league, the whole league has got a pseudo-bye week because of the cup schedule. It condenses your schedule on both ends of it, but when you're in it, it does give you a little bit of a reprieve. We've worked on some fundamental stuff and some practice, but the huge value of these days is really the rest and recovery for every player.",
+      "text_blocks": [],
+      "start_seconds": 898,
+      "end_seconds": 925,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault says the NBA cup schedule has essentially given the whole league a pseudo-bye week, which is providing much-needed rest and recovery for the players.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Head coach Mark Daigneault explains how the mid-season schedule provides a necessary reprieve for player rest and recovery.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Unidentified speaker",
+      "timestamp": "15:37",
+      "summary_phrase": "Coach Mark Daigneault on balancing competition and player rest",
+      "names_mentioned": [],
+      "excerpt": "We're trying to go get all these games and we're trying to compete every night.",
+      "quote": "We're trying to go get all these games and we're trying to compete every night. And obviously having your highest impact players on the court helps you do that, but you're also trying to win the most games you can over the course of 82 games. And some of that requires some restraint and some discipline to make sure that you've got the gas in the tank that you need to play well all season.",
+      "text_blocks": [],
+      "start_seconds": 937,
+      "end_seconds": 966,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on load management: You are trying to win the most games you can over 82, and some of that requires restraint and discipline to make sure you have gas in the tank.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Head coach Mark Daigneault discusses the balance between competing to win every game and managing player workload over a long season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "GlBkup11wuk",
+  "url": "https://www.youtube.com/watch?v=GlBkup11wuk",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-05T22:17:12Z",
+  "duration_seconds": 976,
+  "processed_at": "2026-12-06T01:41:40Z",
+  "run_id": "2026-12-06T0140Z-20utc",
+  "is_one_off": false
+}

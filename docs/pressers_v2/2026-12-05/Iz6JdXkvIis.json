@@ -1,0 +1,518 @@
+{
+  "video_title": "Steph Curry, Steve Kerr and Will Richard extoll star’s return | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Steve Kerr",
+    "Stephen Curry"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Steve Kerr",
+      "timestamp": "00:06",
+      "summary_phrase": "Stephen Curry's status for Monday's game remains questionable",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "He will be listed as questionable, but he practiced today, made through everything fine.",
+      "quote": "He will be listed as questionable, but he practiced today, made through everything fine. So we will have him as questionable, but he will be on the flight with us tomorrow and then we will make a determination on Monday.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Steve Kerr says Stephen Curry will be listed as questionable for Monday but practiced today and will travel with the team",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Steve Kerr provides an update on Stephen Curry's injury status and availability for the upcoming game.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "EtaRAHBWcBg",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Steve Kerr",
+      "timestamp": "01:06",
+      "summary_phrase": "Warriors still feeling emotional hangover from Utah loss",
+      "names_mentioned": [],
+      "excerpt": "I think there is still a little bit of an emotional hangover from the Utah loss.",
+      "quote": "I think there is still a little bit of an emotional hangover from the Utah loss. Everybody is upset about not finishing that game with a big lead. But we had a chance these last four days to reset and assess where we are a quarter of the way through the season.",
+      "text_blocks": [],
+      "start_seconds": 66,
+      "end_seconds": 86,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Steve Kerr says there is still an emotional hangover from the Utah loss but the team used the last four days to reset",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr discusses the team's emotional state following a recent loss to the Utah Jazz.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Steve Kerr",
+      "timestamp": "01:45",
+      "summary_phrase": "Stephen Curry likely to face minutes restriction upon return",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Rick"
+      ],
+      "excerpt": "Probably, but I haven't talked to Rick about it yet. Keep in mind he is averaging about 30 minutes.",
+      "quote": "Probably, but I haven't talked to Rick about it yet. Keep in mind he is averaging about 30 minutes a game. So I wouldn't expect anything more than that and if it is a little less, given that he has been out, maybe we will play him in shorter spurts. We haven't really made that decision yet.",
+      "text_blocks": [],
+      "start_seconds": 105,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Steve Kerr says if Stephen Curry plays Monday he will likely be on a minutes restriction",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Steve Kerr explains that Stephen Curry will likely be on a minutes restriction upon his return to the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "EtaRAHBWcBg",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Steve Kerr",
+      "timestamp": "02:33",
+      "summary_phrase": "Warriors used break to assess team performance and data",
+      "names_mentioned": [],
+      "excerpt": "For us to have time as a staff to really assess everything, we did that.",
+      "quote": "For us to have time as a staff to really assess everything, we did that the last three days really. Very valuable to have that kind of time to assess everything and look at film and match the film with information we are getting from the analytics department. So we know what we are doing well, we know what our flaws are, we know what we have to work on.",
+      "text_blocks": [],
+      "start_seconds": 153,
+      "end_seconds": 180,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Steve Kerr says the coaching staff used the break to assess film and analytics to identify team flaws",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr describes how the coaching staff utilized the recent break to evaluate team performance and analytics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Steve Kerr",
+      "timestamp": "03:27",
+      "summary_phrase": "Warriors responded well to recent difficult losses",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Moses",
+        "Jimmy"
+      ],
+      "excerpt": "I am really proud of the guys for the way they responded, coming back and beating Boston.",
+      "quote": "I am really proud of the guys for the way they responded, coming back and beating Boston. A big win for us, getting a couple more wins in there and keeping our heads above water. The guys have done a great job because obviously it is not just Stephen Curry that we are missing, we are missing multiple other guys. So even though we took it on the chin a few times, some big losses, I heard Danny Ainge one time say it is not the Tour de France. We all start at zero tomorrow. We don't start with a two and a half minute deficit. So that is the good news.",
+      "text_blocks": [],
+      "start_seconds": 207,
+      "end_seconds": 250,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Steve Kerr says he is proud of how the team responded to recent losses and injuries",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry",
+          "Danny Ainge"
+        ],
+        "teams": [
+          "GSW",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Steve Kerr praises the team for their resilience and recent wins despite missing several key players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Steve Kerr",
+      "timestamp": "05:38",
+      "summary_phrase": "Stephen Curry's role as the team's lead player",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "He doesn't have to be Superman, but he is our lead guy and that is why.",
+      "quote": "We found a pretty good groove when he was healthy at the beginning of the year and that is the formula. He doesn't have to be Superman, but he is our lead guy and that is why those guys are who they are in the NBA. Stephen Curry is not going to shy away from this burden or responsibility. That is his job and he is great at it.",
+      "text_blocks": [],
+      "start_seconds": 338,
+      "end_seconds": 365,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Steve Kerr says Stephen Curry does not have to be Superman but he is the lead guy and is not going to shy away from the responsibility",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr discusses the leadership role and expectations for Stephen Curry upon his return.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Steve Kerr",
+      "timestamp": "06:18",
+      "summary_phrase": "Stephen Curry's return helps role players like Kuminga and Podziemski",
+      "names_mentioned": [
+        "Stephen Curry",
+        "BP",
+        "Yaxl"
+      ],
+      "excerpt": "It helps quite a bit and it helps BP and Yaxl too. Both those two were handed extra responsibility.",
+      "quote": "It helps quite a bit and it helps BP and Yaxl too. Both those two were handed extra responsibility, which meant they automatically had the two best defenders on them. Now obviously Stephen Curry will have the best defender on him and both BP and Yaxl can play in more of a support role with Stephen Curry. The game gets easier for everybody when Stephen Curry is out there because people fall into their roles and we fall into our style of play.",
+      "text_blocks": [],
+      "start_seconds": 378,
+      "end_seconds": 410,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Steve Kerr says the game gets easier for everyone when Stephen Curry is on the floor because players can fall back into their natural roles",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry",
+          "Jonathan Kuminga",
+          "Brandin Podziemski"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Steve Kerr explains how Stephen Curry's return will benefit teammates like Jonathan Kuminga and Brandin Podziemski.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Steve Kerr",
+      "timestamp": "08:53",
+      "summary_phrase": "Warriors must improve transition defense to win games",
+      "names_mentioned": [],
+      "excerpt": "Our transition defense is very poor and that is the first part of being a good defense.",
+      "quote": "Our transition defense is very poor and that is the first part of being a good defense as soon as the ball changes hands. It has been a big point of emphasis for us in the off-season and it has been really sporadic to this point. If there is one thing that we can do better to give us a better chance to win games, it is transition defense.",
+      "text_blocks": [],
+      "start_seconds": 533,
+      "end_seconds": 560,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 1,
+      "social_post": "Steve Kerr says transition defense has been very poor and is the biggest area for improvement",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr identifies transition defense as a critical area for the team to improve to win more games.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "EtaRAHBWcBg",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Stephen Curry",
+      "timestamp": "14:31",
+      "summary_phrase": "Stephen Curry hopeful for Monday return after injury recovery",
+      "names_mentioned": [],
+      "excerpt": "I am not sure, I mean, I hope so. I just got to go through the last steps.",
+      "quote": "I am not sure, I mean, I hope so. I just got to go through the last steps to make sure it is right and that is the hope.",
+      "text_blocks": [],
+      "start_seconds": 871,
+      "end_seconds": 882,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "Stephen Curry says he is hopeful for a return on Monday but still has to go through final steps",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry expresses his hope to return to the court for Monday's game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Stephen Curry",
+      "timestamp": "15:02",
+      "summary_phrase": "Stephen Curry details his injury rehabilitation process",
+      "names_mentioned": [],
+      "excerpt": "It was different in the sense that I could do a lot on my feet while it healed.",
+      "quote": "It was different in the sense that I could do a lot on my feet while it healed, but I had to be very careful of different movements and intensity that you did so that you could let the injury heal. Then it is just a whole lot of basic core mobility stuff to get range of motion and strength back. It is a weird one because it only hurts in very specific positions and directions of movement, so it was kind of just figuring out trial and error every day what I could do, what I couldn't do, and letting the pain kind of guide me.",
+      "text_blocks": [],
+      "start_seconds": 902,
+      "end_seconds": 943,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Stephen Curry describes his injury rehab as a process of trial and error to figure out what movements he could handle",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry details the rehabilitation process he underwent to recover from his recent injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Stephen Curry",
+      "timestamp": "17:31",
+      "summary_phrase": "Stephen Curry proud of Warriors' resilience during road trip",
+      "names_mentioned": [
+        "Boston",
+        "Clipper",
+        "Sacramento"
+      ],
+      "excerpt": "I am proud of them. That road trip to start was rough and they still found ways.",
+      "quote": "I am proud of them. That road trip to start was rough and they still found ways to bounce back, have some wins that we needed along the way, Boston, Clipper game and Sacramento. But it was just a reminder of how everybody says the same thing, how thin the margins are for us. When we are fully healthy, it is believable that we can be a good team, and if we are missing pieces, it puts people in different positions that are tough, but that is the task of the NBA every night.",
+      "text_blocks": [],
+      "start_seconds": 1051,
+      "end_seconds": 1087,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Stephen Curry says he is proud of the team for bouncing back during his absence",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "BOS",
+          "LAC",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Stephen Curry reflects on the team's performance and resilience during his injury absence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Stephen Curry",
+      "timestamp": "20:03",
+      "summary_phrase": "Stephen Curry values team support during injury absence",
+      "names_mentioned": [
+        "Jimmy",
+        "Moses"
+      ],
+      "excerpt": "I have only been out for a month and him, Jimmy, Moses have been out all half of last year.",
+      "quote": "I have only been out for a month and him, Jimmy, Moses have been out all half of last year and these first 20 games. So having them a part of the locker room, the weight room, sitting on the bench, we need all of that energy. Me and them get to talk back and forth, we have a lot of laughs. We try to call out different things that help some of the guys out there with what we see.",
+      "text_blocks": [],
+      "start_seconds": 1203,
+      "end_seconds": 1234,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Stephen Curry says he has been trying to stay involved with the team from the bench while injured",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephen Curry discusses the importance of staying engaged with teammates while sidelined by injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Stephen Curry",
+      "timestamp": "22:18",
+      "summary_phrase": "Stephen Curry enjoys extra family time during injury recovery",
+      "names_mentioned": [],
+      "excerpt": "Low key, the family side of it, that's the only real positive, get to be at home.",
+      "quote": "Low key, the family side of it, that's the only real positive, get to be at home a little bit more than I am used to. As a parent, getting to see your kids in different ways, they are always asking why aren't you on the road? Why are you watching the game on the TV? And explaining that to them, helping Ayesha with drop-offs in the morning, that's another demand. It's all good, all fun stuff with the family.",
+      "text_blocks": [],
+      "start_seconds": 1338,
+      "end_seconds": 1369,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "Stephen Curry on the silver lining of his injury: getting to help with morning school drop-offs and spending more time with his kids",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Stephen Curry shares his experience of spending more time with his family during his recovery period.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Stephen Curry",
+      "timestamp": "25:00",
+      "summary_phrase": "Stephen Curry reflects on injury and basketball mortality",
+      "names_mentioned": [
+        "Mark"
+      ],
+      "excerpt": "I have been thinking about that. It is just part of the stage of your career.",
+      "quote": "I have been thinking about that. It is just part of the stage of your career. Everything you put into it is the appreciation of the moment and the sense of urgency. So to Mark's question, that is the hardest part when you get hurt at this stage. Every game is counting towards what you have left. Not to be morbid at all, but I know I have a lot of time left, but that is always a reflection for sure.",
+      "text_blocks": [],
+      "start_seconds": 1500,
+      "end_seconds": 1531,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Stephen Curry on his injury and career stage: every game counts towards what you have left",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Stephen Curry reflects on the mental challenges of dealing with injuries at this stage of his career.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Stephen Curry",
+      "timestamp": "25:34",
+      "summary_phrase": "Stephen Curry on his connection with Klay Thompson and Ray Allen",
+      "names_mentioned": [
+        "Clay",
+        "Ray Allen",
+        "Ray",
+        "Reggie"
+      ],
+      "excerpt": "It was special. You could tell how much it meant to him. He kind of foreshadowed this.",
+      "quote": "It was special. You could tell how much it meant to him. He kind of foreshadowed this before we all knew who Clay was. He wanted to play just like Ray Allen and he talked about it. So the fact that me, James and now Clay are the top three after us chasing Ray and Reggie for all these years, and especially with what Clay has been through and how much he prides himself on being a great shooter and the longevity of it, it was special to see.",
+      "text_blocks": [],
+      "start_seconds": 1534,
+      "end_seconds": 1568,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Stephen Curry reflects on the three point record: it was special to see Klay Thompson reach the top three alongside him and Ray Allen",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Klay Thompson",
+          "Ray Allen",
+          "Reggie Miller"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Stephen Curry discusses the historical significance of his and Klay Thompson's shooting achievements.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "Iz6JdXkvIis",
+  "url": "https://www.youtube.com/watch?v=Iz6JdXkvIis",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-06T00:50:35Z",
+  "duration_seconds": 1761,
+  "processed_at": "2026-12-06T01:41:43Z",
+  "run_id": "2026-12-06T0140Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
