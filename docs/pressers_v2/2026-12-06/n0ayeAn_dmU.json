@@ -1,0 +1,127 @@
+{
+  "video_title": "Tuomas Iisalo Press Conference | Grizzlies vs. Trail Blazers",
+  "speakers_seen": [
+    "Tuomas Iisalo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "02:08",
+      "summary_phrase": "Cam Spencer's development from second-round pick to key contributor",
+      "names_mentioned": [
+        "Cam Spencer"
+      ],
+      "excerpt": "He's gone from a second-round pick that last day of open gym rolled his ankle to a keeper.",
+      "quote": "The time that we've spent together, he's gone from a second-round pick that last day of open gym rolled his ankle when he was pretty sure to have an opportunity to play, played very little during his first year because of that one injury that really set him back. Then in the second year, got cast in a different role because of injuries to our point guards. He was a two-guard, developed into a point guard, and now is building on that skill set and really looks like a keeper. His shot-making is unbelievable and the amount of work he puts and the confidence that he plays with, it's unbelievable. But the confidence comes from the body of work.",
+      "text_blocks": [],
+      "start_seconds": 128,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Tuomas Iisalo on Cam Spencer's growth: He went from a second round pick who struggled with injuries to a guy who really looks like a keeper. His shot making is unbelievable and the confidence comes from the body of work.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cam Spencer"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Coach Tuomas Iisalo discusses the development and progress of Cam Spencer since he joined the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "03:35",
+      "summary_phrase": "The importance of determination and practice for player development",
+      "names_mentioned": [
+        "Cam Spencer"
+      ],
+      "excerpt": "You should never underestimate the power of determination and practice.",
+      "quote": "You should never underestimate the power of determination and practice. You should never underestimate it because Cam is a great example of that, but he's also developed into a very, very high-level player. We're talking about an NBA player, a guy who's averaging double digits. But for anybody, because those guys really are the soul of the team. The guys that are maybe not the most talented and at the moment not the most gifted or most productive, but the guys who understand where they are, keep working, keep supporting others, keep pushing others, they are the core, the culture guys.",
+      "text_blocks": [],
+      "start_seconds": 215,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo on the importance of culture guys: You should never underestimate the power of determination and practice. Those guys who keep working and keep supporting others are the soul of the team.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cam Spencer"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo reflects on the importance of determination and practice using Cam Spencer as an example.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "06:36",
+      "summary_phrase": "Team effort and preparation in the win against Trail Blazers",
+      "names_mentioned": [
+        "Abdullah",
+        "Ja",
+        "Chris Murray",
+        "Jaylen Wells",
+        "Mays"
+      ],
+      "excerpt": "It is not for one player. It has to be a team effort.",
+      "quote": "Our scout coach Jason March did a great job with the preparation. We had several different options to choose from, but we spoke here before the game that it is not for one player. It has to be a team effort and I overall thought we did a great job not just with Abdullah, but also with Ja, who is playing really well tonight and getting into the paint and we were able to bring those percentages down and keep them from the free-throw line for the most part. Great point of attack defense from starting with Chris Murray, Jaylen Wells, Mays, three guys who did a tremendous job.",
+      "text_blocks": [],
+      "start_seconds": 396,
+      "end_seconds": 438,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo credits the team effort for the win against the Trail Blazers, specifically highlighting the point of attack defense from Chris Murray, Jaylen Wells, and Skylar Mays.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jason March",
+          "Abdullah",
+          "Ja Morant",
+          "Chris Murray",
+          "Jaylen Wells",
+          "Skylar Mays"
+        ],
+        "teams": [
+          "MEM",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo praises the team effort and defensive preparation following a win against the Portland Trail Blazers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "n0ayeAn_dmU",
+  "url": "https://www.youtube.com/watch?v=n0ayeAn_dmU",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-06T05:52:53Z",
+  "duration_seconds": 542,
+  "processed_at": "2026-12-06T05:57:44Z",
+  "run_id": "2026-12-06-overnight",
+  "is_one_off": false
+}

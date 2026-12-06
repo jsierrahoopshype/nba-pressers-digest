@@ -1,0 +1,122 @@
+{
+  "video_title": "Cam Spencer Walk-Off Interview | Grizzlies vs. Trail Blazers",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Cam Spencer"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cam Spencer",
+      "speakers": [
+        "Unidentified speaker",
+        "Cam Spencer"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Cam Spencer on the Grizzlies' team-wide defensive effort",
+      "names_mentioned": [
+        "Jaylen Wells",
+        "Chris Murray",
+        "Jamai Mashack",
+        "Stu",
+        "Zach"
+      ],
+      "excerpt": "they're covering the best guys, making it difficult on them, and it makes our job easier",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You're in the locker room, you're in the change room. You tell me about what you guys are doing that's making this so special."
+        },
+        {
+          "speaker": "Cam Spencer",
+          "text": "Shout out to Jaylen Wells, Chris Murray, Jamai Mashack, they're covering the best guys, making it difficult on them, and it makes our job easier off the ball. So again, a complete team effort. Stu and Zach protecting the rim, just a collective group playing well on that end and credit to those guys for making it happen."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cam Spencer credits the Grizzlies defensive effort to a collective group effort, highlighting the work of Jaylen Wells, Chris Murray, and Jamai Mashack on the perimeter and the rim protection provided by Stu and Zach.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaylen Wells",
+          "Chris Murray",
+          "Jamai Mashack"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cam Spencer discusses the defensive contributions of his teammates following a Grizzlies game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cam Spencer",
+      "speakers": [
+        "Unidentified speaker",
+        "Cam Spencer"
+      ],
+      "timestamp": "00:55",
+      "summary_phrase": "Cam Spencer on being called the best shooter in the NBA",
+      "names_mentioned": [
+        "EC",
+        "Steph"
+      ],
+      "excerpt": "I think Steph is still in the league so I got to give it to him",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "I got to give you your flowers now because my brother over there EC turned around and called you the best shooter in the NBA. That's what he turned around and said tonight. Looking at that performance it's probably difficult to disagree with that one."
+        },
+        {
+          "speaker": "Cam Spencer",
+          "text": "I think Steph is still in the league so I got to give it to him, but again, just try to win, do whatever I can to help the team, that's all my focus is."
+        }
+      ],
+      "start_seconds": 55,
+      "end_seconds": 76,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "When asked about being called the best shooter in the NBA, Cam Spencer stays humble: I think Steph is still in the league so I got to give it to him.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "MEM",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Cam Spencer reacts to being called the best shooter in the NBA by a reporter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "ASKEHcIxm6Q",
+  "url": "https://www.youtube.com/watch?v=ASKEHcIxm6Q",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-06T05:36:27Z",
+  "duration_seconds": 76,
+  "processed_at": "2026-12-06T05:57:30Z",
+  "run_id": "2026-12-06-overnight",
+  "is_one_off": false
+}

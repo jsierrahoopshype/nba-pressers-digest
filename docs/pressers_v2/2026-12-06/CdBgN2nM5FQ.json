@@ -1,0 +1,114 @@
+{
+  "video_title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs Celtics  l 12.05.26 #NBA",
+  "speakers_seen": [
+    "J.B. Bickerstaff"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:04",
+      "summary_phrase": "J.B. Bickerstaff on Boston's increased offensive physicality",
+      "names_mentioned": [],
+      "excerpt": "their offensive physicality increased and they were getting to their spots more easily",
+      "quote": "I thought their offensive physicality increased and they were getting to their spots more easily and getting to the paint more easily. That created some issues where we had to get into rotations, which then created threes for them. They have some guys who are really good one-on-one scorers, and I thought they did a good job in that second half of being more physical offensively and getting to their spots.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on the Celtics second half adjustment: I thought their offensive physicality increased and they were getting to their spots more easily and getting to the paint more easily which created some issues where we had to get into rotations.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff discusses the defensive challenges the Pistons faced against the Celtics in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:36",
+      "summary_phrase": "J.B. Bickerstaff on the growth of Cade Cunningham",
+      "names_mentioned": [
+        "Cade Cunningham"
+      ],
+      "excerpt": "he's just growing as a player and being more aggressive, understanding his teammates",
+      "quote": "He's just growing as a player and being more aggressive, understanding his teammates, understanding what we're trying to get to, and where his strengths lie. He's just a talented basketball player with great instincts. He sees the floor, he sees the reads, understanding how teams are guarding him now and how he can be that facilitator from different ways. The ball doesn't always have to initiate in his hands, but now he knows how to get it as a secondary creator and make plays from there as well.",
+      "text_blocks": [],
+      "start_seconds": 36,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "JB Bickerstaff on Cade Cunningham growth: He is just a talented basketball player with great instincts. He sees the floor and understands how teams are guarding him now and how he can be that facilitator from different ways.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cade Cunningham"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "J.B. Bickerstaff evaluates the ongoing development and playmaking growth of Cade Cunningham.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:20",
+      "summary_phrase": "J.B. Bickerstaff praises the team's resilience despite injuries",
+      "names_mentioned": [],
+      "excerpt": "they just keep finding a way. Whether things are good, things are bad, they just have no quit",
+      "quote": "I love these dudes. There's nothing that happens when they cease to amaze me. It's like they just keep finding a way. Whether things are good, things are bad, we're down, whatever it is, they just have no quit in them. I'm extremely proud of the way these guys played with tonight. It's been consistent. This has been all year for us, in situations where you're down or out or whatever, it's very easy to fragment at that point, but our guys just keep coming together and just keep fighting.",
+      "text_blocks": [],
+      "start_seconds": 80,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "JB Bickerstaff on the Pistons resilience: I love these dudes. There is nothing that happens when they cease to amaze me. It is like they just keep finding a way. They just have no quit in them.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "J.B. Bickerstaff praises the resilience and collective effort of his team throughout the season despite various injury setbacks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "CdBgN2nM5FQ",
+  "url": "https://www.youtube.com/watch?v=CdBgN2nM5FQ",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-06T05:09:13Z",
+  "duration_seconds": 140,
+  "processed_at": "2026-12-06T05:57:28Z",
+  "run_id": "2026-12-06-overnight",
+  "is_one_off": false
+}
