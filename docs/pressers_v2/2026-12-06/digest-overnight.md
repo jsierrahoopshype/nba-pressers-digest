@@ -14,7 +14,17 @@ From: [Cam Spencer Walk-Off Interview \| Grizzlies vs. Trail Blazers](https://ww
 
 <small>[Clip it](presserclips://clip?v=ASKEHcIxm6Q&t=55&q=2) · [Send to Slack](presserclips://clip?v=ASKEHcIxm6Q&t=55&q=2&slack=1)</small>
 
-**2. J.B. Bickerstaff — "he's just growing as a player and being more aggressive, understanding his teammates" — J.B. Bickerstaff on the growth of Cade Cunningham** [00:36](https://www.youtube.com/watch?v=CdBgN2nM5FQ&t=36s)
+**2. Ty Jerome — "I don't think I've ever had a teammate that has asked me more questions." — Ty Jerome praises Cam Spencer's work ethic and dedication** [01:05](https://www.youtube.com/watch?v=_danMphWThU&t=65s)
+
+Ty Jerome: "It's his work ethic. You see him every day, shoot around, practice, game day, off day. He's always working, he's always trying to get better. I don't think I've ever had a teammate that has asked me more questions. I'll catch him on the bus watching my minutes of a previous game. He's always trying to learn, he's always working. He loves this."
+
+[https://www.youtube.com/watch?v=_danMphWThU&t=65s](https://www.youtube.com/watch?v=_danMphWThU&t=65s)
+
+From: [Ty Jerome Media Availability \| Grizzlies vs. Trail Blazers](https://www.youtube.com/watch?v=_danMphWThU) · *Memphis Grizzlies*
+
+<small>[Clip it](presserclips://clip?v=_danMphWThU&t=65&q=1) · [Send to Slack](presserclips://clip?v=_danMphWThU&t=65&q=1&slack=1)</small>
+
+**3. J.B. Bickerstaff — "he's just growing as a player and being more aggressive, understanding his teammates" — J.B. Bickerstaff on the growth of Cade Cunningham** [00:36](https://www.youtube.com/watch?v=CdBgN2nM5FQ&t=36s)
 
 J.B. Bickerstaff: "He's just growing as a player and being more aggressive, understanding his teammates, understanding what we're trying to get to, and where his strengths lie. He's just a talented basketball player with great instincts. He sees the floor, he sees the reads, understanding how teams are guarding him now and how he can be that facilitator from different ways. The ball doesn't always have to initiate in his hands, but now he knows how to get it as a secondary creator and make plays from there as well."
 
@@ -23,16 +33,6 @@ J.B. Bickerstaff: "He's just growing as a player and being more aggressive, unde
 From: [Post Game Press Conference l J.B. Bickerstaff l Pistons vs Celtics  l 12.05.26 #NBA](https://www.youtube.com/watch?v=CdBgN2nM5FQ) · *Detroit Pistons*
 
 <small>[Clip it](presserclips://clip?v=CdBgN2nM5FQ&t=36&q=2) · [Send to Slack](presserclips://clip?v=CdBgN2nM5FQ&t=36&q=2&slack=1)</small>
-
-**3. Tuomas Iisalo — "He's gone from a second-round pick that last day of open gym rolled his ankle to a keeper." — Cam Spencer's development from second-round pick to key contributor** [02:08](https://www.youtube.com/watch?v=n0ayeAn_dmU&t=128s)
-
-Tuomas Iisalo: "The time that we've spent together, he's gone from a second-round pick that last day of open gym rolled his ankle when he was pretty sure to have an opportunity to play, played very little during his first year because of that one injury that really set him back. Then in the second year, got cast in a different role because of injuries to our point guards. He was a two-guard, developed into a point guard, and now is building on that skill set and really looks like a keeper. His shot-making is unbelievable and the amount of work he puts and the confidence that he plays with, it's unbelievable. But the confidence comes from the body of work."
-
-[https://www.youtube.com/watch?v=n0ayeAn_dmU&t=128s](https://www.youtube.com/watch?v=n0ayeAn_dmU&t=128s)
-
-From: [Tuomas Iisalo Press Conference \| Grizzlies vs. Trail Blazers](https://www.youtube.com/watch?v=n0ayeAn_dmU) · *Memphis Grizzlies*
-
-<small>[Clip it](presserclips://clip?v=n0ayeAn_dmU&t=128&q=1) · [Send to Slack](presserclips://clip?v=n0ayeAn_dmU&t=128&q=1&slack=1)</small>
 
 ---
 
@@ -93,6 +93,160 @@ J.B. Bickerstaff: "I love these dudes. There's nothing that happens when they ce
 [https://www.youtube.com/watch?v=CdBgN2nM5FQ&t=80s](https://www.youtube.com/watch?v=CdBgN2nM5FQ&t=80s)
 
 <small>[Clip it](presserclips://clip?v=CdBgN2nM5FQ&t=80&q=3) · [Send to Slack](presserclips://clip?v=CdBgN2nM5FQ&t=80&q=3&slack=1)</small>
+
+---
+
+## Cam Spencer Media Availability | Grizzlies vs. Trail Blazers — *Memphis Grizzlies*
+
+Source: [https://www.youtube.com/watch?v=NP6qDVRdLww](https://www.youtube.com/watch?v=NP6qDVRdLww)
+
+_Speakers identified: Cam Spencer, Unidentified speaker_
+
+**1. Cam Spencer — "I think the defense was kind of what won us that game. I think we hold the team to 88 points." — Cam Spencer on the Grizzlies' team-first defensive effort** [00:04](https://www.youtube.com/watch?v=NP6qDVRdLww&t=4s)
+
+Cam Spencer: "A lot of effort. I said in the single elimination games, I think it comes down to a lot of the habits that you built as a group from day one. Obviously, I think the defense was kind of what won us that game. I think we hold the team to 88 points, you're going to win a lot of games. So credit to everybody from top to bottom. The bigs were protecting the rim and guys on the perimeter were guarding their butts off. So, full team effort."
+
+[https://www.youtube.com/watch?v=NP6qDVRdLww&t=4s](https://www.youtube.com/watch?v=NP6qDVRdLww&t=4s)
+
+<small>[Clip it](presserclips://clip?v=NP6qDVRdLww&t=4&q=1) · [Send to Slack](presserclips://clip?v=NP6qDVRdLww&t=4&q=1&slack=1)</small>
+
+**2. Cam Spencer — "I'm a really unselfish player. I just want to help the team win." — Cam Spencer on his increased aggression and unselfish play** [00:47](https://www.youtube.com/watch?v=NP6qDVRdLww&t=47s)
+
+Cam Spencer: "Credit to the coaching staff. They've been on me to be more aggressive. And again, I'm a really unselfish player. I just want to help the team win. So no matter how aggressive I am, looking for my shot, I'm always going to try to make the right play. But I think that from a mentality standpoint, that's what opens up more shots when you're looking to shoot more. And again, just trying to make the right play for the team and win a lot of games."
+
+[https://www.youtube.com/watch?v=NP6qDVRdLww&t=47s](https://www.youtube.com/watch?v=NP6qDVRdLww&t=47s)
+
+<small>[Clip it](presserclips://clip?v=NP6qDVRdLww&t=47&q=2) · [Send to Slack](presserclips://clip?v=NP6qDVRdLww&t=47&q=2&slack=1)</small>
+
+**3. Cam Spencer — "Any team can be beaten on any given night." — Cam Spencer on the team's shared mentality and winning habits** [01:25](https://www.youtube.com/watch?v=NP6qDVRdLww&t=85s)
+
+Cam Spencer: "It brings back the college memories of single elimination games, which are fun. Any team can be beaten on any given night. And again, I think that's where it comes back to, not really shot making necessarily, but just the habits that you build as a team and relying on those and trusting the work that you put in. And then just having a will to win. I feel like guys with a lot of heart tend to do well in single elimination games, and I just go try to win and help my team, and we have a great group to be a part of."
+
+[https://www.youtube.com/watch?v=NP6qDVRdLww&t=85s](https://www.youtube.com/watch?v=NP6qDVRdLww&t=85s)
+
+<small>[Clip it](presserclips://clip?v=NP6qDVRdLww&t=85&q=3) · [Send to Slack](presserclips://clip?v=NP6qDVRdLww&t=85&q=3&slack=1)</small>
+
+**4. Cam Spencer — "I love having the world against you kind of feeling." — Cam Spencer on the fun of silencing a road crowd** [02:07](https://www.youtube.com/watch?v=NP6qDVRdLww&t=127s)
+
+Cam Spencer: "It feels great. I love playing on the road, always have. I love having the world against you kind of feeling. Obviously, like 20,000 people in the arena rooting against you, hoping that you play poorly. When you can silence them, it's a fun feeling for sure."
+
+[https://www.youtube.com/watch?v=NP6qDVRdLww&t=127s](https://www.youtube.com/watch?v=NP6qDVRdLww&t=127s)
+
+<small>[Clip it](presserclips://clip?v=NP6qDVRdLww&t=127&q=4) · [Send to Slack](presserclips://clip?v=NP6qDVRdLww&t=127&q=4&slack=1)</small>
+
+**5. Cam Spencer — "I think we have a lot of guys on the team who have had that in their careers as well." — Cam Spencer on the team's shared motivation to prove doubters wrong** [02:33](https://www.youtube.com/watch?v=NP6qDVRdLww&t=153s)
+
+Cam Spencer: "I think we have a lot of guys on the team who have had that in their careers as well. And I think that's what kind of brings us together and creates a chemistry for us to, again, go prove people wrong. Maybe it plays into our success on the road, you know, again, where the world is against you and the odds are stacked against you. And I'm a competitor, man. That kind of motivates me still to this day, just trying to prove people wrong and again, trying to help the team win."
+
+[https://www.youtube.com/watch?v=NP6qDVRdLww&t=153s](https://www.youtube.com/watch?v=NP6qDVRdLww&t=153s)
+
+<small>[Clip it](presserclips://clip?v=NP6qDVRdLww&t=153&q=5) · [Send to Slack](presserclips://clip?v=NP6qDVRdLww&t=153&q=5&slack=1)</small>
+
+**6. Cam Spencer — "It's a love-hate like you love that, you also hate it." — Cam Spencer on the love-hate dynamic of being doubted** [03:07](https://www.youtube.com/watch?v=NP6qDVRdLww&t=187s)
+
+Cam Spencer: "It's a love-hate like you love that, you also hate it. It's always been that way, since I was a young kid. It just feels good. Again, you're not thinking about that while you're out there, you're thinking about helping the team win. But it is something every day when you wake up, knowing that people don't believe in you. It's a fun feeling to try to go prove them wrong and prove yourself right."
+
+[https://www.youtube.com/watch?v=NP6qDVRdLww&t=187s](https://www.youtube.com/watch?v=NP6qDVRdLww&t=187s)
+
+<small>[Clip it](presserclips://clip?v=NP6qDVRdLww&t=187&q=6) · [Send to Slack](presserclips://clip?v=NP6qDVRdLww&t=187&q=6&slack=1)</small>
+
+**7. Cam Spencer — "Tyus is one of the smartest players I've ever been around." — Cam Spencer on his relationship with teammate Tyus Jones** [03:44](https://www.youtube.com/watch?v=NP6qDVRdLww&t=224s)
+
+Cam Spencer: "Tyus is one of the smartest players I've ever been around. A great leader, great teammate and somebody who just knows the game at such a high level. And again, he probably gets annoyed at how many questions I ask him, but I'm just a curious dude trying to always get better. And he's somebody that I really look up to on the basketball court, and can't say that the questions won't stop. So, I credit to Tyus, he's been a great leader for me."
+
+[https://www.youtube.com/watch?v=NP6qDVRdLww&t=224s](https://www.youtube.com/watch?v=NP6qDVRdLww&t=224s)
+
+<small>[Clip it](presserclips://clip?v=NP6qDVRdLww&t=224&q=7) · [Send to Slack](presserclips://clip?v=NP6qDVRdLww&t=224&q=7&slack=1)</small>
+
+**8. Cam Spencer — "Can't wait to go back home. Memphis crowd is awesome." — Cam Spencer on the upcoming home game against the Spurs** [04:23](https://www.youtube.com/watch?v=NP6qDVRdLww&t=263s)
+
+Cam Spencer: "Can't wait to go back home. Memphis crowd is awesome. Memphis fans have been great all year and we'll need them. And obviously a big game against the Spurs back on Tuesday, and I know they're going to show out for us and we're going to try to get a win for them at home in advance to Indy."
+
+[https://www.youtube.com/watch?v=NP6qDVRdLww&t=263s](https://www.youtube.com/watch?v=NP6qDVRdLww&t=263s)
+
+<small>[Clip it](presserclips://clip?v=NP6qDVRdLww&t=263&q=8) · [Send to Slack](presserclips://clip?v=NP6qDVRdLww&t=263&q=8&slack=1)</small>
+
+**9. Cam Spencer — "It's never over until it's over." — Cam Spencer on the Grizzlies' resilience during the cup tournament** [04:56](https://www.youtube.com/watch?v=NP6qDVRdLww&t=296s)
+
+Cam Spencer: "It says a lot about us. Again, when the odds are stacked against you, or when adversity hits, I think that's when you learn a lot about your team and as an individual, everybody looking themselves in the mirror, seeing where we could be better. Obviously didn't get off to the start that we wanted in the cup game, but again, it's never over until it's over. So I thought we bounced back well and give ourselves a chance to be in this position and have to keep it rolling."
+
+[https://www.youtube.com/watch?v=NP6qDVRdLww&t=296s](https://www.youtube.com/watch?v=NP6qDVRdLww&t=296s)
+
+<small>[Clip it](presserclips://clip?v=NP6qDVRdLww&t=296&q=9) · [Send to Slack](presserclips://clip?v=NP6qDVRdLww&t=296&q=9&slack=1)</small>
+
+---
+
+## Micah Nori Postgame Interview | Portland Trail Blazers 88, Memphis Grizzlies 102 | Dec. 5, 2026 — *Portland Trail Blazers*
+
+Source: [https://www.youtube.com/watch?v=TOOFwG_M5BI](https://www.youtube.com/watch?v=TOOFwG_M5BI)
+
+_Speakers identified: Micah Nori_
+
+**1. Micah Nori — "I told the guys I lied to them. I said if we win the possession game that we'd win the game." — Micah Nori on Portland's offensive struggles and missed opportunities** [00:03](https://www.youtube.com/watch?v=TOOFwG_M5BI&t=3s)
+
+Micah Nori: "The most frustrating thing is we scored 88 points, but we only had 10 turnovers. I told the guys I lied to them. I said if we win the possession game that we'd win the game, and we outrebounded them and we had less turnovers. But we missed a lot of good looks from three, 8 for 37 in our catch and shoots, and we missed nine free throws. It's frustrating because you felt like you didn't make enough shots. We hold them to 102 points, we gave ourselves every opportunity, but we just couldn't make them."
+
+[https://www.youtube.com/watch?v=TOOFwG_M5BI&t=3s](https://www.youtube.com/watch?v=TOOFwG_M5BI&t=3s)
+
+<small>[Clip it](presserclips://clip?v=TOOFwG_M5BI&t=3&q=1) · [Send to Slack](presserclips://clip?v=TOOFwG_M5BI&t=3&q=1&slack=1)</small>
+
+**2. Micah Nori — "We just missed their gravity. It's hard to argue, you can say, well shoot, you had enough gravity." — Micah Nori on missing the gravity of Damian Lillard and Drew Eubanks** [01:08](https://www.youtube.com/watch?v=TOOFwG_M5BI&t=68s)
+
+Micah Nori: "In addition to the ball handling, we just missed their gravity. It's hard to argue, you can say, well shoot, you had enough gravity when you get 8 for 37, but they did a good job of packing the paint and forcing us to crowd, which forced us to kick it out. We missed **Damian Lillard** and **Drew Eubanks**, obviously, is just the gravity of both guys and the shot-making capabilities of both guys."
+
+[https://www.youtube.com/watch?v=TOOFwG_M5BI&t=68s](https://www.youtube.com/watch?v=TOOFwG_M5BI&t=68s)
+
+<small>[Clip it](presserclips://clip?v=TOOFwG_M5BI&t=68&q=2) · [Send to Slack](presserclips://clip?v=TOOFwG_M5BI&t=68&q=2&slack=1)</small>
+
+**3. Micah Nori — "He comes off the bench and finds a way to get 24 points, shot the ball from the three really well." — Micah Nori praises Cam Spencer's 24-point performance off the bench** [02:23](https://www.youtube.com/watch?v=TOOFwG_M5BI&t=143s)
+
+Micah Nori: "**Cam Spencer** comes off the bench and finds a way to get 24 points, shot the ball from the three really well. You know it's your night when you're above the break and essentially your back's to the basket and you just turn and fire one in. Good for him, tip your hat."
+
+[https://www.youtube.com/watch?v=TOOFwG_M5BI&t=143s](https://www.youtube.com/watch?v=TOOFwG_M5BI&t=143s)
+
+<small>[Clip it](presserclips://clip?v=TOOFwG_M5BI&t=143&q=3) · [Send to Slack](presserclips://clip?v=TOOFwG_M5BI&t=143&q=3&slack=1)</small>
+
+**4. Micah Nori — "The way to generate easier twos, they're in a drop, Edey's a big dude." — Micah Nori on generating easier two-point shots against a drop defense** [03:36](https://www.youtube.com/watch?v=TOOFwG_M5BI&t=216s)
+
+Micah Nori: "The way to generate easier twos, they're in a drop, Edey's a big dude. So it's either finish, we try and stay away from the pull-up, so it's make him make late decisions. Instead of shooting the pull-up contested 14-15 footer, which we usually do a good job of staying away from, get downhill on him and then it could be a late pass to Clingan to the big rolling, or if you keep your dribble and it's another kick out. The best way to generate easier twos is to not take those ones, and then either make sure they are at the rim, and even if he doesn't block it, if he's contesting, now you have Donovan or you have your big free at the rim for an offensive rebound."
+
+[https://www.youtube.com/watch?v=TOOFwG_M5BI&t=216s](https://www.youtube.com/watch?v=TOOFwG_M5BI&t=216s)
+
+<small>[Clip it](presserclips://clip?v=TOOFwG_M5BI&t=216&q=4) · [Send to Slack](presserclips://clip?v=TOOFwG_M5BI&t=216&q=4&slack=1)</small>
+
+---
+
+## Ty Jerome Media Availability | Grizzlies vs. Trail Blazers — *Memphis Grizzlies*
+
+Source: [https://www.youtube.com/watch?v=_danMphWThU](https://www.youtube.com/watch?v=_danMphWThU)
+
+_Speakers identified: Ty Jerome_
+
+**1. Ty Jerome — "I don't think I've ever had a teammate that has asked me more questions." — Ty Jerome praises Cam Spencer's work ethic and dedication** [01:05](https://www.youtube.com/watch?v=_danMphWThU&t=65s)
+
+Ty Jerome: "It's his work ethic. You see him every day, shoot around, practice, game day, off day. He's always working, he's always trying to get better. I don't think I've ever had a teammate that has asked me more questions. I'll catch him on the bus watching my minutes of a previous game. He's always trying to learn, he's always working. He loves this."
+
+[https://www.youtube.com/watch?v=_danMphWThU&t=65s](https://www.youtube.com/watch?v=_danMphWThU&t=65s)
+
+<small>[Clip it](presserclips://clip?v=_danMphWThU&t=65&q=1) · [Send to Slack](presserclips://clip?v=_danMphWThU&t=65&q=1&slack=1)</small>
+
+**2. Ty Jerome — "I try to be the same person winner lose, and that's an identity or a big piece." — Ty Jerome on maintaining team identity regardless of game outcome** [01:58](https://www.youtube.com/watch?v=_danMphWThU&t=118s)
+
+Ty Jerome: "I try to be the same person winner lose, and that's an identity or a big piece that I'm trying to instill into this team. We're never going to waver from our identity. We're never going to waver in our confidence and how hard we play. Obviously, there's things you can take away from the game of just causing effect. We did this, this worked because we did this. Obviously, there's things like that you can take away, but there's not like, oh we won, now we can skip steps. It's the same process every day."
+
+[https://www.youtube.com/watch?v=_danMphWThU&t=118s](https://www.youtube.com/watch?v=_danMphWThU&t=118s)
+
+<small>[Clip it](presserclips://clip?v=_danMphWThU&t=118&q=2) · [Send to Slack](presserclips://clip?v=_danMphWThU&t=118&q=2&slack=1)</small>
+
+**3. Ty Jerome — "Does that make you appreciate his success even more or savor it more? 100%. Absolutely." — Ty Jerome on appreciating teammate Cam Spencer's success** [02:46](https://www.youtube.com/watch?v=_danMphWThU&t=166s)
+
+**Unidentified reporter:** "Does that make you appreciate his success even more or savor it more?"
+
+**Ty Jerome:** "100%. Absolutely."
+
+[https://www.youtube.com/watch?v=_danMphWThU&t=166s](https://www.youtube.com/watch?v=_danMphWThU&t=166s)
+
+<small>[Clip it](presserclips://clip?v=_danMphWThU&t=166&q=3) · [Send to Slack](presserclips://clip?v=_danMphWThU&t=166&q=3&slack=1)</small>
 
 ---
 

@@ -1,0 +1,284 @@
+{
+  "video_title": "Cam Spencer Media Availability | Grizzlies vs. Trail Blazers",
+  "speakers_seen": [
+    "Cam Spencer",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cam Spencer",
+      "timestamp": "00:04",
+      "summary_phrase": "Cam Spencer on the Grizzlies' team-first defensive effort",
+      "names_mentioned": [],
+      "excerpt": "I think the defense was kind of what won us that game. I think we hold the team to 88 points.",
+      "quote": "A lot of effort. I said in the single elimination games, I think it comes down to a lot of the habits that you built as a group from day one. Obviously, I think the defense was kind of what won us that game. I think we hold the team to 88 points, you're going to win a lot of games. So credit to everybody from top to bottom. The bigs were protecting the rim and guys on the perimeter were guarding their butts off. So, full team effort.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cam Spencer credits the Grizzlies defensive effort for their recent win, noting that holding a team to 88 points is a winning formula.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Cam Spencer discusses the Grizzlies' defensive performance and team effort in a win against the Trail Blazers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cam Spencer",
+      "timestamp": "00:47",
+      "summary_phrase": "Cam Spencer on his increased aggression and unselfish play",
+      "names_mentioned": [],
+      "excerpt": "I'm a really unselfish player. I just want to help the team win.",
+      "quote": "Credit to the coaching staff. They've been on me to be more aggressive. And again, I'm a really unselfish player. I just want to help the team win. So no matter how aggressive I am, looking for my shot, I'm always going to try to make the right play. But I think that from a mentality standpoint, that's what opens up more shots when you're looking to shoot more. And again, just trying to make the right play for the team and win a lot of games.",
+      "verbatim_original_language": "",
+      "start_seconds": 47,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cam Spencer says the coaching staff has been pushing him to be more aggressive, but he remains focused on making the right play for the team.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Cam Spencer explains how he is adjusting his aggressive playstyle following feedback from the coaching staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cam Spencer",
+      "timestamp": "01:25",
+      "summary_phrase": "Cam Spencer on the team's shared mentality and winning habits",
+      "names_mentioned": [],
+      "excerpt": "Any team can be beaten on any given night.",
+      "quote": "It brings back the college memories of single elimination games, which are fun. Any team can be beaten on any given night. And again, I think that's where it comes back to, not really shot making necessarily, but just the habits that you build as a team and relying on those and trusting the work that you put in. And then just having a will to win. I feel like guys with a lot of heart tend to do well in single elimination games, and I just go try to win and help my team, and we have a great group to be a part of.",
+      "verbatim_original_language": "",
+      "start_seconds": 85,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Cam Spencer compares the intensity of the tournament to college basketball, saying that habits and a will to win are what carry a team through single elimination games.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cam Spencer reflects on the team's winning mentality and the importance of habits in high-stakes games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cam Spencer",
+      "timestamp": "02:07",
+      "summary_phrase": "Cam Spencer on the fun of silencing a road crowd",
+      "names_mentioned": [],
+      "excerpt": "I love having the world against you kind of feeling.",
+      "quote": "It feels great. I love playing on the road, always have. I love having the world against you kind of feeling. Obviously, like 20,000 people in the arena rooting against you, hoping that you play poorly. When you can silence them, it's a fun feeling for sure.",
+      "verbatim_original_language": "",
+      "start_seconds": 127,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Cam Spencer on playing on the road: I love having the world against you. When you can silence 20,000 people in the arena rooting against you, it is a fun feeling for sure.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cam Spencer describes his personal enjoyment of playing in hostile road environments.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cam Spencer",
+      "timestamp": "02:33",
+      "summary_phrase": "Cam Spencer on the team's shared motivation to prove doubters wrong",
+      "names_mentioned": [],
+      "excerpt": "I think we have a lot of guys on the team who have had that in their careers as well.",
+      "quote": "I think we have a lot of guys on the team who have had that in their careers as well. And I think that's what kind of brings us together and creates a chemistry for us to, again, go prove people wrong. Maybe it plays into our success on the road, you know, again, where the world is against you and the odds are stacked against you. And I'm a competitor, man. That kind of motivates me still to this day, just trying to prove people wrong and again, trying to help the team win.",
+      "verbatim_original_language": "",
+      "start_seconds": 153,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Cam Spencer says the Grizzlies are fueled by a shared desire to prove doubters wrong, which he believes has helped the team succeed in tough road environments.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cam Spencer discusses how the team uses being doubted as a source of motivation and chemistry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Cam Spencer",
+      "timestamp": "03:07",
+      "summary_phrase": "Cam Spencer on the love-hate dynamic of being doubted",
+      "names_mentioned": [],
+      "excerpt": "It's a love-hate like you love that, you also hate it.",
+      "quote": "It's a love-hate like you love that, you also hate it. It's always been that way, since I was a young kid. It just feels good. Again, you're not thinking about that while you're out there, you're thinking about helping the team win. But it is something every day when you wake up, knowing that people don't believe in you. It's a fun feeling to try to go prove them wrong and prove yourself right.",
+      "verbatim_original_language": "",
+      "start_seconds": 187,
+      "end_seconds": 216,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Cam Spencer on being doubted: It is a love hate thing. It is a fun feeling to wake up every day knowing people do not believe in you and then going out there to prove them wrong.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cam Spencer elaborates on his personal drive to prove doubters wrong throughout his career.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Cam Spencer",
+      "timestamp": "03:44",
+      "summary_phrase": "Cam Spencer on his relationship with teammate Tyus Jones",
+      "names_mentioned": [
+        "Tyus Jones"
+      ],
+      "excerpt": "Tyus is one of the smartest players I've ever been around.",
+      "quote": "Tyus is one of the smartest players I've ever been around. A great leader, great teammate and somebody who just knows the game at such a high level. And again, he probably gets annoyed at how many questions I ask him, but I'm just a curious dude trying to always get better. And he's somebody that I really look up to on the basketball court, and can't say that the questions won't stop. So, I credit to Tyus, he's been a great leader for me.",
+      "verbatim_original_language": "",
+      "start_seconds": 224,
+      "end_seconds": 257,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Cam Spencer calls Tyus Jones one of the smartest players he has ever been around and admits he probably annoys him with how many questions he asks.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyus Jones"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cam Spencer praises teammate Tyus Jones for his basketball IQ and leadership.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Cam Spencer",
+      "timestamp": "04:23",
+      "summary_phrase": "Cam Spencer on the upcoming home game against the Spurs",
+      "names_mentioned": [],
+      "excerpt": "Can't wait to go back home. Memphis crowd is awesome.",
+      "quote": "Can't wait to go back home. Memphis crowd is awesome. Memphis fans have been great all year and we'll need them. And obviously a big game against the Spurs back on Tuesday, and I know they're going to show out for us and we're going to try to get a win for them at home in advance to Indy.",
+      "verbatim_original_language": "",
+      "start_seconds": 263,
+      "end_seconds": 286,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cam Spencer is looking forward to returning to Memphis for the upcoming game against the Spurs, saying the team will need the home crowd to show out.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Cam Spencer looks ahead to the upcoming home game against the San Antonio Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Cam Spencer",
+      "timestamp": "04:56",
+      "summary_phrase": "Cam Spencer on the Grizzlies' resilience during the cup tournament",
+      "names_mentioned": [],
+      "excerpt": "It's never over until it's over.",
+      "quote": "It says a lot about us. Again, when the odds are stacked against you, or when adversity hits, I think that's when you learn a lot about your team and as an individual, everybody looking themselves in the mirror, seeing where we could be better. Obviously didn't get off to the start that we wanted in the cup game, but again, it's never over until it's over. So I thought we bounced back well and give ourselves a chance to be in this position and have to keep it rolling.",
+      "verbatim_original_language": "",
+      "start_seconds": 296,
+      "end_seconds": 325,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cam Spencer says the Grizzlies resilience during the tournament shows the character of the team after they bounced back from a slow start.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cam Spencer discusses the team's resilience and ability to bounce back during the tournament.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "NP6qDVRdLww",
+  "url": "https://www.youtube.com/watch?v=NP6qDVRdLww",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-06T06:17:21Z",
+  "duration_seconds": 325,
+  "processed_at": "2026-12-06T06:48:54Z",
+  "run_id": "2026-12-06-overnight",
+  "is_one_off": false
+}

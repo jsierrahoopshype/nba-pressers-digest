@@ -1,0 +1,126 @@
+{
+  "video_title": "Ty Jerome Media Availability | Grizzlies vs. Trail Blazers",
+  "speakers_seen": [
+    "Ty Jerome"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ty Jerome",
+      "timestamp": "01:05",
+      "summary_phrase": "Ty Jerome praises Cam Spencer's work ethic and dedication",
+      "names_mentioned": [
+        "Cam Spencer"
+      ],
+      "excerpt": "I don't think I've ever had a teammate that has asked me more questions.",
+      "quote": "It's his work ethic. You see him every day, shoot around, practice, game day, off day. He's always working, he's always trying to get better. I don't think I've ever had a teammate that has asked me more questions. I'll catch him on the bus watching my minutes of a previous game. He's always trying to learn, he's always working. He loves this.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ty Jerome on teammate Cam Spencer: I do not think I have ever had a teammate that has asked me more questions. He is always trying to learn and he is always working.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cam Spencer"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ty Jerome discusses the work ethic and dedication of his teammate Cam Spencer.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ty Jerome",
+      "timestamp": "01:58",
+      "summary_phrase": "Ty Jerome on maintaining team identity regardless of game outcome",
+      "names_mentioned": [],
+      "excerpt": "I try to be the same person winner lose, and that's an identity or a big piece.",
+      "quote": "I try to be the same person winner lose, and that's an identity or a big piece that I'm trying to instill into this team. We're never going to waver from our identity. We're never going to waver in our confidence and how hard we play. Obviously, there's things you can take away from the game of just causing effect. We did this, this worked because we did this. Obviously, there's things like that you can take away, but there's not like, oh we won, now we can skip steps. It's the same process every day.",
+      "text_blocks": [],
+      "start_seconds": 118,
+      "end_seconds": 155,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ty Jerome on the Grizzlies team identity: We are never going to waver from our identity. We are never going to waver in our confidence and how hard we play.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Ty Jerome explains his approach to maintaining a consistent team identity regardless of whether the team wins or loses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ty Jerome",
+      "timestamp": "02:46",
+      "summary_phrase": "Ty Jerome on appreciating teammate Cam Spencer's success",
+      "names_mentioned": [
+        "Cam Spencer"
+      ],
+      "excerpt": "Does that make you appreciate his success even more or savor it more? 100%. Absolutely.",
+      "quote": "Does that make you appreciate his success even more or savor it more? 100%. Absolutely.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Does that make you appreciate his success even more or savor it more?"
+        },
+        {
+          "speaker": "Ty Jerome",
+          "text": "100%. Absolutely."
+        }
+      ],
+      "start_seconds": 166,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Ty Jerome says he absolutely appreciates seeing the success of his teammate Cam Spencer.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cam Spencer"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ty Jerome is asked if he appreciates the success of his teammate Cam Spencer more due to his work ethic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "_danMphWThU",
+  "url": "https://www.youtube.com/watch?v=_danMphWThU",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-06T05:58:35Z",
+  "duration_seconds": 219,
+  "processed_at": "2026-12-06T06:48:50Z",
+  "run_id": "2026-12-06-overnight",
+  "is_one_off": false
+}

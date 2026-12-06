@@ -1,0 +1,154 @@
+{
+  "video_title": "Micah Nori Postgame Interview | Portland Trail Blazers 88, Memphis Grizzlies 102 | Dec. 5, 2026",
+  "speakers_seen": [
+    "Micah Nori"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Nori",
+      "timestamp": "00:03",
+      "summary_phrase": "Micah Nori on Portland's offensive struggles and missed opportunities",
+      "names_mentioned": [],
+      "excerpt": "I told the guys I lied to them. I said if we win the possession game that we'd win the game.",
+      "quote": "The most frustrating thing is we scored 88 points, but we only had 10 turnovers. I told the guys I lied to them. I said if we win the possession game that we'd win the game, and we outrebounded them and we had less turnovers. But we missed a lot of good looks from three, 8 for 37 in our catch and shoots, and we missed nine free throws. It's frustrating because you felt like you didn't make enough shots. We hold them to 102 points, we gave ourselves every opportunity, but we just couldn't make them.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Micah Nori says the Blazers had a solid possession game with only 10 turnovers but ultimately lost because they could not make shots going 8 for 37 from three and missing nine free throws",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses the team's offensive struggles and missed shots following the loss to the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Nori",
+      "timestamp": "01:08",
+      "summary_phrase": "Micah Nori on missing the gravity of Damian Lillard and Drew Eubanks",
+      "names_mentioned": [
+        "Damian Lillard",
+        "Drew Eubanks"
+      ],
+      "excerpt": "We just missed their gravity. It's hard to argue, you can say, well shoot, you had enough gravity.",
+      "quote": "In addition to the ball handling, we just missed their gravity. It's hard to argue, you can say, well shoot, you had enough gravity when you get 8 for 37, but they did a good job of packing the paint and forcing us to crowd, which forced us to kick it out. We missed Damian Lillard and Drew Eubanks, obviously, is just the gravity of both guys and the shot-making capabilities of both guys.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Micah Nori admits the Blazers are missing the gravity and shot making of Damian Lillard and Drew Eubanks after a tough night shooting against a packed paint",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Damian Lillard",
+          "Drew Eubanks"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori explains how the absence of Damian Lillard and Drew Eubanks impacted the team's offensive spacing and gravity.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Nori",
+      "timestamp": "02:23",
+      "summary_phrase": "Micah Nori praises Cam Spencer's 24-point performance off the bench",
+      "names_mentioned": [
+        "Cam Spencer"
+      ],
+      "excerpt": "He comes off the bench and finds a way to get 24 points, shot the ball from the three really well.",
+      "quote": "Cam Spencer comes off the bench and finds a way to get 24 points, shot the ball from the three really well. You know it's your night when you're above the break and essentially your back's to the basket and you just turn and fire one in. Good for him, tip your hat.",
+      "text_blocks": [],
+      "start_seconds": 143,
+      "end_seconds": 163,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Micah Nori praises Cam Spencer for his 24 point performance off the bench saying you know it is your night when you can hit a shot with your back to the basket",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cam Spencer"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Micah Nori praises Cam Spencer for his 24-point performance coming off the bench during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Micah Nori",
+      "timestamp": "03:36",
+      "summary_phrase": "Micah Nori on generating easier two-point shots against a drop defense",
+      "names_mentioned": [
+        "Donovan Mitchell"
+      ],
+      "excerpt": "The way to generate easier twos, they're in a drop, Edey's a big dude.",
+      "quote": "The way to generate easier twos, they're in a drop, Edey's a big dude. So it's either finish, we try and stay away from the pull-up, so it's make him make late decisions. Instead of shooting the pull-up contested 14-15 footer, which we usually do a good job of staying away from, get downhill on him and then it could be a late pass to Clingan to the big rolling, or if you keep your dribble and it's another kick out. The best way to generate easier twos is to not take those ones, and then either make sure they are at the rim, and even if he doesn't block it, if he's contesting, now you have Donovan or you have your big free at the rim for an offensive rebound.",
+      "text_blocks": [],
+      "start_seconds": 216,
+      "end_seconds": 266,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Micah Nori breaks down the strategy for attacking a drop defense noting the importance of avoiding contested mid range jumpers and forcing late decisions at the rim",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach Edey",
+          "Donovan Clingan"
+        ],
+        "teams": [
+          "POR",
+          "MEM"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Micah Nori explains the tactical adjustments needed to generate easier two-point shots against the drop defense played by Zach Edey.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "TOOFwG_M5BI",
+  "url": "https://www.youtube.com/watch?v=TOOFwG_M5BI",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-06T06:17:03Z",
+  "duration_seconds": 288,
+  "processed_at": "2026-12-06T06:48:51Z",
+  "run_id": "2026-12-06-overnight",
+  "is_one_off": false
+}
