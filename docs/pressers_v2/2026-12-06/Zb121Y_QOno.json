@@ -1,0 +1,511 @@
+{
+  "video_title": "Rick Carlisle, Tyrese Haliburton and Obi Toppin Practice Media Availability",
+  "speakers_seen": [
+    "Rick Carlisle",
+    "Tyrese Haliburton",
+    "Obi Toppin"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:05",
+      "summary_phrase": "Rick Carlisle on James Wiseman's return to the court",
+      "names_mentioned": [
+        "James Wiseman"
+      ],
+      "excerpt": "He's practiced with the Boom multiple times. It's time to get in the game.",
+      "quote": "He's ready. He's really done a lot of work over the last eight months, working up to this day and this moment. He's practiced with the Boom multiple times. It's time to get in the game. He'll play a limited number of minutes, obviously, but I know he's going to be excited. I'm going to go to the game today and a lot of our guys are going to go to support him and Kobe, who's playing. This is just a great opportunity to get his feet really wet.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Rick Carlisle confirms James Wiseman is ready to return to the court. He will play limited minutes as he makes his comeback.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "James Wiseman"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rick Carlisle confirms James Wiseman is returning to play in a game after his long-term injury recovery.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "01:28",
+      "summary_phrase": "Rick Carlisle on James Wiseman's physical recovery and strength",
+      "names_mentioned": [
+        "James Wiseman"
+      ],
+      "excerpt": "The surgery was very successful. He looks the same as he did before the injury to me.",
+      "quote": "He looks great. The surgery was very successful. He looks the same as he did before the injury to me, just with his movement athletically and everything. He's gained strength, obviously, because he's worked on a lot of that. That should be another enhancer moving forward. But you have to get on the court, you have to get in real basketball situations, you have to feel the game again. It's all part of rebuilding the mental psyche and the physical body.",
+      "text_blocks": [],
+      "start_seconds": 88,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rick Carlisle on James Wiseman's recovery: He looks the same as he did before the injury to me, just with his movement athletically and everything.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "James Wiseman"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rick Carlisle discusses James Wiseman's physical recovery and the importance of returning to game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rick Carlisle",
+      "timestamp": "02:23",
+      "summary_phrase": "Rick Carlisle on team chemistry and depth",
+      "names_mentioned": [
+        "TJ McConnell",
+        "Obi Toppin"
+      ],
+      "excerpt": "We've built the team around a certain concept, approach, spirit, all those things.",
+      "quote": "We've built the team around a certain concept, approach, spirit, all those things, and the guys that you just mentioned are very essential to all of that. Depth is a big thing for everybody in the NBA right now. We're working at our health, we're working at staying strong and being resilient and being strong mentally. Position we're in, we know that everything is important right now, so the more healthy bodies, the more experienced healthy guys we can have out there, the better.",
+      "text_blocks": [],
+      "start_seconds": 143,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rick Carlisle on the Pacers' team philosophy: We have built the team around a certain concept, approach, spirit, all those things.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle explains the importance of team depth and health during the current NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rick Carlisle",
+      "timestamp": "03:18",
+      "summary_phrase": "Rick Carlisle on Kelly Olynyk's versatility and role",
+      "names_mentioned": [
+        "Kelly Olynyk"
+      ],
+      "excerpt": "His versatility makes him a guy that can fit into almost any situation.",
+      "quote": "Kelly is a resilient guy. He's a real professional. He came here really under the guise of, you're going to be a six-man type of a guy. His on-off numbers, playing off the bench have been really great. His versatility makes him a guy that can fit into almost any situation. He's been a starter, he's played off the bench many times before. The important thing is we've got to constantly communicate with him and all of our guys about expectations and things that are going to be different.",
+      "text_blocks": [],
+      "start_seconds": 198,
+      "end_seconds": 232,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Rick Carlisle on Kelly Olynyk's role: He came here under the guise of being a six-man type of a guy. His versatility makes him a guy that can fit into almost any situation.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kelly Olynyk"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Rick Carlisle discusses Kelly Olynyk's role as a versatile bench player and the need for clear communication.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "05:18",
+      "summary_phrase": "Tyrese Haliburton on James Wiseman's return to the floor",
+      "names_mentioned": [
+        "James Wiseman",
+        "Kobe Brown"
+      ],
+      "excerpt": "I'm excited for him, happy for him. I think we all are.",
+      "quote": "I'm excited for him, happy for him. I think we all are. As many of the guys can, we're going to try to make the game today for him, so just excited to see him back on the floor.",
+      "text_blocks": [],
+      "start_seconds": 318,
+      "end_seconds": 333,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tyrese Haliburton on James Wiseman's return: I am excited for him, happy for him. I think we all are.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "James Wiseman"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tyrese Haliburton expresses excitement about his teammate James Wiseman returning to the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "05:29",
+      "summary_phrase": "Tyrese Haliburton on rehabbing alongside James Wiseman",
+      "names_mentioned": [
+        "James Wiseman"
+      ],
+      "excerpt": "It's been good for me to be around him because when he got hurt I was already.",
+      "quote": "It's been good for me to be around him because when he got hurt I was already in the middle of my rehab process. Obviously, both an ACL and Achilles are two traumatic injuries, two long-term injuries, so just being there for each other I think has been big. It's been fun rehabbing alongside him with my hamstring, playing in Boom practices and stuff with him, just seeing where he's at.",
+      "text_blocks": [],
+      "start_seconds": 329,
+      "end_seconds": 356,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Tyrese Haliburton on rehabbing with James Wiseman: Both an ACL and Achilles are two traumatic injuries, so just being there for each other I think has been big.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "James Wiseman"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tyrese Haliburton describes the experience of rehabbing alongside James Wiseman.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "06:11",
+      "summary_phrase": "Tyrese Haliburton on James Wiseman's physical tools and development",
+      "names_mentioned": [
+        "James Wiseman"
+      ],
+      "excerpt": "He's obviously another big body, 6'8, 6'9, long arms, can defend at a high level.",
+      "quote": "He's obviously another big body, 6'8, 6'9, long arms, can defend at a high level, can play our style where he can really get up and down, get out on transition, make the extra plays offensively. Kind of a little chef-esque in the sense offensively of just getting the next action. I feel like he has a really good feel of that.",
+      "text_blocks": [],
+      "start_seconds": 371,
+      "end_seconds": 395,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tyrese Haliburton on James Wiseman: He is another big body, can defend at a high level, can play our style where he can really get up and down.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "James Wiseman"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Tyrese Haliburton evaluates the physical tools and playing style of James Wiseman.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "06:41",
+      "summary_phrase": "Tyrese Haliburton on the impact of losing a teammate",
+      "names_mentioned": [
+        "James Wiseman"
+      ],
+      "excerpt": "Losing Q is a big deal. He's been a lot, brought a lot of energy for us.",
+      "quote": "Losing Q is a big deal. He's been a lot, brought a lot of energy for us all year. I think he's a guy you can always count on of just being a good spirit, good energy guy. So not having Q for a little bit will be tough for us, but he's a guy who will be around as much as he can, which we're excited about.",
+      "text_blocks": [],
+      "start_seconds": 401,
+      "end_seconds": 427,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Tyrese Haliburton on the absence of a teammate: Losing Q is a big deal. He has brought a lot of energy for us all year.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Q"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tyrese Haliburton discusses the impact of losing a teammate to injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "07:44",
+      "summary_phrase": "Tyrese Haliburton on the benefits of added practice time",
+      "names_mentioned": [],
+      "excerpt": "There's a lot of days in between games, which I knew was going to be beneficial.",
+      "quote": "There's a lot of days in between games, which I knew was going to be beneficial for me in a time like right now. Obviously, the past two years we haven't had a ton of success in the in-season tournament, and I feel that's allowed us to have more practice time, which is proving to be a good thing for our group over the last couple years.",
+      "text_blocks": [],
+      "start_seconds": 464,
+      "end_seconds": 490,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyrese Haliburton says the extra practice time has been beneficial for the Pacers: It is proving to be a good thing for our group over the last couple years.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Tyrese Haliburton explains how the team's schedule has allowed for more beneficial practice time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "09:54",
+      "summary_phrase": "Tyrese Haliburton on his college loyalty",
+      "names_mentioned": [],
+      "excerpt": "I can actually say I've never worn another college's gear.",
+      "quote": "I can actually say I've never worn another college's gear. I've never done another college's chant or anything since I've left Iowa State and kind of got peer pressured into that. That's okay with me. I am a Hoosier, but I go IU, go Purdue, except for last night. Sorry, we had to put another beatdown on them, but go all Indiana schools, Butler, go everybody. I wanted to sneak an S in there, but I decided not to.",
+      "text_blocks": [],
+      "start_seconds": 594,
+      "end_seconds": 624,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Tyrese Haliburton on his college loyalties: I have never worn another college's gear. I have never done another college's chant or anything since I have left Iowa State.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Tyrese Haliburton talks about his college loyalty and support for Indiana schools.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Obi Toppin",
+      "timestamp": "10:31",
+      "summary_phrase": "Obi Toppin on the energy of having the bench back",
+      "names_mentioned": [
+        "Tyrese Haliburton"
+      ],
+      "excerpt": "The energy was good, especially in the locker room. Everybody was pumped.",
+      "quote": "The energy was good, especially in the locker room. Everybody was pumped. Finally have Ty back. Everybody knows he's a big part of our team, so just having him back, the spirit was good in the locker room, the spirit was good on the bench. Everybody was standing for every point, hyping everybody up, and so we just need that every single game, every single day, and we'll get better.",
+      "text_blocks": [],
+      "start_seconds": 631,
+      "end_seconds": 658,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Obi Toppin on the locker room energy: Finally have Ty back. Everybody knows he is a big part of our team, so just having him back, the spirit was good.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Haliburton"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Obi Toppin discusses the positive team energy following the return of Tyrese Haliburton.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Obi Toppin",
+      "timestamp": "11:11",
+      "summary_phrase": "Obi Toppin on Kelly Olynyk's contribution to the second unit",
+      "names_mentioned": [
+        "Kelly Olynyk"
+      ],
+      "excerpt": "Kelly is amazing. It's not a secret on what he can do for any team.",
+      "quote": "",
+      "text_blocks": [],
+      "start_seconds": 671,
+      "end_seconds": 676,
+      "speaker_confidence": "named",
+      "news_score": 1,
+      "social_score": 1,
+      "social_post": "Obi Toppin on Kelly Olynyk's contribution to the second unit.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kelly Olynyk"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Obi Toppin is asked about Kelly Olynyk's contribution to the second unit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Obi Toppin",
+      "timestamp": "11:37",
+      "summary_phrase": "Obi Toppin on the comfort of having the full roster",
+      "names_mentioned": [
+        "Tyrese Haliburton"
+      ],
+      "excerpt": "I feel like it's just making everybody comfortable when everybody is playing their right position.",
+      "quote": "I feel like it's just making everybody comfortable when everybody is playing their right position, everybody knows what we're doing on the floor. Everybody's just, it's just a different feel. You feel better out there, you just feel like you know what you're supposed to do out there on the court. When you have to add stuff and do more than what you're supposed to or more than than usual, it's just, it's just different.",
+      "text_blocks": [],
+      "start_seconds": 697,
+      "end_seconds": 726,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Obi Toppin on the full roster: I feel like it is just making everybody comfortable when everybody is playing their right position.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Obi Toppin reflects on the comfort level of the team when the full roster is available.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Obi Toppin",
+      "timestamp": "12:18",
+      "summary_phrase": "Obi Toppin on teammates mimicking TJ McConnell's jump shot",
+      "names_mentioned": [
+        "TJ McConnell"
+      ],
+      "excerpt": "Everybody think they can block it until you guard him.",
+      "quote": "Everybody think they can block it until you guard him. So it's like, it's fun, everybody just has fun with it. But yeah, everybody that think they can block it, you're right, you can't do it.",
+      "text_blocks": [],
+      "start_seconds": 738,
+      "end_seconds": 752,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Obi Toppin on TJ McConnell's jump shot: Everybody think they can block it until you guard him. So it is like, it is fun, everybody just has fun with it.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "TJ McConnell"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Obi Toppin talks about teammates trying to block TJ McConnell's jump shot.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Obi Toppin",
+      "timestamp": "12:37",
+      "summary_phrase": "Obi Toppin on TJ McConnell's work ethic at age 34",
+      "names_mentioned": [
+        "TJ McConnell"
+      ],
+      "excerpt": "TJ is amazing, though. He puts in the work every single day.",
+      "quote": "TJ is amazing, though. He puts in the work every single day. He's one of the hardest working guys out here on the floor. He's the first one in the gym, last one to leave, so he's a great guy and he deserves everything coming his way.",
+      "text_blocks": [],
+      "start_seconds": 757,
+      "end_seconds": 775,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Obi Toppin on TJ McConnell: He is one of the hardest working guys out here on the floor. He is the first one in the gym, last one to leave.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "TJ McConnell"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Obi Toppin praises the work ethic of his teammate TJ McConnell.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "Zb121Y_QOno",
+  "url": "https://www.youtube.com/watch?v=Zb121Y_QOno",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-12-06T18:37:32Z",
+  "duration_seconds": 812,
+  "processed_at": "2026-12-06T21:49:54Z",
+  "run_id": "2026-12-06T2149Z-14utc",
+  "is_one_off": false
+}
