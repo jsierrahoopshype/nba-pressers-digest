@@ -1,0 +1,37 @@
+{
+  "video_title": "Paul George speaks on heated moment with Pistons fan \"He crossed the line\"",
+  "speakers_seen": [
+    "Paul George"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Paul George",
+      "timestamp": "00:14",
+      "summary_phrase": "Paul George addresses altercation with a Detroit Pistons fan",
+      "names_mentioned": [],
+      "excerpt": "He was chirping all game, was letting it slide. I'm not going to give him no attention.",
+      "quote": "He was chirping all game, was letting it slide. I'm not going to give him no attention. Security did what they needed to do. Listen, obviously fans can do what they want. They paid money to be at the game and sit courtside and that is what it is. But at the end of the day, you can be a fan, you can hassle, all of that stuff, but be respectable. He was out of line and he said something that he wouldn't dare to say to me in another situation. He crossed the line.",
+      "verbatim_original_language": "",
+      "start_seconds": 14,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Paul George addresses his altercation with a Pistons fan courtside. George says he tried to ignore the chirping but eventually had to draw a line: He crossed the line and said something he would not dare say in another situation.",
+      "team": "Chaz NBA"
+    }
+  ],
+  "content_type": "oneoff",
+  "content_type_source": "yt-quotes one-off",
+  "source": "hoopshype-yt-quotes",
+  "format": "ytq-1",
+  "video_id": "OGj-SYta8VM",
+  "url": "https://www.youtube.com/watch?v=OGj-SYta8VM",
+  "channel_team": "Chaz NBA",
+  "published": "2026-12-06T08:18:58Z",
+  "duration_seconds": 73,
+  "processed_at": "2026-12-06T09:22:30Z",
+  "run_id": "2026-12-06-overnight",
+  "is_one_off": true
+}

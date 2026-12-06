@@ -1,5 +1,7 @@
 # NBA Pressers — 2026-12-06
 
+[One-offs](oneoffs.md)
+
 # Best of the best
 
 **1. Cam Spencer — "I think Steph is still in the league so I got to give it to him" — Cam Spencer on being called the best shooter in the NBA** [00:55](https://www.youtube.com/watch?v=ASKEHcIxm6Q&t=55s)
