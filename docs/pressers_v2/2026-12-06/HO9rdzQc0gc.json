@@ -1,0 +1,87 @@
+{
+  "video_title": "Interim coach Mike Woodson hopes to get Kings on ‘same page’ | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:00",
+      "summary_phrase": "Mike Woodson on his approach to coaching the Sacramento Kings",
+      "names_mentioned": [
+        "Doug"
+      ],
+      "excerpt": "I got to get everybody on the same page and doing things a little differently.",
+      "quote": "I got to get everybody on the same page and doing things a little differently. It's shocking when something like this happens and again, I'm sending a shout out to Doug because Doug gave me an opportunity to work and come in and help him. But I got to get everybody on the same page and doing things a little differently. It starts with our veteran players because the young guys, they don't know any better. We are 2 and 19 and they're soul searching trying to figure it out being young players and I got to lean on these veteran players to do the right thing to steer these guys in the right direction.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Interim coach Mike Woodson says his priority is getting the Kings on the same page. He plans to lean on the veteran players to help steer the young roster as they look to turn around a 2 and 19 start.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Doug Christie"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Interim head coach Mike Woodson discusses his strategy for leading the Sacramento Kings following the departure of Doug Christie.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:22",
+      "summary_phrase": "Mike Woodson on defensive improvements and offensive execution",
+      "names_mentioned": [],
+      "excerpt": "Defensively, it really jump starts how you play your offense because if you can get stops.",
+      "quote": "Defensively, it really jump starts how you play your offense because if you can get stops and get in the open court and get what I call quick strikes, quick buckets, you don't have to put so much pressure on your half court offense. We don't get enough of those, I don't think. If I can get them defending better and rebounding the ball better and winning the 50-50 games, that might open the doors a little bit more for us from an offensive standpoint. We got to be better executing when we get down there. I've added a few sets since we've had these two days to work a little bit, so hopefully that will help a little bit.",
+      "verbatim_original_language": "",
+      "start_seconds": 82,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson is looking to improve the Kings offense by focusing on defensive stops and rebounding to create quick strikes in transition. He has added new sets to the playbook to help the team execute better in the half court.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson explains his plans to improve the team's defensive intensity and offensive execution through new sets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "HO9rdzQc0gc",
+  "url": "https://www.youtube.com/watch?v=HO9rdzQc0gc",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-07T01:01:12Z",
+  "duration_seconds": 166,
+  "processed_at": "2026-12-07T01:52:31Z",
+  "run_id": "2026-12-07T0151Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

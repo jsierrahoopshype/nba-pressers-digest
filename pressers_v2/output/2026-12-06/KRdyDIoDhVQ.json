@@ -1,0 +1,268 @@
+{
+  "video_title": "Cavs vs Magic | Kenny Atkinson Media Availability | 12.06.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:04",
+      "summary_phrase": "Kenny Atkinson on the Cavaliers' physical loss to the Magic",
+      "names_mentioned": [],
+      "excerpt": "They took it to us. Reminds me a little of the Miami game, physically.",
+      "quote": "They took it to us. Reminds me a little of the Miami game, physically. They dominated, dominated the boards, dominated the paint. Could never really resist them physically. Give them credit, they were the more aggressive team, more energetic team. Sometimes you got to tip your hat to the other team.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 24,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson admits the Magic physically dominated the Cavs tonight saying they were caught in mud and could never really resist the physicality of Orlando",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the Cavaliers' physical loss to the Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:31",
+      "summary_phrase": "Kenny Atkinson on the Cavaliers' inconsistent energy levels",
+      "names_mentioned": [],
+      "excerpt": "I thought in the second half we picked up our energy. We were caught in mud.",
+      "quote": "I thought in the second half we picked up our energy. Beginning of the second half, energy was better. We were caught in mud the first half, I felt like, and then we picked up our energy, but couldn't sustain. And they just, like I said, give them a lot of credit. They were a force to deal with. That's their identity, and we couldn't slow them down.",
+      "verbatim_original_language": "",
+      "start_seconds": 31,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson on the Cavs loss to the Magic: We were caught in mud the first half and just could not sustain our energy",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson comments on the team's inconsistent energy levels during the game against the Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:09",
+      "summary_phrase": "Kenny Atkinson on the Magic's dominance in the paint",
+      "names_mentioned": [],
+      "excerpt": "I felt like they were in our paint, hitting us with the shoulder boulders.",
+      "quote": "I felt like they were in our paint, hitting us with the shoulder boulders and driving. It's almost like a football game, when the other offensive line just keeps pushing you back. We had moments of resistance, but overall couldn't. And then when they missed, they obviously got on the boards. I don't know what happened the first half, they were 99th percentile rebounding.",
+      "verbatim_original_language": "",
+      "start_seconds": 69,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson describes the Magic offense as hitting them with shoulder boulders and says it felt like a football game in the paint tonight",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson describes the Magic's dominance in the paint and on the boards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:35",
+      "summary_phrase": "Kenny Atkinson on potential rotation adjustments with Evan Mobley",
+      "names_mentioned": [
+        "Evan Mobley",
+        "J.B. Bickerstaff"
+      ],
+      "excerpt": "Evan helps. You could argue, do we, TB and JA together maybe would have helped?",
+      "quote": "Evan helps. You could argue, do we, TB and JA together maybe would have helped? That's one thing I was thinking, like too late. But again, just more force from them. They won the force battle.",
+      "verbatim_original_language": "",
+      "start_seconds": 95,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson admits he considered playing Tristan Thompson and Jarrett Allen together to counter the Magic size but says it was too late",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley",
+          "Tristan Thompson",
+          "Jarrett Allen"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson reflects on potential rotation adjustments involving Evan Mobley, Tristan Thompson, and Jarrett Allen.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:58",
+      "summary_phrase": "Kenny Atkinson on the team's inconsistency with small-ball lineups",
+      "names_mentioned": [],
+      "excerpt": "I think there's some really good stuff and then some inconsistencies.",
+      "quote": "I think there's some really good stuff and then some inconsistencies. That's what I'd say. It's like we got to be more consistent. But that's broad. I don't think it's just the wing position. We're just, like Danny said, a little too up and down right now. We come off a great performance against the Bulls, great energy, and couldn't match it tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 118,
+      "end_seconds": 142,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson on the Cavs current inconsistency: We come off a great performance against the Bulls and just could not match that energy tonight",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson addresses the team's inconsistency following a previous performance against the Bulls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:40",
+      "summary_phrase": "Kenny Atkinson on the importance of reducing live-ball turnovers",
+      "names_mentioned": [],
+      "excerpt": "That's so important. Everybody is trying to do it.",
+      "quote": "That's so important. Everybody is trying to do it. Again, I thought they were pushing. Even, so I talked about our defense, I feel like offensively they kept pushing us back. We were running our offense at half-court, couldn't get them off us. Their screening wasn't good enough, our thrust, our physical energy, we couldn't get to our spots. So, they kind of dominated them on both ends.",
+      "verbatim_original_language": "",
+      "start_seconds": 160,
+      "end_seconds": 186,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Kenny Atkinson says the Cavs struggled to get to their spots offensively because the Magic were pushing them back all night",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson explains how the Magic's physical defense disrupted the Cavaliers' offensive execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:11",
+      "summary_phrase": "Kenny Atkinson on the importance of the upcoming three-day break",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "It helps getting Evan. Hopefully Evan is close, so that's important.",
+      "quote": "It helps getting Evan. Hopefully Evan is close, so that's important. We'll be able to get some small-sided games with him and hopefully get a four-on-four, five-on-five, so we can get him back. That's probably the most important thing about the three-day break.",
+      "verbatim_original_language": "",
+      "start_seconds": 191,
+      "end_seconds": 208,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson says the most important thing about the upcoming three day break is getting Evan Mobley back into five on five work",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Kenny Atkinson discusses the importance of the upcoming three-day break for Evan Mobley's return to play.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:36",
+      "summary_phrase": "Kenny Atkinson on Jalen Wilson's struggles this season",
+      "names_mentioned": [
+        "Jalen Wilson"
+      ],
+      "excerpt": "I always look at it like, how can I help him? What can I do better?",
+      "quote": "It's a good question. I always look at it from my lens, how can I help him? What can I do better to help him? I think that's where I go first. But again, a little bit of inconsistency, a little bit of confidence. I keep telling him, don't worry about the offense, just defend and rebound and the other part is going to come. He's going to turn the corner. Every player goes through this.",
+      "verbatim_original_language": "",
+      "start_seconds": 216,
+      "end_seconds": 245,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson on Jalen Wilson struggling with confidence: I keep telling him don't worry about the offense just defend and rebound and the other part is going to come",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Wilson"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson addresses Jalen Wilson's recent struggles and his approach to helping the player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "KRdyDIoDhVQ",
+  "url": "https://www.youtube.com/watch?v=KRdyDIoDhVQ",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-07T01:49:11Z",
+  "duration_seconds": 270,
+  "processed_at": "2026-12-07T01:52:29Z",
+  "run_id": "2026-12-07T0151Z-20utc",
+  "is_one_off": false
+}

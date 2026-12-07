@@ -18,12 +18,6 @@
    "run_id": "2026-12-02T1225Z-14utc",
    "slot_date": "2026-12-01"
   },
-  "-BTsCNdh9os": {
-   "at": "2026-11-23T00:51:59Z",
-   "quote": "the focus the commitment to that to each other i think it begins with our spacing coming down the floor if we don t have something passing the ball or we re attacking the defense not on the front side",
-   "run_id": "2026-11-23T0050Z-20utc",
-   "slot_date": "2026-11-22"
-  },
   "-DPwutS9h_E": {
    "at": "2026-11-24T01:39:45Z",
    "quote": "first time i heard about lonzo ball i was like young young kid but i didn t really get close to him until obviously he came to the bulls that year that we were together the first year we had was one o",
@@ -307,12 +301,6 @@
    "run_id": "2026-12-03T1632Z-14utc",
    "slot_date": "2026-12-03"
   },
-  "5MwqQU7Z_p0": {
-   "at": "2026-11-23T00:51:59Z",
-   "quote": "there s a difference between an open shot and an open shot with rhythm we re getting some open shots but i don t think there s a rhythm to them so they re less likely to go in if you get a paint touch",
-   "run_id": "2026-11-23T0050Z-20utc",
-   "slot_date": "2026-11-22"
-  },
   "5UuQgnXh7Uo": {
    "at": "2026-11-28T09:34:15Z",
    "quote": "most of the part we just stick together stuck to the team principles a lot of time when games get like that people start to just do their own thing and we just stuck together stuck to the game plan an",
@@ -571,12 +559,6 @@
    "run_id": "2026-12-02-overnight",
    "slot_date": "2026-12-02"
   },
-  "CS3FlGY1-Aw": {
-   "at": "2026-11-23T00:51:59Z",
-   "quote": "the most important thing lou tore it up zubi tore it up dyson tore it up on the glass plays like that allow us more chances to score and then it deflates the other team we talk about that all the time",
-   "run_id": "2026-11-23T0050Z-20utc",
-   "slot_date": "2026-11-22"
-  },
   "CY46h47-jUA": {
    "at": "2026-12-01T09:50:27Z",
    "quote": "you had 24 turnovers tonight a hard difference to win a game with that many turnovers yeah i mean it s very hard almost impossible when you just give the ball to the other team without a chance of sho",
@@ -643,12 +625,6 @@
    "quote": "it was almost like a old school game where we were playing at the high post a lot of it was in the post or in pick and rolls but the way they are defending it we were just letting him try to create an",
    "run_id": "2026-11-23-overnight",
    "slot_date": "2026-11-23"
-  },
-  "EXZlblwNX18": {
-   "at": "2026-11-23T00:51:59Z",
-   "quote": "we re all connected out there we know exactly what we need to do to get it done there s no gray areas everyone knows their role so it s been fun so far",
-   "run_id": "2026-11-23T0050Z-20utc",
-   "slot_date": "2026-11-22"
   },
   "EtaRAHBWcBg": {
    "at": "2026-12-06T01:41:45Z",
@@ -2250,12 +2226,6 @@
    "run_id": "2026-11-30-overnight",
    "slot_date": "2026-11-30"
   },
-  "jusQdayEPM4": {
-   "at": "2026-11-23T00:51:59Z",
-   "quote": "i think for us just being so consumed with the process processes and we re starting to take care of the basketball better obviously the wheels can fall off at any moment in any game but we re taking c",
-   "run_id": "2026-11-23T0050Z-20utc",
-   "slot_date": "2026-11-22"
-  },
   "k1vQW8xPcJ4": {
    "at": "2026-11-26T09:46:05Z",
    "quote": "when you checked in in the second quarter two immediate buckets right there you were like a racehorse coming out of the gates how did it feel to you it felt great i was just so excited to be back play",
@@ -2757,12 +2727,6 @@
    "run_id": "2026-11-26-overnight",
    "slot_date": "2026-11-26"
   },
-  "u2XViKO2iVk": {
-   "at": "2026-11-23T00:51:59Z",
-   "quote": "i value that a lot i feel like anytime we can get any extra possession it s always good for the team and a lot of credit to everybody that stepped in the game today especially the second group we came",
-   "run_id": "2026-11-23T0050Z-20utc",
-   "slot_date": "2026-11-22"
-  },
   "u5HTh4n_6bk": {
    "at": "2026-11-29T09:46:42Z",
    "quote": "it always feels good to win especially in a situation like this where there s been a lot of downs more than ups this year like i said it s always good to win so it s great for sure",
@@ -3005,6 +2969,22 @@
   }
  },
  "pending": {
+  "2c6GoGtLVXo": {
+   "channel": "Sacramento Kings",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-06",
+   "is_one_off": false,
+   "queued_at": "2026-12-07T01:52:46Z",
+   "run_id": "2026-12-07T0151Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-06",
+   "speaker": "Deuce Mason",
+   "title": "How can Kings spark turnaround amid NBA-worst season start? 🤔 | NBCSCA",
+   "top_quote": "It's been an eventful stretch for the Sacramento Kings. They're sitting with the worst record in the NBA, 2-19, and they just had a December coaching change. Doug Christie is out, Mike Woodson has been elevated to the interim head coach, and one word has been most prominent coming from the Kings, including Mike Woodson and Kings GM Scott Perry. That's accountability.",
+   "video_id": "2c6GoGtLVXo"
+  },
   "7SUOs8HLfUo": {
    "channel": "Minnesota Timberwolves",
    "clip_count": 7,
@@ -3021,6 +3001,38 @@
    "top_quote": "We set a standard for playing well at home, just knowing that winning at home can be a thing that we do later in the season, like in the playoffs and help us. So just getting used to winning here is a helpful thing.",
    "video_id": "7SUOs8HLfUo"
   },
+  "7cutTDh9sZ0": {
+   "channel": "Utah Jazz",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-06",
+   "is_one_off": false,
+   "queued_at": "2026-12-07T01:52:46Z",
+   "run_id": "2026-12-07T0151Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-06",
+   "speaker": "Will Hardy",
+   "title": "Will Hardy talks about the offensive tempo, Bailey on Herro, Isaiah being a game-changer vs. Bucks",
+   "top_quote": "I do want to shout out Brice. He changed the game tonight. His tempo with the ball, his ball movement, getting us easy looks. Brice is incredibly professional. He is everything that we stand for as a team. He is an amazing teammate, even when he is not getting what he wants. He ends up with five assists and 11 points, but his impact was much greater than that. I thought he really changed the pace of the game and want to make sure that he gets some love.",
+   "video_id": "7cutTDh9sZ0"
+  },
+  "HO9rdzQc0gc": {
+   "channel": "Sacramento Kings",
+   "clip_count": 2,
+   "content_type": "presser",
+   "date": "2026-12-06",
+   "is_one_off": false,
+   "queued_at": "2026-12-07T01:52:46Z",
+   "run_id": "2026-12-07T0151Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-06",
+   "speaker": "Mike Woodson",
+   "title": "Interim coach Mike Woodson hopes to get Kings on ‘same page’ | NBC Sports California",
+   "top_quote": "I got to get everybody on the same page and doing things a little differently. It's shocking when something like this happens and again, I'm sending a shout out to Doug because Doug gave me an opportunity to work and come in and help him. But I got to get everybody on the same page and doing things a little differently. It starts with our veteran players because the young guys, they don't know any better. We are 2 and 19 and they're soul searching trying to figure it out being young players and I got to lean on these veteran players to do the right thing to steer these guys in the right direction.",
+   "video_id": "HO9rdzQc0gc"
+  },
   "HPcUSVAXQS8": {
    "channel": "Milwaukee Bucks",
    "clip_count": 6,
@@ -3036,6 +3048,22 @@
    "title": "Taylor Jenkins Postgame Press Conference | 11.23.26",
    "top_quote": "It was great to see our guys put 48 minutes together. I mean, you think you look at the start of the first quarter and the start of the third quarter, we didn't get off to the right starts both quarters there, but our guys just were resilient all night. Obviously, we had a tough one against them in our first game back in Milwaukee, and this was going to be a tough one again. The physicality, obviously, Barnes, heck of a player. I thought we did a great job throughout the game just trying to make him take tough shots, but he's hard to shut down. I thought our rotations, for the most part, were really good, and then just trying to keep them off the boards. I mean, they had 31 second-chance points in the first game. We talked about it at halftime, 14 for the game, that's a big deciding factor.",
    "video_id": "HPcUSVAXQS8"
+  },
+  "KRdyDIoDhVQ": {
+   "channel": "Cleveland Cavaliers",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-06",
+   "is_one_off": false,
+   "queued_at": "2026-12-07T01:52:46Z",
+   "run_id": "2026-12-07T0151Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-06",
+   "speaker": "Kenny Atkinson",
+   "title": "Cavs vs Magic | Kenny Atkinson Media Availability | 12.06.2026",
+   "top_quote": "They took it to us. Reminds me a little of the Miami game, physically. They dominated, dominated the boards, dominated the paint. Could never really resist them physically. Give them credit, they were the more aggressive team, more energetic team. Sometimes you got to tip your hat to the other team.",
+   "video_id": "KRdyDIoDhVQ"
   },
   "KyaBRQEOrY4": {
    "channel": "Cleveland Cavaliers",
@@ -3101,6 +3129,38 @@
    "top_quote": "Jalen, you look, this Pelicans team wouldn't go away. They had a season-high 67 bench points. How were you guys able to lock in and get this one done in overtime? We just had to stay locked in defensively. That's where a lot of our lapses was. It's tough, it's a road game, they're at home. A lot of teams play better when they're at home, and they came out and put out a fight. You can't come out here and just relax. You got to come out and play hard, so that's what we did.",
    "video_id": "UQChnqoeqn8"
   },
+  "VFO0wiFuzGo": {
+   "channel": "Houston Rockets",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-06",
+   "is_one_off": false,
+   "queued_at": "2026-12-07T01:52:46Z",
+   "run_id": "2026-12-07T0151Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-06",
+   "speaker": "Reed Sheppard",
+   "title": "Houston Rockets Postgame: Reed Sheppard talks win over Suns",
+   "top_quote": "It is something that I have obviously had to work on, the defensive part of the game. The more I can pressure and be physical and pick up and guard the better I am, and the better it is for the team. So just trying to be better at that and keep watching film, keep doing stuff with the coaches to keep getting better at that, but just be super aggressive on defense.",
+   "video_id": "VFO0wiFuzGo"
+  },
+  "VOc3kkl3yfA": {
+   "channel": "Utah Jazz",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-06",
+   "is_one_off": false,
+   "queued_at": "2026-12-07T01:52:46Z",
+   "run_id": "2026-12-07T0151Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-06",
+   "speaker": "Ace Bailey",
+   "title": "Postgame catch-up with Ace Bailey after the win 👏",
+   "top_quote": "Ace, what a game, offensive output for the entire team. What worked offensively for not only yourself, but the entire group? Just stay together, click together and stay together, have energy.",
+   "video_id": "VOc3kkl3yfA"
+  },
   "cTpWrWnx7to": {
    "channel": "Minnesota Timberwolves",
    "clip_count": 7,
@@ -3116,6 +3176,22 @@
    "title": "“My Goal Is To Impact The Game And Make Winning Plays.” | Joan Beringer Postgame Sound | 11.23.26",
    "top_quote": "I just try to play hard. When those days you can't really score, you have to find another way to impact the game. I just try to play my best defense, be active, and just play hard.",
    "video_id": "cTpWrWnx7to"
+  },
+  "eFJHXrppezc": {
+   "channel": "Phoenix Suns",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-06",
+   "is_one_off": false,
+   "queued_at": "2026-12-07T01:52:46Z",
+   "run_id": "2026-12-07T0151Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-06",
+   "speaker": "Jordan Ott",
+   "title": "Head Coach Jordan Ott Postgame Media Availability | 12-6-26",
+   "top_quote": "It's just his compete. He's not scared of any moment, any situation. He wants to go out and play. Obviously in the second half, when you're searching for answers, he never stops playing. That's why we all love him.",
+   "video_id": "eFJHXrppezc"
   },
   "ecLl-7vJcjY": {
    "channel": "Indiana Pacers",
@@ -3180,6 +3256,22 @@
    "title": "Houston Rockets Postgame: Ime Udoka talks win over Clippers",
    "top_quote": "I wouldn't say specifically that. He was going well in the first half, and when they did switch, I think him and Alperen had a good chemistry on that two-man game. They're going to have their advantage and the doubles came and they moved it. Trying to get him the ball all the time and so some nights they double, some nights they let him go one-on-one and he exploits it. So, taking what the game gives him and like the matchups he had tonight.",
    "video_id": "vmYnUII1ti4"
+  },
+  "wezviQgj6k4": {
+   "channel": "Milwaukee Bucks",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-06",
+   "is_one_off": false,
+   "queued_at": "2026-12-07T01:52:46Z",
+   "run_id": "2026-12-07T0151Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-06",
+   "speaker": "Taylor Jenkins",
+   "title": "Taylor Jenkins Postgame Press Conference | 12.06.26",
+   "top_quote": "We didn't have the ball movement for the bulk of the game. There were some pockets of it for sure. Obviously, humbling experience. Feel like we've been playing some good basketball the last two weeks. Just the connectingness wasn't there, the energy wasn't there. We were flatline for 48 minutes on both sides of the floor, give up 136 points. It's going to be really hard to win any basketball game and then when we're not moving it, barely score over 100. Just didn't think we had it.",
+   "video_id": "wezviQgj6k4"
   },
   "yepXbE4K5gA": {
    "channel": "Milwaukee Bucks",

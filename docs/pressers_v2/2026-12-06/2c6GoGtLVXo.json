@@ -1,0 +1,120 @@
+{
+  "video_title": "How can Kings spark turnaround amid NBA-worst season start? 🤔 | NBCSCA",
+  "speakers_seen": [
+    "Deuce Mason"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Deuce Mason",
+      "timestamp": "00:00",
+      "summary_phrase": "Sacramento Kings struggling with worst record in the NBA",
+      "names_mentioned": [
+        "Doug Christie",
+        "Mike Woodson",
+        "Scott Perry"
+      ],
+      "excerpt": "They're sitting with the worst record in the NBA, 2-19, and they just had a December coaching change.",
+      "quote": "It's been an eventful stretch for the Sacramento Kings. They're sitting with the worst record in the NBA, 2-19, and they just had a December coaching change. Doug Christie is out, Mike Woodson has been elevated to the interim head coach, and one word has been most prominent coming from the Kings, including Mike Woodson and Kings GM Scott Perry. That's accountability.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 24,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "The Kings are off to a 2-19 start and have moved to Mike Woodson as interim head coach. The organization is emphasizing accountability as they look to turn around a historically difficult season.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Doug Christie",
+          "Mike Woodson",
+          "Scott Perry"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Deuce Mason discusses the Sacramento Kings' poor start and the recent coaching change from Doug Christie to interim head coach Mike Woodson.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Deuce Mason",
+      "timestamp": "00:30",
+      "summary_phrase": "Kings rank last in offensive and defensive efficiency ratings",
+      "names_mentioned": [],
+      "excerpt": "Right now they rank dead last in offensive rating. They rank 29th out of 30 teams.",
+      "quote": "Right now they rank dead last in offensive rating. They rank 29th out of 30 teams in defensive rating, and they're losing by an average of 13 points per game. To put that number in perspective, that's the worst mark in 15 years. You got to go back to the old Charlotte Bobcats to see a number like that.",
+      "verbatim_original_language": "",
+      "start_seconds": 30,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "The Kings are currently last in offensive rating and 29th in defensive rating, losing by an average of 13 points per game. It is the worst point differential mark in the NBA in 15 years.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Deuce Mason highlights the Sacramento Kings' poor statistical performance compared to historical NBA team records.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Deuce Mason",
+      "timestamp": "00:51",
+      "summary_phrase": "Accountability must lead to benching players for poor performance",
+      "names_mentioned": [],
+      "excerpt": "If there's a bad shot, take a seat. We're not taking bad contested shots.",
+      "quote": "The question is, what does accountability look like? It can't just be a buzzword. It has to start with addressing things right when they happen. It has to start with hard work too. If there's a bad shot, take a seat. We're not taking bad contested shots. If you're passing up shots, that's an issue too. You're blowing a defensive coverage, you're not getting back in defense, you're failing to close out on a three-point shooter, that has to be addressed. Come take a seat on the bench. It doesn't matter if you're a rookie that's still trying to learn the NBA game or a veteran player who's making a lot of money.",
+      "verbatim_original_language": "",
+      "start_seconds": 51,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Accountability for the Kings needs to move beyond a buzzword. If players are taking bad shots or missing defensive assignments, they need to take a seat on the bench regardless of their status or salary.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Deuce Mason explains that accountability for the Sacramento Kings should involve benching players for poor performance regardless of their status.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "default",
+  "format": "ytq-1",
+  "video_id": "2c6GoGtLVXo",
+  "url": "https://www.youtube.com/watch?v=2c6GoGtLVXo",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-07T00:57:16Z",
+  "duration_seconds": 91,
+  "processed_at": "2026-12-07T01:52:37Z",
+  "run_id": "2026-12-07T0151Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,110 @@
+{
+  "video_title": "Taylor Jenkins Postgame Press Conference | 12.06.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:05",
+      "summary_phrase": "Taylor Jenkins on the team's lack of ball movement and energy",
+      "names_mentioned": [],
+      "excerpt": "It's going to be really hard to win any basketball game and then when we're not moving it.",
+      "quote": "We didn't have the ball movement for the bulk of the game. There were some pockets of it for sure. Obviously, humbling experience. Feel like we've been playing some good basketball the last two weeks. Just the connectingness wasn't there, the energy wasn't there. We were flatline for 48 minutes on both sides of the floor, give up 136 points. It's going to be really hard to win any basketball game and then when we're not moving it, barely score over 100. Just didn't think we had it.",
+      "verbatim_original_language": "",
+      "start_seconds": 5,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says the Bucks were flatline for 48 minutes in tonight's loss. He noted the lack of ball movement and energy, saying it is hard to win when the team is not connecting on either side of the floor.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the team's lack of energy and poor ball movement during a postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:07",
+      "summary_phrase": "Taylor Jenkins on Tyler's performance and the Jazz's defensive adjustments",
+      "names_mentioned": [
+        "Tyler"
+      ],
+      "excerpt": "Give them credit, they changed up their game plan, changed up their matchup, made it more difficult.",
+      "quote": "Tyler played really well in the first quarter. I think we did have some good ball movement there, got some open looks, we created some confusion in a couple of our actions. He got some open looks there, but give them credit, they changed up their game plan, changed up their matchup, made it more difficult for him. We just couldn't get him free enough, but give credit to the Jazz. I thought they played with a level of physicality and attention to detail to kind of shut him off after that good first quarter.",
+      "verbatim_original_language": "",
+      "start_seconds": 67,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins credited the Jazz for their defensive adjustments against Tyler after a strong first quarter. He admitted the team struggled to get him free once Utah changed their game plan and increased their physicality.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyler"
+        ],
+        "teams": [
+          "MIL",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins explains how the Jazz adjusted their defense to limit Tyler after his strong first quarter performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:33",
+      "summary_phrase": "Taylor Jenkins on the team's struggle to maintain a road mentality",
+      "names_mentioned": [],
+      "excerpt": "We didn't live up to it for sure. We didn't have it.",
+      "quote": "This is all practice. You can't really practice when you're at home. You got to harness what you're doing night in, night out, whether you're at home, you're playing this team, that team. We didn't live up to it for sure. We didn't have it. Obviously, we won the first quarter, but we got our butts kicked the rest of the game. But I even felt in the first quarter it was just like back and forth and back and forth and which team is going to wake up and get after it. They definitely had more of a spark and a jolt.",
+      "verbatim_original_language": "",
+      "start_seconds": 93,
+      "end_seconds": 133,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins on the team's performance after a solid first quarter: We got our butts kicked the rest of the game. He noted that the Jazz clearly had more of a spark and a jolt throughout the night.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins reflects on the team's inability to maintain consistent energy and intensity throughout the entire game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "wezviQgj6k4",
+  "url": "https://www.youtube.com/watch?v=wezviQgj6k4",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-07T00:56:58Z",
+  "duration_seconds": 143,
+  "processed_at": "2026-12-07T01:52:38Z",
+  "run_id": "2026-12-07T0151Z-20utc",
+  "is_one_off": false
+}

@@ -1,0 +1,140 @@
+{
+  "video_title": "Houston Rockets Postgame: Reed Sheppard talks win over Suns",
+  "speakers_seen": [
+    "Reed Sheppard"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Reed Sheppard",
+      "timestamp": "00:09",
+      "summary_phrase": "Reed Sheppard on his defensive focus and growth",
+      "names_mentioned": [],
+      "excerpt": "the more I can pressure and be physical and pick up and guard the better I am",
+      "quote": "It is something that I have obviously had to work on, the defensive part of the game. The more I can pressure and be physical and pick up and guard the better I am, and the better it is for the team. So just trying to be better at that and keep watching film, keep doing stuff with the coaches to keep getting better at that, but just be super aggressive on defense.",
+      "text_blocks": [],
+      "start_seconds": 9,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Reed Sheppard says his focus is on being more physical and aggressive on the defensive end as he continues to work with the coaching staff to improve.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Reed Sheppard discusses his personal defensive development and focus on being physical during the postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Reed Sheppard",
+      "timestamp": "00:48",
+      "summary_phrase": "Reed Sheppard on adjusting to his role with the Rockets",
+      "names_mentioned": [
+        "Marcus",
+        "Fred"
+      ],
+      "excerpt": "everyone's role is a little different this year. Obviously new team, new role, it's going to take a little bit",
+      "quote": "Everyone's role is a little different this year. Obviously new team, new role, it's going to take a little bit and I think we are starting to figure that out. It has been a lot of fun being out there and we just got to keep it rolling.",
+      "text_blocks": [],
+      "start_seconds": 48,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Reed Sheppard on the Rockets adjusting to new roles this season: It is going to take a little bit and I think we are starting to figure that out.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Reed Sheppard comments on the team adjusting to new roles and finding their rhythm early in the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Reed Sheppard",
+      "timestamp": "01:23",
+      "summary_phrase": "Reed Sheppard on the importance of being ready off the bench",
+      "names_mentioned": [],
+      "excerpt": "you don't have two minutes to run up and down to get the feel for the game",
+      "quote": "Checking in and just being ready to go. You don't have two minutes to run up and down to get the feel for the game. You got to be locked in on the bench and when it's your time to go in, be ready.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 100,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Reed Sheppard on the challenge of coming off the bench: You do not have two minutes to run up and down to get the feel for the game. You have to be locked in on the bench and when it is your time to go in, be ready.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Reed Sheppard explains the mindset required to contribute immediately when checking into the game off the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Reed Sheppard",
+      "timestamp": "01:45",
+      "summary_phrase": "Reed Sheppard on the team's energy and chemistry",
+      "names_mentioned": [],
+      "excerpt": "we got a great group of guys on the locker room that really like being with each other",
+      "quote": "Any time you are winning and things are going good, it is amazing. We got a great team, we got a great group of guys on the locker room that really like being with each other and playing with each other on the court. So I keep saying we just got to keep this thing rolling and keep the vibes high.",
+      "text_blocks": [],
+      "start_seconds": 105,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Reed Sheppard on the current Rockets chemistry: We have a great group of guys in the locker room that really like being with each other and playing with each other on the court.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Reed Sheppard praises the locker room chemistry and positive energy following the team's victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "VFO0wiFuzGo",
+  "url": "https://www.youtube.com/watch?v=VFO0wiFuzGo",
+  "channel_team": "Houston Rockets",
+  "published": "2026-12-06T23:42:30Z",
+  "duration_seconds": 127,
+  "processed_at": "2026-12-07T01:52:45Z",
+  "run_id": "2026-12-07T0151Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

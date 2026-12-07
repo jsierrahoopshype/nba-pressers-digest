@@ -1,0 +1,179 @@
+{
+  "video_title": "Head Coach Jordan Ott Postgame Media Availability | 12-6-26",
+  "speakers_seen": [
+    "Jordan Ott"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:41",
+      "summary_phrase": "Dylan's efficiency and competitive spirit in the fourth quarter",
+      "names_mentioned": [
+        "Dylan"
+      ],
+      "excerpt": "He's not scared of any moment, any situation. He wants to go out and play.",
+      "quote": "It's just his compete. He's not scared of any moment, any situation. He wants to go out and play. Obviously in the second half, when you're searching for answers, he never stops playing. That's why we all love him.",
+      "verbatim_original_language": "",
+      "start_seconds": 41,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jordan Ott on Dylan in the fourth quarter: He is not scared of any moment, any situation. He wants to go out and play. When you are searching for answers, he never stops playing.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Head coach Jordan Ott praises Dylan for his competitive spirit and performance during the second half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Ott",
+      "timestamp": "01:07",
+      "summary_phrase": "Assessing the defensive impact of Segun in recent games",
+      "names_mentioned": [
+        "Segun"
+      ],
+      "excerpt": "In the last two games, he dominates the action for them.",
+      "quote": "Give Segun credit. I think the first night we played him, he struggled, especially early in the first half. In the last two games, he dominates the action for them. And then tonight, he just puts you in a bind because once he gets you in the foul trouble, then how physical can you be with him because once he gets the ball below the free throw line, he's really hard to stop.",
+      "verbatim_original_language": "",
+      "start_seconds": 67,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Jordan Ott on the challenge of defending Segun: Once he gets the ball below the free throw line, he is really hard to stop.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Segun"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses the defensive challenges posed by Segun and his physical impact on the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Ott",
+      "timestamp": "02:00",
+      "summary_phrase": "The critical importance of Segun's presence to the team",
+      "names_mentioned": [
+        "Segun"
+      ],
+      "excerpt": "He's too valuable. I don't care how many points he scores, we need him every night.",
+      "quote": "We need him every night. He's too valuable. I don't care how many points he scores, we need him every night. He's a hub, we talked about time and time again last year. His activity offensively helps us move against these guys. A game like tonight, it's hard to play if you can't throw to your five-man because of how physical they are. And then defensively, he is an elite defender, top-10 defensive center. We need him, so whatever it is, we need him every single night.",
+      "verbatim_original_language": "",
+      "start_seconds": 120,
+      "end_seconds": 153,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Jordan Ott calls Segun an elite defender and a top 10 defensive center. He says the team needs him every single night regardless of his scoring output.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Segun"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott emphasizes the importance of Segun to the team's offensive and defensive success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Ott",
+      "timestamp": "02:48",
+      "summary_phrase": "Adjusting the rotation and adding Jamari to the lineup",
+      "names_mentioned": [
+        "Jamari"
+      ],
+      "excerpt": "The big change tonight was we needed some extra ball handling with Jamari.",
+      "quote": "The big change tonight was we needed some extra ball handling with Jamari, and we felt that early. We had a plan going in that we could maybe go to nine guys, but we kind of felt that early that we were going to need that 10th guy, just another guy. They have elite on-ball defenders, so just trying to create someone else out there. We had practiced like that too, so it's just something that we know we can always get to. We have great faith in Jamari, he's put a lot of work in that we know when he goes out there he can really help settle us.",
+      "verbatim_original_language": "",
+      "start_seconds": 168,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jordan Ott explains the decision to expand the rotation to 10 players tonight to add ball handling against elite on ball defenders.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamari"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jordan Ott explains the decision to add Jamari to the rotation to provide extra ball handling.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:28",
+      "summary_phrase": "Postgame message regarding team physicality and defensive execution",
+      "names_mentioned": [],
+      "excerpt": "Three quarters isn't good enough against a team like this.",
+      "quote": "Three quarters isn't good enough against a team like this. Can't wait to get your physicality into the game, both ends. You got to do it with force offensively. They do such a great job of defending to the legal limit like we talk about a lot. And then on the other end, we got to figure out how to continue to defend to the legal limit. And then we're going to have to find some solutions to help our fives. Our fives are young guys, and a night like tonight where they're in foul trouble, we're going to have to be a little bit more creative to find ways to find some solutions.",
+      "verbatim_original_language": "",
+      "start_seconds": 208,
+      "end_seconds": 247,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Jordan Ott says three quarters of effort is not enough against a team like this and admits the coaching staff needs to be more creative to help their young centers stay out of foul trouble.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott reflects on the need for better team physicality and defensive execution following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "eFJHXrppezc",
+  "url": "https://www.youtube.com/watch?v=eFJHXrppezc",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-06T23:56:42Z",
+  "duration_seconds": 247,
+  "processed_at": "2026-12-07T01:52:41Z",
+  "run_id": "2026-12-07T0151Z-20utc",
+  "is_one_off": false
+}

@@ -1,0 +1,223 @@
+{
+  "video_title": "Postgame catch-up with Ace Bailey after the win 👏",
+  "speakers_seen": [
+    "Ace Bailey",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ace Bailey",
+      "speakers": [
+        "Unidentified reporter",
+        "Ace Bailey"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Ace Bailey on Utah Jazz team chemistry and offensive energy",
+      "names_mentioned": [],
+      "excerpt": "just stay together, click together and stay together, have energy.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Ace, what a game, offensive output for the entire team. What worked offensively for not only yourself, but the entire group?"
+        },
+        {
+          "speaker": "Ace Bailey",
+          "text": "Just stay together, click together and stay together, have energy."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 12,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ace Bailey on the Jazz offensive rhythm after the win: Just stay together, click together and stay together, have energy.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Ace Bailey discusses the team offensive performance and energy following a win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ace Bailey",
+      "speakers": [
+        "Unidentified reporter",
+        "Ace Bailey"
+      ],
+      "timestamp": "00:12",
+      "summary_phrase": "Ace Bailey on the importance of offensive rebounding",
+      "names_mentioned": [],
+      "excerpt": "they give us a separate opportunity to score.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You had four offensive rebounds. How important is crashing the glass for your game?"
+        },
+        {
+          "speaker": "Ace Bailey",
+          "text": "Very big. They give us a separate opportunity to score."
+        }
+      ],
+      "start_seconds": 12,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ace Bailey on his focus on the glass: Crashing the boards is very big because they give us a separate opportunity to score.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Ace Bailey explains the importance of offensive rebounding to his game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ace Bailey",
+      "speakers": [
+        "Unidentified reporter",
+        "Ace Bailey"
+      ],
+      "timestamp": "00:21",
+      "summary_phrase": "Ace Bailey on Utah Jazz defensive mentality",
+      "names_mentioned": [],
+      "excerpt": "we all in the NBA so they going to make tough shots, but just make it hard.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "When you look at your game defensively, your matchup, you've worked on it all year, defense. What were you expecting today? What was the mentality going into this one?"
+        },
+        {
+          "speaker": "Ace Bailey",
+          "text": "Just make it difficult. We all in the NBA so they going to make tough shots, but just make it hard."
+        }
+      ],
+      "start_seconds": 21,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ace Bailey on his defensive mentality: We all in the NBA so they going to make tough shots, but just make it hard.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Ace Bailey describes his defensive mentality heading into the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ace Bailey",
+      "speakers": [
+        "Unidentified reporter",
+        "Ace Bailey"
+      ],
+      "timestamp": "00:34",
+      "summary_phrase": "Ace Bailey on catching lobs and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "I got great point guards that's going to find you.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Tell me about the lobs that you caught today. You had a lot of dunks in this one. What was going through your head as you were catching all those lobs?"
+        },
+        {
+          "speaker": "Ace Bailey",
+          "text": "Just keep running. I got great point guards that's going to find you."
+        }
+      ],
+      "start_seconds": 34,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ace Bailey on his big dunk game: Just keep running. I got great point guards that's going to find you.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Ace Bailey discusses his success catching lobs and credits his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ace Bailey",
+      "speakers": [
+        "Unidentified reporter",
+        "Ace Bailey"
+      ],
+      "timestamp": "00:43",
+      "summary_phrase": "Ace Bailey on building momentum for the Lakers game",
+      "names_mentioned": [],
+      "excerpt": "just build on off this win, staying together, staying energetic and just moving on.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How do you use this game heading into the next one against the Lakers?"
+        },
+        {
+          "speaker": "Ace Bailey",
+          "text": "Just build on off this win, staying together, staying energetic and just moving on."
+        }
+      ],
+      "start_seconds": 43,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ace Bailey on the mindset heading into the Lakers game: Just build on off this win, staying together, staying energetic and just moving on.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Ace Bailey talks about maintaining momentum for the upcoming game against the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "VOc3kkl3yfA",
+  "url": "https://www.youtube.com/watch?v=VOc3kkl3yfA",
+  "channel_team": "Utah Jazz",
+  "published": "2026-12-07T01:21:35Z",
+  "duration_seconds": 60,
+  "processed_at": "2026-12-07T01:52:23Z",
+  "run_id": "2026-12-07T0151Z-20utc",
+  "is_one_off": false
+}
