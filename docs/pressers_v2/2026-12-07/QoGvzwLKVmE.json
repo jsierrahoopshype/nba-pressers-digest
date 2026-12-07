@@ -1,0 +1,614 @@
+{
+  "video_title": "Full Denver Nuggets Postgame Media Availability vs. SAC 🎙",
+  "speakers_seen": [
+    "Michael Malone",
+    "Demar Derozan",
+    "Nikola Jokic",
+    "Aaron Gordon",
+    "Ryan Nembhard"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Michael Malone",
+      "timestamp": "00:16",
+      "summary_phrase": "Michael Malone on Nuggets' defensive effort and shooting performance",
+      "names_mentioned": [
+        "Domantas Sabonis"
+      ],
+      "excerpt": "I just like the focus and the attentiveness and you know when you have a couple days",
+      "quote": "I thought the first half we cleaned up some things we really struggled with that they've done well as of late, which is we won some 50-50 balls. For the most part, kept them off the offensive glass. Domantas Sabonis is a really unique player. Eventually he got there in the second half, but I just thought the overall effort in that sense was really good. And to your point, we didn't shoot it well from three, but we shot it. We created it. They were up in pick and rolls. So I don't know, I just like the focus and the attentiveness and you know when you have a couple days to get yourself right, it seemed like it showed in this game.",
+      "start_seconds": 16,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Michael Malone on the Nuggets defensive effort against Sacramento: I thought the first half we cleaned up some things we really struggled with that they have done well as of late, which is we won some 50-50 balls.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Michael Malone discusses the Nuggets' defensive effort and rebounding performance against the Kings.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Michael Malone",
+      "timestamp": "01:17",
+      "summary_phrase": "Michael Malone praises Nikola Jokic's aggressive play",
+      "names_mentioned": [
+        "Nikola Jokic",
+        "Giannis Antetokounmpo",
+        "Joel Embiid"
+      ],
+      "excerpt": "I thought he was aggressive to go on the catch as opposed to wait to see what",
+      "quote": "I thought he was aggressive to go on the catch as opposed to wait to see what they were going to do. And he let the three go early. You know, and his aggressiveness kind of got us going, I thought. You know, on a night, to everybody's point, where maybe we didn't shoot it well, his 23 attempts from the field and still get the 10 assists is a great thing to see because, you know, when you struggle offensively like we have sometimes, guys have to change how they play. Not like it's a new thing that he never shoots, the guy shoots all the time. But I think he felt the urgency to be aggressive. So yeah, it was really good to see. And defensively, I thought he was really good when we were up, like he always is.",
+      "start_seconds": 77,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Michael Malone on Nikola Jokic: I think he felt the urgency to be aggressive. And defensively, I thought he was really good when we were up, like he always is.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Michael Malone praises Nikola Jokic for his aggressive offensive play and defensive focus during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Michael Malone",
+      "timestamp": "02:17",
+      "summary_phrase": "Michael Malone on Jamal Murray's injury status",
+      "names_mentioned": [
+        "Jamal Murray"
+      ],
+      "excerpt": "He was just happy that we won. Always says he's fine, but I don't know.",
+      "quote": "There's not because I can never tell with him. We came in after the game, he was just happy that we won. Always says he's fine, but I don't know. We'll see. Obviously, I didn't see the replay of the fan and I heard the reaction. I need to go back and see it, but I think all of us in here know that he's tweaked his ankles a lot. Hoping for the best-case scenario. And on top of that, having these two days in between the next game, too, is obviously a blessing as opposed to going into a back-to-back.",
+      "start_seconds": 137,
+      "end_seconds": 176,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Michael Malone on Jamal Murray injury: I can never tell with him. He always says he is fine, but I do not know. We will see. Hoping for the best-case scenario.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamal Murray"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Michael Malone addresses the status of Jamal Murray after he appeared to tweak his ankle during the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Michael Malone",
+      "timestamp": "03:06",
+      "summary_phrase": "Michael Malone on Christian Braun's performance and energy",
+      "names_mentioned": [
+        "Christian Braun"
+      ],
+      "excerpt": "I thought his burst and his pace tonight was different. He really got up and down",
+      "quote": "I thought his burst and his pace tonight was different. He really got up and down and changed ends. You know, sometimes when you change the guys' minutes night to night, you're just kind of reading the flow of the game for the team and for them individually and where they're at. But I liked it. I thought he was attacking the basket early. He got ahead of the ball. We talked about that the last couple of days. It seems like we've all been running at the same level in transition, and I think people on the rim, if you're not on the rim, you're not in the corners, you have to get ahead of Nikola Jokic so he can advance it to you. We can flatten out the defense, and beyond that, allows him to have a chance to attack, be physical, and get to the line.",
+      "start_seconds": 186,
+      "end_seconds": 243,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Michael Malone on Christian Braun: I thought his burst and his pace tonight was different. He really got up and down and changed ends.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Christian Braun",
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Michael Malone explains the importance of Christian Braun's pace and positioning to facilitate transition play with Nikola Jokic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Michael Malone",
+      "timestamp": "04:27",
+      "summary_phrase": "Michael Malone on Aaron Gordon's impact and rebounding",
+      "names_mentioned": [
+        "Aaron Gordon",
+        "Nikola Jokic"
+      ],
+      "excerpt": "His thrust on the rim, the four offensive rebounds is really good to see.",
+      "quote": "His thrust on the rim, the four offensive rebounds is really good to see. You know, if they're bringing secondary bodies, if they're up in pick and roll, that means the rotations are coming from the low man. That unleashes his body to really go at people. And I just, he had the four assists. He just played a good floor game tonight. Good activity defensively. And again, I just think it's, he just has to stay patient with this. And if he can do what he did tonight and affect the game with his size and versatility, then the numbers don't matter because they lead to winning.",
+      "start_seconds": 267,
+      "end_seconds": 309,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Michael Malone on Aaron Gordon: If he can do what he did tonight and affect the game with his size and versatility, then the numbers do not matter because they lead to winning.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Michael Malone highlights Aaron Gordon's impact on the game through his rebounding and versatile play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Michael Malone",
+      "timestamp": "05:55",
+      "summary_phrase": "Michael Malone on Ryan Nembhard's late-game impact",
+      "names_mentioned": [
+        "Ryan Nembhard",
+        "Jamal Murray"
+      ],
+      "excerpt": "Ryan Nembhard to finish the game in a really tough situation where we haven't won a game",
+      "quote": "Ryan Nembhard to finish the game in a really tough situation where we haven't won a game in a week. Jamal Murray goes down, our All-Star point guard, and Ryan makes a huge three. He orchestrated the offense. He got in the split game, got a layup. So just proud of all those guys that played off the bench tonight, just good activity.",
+      "start_seconds": 355,
+      "end_seconds": 379,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Michael Malone on Ryan Nembhard stepping up: Jamal Murray goes down, our All-Star point guard, and Ryan makes a huge three. He orchestrated the offense. Just proud of all those guys that played off the bench tonight.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ryan Nembhard",
+          "Jamal Murray"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Michael Malone commends Ryan Nembhard for stepping up and executing in the final minutes after Jamal Murray left the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Michael Malone",
+      "timestamp": "06:48",
+      "summary_phrase": "Michael Malone on Nikola Jokic's hustle play",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "What that made me think of is that we're not dead and our guys care a lot.",
+      "quote": "What that made me think of is that we're not dead and our guys care a lot. And I think whatever people say, our three-time MVP is very locked in with this team. And you know, he wants to win, our guys want to win, they're not satisfied with the way they've played as of late. But yeah, this team is very locked in with each other and I think that's the most important thing is what's in that room, the doors are closed and we're talking and having honest conversations and that's one of our leaders.",
+      "start_seconds": 408,
+      "end_seconds": 445,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Michael Malone on the Nuggets locker room: This team is very locked in with each other and I think that is the most important thing is what is in that room, the doors are closed and we are talking and having honest conversations.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Michael Malone defends the team's commitment and Nikola Jokic's leadership following recent internal discussions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Demar Derozan",
+      "timestamp": "07:52",
+      "summary_phrase": "Demar Derozan on team's rebounding and defensive effort",
+      "names_mentioned": [],
+      "excerpt": "We rebounded the ball. We took care of the ball a little bit.",
+      "quote": "We rebounded the ball. We took care of the ball a little bit. It was a little bit more aggressive defensively. You know, I think we just went out there and kind of, you know, we just kind of just played together. Had a little fun, you know, last couple, you know, week or so kind of being rough. You know, we just want to come out today and just, you know, kind of just have fun, you know, get back to just being ourself, you know, and I think that's what we did.",
+      "start_seconds": 472,
+      "end_seconds": 508,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Demar Derozan on the team performance: We just want to come out today and just kind of just have fun, get back to just being ourself.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Demar Derozan reflects on the team's improved defensive aggression and collective effort in their recent victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Demar Derozan",
+      "timestamp": "08:25",
+      "summary_phrase": "Demar Derozan on team's recent internal discussions",
+      "names_mentioned": [],
+      "excerpt": "There was a lot of discussions, you know, a lot of ups and downs, a lot of frustrations.",
+      "quote": "There was a lot of discussions, you know, a lot of ups and downs, a lot of frustrations, obviously. You know, you have those conversations, you know, when it, when it get rough, when you hit any type of adversity playing basketball individually and team-wise, ways that we, you know, not up to our standards. So, you know, we just a lot of conversations, you know, we had a great day of practice the other day, really got after it. You know, I think that was helpful. So, you know, we were out there today and just try to put it all together.",
+      "start_seconds": 505,
+      "end_seconds": 545,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Demar Derozan on recent team struggles: There was a lot of discussions, a lot of ups and downs, a lot of frustrations, obviously. You have those conversations when it gets rough.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Demar Derozan describes how the team addressed recent frustrations through open communication and intense practice sessions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Demar Derozan",
+      "timestamp": "09:04",
+      "summary_phrase": "Demar Derozan on team's focus on transition play",
+      "names_mentioned": [],
+      "excerpt": "That was the focus the last couple days for practice, you know, just getting out and playing",
+      "quote": "That was the focus the last couple days for practice, you know, just getting out and playing in transition, kicking the ball up. You know, we drilled that a couple times, um, this week and, you know, we try to translate that over to the game and, you know, it worked out well for us.",
+      "start_seconds": 544,
+      "end_seconds": 565,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Demar Derozan on transition play: That was the focus the last couple days for practice, just getting out and playing in transition, kicking the ball up.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Demar Derozan explains that the team focused on improving their transition play during practice leading up to the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Demar Derozan",
+      "timestamp": "11:06",
+      "summary_phrase": "Demar Derozan praises Ryan Nembhard's impact",
+      "names_mentioned": [
+        "Ryan Nembhard"
+      ],
+      "excerpt": "I always been a fan of Ryan, you know, the confidence that he has, the aggressiveness that",
+      "quote": "I always been a fan of Ryan, you know, the confidence that he has, the aggressiveness that he play, uh, played with, you know, his IQ. You know, he don't, he play like he's 6'5, you know, um, so that's big, you know, you can just see it in his toughness on both ends. You know, he bring a spark and energy out there, um, when he on the floor.",
+      "start_seconds": 666,
+      "end_seconds": 693,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Demar Derozan on Ryan Nembhard: I always been a fan of Ryan, the confidence that he has, the aggressiveness that he played with. He plays like he is 6'5.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ryan Nembhard"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Demar Derozan expresses his admiration for Ryan Nembhard's toughness and confidence on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Nikola Jokic",
+      "timestamp": "12:44",
+      "summary_phrase": "Nikola Jokic on team's need to stop talking and start playing",
+      "names_mentioned": [],
+      "excerpt": "I think we need to stop talking and doing it. I think that's the",
+      "quote": "I think we need to stop talking and doing it. I think that's the, I think we were talking so much and that in one moment you just need to start doing it, whatever that is. So I think we did a step forward in that sense and I think we kind of did it today, this night actually.",
+      "start_seconds": 764,
+      "end_seconds": 787,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Nikola Jokic on the team: I think we need to stop talking and doing it. I think that is the, I think we were talking so much and that in one moment you just need to start doing it.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic emphasizes the need for the team to stop talking about their issues and start executing on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Nikola Jokic",
+      "timestamp": "13:12",
+      "summary_phrase": "Nikola Jokic on team's aggressive shooting and rebounding",
+      "names_mentioned": [],
+      "excerpt": "I think we were aggressive shooting the ball. And I mean we had like 51% from the field",
+      "quote": "I think we were aggressive shooting the ball. And I mean we had like 51% from the field, that helps. I think we rebound well. We didn't have much turnovers, that helps too of course.",
+      "start_seconds": 792,
+      "end_seconds": 805,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Nikola Jokic on the win: I think we were aggressive shooting the ball. We had like 51% from the field, that helps. I think we rebound well.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic identifies aggressive shooting and ball security as key factors in the team's offensive success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Nikola Jokic",
+      "timestamp": "13:43",
+      "summary_phrase": "Nikola Jokic on Demar Derozan's aggressive play",
+      "names_mentioned": [
+        "Demar Derozan"
+      ],
+      "excerpt": "He's doing every night, you know, in this league it depends are you going to make shot",
+      "quote": "He's doing every night, you know, in this league it depends are you going to make shot or miss shot and that's how people see you I think and I think he's there every night. Sometimes he may miss shot, sometimes he makes, you know, but I think his presence, he's present and he's doing a good job of slowing us down and getting to his spot, you know, so putting the defense pressure on him and trying to get the guys open.",
+      "start_seconds": 823,
+      "end_seconds": 855,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Nikola Jokic on Demar Derozan: I think his presence, he is present and he is doing a good job of slowing us down and getting to his spot.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Demar Derozan"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic discusses the consistent impact Demar Derozan has on the game regardless of his shooting performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Nikola Jokic",
+      "timestamp": "16:07",
+      "summary_phrase": "Nikola Jokic on team's screening and physical play",
+      "names_mentioned": [],
+      "excerpt": "The guys were setting screens, pushing and they like creating creating those little angles",
+      "quote": "The guys were setting screens, pushing and they like creating creating those little angles, those little advantages that we are that we are playing that we are using last seven years. So the the screening, pushing and physicality was there.",
+      "start_seconds": 967,
+      "end_seconds": 982,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nikola Jokic on team physicality: The guys were setting screens, pushing and they like creating those little angles, those little advantages that we are using last seven years.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic credits the team's physicality and screening execution for creating scoring opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Aaron Gordon",
+      "timestamp": "17:53",
+      "summary_phrase": "Aaron Gordon on team's preparation and transition play",
+      "names_mentioned": [],
+      "excerpt": "It was great. I think we came into this game prepared, so it was nice.",
+      "quote": "It was great. I think we came into this game prepared, so it was nice. Uh, to see some translation from practice to the game.",
+      "start_seconds": 1073,
+      "end_seconds": 1083,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Aaron Gordon on preparation: It was great. I think we came into this game prepared, so it was nice to see some translation from practice to the game.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Aaron Gordon notes that the team successfully translated their practice preparation into game performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Aaron Gordon",
+      "timestamp": "18:22",
+      "summary_phrase": "Aaron Gordon on team's defensive engagement and resilience",
+      "names_mentioned": [],
+      "excerpt": "We were just engaged, you know, and I think we were resilient to turnovers and",
+      "quote": "We were just engaged, you know, and I think we were resilient to turnovers and I think that was a big part of it.",
+      "start_seconds": 1102,
+      "end_seconds": 1111,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Aaron Gordon on defense: We were just engaged, and I think we were resilient to turnovers and I think that was a big part of it.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Aaron Gordon attributes the team's success to their defensive engagement and resilience against turnovers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Aaron Gordon",
+      "timestamp": "18:45",
+      "summary_phrase": "Aaron Gordon on the importance of team communication",
+      "names_mentioned": [],
+      "excerpt": "I think it's just about communicating a little bit more with each other and that's really what",
+      "quote": "I think it's just about communicating a little bit more with each other and that's really what it comes down to. It was just imploring guys to just continue to talk to each other and grow, grow as a team.",
+      "start_seconds": 1125,
+      "end_seconds": 1140,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Aaron Gordon on communication: I think it is just about communicating a little bit more with each other and that is really what it comes down to.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Aaron Gordon highlights the importance of constant communication for the team's growth.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Ryan Nembhard",
+      "timestamp": "19:05",
+      "summary_phrase": "Ryan Nembhard on team's improved effort and defensive connection",
+      "names_mentioned": [],
+      "excerpt": "We talked about it in practice, had a couple days to clean a bunch of stuff up",
+      "quote": "We talked about it in practice, had a couple days to clean a bunch of stuff up and, um, better effort out there tonight for sure. I think just being connected, um, having each other's back, covering up for each other, um, following the game plan. Um, but yeah, being connected is the biggest part, physicality as well.",
+      "start_seconds": 1145,
+      "end_seconds": 1167,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ryan Nembhard on team effort: I think just being connected, having each other's back, covering up for each other, following the game plan. Being connected is the biggest part.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Ryan Nembhard discusses the team's focus on connection and physicality following their recent practice sessions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 20,
+      "speaker": "Ryan Nembhard",
+      "timestamp": "19:38",
+      "summary_phrase": "Ryan Nembhard on maintaining aggression and team success",
+      "names_mentioned": [
+        "Demar Derozan",
+        "Nikola Jokic"
+      ],
+      "excerpt": "Just continue to be aggressive in my minutes. Obviously Demar is a huge part of our success",
+      "quote": "Just continue to be aggressive in my minutes. Obviously Demar is a huge part of our success and what we do. Just try to come in and continue what we had going. Play with Nikola Jokic. Uh, we know what we're doing offensively, so yeah.",
+      "start_seconds": 1178,
+      "end_seconds": 1195,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ryan Nembhard on his role: Just continue to be aggressive in my minutes. Obviously Demar is a huge part of our success and what we do. Just try to come in and continue what we had going.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Demar Derozan",
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Ryan Nembhard discusses his role in maintaining the team's offensive momentum while playing alongside Nikola Jokic and Demar Derozan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "QoGvzwLKVmE",
+  "url": "https://www.youtube.com/watch?v=QoGvzwLKVmE",
+  "channel_team": "Denver Nuggets",
+  "published": "2026-12-07T06:28:40Z",
+  "duration_seconds": 1293,
+  "processed_at": "2026-12-07T07:02:27Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}
