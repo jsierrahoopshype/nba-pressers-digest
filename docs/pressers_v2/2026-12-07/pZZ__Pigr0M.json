@@ -1,0 +1,122 @@
+{
+  "video_title": "Mike Woodson reflects on first game as Kings’ interim coach | NBC Sports California",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "speakers": [
+        "Unidentified speaker",
+        "Mike Woodson"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Mike Woodson on Sacramento Kings' second-half performance",
+      "names_mentioned": [],
+      "excerpt": "I thought the second half we competed. I mean you hold that team to 57 points.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Hey coach, how's it going? So, not the result we wanted tonight, but what are some positive things that you can take into the next few days of practice?"
+        },
+        {
+          "speaker": "Mike Woodson",
+          "text": "I thought the second half we competed. I mean you hold that team to 57 points. We scored 64 points in the second half and did some pretty good things. I just got to help us more offensively. You know, I thought we struggled early, couldn't make shots, and that led to us playing bad defense."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson says the Kings competed well in the second half but admits he needs to help the team more offensively after a slow start tonight.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson reflects on his first game as interim coach and discusses the team's second-half performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:33",
+      "summary_phrase": "Mike Woodson on defensive lapses and rebounding issues",
+      "names_mentioned": [],
+      "excerpt": "I think we cut it to nine, I believe it was, where we gave up two offensive rebounds.",
+      "quote": "I think we cut it to nine, I believe it was, where we gave up two offensive rebounds and led to threes, which were backbreakers. On the road, you got to almost be perfect when you play, when you talk about winning on the road.",
+      "start_seconds": 33,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson points to those two offensive rebounds that led to threes as the backbreakers tonight saying you have to be almost perfect to win on the road.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses defensive lapses and rebounding issues that occurred during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:54",
+      "summary_phrase": "Mike Woodson on upcoming practice and team health",
+      "names_mentioned": [],
+      "excerpt": "We'll have two aggressive practices the next two days in terms of trying to put some things in.",
+      "quote": "We got some practice time, so we're a little banged up a little bit, but tomorrow will be kind of a treatment day and guys getting shots. And then we'll have two aggressive practices the next two days in terms of trying to put some things in offensively, but and then cleaning up our defense even more.",
+      "start_seconds": 54,
+      "end_seconds": 76,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson says the Kings are a little banged up right now and will use the next two days for aggressive practices to clean up both ends of the floor.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mike Woodson outlines the team's upcoming practice schedule and mentions that some players are dealing with minor injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "pZZ__Pigr0M",
+  "url": "https://www.youtube.com/watch?v=pZZ__Pigr0M",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-07T05:35:16Z",
+  "duration_seconds": 79,
+  "processed_at": "2026-12-07T06:10:08Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

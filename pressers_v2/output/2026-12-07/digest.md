@@ -52,7 +52,17 @@ From: [Bones Hyland Postgame Interview With Sean Dorcellus \| 12.06.26](https://
 
 <small>[Clip it](presserclips://clip?v=KdLK2_OSkXg&t=26&q=2) · [Send to Slack](presserclips://clip?v=KdLK2_OSkXg&t=26&q=2&slack=1)</small>
 
-**6. Trey Lyles — "We wanted the ball in Rudy's hands, we trust him in at the end of the game." — Trey Lyles on the team's trust in Rudy Gobert** [00:10](https://www.youtube.com/watch?v=9iIbBf9vzSQ&t=10s)
+**6. Norman Powell — "I thought I had too many defensive breakdowns, especially on Trae Young." — Norman Powell on defensive breakdowns against Trae Young** [02:09](https://www.youtube.com/watch?v=33LamNCdxeY&t=129s)
+
+Norman Powell: "Defensively, I thought I had too many defensive breakdowns, especially on **Trae Young**. I let him be a big factor in the game. We had some miscommunications on some of the pick-and-roll stuff, but I think we got to do a better job of upping the physicality at the end of the game."
+
+[https://www.youtube.com/watch?v=33LamNCdxeY&t=129s](https://www.youtube.com/watch?v=33LamNCdxeY&t=129s)
+
+From: [Postgame Interviews \| Dec. 6, 2026 \| LA Clippers](https://www.youtube.com/watch?v=33LamNCdxeY) · *LA Clippers*
+
+<small>[Clip it](presserclips://clip?v=33LamNCdxeY&t=129&q=5) · [Send to Slack](presserclips://clip?v=33LamNCdxeY&t=129&q=5&slack=1)</small>
+
+**7. Trey Lyles — "We wanted the ball in Rudy's hands, we trust him in at the end of the game." — Trey Lyles on the team's trust in Rudy Gobert** [00:10](https://www.youtube.com/watch?v=9iIbBf9vzSQ&t=10s)
 
 **Alan Horton:** "That play, was that drawn up in the huddle? It looked like it was a well-executed play."
 
@@ -64,7 +74,7 @@ From: [Trey Lyles Postgame Interview With Alan Horton \| 12.06.26](https://www.y
 
 <small>[Clip it](presserclips://clip?v=9iIbBf9vzSQ&t=10&q=1) · [Send to Slack](presserclips://clip?v=9iIbBf9vzSQ&t=10&q=1&slack=1)</small>
 
-**7. Rudy Gobert — "It's not easy to get outside of the league and then to come back and have an important role." — Rudy Gobert on Jaden McDaniels' growth and value** [02:56](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=176s)
+**8. Rudy Gobert — "It's not easy to get outside of the league and then to come back and have an important role." — Rudy Gobert on Jaden McDaniels' growth and value** [02:56](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=176s)
 
 **Unidentified speaker:** "Jaden was telling us just like kind of what it means for him to go through what he's gone through and then to be in the starting lineup and 17 and 10, just what do you think it meant for him and says about the value that he has to this group that he kind of came through in that spot for you guys?"
 
@@ -76,7 +86,7 @@ From: [“I Thought We Did Great.” \| Rudy Gobert Postgame Sound \| 12.06.26](
 
 <small>[Clip it](presserclips://clip?v=A-w1F7gGBsc&t=176&q=5) · [Send to Slack](presserclips://clip?v=A-w1F7gGBsc&t=176&q=5&slack=1)</small>
 
-**8. Walker Kessler — "To have them both on the team makes our offense really tough to guard." — Walker Kessler on the offensive impact of playing with Luka Doncic and Austin Reaves** [14:02](https://www.youtube.com/watch?v=gOAsFdduz30&t=842s)
+**9. Walker Kessler — "To have them both on the team makes our offense really tough to guard." — Walker Kessler on the offensive impact of playing with Luka Doncic and Austin Reaves** [14:02](https://www.youtube.com/watch?v=gOAsFdduz30&t=842s)
 
 Walker Kessler: "He is a great player, he is a competitor, he is a winner, someone that does whatever it takes to win. I think he is such a skilled player and obviously **Luka** is **Luka**, but **Austin** is really, really good too. In any other team, he would probably be the one-man army. To have them both on the team makes our offense really tough to guard."
 
@@ -84,7 +94,7 @@ Walker Kessler: "He is a great player, he is a competitor, he is a winner, someo
 
 From: [Lakers vs Thunder \| Postgame Interviews x Highlights: December 6, 2026](https://www.youtube.com/watch?v=gOAsFdduz30) · *Los Angeles Lakers*
 
-**9. Jonathan Kuminga — "It all started with Bones and Rudy being very poised in our pick-and-roll." — Jonathan Kuminga on the importance of Rudy Gobert's playmaking** [00:05](https://www.youtube.com/watch?v=rxmBVL56vos&t=5s)
+**10. Jonathan Kuminga — "It all started with Bones and Rudy being very poised in our pick-and-roll." — Jonathan Kuminga on the importance of Rudy Gobert's playmaking** [00:05](https://www.youtube.com/watch?v=rxmBVL56vos&t=5s)
 
 Jonathan Kuminga: "It all started with Bones and Rudy being very poised in our pick-and-roll. It was all over him, and just him staying poised and making that play, and then Rudy making one of the best passes. So, I think it started with those two. Without those two and us not picking well and being poised, we wouldn't get the ball."
 
@@ -94,7 +104,7 @@ From: [“The Confidence Is Very High.” \| Jonathan Kuminga Postgame Sound \| 
 
 <small>[Clip it](presserclips://clip?v=rxmBVL56vos&t=5&q=1) · [Send to Slack](presserclips://clip?v=rxmBVL56vos&t=5&q=1&slack=1)</small>
 
-**10. Franz Wagner — "I think on the perimeter, there's a little bit more clarity for me in terms of how I want to attack." — Franz Wagner on his growth as a perimeter attacker** [04:06](https://www.youtube.com/watch?v=13-X2KU2aGo&t=246s)
+**11. Franz Wagner — "I think on the perimeter, there's a little bit more clarity for me in terms of how I want to attack." — Franz Wagner on his growth as a perimeter attacker** [04:06](https://www.youtube.com/watch?v=13-X2KU2aGo&t=246s)
 
 Franz Wagner: "I think on the perimeter, there's a little bit more clarity for me in terms of how I want to attack. I think my ability to attack from the perimeter has gotten a little bit better, and now kind of figured out some spots on the court that I want to get to, and I think the way we're playing fits that style really well."
 
@@ -183,6 +193,62 @@ Goga Bitadze: "Me and Wendell in the paint, I think it's lethal. He's a great ri
 [https://www.youtube.com/watch?v=13-X2KU2aGo&t=403s](https://www.youtube.com/watch?v=13-X2KU2aGo&t=403s)
 
 <small>[Clip it](presserclips://clip?v=13-X2KU2aGo&t=403&q=9) · [Send to Slack](presserclips://clip?v=13-X2KU2aGo&t=403&q=9&slack=1)</small>
+
+---
+
+## Postgame Interviews | Dec. 6, 2026 | LA Clippers — *LA Clippers*
+
+Source: [https://www.youtube.com/watch?v=33LamNCdxeY](https://www.youtube.com/watch?v=33LamNCdxeY)
+
+_Speakers identified: Tyronn Lue, Norman Powell_
+
+**1. Tyronn Lue — "We gave up two dunks down the stretch to win the game." — Tyronn Lue on the Clippers' late-game defensive lapses** [00:06](https://www.youtube.com/watch?v=33LamNCdxeY&t=6s)
+
+Tyronn Lue: "We gave up two dunks down the stretch to win the game. Like you said, we made some mistakes. 24 turnovers on the road is hard to overcome. We have been talking about that, but still having a chance to win the game down the stretch, like you said, we gave up two dunks to lose the game, so we got to be better than that."
+
+[https://www.youtube.com/watch?v=33LamNCdxeY&t=6s](https://www.youtube.com/watch?v=33LamNCdxeY&t=6s)
+
+<small>[Clip it](presserclips://clip?v=33LamNCdxeY&t=6&q=1) · [Send to Slack](presserclips://clip?v=33LamNCdxeY&t=6&q=1&slack=1)</small>
+
+**2. Tyronn Lue — "Just the careless turnovers, like rebounding the ball, we turn it over, outlet pass, we turn it over." — Tyronn Lue on the Clippers' careless turnovers** [00:26](https://www.youtube.com/watch?v=33LamNCdxeY&t=26s)
+
+Tyronn Lue: "Just the careless turnovers, like rebounding the ball, we turn it over, outlet pass, we turn it over. Just dribbling up, fumbling out of bounds, easy just swing passes going through our hands, things like that. It is just hard to overcome, especially when you are struggling, being on the road. Both things are just hard to overcome."
+
+[https://www.youtube.com/watch?v=33LamNCdxeY&t=26s](https://www.youtube.com/watch?v=33LamNCdxeY&t=26s)
+
+<small>[Clip it](presserclips://clip?v=33LamNCdxeY&t=26&q=2) · [Send to Slack](presserclips://clip?v=33LamNCdxeY&t=26&q=2&slack=1)</small>
+
+**3. Tyronn Lue — "Able to attack, get to his spots early." — Tyronn Lue on Brandon Boston Jr.'s performance** [01:02](https://www.youtube.com/watch?v=33LamNCdxeY&t=62s)
+
+Tyronn Lue: "I liked it a lot. Able to attack, get to his spots early. And so yeah, we were able to put some things in and they kind of worked, but 24 turnovers, like I said, just it is just too hard. It is just too hard to overcome, and especially on the road. So we got to be better with that."
+
+[https://www.youtube.com/watch?v=33LamNCdxeY&t=62s](https://www.youtube.com/watch?v=33LamNCdxeY&t=62s)
+
+<small>[Clip it](presserclips://clip?v=33LamNCdxeY&t=62&q=3) · [Send to Slack](presserclips://clip?v=33LamNCdxeY&t=62&q=3&slack=1)</small>
+
+**4. Tyronn Lue — "Continue to just keep working on execution, our spacing, understand our spots where we need to be." — Tyronn Lue on the team's focus for upcoming practices** [01:32](https://www.youtube.com/watch?v=33LamNCdxeY&t=92s)
+
+Tyronn Lue: "Continue to just keep working on execution, our spacing, understand our spots where we need to be at on the floor. And defensively, just clean up some things defensively, not making mistakes down the stretch."
+
+[https://www.youtube.com/watch?v=33LamNCdxeY&t=92s](https://www.youtube.com/watch?v=33LamNCdxeY&t=92s)
+
+<small>[Clip it](presserclips://clip?v=33LamNCdxeY&t=92&q=4) · [Send to Slack](presserclips://clip?v=33LamNCdxeY&t=92&q=4&slack=1)</small>
+
+**5. Norman Powell — "I thought I had too many defensive breakdowns, especially on Trae Young." — Norman Powell on defensive breakdowns against Trae Young** [02:09](https://www.youtube.com/watch?v=33LamNCdxeY&t=129s)
+
+Norman Powell: "Defensively, I thought I had too many defensive breakdowns, especially on **Trae Young**. I let him be a big factor in the game. We had some miscommunications on some of the pick-and-roll stuff, but I think we got to do a better job of upping the physicality at the end of the game."
+
+[https://www.youtube.com/watch?v=33LamNCdxeY&t=129s](https://www.youtube.com/watch?v=33LamNCdxeY&t=129s)
+
+<small>[Clip it](presserclips://clip?v=33LamNCdxeY&t=129&q=5) · [Send to Slack](presserclips://clip?v=33LamNCdxeY&t=129&q=5&slack=1)</small>
+
+**6. Norman Powell — "We are still building chemistry, still trying to figure out how people can be the best on the floor." — Norman Powell on the Clippers' chemistry development** [02:49](https://www.youtube.com/watch?v=33LamNCdxeY&t=169s)
+
+Norman Powell: "We are still building chemistry, still trying to figure out how people can be the best on the floor. We are still building some defensive stuff, so you know, it is going to be a process, but we will figure it out."
+
+[https://www.youtube.com/watch?v=33LamNCdxeY&t=169s](https://www.youtube.com/watch?v=33LamNCdxeY&t=169s)
+
+<small>[Clip it](presserclips://clip?v=33LamNCdxeY&t=169&q=6) · [Send to Slack](presserclips://clip?v=33LamNCdxeY&t=169&q=6&slack=1)</small>
 
 ---
 
@@ -849,6 +915,34 @@ Peyton Watson: "I think it's difficult because you never want to be the person t
 [https://www.youtube.com/watch?v=ovYN3qMmVNw&t=942s](https://www.youtube.com/watch?v=ovYN3qMmVNw&t=942s)
 
 <small>[Clip it](presserclips://clip?v=ovYN3qMmVNw&t=942&q=15) · [Send to Slack](presserclips://clip?v=ovYN3qMmVNw&t=942&q=15&slack=1)</small>
+
+---
+
+## Mike Woodson reflects on first game as Kings’ interim coach | NBC Sports California — *Sacramento Kings*
+
+Source: [https://www.youtube.com/watch?v=pZZ__Pigr0M](https://www.youtube.com/watch?v=pZZ__Pigr0M)
+
+_Speakers identified: Unidentified speaker, Mike Woodson_
+
+**1. Mike Woodson — "I thought the second half we competed. I mean you hold that team to 57 points." — Mike Woodson on Sacramento Kings' second-half performance** [00:00](https://www.youtube.com/watch?v=pZZ__Pigr0M&t=0s)
+
+**Unidentified speaker:** "Hey coach, how's it going? So, not the result we wanted tonight, but what are some positive things that you can take into the next few days of practice?"
+
+**Mike Woodson:** "I thought the second half we competed. I mean you hold that team to 57 points. We scored 64 points in the second half and did some pretty good things. I just got to help us more offensively. You know, I thought we struggled early, couldn't make shots, and that led to us playing bad defense."
+
+[https://www.youtube.com/watch?v=pZZ__Pigr0M&t=0s](https://www.youtube.com/watch?v=pZZ__Pigr0M&t=0s)
+
+**2. Mike Woodson — "I think we cut it to nine, I believe it was, where we gave up two offensive rebounds." — Mike Woodson on defensive lapses and rebounding issues** [00:33](https://www.youtube.com/watch?v=pZZ__Pigr0M&t=33s)
+
+Mike Woodson: "I think we cut it to nine, I believe it was, where we gave up two offensive rebounds and led to threes, which were backbreakers. On the road, you got to almost be perfect when you play, when you talk about winning on the road."
+
+[https://www.youtube.com/watch?v=pZZ__Pigr0M&t=33s](https://www.youtube.com/watch?v=pZZ__Pigr0M&t=33s)
+
+**3. Mike Woodson — "We'll have two aggressive practices the next two days in terms of trying to put some things in." — Mike Woodson on upcoming practice and team health** [00:54](https://www.youtube.com/watch?v=pZZ__Pigr0M&t=54s)
+
+Mike Woodson: "We got some practice time, so we're a little banged up a little bit, but tomorrow will be kind of a treatment day and guys getting shots. And then we'll have two aggressive practices the next two days in terms of trying to put some things in offensively, but and then cleaning up our defense even more."
+
+[https://www.youtube.com/watch?v=pZZ__Pigr0M&t=54s](https://www.youtube.com/watch?v=pZZ__Pigr0M&t=54s)
 
 ---
 

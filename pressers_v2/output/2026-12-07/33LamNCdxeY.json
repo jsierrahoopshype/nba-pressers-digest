@@ -1,0 +1,201 @@
+{
+  "video_title": "Postgame Interviews | Dec. 6, 2026 | LA Clippers",
+  "speakers_seen": [
+    "Tyronn Lue",
+    "Norman Powell"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:06",
+      "summary_phrase": "Tyronn Lue on the Clippers' late-game defensive lapses",
+      "names_mentioned": [],
+      "excerpt": "We gave up two dunks down the stretch to win the game.",
+      "quote": "We gave up two dunks down the stretch to win the game. Like you said, we made some mistakes. 24 turnovers on the road is hard to overcome. We have been talking about that, but still having a chance to win the game down the stretch, like you said, we gave up two dunks to lose the game, so we got to be better than that.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tyronn Lue says the Clippers have to be better after giving up two late dunks and committing 24 turnovers in their road loss. He noted that giving up those easy baskets down the stretch was the difference in the game.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue discusses the team's defensive errors and high turnover count during a postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:26",
+      "summary_phrase": "Tyronn Lue on the Clippers' careless turnovers",
+      "names_mentioned": [],
+      "excerpt": "Just the careless turnovers, like rebounding the ball, we turn it over, outlet pass, we turn it over.",
+      "quote": "Just the careless turnovers, like rebounding the ball, we turn it over, outlet pass, we turn it over. Just dribbling up, fumbling out of bounds, easy just swing passes going through our hands, things like that. It is just hard to overcome, especially when you are struggling, being on the road. Both things are just hard to overcome.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyronn Lue calls out the careless turnovers that plagued the Clippers tonight. From fumbling the ball out of bounds to missed outlet passes, he says it is hard to overcome those mistakes on the road.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue explains the specific types of careless turnovers that hindered the team's performance on the road.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyronn Lue",
+      "timestamp": "01:02",
+      "summary_phrase": "Tyronn Lue on Brandon Boston Jr.'s performance",
+      "names_mentioned": [
+        "Brandon Boston Jr."
+      ],
+      "excerpt": "Able to attack, get to his spots early.",
+      "quote": "I liked it a lot. Able to attack, get to his spots early. And so yeah, we were able to put some things in and they kind of worked, but 24 turnovers, like I said, just it is just too hard. It is just too hard to overcome, and especially on the road. So we got to be better with that.",
+      "text_blocks": [],
+      "start_seconds": 62,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tyronn Lue liked what he saw from Brandon Boston Jr. tonight, noting he was able to attack and get to his spots early despite the team's overall struggles with ball security.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Brandon Boston Jr."
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue evaluates the individual performance of Brandon Boston Jr. following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyronn Lue",
+      "timestamp": "01:32",
+      "summary_phrase": "Tyronn Lue on the team's focus for upcoming practices",
+      "names_mentioned": [],
+      "excerpt": "Continue to just keep working on execution, our spacing, understand our spots where we need to be.",
+      "quote": "Continue to just keep working on execution, our spacing, understand our spots where we need to be at on the floor. And defensively, just clean up some things defensively, not making mistakes down the stretch.",
+      "text_blocks": [],
+      "start_seconds": 92,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Tyronn Lue says the focus for upcoming practices will be on execution, spacing, and cleaning up defensive mistakes made down the stretch.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue outlines the team's focus areas for upcoming practices to improve execution and defensive discipline.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Norman Powell",
+      "timestamp": "02:09",
+      "summary_phrase": "Norman Powell on defensive breakdowns against Trae Young",
+      "names_mentioned": [
+        "Trae Young"
+      ],
+      "excerpt": "I thought I had too many defensive breakdowns, especially on Trae Young.",
+      "quote": "Defensively, I thought I had too many defensive breakdowns, especially on Trae Young. I let him be a big factor in the game. We had some miscommunications on some of the pick-and-roll stuff, but I think we got to do a better job of upping the physicality at the end of the game.",
+      "text_blocks": [],
+      "start_seconds": 129,
+      "end_seconds": 149,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Norman Powell takes accountability for his defensive breakdowns against Trae Young tonight. He says the team needs to do a better job of upping their physicality at the end of games.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Trae Young"
+        ],
+        "teams": [
+          "LAC",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Norman Powell reflects on his defensive performance against Trae Young and the team's communication issues.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Norman Powell",
+      "timestamp": "02:49",
+      "summary_phrase": "Norman Powell on the Clippers' chemistry development",
+      "names_mentioned": [],
+      "excerpt": "We are still building chemistry, still trying to figure out how people can be the best on the floor.",
+      "quote": "We are still building chemistry, still trying to figure out how people can be the best on the floor. We are still building some defensive stuff, so you know, it is going to be a process, but we will figure it out.",
+      "text_blocks": [],
+      "start_seconds": 169,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Norman Powell says the Clippers are still in the process of building chemistry and figuring out their defensive identity. He remains confident that the team will figure it out.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Norman Powell discusses the ongoing process of building team chemistry and defensive cohesion.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "33LamNCdxeY",
+  "url": "https://www.youtube.com/watch?v=33LamNCdxeY",
+  "channel_team": "LA Clippers",
+  "published": "2026-12-07T05:33:12Z",
+  "duration_seconds": 192,
+  "processed_at": "2026-12-07T06:10:13Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}
