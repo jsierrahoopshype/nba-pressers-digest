@@ -1,0 +1,401 @@
+{
+  "video_title": "Media Availability: Interim Head Coach Adam Caporn, AJ Dybantsa, and Anthony Davis | 12.7.26",
+  "speakers_seen": [
+    "Adam Caporn",
+    "AJ Dybantsa",
+    "Anthony Davis"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:47",
+      "summary_phrase": "Adam Caporn on the team's defensive priority to protect the rim",
+      "names_mentioned": [],
+      "excerpt": "we want to know our main thing defensively is to protect the rim",
+      "quote": "We want to know our main thing defensively is to protect the rim. We have got the size to do it, we have got the talent to do it. But what that is going to lead to, and especially for keeping our bigs around the rim, it is going to require multiple efforts to get to the three-point shooting of a great team like this.",
+      "text_blocks": [],
+      "start_seconds": 47,
+      "end_seconds": 72,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Adam Caporn says the Wizards defensive priority is protecting the rim, noting that it will require multiple efforts to defend the perimeter against great three-point shooting teams.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Interim head coach Adam Caporn discusses the team's defensive strategy regarding rim protection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Adam Caporn",
+      "timestamp": "01:52",
+      "summary_phrase": "Adam Caporn praises Trae Young's recent play and leadership",
+      "names_mentioned": [
+        "Trae Young"
+      ],
+      "excerpt": "I love how Trae Young has been playing recently, in particular. He is running the team",
+      "quote": "I love how Trae Young has been playing recently, in particular. He is running the team, true point guard. I just have a long list of scoring assists, 10 assists, one turnover in Miami, played a fantastic game, and he picked his moments to bring us home tonight. He is allowing and encouraging and facilitating AJ and others to flourish at the same time.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Adam Caporn is impressed with Trae Young recently, calling him a true point guard who is facilitating for AJ Dybantsa and others to flourish.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Trae Young",
+          "AJ Dybantsa"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Adam Caporn praises Trae Young's recent performance and his ability to facilitate for teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Adam Caporn",
+      "timestamp": "02:50",
+      "summary_phrase": "Adam Caporn on finding better synergy in the lineup with Anthony Davis",
+      "names_mentioned": [
+        "Anthony Davis"
+      ],
+      "excerpt": "we have been talking about just finding better synergy in our lineups",
+      "quote": "We have been talking about just finding better synergy in our lineups. We went to Anthony Davis when it was required to go to him, and in the third quarter, he did the same. He screened and let others flourish and hit the glass, and while we are working together like that, I think we will be pretty good offensively.",
+      "text_blocks": [],
+      "start_seconds": 170,
+      "end_seconds": 193,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Adam Caporn on finding synergy with Anthony Davis: We went to him when it was required, and he screened and let others flourish. When we work together like that we will be pretty good offensively.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anthony Davis"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Adam Caporn explains the need for better offensive synergy and his usage of Anthony Davis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Adam Caporn",
+      "timestamp": "04:36",
+      "summary_phrase": "Adam Caporn on using Keyonte George as a floor spacer",
+      "names_mentioned": [
+        "Keyonte George",
+        "Trae Young"
+      ],
+      "excerpt": "we have put Keyonte George playing the end of that first quarter, start of the second",
+      "quote": "We have put Keyonte George playing the end of that first quarter, start of the second, and repeating that the second half, because he is one of our best players on both sides of the ball, two-way player, and we have been struggling in those periods. So it was pretty simply that, let's get another one of our best players in that period.",
+      "text_blocks": [],
+      "start_seconds": 276,
+      "end_seconds": 300,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Adam Caporn explains the rotation change to get Keyonte George more minutes: He is one of our best players on both sides of the ball and we have been struggling in those periods.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keyonte George"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Adam Caporn explains his decision to adjust the rotation to include Keyonte George for better performance.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "09:34",
+      "summary_phrase": "AJ Dybantsa on the importance of getting stops in close games",
+      "names_mentioned": [],
+      "excerpt": "we are just trying to figure out how to like win those close games",
+      "quote": "We have been there before, we have been in close games before. We are just trying to figure out how to like win those close games. It is just by getting stops, the only way you can win.",
+      "text_blocks": [],
+      "start_seconds": 574,
+      "end_seconds": 589,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "AJ Dybantsa on winning close games: We have been there before. We are just trying to figure out how to win those close games. It is just by getting stops, the only way you can win.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa discusses the team's focus on executing defensive stops to win close games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "10:33",
+      "summary_phrase": "AJ Dybantsa on team chemistry and defensive foundation",
+      "names_mentioned": [],
+      "excerpt": "it is more so just like keeping our defense more sound, giving a base in our defense",
+      "quote": "It is more so just like keeping our defense more sound, giving a base in our defense, a foundation, and get us the foundation offensively for more chemistry.",
+      "text_blocks": [],
+      "start_seconds": 633,
+      "end_seconds": 644,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "AJ Dybantsa says the team is focused on building a defensive foundation to help their offensive chemistry.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa reflects on the importance of establishing a defensive foundation to improve team chemistry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "11:07",
+      "summary_phrase": "AJ Dybantsa on the challenge of guarding Jaylen Brown",
+      "names_mentioned": [
+        "Jaylen Brown"
+      ],
+      "excerpt": "I took the challenge on Jaylen Brown, obviously he is Jaylen Brown, so he will do what he does",
+      "quote": "I took the challenge on Jaylen Brown, obviously he is Jaylen Brown, so he will do what he does, hit a couple middies, hit a couple threes, but I am just trying to make it tough.",
+      "text_blocks": [],
+      "start_seconds": 667,
+      "end_seconds": 681,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "AJ Dybantsa on guarding Jaylen Brown: I took the challenge. Obviously he is Jaylen Brown, so he will do what he does, but I am just trying to make it tough.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaylen Brown"
+        ],
+        "teams": [
+          "WAS",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa describes the challenge of defending against Jaylen Brown.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Anthony Davis",
+      "timestamp": "12:12",
+      "summary_phrase": "Anthony Davis on the team's ongoing learning process",
+      "names_mentioned": [],
+      "excerpt": "we are constantly learning how to execute in those situations and we are in situations a lot",
+      "quote": "We are constantly learning how to execute in those situations and we are in situations a lot. And now, we are starting to figure it out, how to come on the other side of those games.",
+      "text_blocks": [],
+      "start_seconds": 732,
+      "end_seconds": 746,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Anthony Davis says the team is constantly learning how to execute in close game situations and is finally starting to figure out how to come out on the winning side.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Anthony Davis discusses the team's ongoing learning process in executing during late-game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Anthony Davis",
+      "timestamp": "13:20",
+      "summary_phrase": "Anthony Davis on playing within the system to create shots",
+      "names_mentioned": [],
+      "excerpt": "we are creating shots for ourselves or for others and it is a lot easier to play that way",
+      "quote": "We are creating shots for ourselves or for others and it is a lot easier to play that way when we have the other guys making shots. Keyonte George making shots, Bilal making shots, Trae. So anytime we are able to just play fast, we are trying to get AJ in transition, playing in transition, it is the recipe for success, so we just got to keep doing it.",
+      "text_blocks": [],
+      "start_seconds": 800,
+      "end_seconds": 827,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Anthony Davis on the team's offensive success: It is a lot easier to play when we have guys making shots. Playing fast and getting AJ in transition is the recipe for success.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Keyonte George",
+          "AJ Dybantsa"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Anthony Davis explains the team's offensive philosophy of playing fast and creating shots for teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Anthony Davis",
+      "timestamp": "14:00",
+      "summary_phrase": "Anthony Davis on Keyonte George's impact as a three-point shooter",
+      "names_mentioned": [
+        "Keyonte George"
+      ],
+      "excerpt": "it opens up the paint, so you can't really leave him",
+      "quote": "It opens up the paint, so you can't really leave him. He is not only a three-point shooter, he is able to get downhill, he is able to run our backup PG, he knows the post. But he has been very lethal from three this year, and especially like you said, especially in the corners, and anytime we are able to find him, every time he shoots it, I just think it is going in to be honest.",
+      "text_blocks": [],
+      "start_seconds": 840,
+      "end_seconds": 870,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Anthony Davis on Keyonte George: He has been very lethal from three this year. Anytime we are able to find him, every time he shoots it, I just think it is going in to be honest.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Keyonte George"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Anthony Davis highlights the offensive impact of Keyonte George's shooting ability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Anthony Davis",
+      "timestamp": "15:27",
+      "summary_phrase": "Anthony Davis on the team's potential versus their record",
+      "names_mentioned": [],
+      "excerpt": "I think we are better than what our record shows",
+      "quote": "I think we are better than what our record shows. We have been in a lot of close games, just like I said, we just haven't been able to be on the other side of the winning side of those games, you know, because we are continuously learning how to close games. And I think the way we played the last two games, I feel like tonight we kind of put a, you know, like a Laker game together for 48 minutes.",
+      "text_blocks": [],
+      "start_seconds": 927,
+      "end_seconds": 959,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Anthony Davis believes the Wizards are better than their record: We have been in a lot of close games, we just haven't been able to be on the winning side of those games.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Anthony Davis shares his perspective on the team's potential relative to their current win-loss record.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Anthony Davis",
+      "timestamp": "17:05",
+      "summary_phrase": "Anthony Davis on Adam Caporn's coaching style and accountability",
+      "names_mentioned": [
+        "Adam Caporn"
+      ],
+      "excerpt": "he holds guys accountable, you know, obviously he wants to win",
+      "quote": "He holds guys accountable, you know, obviously he wants to win. His coaching style is a little different, in a good way, not in a bad way. But I think the most thing that I have seen so far within these three games, he has been very, very, you know, he holds guys accountable. He don't like take shit. He wants to win, you know, very badly, you know, and that is all you can ask for in a coach.",
+      "text_blocks": [],
+      "start_seconds": 1025,
+      "end_seconds": 1056,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 9,
+      "social_post": "Anthony Davis on Adam Caporn: He holds guys accountable. He don't take shit. He wants to win very badly, and that is all you can ask for in a coach.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Adam Caporn"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Anthony Davis comments on the coaching style and accountability established by Adam Caporn.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "kQKBBPkeeCM",
+  "url": "https://www.youtube.com/watch?v=kQKBBPkeeCM",
+  "channel_team": "Washington Wizards",
+  "published": "2026-12-07T13:27:39Z",
+  "duration_seconds": 1158,
+  "processed_at": "2026-12-07T23:53:44Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}

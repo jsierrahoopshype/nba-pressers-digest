@@ -1,0 +1,263 @@
+{
+  "video_title": "Toumani Camara Media Availability | Dec. 7, 2026 | Portland Trail Blazers",
+  "speakers_seen": [
+    "Toumani Camara"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Toumani Camara",
+      "timestamp": "00:18",
+      "summary_phrase": "Toumani Camara on his fantasy basketball team and roster management",
+      "names_mentioned": [
+        "Lamar Jackson",
+        "Jamarr Chase",
+        "Jamarr Gibbs"
+      ],
+      "excerpt": "I had Lamar Jackson but he's hurt so I had to veto. And then one of my main guys is Jamarr Gibbs.",
+      "quote": "One of my team I had Lamar Jackson but he's hurt so I had to veto. And then one of my main guys is Jamarr Gibbs. I got Jamarr Chase too. I got a good team though. I had the number one pick yeah.",
+      "text_blocks": [],
+      "start_seconds": 18,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 7,
+      "social_post": "Toumani Camara is deep in his fantasy football league. He says he had to veto a trade because Lamar Jackson got hurt and he is currently relying on Jamarr Chase.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Toumani Camara discusses his personal fantasy football team during a media availability session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Toumani Camara",
+      "timestamp": "00:39",
+      "summary_phrase": "Toumani Camara discusses Brock Bowers' injury status",
+      "names_mentioned": [
+        "Brock Bowers"
+      ],
+      "excerpt": "Brock Bowers, but he's hurt right now.",
+      "quote": "Who's really the Brock Bowers, but he's hurt right now.",
+      "text_blocks": [],
+      "start_seconds": 39,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 3,
+      "social_post": "Toumani Camara mentions Brock Bowers is currently dealing with an injury.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brock Bowers"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Toumani Camara mentions the injury status of Brock Bowers while discussing fantasy sports.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Toumani Camara",
+      "timestamp": "00:50",
+      "summary_phrase": "Toumani Camara identifies Nico Collins as a sleeper player",
+      "names_mentioned": [
+        "Nico Collins"
+      ],
+      "excerpt": "Nico Collins is a sleeper though.",
+      "quote": "Nico Collins is a sleeper though.",
+      "text_blocks": [],
+      "start_seconds": 50,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 3,
+      "social_post": "Toumani Camara identifies Nico Collins as a sleeper fantasy player.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nico Collins"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Toumani Camara identifies Nico Collins as a sleeper player in his fantasy football discussions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Toumani Camara",
+      "timestamp": "01:02",
+      "summary_phrase": "Toumani Camara on the development of younger players in the G League",
+      "names_mentioned": [],
+      "excerpt": "It's nice to see them instead of just ending games or small opportunities throughout the season.",
+      "quote": "It's nice to see the guys play, you know. You see them throughout the summer and know how much talent and abilities they have and be able to see them put them through a whole game. It's nice to see them instead of just ending games or small opportunities throughout the season. It's good to see them getting back their confidence and being able to go out there and play more freely.",
+      "text_blocks": [],
+      "start_seconds": 62,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Toumani Camara says it is good to see younger players getting consistent minutes in the G League to build their confidence and play more freely.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Toumani Camara shares his thoughts on seeing younger teammates gain confidence through playing time in the G League.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Toumani Camara",
+      "timestamp": "01:40",
+      "summary_phrase": "Toumani Camara on trusting the process for G League players",
+      "names_mentioned": [],
+      "excerpt": "I think it's just trusting the process, doing the right thing every day, coming with the right mindset.",
+      "quote": "I think it's just trusting the process, doing the right thing every day, coming with the right mindset and believing in your game. I think that's the best way to give yourself the best chance. Being able to play in the G sometimes might be a little bit harder mentally because you want to get to the big stage obviously, but it's all a process. All these guys are a little bit younger and it's all about opportunities and timing. As long as you do what you got to do, you just got to wait for your turn and be able to show out when your turn is coming.",
+      "text_blocks": [],
+      "start_seconds": 100,
+      "end_seconds": 142,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Toumani Camara on the G League grind: It is all about trusting the process and staying ready for your opportunity when your turn comes.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Toumani Camara explains the mental process and patience required for younger players developing in the G League.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Toumani Camara",
+      "timestamp": "02:18",
+      "summary_phrase": "Toumani Camara on team accountability and competitive culture",
+      "names_mentioned": [],
+      "excerpt": "We just very competitive. We trying to be perfect in everything we do.",
+      "quote": "We just very competitive. We trying to be perfect in everything we do. So when somebody mess up or somebody doing something wrong, we going to hold each other accountable and that's just what the team needs to be able to get better and be successful.",
+      "text_blocks": [],
+      "start_seconds": 138,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Toumani Camara says the Blazers are focused on holding each other accountable to build a competitive culture: We are trying to be perfect in everything we do.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Toumani Camara discusses the importance of holding teammates accountable to maintain a competitive culture.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Toumani Camara",
+      "timestamp": "02:40",
+      "summary_phrase": "Toumani Camara on the importance of open communication within the team",
+      "names_mentioned": [],
+      "excerpt": "I've been through a lot of teams where people are scared to talk to one another.",
+      "quote": "I've been through a lot of teams where people are scared to talk to one another and things just get pushed under the rug and then at the end of the day you have a big lump on your rug and you don't know what's going on. I feel like there's some things that's needed to be able to converse and trust each other and then look back at it after. We are all brothers, no matter what happened or how it's been in the moment, we are all able to come back and realize that's what we needed in the moment.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Toumani Camara on team chemistry: I have been on teams where people are scared to talk and things get pushed under the rug. We are all brothers and we need to be able to converse and trust each other.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Toumani Camara emphasizes the necessity of open communication and trust among teammates to resolve issues.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Toumani Camara",
+      "timestamp": "03:30",
+      "summary_phrase": "Toumani Camara on offensive consistency and ball movement",
+      "names_mentioned": [],
+      "excerpt": "We just got to be more consistent in our shots and our looks.",
+      "quote": "We just got to be more consistent in our shots and our looks. I think it all comes down to ball energy, having the ball moving a little bit more and having everybody involved a little bit more. It's hard sometimes for a couple guys to just, first time you touch the ball you got to shoot it. We just got to find rhythm for guys a little bit more in my opinion.",
+      "text_blocks": [],
+      "start_seconds": 210,
+      "end_seconds": 238,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Toumani Camara says the Blazers need to improve their offensive consistency by focusing on ball movement and finding rhythm for everyone on the floor.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Toumani Camara suggests that the team needs better ball movement and offensive consistency to find a better rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "3w7MlFil0XY",
+  "url": "https://www.youtube.com/watch?v=3w7MlFil0XY",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-07T21:34:47Z",
+  "duration_seconds": 271,
+  "processed_at": "2026-12-07T23:53:15Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}

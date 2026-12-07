@@ -1,8 +1,20 @@
 # NBA Pressers — 2026-12-07
 
+[Podcasts & shows](podcasts.md)
+
 # Best of the best
 
-**1. Michael Malone — "He was just happy that we won. Always says he's fine, but I don't know." — Michael Malone on Jamal Murray's injury status** [02:17](https://www.youtube.com/watch?v=QoGvzwLKVmE&t=137s)
+**1. Anthony Davis — "he holds guys accountable, you know, obviously he wants to win" — Anthony Davis on Adam Caporn's coaching style and accountability** [17:05](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=1025s)
+
+Anthony Davis: "He holds guys accountable, you know, obviously he wants to win. His coaching style is a little different, in a good way, not in a bad way. But I think the most thing that I have seen so far within these three games, he has been very, very, you know, he holds guys accountable. He don't like take shit. He wants to win, you know, very badly, you know, and that is all you can ask for in a coach."
+
+[https://www.youtube.com/watch?v=kQKBBPkeeCM&t=1025s](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=1025s)
+
+From: [Media Availability: Interim Head Coach Adam Caporn, AJ Dybantsa, and Anthony Davis \| 12.7.26](https://www.youtube.com/watch?v=kQKBBPkeeCM) · *Washington Wizards*
+
+<small>[Clip it](presserclips://clip?v=kQKBBPkeeCM&t=1025&q=12) · [Send to Slack](presserclips://clip?v=kQKBBPkeeCM&t=1025&q=12&slack=1)</small>
+
+**2. Michael Malone — "He was just happy that we won. Always says he's fine, but I don't know." — Michael Malone on Jamal Murray's injury status** [02:17](https://www.youtube.com/watch?v=QoGvzwLKVmE&t=137s)
 
 Michael Malone: "There's not because I can never tell with him. We came in after the game, he was just happy that we won. Always says he's fine, but I don't know. We'll see. Obviously, I didn't see the replay of the fan and I heard the reaction. I need to go back and see it, but I think all of us in here know that he's tweaked his ankles a lot. Hoping for the best-case scenario. And on top of that, having these two days in between the next game, too, is obviously a blessing as opposed to going into a back-to-back."
 
@@ -12,7 +24,7 @@ From: [Full Denver Nuggets Postgame Media Availability vs. SAC 🎙](https://www
 
 <small>[Clip it](presserclips://clip?v=QoGvzwLKVmE&t=137&q=3) · [Send to Slack](presserclips://clip?v=QoGvzwLKVmE&t=137&q=3&slack=1)</small>
 
-**2. Nikola Jokic — "I think we need to stop talking and doing it. I think that's the" — Nikola Jokic on team's need to stop talking and start playing** [12:44](https://www.youtube.com/watch?v=QoGvzwLKVmE&t=764s)
+**3. Nikola Jokic — "I think we need to stop talking and doing it. I think that's the" — Nikola Jokic on team's need to stop talking and start playing** [12:44](https://www.youtube.com/watch?v=QoGvzwLKVmE&t=764s)
 
 Nikola Jokic: "I think we need to stop talking and doing it. I think that's the, I think we were talking so much and that in one moment you just need to start doing it, whatever that is. So I think we did a step forward in that sense and I think we kind of did it today, this night actually."
 
@@ -22,7 +34,7 @@ From: [Full Denver Nuggets Postgame Media Availability vs. SAC 🎙](https://www
 
 <small>[Clip it](presserclips://clip?v=QoGvzwLKVmE&t=764&q=12) · [Send to Slack](presserclips://clip?v=QoGvzwLKVmE&t=764&q=12&slack=1)</small>
 
-**3. Peyton Watson — "if you want the credit when we win, if you want the glory when we win, then you got to be able to take the scrutiny when we lose." — Peyton Watson on the difficulty of self-accountability and scrutiny** [15:42](https://www.youtube.com/watch?v=ovYN3qMmVNw&t=942s)
+**4. Peyton Watson — "if you want the credit when we win, if you want the glory when we win, then you got to be able to take the scrutiny when we lose." — Peyton Watson on the difficulty of self-accountability and scrutiny** [15:42](https://www.youtube.com/watch?v=ovYN3qMmVNw&t=942s)
 
 Peyton Watson: "I think it's difficult because you never want to be the person that people are pointing fingers at or people put the blame on. But that's something that my parents have taught me from a young age, that if you want the credit when we win, if you want the glory when we win, then you got to be able to take the scrutiny when we lose. And that's something that I've always leaned on and held close to my heart because we get paid a lot of money to do this, and this is a responsibility that we all know what we signed up for."
 
@@ -32,7 +44,7 @@ From: [Cavs vs Magic \| Donovan Mitchell, Jarrett Allen, & Peyton Watson Media A
 
 <small>[Clip it](presserclips://clip?v=ovYN3qMmVNw&t=942&q=15) · [Send to Slack](presserclips://clip?v=ovYN3qMmVNw&t=942&q=15&slack=1)</small>
 
-**4. Goga Bitadze — "we know when it's crunch time when we need a bucket, we can trust Franz." — Goga Bitadze on Franz Wagner's leadership and clutch performance** [06:15](https://www.youtube.com/watch?v=13-X2KU2aGo&t=375s)
+**5. Goga Bitadze — "we know when it's crunch time when we need a bucket, we can trust Franz." — Goga Bitadze on Franz Wagner's leadership and clutch performance** [06:15](https://www.youtube.com/watch?v=13-X2KU2aGo&t=375s)
 
 Goga Bitadze: "He's leading us, man. We know when it's crunch time when we need a bucket, we can trust Franz. He's going to find us, he's going to get everybody involved, but he's going to close out the games. He's a killer, so that's what he did today, and we expect him to do that every single game."
 
@@ -42,7 +54,27 @@ From: [POSTGAME SOUND: ORLANDO MAGIC VS. CLEVELAND CAVALIERS \| COACH SWEENEY, F
 
 <small>[Clip it](presserclips://clip?v=13-X2KU2aGo&t=375&q=8) · [Send to Slack](presserclips://clip?v=13-X2KU2aGo&t=375&q=8&slack=1)</small>
 
-**5. Austin Reaves — "He is top point one percentile in competitive nature. You cannot teach it." — Austin Reaves on Luka Doncic's competitive nature** [09:00](https://www.youtube.com/watch?v=gOAsFdduz30&t=540s)
+**6. Toumani Camara — "I had Lamar Jackson but he's hurt so I had to veto. And then one of my main guys is Jamarr Gibbs." — Toumani Camara on his fantasy basketball team and roster management** [00:18](https://www.youtube.com/watch?v=3w7MlFil0XY&t=18s)
+
+Toumani Camara: "One of my team I had **Lamar Jackson** but he's hurt so I had to veto. And then one of my main guys is **Jamarr Gibbs**. I got **Jamarr Chase** too. I got a good team though. I had the number one pick yeah."
+
+[https://www.youtube.com/watch?v=3w7MlFil0XY&t=18s](https://www.youtube.com/watch?v=3w7MlFil0XY&t=18s)
+
+From: [Toumani Camara Media Availability \| Dec. 7, 2026 \| Portland Trail Blazers](https://www.youtube.com/watch?v=3w7MlFil0XY) · *Portland Trail Blazers*
+
+<small>[Clip it](presserclips://clip?v=3w7MlFil0XY&t=18&q=1) · [Send to Slack](presserclips://clip?v=3w7MlFil0XY&t=18&q=1&slack=1)</small>
+
+**7. Anfernee Simons — "he puts it right on the money and he zips it right into your shooting pocket." — Anfernee Simons on his favorite LeBron James pass** [04:13](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=253s)
+
+Anfernee Simons: "The first one I could put on my mind was the first one I got from him in the New York game. He threw one baseline and I didn't expect to get through and it did because I kind of bobbled the ball a little bit. I missed the shot, but that was the first one. That was my first experience of getting a pass from him. They always say he kind of puts it right on the money and he zips it right into your shooting pocket, so that was probably the one I could remember."
+
+[https://www.youtube.com/watch?v=aWnq0rUfuRI&t=253s](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=253s)
+
+From: [Philadelphia 76ers Practice Media Availability 🎙️ \| Anfernee Simons \| 12.07.26](https://www.youtube.com/watch?v=aWnq0rUfuRI) · *Philadelphia 76ers*
+
+<small>[Clip it](presserclips://clip?v=aWnq0rUfuRI&t=253&q=6) · [Send to Slack](presserclips://clip?v=aWnq0rUfuRI&t=253&q=6&slack=1)</small>
+
+**8. Austin Reaves — "He is top point one percentile in competitive nature. You cannot teach it." — Austin Reaves on Luka Doncic's competitive nature** [09:00](https://www.youtube.com/watch?v=gOAsFdduz30&t=540s)
 
 Austin Reaves: "He is top point one percentile in competitive nature. You cannot teach it. Not a lot of people have it, and it does not matter what it is, you know he is going to compete at the highest level. If he is good at it, if he is not good at it, he is going to figure out a way to be successful in whatever he does, and that just says a lot about his character and who he is as a person."
 
@@ -50,7 +82,7 @@ Austin Reaves: "He is top point one percentile in competitive nature. You cannot
 
 From: [Lakers vs Thunder \| Postgame Interviews x Highlights: December 6, 2026](https://www.youtube.com/watch?v=gOAsFdduz30) · *Los Angeles Lakers*
 
-**6. Donovan Mitchell — "he's holding us accountable in the film sessions. I think it's more so on the group." — Donovan Mitchell on Kenny Atkinson's leadership and team accountability** [01:54](https://www.youtube.com/watch?v=ovYN3qMmVNw&t=114s)
+**9. Donovan Mitchell — "he's holding us accountable in the film sessions. I think it's more so on the group." — Donovan Mitchell on Kenny Atkinson's leadership and team accountability** [01:54](https://www.youtube.com/watch?v=ovYN3qMmVNw&t=114s)
 
 Donovan Mitchell: "Kenny is holding us accountable in the film sessions. I think it's more so on the group. I think we got to be better. He's not switching on a ball screen, and this is nothing against Kenny. You could coach us in a few tells to do something, we have to execute it. Anybody could do that, we have to execute, and I think it's on us."
 
@@ -60,7 +92,7 @@ From: [Cavs vs Magic \| Donovan Mitchell, Jarrett Allen, & Peyton Watson Media A
 
 <small>[Clip it](presserclips://clip?v=ovYN3qMmVNw&t=114&q=3) · [Send to Slack](presserclips://clip?v=ovYN3qMmVNw&t=114&q=3&slack=1)</small>
 
-**7. Bones Hyland — "He's that glue guy for us. He does it on both ends, gets stops, he plays the dunker well." — Bones Hyland praises Jonathan Kuminga's development and impact** [00:26](https://www.youtube.com/watch?v=KdLK2_OSkXg&t=26s)
+**10. Bones Hyland — "He's that glue guy for us. He does it on both ends, gets stops, he plays the dunker well." — Bones Hyland praises Jonathan Kuminga's development and impact** [00:26](https://www.youtube.com/watch?v=KdLK2_OSkXg&t=26s)
 
 **Unidentified reporter:** "It's a resilient group of Wolves, including **Jonathan Kuminga**, who just finished that game-winner. What have you seen from him tonight and how proud are you to see how he's come along this season?"
 
@@ -72,7 +104,7 @@ From: [Bones Hyland Postgame Interview With Sean Dorcellus \| 12.06.26](https://
 
 <small>[Clip it](presserclips://clip?v=KdLK2_OSkXg&t=26&q=2) · [Send to Slack](presserclips://clip?v=KdLK2_OSkXg&t=26&q=2&slack=1)</small>
 
-**8. Norman Powell — "I thought I had too many defensive breakdowns, especially on Trae Young." — Norman Powell on defensive breakdowns against Trae Young** [02:09](https://www.youtube.com/watch?v=33LamNCdxeY&t=129s)
+**11. Norman Powell — "I thought I had too many defensive breakdowns, especially on Trae Young." — Norman Powell on defensive breakdowns against Trae Young** [02:09](https://www.youtube.com/watch?v=33LamNCdxeY&t=129s)
 
 Norman Powell: "Defensively, I thought I had too many defensive breakdowns, especially on **Trae Young**. I let him be a big factor in the game. We had some miscommunications on some of the pick-and-roll stuff, but I think we got to do a better job of upping the physicality at the end of the game."
 
@@ -82,7 +114,7 @@ From: [Postgame Interviews \| Dec. 6, 2026 \| LA Clippers](https://www.youtube.c
 
 <small>[Clip it](presserclips://clip?v=33LamNCdxeY&t=129&q=5) · [Send to Slack](presserclips://clip?v=33LamNCdxeY&t=129&q=5&slack=1)</small>
 
-**9. Trey Lyles — "We wanted the ball in Rudy's hands, we trust him in at the end of the game." — Trey Lyles on the team's trust in Rudy Gobert** [00:10](https://www.youtube.com/watch?v=9iIbBf9vzSQ&t=10s)
+**12. Trey Lyles — "We wanted the ball in Rudy's hands, we trust him in at the end of the game." — Trey Lyles on the team's trust in Rudy Gobert** [00:10](https://www.youtube.com/watch?v=9iIbBf9vzSQ&t=10s)
 
 **Alan Horton:** "That play, was that drawn up in the huddle? It looked like it was a well-executed play."
 
@@ -94,7 +126,7 @@ From: [Trey Lyles Postgame Interview With Alan Horton \| 12.06.26](https://www.y
 
 <small>[Clip it](presserclips://clip?v=9iIbBf9vzSQ&t=10&q=1) · [Send to Slack](presserclips://clip?v=9iIbBf9vzSQ&t=10&q=1&slack=1)</small>
 
-**10. Rudy Gobert — "It's not easy to get outside of the league and then to come back and have an important role." — Rudy Gobert on Jaden McDaniels' growth and value** [02:56](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=176s)
+**13. Rudy Gobert — "It's not easy to get outside of the league and then to come back and have an important role." — Rudy Gobert on Jaden McDaniels' growth and value** [02:56](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=176s)
 
 **Unidentified speaker:** "Jaden was telling us just like kind of what it means for him to go through what he's gone through and then to be in the starting lineup and 17 and 10, just what do you think it meant for him and says about the value that he has to this group that he kind of came through in that spot for you guys?"
 
@@ -106,33 +138,45 @@ From: [“I Thought We Did Great.” \| Rudy Gobert Postgame Sound \| 12.06.26](
 
 <small>[Clip it](presserclips://clip?v=A-w1F7gGBsc&t=176&q=5) · [Send to Slack](presserclips://clip?v=A-w1F7gGBsc&t=176&q=5&slack=1)</small>
 
-**11. Walker Kessler — "To have them both on the team makes our offense really tough to guard." — Walker Kessler on the offensive impact of playing with Luka Doncic and Austin Reaves** [14:02](https://www.youtube.com/watch?v=gOAsFdduz30&t=842s)
+**14. Deni Avdija — "We have healthy discussions, healthy arguments sometimes, and I think it's part of the sport." — Deni Avdija on healthy team communication and his relationship with Damian Lillard** [00:43](https://www.youtube.com/watch?v=gdlwMHntixQ&t=43s)
+
+Deni Avdija: "I think it's very healthy. We're family here. We have healthy discussions, healthy arguments sometimes, and I think it's part of the sport, part of the game. **Damian Lillard** is a winner, he loves to win, he wants to win. You're always trying to see his perspective, and I think we just did a great job of communicating. It was very loud in the gym, that's why I stood up and tried to talk to him, but in the end of the day, his intentions and my intentions were both right. We both want to win, and we really believe in this team."
+
+[https://www.youtube.com/watch?v=gdlwMHntixQ&t=43s](https://www.youtube.com/watch?v=gdlwMHntixQ&t=43s)
+
+From: [Deni Avdija Media Availability \| Dec. 7, 2026 \| Portland Trail Blazers](https://www.youtube.com/watch?v=gdlwMHntixQ) · *Portland Trail Blazers*
+
+<small>[Clip it](presserclips://clip?v=gdlwMHntixQ&t=43&q=2) · [Send to Slack](presserclips://clip?v=gdlwMHntixQ&t=43&q=2&slack=1)</small>
+
+**15. Cam Spencer — "when you can silence them it's a fun feeling for sure" — Cam Spencer on the feeling of silencing a road crowd** [00:00](https://www.youtube.com/watch?v=gtoh6rMMMiU&t=0s)
+
+**Unidentified reporter:** "When you nail a dagger to break a team spirit, how do you just describe that feeling?"
+
+**Cam Spencer:** "It feels great. I love playing on the road, always have. I love having the world against you, 20,000 people in the arena rooting against you, hoping that you play poorly. When you can silence them, it's a fun feeling for sure."
+
+[https://www.youtube.com/watch?v=gtoh6rMMMiU&t=0s](https://www.youtube.com/watch?v=gtoh6rMMMiU&t=0s)
+
+From: [Cam Spencer on hitting dagger shots and being overlooked](https://www.youtube.com/watch?v=gtoh6rMMMiU) · *HoopsHype*
+
+<small>[Clip it](presserclips://clip?v=gtoh6rMMMiU&t=0&q=1) · [Send to Slack](presserclips://clip?v=gtoh6rMMMiU&t=0&q=1&slack=1)</small>
+
+**16. Dominick Barlow — "He was great last year, so the ball's coming out of his hands quicker on some of the plays." — Dominick Barlow on Joel Embiid's passing ability** [04:25](https://www.youtube.com/watch?v=eY9YE0fINbY&t=265s)
+
+Dominick Barlow: "He was great last year, so the ball's coming out of his hands quicker on some of the plays, and you know, he can score whenever he wants, but I think he's reading the floor, assessing, and continuing to make the right basketball play. Joel will be, so he's going to make the right play regardless, and we like when the ball's in his hands and we trust him to make the play, but his passing is good, it's been great."
+
+[https://www.youtube.com/watch?v=eY9YE0fINbY&t=265s](https://www.youtube.com/watch?v=eY9YE0fINbY&t=265s)
+
+From: [Philadelphia 76ers Practice Media Availability 🎙️ \| Dominick Barlow \| 12.07.26](https://www.youtube.com/watch?v=eY9YE0fINbY) · *Philadelphia 76ers*
+
+<small>[Clip it](presserclips://clip?v=eY9YE0fINbY&t=265&q=8) · [Send to Slack](presserclips://clip?v=eY9YE0fINbY&t=265&q=8&slack=1)</small>
+
+**17. Walker Kessler — "To have them both on the team makes our offense really tough to guard." — Walker Kessler on the offensive impact of playing with Luka Doncic and Austin Reaves** [14:02](https://www.youtube.com/watch?v=gOAsFdduz30&t=842s)
 
 Walker Kessler: "He is a great player, he is a competitor, he is a winner, someone that does whatever it takes to win. I think he is such a skilled player and obviously **Luka** is **Luka**, but **Austin** is really, really good too. In any other team, he would probably be the one-man army. To have them both on the team makes our offense really tough to guard."
 
 [https://www.youtube.com/watch?v=gOAsFdduz30&t=842s](https://www.youtube.com/watch?v=gOAsFdduz30&t=842s)
 
 From: [Lakers vs Thunder \| Postgame Interviews x Highlights: December 6, 2026](https://www.youtube.com/watch?v=gOAsFdduz30) · *Los Angeles Lakers*
-
-**12. Jonathan Kuminga — "It all started with Bones and Rudy being very poised in our pick-and-roll." — Jonathan Kuminga on the importance of Rudy Gobert's playmaking** [00:05](https://www.youtube.com/watch?v=rxmBVL56vos&t=5s)
-
-Jonathan Kuminga: "It all started with Bones and Rudy being very poised in our pick-and-roll. It was all over him, and just him staying poised and making that play, and then Rudy making one of the best passes. So, I think it started with those two. Without those two and us not picking well and being poised, we wouldn't get the ball."
-
-[https://www.youtube.com/watch?v=rxmBVL56vos&t=5s](https://www.youtube.com/watch?v=rxmBVL56vos&t=5s)
-
-From: [“The Confidence Is Very High.” \| Jonathan Kuminga Postgame Sound \| 12.06.26](https://www.youtube.com/watch?v=rxmBVL56vos) · *Minnesota Timberwolves*
-
-<small>[Clip it](presserclips://clip?v=rxmBVL56vos&t=5&q=1) · [Send to Slack](presserclips://clip?v=rxmBVL56vos&t=5&q=1&slack=1)</small>
-
-**13. Franz Wagner — "I think on the perimeter, there's a little bit more clarity for me in terms of how I want to attack." — Franz Wagner on his growth as a perimeter attacker** [04:06](https://www.youtube.com/watch?v=13-X2KU2aGo&t=246s)
-
-Franz Wagner: "I think on the perimeter, there's a little bit more clarity for me in terms of how I want to attack. I think my ability to attack from the perimeter has gotten a little bit better, and now kind of figured out some spots on the court that I want to get to, and I think the way we're playing fits that style really well."
-
-[https://www.youtube.com/watch?v=13-X2KU2aGo&t=246s](https://www.youtube.com/watch?v=13-X2KU2aGo&t=246s)
-
-From: [POSTGAME SOUND: ORLANDO MAGIC VS. CLEVELAND CAVALIERS \| COACH SWEENEY, FRANZ, & GOGA](https://www.youtube.com/watch?v=13-X2KU2aGo) · *Orlando Magic*
-
-<small>[Clip it](presserclips://clip?v=13-X2KU2aGo&t=246&q=5) · [Send to Slack](presserclips://clip?v=13-X2KU2aGo&t=246&q=5&slack=1)</small>
 
 ---
 
@@ -269,6 +313,118 @@ Norman Powell: "We are still building chemistry, still trying to figure out how 
 [https://www.youtube.com/watch?v=33LamNCdxeY&t=169s](https://www.youtube.com/watch?v=33LamNCdxeY&t=169s)
 
 <small>[Clip it](presserclips://clip?v=33LamNCdxeY&t=169&q=6) · [Send to Slack](presserclips://clip?v=33LamNCdxeY&t=169&q=6&slack=1)</small>
+
+---
+
+## Toumani Camara Media Availability | Dec. 7, 2026 | Portland Trail Blazers — *Portland Trail Blazers*
+
+Source: [https://www.youtube.com/watch?v=3w7MlFil0XY](https://www.youtube.com/watch?v=3w7MlFil0XY)
+
+_Speakers identified: Toumani Camara_
+
+**1. Toumani Camara — "I had Lamar Jackson but he's hurt so I had to veto. And then one of my main guys is Jamarr Gibbs." — Toumani Camara on his fantasy basketball team and roster management** [00:18](https://www.youtube.com/watch?v=3w7MlFil0XY&t=18s)
+
+Toumani Camara: "One of my team I had **Lamar Jackson** but he's hurt so I had to veto. And then one of my main guys is **Jamarr Gibbs**. I got **Jamarr Chase** too. I got a good team though. I had the number one pick yeah."
+
+[https://www.youtube.com/watch?v=3w7MlFil0XY&t=18s](https://www.youtube.com/watch?v=3w7MlFil0XY&t=18s)
+
+<small>[Clip it](presserclips://clip?v=3w7MlFil0XY&t=18&q=1) · [Send to Slack](presserclips://clip?v=3w7MlFil0XY&t=18&q=1&slack=1)</small>
+
+**2. Toumani Camara — "Brock Bowers, but he's hurt right now." — Toumani Camara discusses Brock Bowers' injury status** [00:39](https://www.youtube.com/watch?v=3w7MlFil0XY&t=39s)
+
+Toumani Camara: "Who's really the **Brock Bowers**, but he's hurt right now."
+
+[https://www.youtube.com/watch?v=3w7MlFil0XY&t=39s](https://www.youtube.com/watch?v=3w7MlFil0XY&t=39s)
+
+<small>[Clip it](presserclips://clip?v=3w7MlFil0XY&t=39&q=2) · [Send to Slack](presserclips://clip?v=3w7MlFil0XY&t=39&q=2&slack=1)</small>
+
+**3. Toumani Camara — "Nico Collins is a sleeper though." — Toumani Camara identifies Nico Collins as a sleeper player** [00:50](https://www.youtube.com/watch?v=3w7MlFil0XY&t=50s)
+
+Toumani Camara: "**Nico Collins** is a sleeper though."
+
+[https://www.youtube.com/watch?v=3w7MlFil0XY&t=50s](https://www.youtube.com/watch?v=3w7MlFil0XY&t=50s)
+
+<small>[Clip it](presserclips://clip?v=3w7MlFil0XY&t=50&q=3) · [Send to Slack](presserclips://clip?v=3w7MlFil0XY&t=50&q=3&slack=1)</small>
+
+**4. Toumani Camara — "It's nice to see them instead of just ending games or small opportunities throughout the season." — Toumani Camara on the development of younger players in the G League** [01:02](https://www.youtube.com/watch?v=3w7MlFil0XY&t=62s)
+
+Toumani Camara: "It's nice to see the guys play, you know. You see them throughout the summer and know how much talent and abilities they have and be able to see them put them through a whole game. It's nice to see them instead of just ending games or small opportunities throughout the season. It's good to see them getting back their confidence and being able to go out there and play more freely."
+
+[https://www.youtube.com/watch?v=3w7MlFil0XY&t=62s](https://www.youtube.com/watch?v=3w7MlFil0XY&t=62s)
+
+<small>[Clip it](presserclips://clip?v=3w7MlFil0XY&t=62&q=4) · [Send to Slack](presserclips://clip?v=3w7MlFil0XY&t=62&q=4&slack=1)</small>
+
+**5. Toumani Camara — "I think it's just trusting the process, doing the right thing every day, coming with the right mindset." — Toumani Camara on trusting the process for G League players** [01:40](https://www.youtube.com/watch?v=3w7MlFil0XY&t=100s)
+
+Toumani Camara: "I think it's just trusting the process, doing the right thing every day, coming with the right mindset and believing in your game. I think that's the best way to give yourself the best chance. Being able to play in the G sometimes might be a little bit harder mentally because you want to get to the big stage obviously, but it's all a process. All these guys are a little bit younger and it's all about opportunities and timing. As long as you do what you got to do, you just got to wait for your turn and be able to show out when your turn is coming."
+
+[https://www.youtube.com/watch?v=3w7MlFil0XY&t=100s](https://www.youtube.com/watch?v=3w7MlFil0XY&t=100s)
+
+<small>[Clip it](presserclips://clip?v=3w7MlFil0XY&t=100&q=5) · [Send to Slack](presserclips://clip?v=3w7MlFil0XY&t=100&q=5&slack=1)</small>
+
+**6. Toumani Camara — "We just very competitive. We trying to be perfect in everything we do." — Toumani Camara on team accountability and competitive culture** [02:18](https://www.youtube.com/watch?v=3w7MlFil0XY&t=138s)
+
+Toumani Camara: "We just very competitive. We trying to be perfect in everything we do. So when somebody mess up or somebody doing something wrong, we going to hold each other accountable and that's just what the team needs to be able to get better and be successful."
+
+[https://www.youtube.com/watch?v=3w7MlFil0XY&t=138s](https://www.youtube.com/watch?v=3w7MlFil0XY&t=138s)
+
+<small>[Clip it](presserclips://clip?v=3w7MlFil0XY&t=138&q=6) · [Send to Slack](presserclips://clip?v=3w7MlFil0XY&t=138&q=6&slack=1)</small>
+
+**7. Toumani Camara — "I've been through a lot of teams where people are scared to talk to one another." — Toumani Camara on the importance of open communication within the team** [02:40](https://www.youtube.com/watch?v=3w7MlFil0XY&t=160s)
+
+Toumani Camara: "I've been through a lot of teams where people are scared to talk to one another and things just get pushed under the rug and then at the end of the day you have a big lump on your rug and you don't know what's going on. I feel like there's some things that's needed to be able to converse and trust each other and then look back at it after. We are all brothers, no matter what happened or how it's been in the moment, we are all able to come back and realize that's what we needed in the moment."
+
+[https://www.youtube.com/watch?v=3w7MlFil0XY&t=160s](https://www.youtube.com/watch?v=3w7MlFil0XY&t=160s)
+
+<small>[Clip it](presserclips://clip?v=3w7MlFil0XY&t=160&q=7) · [Send to Slack](presserclips://clip?v=3w7MlFil0XY&t=160&q=7&slack=1)</small>
+
+**8. Toumani Camara — "We just got to be more consistent in our shots and our looks." — Toumani Camara on offensive consistency and ball movement** [03:30](https://www.youtube.com/watch?v=3w7MlFil0XY&t=210s)
+
+Toumani Camara: "We just got to be more consistent in our shots and our looks. I think it all comes down to ball energy, having the ball moving a little bit more and having everybody involved a little bit more. It's hard sometimes for a couple guys to just, first time you touch the ball you got to shoot it. We just got to find rhythm for guys a little bit more in my opinion."
+
+[https://www.youtube.com/watch?v=3w7MlFil0XY&t=210s](https://www.youtube.com/watch?v=3w7MlFil0XY&t=210s)
+
+<small>[Clip it](presserclips://clip?v=3w7MlFil0XY&t=210&q=8) · [Send to Slack](presserclips://clip?v=3w7MlFil0XY&t=210&q=8&slack=1)</small>
+
+---
+
+## Micah Nori Media Availability | Dec. 7, 2026 | Portland Trail Blazers — *Portland Trail Blazers*
+
+Source: [https://www.youtube.com/watch?v=7S3bU17h-WM](https://www.youtube.com/watch?v=7S3bU17h-WM)
+
+_Speakers identified: Micah Nori_
+
+**1. Micah Nori — "yesterday was essentially a blackout day. I think that's the first one we've had all year" — Micah Nori on managing the team's schedule during unexpected gaps** [00:12](https://www.youtube.com/watch?v=7S3bU17h-WM&t=12s)
+
+Micah Nori: "Obviously not knowing, with the fact that we did lose to Memphis, it gave us a few extra days. So yesterday was essentially a blackout day. I think that's the first one we've had all year where we just had no one in the practice facility. Today was more of a get what you need, a lot of film, clean up, extra time in there, and then just did a lot of shooting on the floor and then just treatments and those type of things."
+
+[https://www.youtube.com/watch?v=7S3bU17h-WM&t=12s](https://www.youtube.com/watch?v=7S3bU17h-WM&t=12s)
+
+<small>[Clip it](presserclips://clip?v=7S3bU17h-WM&t=12&q=1) · [Send to Slack](presserclips://clip?v=7S3bU17h-WM&t=12&q=1&slack=1)</small>
+
+**2. Micah Nori — "more so than prior, I think a lot of teams, coaches, and just with the sports science" — Micah Nori on the modern trend of prioritizing rest over practice** [01:09](https://www.youtube.com/watch?v=7S3bU17h-WM&t=69s)
+
+Micah Nori: "More so than prior, I think a lot of teams, coaches, and just with the sports science and all that, you almost air on the side of the rest. I think back in the day, a lot of times you would have practice, or how hard the practice was, it ended on the mood of the coach, whether or not they were happy or frustrated. We try to basically, again, that's why this week was a little bit different. We pretty much have the whole year planned out through the HNP, the health performance, all that type of stuff, as to where is a rest day, where is a good hard practice day."
+
+[https://www.youtube.com/watch?v=7S3bU17h-WM&t=69s](https://www.youtube.com/watch?v=7S3bU17h-WM&t=69s)
+
+<small>[Clip it](presserclips://clip?v=7S3bU17h-WM&t=69&q=2) · [Send to Slack](presserclips://clip?v=7S3bU17h-WM&t=69&q=2&slack=1)</small>
+
+**3. Micah Nori — "we got to work on our spacing a little bit and just clean up some of the spacing" — Micah Nori on the team's need to improve offensive spacing** [05:32](https://www.youtube.com/watch?v=7S3bU17h-WM&t=332s)
+
+Micah Nori: "It would be easy to sit here and say make more shots. We know that's not the case, but we got to work on our spacing a little bit and just clean up some of the spacing and opening up gaps for, now that Josh is back, he's another guy that gets downhill, much like Denny. So we just got to make sure we re-emphasize and reinforce exactly what we want on our spacing things to give those guys both more space and then also where their outlets will be and where those shots will come from."
+
+[https://www.youtube.com/watch?v=7S3bU17h-WM&t=332s](https://www.youtube.com/watch?v=7S3bU17h-WM&t=332s)
+
+<small>[Clip it](presserclips://clip?v=7S3bU17h-WM&t=332&q=3) · [Send to Slack](presserclips://clip?v=7S3bU17h-WM&t=332&q=3&slack=1)</small>
+
+**4. Micah Nori — "he is on a good road to recovery and it's at that thing now" — Micah Nori on the recovery progress of Robert Williams III** [06:33](https://www.youtube.com/watch?v=7S3bU17h-WM&t=393s)
+
+Micah Nori: "I don't know how long, we haven't really talked about his time frame. I think again, he is trending towards hopefully, I mean, I don't even want to put a time on it, but he is getting better. He's not in his walking boot anymore, and so it's just a matter of being able to get himself back ramped up, return to play, get his minutes and all those, but he is, he is on a good road to recovery and it's at that thing now where it's starting to get ramped back up."
+
+[https://www.youtube.com/watch?v=7S3bU17h-WM&t=393s](https://www.youtube.com/watch?v=7S3bU17h-WM&t=393s)
+
+<small>[Clip it](presserclips://clip?v=7S3bU17h-WM&t=393&q=4) · [Send to Slack](presserclips://clip?v=7S3bU17h-WM&t=393&q=4&slack=1)</small>
 
 ---
 
@@ -860,6 +1016,142 @@ Shai Gilgeous-Alexander: "I just go out there and try to just make plays and do 
 
 ---
 
+## Philadelphia 76ers Practice Media Availability 🎙️ | Anfernee Simons | 12.07.26 — *Philadelphia 76ers*
+
+Source: [https://www.youtube.com/watch?v=aWnq0rUfuRI](https://www.youtube.com/watch?v=aWnq0rUfuRI)
+
+_Speakers identified: Anfernee Simons_
+
+**1. Anfernee Simons — "it was good to get some practice time in with the guys and shore up a few things." — Anfernee Simons on integrating into the 76ers rotation** [00:10](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=10s)
+
+Anfernee Simons: "Obviously, it's still season so you can't do too much, but today we had an extended practice. It was good to get some practice time in with the guys and shore up a few things."
+
+[https://www.youtube.com/watch?v=aWnq0rUfuRI&t=10s](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=10s)
+
+<small>[Clip it](presserclips://clip?v=aWnq0rUfuRI&t=10&q=1) · [Send to Slack](presserclips://clip?v=aWnq0rUfuRI&t=10&q=1&slack=1)</small>
+
+**2. Anfernee Simons — "our newness shows up in a way of just building chemistry." — Anfernee Simons on building team chemistry with new teammates** [00:43](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=43s)
+
+Anfernee Simons: "For the most part, we've been doing well. Obviously, we have our spurts where our newness shows up in a way of just building chemistry. But for the most part, I think everybody's been doing a good job of buying in on their side of the floor and trying to stay together with that. It's going to take time. We have a long way to go, a long season, and there's a lot more steps we've got to take to be able to become the team we want to become."
+
+[https://www.youtube.com/watch?v=aWnq0rUfuRI&t=43s](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=43s)
+
+<small>[Clip it](presserclips://clip?v=aWnq0rUfuRI&t=43&q=2) · [Send to Slack](presserclips://clip?v=aWnq0rUfuRI&t=43&q=2&slack=1)</small>
+
+**3. Anfernee Simons — "every game is different, especially for me, so I got to be able to adapt on the fly." — Anfernee Simons on adapting to different game situations** [01:23](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=83s)
+
+Anfernee Simons: "It's been pretty good. Obviously, like I said before, every game is different, especially for me, so I got to be able to adapt on the fly and be able to go out there and do everything I can to help the team win. It's not too much to it to be honest. Go out there, be myself, shoot the shots when they're there, and continue to try to do the little things. We've been winning, so not many complaints for me."
+
+[https://www.youtube.com/watch?v=aWnq0rUfuRI&t=83s](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=83s)
+
+<small>[Clip it](presserclips://clip?v=aWnq0rUfuRI&t=83&q=3) · [Send to Slack](presserclips://clip?v=aWnq0rUfuRI&t=83&q=3&slack=1)</small>
+
+**4. Anfernee Simons — "sometimes you revert back to the things you learned before." — Anfernee Simons on learning new team terminology** [02:13](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=133s)
+
+Anfernee Simons: "For the most part, I think everybody's getting pretty comfortable. Sometimes you revert back to the things you learned before. **JB** was in Boston for nine or ten years, and so he's used to the terminology there, so it might have those lapses there for me as well. For the most part, everybody's been pretty comfortable with the terminology."
+
+[https://www.youtube.com/watch?v=aWnq0rUfuRI&t=133s](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=133s)
+
+<small>[Clip it](presserclips://clip?v=aWnq0rUfuRI&t=133&q=4) · [Send to Slack](presserclips://clip?v=aWnq0rUfuRI&t=133&q=4&slack=1)</small>
+
+**5. Anfernee Simons — "we jump straight into the fire when minutes during the game." — Anfernee Simons on developing chemistry with Tyrese Maxey** [02:44](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=164s)
+
+Anfernee Simons: "Because we haven't really done training camp, to be able to communicate and talk out what we want to do when me and **Tyrese** are in the game, what sets we want to run, how we want to play, those things we've just got to try to figure out. I played a little bit more with **VJ** in training camp, and even before training camp when we came in for workouts, I was playing with **VJ** a lot. You can see a little bit of chemistry there. It's not there fully yet, but you can see a little bit more than me with **Tyrese** because obviously I missed so much time, we jump straight into the fire when minutes during the game. It's going to continue to just be me, **Tyrese**, and **Nick** to just continue to communicate on what we want to do, what sets we want to run, how we want to play when we go in there, and just see what's most effective."
+
+[https://www.youtube.com/watch?v=aWnq0rUfuRI&t=164s](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=164s)
+
+<small>[Clip it](presserclips://clip?v=aWnq0rUfuRI&t=164&q=5) · [Send to Slack](presserclips://clip?v=aWnq0rUfuRI&t=164&q=5&slack=1)</small>
+
+**6. Anfernee Simons — "he puts it right on the money and he zips it right into your shooting pocket." — Anfernee Simons on his favorite LeBron James pass** [04:13](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=253s)
+
+Anfernee Simons: "The first one I could put on my mind was the first one I got from him in the New York game. He threw one baseline and I didn't expect to get through and it did because I kind of bobbled the ball a little bit. I missed the shot, but that was the first one. That was my first experience of getting a pass from him. They always say he kind of puts it right on the money and he zips it right into your shooting pocket, so that was probably the one I could remember."
+
+[https://www.youtube.com/watch?v=aWnq0rUfuRI&t=253s](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=253s)
+
+<small>[Clip it](presserclips://clip?v=aWnq0rUfuRI&t=253&q=6) · [Send to Slack](presserclips://clip?v=aWnq0rUfuRI&t=253&q=6&slack=1)</small>
+
+---
+
+## Philadelphia 76ers Practice Media Availability 🎙️ | Dominick Barlow | 12.07.26 — *Philadelphia 76ers*
+
+Source: [https://www.youtube.com/watch?v=eY9YE0fINbY](https://www.youtube.com/watch?v=eY9YE0fINbY)
+
+_Speakers identified: Dominick Barlow_
+
+**1. Dominick Barlow — "We just had a bad stretch in that mid-third quarter. Aaron Wiggins obviously got hot." — Dominick Barlow on the 76ers' recent struggles and defensive lapses** [00:05](https://www.youtube.com/watch?v=eY9YE0fINbY&t=5s)
+
+Dominick Barlow: "We just had a bad stretch in that mid-third quarter. **Aaron Wiggins** obviously got hot, but their bench did a good job of changing the pace of the game. Some things we can correct for sure, just attention to detail, and just figure out how to put together a better 48 minutes."
+
+[https://www.youtube.com/watch?v=eY9YE0fINbY&t=5s](https://www.youtube.com/watch?v=eY9YE0fINbY&t=5s)
+
+<small>[Clip it](presserclips://clip?v=eY9YE0fINbY&t=5&q=1) · [Send to Slack](presserclips://clip?v=eY9YE0fINbY&t=5&q=1&slack=1)</small>
+
+**2. Dominick Barlow — "This is great for me. I haven't practiced yet, so this has been fun." — Dominick Barlow on the benefits of extra practice time** [00:37](https://www.youtube.com/watch?v=eY9YE0fINbY&t=37s)
+
+Dominick Barlow: "This is great for me. I haven't practiced yet, so this has been fun. I get to go over stuff, so it's been good. I think Tony kind of pointed to just take this week as fixing and correcting things, and I think it will be good for us."
+
+[https://www.youtube.com/watch?v=eY9YE0fINbY&t=37s](https://www.youtube.com/watch?v=eY9YE0fINbY&t=37s)
+
+<small>[Clip it](presserclips://clip?v=eY9YE0fINbY&t=37&q=2) · [Send to Slack](presserclips://clip?v=eY9YE0fINbY&t=37&q=2&slack=1)</small>
+
+**3. Dominick Barlow — "Reps are always going to be beneficial, but I think just getting a look at stuff." — Dominick Barlow on the value of practice reps** [01:04](https://www.youtube.com/watch?v=eY9YE0fINbY&t=64s)
+
+Dominick Barlow: "Reps are always going to be beneficial, but I think just getting a look at stuff not at game speed where it's 100 miles an hour, really starting to, because I do my homework, I do my film work, and I understand the plays that we're doing, but I haven't gone over them in this setting before. So you just get a slower pace look, it gives you a better feel."
+
+[https://www.youtube.com/watch?v=eY9YE0fINbY&t=64s](https://www.youtube.com/watch?v=eY9YE0fINbY&t=64s)
+
+<small>[Clip it](presserclips://clip?v=eY9YE0fINbY&t=64&q=3) · [Send to Slack](presserclips://clip?v=eY9YE0fINbY&t=64&q=3&slack=1)</small>
+
+**4. Dominick Barlow — "Just understanding more options and stuff that we're running. We have so much talent on the floor." — Dominick Barlow on learning team plays and options** [01:34](https://www.youtube.com/watch?v=eY9YE0fINbY&t=94s)
+
+Dominick Barlow: "Just understanding more options and stuff that we're running. We have so much talent on the floor. There's times where we're going to want to go through a full play, there'll be times where we want to break stuff off and let our talented players make plays. So just continuing to get a feel with that, and we've had different lineups and we're always playing six games, so we're still learning a lot of guys to be honest."
+
+[https://www.youtube.com/watch?v=eY9YE0fINbY&t=94s](https://www.youtube.com/watch?v=eY9YE0fINbY&t=94s)
+
+<small>[Clip it](presserclips://clip?v=eY9YE0fINbY&t=94&q=4) · [Send to Slack](presserclips://clip?v=eY9YE0fINbY&t=94&q=4&slack=1)</small>
+
+**5. Dominick Barlow — "We're a fourth of the way in, so we have some experience with each other, but we're still a new group." — Dominick Barlow on team bonding and chemistry** [02:15](https://www.youtube.com/watch?v=eY9YE0fINbY&t=135s)
+
+Dominick Barlow: "We're a fourth of the way in, so we have some experience with each other, but we're still a new group. Still got to learn each other, and situations like this where we kind of get to slow down, bond, and team build is always good. And I think from an individual standpoint, it's been great. We have a lot of great individual people that have kind of come together and trying to build a nice family."
+
+[https://www.youtube.com/watch?v=eY9YE0fINbY&t=135s](https://www.youtube.com/watch?v=eY9YE0fINbY&t=135s)
+
+<small>[Clip it](presserclips://clip?v=eY9YE0fINbY&t=135&q=5) · [Send to Slack](presserclips://clip?v=eY9YE0fINbY&t=135&q=5&slack=1)</small>
+
+**6. Dominick Barlow — "I think we're in a good spot. You know, the feel, I feel stronger going into every game." — Dominick Barlow on the team's current confidence and growth** [02:53](https://www.youtube.com/watch?v=eY9YE0fINbY&t=173s)
+
+Dominick Barlow: "I think we're in a good spot. You know, the feel, I feel stronger going into every game, and everybody's playing with confidence and a joy, like every other team right now. There's still things we have to correct, and that's going to, we're going to try to do it as quickly as possible, but some of those things kind of take time, and it's going to be great stretches, rough patches, you know, kind of take all the bumps in the road and just kind of stay the course with this thing."
+
+[https://www.youtube.com/watch?v=eY9YE0fINbY&t=173s](https://www.youtube.com/watch?v=eY9YE0fINbY&t=173s)
+
+<small>[Clip it](presserclips://clip?v=eY9YE0fINbY&t=173&q=6) · [Send to Slack](presserclips://clip?v=eY9YE0fINbY&t=173&q=6&slack=1)</small>
+
+**7. Dominick Barlow — "Really taking in the information and taking in kind of what I'm seeing." — Dominick Barlow on staying ready without practice reps** [03:38](https://www.youtube.com/watch?v=eY9YE0fINbY&t=218s)
+
+Dominick Barlow: "Really taking in the information and taking in kind of what I'm seeing, and just how I can impact the game and help our team. Playing hard is always going to help, but just, you know, we have a lot of intelligence on the basketball court. So, try to use my IQ and figure out where these guys are playing, what areas they're like, when can I cut, when can I not cut, when should I space, when should I be dunker, in transition, understanding running angles, and then obviously defensively with some of the stuff I do."
+
+[https://www.youtube.com/watch?v=eY9YE0fINbY&t=218s](https://www.youtube.com/watch?v=eY9YE0fINbY&t=218s)
+
+<small>[Clip it](presserclips://clip?v=eY9YE0fINbY&t=218&q=7) · [Send to Slack](presserclips://clip?v=eY9YE0fINbY&t=218&q=7&slack=1)</small>
+
+**8. Dominick Barlow — "He was great last year, so the ball's coming out of his hands quicker on some of the plays." — Dominick Barlow on Joel Embiid's passing ability** [04:25](https://www.youtube.com/watch?v=eY9YE0fINbY&t=265s)
+
+Dominick Barlow: "He was great last year, so the ball's coming out of his hands quicker on some of the plays, and you know, he can score whenever he wants, but I think he's reading the floor, assessing, and continuing to make the right basketball play. Joel will be, so he's going to make the right play regardless, and we like when the ball's in his hands and we trust him to make the play, but his passing is good, it's been great."
+
+[https://www.youtube.com/watch?v=eY9YE0fINbY&t=265s](https://www.youtube.com/watch?v=eY9YE0fINbY&t=265s)
+
+<small>[Clip it](presserclips://clip?v=eY9YE0fINbY&t=265&q=8) · [Send to Slack](presserclips://clip?v=eY9YE0fINbY&t=265&q=8&slack=1)</small>
+
+**9. Dominick Barlow — "I like sitting back and observing and letting things play out and then kind of assessing it." — Dominick Barlow on his learning process through observation** [05:22](https://www.youtube.com/watch?v=eY9YE0fINbY&t=322s)
+
+Dominick Barlow: "I like sitting back and observing and letting things play out and then kind of assessing it the next day. Visual learning, so I like getting the feel for stuff too, but if I'm able to kind of watch and really think and ask my self questions of what would I do in this situation, and how can I help here, that's been that's been good for me. Hopefully I don't have to do that for the rest of the year, but you know, it's always good to to watch and, you know, really understand how your guys are thinking."
+
+[https://www.youtube.com/watch?v=eY9YE0fINbY&t=322s](https://www.youtube.com/watch?v=eY9YE0fINbY&t=322s)
+
+<small>[Clip it](presserclips://clip?v=eY9YE0fINbY&t=322&q=9) · [Send to Slack](presserclips://clip?v=eY9YE0fINbY&t=322&q=9&slack=1)</small>
+
+---
+
 ## Lakers vs Thunder | Postgame Interviews x Highlights: December 6, 2026 — *Los Angeles Lakers*
 
 Source: [https://www.youtube.com/watch?v=gOAsFdduz30](https://www.youtube.com/watch?v=gOAsFdduz30)
@@ -922,6 +1214,66 @@ Zaire Williams: "Chemistry is definitely one for sure. I feel like on the road w
 
 ---
 
+## Deni Avdija Media Availability | Dec. 7, 2026 | Portland Trail Blazers — *Portland Trail Blazers*
+
+Source: [https://www.youtube.com/watch?v=gdlwMHntixQ](https://www.youtube.com/watch?v=gdlwMHntixQ)
+
+_Speakers identified: Deni Avdija_
+
+**1. Deni Avdija — "I think I'm just a passionate guy, I love winning and sometimes my emotions get to me." — Deni Avdija on managing his emotions and staying positive** [00:20](https://www.youtube.com/watch?v=gdlwMHntixQ&t=20s)
+
+Deni Avdija: "I think I'm just a passionate guy, I love winning and sometimes my emotions get to me. It's been before. I need to be better, I need to control my emotions a little bit better, and be more positive. But it's healthy emotions."
+
+[https://www.youtube.com/watch?v=gdlwMHntixQ&t=20s](https://www.youtube.com/watch?v=gdlwMHntixQ&t=20s)
+
+<small>[Clip it](presserclips://clip?v=gdlwMHntixQ&t=20&q=1) · [Send to Slack](presserclips://clip?v=gdlwMHntixQ&t=20&q=1&slack=1)</small>
+
+**2. Deni Avdija — "We have healthy discussions, healthy arguments sometimes, and I think it's part of the sport." — Deni Avdija on healthy team communication and his relationship with Damian Lillard** [00:43](https://www.youtube.com/watch?v=gdlwMHntixQ&t=43s)
+
+Deni Avdija: "I think it's very healthy. We're family here. We have healthy discussions, healthy arguments sometimes, and I think it's part of the sport, part of the game. **Damian Lillard** is a winner, he loves to win, he wants to win. You're always trying to see his perspective, and I think we just did a great job of communicating. It was very loud in the gym, that's why I stood up and tried to talk to him, but in the end of the day, his intentions and my intentions were both right. We both want to win, and we really believe in this team."
+
+[https://www.youtube.com/watch?v=gdlwMHntixQ&t=43s](https://www.youtube.com/watch?v=gdlwMHntixQ&t=43s)
+
+<small>[Clip it](presserclips://clip?v=gdlwMHntixQ&t=43&q=2) · [Send to Slack](presserclips://clip?v=gdlwMHntixQ&t=43&q=2&slack=1)</small>
+
+**3. Deni Avdija — "I have no concern over my free throws. I'm a good shooter, I shot free throws all my life." — Deni Avdija on his free throw shooting and confidence** [02:36](https://www.youtube.com/watch?v=gdlwMHntixQ&t=156s)
+
+Deni Avdija: "Last game wasn't great, I'm aware of that. I'm shooting in the gym, making my free throws, trusting them. I'm going to the line and crunch time and making those. I have no concern over my free throws. I'm a good shooter, I shot free throws all my life. I made big ones. Sometimes we're going to have periods of times that I'm going to miss, and then it's fine. I'm not getting into my head about it. I'm going to keep shooting, keep getting to the line, and I'm trusting my work."
+
+[https://www.youtube.com/watch?v=gdlwMHntixQ&t=156s](https://www.youtube.com/watch?v=gdlwMHntixQ&t=156s)
+
+<small>[Clip it](presserclips://clip?v=gdlwMHntixQ&t=156&q=3) · [Send to Slack](presserclips://clip?v=gdlwMHntixQ&t=156&q=3&slack=1)</small>
+
+---
+
+## Cam Spencer on hitting dagger shots and being overlooked — *HoopsHype*
+
+Source: [https://www.youtube.com/watch?v=gtoh6rMMMiU](https://www.youtube.com/watch?v=gtoh6rMMMiU)
+
+_Speakers identified: Cam Spencer, Unidentified speaker_
+
+**1. Cam Spencer — "when you can silence them it's a fun feeling for sure" — Cam Spencer on the feeling of silencing a road crowd** [00:00](https://www.youtube.com/watch?v=gtoh6rMMMiU&t=0s)
+
+**Unidentified reporter:** "When you nail a dagger to break a team spirit, how do you just describe that feeling?"
+
+**Cam Spencer:** "It feels great. I love playing on the road, always have. I love having the world against you, 20,000 people in the arena rooting against you, hoping that you play poorly. When you can silence them, it's a fun feeling for sure."
+
+[https://www.youtube.com/watch?v=gtoh6rMMMiU&t=0s](https://www.youtube.com/watch?v=gtoh6rMMMiU&t=0s)
+
+<small>[Clip it](presserclips://clip?v=gtoh6rMMMiU&t=0&q=1) · [Send to Slack](presserclips://clip?v=gtoh6rMMMiU&t=0&q=1&slack=1)</small>
+
+**2. Cam Spencer — "just being overlooked. I think we have a lot of guys on the team who have had that" — Cam Spencer on being overlooked and team chemistry** [00:26](https://www.youtube.com/watch?v=gtoh6rMMMiU&t=26s)
+
+**Unidentified reporter:** "Seems like since high school you've been overcoming things or trying to prove people wrong. What is it that motivates you?"
+
+**Cam Spencer:** "Just being overlooked. I think we have a lot of guys on the team who have had that in their careers as well and I think that's what brings us together and creates a chemistry for us to again go prove people wrong. Maybe it plays into our success on the road where the world is against you and the odds are stacked against you. I'm a competitor, man. That motivates me still to this day, just trying to prove people wrong and trying to help the team win."
+
+[https://www.youtube.com/watch?v=gtoh6rMMMiU&t=26s](https://www.youtube.com/watch?v=gtoh6rMMMiU&t=26s)
+
+<small>[Clip it](presserclips://clip?v=gtoh6rMMMiU&t=26&q=2) · [Send to Slack](presserclips://clip?v=gtoh6rMMMiU&t=26&q=2&slack=1)</small>
+
+---
+
 ## “What’s Gonna Help Us Win Is Our Defense.” | Trey Lyles Postgame Sound | 12.06.26 — *Minnesota Timberwolves*
 
 Source: [https://www.youtube.com/watch?v=iu07iZ72IJE](https://www.youtube.com/watch?v=iu07iZ72IJE)
@@ -975,6 +1327,110 @@ Trey Lyles: "Whatever I can do to help the team win, that's really just what I'v
 [https://www.youtube.com/watch?v=iu07iZ72IJE&t=150s](https://www.youtube.com/watch?v=iu07iZ72IJE&t=150s)
 
 <small>[Clip it](presserclips://clip?v=iu07iZ72IJE&t=150&q=6) · [Send to Slack](presserclips://clip?v=iu07iZ72IJE&t=150&q=6&slack=1)</small>
+
+---
+
+## Media Availability: Interim Head Coach Adam Caporn, AJ Dybantsa, and Anthony Davis | 12.7.26 — *Washington Wizards*
+
+Source: [https://www.youtube.com/watch?v=kQKBBPkeeCM](https://www.youtube.com/watch?v=kQKBBPkeeCM)
+
+_Speakers identified: Adam Caporn, AJ Dybantsa, Anthony Davis_
+
+**1. Adam Caporn — "we want to know our main thing defensively is to protect the rim" — Adam Caporn on the team's defensive priority to protect the rim** [00:47](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=47s)
+
+Adam Caporn: "We want to know our main thing defensively is to protect the rim. We have got the size to do it, we have got the talent to do it. But what that is going to lead to, and especially for keeping our bigs around the rim, it is going to require multiple efforts to get to the three-point shooting of a great team like this."
+
+[https://www.youtube.com/watch?v=kQKBBPkeeCM&t=47s](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=47s)
+
+<small>[Clip it](presserclips://clip?v=kQKBBPkeeCM&t=47&q=1) · [Send to Slack](presserclips://clip?v=kQKBBPkeeCM&t=47&q=1&slack=1)</small>
+
+**2. Adam Caporn — "I love how Trae Young has been playing recently, in particular. He is running the team" — Adam Caporn praises Trae Young's recent play and leadership** [01:52](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=112s)
+
+Adam Caporn: "I love how **Trae Young** has been playing recently, in particular. He is running the team, true point guard. I just have a long list of scoring assists, 10 assists, one turnover in Miami, played a fantastic game, and he picked his moments to bring us home tonight. He is allowing and encouraging and facilitating AJ and others to flourish at the same time."
+
+[https://www.youtube.com/watch?v=kQKBBPkeeCM&t=112s](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=112s)
+
+<small>[Clip it](presserclips://clip?v=kQKBBPkeeCM&t=112&q=2) · [Send to Slack](presserclips://clip?v=kQKBBPkeeCM&t=112&q=2&slack=1)</small>
+
+**3. Adam Caporn — "we have been talking about just finding better synergy in our lineups" — Adam Caporn on finding better synergy in the lineup with Anthony Davis** [02:50](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=170s)
+
+Adam Caporn: "We have been talking about just finding better synergy in our lineups. We went to **Anthony Davis** when it was required to go to him, and in the third quarter, he did the same. He screened and let others flourish and hit the glass, and while we are working together like that, I think we will be pretty good offensively."
+
+[https://www.youtube.com/watch?v=kQKBBPkeeCM&t=170s](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=170s)
+
+<small>[Clip it](presserclips://clip?v=kQKBBPkeeCM&t=170&q=3) · [Send to Slack](presserclips://clip?v=kQKBBPkeeCM&t=170&q=3&slack=1)</small>
+
+**4. Adam Caporn — "we have put Keyonte George playing the end of that first quarter, start of the second" — Adam Caporn on using Keyonte George as a floor spacer** [04:36](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=276s)
+
+Adam Caporn: "We have put **Keyonte George** playing the end of that first quarter, start of the second, and repeating that the second half, because he is one of our best players on both sides of the ball, two-way player, and we have been struggling in those periods. So it was pretty simply that, let's get another one of our best players in that period."
+
+[https://www.youtube.com/watch?v=kQKBBPkeeCM&t=276s](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=276s)
+
+<small>[Clip it](presserclips://clip?v=kQKBBPkeeCM&t=276&q=4) · [Send to Slack](presserclips://clip?v=kQKBBPkeeCM&t=276&q=4&slack=1)</small>
+
+**5. AJ Dybantsa — "we are just trying to figure out how to like win those close games" — AJ Dybantsa on the importance of getting stops in close games** [09:34](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=574s)
+
+AJ Dybantsa: "We have been there before, we have been in close games before. We are just trying to figure out how to like win those close games. It is just by getting stops, the only way you can win."
+
+[https://www.youtube.com/watch?v=kQKBBPkeeCM&t=574s](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=574s)
+
+<small>[Clip it](presserclips://clip?v=kQKBBPkeeCM&t=574&q=5) · [Send to Slack](presserclips://clip?v=kQKBBPkeeCM&t=574&q=5&slack=1)</small>
+
+**6. AJ Dybantsa — "it is more so just like keeping our defense more sound, giving a base in our defense" — AJ Dybantsa on team chemistry and defensive foundation** [10:33](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=633s)
+
+AJ Dybantsa: "It is more so just like keeping our defense more sound, giving a base in our defense, a foundation, and get us the foundation offensively for more chemistry."
+
+[https://www.youtube.com/watch?v=kQKBBPkeeCM&t=633s](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=633s)
+
+<small>[Clip it](presserclips://clip?v=kQKBBPkeeCM&t=633&q=6) · [Send to Slack](presserclips://clip?v=kQKBBPkeeCM&t=633&q=6&slack=1)</small>
+
+**7. AJ Dybantsa — "I took the challenge on Jaylen Brown, obviously he is Jaylen Brown, so he will do what he does" — AJ Dybantsa on the challenge of guarding Jaylen Brown** [11:07](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=667s)
+
+AJ Dybantsa: "I took the challenge on **Jaylen Brown**, obviously he is **Jaylen Brown**, so he will do what he does, hit a couple middies, hit a couple threes, but I am just trying to make it tough."
+
+[https://www.youtube.com/watch?v=kQKBBPkeeCM&t=667s](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=667s)
+
+<small>[Clip it](presserclips://clip?v=kQKBBPkeeCM&t=667&q=7) · [Send to Slack](presserclips://clip?v=kQKBBPkeeCM&t=667&q=7&slack=1)</small>
+
+**8. Anthony Davis — "we are constantly learning how to execute in those situations and we are in situations a lot" — Anthony Davis on the team's ongoing learning process** [12:12](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=732s)
+
+Anthony Davis: "We are constantly learning how to execute in those situations and we are in situations a lot. And now, we are starting to figure it out, how to come on the other side of those games."
+
+[https://www.youtube.com/watch?v=kQKBBPkeeCM&t=732s](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=732s)
+
+<small>[Clip it](presserclips://clip?v=kQKBBPkeeCM&t=732&q=8) · [Send to Slack](presserclips://clip?v=kQKBBPkeeCM&t=732&q=8&slack=1)</small>
+
+**9. Anthony Davis — "we are creating shots for ourselves or for others and it is a lot easier to play that way" — Anthony Davis on playing within the system to create shots** [13:20](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=800s)
+
+Anthony Davis: "We are creating shots for ourselves or for others and it is a lot easier to play that way when we have the other guys making shots. Keyonte George making shots, Bilal making shots, Trae. So anytime we are able to just play fast, we are trying to get AJ in transition, playing in transition, it is the recipe for success, so we just got to keep doing it."
+
+[https://www.youtube.com/watch?v=kQKBBPkeeCM&t=800s](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=800s)
+
+<small>[Clip it](presserclips://clip?v=kQKBBPkeeCM&t=800&q=9) · [Send to Slack](presserclips://clip?v=kQKBBPkeeCM&t=800&q=9&slack=1)</small>
+
+**10. Anthony Davis — "it opens up the paint, so you can't really leave him" — Anthony Davis on Keyonte George's impact as a three-point shooter** [14:00](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=840s)
+
+Anthony Davis: "It opens up the paint, so you can't really leave him. He is not only a three-point shooter, he is able to get downhill, he is able to run our backup PG, he knows the post. But he has been very lethal from three this year, and especially like you said, especially in the corners, and anytime we are able to find him, every time he shoots it, I just think it is going in to be honest."
+
+[https://www.youtube.com/watch?v=kQKBBPkeeCM&t=840s](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=840s)
+
+<small>[Clip it](presserclips://clip?v=kQKBBPkeeCM&t=840&q=10) · [Send to Slack](presserclips://clip?v=kQKBBPkeeCM&t=840&q=10&slack=1)</small>
+
+**11. Anthony Davis — "I think we are better than what our record shows" — Anthony Davis on the team's potential versus their record** [15:27](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=927s)
+
+Anthony Davis: "I think we are better than what our record shows. We have been in a lot of close games, just like I said, we just haven't been able to be on the other side of the winning side of those games, you know, because we are continuously learning how to close games. And I think the way we played the last two games, I feel like tonight we kind of put a, you know, like a Laker game together for 48 minutes."
+
+[https://www.youtube.com/watch?v=kQKBBPkeeCM&t=927s](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=927s)
+
+<small>[Clip it](presserclips://clip?v=kQKBBPkeeCM&t=927&q=11) · [Send to Slack](presserclips://clip?v=kQKBBPkeeCM&t=927&q=11&slack=1)</small>
+
+**12. Anthony Davis — "he holds guys accountable, you know, obviously he wants to win" — Anthony Davis on Adam Caporn's coaching style and accountability** [17:05](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=1025s)
+
+Anthony Davis: "He holds guys accountable, you know, obviously he wants to win. His coaching style is a little different, in a good way, not in a bad way. But I think the most thing that I have seen so far within these three games, he has been very, very, you know, he holds guys accountable. He don't like take shit. He wants to win, you know, very badly, you know, and that is all you can ask for in a coach."
+
+[https://www.youtube.com/watch?v=kQKBBPkeeCM&t=1025s](https://www.youtube.com/watch?v=kQKBBPkeeCM&t=1025s)
+
+<small>[Clip it](presserclips://clip?v=kQKBBPkeeCM&t=1025&q=12) · [Send to Slack](presserclips://clip?v=kQKBBPkeeCM&t=1025&q=12&slack=1)</small>
 
 ---
 

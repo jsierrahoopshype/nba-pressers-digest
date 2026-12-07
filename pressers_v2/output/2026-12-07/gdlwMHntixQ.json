@@ -1,0 +1,111 @@
+{
+  "video_title": "Deni Avdija Media Availability | Dec. 7, 2026 | Portland Trail Blazers",
+  "speakers_seen": [
+    "Deni Avdija"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Deni Avdija",
+      "timestamp": "00:20",
+      "summary_phrase": "Deni Avdija on managing his emotions and staying positive",
+      "names_mentioned": [],
+      "excerpt": "I think I'm just a passionate guy, I love winning and sometimes my emotions get to me.",
+      "quote": "I think I'm just a passionate guy, I love winning and sometimes my emotions get to me. It's been before. I need to be better, I need to control my emotions a little bit better, and be more positive. But it's healthy emotions.",
+      "text_blocks": [],
+      "start_seconds": 20,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Deni Avdija on his recent emotional outbursts: I am just a passionate guy and I love winning. I need to be better and control my emotions a little bit better, but it is healthy emotions.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Deni Avdija discusses his need to manage his emotions and maintain a positive mindset during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Deni Avdija",
+      "timestamp": "00:43",
+      "summary_phrase": "Deni Avdija on healthy team communication and his relationship with Damian Lillard",
+      "names_mentioned": [
+        "Damian Lillard"
+      ],
+      "excerpt": "We have healthy discussions, healthy arguments sometimes, and I think it's part of the sport.",
+      "quote": "I think it's very healthy. We're family here. We have healthy discussions, healthy arguments sometimes, and I think it's part of the sport, part of the game. Damian Lillard is a winner, he loves to win, he wants to win. You're always trying to see his perspective, and I think we just did a great job of communicating. It was very loud in the gym, that's why I stood up and tried to talk to him, but in the end of the day, his intentions and my intentions were both right. We both want to win, and we really believe in this team.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Deni Avdija on his sideline interaction with Damian Lillard: We have healthy discussions and healthy arguments sometimes. It was very loud in the gym, that is why I stood up and tried to talk to him, but our intentions were both right.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Damian Lillard"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Deni Avdija explains a communication moment with Damian Lillard and emphasizes their shared commitment to winning.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Deni Avdija",
+      "timestamp": "02:36",
+      "summary_phrase": "Deni Avdija on his free throw shooting and confidence",
+      "names_mentioned": [],
+      "excerpt": "I have no concern over my free throws. I'm a good shooter, I shot free throws all my life.",
+      "quote": "Last game wasn't great, I'm aware of that. I'm shooting in the gym, making my free throws, trusting them. I'm going to the line and crunch time and making those. I have no concern over my free throws. I'm a good shooter, I shot free throws all my life. I made big ones. Sometimes we're going to have periods of times that I'm going to miss, and then it's fine. I'm not getting into my head about it. I'm going to keep shooting, keep getting to the line, and I'm trusting my work.",
+      "text_blocks": [],
+      "start_seconds": 156,
+      "end_seconds": 192,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Deni Avdija is not worried about his recent free throw struggles: I am a good shooter, I shot free throws all my life. I am not getting into my head about it. I am going to keep shooting and trusting my work.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Deni Avdija addresses his recent free throw shooting performance and his confidence in his routine.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "gdlwMHntixQ",
+  "url": "https://www.youtube.com/watch?v=gdlwMHntixQ",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-07T21:30:28Z",
+  "duration_seconds": 195,
+  "processed_at": "2026-12-07T23:53:10Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}

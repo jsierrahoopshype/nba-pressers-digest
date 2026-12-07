@@ -1,0 +1,283 @@
+{
+  "video_title": "Philadelphia 76ers Practice Media Availability 🎙️ | Dominick Barlow | 12.07.26",
+  "speakers_seen": [
+    "Dominick Barlow"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dominick Barlow",
+      "timestamp": "00:05",
+      "summary_phrase": "Dominick Barlow on the 76ers' recent struggles and defensive lapses",
+      "names_mentioned": [
+        "Aaron Wiggins"
+      ],
+      "excerpt": "We just had a bad stretch in that mid-third quarter. Aaron Wiggins obviously got hot.",
+      "quote": "We just had a bad stretch in that mid-third quarter. Aaron Wiggins obviously got hot, but their bench did a good job of changing the pace of the game. Some things we can correct for sure, just attention to detail, and just figure out how to put together a better 48 minutes.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dominick Barlow says the Sixers are focused on fixing defensive lapses and improving their attention to detail after a tough stretch in the third quarter against the Thunder.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Aaron Wiggins"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Dominick Barlow discusses the team's defensive performance and recent struggles during a media availability session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dominick Barlow",
+      "timestamp": "00:37",
+      "summary_phrase": "Dominick Barlow on the benefits of extra practice time",
+      "names_mentioned": [],
+      "excerpt": "This is great for me. I haven't practiced yet, so this has been fun.",
+      "quote": "This is great for me. I haven't practiced yet, so this has been fun. I get to go over stuff, so it's been good. I think Tony kind of pointed to just take this week as fixing and correcting things, and I think it will be good for us.",
+      "text_blocks": [],
+      "start_seconds": 37,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dominick Barlow is embracing the extra practice time this week as a chance to get up to speed and correct mistakes with the team.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tony"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Dominick Barlow explains the benefits of having extra practice time to fix and correct team issues.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dominick Barlow",
+      "timestamp": "01:04",
+      "summary_phrase": "Dominick Barlow on the value of practice reps",
+      "names_mentioned": [],
+      "excerpt": "Reps are always going to be beneficial, but I think just getting a look at stuff.",
+      "quote": "Reps are always going to be beneficial, but I think just getting a look at stuff not at game speed where it's 100 miles an hour, really starting to, because I do my homework, I do my film work, and I understand the plays that we're doing, but I haven't gone over them in this setting before. So you just get a slower pace look, it gives you a better feel.",
+      "text_blocks": [],
+      "start_seconds": 64,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Dominick Barlow says getting reps in a controlled practice setting is helping him better understand the team plays compared to the speed of live games.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Dominick Barlow describes the value of getting practice repetitions at a slower pace to better understand team plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dominick Barlow",
+      "timestamp": "01:34",
+      "summary_phrase": "Dominick Barlow on learning team plays and options",
+      "names_mentioned": [],
+      "excerpt": "Just understanding more options and stuff that we're running. We have so much talent on the floor.",
+      "quote": "Just understanding more options and stuff that we're running. We have so much talent on the floor. There's times where we're going to want to go through a full play, there'll be times where we want to break stuff off and let our talented players make plays. So just continuing to get a feel with that, and we've had different lineups and we're always playing six games, so we're still learning a lot of guys to be honest.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 124,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dominick Barlow on the Sixers offense: We have so much talent that we are still learning when to run a full play and when to let our guys just make plays.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Dominick Barlow discusses the process of learning team plays and balancing set offense with individual creativity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dominick Barlow",
+      "timestamp": "02:15",
+      "summary_phrase": "Dominick Barlow on team bonding and chemistry",
+      "names_mentioned": [],
+      "excerpt": "We're a fourth of the way in, so we have some experience with each other, but we're still a new group.",
+      "quote": "We're a fourth of the way in, so we have some experience with each other, but we're still a new group. Still got to learn each other, and situations like this where we kind of get to slow down, bond, and team build is always good. And I think from an individual standpoint, it's been great. We have a lot of great individual people that have kind of come together and trying to build a nice family.",
+      "text_blocks": [],
+      "start_seconds": 135,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Dominick Barlow says the Sixers are using this practice time to bond and build a family atmosphere as they continue to learn each other as a new group.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Dominick Barlow reflects on the importance of team bonding and building chemistry as a relatively new group.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dominick Barlow",
+      "timestamp": "02:53",
+      "summary_phrase": "Dominick Barlow on the team's current confidence and growth",
+      "names_mentioned": [],
+      "excerpt": "I think we're in a good spot. You know, the feel, I feel stronger going into every game.",
+      "quote": "I think we're in a good spot. You know, the feel, I feel stronger going into every game, and everybody's playing with confidence and a joy, like every other team right now. There's still things we have to correct, and that's going to, we're going to try to do it as quickly as possible, but some of those things kind of take time, and it's going to be great stretches, rough patches, you know, kind of take all the bumps in the road and just kind of stay the course with this thing.",
+      "text_blocks": [],
+      "start_seconds": 173,
+      "end_seconds": 209,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dominick Barlow remains optimistic about the Sixers: We are in a good spot and everyone is playing with confidence and joy despite the bumps in the road.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Dominick Barlow shares his thoughts on the team's current confidence levels and the need for patience during growth.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dominick Barlow",
+      "timestamp": "03:38",
+      "summary_phrase": "Dominick Barlow on staying ready without practice reps",
+      "names_mentioned": [],
+      "excerpt": "Really taking in the information and taking in kind of what I'm seeing.",
+      "quote": "Really taking in the information and taking in kind of what I'm seeing, and just how I can impact the game and help our team. Playing hard is always going to help, but just, you know, we have a lot of intelligence on the basketball court. So, try to use my IQ and figure out where these guys are playing, what areas they're like, when can I cut, when can I not cut, when should I space, when should I be dunker, in transition, understanding running angles, and then obviously defensively with some of the stuff I do.",
+      "text_blocks": [],
+      "start_seconds": 218,
+      "end_seconds": 256,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Dominick Barlow is focused on using his basketball IQ to learn his teammates tendencies and find his spots on the floor.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Dominick Barlow explains how he uses his basketball IQ to understand spacing and positioning while integrating into the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Dominick Barlow",
+      "timestamp": "04:25",
+      "summary_phrase": "Dominick Barlow on Joel Embiid's passing ability",
+      "names_mentioned": [
+        "Joel Embiid"
+      ],
+      "excerpt": "He was great last year, so the ball's coming out of his hands quicker on some of the plays.",
+      "quote": "He was great last year, so the ball's coming out of his hands quicker on some of the plays, and you know, he can score whenever he wants, but I think he's reading the floor, assessing, and continuing to make the right basketball play. Joel will be, so he's going to make the right play regardless, and we like when the ball's in his hands and we trust him to make the play, but his passing is good, it's been great.",
+      "text_blocks": [],
+      "start_seconds": 265,
+      "end_seconds": 296,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dominick Barlow praises Joel Embiid's playmaking: The ball is coming out of his hands quicker and he is consistently making the right basketball play.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joel Embiid"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Dominick Barlow praises Joel Embiid for his improved passing ability and decision-making on the floor.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Dominick Barlow",
+      "timestamp": "05:22",
+      "summary_phrase": "Dominick Barlow on his learning process through observation",
+      "names_mentioned": [],
+      "excerpt": "I like sitting back and observing and letting things play out and then kind of assessing it.",
+      "quote": "I like sitting back and observing and letting things play out and then kind of assessing it the next day. Visual learning, so I like getting the feel for stuff too, but if I'm able to kind of watch and really think and ask my self questions of what would I do in this situation, and how can I help here, that's been that's been good for me. Hopefully I don't have to do that for the rest of the year, but you know, it's always good to to watch and, you know, really understand how your guys are thinking.",
+      "text_blocks": [],
+      "start_seconds": 322,
+      "end_seconds": 360,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Dominick Barlow says he is a visual learner who has been using his time on the sidelines to observe and ask himself how he can help the team in different situations.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Dominick Barlow discusses his personal learning process and how he uses observation to understand his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "eY9YE0fINbY",
+  "url": "https://www.youtube.com/watch?v=eY9YE0fINbY",
+  "channel_team": "Philadelphia 76ers",
+  "published": "2026-12-07T19:36:18Z",
+  "duration_seconds": 373,
+  "processed_at": "2026-12-07T23:53:27Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}

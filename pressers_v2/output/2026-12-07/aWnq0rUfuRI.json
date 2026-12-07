@@ -1,0 +1,211 @@
+{
+  "video_title": "Philadelphia 76ers Practice Media Availability 🎙️ | Anfernee Simons | 12.07.26",
+  "speakers_seen": [
+    "Anfernee Simons"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Anfernee Simons",
+      "timestamp": "00:10",
+      "summary_phrase": "Anfernee Simons on integrating into the 76ers rotation",
+      "names_mentioned": [],
+      "excerpt": "it was good to get some practice time in with the guys and shore up a few things.",
+      "quote": "Obviously, it's still season so you can't do too much, but today we had an extended practice. It was good to get some practice time in with the guys and shore up a few things.",
+      "verbatim_original_language": "",
+      "start_seconds": 10,
+      "end_seconds": 23,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Anfernee Simons says the 76ers used their extended practice time to shore up a few things as they continue to integrate into the rotation.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Anfernee Simons discusses the benefits of having an extended practice session to improve team cohesion.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Anfernee Simons",
+      "timestamp": "00:43",
+      "summary_phrase": "Anfernee Simons on building team chemistry with new teammates",
+      "names_mentioned": [],
+      "excerpt": "our newness shows up in a way of just building chemistry.",
+      "quote": "For the most part, we've been doing well. Obviously, we have our spurts where our newness shows up in a way of just building chemistry. But for the most part, I think everybody's been doing a good job of buying in on their side of the floor and trying to stay together with that. It's going to take time. We have a long way to go, a long season, and there's a lot more steps we've got to take to be able to become the team we want to become.",
+      "verbatim_original_language": "",
+      "start_seconds": 43,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Anfernee Simons admits the 76ers are still working through their newness as they build chemistry, noting that it is going to take time for the team to become who they want to be.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Anfernee Simons reflects on the challenges of building chemistry with new teammates during the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Anfernee Simons",
+      "timestamp": "01:23",
+      "summary_phrase": "Anfernee Simons on adapting to different game situations",
+      "names_mentioned": [],
+      "excerpt": "every game is different, especially for me, so I got to be able to adapt on the fly.",
+      "quote": "It's been pretty good. Obviously, like I said before, every game is different, especially for me, so I got to be able to adapt on the fly and be able to go out there and do everything I can to help the team win. It's not too much to it to be honest. Go out there, be myself, shoot the shots when they're there, and continue to try to do the little things. We've been winning, so not many complaints for me.",
+      "verbatim_original_language": "",
+      "start_seconds": 83,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Anfernee Simons on his role with the 76ers: I just have to be able to adapt on the fly and do everything I can to help the team win. Go out there, be myself, and shoot the shots when they are there.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Anfernee Simons explains his approach to adapting to different game situations to help the team win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Anfernee Simons",
+      "timestamp": "02:13",
+      "summary_phrase": "Anfernee Simons on learning new team terminology",
+      "names_mentioned": [
+        "JB"
+      ],
+      "excerpt": "sometimes you revert back to the things you learned before.",
+      "quote": "For the most part, I think everybody's getting pretty comfortable. Sometimes you revert back to the things you learned before. JB was in Boston for nine or ten years, and so he's used to the terminology there, so it might have those lapses there for me as well. For the most part, everybody's been pretty comfortable with the terminology.",
+      "verbatim_original_language": "",
+      "start_seconds": 133,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Anfernee Simons says he and his teammates are still adjusting to new terminology, noting that players sometimes revert to habits from their previous teams.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "JB"
+        ],
+        "teams": [
+          "PHI",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Anfernee Simons discusses the process of learning new team terminology and the occasional lapses that occur.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Anfernee Simons",
+      "timestamp": "02:44",
+      "summary_phrase": "Anfernee Simons on developing chemistry with Tyrese Maxey",
+      "names_mentioned": [
+        "Tyrese",
+        "Nick",
+        "VJ"
+      ],
+      "excerpt": "we jump straight into the fire when minutes during the game.",
+      "quote": "Because we haven't really done training camp, to be able to communicate and talk out what we want to do when me and Tyrese are in the game, what sets we want to run, how we want to play, those things we've just got to try to figure out. I played a little bit more with VJ in training camp, and even before training camp when we came in for workouts, I was playing with VJ a lot. You can see a little bit of chemistry there. It's not there fully yet, but you can see a little bit more than me with Tyrese because obviously I missed so much time, we jump straight into the fire when minutes during the game. It's going to continue to just be me, Tyrese, and Nick to just continue to communicate on what we want to do, what sets we want to run, how we want to play when we go in there, and just see what's most effective.",
+      "verbatim_original_language": "",
+      "start_seconds": 164,
+      "end_seconds": 228,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Anfernee Simons says he and Tyrese Maxey are still working to build chemistry on the fly because they missed training camp together and are learning their sets during live games.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Maxey",
+          "VJ",
+          "Nick"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Anfernee Simons talks about the ongoing effort to build chemistry with Tyrese Maxey and other teammates on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Anfernee Simons",
+      "timestamp": "04:13",
+      "summary_phrase": "Anfernee Simons on his favorite LeBron James pass",
+      "names_mentioned": [
+        "LeBron"
+      ],
+      "excerpt": "he puts it right on the money and he zips it right into your shooting pocket.",
+      "quote": "The first one I could put on my mind was the first one I got from him in the New York game. He threw one baseline and I didn't expect to get through and it did because I kind of bobbled the ball a little bit. I missed the shot, but that was the first one. That was my first experience of getting a pass from him. They always say he kind of puts it right on the money and he zips it right into your shooting pocket, so that was probably the one I could remember.",
+      "verbatim_original_language": "",
+      "start_seconds": 253,
+      "end_seconds": 284,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Anfernee Simons describes his first experience receiving a pass from LeBron James: They always say he puts it right on the money and zips it right into your shooting pocket.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LeBron James"
+        ],
+        "teams": [
+          "PHI",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Anfernee Simons recalls his first experience receiving a pass from LeBron James during a game against the New York Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "aWnq0rUfuRI",
+  "url": "https://www.youtube.com/watch?v=aWnq0rUfuRI",
+  "channel_team": "Philadelphia 76ers",
+  "published": "2026-12-07T19:24:01Z",
+  "duration_seconds": 284,
+  "processed_at": "2026-12-07T23:53:28Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,100 @@
+{
+  "video_title": "Cam Spencer on hitting dagger shots and being overlooked",
+  "speakers_seen": [
+    "Cam Spencer",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cam Spencer",
+      "speakers": [
+        "Unidentified reporter",
+        "Cam Spencer"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Cam Spencer on the feeling of silencing a road crowd",
+      "names_mentioned": [],
+      "excerpt": "when you can silence them it's a fun feeling for sure",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "When you nail a dagger to break a team spirit, how do you just describe that feeling?"
+        },
+        {
+          "speaker": "Cam Spencer",
+          "text": "It feels great. I love playing on the road, always have. I love having the world against you, 20,000 people in the arena rooting against you, hoping that you play poorly. When you can silence them, it's a fun feeling for sure."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 23,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Cam Spencer on the feeling of hitting a dagger on the road: I love having the world against you, 20,000 people in the arena rooting against you. When you can silence them, it is a fun feeling for sure.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [],
+        "topics": [],
+        "context": "Cam Spencer describes the feeling of making a game-deciding shot in front of a hostile road crowd.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cam Spencer",
+      "speakers": [
+        "Unidentified reporter",
+        "Cam Spencer"
+      ],
+      "timestamp": "00:26",
+      "summary_phrase": "Cam Spencer on being overlooked and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "just being overlooked. I think we have a lot of guys on the team who have had that",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Seems like since high school you've been overcoming things or trying to prove people wrong. What is it that motivates you?"
+        },
+        {
+          "speaker": "Cam Spencer",
+          "text": "Just being overlooked. I think we have a lot of guys on the team who have had that in their careers as well and I think that's what brings us together and creates a chemistry for us to again go prove people wrong. Maybe it plays into our success on the road where the world is against you and the odds are stacked against you. I'm a competitor, man. That motivates me still to this day, just trying to prove people wrong and trying to help the team win."
+        }
+      ],
+      "start_seconds": 26,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Cam Spencer says being overlooked is the common thread that drives his team chemistry. I think we have a lot of guys on the team who have had that in their careers as well and I think that is what brings us together.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cam Spencer explains how being overlooked throughout his career motivates him and contributes to his team's chemistry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "gtoh6rMMMiU",
+  "url": "https://www.youtube.com/watch?v=gtoh6rMMMiU",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-07T14:51:37Z",
+  "duration_seconds": 65,
+  "processed_at": "2026-12-07T23:53:20Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}

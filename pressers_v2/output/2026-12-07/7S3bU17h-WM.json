@@ -1,0 +1,143 @@
+{
+  "video_title": "Micah Nori Media Availability | Dec. 7, 2026 | Portland Trail Blazers",
+  "speakers_seen": [
+    "Micah Nori"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Nori",
+      "timestamp": "00:12",
+      "summary_phrase": "Micah Nori on managing the team's schedule during unexpected gaps",
+      "names_mentioned": [],
+      "excerpt": "yesterday was essentially a blackout day. I think that's the first one we've had all year",
+      "quote": "Obviously not knowing, with the fact that we did lose to Memphis, it gave us a few extra days. So yesterday was essentially a blackout day. I think that's the first one we've had all year where we just had no one in the practice facility. Today was more of a get what you need, a lot of film, clean up, extra time in there, and then just did a lot of shooting on the floor and then just treatments and those type of things.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Micah Nori explains how the team utilized their unexpected schedule gap following the loss to Memphis, noting that yesterday was a full blackout day with no one in the practice facility.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Micah Nori explains how the team utilized their schedule during a break following a loss to Memphis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Nori",
+      "timestamp": "01:09",
+      "summary_phrase": "Micah Nori on the modern trend of prioritizing rest over practice",
+      "names_mentioned": [],
+      "excerpt": "more so than prior, I think a lot of teams, coaches, and just with the sports science",
+      "quote": "More so than prior, I think a lot of teams, coaches, and just with the sports science and all that, you almost air on the side of the rest. I think back in the day, a lot of times you would have practice, or how hard the practice was, it ended on the mood of the coach, whether or not they were happy or frustrated. We try to basically, again, that's why this week was a little bit different. We pretty much have the whole year planned out through the HNP, the health performance, all that type of stuff, as to where is a rest day, where is a good hard practice day.",
+      "text_blocks": [],
+      "start_seconds": 69,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori discusses the shift in NBA practice culture, noting that teams now rely on sports science to plan rest days rather than basing practice intensity on the mood of the coach.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses how modern sports science influences the team's approach to scheduling rest days versus practice days.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Nori",
+      "timestamp": "05:32",
+      "summary_phrase": "Micah Nori on the team's need to improve offensive spacing",
+      "names_mentioned": [],
+      "excerpt": "we got to work on our spacing a little bit and just clean up some of the spacing",
+      "quote": "It would be easy to sit here and say make more shots. We know that's not the case, but we got to work on our spacing a little bit and just clean up some of the spacing and opening up gaps for, now that Josh is back, he's another guy that gets downhill, much like Denny. So we just got to make sure we re-emphasize and reinforce exactly what we want on our spacing things to give those guys both more space and then also where their outlets will be and where those shots will come from.",
+      "text_blocks": [],
+      "start_seconds": 332,
+      "end_seconds": 369,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Micah Nori says the Blazers are focusing on improving offensive spacing to better accommodate downhill threats like Josh Hart and Deni Avdija.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Josh Hart",
+          "Deni Avdija"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses the need to improve offensive spacing to better accommodate the playing styles of Josh Hart and Deni Avdija.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Micah Nori",
+      "timestamp": "06:33",
+      "summary_phrase": "Micah Nori on the recovery progress of Robert Williams III",
+      "names_mentioned": [
+        "Robert Williams III"
+      ],
+      "excerpt": "he is on a good road to recovery and it's at that thing now",
+      "quote": "I don't know how long, we haven't really talked about his time frame. I think again, he is trending towards hopefully, I mean, I don't even want to put a time on it, but he is getting better. He's not in his walking boot anymore, and so it's just a matter of being able to get himself back ramped up, return to play, get his minutes and all those, but he is, he is on a good road to recovery and it's at that thing now where it's starting to get ramped back up.",
+      "text_blocks": [],
+      "start_seconds": 393,
+      "end_seconds": 418,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Robert Williams III is making progress in his recovery and is no longer in a walking boot, according to Micah Nori. The team is not yet putting a specific timeline on his return to play.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Robert Williams III"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Micah Nori provides an update on the recovery progress of Robert Williams III, noting he is out of his walking boot.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "7S3bU17h-WM",
+  "url": "https://www.youtube.com/watch?v=7S3bU17h-WM",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-07T21:34:49Z",
+  "duration_seconds": 418,
+  "processed_at": "2026-12-07T23:53:14Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}
