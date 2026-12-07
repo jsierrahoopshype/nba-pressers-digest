@@ -1,0 +1,201 @@
+{
+  "video_title": "“What’s Gonna Help Us Win Is Our Defense.” | Trey Lyles Postgame Sound | 12.06.26",
+  "speakers_seen": [
+    "Trey Lyles"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Trey Lyles",
+      "timestamp": "00:08",
+      "summary_phrase": "Trey Lyles on his role with the Minnesota Timberwolves",
+      "names_mentioned": [],
+      "excerpt": "to be a part of a team like this, to be here on an NBA team",
+      "quote": "Amazing to be a part of a team like this. Last year I was in Spain, so to be here on an NBA team, on a championship-level team, contributing all the way through the games in crunch time, it means a lot to me.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Trey Lyles on his journey from playing in Spain last year to contributing in crunch time for the Timberwolves: It means a lot to me to be on a championship level team.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Trey Lyles reflects on his journey from playing in Spain last year to contributing to the Minnesota Timberwolves during crunch time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Trey Lyles",
+      "timestamp": "00:29",
+      "summary_phrase": "Trey Lyles on the team's ability to win close games",
+      "names_mentioned": [],
+      "excerpt": "It shows our capabilities as a squad, whether we have everybody playing or guys are out",
+      "quote": "Amazing. It shows we can win down the stretch against good teams. Against a team that we've seen three times now in the first 24 games, that's hard to do. We've done it now twice against two teams. It shows our capabilities as a squad, whether we have everybody playing or guys are out like tonight and the last few weeks. It shows our composure as a group and our ability to win games.",
+      "text_blocks": [],
+      "start_seconds": 29,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Trey Lyles says the Timberwolves winning close games despite missing players shows the composure of the group and their ability to win down the stretch against good teams.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Trey Lyles discusses the team's composure and ability to win close games despite having players out due to injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Trey Lyles",
+      "timestamp": "00:55",
+      "summary_phrase": "Trey Lyles on Rudy Gobert's offensive impact",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "He made confident plays. He got the ball and he knew exactly what he was doing",
+      "quote": "He made confident plays. He got the ball and he knew exactly what he was doing with it. That's what we need from him in those positions and he made the right plays tonight and we believe in him, that's why we give him the ball.",
+      "text_blocks": [],
+      "start_seconds": 55,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Trey Lyles on Rudy Gobert: He made confident plays and knew exactly what he was doing with the ball. We believe in him, that is why we give him the ball.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trey Lyles praises Rudy Gobert for his confident offensive decision-making during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Trey Lyles",
+      "timestamp": "01:11",
+      "summary_phrase": "Trey Lyles on Jonathan Minott's defensive growth",
+      "names_mentioned": [
+        "Jonathan Minott"
+      ],
+      "excerpt": "his ability to make things happen, even if his shot's not falling, he's still able to guard",
+      "quote": "Just his confidence. His ability to make things happen, even if his shot's not falling, he's still able to guard smaller guys and impact the game that way. He's done that tonight with some key stops and key steals. His ability to impact the game not only offensively.",
+      "text_blocks": [],
+      "start_seconds": 71,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Trey Lyles praises Jonathan Minott for his defensive growth, noting his ability to impact the game with key stops and steals even when his shot is not falling.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jonathan Minott"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trey Lyles highlights Jonathan Minott's defensive impact and confidence despite his shooting performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Trey Lyles",
+      "timestamp": "01:56",
+      "summary_phrase": "Trey Lyles on the team's defensive identity",
+      "names_mentioned": [],
+      "excerpt": "our ability to really strap up defensively down the stretch helps us out a lot",
+      "quote": "I think it comes from us talking to one another and knowing what we're capable of and holding each other to a higher standard. We want to win games. We know we can't win them all in the first half. Our ability to really strap up defensively down the stretch helps us out a lot and that's what's going to help us win. Our defense. Our offense, we can score at any position, so our defense is what we really hang our hat on.",
+      "text_blocks": [],
+      "start_seconds": 116,
+      "end_seconds": 148,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Trey Lyles on the Timberwolves defensive identity: Our offense, we can score at any position, so our defense is what we really hang our hat on. That is what is going to help us win.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Trey Lyles explains that the team's defensive identity and communication are the keys to their success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Trey Lyles",
+      "timestamp": "02:30",
+      "summary_phrase": "Trey Lyles on maintaining readiness for his role",
+      "names_mentioned": [],
+      "excerpt": "whatever I can do to help the team win, that's really just what I've been preaching",
+      "quote": "Whatever I can do to help the team win, that's really just what I've been preaching to myself and to everybody on the team. Just staying ready whether you're starting five minutes, 10 minutes, 15 minutes, it doesn't matter.",
+      "text_blocks": [],
+      "start_seconds": 150,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Trey Lyles on his mindset: Whatever I can do to help the team win, that is really just what I have been preaching to myself. Just staying ready whether you are playing five minutes, 10 minutes, 15 minutes, it does not matter.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Trey Lyles discusses his mindset regarding staying ready to contribute to the team regardless of his minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "iu07iZ72IJE",
+  "url": "https://www.youtube.com/watch?v=iu07iZ72IJE",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-07T04:00:32Z",
+  "duration_seconds": 293,
+  "processed_at": "2026-12-07T04:27:01Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}

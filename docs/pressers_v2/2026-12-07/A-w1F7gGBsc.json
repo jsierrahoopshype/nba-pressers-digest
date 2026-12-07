@@ -1,0 +1,302 @@
+{
+  "video_title": "“I Thought We Did Great.” | Rudy Gobert Postgame Sound | 12.06.26",
+  "speakers_seen": [
+    "Rudy Gobert",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rudy Gobert",
+      "speakers": [
+        "Unidentified reporter",
+        "Rudy Gobert"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Rudy Gobert on the Timberwolves' late-game offensive execution",
+      "names_mentioned": [
+        "Rudy Gobert",
+        "Jaden McDaniels"
+      ],
+      "excerpt": "I wanted to finish the play, but he stepped up, so it was easy drop-off to Jaden McDaniels.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Last play of finding Jaden McDaniels, how you start to develop and how you got there?"
+        },
+        {
+          "speaker": "Rudy Gobert",
+          "text": "I just wanted to give Jaden McDaniels an advantage, and the pocket was there, so we did a great job hitting me in the pocket. It was pretty much a two-on-one at this point, so I wanted to finish the play, but he stepped up, so it was easy drop-off to Jaden McDaniels."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rudy Gobert explains the late game execution on the final play for Jaden McDaniels saying it was a two on one situation and they did a great job hitting him in the pocket for the easy drop off",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rudy Gobert explains the late-game play where he found Jaden McDaniels for an easy basket.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rudy Gobert",
+      "speakers": [
+        "Unidentified reporter",
+        "Rudy Gobert"
+      ],
+      "timestamp": "00:23",
+      "summary_phrase": "Rudy Gobert on finding a rhythm in the Timberwolves' offense",
+      "names_mentioned": [],
+      "excerpt": "Throughout the game, I didn't get that much touches, and I stayed ready.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "That was your last of like three plays down the stretch offensively. Do you feel like you're starting to find a little bit of a groove and rhythm there with this offense?"
+        },
+        {
+          "speaker": "Rudy Gobert",
+          "text": "Throughout the game, I didn't get that much touches, and I stayed ready. I try to be available down the stretch, keep making the right play for my teammates, and the ball came, so just try to finish with power and poise and make the right play."
+        }
+      ],
+      "start_seconds": 23,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rudy Gobert on finding his rhythm in the offense despite limited touches throughout the game saying he just tries to stay ready and make the right play for his teammates down the stretch",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert discusses staying ready and making the right plays for his teammates during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rudy Gobert",
+      "speakers": [
+        "Unidentified reporter",
+        "Rudy Gobert"
+      ],
+      "timestamp": "00:51",
+      "summary_phrase": "Rudy Gobert on the importance of teammate trust",
+      "names_mentioned": [],
+      "excerpt": "Trust takes time. For me and for us as a team, it's just about trying to make the right play.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You talked throughout the time here about the importance of your teammates trusting you. Seeing them really trust you down the stretch tonight, how do you feel like that this season has gone overall in the course of you building that trust?"
+        },
+        {
+          "speaker": "Rudy Gobert",
+          "text": "Trust takes time. For me and for us as a team, it's just about trying to make the right play, make the play that's there, and read the defense. We have all the weapons to punish the defense wherever we can punish the defense. I thought we did a good job doing that tonight down the stretch, and they were leaving me, they were daring them to pass me the ball to finish, which we did a great job taking advantage of that."
+        }
+      ],
+      "start_seconds": 51,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rudy Gobert on building trust with his teammates saying trust takes time and the team is focused on reading the defense and punishing them wherever possible",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rudy Gobert reflects on the process of building trust with his teammates throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rudy Gobert",
+      "speakers": [
+        "Unidentified reporter",
+        "Rudy Gobert"
+      ],
+      "timestamp": "01:58",
+      "summary_phrase": "Rudy Gobert praises Jaden McDaniels' late-game decision making",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "It was great for him to not hunt his shot, but make the right play.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What's the say about Jaden McDaniels four nights ago he's the hero and tonight he makes the right play and gets off the ball every time down the stretch?"
+        },
+        {
+          "speaker": "Rudy Gobert",
+          "text": "That's exactly what I told him. It was great for him to not hunt his shot, but make the right play, and the defense was ready for him to shoot the ball, which gave us the advantage that we needed, and he made the right play."
+        }
+      ],
+      "start_seconds": 118,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Rudy Gobert praises Jaden McDaniels for his late game decision making saying it was great to see him not hunt his shot but instead make the right play when the defense was ready for him",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rudy Gobert praises Jaden McDaniels for making the correct reads and not forcing shots in the final minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rudy Gobert",
+      "speakers": [
+        "Unidentified speaker",
+        "Rudy Gobert"
+      ],
+      "timestamp": "02:56",
+      "summary_phrase": "Rudy Gobert on Jaden McDaniels' growth and value",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "It's not easy to get outside of the league and then to come back and have an important role.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Jaden was telling us just like kind of what it means for him to go through what he's gone through and then to be in the starting lineup and 17 and 10, just what do you think it meant for him and says about the value that he has to this group that he kind of came through in that spot for you guys?"
+        },
+        {
+          "speaker": "Rudy Gobert",
+          "text": "It means a lot. It's not easy to get outside of the league and then to come back and have an important role, so you just credit to him, credit to his mindset, his work, just keep improving himself on and off the court. I had Jaden when I was in Utah when he was a rookie, and he's grown so much. But more importantly, yeah, his mind. I can see his poise, the way he makes the right play, and I like the way he plays defense too, just being physical, rebounding, doing all the little things that we need as a team."
+        }
+      ],
+      "start_seconds": 176,
+      "end_seconds": 241,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Rudy Gobert credits Jaden McDaniels for his growth and mindset saying it is not easy to get out of the league and come back to have such an important role for the team",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN",
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rudy Gobert discusses the growth and maturity of Jaden McDaniels since they were teammates in Utah.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Rudy Gobert",
+      "speakers": [
+        "Unidentified speaker",
+        "Rudy Gobert"
+      ],
+      "timestamp": "06:21",
+      "summary_phrase": "Rudy Gobert on Mike Conley's ability to change pace",
+      "names_mentioned": [
+        "Mike Conley"
+      ],
+      "excerpt": "Mike Conley is great at changing pace. The best scorers in the league they don't go 100 miles an hour all the time.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You've talked about a lot of point guards and kind of telling them to slow down when you're setting screens. Mike Conley is just like one of the fastest playing players out there but seems to really kind of get that message of slowing down and kind of hiding. What what makes him so good at that?"
+        },
+        {
+          "speaker": "Rudy Gobert",
+          "text": "Mike Conley is great at changing pace. The best scorers in the league they don't go 100 miles an hour all the time. A lot of the best scorers in this league are good at changing pace, and obviously with the pick and roll, when I set a screen, I already give the guy an advantage. So at that point, it's pretty much he already has his man beat, so it's more about reading than about going fast."
+        }
+      ],
+      "start_seconds": 381,
+      "end_seconds": 433,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rudy Gobert explains why Mike Conley is so effective in the pick and roll saying the best players in the league are not going 100 miles an hour all the time but are instead great at changing pace",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike Conley"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rudy Gobert explains why Mike Conley is effective at running the pick and roll by changing his pace.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "A-w1F7gGBsc",
+  "url": "https://www.youtube.com/watch?v=A-w1F7gGBsc",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-07T04:06:00Z",
+  "duration_seconds": 538,
+  "processed_at": "2026-12-07T04:27:18Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}

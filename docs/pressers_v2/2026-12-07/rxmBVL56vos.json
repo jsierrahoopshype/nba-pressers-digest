@@ -1,0 +1,210 @@
+{
+  "video_title": "“The Confidence Is Very High.” | Jonathan Kuminga Postgame Sound | 12.06.26",
+  "speakers_seen": [
+    "Jonathan Kuminga"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jonathan Kuminga",
+      "timestamp": "00:05",
+      "summary_phrase": "Jonathan Kuminga on the importance of Rudy Gobert's playmaking",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "It all started with Bones and Rudy being very poised in our pick-and-roll.",
+      "quote": "It all started with Bones and Rudy being very poised in our pick-and-roll. It was all over him, and just him staying poised and making that play, and then Rudy making one of the best passes. So, I think it started with those two. Without those two and us not picking well and being poised, we wouldn't get the ball.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jonathan Kuminga credits the poise of Bones and Rudy Gobert in the pick and roll for sparking the offense tonight.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bones Hyland",
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jonathan Kuminga discusses the execution of pick-and-roll plays involving his teammates after a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jonathan Kuminga",
+      "timestamp": "00:37",
+      "summary_phrase": "Jonathan Kuminga on the team's growing chemistry",
+      "names_mentioned": [],
+      "excerpt": "We all came here a little early in the summer, and since then we've been grinding.",
+      "quote": "We all came here a little early in the summer, and since then we've been grinding. We've been going at it, building our chemistry from the jump, and I think it's showing. Not as much as we wanted it to show, but we're getting there slowly. As everybody gets back and everybody's healthy, I think we're going to keep growing.",
+      "text_blocks": [],
+      "start_seconds": 37,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jonathan Kuminga says the team chemistry is still a work in progress but believes they will keep growing as the roster gets fully healthy.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jonathan Kuminga reflects on the team's chemistry development since the summer and the impact of players returning from injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jonathan Kuminga",
+      "timestamp": "01:13",
+      "summary_phrase": "Jonathan Kuminga on maintaining composure during late-game situations",
+      "names_mentioned": [],
+      "excerpt": "Sometimes a game takes you left and right, and you got to find a way to be calm.",
+      "quote": "Sometimes a game takes you left and right, and you got to find a way to be calm and figure it out. Playing through all the fouls, playing through anything, and I think so far, I think we are good at that. No matter how the offense is going, as long as we all come together and lock in, I think we have a better result.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 98,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jonathan Kuminga on late game execution: You have to find a way to be calm and figure it out no matter how the offense is going.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga explains the importance of maintaining composure and focus during late-game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jonathan Kuminga",
+      "timestamp": "01:53",
+      "summary_phrase": "Jonathan Kuminga on his defensive development and learning from Jaden McDaniels",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "I try to do as much as I can on defense. Most of them I get called for fouls.",
+      "quote": "I try to do as much as I can on defense. Most of them I get called for fouls, so not that I want to pick and choose when to be more aggressive and not to, it's just some things I'm still learning. As I watch Jaden, because he's good at doing, at playing defense, so you know, I'm still learning certain stuff.",
+      "text_blocks": [],
+      "start_seconds": 113,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jonathan Kuminga says he is still learning how to balance aggression on defense and is studying Jaden McDaniels to improve his game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jonathan Kuminga discusses his defensive development and learning from teammate Jaden McDaniels.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jonathan Kuminga",
+      "timestamp": "02:38",
+      "summary_phrase": "Jonathan Kuminga on the team's high confidence level",
+      "names_mentioned": [],
+      "excerpt": "The confidence is very high. We believe in us winning, no matter what it is.",
+      "quote": "The confidence is very high. We believe in us winning, no matter what it is, no matter who we have on the floor. And I think we have that confidence. As I said earlier, everybody here can play, everybody here can score and play defense. So the confidence is very high on each and everyone. I believe that anybody could take us home and help us win a game.",
+      "text_blocks": [],
+      "start_seconds": 158,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "The confidence is very high says Jonathan Kuminga. He believes that anybody on the roster can step up and help the team win a game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga describes the high level of confidence within the team regarding their ability to win games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jonathan Kuminga",
+      "timestamp": "03:29",
+      "summary_phrase": "Jonathan Kuminga on Bones' leadership and passion for winning",
+      "names_mentioned": [
+        "Bones"
+      ],
+      "excerpt": "Nobody really wants to win as much as Bones.",
+      "quote": "Everybody knows how to play basketball in here, and that's the best thing about us. We have a lot of winners. We have a lot of people that know how to play basketball and wants to win. I think out of everybody, nobody really wants to win as much as Bones. Bones got the passion, you know, like you see when he plays, you see when he's out on the court. He's always helping us and he keeps helping us, and he's playing real grateful for us.",
+      "text_blocks": [],
+      "start_seconds": 209,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jonathan Kuminga says nobody on the team wants to win as much as Bones and praises his passion on the court.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bones Hyland"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jonathan Kuminga praises the leadership and competitive passion of his teammate Bones Hyland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "rxmBVL56vos",
+  "url": "https://www.youtube.com/watch?v=rxmBVL56vos",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-07T03:56:45Z",
+  "duration_seconds": 244,
+  "processed_at": "2026-12-07T04:27:16Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}

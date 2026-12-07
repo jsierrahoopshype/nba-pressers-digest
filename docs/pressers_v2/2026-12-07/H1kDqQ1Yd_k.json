@@ -1,0 +1,355 @@
+{
+  "video_title": "\"He [Trey Lyles] Has Been Invaluable To Us.\" | Chris Finch Postgame Sound | 12.06.26",
+  "speakers_seen": [
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "timestamp": "00:06",
+      "summary_phrase": "Chris Finch on the Timberwolves' defensive execution against the Clippers",
+      "names_mentioned": [
+        "Bones Hyland",
+        "Bones",
+        "Ivica Zubac",
+        "Rudy Gobert"
+      ],
+      "excerpt": "they were aggressive in the pick and roll coverages they weren't going to let Bones or Ivica come off clean",
+      "quote": "All credit to the guards, really. They came up, they were aggressive in the pick and roll coverages. They weren't going to let Bones or Ivica come off clean, and they just trusted the right play. The right play was to Rudy in the pocket. He had the wide-open roll dunk, which was a huge bucket, obviously, to tighten the game up.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch credits the Timberwolves guards for their aggressive pick and roll coverage against the Clippers, noting they trusted the right play to Rudy Gobert in the pocket to secure the win.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bones Hyland",
+          "Ivica Zubac"
+        ],
+        "teams": [
+          "MIN",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the Timberwolves defensive execution against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "00:46",
+      "summary_phrase": "Chris Finch on Jaden McDaniels' defensive impact against Bones Hyland",
+      "names_mentioned": [
+        "Jaden McDaniels",
+        "Bones Hyland"
+      ],
+      "excerpt": "he battled him, Bones is an extremely gifted, tough shot maker, you know he loves that mid-range",
+      "quote": "He battled him. Bones is an extremely gifted, tough shot maker, you know he loves that mid-range. He has a lot of wiggle to his game, so he's able to draw fouls. But the last couple possessions, Jaden got in front, he fought him for position, forced him with the step out of bounds, and just made enough plays down the stretch to cut his water off.",
+      "text_blocks": [],
+      "start_seconds": 46,
+      "end_seconds": 72,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch praised Jaden McDaniels for his defensive effort against Bones Hyland, saying he fought for position and made enough plays down the stretch to cut his water off.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaden McDaniels",
+          "Bones Hyland"
+        ],
+        "teams": [
+          "MIN",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Chris Finch praises Jaden McDaniels for his defensive effort against Bones Hyland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "01:24",
+      "summary_phrase": "Chris Finch on how winning close games builds team confidence",
+      "names_mentioned": [],
+      "excerpt": "clutch games can be a coin flip, if you're good at them one year, it doesn't mean you're good at them the next",
+      "quote": "We get in enough of these situations. We all know clutch games can be a coin flip, if you're good at them one year, it doesn't mean you're good at them the next. We've seen that all throughout the league. But we have belief that when we get down, if we get stops and we're making the right plays for each other and executing pretty well with the defense in front of us, we're okay. Mostly it's their defensive playmaking. We've been able to get timely steals, timely turnovers and stops when we've been able to really rely on something down the stretch.",
+      "text_blocks": [],
+      "start_seconds": 84,
+      "end_seconds": 124,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch on winning close games: We have belief that when we get down, if we get stops and we are making the right plays for each other and executing pretty well with the defense in front of us, we are okay.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch explains how winning close games builds confidence within the Timberwolves roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "02:06",
+      "summary_phrase": "Chris Finch on the Timberwolves' offensive struggles against the Clippers",
+      "names_mentioned": [],
+      "excerpt": "this is extremely aggressive paint defense you play, and we had to make a lot more passes earlier",
+      "quote": "This is extremely aggressive paint defense you play, and we had to make a lot more passes earlier. They were there, but we didn't see them. We didn't really find them too much in the second half here and there a little bit. This is extremely aggressive paint defense you play, and we had to make a lot more passes earlier.",
+      "text_blocks": [],
+      "start_seconds": 126,
+      "end_seconds": 149,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Chris Finch notes the Timberwolves struggled against the Clippers aggressive paint defense, saying they had to make more passes earlier but did not see them in the second half.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Chris Finch addresses the offensive struggles the Timberwolves faced against the Clippers paint defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "02:47",
+      "summary_phrase": "Chris Finch on the defensive adjustments made to slow down Bones Hyland",
+      "names_mentioned": [
+        "Bones Hyland",
+        "Jaden McDaniels"
+      ],
+      "excerpt": "we didn't have a great plan for the Bones isolation until we started fronting him",
+      "quote": "To be completely fair, we didn't have a great plan for the Bones isolation until we started fronting him. It made it a little bit tougher. You need to set up the defense on the floor to take away some things that you know are coming there. We did a decent job of adjusting in the last few minutes and that was able to get enough stops to win the battle. You got to have length on him too, because he's so tall and has such a high release, and Jaden does a good job of being able to bother him with his added length.",
+      "text_blocks": [],
+      "start_seconds": 167,
+      "end_seconds": 207,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch admits the Timberwolves did not have a great plan for Bones Hyland isolation until they started fronting him, but credits Jaden McDaniels length for helping bother him.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bones Hyland",
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN",
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Chris Finch explains the defensive adjustments made to contain Bones Hyland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "03:51",
+      "summary_phrase": "Chris Finch on Trey Lyles' versatility and value to the team",
+      "names_mentioned": [
+        "Trey Lyles"
+      ],
+      "excerpt": "he does it 115% better than anyone can expect somebody to do",
+      "quote": "He is invaluable to us. We were able to get him in the action a lot. It creates some advantage with him. He played smart, rebounded a ton. He's such a good defensive player. His help defense is game plan execution. I don't know the last time he's played 36 minutes, but I'll be thankful that tomorrow is an off day, I'm sure. He's been better than advertised, better than we could have ever hoped for.",
+      "text_blocks": [],
+      "start_seconds": 231,
+      "end_seconds": 260,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Chris Finch on Trey Lyles: He is invaluable to us. He played smart, rebounded a ton. He has been better than advertised, better than we could have ever hoped for.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Trey Lyles"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch praises Trey Lyles for his versatility and impact on the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Chris Finch",
+      "timestamp": "04:37",
+      "summary_phrase": "Chris Finch on the team's improved execution after the late timeout",
+      "names_mentioned": [
+        "Trey Lyles",
+        "Rudy Gobert"
+      ],
+      "excerpt": "try to get Trey in the action that had been good to us",
+      "quote": "Try to get Trey in the action that had been good to us. Think give us enough distortion and then we were able to get to some basic pick and roll right there. We found Rudy a couple times. We found him at the and-one dunk too when they were going to be aggressive on the ball, so we had to try to use it against them.",
+      "text_blocks": [],
+      "start_seconds": 277,
+      "end_seconds": 303,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Chris Finch explains the late game execution, noting they tried to get Trey Lyles in the action to create distortion before finding Rudy Gobert in the pick and roll.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Trey Lyles",
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Chris Finch discusses the team's improved execution following a late timeout.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Chris Finch",
+      "timestamp": "05:12",
+      "summary_phrase": "Chris Finch on the importance of spacing and decisive passing",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "decisive passing, of course, but also just better spacing",
+      "quote": "Decisive passing, of course, but also just better spacing. Sometimes we just have this habit of in pick and roll, collapsing the floor on top of him. And certainly when they're aggressive like they were up at the level of the screen, it's really paramount that you get to your spots early.",
+      "text_blocks": [],
+      "start_seconds": 312,
+      "end_seconds": 332,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Chris Finch emphasizes the importance of spacing and decisive passing, noting the team has a habit of collapsing the floor on top of the ball handler during pick and roll situations.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch emphasizes the importance of spacing and passing in pick and roll situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Chris Finch",
+      "timestamp": "05:40",
+      "summary_phrase": "Chris Finch on the team's trust in Rudy Gobert's finishing ability",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "it's coming now even more because he's finishing better, he's completing plays",
+      "quote": "It's coming now even more because he's finishing better, he's completing plays. We are always preaching make the right play, and if the right play is to Rudy, then that's what we want to do. We thought we'd have more lobs to him by now in the season, those haven't been here, but I'll take all these plays because they're fundamentally solid.",
+      "text_blocks": [],
+      "start_seconds": 340,
+      "end_seconds": 364,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch says the team is trusting Rudy Gobert more because he is finishing better, adding that while they hoped for more lobs, he will take the fundamentally solid plays they are getting.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch discusses the team's trust in Rudy Gobert's finishing ability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Chris Finch",
+      "timestamp": "06:19",
+      "summary_phrase": "Chris Finch on TJ Shannon's development and consistency",
+      "names_mentioned": [
+        "TJ Shannon"
+      ],
+      "excerpt": "it's consistency, we pretty much know what we're going to get from him every single night",
+      "quote": "It's consistency, we pretty much know what we're going to get from him every single night. And then once you have that, you're able to grow your production. You're not having these wildly fluctuating games. But the biggest growth I've seen from him is on the defensive end of the floor. His defense has just gotten a lot better, whether it be on-ball contain, whether it be choosing the right routes, whether it be just game plan execution, and taking some better matchups.",
+      "text_blocks": [],
+      "start_seconds": 379,
+      "end_seconds": 411,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch highlights the growth of TJ Shannon, noting that his biggest improvement has been on the defensive end of the floor regarding on ball contain and game plan execution.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "TJ Shannon"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch evaluates the growth and consistency of TJ Shannon's defensive play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "H1kDqQ1Yd_k",
+  "url": "https://www.youtube.com/watch?v=H1kDqQ1Yd_k",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-07T03:40:27Z",
+  "duration_seconds": 441,
+  "processed_at": "2026-12-07T04:27:35Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}

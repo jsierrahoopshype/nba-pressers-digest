@@ -1,0 +1,624 @@
+{
+  "video_title": "Postgame Media Availability with Coach Daigneault, Ajay, and Shai | OKC Thunder | December 6, 2026",
+  "speakers_seen": [
+    "Mark Daigneault",
+    "Ajay Mitchell",
+    "Shai Gilgeous-Alexander"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mark Daigneault",
+      "timestamp": "00:14",
+      "summary_phrase": "Mark Daigneault on Luka Doncic's impact on execution and fundamentals",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "Doncic specifically is a player that just puts a premium on execution, discipline, fundamentals",
+      "quote": "A lot went well. Obviously, I thought we played pretty well tonight. Obviously, that's a team and Doncic specifically is a player that just puts a premium on execution, discipline, fundamentals, and it's a great test. I thought for the most part we did a good job. Obviously, stuff we can learn from, but we hung with the game, gave ourselves good chances, obviously had a chance to win, and came up a couple plays short.",
+      "verbatim_original_language": "",
+      "start_seconds": 14,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on defending Luka Doncic: He puts a premium on execution, discipline, and fundamentals. It is a great test.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "OKC",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault discusses how Luka Doncic forces the team to maintain high standards of execution and discipline.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mark Daigneault",
+      "timestamp": "00:54",
+      "summary_phrase": "Mark Daigneault on Shai Gilgeous-Alexander's tempo against double teams",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "I thought his tempo against the double teams was really good. Chose his attacks wisely",
+      "quote": "I thought his tempo against the double teams was really good. Chose his attacks wisely and then also did a good job of getting off it early. I thought the spacing around that is critical. Obviously, when there's two on him, you need to be available. I thought we did a good job there and the guys made good decisions when the ball came out and made good plays when the ball came out. So, a lot of positive things, especially on that end of the floor again. So, things we can build on for sure.",
+      "verbatim_original_language": "",
+      "start_seconds": 54,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on Shai Gilgeous-Alexander handling double teams: I thought his tempo was really good. Chose his attacks wisely and did a good job of getting off it early.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault evaluates how Shai Gilgeous-Alexander handled defensive double teams during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mark Daigneault",
+      "timestamp": "01:29",
+      "summary_phrase": "Mark Daigneault on Alex Caruso's performance and competitiveness",
+      "names_mentioned": [
+        "Alex Caruso",
+        "Luka Doncic"
+      ],
+      "excerpt": "He's a great competitor not because he never fails, but because he's fearless as a competitor",
+      "quote": "We've had three days off. We have another three off because of the Cup schedule, so it allowed us to push a little bit with minutes. One of the things we'd like him on the court a lot. It was good to get him out there that much. He always does a great job with the game plan and on the main guys. That was no different tonight. The last play, he's a great competitor not because he never fails, but because he's fearless as a competitor. A play like that isn't going to impact his next punch, and that's why he's one of the best competitors you'll ever see. It was a tough play, obviously, but I have no worries with Alex Caruso. It's the last of my worries.",
+      "verbatim_original_language": "",
+      "start_seconds": 89,
+      "end_seconds": 139,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on Alex Caruso: He is a great competitor not because he never fails, but because he is fearless. A play like that is not going to impact his next punch.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alex Caruso"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault praises Alex Caruso's competitiveness and defensive role following the recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mark Daigneault",
+      "timestamp": "03:05",
+      "summary_phrase": "Mark Daigneault on the team's offensive and defensive progress",
+      "names_mentioned": [],
+      "excerpt": "In the last 10 games, we're a top-10 offense, and that's a good stretch of games",
+      "quote": "I think offensively we've been pretty good here for a good stretch. In the last 10 games, we're a top-10 offense, and that's a good stretch of games. I thought again tonight we were pretty good, pretty decisive on the offensive end of the floor. And I thought the defense tonight was better than where it's been recently. I thought we had good intention on that end of the floor, we did a good job on the glass. They converted on the second chances that they got, but I thought generally we did a pretty good job against a team that's obviously a tough cover.",
+      "verbatim_original_language": "",
+      "start_seconds": 185,
+      "end_seconds": 225,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault notes the Thunder have been a top-10 offense over the last 10 games.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault assesses the team's recent offensive and defensive performance trends.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mark Daigneault",
+      "timestamp": "03:45",
+      "summary_phrase": "Mark Daigneault on Hartenstein and Mark's rebounding impact",
+      "names_mentioned": [
+        "Hartenstein",
+        "Mark"
+      ],
+      "excerpt": "Just with the way that the Lakers play us, getting those guys close to the basket",
+      "quote": "Just with the way that the Lakers play us, getting those guys close to the basket was a priority tonight, and they ate down there. They did a great job for the dump-offs, for the rebounds. And then there were some plays where the defense was accounting for them down there and it opened up other things for us. So, those guys were really impactful. I thought the minutes that they played together, especially in the fourth quarter, were particularly impactful. That continues to be something that we're growing and that we can depend on and are more confident in as we see it more and more.",
+      "verbatim_original_language": "",
+      "start_seconds": 225,
+      "end_seconds": 266,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on the Hartenstein and Mark frontcourt: Getting those guys close to the basket was a priority tonight, and they ate down there.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault explains the strategic importance of his big men against the Lakers' defensive scheme.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mark Daigneault",
+      "timestamp": "04:25",
+      "summary_phrase": "Mark Daigneault on rotation decisions and closing lineups",
+      "names_mentioned": [
+        "Jared",
+        "Reeves",
+        "Doncic"
+      ],
+      "excerpt": "I considered it more in the end of the Brooklyn game than I did tonight",
+      "quote": "Some of it's matchup related, some of it's offense related, in terms of spacing. I considered it more in the end of the Brooklyn game than I did tonight. Jared was going pretty good, and I didn't even go with him. Just decided to put big wing defenders out there for Reeves and Doncic in a possession game. But yeah, that's something that we'll continue to consider as we move forward.",
+      "verbatim_original_language": "",
+      "start_seconds": 265,
+      "end_seconds": 292,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on closing lineups: Some of it is matchup related, some of it is offense related. That is something that we will continue to consider as we move forward.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jared McCain",
+          "Austin Reaves",
+          "Luka Doncic"
+        ],
+        "teams": [
+          "OKC",
+          "PHI",
+          "LAL",
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mark Daigneault explains his reasoning behind specific rotation and closing lineup choices.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mark Daigneault",
+      "timestamp": "05:03",
+      "summary_phrase": "Mark Daigneault on Kenrich Williams' versatility and leadership",
+      "names_mentioned": [
+        "Kenrich Williams",
+        "Luka Doncic",
+        "Mara"
+      ],
+      "excerpt": "He's played so many different roles for us over the years and he's played a more narrow",
+      "quote": "He's played so many different roles for us over the years and he's played a more narrow, limited role the last couple years because of the way we've been constructed. This season, because of the circumstances, he started off the season as a main point of attack defender, especially in the games Caruso missed. And then we had Mara out and so he was playing backup five basically for a week, for about five games. You can just move him all over the floor, you can move his role all over the place. He doesn't flinch, doesn't change anything about the way he plays, the way he approaches it. He's an unbelievable leader for us in that way.",
+      "verbatim_original_language": "",
+      "start_seconds": 303,
+      "end_seconds": 348,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on Kenrich Williams: You can move him all over the floor, you can move his role all over the place. He does not flinch. He is an unbelievable leader for us.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kenrich Williams",
+          "Alex Caruso"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault highlights Kenrich Williams' versatility and leadership in adapting to different positional roles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Mark Daigneault",
+      "timestamp": "06:14",
+      "summary_phrase": "Mark Daigneault on the fluidity of the starting lineup",
+      "names_mentioned": [],
+      "excerpt": "I don't really get caught up in who starts. The starting five is just the first",
+      "quote": "I don't really get caught up in who starts. The starting five is just the first substitution decision that you make in a game. And with where we are right now, with things being fluid, we're going to continue to move that around to give ourselves the best chance to compete over 48 minutes every night.",
+      "verbatim_original_language": "",
+      "start_seconds": 374,
+      "end_seconds": 396,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on the starting lineup: I do not really get caught up in who starts. The starting five is just the first substitution decision that you make in a game.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mark Daigneault explains his philosophy regarding the fluidity of the starting lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Mark Daigneault",
+      "timestamp": "06:43",
+      "summary_phrase": "Mark Daigneault on the team's defensive improvement and process",
+      "names_mentioned": [],
+      "excerpt": "I thought tonight was way more like the game was more on our terms",
+      "quote": "I thought tonight was way more like the game was more on our terms than it's been lately. I thought our intentions on that end of the floor were really good, and the execution was really good. It wasn't perfect, but I thought it was a step forward. Defensively we've struggled over the last 10 or so games, and I thought at least from a process standpoint we took a step forward on that end of the floor tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 403,
+      "end_seconds": 433,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on defensive progress: I thought tonight was way more like the game was more on our terms than it has been lately.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault reflects on the team's defensive progress and process after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "07:20",
+      "summary_phrase": "Ajay Mitchell on the team's competitive mindset",
+      "names_mentioned": [],
+      "excerpt": "I think we know every night is going to be a 48-minute game for us",
+      "quote": "I think we know every night is going to be a 48-minute game for us. And I think, I mean, tonight was I think one of our best games just as a team, competing, and I mean we were right there. And the Lakers are a good team, so I think there's there's a lot to learn for us. I think we just got to keep keep working, keep getting better, but yeah, I mean, we're a couple plays away.",
+      "verbatim_original_language": "",
+      "start_seconds": 440,
+      "end_seconds": 471,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell on the Thunder's loss: We are a couple plays away.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell discusses the team's competitive mindset following a close loss to the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "08:06",
+      "summary_phrase": "Ajay Mitchell on ball movement and trust in the offense",
+      "names_mentioned": [],
+      "excerpt": "I think we we moved the ball well, finding the open man",
+      "quote": "It was it was great. I think we we moved the ball well, finding the open man. Obviously, a couple days of practice helped, but yeah, I mean, I think I think we played the right way on offense.",
+      "verbatim_original_language": "",
+      "start_seconds": 486,
+      "end_seconds": 501,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell on the offense: We moved the ball well, finding the open man. I think we played the right way.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell comments on the team's offensive ball movement and execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "08:36",
+      "summary_phrase": "Ajay Mitchell on overcoming close losses and attention to detail",
+      "names_mentioned": [],
+      "excerpt": "I think it comes down to details, so us locking in on details",
+      "quote": "I think we got to continue to do what we do. I think we got to keep keep working as a team, keep getting better every night, and the table's going to turn. I mean, I think, like I said, a couple plays away. I think it comes down to details, so us locking in on details, but I mean, I think that's just that's just the recipe is just we got to get our put our head down, get to work, watch film, get better, and move on.",
+      "verbatim_original_language": "",
+      "start_seconds": 516,
+      "end_seconds": 550,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell on closing out games: It comes down to details, so us locking in on details. The table is going to turn.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell shares his thoughts on how the team can improve in close-game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "10:03",
+      "summary_phrase": "Ajay Mitchell on defensive aggression and game plan execution",
+      "names_mentioned": [],
+      "excerpt": "I think we were a lot more aggressive just at the point of attack",
+      "quote": "I think our I think we were a lot more aggressive just at the point of attack, obviously, pressuring their guards. And then, I think game plan wise, we were we were really locked in. And I think if we can do those things, those two things, really good every single night, I think we'll be in a good spot.",
+      "verbatim_original_language": "",
+      "start_seconds": 603,
+      "end_seconds": 626,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell on the defensive effort: We were a lot more aggressive just at the point of attack, pressuring their guards.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell explains the importance of defensive aggression and game plan adherence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "10:35",
+      "summary_phrase": "Ajay Mitchell on his development during his rookie season",
+      "names_mentioned": [],
+      "excerpt": "Being able to go get those those rebounds, finish those plays, and then I think he",
+      "quote": "I mean, 7-3, really, really smart player, and just his aggressiveness. I think being able to go get those those rebounds, finish those plays, and then I think he he just gets better with with every game. I think when you get in the NBA and you play as a rookie, I mean, it takes time to just learn the NBA, learn the game, and he's done a great job at it. Obviously, he's a he's a really smart player, knows the game really well, and I think he's he's going to keep getting better, which is exciting.",
+      "verbatim_original_language": "",
+      "start_seconds": 635,
+      "end_seconds": 673,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell on rookie development: When you get in the NBA and you play as a rookie, it takes time to just learn the NBA, learn the game.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell discusses the development of a teammate during his rookie season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "11:34",
+      "summary_phrase": "Ajay Mitchell on the team's aggressive defensive identity",
+      "names_mentioned": [],
+      "excerpt": "I think it's our identity is just being aggressive on defense",
+      "quote": "I think it's our identity is just being aggressive on defense, and I think tonight obviously we did it, and I think we got to do it every night. And I think I think it was good for us just to, you know, pressure their guards, not letting them be comfortable, and I mean it was I think it was good for us tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 694,
+      "end_seconds": 719,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell on team identity: Our identity is just being aggressive on defense. We have to do it every night.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell emphasizes the need for an aggressive defensive identity every night.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "12:16",
+      "summary_phrase": "Shai Gilgeous-Alexander on the team's execution in close games",
+      "names_mentioned": [],
+      "excerpt": "When the basketball matters most, the games are going to be like that, back and forth",
+      "quote": "It was good. When the basketball matters most, the games are going to be like that, back and forth, tight games. You got to execute down the stretch. The more you get those opportunities before it actually happens, the better.",
+      "verbatim_original_language": "",
+      "start_seconds": 736,
+      "end_seconds": 751,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on close games: When the basketball matters most, the games are going to be like that. You have to execute down the stretch.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander discusses the importance of executing during high-pressure moments in close games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "12:47",
+      "summary_phrase": "Shai Gilgeous-Alexander on the team's aggressive play and confidence",
+      "names_mentioned": [],
+      "excerpt": "I like how guys played out of it. Guys were aggressive, stepping into their plays with confidence",
+      "quote": "I like how guys played out of it. Guys were aggressive, stepping into their plays with confidence, and made them pay because of it.",
+      "verbatim_original_language": "",
+      "start_seconds": 767,
+      "end_seconds": 776,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on the team's offense: Guys were aggressive, stepping into their plays with confidence, and made them pay because of it.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander praises the team's confidence and aggression on the offensive end.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "13:11",
+      "summary_phrase": "Shai Gilgeous-Alexander on the team's progress and work remaining",
+      "names_mentioned": [],
+      "excerpt": "The games are close, so we're not that far, but there's also still a lot of work",
+      "quote": "The games are close, so we're not that far, but there's also still a lot of work to do, all the way across the board. We all have to get better, and we plan to do so.",
+      "verbatim_original_language": "",
+      "start_seconds": 791,
+      "end_seconds": 805,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander: The games are close, so we are not that far, but there is also still a lot of work to do, all the way across the board.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander assesses the team's current progress and the work remaining to be done.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "13:40",
+      "summary_phrase": "Shai Gilgeous-Alexander on utilizing practice time for improvement",
+      "names_mentioned": [],
+      "excerpt": "Got to use it wisely, get rest but also stay in rhythm and use it to get better",
+      "quote": "Got to use it wisely, get rest but also stay in rhythm and use it to get better. Regardless of the days, we should use them to get better for sure.",
+      "verbatim_original_language": "",
+      "start_seconds": 820,
+      "end_seconds": 832,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on practice time: Got to use it wisely, get rest but also stay in rhythm and use it to get better.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander explains how the team should utilize practice time during breaks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 20,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "14:12",
+      "summary_phrase": "Shai Gilgeous-Alexander on his approach to winning and improvement",
+      "names_mentioned": [],
+      "excerpt": "I just go out there and try to just make plays and do whatever the team needs",
+      "quote": "I just go out there and try to just make plays and do whatever the team needs to win. Whatever that looks like on a night-to-night basis, it looks like, but I don't really have an answer. I'm just going out there and trying to try to be better on both ends of the floor. It's nothing that I think about. It's just natural. Like I lose, I'm upset. I try to use it to get better, and then I turn the page for the next game and try to attack the next game with confidence and use what I just learned.",
+      "verbatim_original_language": "",
+      "start_seconds": 852,
+      "end_seconds": 891,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Shai Gilgeous-Alexander on his mindset: I lose, I am upset. I try to use it to get better, and then I turn the page for the next game.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander describes his personal approach to winning and continuous improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "UCQtorVwDzg",
+  "url": "https://www.youtube.com/watch?v=UCQtorVwDzg",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-07T04:09:52Z",
+  "duration_seconds": 908,
+  "processed_at": "2026-12-07T04:27:18Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}

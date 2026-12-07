@@ -44,6 +44,60 @@ From: [Bones Hyland Postgame Interview With Sean Dorcellus \| 12.06.26](https://
 
 <small>[Clip it](presserclips://clip?v=KdLK2_OSkXg&t=26&q=2) · [Send to Slack](presserclips://clip?v=KdLK2_OSkXg&t=26&q=2&slack=1)</small>
 
+**5. Trey Lyles — "We wanted the ball in Rudy's hands, we trust him in at the end of the game." — Trey Lyles on the team's trust in Rudy Gobert** [00:10](https://www.youtube.com/watch?v=9iIbBf9vzSQ&t=10s)
+
+**Alan Horton:** "That play, was that drawn up in the huddle? It looked like it was a well-executed play."
+
+**Trey Lyles:** "That is exactly what we wanted. We wanted the ball in Rudy's hands, we trust him in at the end of the game, so he did what he was supposed to do."
+
+[https://www.youtube.com/watch?v=9iIbBf9vzSQ&t=10s](https://www.youtube.com/watch?v=9iIbBf9vzSQ&t=10s)
+
+From: [Trey Lyles Postgame Interview With Alan Horton \| 12.06.26](https://www.youtube.com/watch?v=9iIbBf9vzSQ) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=9iIbBf9vzSQ&t=10&q=1) · [Send to Slack](presserclips://clip?v=9iIbBf9vzSQ&t=10&q=1&slack=1)</small>
+
+**6. Rudy Gobert — "It's not easy to get outside of the league and then to come back and have an important role." — Rudy Gobert on Jaden McDaniels' growth and value** [02:56](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=176s)
+
+**Unidentified speaker:** "Jaden was telling us just like kind of what it means for him to go through what he's gone through and then to be in the starting lineup and 17 and 10, just what do you think it meant for him and says about the value that he has to this group that he kind of came through in that spot for you guys?"
+
+**Rudy Gobert:** "It means a lot. It's not easy to get outside of the league and then to come back and have an important role, so you just credit to him, credit to his mindset, his work, just keep improving himself on and off the court. I had Jaden when I was in Utah when he was a rookie, and he's grown so much. But more importantly, yeah, his mind. I can see his poise, the way he makes the right play, and I like the way he plays defense too, just being physical, rebounding, doing all the little things that we need as a team."
+
+[https://www.youtube.com/watch?v=A-w1F7gGBsc&t=176s](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=176s)
+
+From: [“I Thought We Did Great.” \| Rudy Gobert Postgame Sound \| 12.06.26](https://www.youtube.com/watch?v=A-w1F7gGBsc) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=A-w1F7gGBsc&t=176&q=5) · [Send to Slack](presserclips://clip?v=A-w1F7gGBsc&t=176&q=5&slack=1)</small>
+
+**7. Jonathan Kuminga — "It all started with Bones and Rudy being very poised in our pick-and-roll." — Jonathan Kuminga on the importance of Rudy Gobert's playmaking** [00:05](https://www.youtube.com/watch?v=rxmBVL56vos&t=5s)
+
+Jonathan Kuminga: "It all started with Bones and Rudy being very poised in our pick-and-roll. It was all over him, and just him staying poised and making that play, and then Rudy making one of the best passes. So, I think it started with those two. Without those two and us not picking well and being poised, we wouldn't get the ball."
+
+[https://www.youtube.com/watch?v=rxmBVL56vos&t=5s](https://www.youtube.com/watch?v=rxmBVL56vos&t=5s)
+
+From: [“The Confidence Is Very High.” \| Jonathan Kuminga Postgame Sound \| 12.06.26](https://www.youtube.com/watch?v=rxmBVL56vos) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=rxmBVL56vos&t=5&q=1) · [Send to Slack](presserclips://clip?v=rxmBVL56vos&t=5&q=1&slack=1)</small>
+
+**8. Franz Wagner — "I think on the perimeter, there's a little bit more clarity for me in terms of how I want to attack." — Franz Wagner on his growth as a perimeter attacker** [04:06](https://www.youtube.com/watch?v=13-X2KU2aGo&t=246s)
+
+Franz Wagner: "I think on the perimeter, there's a little bit more clarity for me in terms of how I want to attack. I think my ability to attack from the perimeter has gotten a little bit better, and now kind of figured out some spots on the court that I want to get to, and I think the way we're playing fits that style really well."
+
+[https://www.youtube.com/watch?v=13-X2KU2aGo&t=246s](https://www.youtube.com/watch?v=13-X2KU2aGo&t=246s)
+
+From: [POSTGAME SOUND: ORLANDO MAGIC VS. CLEVELAND CAVALIERS \| COACH SWEENEY, FRANZ, & GOGA](https://www.youtube.com/watch?v=13-X2KU2aGo) · *Orlando Magic*
+
+<small>[Clip it](presserclips://clip?v=13-X2KU2aGo&t=246&q=5) · [Send to Slack](presserclips://clip?v=13-X2KU2aGo&t=246&q=5&slack=1)</small>
+
+**9. Ajay Mitchell — "I think it's our identity is just being aggressive on defense" — Ajay Mitchell on the team's aggressive defensive identity** [11:34](https://www.youtube.com/watch?v=UCQtorVwDzg&t=694s)
+
+Ajay Mitchell: "I think it's our identity is just being aggressive on defense, and I think tonight obviously we did it, and I think we got to do it every night. And I think I think it was good for us just to, you know, pressure their guards, not letting them be comfortable, and I mean it was I think it was good for us tonight."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=694s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=694s)
+
+From: [Postgame Media Availability with Coach Daigneault, Ajay, and Shai \| OKC Thunder \| December 6, 2026](https://www.youtube.com/watch?v=UCQtorVwDzg) · *Oklahoma City Thunder*
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=694&q=15) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=694&q=15&slack=1)</small>
+
 ---
 
 ## POSTGAME SOUND: ORLANDO MAGIC VS. CLEVELAND CAVALIERS | COACH SWEENEY, FRANZ, & GOGA — *Orlando Magic*
@@ -184,6 +238,162 @@ _Speakers identified: Trey Lyles, Alan Horton_
 
 ---
 
+## “I Thought We Did Great.” | Rudy Gobert Postgame Sound | 12.06.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=A-w1F7gGBsc](https://www.youtube.com/watch?v=A-w1F7gGBsc)
+
+_Speakers identified: Rudy Gobert, Unidentified speaker_
+
+**1. Rudy Gobert — "I wanted to finish the play, but he stepped up, so it was easy drop-off to Jaden McDaniels." — Rudy Gobert on the Timberwolves' late-game offensive execution** [00:00](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=0s)
+
+**Unidentified reporter:** "Last play of finding **Jaden McDaniels**, how you start to develop and how you got there?"
+
+**Rudy Gobert:** "I just wanted to give **Jaden McDaniels** an advantage, and the pocket was there, so we did a great job hitting me in the pocket. It was pretty much a two-on-one at this point, so I wanted to finish the play, but he stepped up, so it was easy drop-off to **Jaden McDaniels**."
+
+[https://www.youtube.com/watch?v=A-w1F7gGBsc&t=0s](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=0s)
+
+<small>[Clip it](presserclips://clip?v=A-w1F7gGBsc&t=0&q=1) · [Send to Slack](presserclips://clip?v=A-w1F7gGBsc&t=0&q=1&slack=1)</small>
+
+**2. Rudy Gobert — "Throughout the game, I didn't get that much touches, and I stayed ready." — Rudy Gobert on finding a rhythm in the Timberwolves' offense** [00:23](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=23s)
+
+**Unidentified reporter:** "That was your last of like three plays down the stretch offensively. Do you feel like you're starting to find a little bit of a groove and rhythm there with this offense?"
+
+**Rudy Gobert:** "Throughout the game, I didn't get that much touches, and I stayed ready. I try to be available down the stretch, keep making the right play for my teammates, and the ball came, so just try to finish with power and poise and make the right play."
+
+[https://www.youtube.com/watch?v=A-w1F7gGBsc&t=23s](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=23s)
+
+<small>[Clip it](presserclips://clip?v=A-w1F7gGBsc&t=23&q=2) · [Send to Slack](presserclips://clip?v=A-w1F7gGBsc&t=23&q=2&slack=1)</small>
+
+**3. Rudy Gobert — "Trust takes time. For me and for us as a team, it's just about trying to make the right play." — Rudy Gobert on the importance of teammate trust** [00:51](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=51s)
+
+**Unidentified reporter:** "You talked throughout the time here about the importance of your teammates trusting you. Seeing them really trust you down the stretch tonight, how do you feel like that this season has gone overall in the course of you building that trust?"
+
+**Rudy Gobert:** "Trust takes time. For me and for us as a team, it's just about trying to make the right play, make the play that's there, and read the defense. We have all the weapons to punish the defense wherever we can punish the defense. I thought we did a good job doing that tonight down the stretch, and they were leaving me, they were daring them to pass me the ball to finish, which we did a great job taking advantage of that."
+
+[https://www.youtube.com/watch?v=A-w1F7gGBsc&t=51s](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=51s)
+
+<small>[Clip it](presserclips://clip?v=A-w1F7gGBsc&t=51&q=3) · [Send to Slack](presserclips://clip?v=A-w1F7gGBsc&t=51&q=3&slack=1)</small>
+
+**4. Rudy Gobert — "It was great for him to not hunt his shot, but make the right play." — Rudy Gobert praises Jaden McDaniels' late-game decision making** [01:58](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=118s)
+
+**Unidentified reporter:** "What's the say about **Jaden McDaniels** four nights ago he's the hero and tonight he makes the right play and gets off the ball every time down the stretch?"
+
+**Rudy Gobert:** "That's exactly what I told him. It was great for him to not hunt his shot, but make the right play, and the defense was ready for him to shoot the ball, which gave us the advantage that we needed, and he made the right play."
+
+[https://www.youtube.com/watch?v=A-w1F7gGBsc&t=118s](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=118s)
+
+<small>[Clip it](presserclips://clip?v=A-w1F7gGBsc&t=118&q=4) · [Send to Slack](presserclips://clip?v=A-w1F7gGBsc&t=118&q=4&slack=1)</small>
+
+**5. Rudy Gobert — "It's not easy to get outside of the league and then to come back and have an important role." — Rudy Gobert on Jaden McDaniels' growth and value** [02:56](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=176s)
+
+**Unidentified speaker:** "Jaden was telling us just like kind of what it means for him to go through what he's gone through and then to be in the starting lineup and 17 and 10, just what do you think it meant for him and says about the value that he has to this group that he kind of came through in that spot for you guys?"
+
+**Rudy Gobert:** "It means a lot. It's not easy to get outside of the league and then to come back and have an important role, so you just credit to him, credit to his mindset, his work, just keep improving himself on and off the court. I had Jaden when I was in Utah when he was a rookie, and he's grown so much. But more importantly, yeah, his mind. I can see his poise, the way he makes the right play, and I like the way he plays defense too, just being physical, rebounding, doing all the little things that we need as a team."
+
+[https://www.youtube.com/watch?v=A-w1F7gGBsc&t=176s](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=176s)
+
+<small>[Clip it](presserclips://clip?v=A-w1F7gGBsc&t=176&q=5) · [Send to Slack](presserclips://clip?v=A-w1F7gGBsc&t=176&q=5&slack=1)</small>
+
+**6. Rudy Gobert — "Mike Conley is great at changing pace. The best scorers in the league they don't go 100 miles an hour all the time." — Rudy Gobert on Mike Conley's ability to change pace** [06:21](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=381s)
+
+**Unidentified speaker:** "You've talked about a lot of point guards and kind of telling them to slow down when you're setting screens. **Mike Conley** is just like one of the fastest playing players out there but seems to really kind of get that message of slowing down and kind of hiding. What what makes him so good at that?"
+
+**Rudy Gobert:** "**Mike Conley** is great at changing pace. The best scorers in the league they don't go 100 miles an hour all the time. A lot of the best scorers in this league are good at changing pace, and obviously with the pick and roll, when I set a screen, I already give the guy an advantage. So at that point, it's pretty much he already has his man beat, so it's more about reading than about going fast."
+
+[https://www.youtube.com/watch?v=A-w1F7gGBsc&t=381s](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=381s)
+
+<small>[Clip it](presserclips://clip?v=A-w1F7gGBsc&t=381&q=6) · [Send to Slack](presserclips://clip?v=A-w1F7gGBsc&t=381&q=6&slack=1)</small>
+
+---
+
+## "He [Trey Lyles] Has Been Invaluable To Us." | Chris Finch Postgame Sound | 12.06.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=H1kDqQ1Yd_k](https://www.youtube.com/watch?v=H1kDqQ1Yd_k)
+
+_Speakers identified: Chris Finch_
+
+**1. Chris Finch — "they were aggressive in the pick and roll coverages they weren't going to let Bones or Ivica come off clean" — Chris Finch on the Timberwolves' defensive execution against the Clippers** [00:06](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=6s)
+
+Chris Finch: "All credit to the guards, really. They came up, they were aggressive in the pick and roll coverages. They weren't going to let **Bones** or Ivica come off clean, and they just trusted the right play. The right play was to Rudy in the pocket. He had the wide-open roll dunk, which was a huge bucket, obviously, to tighten the game up."
+
+[https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=6s](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=6s)
+
+<small>[Clip it](presserclips://clip?v=H1kDqQ1Yd_k&t=6&q=1) · [Send to Slack](presserclips://clip?v=H1kDqQ1Yd_k&t=6&q=1&slack=1)</small>
+
+**2. Chris Finch — "he battled him, Bones is an extremely gifted, tough shot maker, you know he loves that mid-range" — Chris Finch on Jaden McDaniels' defensive impact against Bones Hyland** [00:46](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=46s)
+
+Chris Finch: "He battled him. Bones is an extremely gifted, tough shot maker, you know he loves that mid-range. He has a lot of wiggle to his game, so he's able to draw fouls. But the last couple possessions, Jaden got in front, he fought him for position, forced him with the step out of bounds, and just made enough plays down the stretch to cut his water off."
+
+[https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=46s](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=46s)
+
+<small>[Clip it](presserclips://clip?v=H1kDqQ1Yd_k&t=46&q=2) · [Send to Slack](presserclips://clip?v=H1kDqQ1Yd_k&t=46&q=2&slack=1)</small>
+
+**3. Chris Finch — "clutch games can be a coin flip, if you're good at them one year, it doesn't mean you're good at them the next" — Chris Finch on how winning close games builds team confidence** [01:24](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=84s)
+
+Chris Finch: "We get in enough of these situations. We all know clutch games can be a coin flip, if you're good at them one year, it doesn't mean you're good at them the next. We've seen that all throughout the league. But we have belief that when we get down, if we get stops and we're making the right plays for each other and executing pretty well with the defense in front of us, we're okay. Mostly it's their defensive playmaking. We've been able to get timely steals, timely turnovers and stops when we've been able to really rely on something down the stretch."
+
+[https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=84s](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=84s)
+
+<small>[Clip it](presserclips://clip?v=H1kDqQ1Yd_k&t=84&q=3) · [Send to Slack](presserclips://clip?v=H1kDqQ1Yd_k&t=84&q=3&slack=1)</small>
+
+**4. Chris Finch — "this is extremely aggressive paint defense you play, and we had to make a lot more passes earlier" — Chris Finch on the Timberwolves' offensive struggles against the Clippers** [02:06](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=126s)
+
+Chris Finch: "This is extremely aggressive paint defense you play, and we had to make a lot more passes earlier. They were there, but we didn't see them. We didn't really find them too much in the second half here and there a little bit. This is extremely aggressive paint defense you play, and we had to make a lot more passes earlier."
+
+[https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=126s](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=126s)
+
+<small>[Clip it](presserclips://clip?v=H1kDqQ1Yd_k&t=126&q=4) · [Send to Slack](presserclips://clip?v=H1kDqQ1Yd_k&t=126&q=4&slack=1)</small>
+
+**5. Chris Finch — "we didn't have a great plan for the Bones isolation until we started fronting him" — Chris Finch on the defensive adjustments made to slow down Bones Hyland** [02:47](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=167s)
+
+Chris Finch: "To be completely fair, we didn't have a great plan for the Bones isolation until we started fronting him. It made it a little bit tougher. You need to set up the defense on the floor to take away some things that you know are coming there. We did a decent job of adjusting in the last few minutes and that was able to get enough stops to win the battle. You got to have length on him too, because he's so tall and has such a high release, and Jaden does a good job of being able to bother him with his added length."
+
+[https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=167s](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=167s)
+
+<small>[Clip it](presserclips://clip?v=H1kDqQ1Yd_k&t=167&q=5) · [Send to Slack](presserclips://clip?v=H1kDqQ1Yd_k&t=167&q=5&slack=1)</small>
+
+**6. Chris Finch — "he does it 115% better than anyone can expect somebody to do" — Chris Finch on Trey Lyles' versatility and value to the team** [03:51](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=231s)
+
+Chris Finch: "He is invaluable to us. We were able to get him in the action a lot. It creates some advantage with him. He played smart, rebounded a ton. He's such a good defensive player. His help defense is game plan execution. I don't know the last time he's played 36 minutes, but I'll be thankful that tomorrow is an off day, I'm sure. He's been better than advertised, better than we could have ever hoped for."
+
+[https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=231s](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=231s)
+
+<small>[Clip it](presserclips://clip?v=H1kDqQ1Yd_k&t=231&q=6) · [Send to Slack](presserclips://clip?v=H1kDqQ1Yd_k&t=231&q=6&slack=1)</small>
+
+**7. Chris Finch — "try to get Trey in the action that had been good to us" — Chris Finch on the team's improved execution after the late timeout** [04:37](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=277s)
+
+Chris Finch: "Try to get Trey in the action that had been good to us. Think give us enough distortion and then we were able to get to some basic pick and roll right there. We found Rudy a couple times. We found him at the and-one dunk too when they were going to be aggressive on the ball, so we had to try to use it against them."
+
+[https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=277s](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=277s)
+
+<small>[Clip it](presserclips://clip?v=H1kDqQ1Yd_k&t=277&q=7) · [Send to Slack](presserclips://clip?v=H1kDqQ1Yd_k&t=277&q=7&slack=1)</small>
+
+**8. Chris Finch — "decisive passing, of course, but also just better spacing" — Chris Finch on the importance of spacing and decisive passing** [05:12](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=312s)
+
+Chris Finch: "Decisive passing, of course, but also just better spacing. Sometimes we just have this habit of in pick and roll, collapsing the floor on top of him. And certainly when they're aggressive like they were up at the level of the screen, it's really paramount that you get to your spots early."
+
+[https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=312s](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=312s)
+
+<small>[Clip it](presserclips://clip?v=H1kDqQ1Yd_k&t=312&q=8) · [Send to Slack](presserclips://clip?v=H1kDqQ1Yd_k&t=312&q=8&slack=1)</small>
+
+**9. Chris Finch — "it's coming now even more because he's finishing better, he's completing plays" — Chris Finch on the team's trust in Rudy Gobert's finishing ability** [05:40](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=340s)
+
+Chris Finch: "It's coming now even more because he's finishing better, he's completing plays. We are always preaching make the right play, and if the right play is to Rudy, then that's what we want to do. We thought we'd have more lobs to him by now in the season, those haven't been here, but I'll take all these plays because they're fundamentally solid."
+
+[https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=340s](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=340s)
+
+<small>[Clip it](presserclips://clip?v=H1kDqQ1Yd_k&t=340&q=9) · [Send to Slack](presserclips://clip?v=H1kDqQ1Yd_k&t=340&q=9&slack=1)</small>
+
+**10. Chris Finch — "it's consistency, we pretty much know what we're going to get from him every single night" — Chris Finch on TJ Shannon's development and consistency** [06:19](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=379s)
+
+Chris Finch: "It's consistency, we pretty much know what we're going to get from him every single night. And then once you have that, you're able to grow your production. You're not having these wildly fluctuating games. But the biggest growth I've seen from him is on the defensive end of the floor. His defense has just gotten a lot better, whether it be on-ball contain, whether it be choosing the right routes, whether it be just game plan execution, and taking some better matchups."
+
+[https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=379s](https://www.youtube.com/watch?v=H1kDqQ1Yd_k&t=379s)
+
+<small>[Clip it](presserclips://clip?v=H1kDqQ1Yd_k&t=379&q=10) · [Send to Slack](presserclips://clip?v=H1kDqQ1Yd_k&t=379&q=10&slack=1)</small>
+
+---
+
 ## Bones Hyland Postgame Interview With Sean Dorcellus | 12.06.26 — *Minnesota Timberwolves*
 
 Source: [https://www.youtube.com/watch?v=KdLK2_OSkXg](https://www.youtube.com/watch?v=KdLK2_OSkXg)
@@ -219,6 +429,230 @@ _Speakers identified: Bones Hyland, Sean Dorcellus_
 [https://www.youtube.com/watch?v=KdLK2_OSkXg&t=45s](https://www.youtube.com/watch?v=KdLK2_OSkXg&t=45s)
 
 <small>[Clip it](presserclips://clip?v=KdLK2_OSkXg&t=45&q=3) · [Send to Slack](presserclips://clip?v=KdLK2_OSkXg&t=45&q=3&slack=1)</small>
+
+---
+
+## Postgame Media Availability with Coach Daigneault, Ajay, and Shai | OKC Thunder | December 6, 2026 — *Oklahoma City Thunder*
+
+Source: [https://www.youtube.com/watch?v=UCQtorVwDzg](https://www.youtube.com/watch?v=UCQtorVwDzg)
+
+_Speakers identified: Mark Daigneault, Ajay Mitchell, Shai Gilgeous-Alexander_
+
+**1. Mark Daigneault — "Doncic specifically is a player that just puts a premium on execution, discipline, fundamentals" — Mark Daigneault on Luka Doncic's impact on execution and fundamentals** [00:14](https://www.youtube.com/watch?v=UCQtorVwDzg&t=14s)
+
+Mark Daigneault: "A lot went well. Obviously, I thought we played pretty well tonight. Obviously, that's a team and Doncic specifically is a player that just puts a premium on execution, discipline, fundamentals, and it's a great test. I thought for the most part we did a good job. Obviously, stuff we can learn from, but we hung with the game, gave ourselves good chances, obviously had a chance to win, and came up a couple plays short."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=14s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=14s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=14&q=1) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=14&q=1&slack=1)</small>
+
+**2. Mark Daigneault — "I thought his tempo against the double teams was really good. Chose his attacks wisely" — Mark Daigneault on Shai Gilgeous-Alexander's tempo against double teams** [00:54](https://www.youtube.com/watch?v=UCQtorVwDzg&t=54s)
+
+Mark Daigneault: "I thought his tempo against the double teams was really good. Chose his attacks wisely and then also did a good job of getting off it early. I thought the spacing around that is critical. Obviously, when there's two on him, you need to be available. I thought we did a good job there and the guys made good decisions when the ball came out and made good plays when the ball came out. So, a lot of positive things, especially on that end of the floor again. So, things we can build on for sure."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=54s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=54s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=54&q=2) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=54&q=2&slack=1)</small>
+
+**3. Mark Daigneault — "He's a great competitor not because he never fails, but because he's fearless as a competitor" — Mark Daigneault on Alex Caruso's performance and competitiveness** [01:29](https://www.youtube.com/watch?v=UCQtorVwDzg&t=89s)
+
+Mark Daigneault: "We've had three days off. We have another three off because of the Cup schedule, so it allowed us to push a little bit with minutes. One of the things we'd like him on the court a lot. It was good to get him out there that much. He always does a great job with the game plan and on the main guys. That was no different tonight. The last play, he's a great competitor not because he never fails, but because he's fearless as a competitor. A play like that isn't going to impact his next punch, and that's why he's one of the best competitors you'll ever see. It was a tough play, obviously, but I have no worries with **Alex Caruso**. It's the last of my worries."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=89s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=89s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=89&q=3) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=89&q=3&slack=1)</small>
+
+**4. Mark Daigneault — "In the last 10 games, we're a top-10 offense, and that's a good stretch of games" — Mark Daigneault on the team's offensive and defensive progress** [03:05](https://www.youtube.com/watch?v=UCQtorVwDzg&t=185s)
+
+Mark Daigneault: "I think offensively we've been pretty good here for a good stretch. In the last 10 games, we're a top-10 offense, and that's a good stretch of games. I thought again tonight we were pretty good, pretty decisive on the offensive end of the floor. And I thought the defense tonight was better than where it's been recently. I thought we had good intention on that end of the floor, we did a good job on the glass. They converted on the second chances that they got, but I thought generally we did a pretty good job against a team that's obviously a tough cover."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=185s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=185s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=185&q=4) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=185&q=4&slack=1)</small>
+
+**5. Mark Daigneault — "Just with the way that the Lakers play us, getting those guys close to the basket" — Mark Daigneault on Hartenstein and Mark's rebounding impact** [03:45](https://www.youtube.com/watch?v=UCQtorVwDzg&t=225s)
+
+Mark Daigneault: "Just with the way that the Lakers play us, getting those guys close to the basket was a priority tonight, and they ate down there. They did a great job for the dump-offs, for the rebounds. And then there were some plays where the defense was accounting for them down there and it opened up other things for us. So, those guys were really impactful. I thought the minutes that they played together, especially in the fourth quarter, were particularly impactful. That continues to be something that we're growing and that we can depend on and are more confident in as we see it more and more."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=225s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=225s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=225&q=5) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=225&q=5&slack=1)</small>
+
+**6. Mark Daigneault — "I considered it more in the end of the Brooklyn game than I did tonight" — Mark Daigneault on rotation decisions and closing lineups** [04:25](https://www.youtube.com/watch?v=UCQtorVwDzg&t=265s)
+
+Mark Daigneault: "Some of it's matchup related, some of it's offense related, in terms of spacing. I considered it more in the end of the Brooklyn game than I did tonight. **Jared** was going pretty good, and I didn't even go with him. Just decided to put big wing defenders out there for **Reeves** and **Doncic** in a possession game. But yeah, that's something that we'll continue to consider as we move forward."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=265s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=265s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=265&q=6) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=265&q=6&slack=1)</small>
+
+**7. Mark Daigneault — "He's played so many different roles for us over the years and he's played a more narrow" — Mark Daigneault on Kenrich Williams' versatility and leadership** [05:03](https://www.youtube.com/watch?v=UCQtorVwDzg&t=303s)
+
+Mark Daigneault: "He's played so many different roles for us over the years and he's played a more narrow, limited role the last couple years because of the way we've been constructed. This season, because of the circumstances, he started off the season as a main point of attack defender, especially in the games Caruso missed. And then we had **Mara** out and so he was playing backup five basically for a week, for about five games. You can just move him all over the floor, you can move his role all over the place. He doesn't flinch, doesn't change anything about the way he plays, the way he approaches it. He's an unbelievable leader for us in that way."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=303s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=303s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=303&q=7) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=303&q=7&slack=1)</small>
+
+**8. Mark Daigneault — "I don't really get caught up in who starts. The starting five is just the first" — Mark Daigneault on the fluidity of the starting lineup** [06:14](https://www.youtube.com/watch?v=UCQtorVwDzg&t=374s)
+
+Mark Daigneault: "I don't really get caught up in who starts. The starting five is just the first substitution decision that you make in a game. And with where we are right now, with things being fluid, we're going to continue to move that around to give ourselves the best chance to compete over 48 minutes every night."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=374s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=374s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=374&q=8) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=374&q=8&slack=1)</small>
+
+**9. Mark Daigneault — "I thought tonight was way more like the game was more on our terms" — Mark Daigneault on the team's defensive improvement and process** [06:43](https://www.youtube.com/watch?v=UCQtorVwDzg&t=403s)
+
+Mark Daigneault: "I thought tonight was way more like the game was more on our terms than it's been lately. I thought our intentions on that end of the floor were really good, and the execution was really good. It wasn't perfect, but I thought it was a step forward. Defensively we've struggled over the last 10 or so games, and I thought at least from a process standpoint we took a step forward on that end of the floor tonight."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=403s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=403s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=403&q=9) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=403&q=9&slack=1)</small>
+
+**10. Ajay Mitchell — "I think we know every night is going to be a 48-minute game for us" — Ajay Mitchell on the team's competitive mindset** [07:20](https://www.youtube.com/watch?v=UCQtorVwDzg&t=440s)
+
+Ajay Mitchell: "I think we know every night is going to be a 48-minute game for us. And I think, I mean, tonight was I think one of our best games just as a team, competing, and I mean we were right there. And the Lakers are a good team, so I think there's there's a lot to learn for us. I think we just got to keep keep working, keep getting better, but yeah, I mean, we're a couple plays away."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=440s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=440s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=440&q=10) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=440&q=10&slack=1)</small>
+
+**11. Ajay Mitchell — "I think we we moved the ball well, finding the open man" — Ajay Mitchell on ball movement and trust in the offense** [08:06](https://www.youtube.com/watch?v=UCQtorVwDzg&t=486s)
+
+Ajay Mitchell: "It was it was great. I think we we moved the ball well, finding the open man. Obviously, a couple days of practice helped, but yeah, I mean, I think I think we played the right way on offense."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=486s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=486s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=486&q=11) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=486&q=11&slack=1)</small>
+
+**12. Ajay Mitchell — "I think it comes down to details, so us locking in on details" — Ajay Mitchell on overcoming close losses and attention to detail** [08:36](https://www.youtube.com/watch?v=UCQtorVwDzg&t=516s)
+
+Ajay Mitchell: "I think we got to continue to do what we do. I think we got to keep keep working as a team, keep getting better every night, and the table's going to turn. I mean, I think, like I said, a couple plays away. I think it comes down to details, so us locking in on details, but I mean, I think that's just that's just the recipe is just we got to get our put our head down, get to work, watch film, get better, and move on."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=516s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=516s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=516&q=12) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=516&q=12&slack=1)</small>
+
+**13. Ajay Mitchell — "I think we were a lot more aggressive just at the point of attack" — Ajay Mitchell on defensive aggression and game plan execution** [10:03](https://www.youtube.com/watch?v=UCQtorVwDzg&t=603s)
+
+Ajay Mitchell: "I think our I think we were a lot more aggressive just at the point of attack, obviously, pressuring their guards. And then, I think game plan wise, we were we were really locked in. And I think if we can do those things, those two things, really good every single night, I think we'll be in a good spot."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=603s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=603s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=603&q=13) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=603&q=13&slack=1)</small>
+
+**14. Ajay Mitchell — "Being able to go get those those rebounds, finish those plays, and then I think he" — Ajay Mitchell on his development during his rookie season** [10:35](https://www.youtube.com/watch?v=UCQtorVwDzg&t=635s)
+
+Ajay Mitchell: "I mean, 7-3, really, really smart player, and just his aggressiveness. I think being able to go get those those rebounds, finish those plays, and then I think he he just gets better with with every game. I think when you get in the NBA and you play as a rookie, I mean, it takes time to just learn the NBA, learn the game, and he's done a great job at it. Obviously, he's a he's a really smart player, knows the game really well, and I think he's he's going to keep getting better, which is exciting."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=635s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=635s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=635&q=14) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=635&q=14&slack=1)</small>
+
+**15. Ajay Mitchell — "I think it's our identity is just being aggressive on defense" — Ajay Mitchell on the team's aggressive defensive identity** [11:34](https://www.youtube.com/watch?v=UCQtorVwDzg&t=694s)
+
+Ajay Mitchell: "I think it's our identity is just being aggressive on defense, and I think tonight obviously we did it, and I think we got to do it every night. And I think I think it was good for us just to, you know, pressure their guards, not letting them be comfortable, and I mean it was I think it was good for us tonight."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=694s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=694s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=694&q=15) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=694&q=15&slack=1)</small>
+
+**16. Shai Gilgeous-Alexander — "When the basketball matters most, the games are going to be like that, back and forth" — Shai Gilgeous-Alexander on the team's execution in close games** [12:16](https://www.youtube.com/watch?v=UCQtorVwDzg&t=736s)
+
+Shai Gilgeous-Alexander: "It was good. When the basketball matters most, the games are going to be like that, back and forth, tight games. You got to execute down the stretch. The more you get those opportunities before it actually happens, the better."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=736s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=736s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=736&q=16) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=736&q=16&slack=1)</small>
+
+**17. Shai Gilgeous-Alexander — "I like how guys played out of it. Guys were aggressive, stepping into their plays with confidence" — Shai Gilgeous-Alexander on the team's aggressive play and confidence** [12:47](https://www.youtube.com/watch?v=UCQtorVwDzg&t=767s)
+
+Shai Gilgeous-Alexander: "I like how guys played out of it. Guys were aggressive, stepping into their plays with confidence, and made them pay because of it."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=767s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=767s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=767&q=17) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=767&q=17&slack=1)</small>
+
+**18. Shai Gilgeous-Alexander — "The games are close, so we're not that far, but there's also still a lot of work" — Shai Gilgeous-Alexander on the team's progress and work remaining** [13:11](https://www.youtube.com/watch?v=UCQtorVwDzg&t=791s)
+
+Shai Gilgeous-Alexander: "The games are close, so we're not that far, but there's also still a lot of work to do, all the way across the board. We all have to get better, and we plan to do so."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=791s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=791s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=791&q=18) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=791&q=18&slack=1)</small>
+
+**19. Shai Gilgeous-Alexander — "Got to use it wisely, get rest but also stay in rhythm and use it to get better" — Shai Gilgeous-Alexander on utilizing practice time for improvement** [13:40](https://www.youtube.com/watch?v=UCQtorVwDzg&t=820s)
+
+Shai Gilgeous-Alexander: "Got to use it wisely, get rest but also stay in rhythm and use it to get better. Regardless of the days, we should use them to get better for sure."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=820s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=820s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=820&q=19) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=820&q=19&slack=1)</small>
+
+**20. Shai Gilgeous-Alexander — "I just go out there and try to just make plays and do whatever the team needs" — Shai Gilgeous-Alexander on his approach to winning and improvement** [14:12](https://www.youtube.com/watch?v=UCQtorVwDzg&t=852s)
+
+Shai Gilgeous-Alexander: "I just go out there and try to just make plays and do whatever the team needs to win. Whatever that looks like on a night-to-night basis, it looks like, but I don't really have an answer. I'm just going out there and trying to try to be better on both ends of the floor. It's nothing that I think about. It's just natural. Like I lose, I'm upset. I try to use it to get better, and then I turn the page for the next game and try to attack the next game with confidence and use what I just learned."
+
+[https://www.youtube.com/watch?v=UCQtorVwDzg&t=852s](https://www.youtube.com/watch?v=UCQtorVwDzg&t=852s)
+
+<small>[Clip it](presserclips://clip?v=UCQtorVwDzg&t=852&q=20) · [Send to Slack](presserclips://clip?v=UCQtorVwDzg&t=852&q=20&slack=1)</small>
+
+---
+
+## “What’s Gonna Help Us Win Is Our Defense.” | Trey Lyles Postgame Sound | 12.06.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=iu07iZ72IJE](https://www.youtube.com/watch?v=iu07iZ72IJE)
+
+_Speakers identified: Trey Lyles_
+
+**1. Trey Lyles — "to be a part of a team like this, to be here on an NBA team" — Trey Lyles on his role with the Minnesota Timberwolves** [00:08](https://www.youtube.com/watch?v=iu07iZ72IJE&t=8s)
+
+Trey Lyles: "Amazing to be a part of a team like this. Last year I was in Spain, so to be here on an NBA team, on a championship-level team, contributing all the way through the games in crunch time, it means a lot to me."
+
+[https://www.youtube.com/watch?v=iu07iZ72IJE&t=8s](https://www.youtube.com/watch?v=iu07iZ72IJE&t=8s)
+
+<small>[Clip it](presserclips://clip?v=iu07iZ72IJE&t=8&q=1) · [Send to Slack](presserclips://clip?v=iu07iZ72IJE&t=8&q=1&slack=1)</small>
+
+**2. Trey Lyles — "It shows our capabilities as a squad, whether we have everybody playing or guys are out" — Trey Lyles on the team's ability to win close games** [00:29](https://www.youtube.com/watch?v=iu07iZ72IJE&t=29s)
+
+Trey Lyles: "Amazing. It shows we can win down the stretch against good teams. Against a team that we've seen three times now in the first 24 games, that's hard to do. We've done it now twice against two teams. It shows our capabilities as a squad, whether we have everybody playing or guys are out like tonight and the last few weeks. It shows our composure as a group and our ability to win games."
+
+[https://www.youtube.com/watch?v=iu07iZ72IJE&t=29s](https://www.youtube.com/watch?v=iu07iZ72IJE&t=29s)
+
+<small>[Clip it](presserclips://clip?v=iu07iZ72IJE&t=29&q=2) · [Send to Slack](presserclips://clip?v=iu07iZ72IJE&t=29&q=2&slack=1)</small>
+
+**3. Trey Lyles — "He made confident plays. He got the ball and he knew exactly what he was doing" — Trey Lyles on Rudy Gobert's offensive impact** [00:55](https://www.youtube.com/watch?v=iu07iZ72IJE&t=55s)
+
+Trey Lyles: "He made confident plays. He got the ball and he knew exactly what he was doing with it. That's what we need from him in those positions and he made the right plays tonight and we believe in him, that's why we give him the ball."
+
+[https://www.youtube.com/watch?v=iu07iZ72IJE&t=55s](https://www.youtube.com/watch?v=iu07iZ72IJE&t=55s)
+
+<small>[Clip it](presserclips://clip?v=iu07iZ72IJE&t=55&q=3) · [Send to Slack](presserclips://clip?v=iu07iZ72IJE&t=55&q=3&slack=1)</small>
+
+**4. Trey Lyles — "his ability to make things happen, even if his shot's not falling, he's still able to guard" — Trey Lyles on Jonathan Minott's defensive growth** [01:11](https://www.youtube.com/watch?v=iu07iZ72IJE&t=71s)
+
+Trey Lyles: "Just his confidence. His ability to make things happen, even if his shot's not falling, he's still able to guard smaller guys and impact the game that way. He's done that tonight with some key stops and key steals. His ability to impact the game not only offensively."
+
+[https://www.youtube.com/watch?v=iu07iZ72IJE&t=71s](https://www.youtube.com/watch?v=iu07iZ72IJE&t=71s)
+
+<small>[Clip it](presserclips://clip?v=iu07iZ72IJE&t=71&q=4) · [Send to Slack](presserclips://clip?v=iu07iZ72IJE&t=71&q=4&slack=1)</small>
+
+**5. Trey Lyles — "our ability to really strap up defensively down the stretch helps us out a lot" — Trey Lyles on the team's defensive identity** [01:56](https://www.youtube.com/watch?v=iu07iZ72IJE&t=116s)
+
+Trey Lyles: "I think it comes from us talking to one another and knowing what we're capable of and holding each other to a higher standard. We want to win games. We know we can't win them all in the first half. Our ability to really strap up defensively down the stretch helps us out a lot and that's what's going to help us win. Our defense. Our offense, we can score at any position, so our defense is what we really hang our hat on."
+
+[https://www.youtube.com/watch?v=iu07iZ72IJE&t=116s](https://www.youtube.com/watch?v=iu07iZ72IJE&t=116s)
+
+<small>[Clip it](presserclips://clip?v=iu07iZ72IJE&t=116&q=5) · [Send to Slack](presserclips://clip?v=iu07iZ72IJE&t=116&q=5&slack=1)</small>
+
+**6. Trey Lyles — "whatever I can do to help the team win, that's really just what I've been preaching" — Trey Lyles on maintaining readiness for his role** [02:30](https://www.youtube.com/watch?v=iu07iZ72IJE&t=150s)
+
+Trey Lyles: "Whatever I can do to help the team win, that's really just what I've been preaching to myself and to everybody on the team. Just staying ready whether you're starting five minutes, 10 minutes, 15 minutes, it doesn't matter."
+
+[https://www.youtube.com/watch?v=iu07iZ72IJE&t=150s](https://www.youtube.com/watch?v=iu07iZ72IJE&t=150s)
+
+<small>[Clip it](presserclips://clip?v=iu07iZ72IJE&t=150&q=6) · [Send to Slack](presserclips://clip?v=iu07iZ72IJE&t=150&q=6&slack=1)</small>
 
 ---
 
@@ -347,6 +781,62 @@ Peyton Watson: "I think it's difficult because you never want to be the person t
 [https://www.youtube.com/watch?v=ovYN3qMmVNw&t=942s](https://www.youtube.com/watch?v=ovYN3qMmVNw&t=942s)
 
 <small>[Clip it](presserclips://clip?v=ovYN3qMmVNw&t=942&q=15) · [Send to Slack](presserclips://clip?v=ovYN3qMmVNw&t=942&q=15&slack=1)</small>
+
+---
+
+## “The Confidence Is Very High.” | Jonathan Kuminga Postgame Sound | 12.06.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=rxmBVL56vos](https://www.youtube.com/watch?v=rxmBVL56vos)
+
+_Speakers identified: Jonathan Kuminga_
+
+**1. Jonathan Kuminga — "It all started with Bones and Rudy being very poised in our pick-and-roll." — Jonathan Kuminga on the importance of Rudy Gobert's playmaking** [00:05](https://www.youtube.com/watch?v=rxmBVL56vos&t=5s)
+
+Jonathan Kuminga: "It all started with Bones and Rudy being very poised in our pick-and-roll. It was all over him, and just him staying poised and making that play, and then Rudy making one of the best passes. So, I think it started with those two. Without those two and us not picking well and being poised, we wouldn't get the ball."
+
+[https://www.youtube.com/watch?v=rxmBVL56vos&t=5s](https://www.youtube.com/watch?v=rxmBVL56vos&t=5s)
+
+<small>[Clip it](presserclips://clip?v=rxmBVL56vos&t=5&q=1) · [Send to Slack](presserclips://clip?v=rxmBVL56vos&t=5&q=1&slack=1)</small>
+
+**2. Jonathan Kuminga — "We all came here a little early in the summer, and since then we've been grinding." — Jonathan Kuminga on the team's growing chemistry** [00:37](https://www.youtube.com/watch?v=rxmBVL56vos&t=37s)
+
+Jonathan Kuminga: "We all came here a little early in the summer, and since then we've been grinding. We've been going at it, building our chemistry from the jump, and I think it's showing. Not as much as we wanted it to show, but we're getting there slowly. As everybody gets back and everybody's healthy, I think we're going to keep growing."
+
+[https://www.youtube.com/watch?v=rxmBVL56vos&t=37s](https://www.youtube.com/watch?v=rxmBVL56vos&t=37s)
+
+<small>[Clip it](presserclips://clip?v=rxmBVL56vos&t=37&q=2) · [Send to Slack](presserclips://clip?v=rxmBVL56vos&t=37&q=2&slack=1)</small>
+
+**3. Jonathan Kuminga — "Sometimes a game takes you left and right, and you got to find a way to be calm." — Jonathan Kuminga on maintaining composure during late-game situations** [01:13](https://www.youtube.com/watch?v=rxmBVL56vos&t=73s)
+
+Jonathan Kuminga: "Sometimes a game takes you left and right, and you got to find a way to be calm and figure it out. Playing through all the fouls, playing through anything, and I think so far, I think we are good at that. No matter how the offense is going, as long as we all come together and lock in, I think we have a better result."
+
+[https://www.youtube.com/watch?v=rxmBVL56vos&t=73s](https://www.youtube.com/watch?v=rxmBVL56vos&t=73s)
+
+<small>[Clip it](presserclips://clip?v=rxmBVL56vos&t=73&q=3) · [Send to Slack](presserclips://clip?v=rxmBVL56vos&t=73&q=3&slack=1)</small>
+
+**4. Jonathan Kuminga — "I try to do as much as I can on defense. Most of them I get called for fouls." — Jonathan Kuminga on his defensive development and learning from Jaden McDaniels** [01:53](https://www.youtube.com/watch?v=rxmBVL56vos&t=113s)
+
+Jonathan Kuminga: "I try to do as much as I can on defense. Most of them I get called for fouls, so not that I want to pick and choose when to be more aggressive and not to, it's just some things I'm still learning. As I watch Jaden, because he's good at doing, at playing defense, so you know, I'm still learning certain stuff."
+
+[https://www.youtube.com/watch?v=rxmBVL56vos&t=113s](https://www.youtube.com/watch?v=rxmBVL56vos&t=113s)
+
+<small>[Clip it](presserclips://clip?v=rxmBVL56vos&t=113&q=4) · [Send to Slack](presserclips://clip?v=rxmBVL56vos&t=113&q=4&slack=1)</small>
+
+**5. Jonathan Kuminga — "The confidence is very high. We believe in us winning, no matter what it is." — Jonathan Kuminga on the team's high confidence level** [02:38](https://www.youtube.com/watch?v=rxmBVL56vos&t=158s)
+
+Jonathan Kuminga: "The confidence is very high. We believe in us winning, no matter what it is, no matter who we have on the floor. And I think we have that confidence. As I said earlier, everybody here can play, everybody here can score and play defense. So the confidence is very high on each and everyone. I believe that anybody could take us home and help us win a game."
+
+[https://www.youtube.com/watch?v=rxmBVL56vos&t=158s](https://www.youtube.com/watch?v=rxmBVL56vos&t=158s)
+
+<small>[Clip it](presserclips://clip?v=rxmBVL56vos&t=158&q=5) · [Send to Slack](presserclips://clip?v=rxmBVL56vos&t=158&q=5&slack=1)</small>
+
+**6. Jonathan Kuminga — "Nobody really wants to win as much as Bones." — Jonathan Kuminga on Bones' leadership and passion for winning** [03:29](https://www.youtube.com/watch?v=rxmBVL56vos&t=209s)
+
+Jonathan Kuminga: "Everybody knows how to play basketball in here, and that's the best thing about us. We have a lot of winners. We have a lot of people that know how to play basketball and wants to win. I think out of everybody, nobody really wants to win as much as **Bones**. **Bones** got the passion, you know, like you see when he plays, you see when he's out on the court. He's always helping us and he keeps helping us, and he's playing real grateful for us."
+
+[https://www.youtube.com/watch?v=rxmBVL56vos&t=209s](https://www.youtube.com/watch?v=rxmBVL56vos&t=209s)
+
+<small>[Clip it](presserclips://clip?v=rxmBVL56vos&t=209&q=6) · [Send to Slack](presserclips://clip?v=rxmBVL56vos&t=209&q=6&slack=1)</small>
 
 ---
 
