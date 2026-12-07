@@ -1,0 +1,305 @@
+{
+  "video_title": "Lakers vs Thunder | Postgame Interviews x Highlights: December 6, 2026",
+  "speakers_seen": [
+    "JJ Redick",
+    "Austin Reaves",
+    "Walker Kessler",
+    "Zaire Williams"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "JJ Redick",
+      "timestamp": "00:10",
+      "summary_phrase": "JJ Redick on the Lakers' resilience in a loud environment",
+      "names_mentioned": [
+        "AR"
+      ],
+      "excerpt": "AR made a couple plays right away that just got us right back in the game.",
+      "quote": "AR made a couple plays right away that just got us right back in the game. I thought we did a good job, particularly in that situation. Sometimes in this building, with live plays happening and as loud as this place is and as enthusiastic as they are, you can feel like you are down eight or nine and you look up and you are actually up one. It felt like that timeout had a lot of momentum for them, but I thought our group made a great response and AR right away led that.",
+      "text_blocks": [],
+      "start_seconds": 10,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JJ Redick on the Lakers handling the noise in OKC: Sometimes in this building you can feel like you are down eight or nine and you look up and you are actually up one. It felt like that timeout had a lot of momentum for them.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Austin Reaves"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses how Austin Reaves helped the Lakers regain momentum during a road game against the Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "01:55",
+      "summary_phrase": "JJ Redick praises Rui Hachimura's late-game execution and trust",
+      "names_mentioned": [
+        "Matisse"
+      ],
+      "excerpt": "Matisse has been awesome all year and it is something that late game we talk about.",
+      "quote": "Matisse has been awesome all year and it is something that late game we talk about with a few different of our getting options. The guy going to the backcourt, you have to throw it in the backcourt, not the frontcourt, and he has done it every time that we have run a variation of that. It just happened sometimes, but we obviously broke the press the next play and Q got the dunk.",
+      "text_blocks": [],
+      "start_seconds": 115,
+      "end_seconds": 143,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "JJ Redick breaks down the late game execution on the press break: The guy going to the backcourt you have to throw it in the backcourt not the frontcourt and he has done it every time that we have run a variation of that.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick explains the team's late-game strategy for breaking the press.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Austin Reaves",
+      "timestamp": "07:20",
+      "summary_phrase": "Austin Reaves on the Lakers' momentum and defensive stops",
+      "names_mentioned": [],
+      "excerpt": "We just made some shots to give us a little momentum and then it translated to the defensive end.",
+      "quote": "We just made some shots to give us a little momentum and then it translated to the defensive end. We got a couple key stops and then finished a tough game on the road.",
+      "text_blocks": [],
+      "start_seconds": 440,
+      "end_seconds": 453,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Austin Reaves on the Lakers closing out a tough road win: We just made some shots to give us a little momentum and then it translated to the defensive end. We got a couple key stops and then finished a tough game on the road.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves reflects on the Lakers' late-game execution and defensive stops to secure a road win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Austin Reaves",
+      "timestamp": "09:00",
+      "summary_phrase": "Austin Reaves on Luka Doncic's competitive nature",
+      "names_mentioned": [
+        "Luka"
+      ],
+      "excerpt": "He is top point one percentile in competitive nature. You cannot teach it.",
+      "quote": "He is top point one percentile in competitive nature. You cannot teach it. Not a lot of people have it, and it does not matter what it is, you know he is going to compete at the highest level. If he is good at it, if he is not good at it, he is going to figure out a way to be successful in whatever he does, and that just says a lot about his character and who he is as a person.",
+      "text_blocks": [],
+      "start_seconds": 540,
+      "end_seconds": 572,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Austin Reaves on Luka Doncic: He is top point one percentile in competitive nature. You cannot teach it. It does not matter what it is you know he is going to compete at the highest level.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves praises the competitive nature and character of Luka Doncic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Walker Kessler",
+      "timestamp": "13:25",
+      "summary_phrase": "Walker Kessler on his focus during high-pressure plays",
+      "names_mentioned": [],
+      "excerpt": "Making contact on the screen, rolling hard, doing physical, and then trying to be quick decision making.",
+      "quote": "Making contact on the screen, rolling hard, doing physical, and then trying to be quick decision making, and not really hesitate. Just go, grind up and caught it. He trusts me to make that and went up and made that shot, so definitely was thankfully passed it.",
+      "text_blocks": [],
+      "start_seconds": 805,
+      "end_seconds": 823,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Walker Kessler on his focus during high pressure plays: Making contact on the screen rolling hard doing physical and then trying to be quick decision making and not really hesitate.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Walker Kessler describes his mindset and execution during a high-pressure offensive play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Walker Kessler",
+      "timestamp": "14:02",
+      "summary_phrase": "Walker Kessler on the offensive impact of playing with Luka Doncic and Austin Reaves",
+      "names_mentioned": [
+        "Luka",
+        "Austin"
+      ],
+      "excerpt": "To have them both on the team makes our offense really tough to guard.",
+      "quote": "He is a great player, he is a competitor, he is a winner, someone that does whatever it takes to win. I think he is such a skilled player and obviously Luka is Luka, but Austin is really, really good too. In any other team, he would probably be the one-man army. To have them both on the team makes our offense really tough to guard.",
+      "text_blocks": [],
+      "start_seconds": 842,
+      "end_seconds": 867,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Walker Kessler on playing with Austin Reaves: In any other team he would probably be the one man army. To have them both on the team makes our offense really tough to guard.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic",
+          "Austin Reaves"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Walker Kessler discusses the offensive challenge of playing alongside teammates Luka Doncic and Austin Reaves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Zaire Williams",
+      "timestamp": "19:19",
+      "summary_phrase": "Zaire Williams on the Lakers' defensive strategy against Shai Gilgeous-Alexander",
+      "names_mentioned": [
+        "Shai"
+      ],
+      "excerpt": "Shai is the head of the snake so we were just trying to take him out the game.",
+      "quote": "Shai is the head of the snake so we were just trying to take him out the game, make others beat us, send doubles, blitzes, different fires and different defenses to kind of just throw them off rhythm. There are some good players on that team, they knocked down some big shots and it was a game all the way up to the end.",
+      "text_blocks": [],
+      "start_seconds": 1159,
+      "end_seconds": 1184,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Zaire Williams on the defensive game plan against Shai Gilgeous-Alexander: Shai is the head of the snake so we were just trying to take him out the game make others beat us send doubles blitzes different fires and different defenses.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "LAL",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Zaire Williams explains the Lakers' defensive game plan to limit Shai Gilgeous-Alexander.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Zaire Williams",
+      "timestamp": "20:15",
+      "summary_phrase": "Zaire Williams on the Lakers' defensive rotation strategy",
+      "names_mentioned": [],
+      "excerpt": "If you have to choose between a laser and a taser, you should probably go out to the laser.",
+      "quote": "Just knowing who is on the floor, where they are at, just being aware of that on the rotations. The tasers, we want them to shoot, so if you have to choose between a laser and a taser, you should probably go out to the laser and let the taser shoot. If he makes it, we will live. You cannot guard everything. The NBA, everyone is so good, so it is just about limiting their options and living with one result.",
+      "text_blocks": [],
+      "start_seconds": 1215,
+      "end_seconds": 1246,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Zaire Williams explains the Lakers defensive philosophy: If you have to choose between a laser and a taser you should probably go out to the laser and let the taser shoot. If he makes it we will live.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Zaire Williams describes the Lakers' defensive rotation strategy and the philosophy of forcing specific players to shoot.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Zaire Williams",
+      "timestamp": "21:07",
+      "summary_phrase": "Zaire Williams on building team chemistry on the road",
+      "names_mentioned": [],
+      "excerpt": "The chemistry off the court helps you even more on the court.",
+      "quote": "Chemistry is definitely one for sure. I feel like on the road we are together a lot more, so we spend some time just chilling in the hotel room, playing cards, playing games, watching games. The chemistry off the court helps you even more on the court, and just fighting, just competing with the best. You are not going to win every game, but we can come out every game, win or loss, with something that we feel like we did good at.",
+      "text_blocks": [],
+      "start_seconds": 1267,
+      "end_seconds": 1299,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Zaire Williams on building chemistry on the road: We spend some time just chilling in the hotel room playing cards playing games watching games. The chemistry off the court helps you even more on the court.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Zaire Williams discusses how spending time together on the road helps build team chemistry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "gOAsFdduz30",
+  "url": "https://www.youtube.com/watch?v=gOAsFdduz30",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-07T04:52:52Z",
+  "duration_seconds": 1312,
+  "processed_at": "2026-12-07T05:19:02Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
