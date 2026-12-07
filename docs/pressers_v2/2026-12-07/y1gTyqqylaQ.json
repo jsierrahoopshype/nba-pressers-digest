@@ -1,0 +1,116 @@
+{
+  "video_title": "Jonathan Kuminga Postgame Interview After Win Against LA Clippers | 12.06.26",
+  "speakers_seen": [
+    "Meghan McPeak",
+    "Jonathan Kuminga"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jonathan Kuminga",
+      "speakers": [],
+      "timestamp": "00:15",
+      "summary_phrase": "Jonathan Kuminga on the Timberwolves' collective team effort",
+      "names_mentioned": [],
+      "excerpt": "I just think it's a collective win. I think we all stay poised, we all do as a team.",
+      "quote": "I just think it's a collective win. I think we all stay poised, we all do as a team. I think so far we've been doing as a team and I think just want to keep doing as a team and thanks for these fans for being here supporting us and going with us all the way.",
+      "verbatim_original_language": "",
+      "start_seconds": 15,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jonathan Kuminga says the Timberwolves win over the Clippers was a total collective effort. He credits the team for staying poised and playing together throughout the game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga discusses the team effort and fan support following the Minnesota Timberwolves victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jonathan Kuminga",
+      "speakers": [],
+      "timestamp": "00:47",
+      "summary_phrase": "Jonathan Kuminga on defending and competing against Jaylen Brown",
+      "names_mentioned": [
+        "Jaylen Brown"
+      ],
+      "excerpt": "I've known BI since I got to the league and always compete against him.",
+      "quote": "He's a tough player. I've known BI since I got to the league and always compete against him. I try to make as much hard as I can against him. He's a great player, but I stay calm. Even certain fouls that wasn't called, I just stay calm and keep playing, so that's how we got the win.",
+      "verbatim_original_language": "",
+      "start_seconds": 47,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jonathan Kuminga on defending Jaylen Brown tonight. He says he tries to make things as hard as possible for him and focused on staying calm even when calls did not go his way.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaylen Brown"
+        ],
+        "teams": [
+          "MIN",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga reflects on his defensive performance and mindset while guarding Jaylen Brown during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jonathan Kuminga",
+      "speakers": [],
+      "timestamp": "01:19",
+      "summary_phrase": "Jonathan Kuminga on the Timberwolves' team chemistry",
+      "names_mentioned": [],
+      "excerpt": "I think we just all as one, no matter who goes down, we'll come back.",
+      "quote": "I think we just all as one, no matter who goes down, we'll come back. I think that friendship off the court, on the court, translate to all these games and you know, we all play for each other, we all love each other and I think that's why we keep getting these wins.",
+      "verbatim_original_language": "",
+      "start_seconds": 79,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Jonathan Kuminga believes the Timberwolves success comes down to genuine friendship. He says the bond they have off the court translates to their play and that they all play for and love each other.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jonathan Kuminga explains how the team's off-court chemistry and mutual support contribute to their recent winning streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "y1gTyqqylaQ",
+  "url": "https://www.youtube.com/watch?v=y1gTyqqylaQ",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-07T02:59:17Z",
+  "duration_seconds": 97,
+  "processed_at": "2026-12-07T03:35:04Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}

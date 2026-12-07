@@ -1,0 +1,494 @@
+{
+  "video_title": "Cavs vs Magic | Donovan Mitchell, Jarrett Allen, & Peyton Watson Media Availability | 12.06.2026",
+  "speakers_seen": [
+    "Donovan Mitchell",
+    "Jarrett Allen",
+    "Peyton Watson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "00:03",
+      "summary_phrase": "Donovan Mitchell on defensive lapses and rebounding issues against Orlando",
+      "names_mentioned": [],
+      "excerpt": "defensively it was just a little too easy. Not a little, a lot.",
+      "quote": "Defensively it was just a little too easy. Not a little, a lot. I think they had 16 more boards than us. Turnovers were pretty similar, but I think the boards, especially first half, we weren't playing great, neither team was. We kept it close and I tried to come out with some energy in the third, try to pick up full, but ultimately the dam broke at our resistance level. That's the biggest thing, just continuing to keep going.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Donovan Mitchell on the Cavs defensive struggles against Orlando: Defensively it was just a little too easy. Not a little, a lot.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell discusses the team's defensive struggles and rebounding deficit against the Orlando Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "01:00",
+      "summary_phrase": "Donovan Mitchell on the team's defensive pride and lack of consistency",
+      "names_mentioned": [
+        "Chicago"
+      ],
+      "excerpt": "when both teams are stuck in the mud, it's nasty, it's grimy, you get the war of attrition.",
+      "quote": "There were a lot of things defensively that we were proud of against a hot, red-hot Chicago team. When both teams are stuck in the mud, like they were in the first half, it's nasty, it's grimy, you get the war of attrition at that point. I don't think we handled that, and I don't think we were getting stops. Even though they were scoring, we weren't getting stops.",
+      "text_blocks": [],
+      "start_seconds": 60,
+      "end_seconds": 87,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Donovan Mitchell on the team defensive effort: When both teams are stuck in the mud it is nasty and grimy. I do not think we handled that.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell reflects on the team's inability to maintain defensive intensity compared to their previous game against Chicago.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "01:54",
+      "summary_phrase": "Donovan Mitchell on Kenny Atkinson's leadership and team accountability",
+      "names_mentioned": [
+        "Kenny Atkinson"
+      ],
+      "excerpt": "he's holding us accountable in the film sessions. I think it's more so on the group.",
+      "quote": "Kenny is holding us accountable in the film sessions. I think it's more so on the group. I think we got to be better. He's not switching on a ball screen, and this is nothing against Kenny. You could coach us in a few tells to do something, we have to execute it. Anybody could do that, we have to execute, and I think it's on us.",
+      "text_blocks": [],
+      "start_seconds": 114,
+      "end_seconds": 140,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Donovan Mitchell on team accountability: Kenny Atkinson is holding us accountable in film sessions but it is on us to execute. Anybody could do that we have to execute.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kenny Atkinson"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Donovan Mitchell addresses the team's need for better execution of Kenny Atkinson's defensive schemes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "02:30",
+      "summary_phrase": "Donovan Mitchell on the team's need to find consistency",
+      "names_mentioned": [
+        "Tyrese",
+        "Peyton",
+        "Evan",
+        "J.A."
+      ],
+      "excerpt": "the most we've lost since I've been here, the most I've lost in my career.",
+      "quote": "It's easy to splinter off right now. It's the most we've lost since I've been here, the most I've lost in my career besides my rookie year. There's a lot of guys, Tyrese feels the same way when he was at Duke. There's a lot of guys that come from winning, Peyton as well, Evan, J.A. We know how to win, we just got to continue to keep going and find some consistency. It's there, we just got to find it.",
+      "text_blocks": [],
+      "start_seconds": 150,
+      "end_seconds": 181,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Donovan Mitchell on the current losing stretch: It is easy to splinter off right now. It is the most we have lost since I have been here.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Haliburton",
+          "Peyton Watson",
+          "Evan Mobley",
+          "Jarrett Allen"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell discusses the challenge of maintaining team consistency during a difficult losing stretch.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Donovan Mitchell",
+      "timestamp": "03:33",
+      "summary_phrase": "Donovan Mitchell on the need for more pace and physicality",
+      "names_mentioned": [
+        "T.B.",
+        "Franz"
+      ],
+      "excerpt": "we got to play with a little more pace. But then again, that's how you combat pace.",
+      "quote": "We got to play with a little more pace. But then again, that's how you combat pace, be physical. You got to be even sharper. Our side out of bounds plays, you got to screen. I don't screen for T.B. side out, it doesn't get open, he has to catch the ball in that little corner, now we're starting our offense at 12 on the clock. I don't know who it was that didn't screen for my through the pass, it gets stolen by Franz.",
+      "text_blocks": [],
+      "start_seconds": 213,
+      "end_seconds": 246,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Donovan Mitchell on offensive execution: We have to play with more pace. Our side out of bounds plays we have to screen. I do not know who it was that did not screen but it gets stolen.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Franz Wagner"
+        ],
+        "teams": [
+          "CLE",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Donovan Mitchell critiques the team's lack of physicality and poor execution on side-out-of-bounds plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jarrett Allen",
+      "timestamp": "07:41",
+      "summary_phrase": "Jarrett Allen on unforced turnovers and defensive lapses",
+      "names_mentioned": [
+        "Orlando"
+      ],
+      "excerpt": "I think we had a lot of unforced turnovers and a lot of back-to-back sequences.",
+      "quote": "I think we had a lot of unforced turnovers and a lot of back-to-back sequences that Orlando took advantage of and just capitalized on them.",
+      "text_blocks": [],
+      "start_seconds": 461,
+      "end_seconds": 471,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Jarrett Allen on the loss to Orlando: I think we had a lot of unforced turnovers and back to back sequences that Orlando took advantage of.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen identifies unforced turnovers as a key factor in the loss to the Orlando Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jarrett Allen",
+      "timestamp": "08:02",
+      "summary_phrase": "Jarrett Allen on the team's lack of effort compared to Chicago game",
+      "names_mentioned": [
+        "Chicago"
+      ],
+      "excerpt": "I'm sure a lot of our, probably the whole team is looking inward to see where we went wrong.",
+      "quote": "I'm sure a lot of our, probably the whole team is looking inward to see where we went wrong. I think we didn't give the same effort that we did in the Chicago game, and I think all of us, all of us take pride in how we played in that Chicago game and disappointed in ourselves for tonight's effort.",
+      "text_blocks": [],
+      "start_seconds": 482,
+      "end_seconds": 505,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jarrett Allen on the team effort: I think we did not give the same effort that we did in the Chicago game and all of us take pride in how we played then.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen expresses disappointment in the team's lack of effort compared to their previous performance against Chicago.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jarrett Allen",
+      "timestamp": "08:49",
+      "summary_phrase": "Jarrett Allen on the need for honest locker room conversations",
+      "names_mentioned": [
+        "Donovan"
+      ],
+      "excerpt": "just honest conversations with each other in the locker room, just to understand that I need to go.",
+      "quote": "Just honest conversations with each other in the locker room, just to understand that I need to go to the basket more, I need to be more on cue for every single possession to help. Donovan, you know, he's calling himself out. I think everybody just needs to have the honest conversation.",
+      "text_blocks": [],
+      "start_seconds": 529,
+      "end_seconds": 549,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Jarrett Allen on locker room accountability: Donovan is calling himself out. I think everybody just needs to have the honest conversation.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Donovan Mitchell"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen emphasizes the need for honest locker room communication to address team performance issues.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jarrett Allen",
+      "timestamp": "09:16",
+      "summary_phrase": "Jarrett Allen on his relationship with Donovan Mitchell",
+      "names_mentioned": [
+        "Kenny",
+        "Donovan"
+      ],
+      "excerpt": "similarities is Kenny and I are on the same team.",
+      "quote": "Similarities is Kenny and I are on the same team. I love it. I'm a backup Kenny, no matter what. No matter what he does, I trust his system. I trust the words that come out of his mouth. I trust whatever position that he puts us in to be successful, and I think that's just what it's going to take.",
+      "text_blocks": [],
+      "start_seconds": 556,
+      "end_seconds": 579,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jarrett Allen on his trust in Kenny Atkinson: I am a backup Kenny no matter what. I trust his system and I trust the words that come out of his mouth.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kenny Atkinson"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jarrett Allen expresses his trust in head coach Kenny Atkinson and his system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Peyton Watson",
+      "timestamp": "11:31",
+      "summary_phrase": "Peyton Watson on the team's fourth-quarter collapse",
+      "names_mentioned": [],
+      "excerpt": "I think in the fourth quarter we let go of the rope, obviously.",
+      "quote": "I think in the fourth quarter we let go of the rope, obviously. There were some times before that where I felt like we could have capitalized and kind of give ourselves some more room for error, but I think in that, earlier in that fourth quarter, we kind of just, we didn't do enough of the right things to come out with the win.",
+      "text_blocks": [],
+      "start_seconds": 691,
+      "end_seconds": 716,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Peyton Watson on the fourth quarter collapse: I think in the fourth quarter we let go of the rope obviously.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson reflects on the team's fourth-quarter collapse against the Orlando Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Peyton Watson",
+      "timestamp": "12:05",
+      "summary_phrase": "Peyton Watson on the team's inability to maintain defensive progress",
+      "names_mentioned": [],
+      "excerpt": "we just took one step forward and we took two steps back, and we can't do that.",
+      "quote": "I feel like we just took one step forward and we took two steps back, and we can't do that. We've got to find ways to hold ourselves accountable and dig deep and find the energy to do the little stuff on a night-to-night basis.",
+      "text_blocks": [],
+      "start_seconds": 725,
+      "end_seconds": 742,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Peyton Watson on the team inconsistency: I feel like we just took one step forward and we took two steps back and we cannot do that.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson discusses the team's struggle to maintain defensive consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Peyton Watson",
+      "timestamp": "12:30",
+      "summary_phrase": "Peyton Watson on the difficulty of the NBA and team conditioning",
+      "names_mentioned": [],
+      "excerpt": "the NBA is tougher than it's ever been. It's super, super fast play.",
+      "quote": "I think just the conditioning and the motor aspect of it, finding the energy to make multiple efforts. But I mean, the NBA is tougher than it's ever been. It's super, super fast play, so many guys that are skilled, so many guys that can play. You really got to put your hard hat on every night and come to work.",
+      "text_blocks": [],
+      "start_seconds": 750,
+      "end_seconds": 773,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Peyton Watson on the state of the league: The NBA is tougher than it has ever been. It is super fast play so you really have to put your hard hat on every night.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson comments on the physical demands and high pace of the modern NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Peyton Watson",
+      "timestamp": "13:09",
+      "summary_phrase": "Peyton Watson on his defensive partnership with Jarrett Allen",
+      "names_mentioned": [
+        "JT"
+      ],
+      "excerpt": "JT takes pride on that end of the floor, and he tries his best every single night.",
+      "quote": "JT takes pride on that end of the floor, and he tries his best every single night, I think, to make the other team's life harder. And that's something that I take into the game with me as well. So it was good to have that young, youthful energy out there and just kind of another guy who's in there to throw a wrench in their plans and make things harder for them. So I definitely, I love his spirit.",
+      "text_blocks": [],
+      "start_seconds": 789,
+      "end_seconds": 820,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Peyton Watson on playing with Jarrett Allen: It was good to have that young youthful energy out there and just another guy who is in there to throw a wrench in their plans.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jarrett Allen"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Peyton Watson praises Jarrett Allen's defensive intensity and spirit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Peyton Watson",
+      "timestamp": "14:38",
+      "summary_phrase": "Peyton Watson on defensive game plan failures",
+      "names_mentioned": [],
+      "excerpt": "I think tonight we kind of allowed them to do whatever they wanted.",
+      "quote": "They had some guys get some things going. I think there's some ways that we could be better defensively just in our game plan. I think tonight we kind of allowed them to do whatever they wanted, and I would have liked for us to put up some more resistance defensively, not giving up switches so easily, trying to keep our length and our best defenders on the ball as much as possible.",
+      "text_blocks": [],
+      "start_seconds": 878,
+      "end_seconds": 906,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Peyton Watson on defensive failures: Tonight we kind of allowed them to do whatever they wanted. I would have liked for us to put up some more resistance.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Peyton Watson critiques the team's defensive game plan and execution against Orlando.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Peyton Watson",
+      "timestamp": "15:42",
+      "summary_phrase": "Peyton Watson on the difficulty of self-accountability and scrutiny",
+      "names_mentioned": [],
+      "excerpt": "if you want the credit when we win, if you want the glory when we win, then you got to be able to take the scrutiny when we lose.",
+      "quote": "I think it's difficult because you never want to be the person that people are pointing fingers at or people put the blame on. But that's something that my parents have taught me from a young age, that if you want the credit when we win, if you want the glory when we win, then you got to be able to take the scrutiny when we lose. And that's something that I've always leaned on and held close to my heart because we get paid a lot of money to do this, and this is a responsibility that we all know what we signed up for.",
+      "text_blocks": [],
+      "start_seconds": 942,
+      "end_seconds": 983,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 8,
+      "social_post": "Peyton Watson on handling criticism: If you want the credit when we win then you have to be able to take the scrutiny when we lose. We get paid a lot of money to do this.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson discusses the responsibility of accepting scrutiny when the team performs poorly.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "ovYN3qMmVNw",
+  "url": "https://www.youtube.com/watch?v=ovYN3qMmVNw",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-07T02:45:03Z",
+  "duration_seconds": 1103,
+  "processed_at": "2026-12-07T03:35:42Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}

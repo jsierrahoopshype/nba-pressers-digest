@@ -1,0 +1,232 @@
+{
+  "video_title": "Trey Lyles Postgame Interview With Alan Horton | 12.06.26",
+  "speakers_seen": [
+    "Trey Lyles",
+    "Alan Horton"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Trey Lyles",
+      "speakers": [
+        "Alan Horton",
+        "Trey Lyles"
+      ],
+      "timestamp": "00:10",
+      "summary_phrase": "Trey Lyles on the team's trust in Rudy Gobert",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "We wanted the ball in Rudy's hands, we trust him in at the end of the game.",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "That play, was that drawn up in the huddle? It looked like it was a well-executed play."
+        },
+        {
+          "speaker": "Trey Lyles",
+          "text": "That is exactly what we wanted. We wanted the ball in Rudy's hands, we trust him in at the end of the game, so he did what he was supposed to do."
+        }
+      ],
+      "start_seconds": 10,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Trey Lyles says the Timberwolves trust Rudy Gobert with the ball in crunch time. We wanted the ball in his hands and he did what he was supposed to do.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trey Lyles discusses the team's trust in Rudy Gobert to execute a play at the end of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Trey Lyles",
+      "speakers": [
+        "Unidentified reporter",
+        "Trey Lyles"
+      ],
+      "timestamp": "00:37",
+      "summary_phrase": "Trey Lyles on his double-double in his first Timberwolves start",
+      "names_mentioned": [],
+      "excerpt": "Hopefully could keep doing that as the season goes, but what's more important is that we won.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How did it feel to have a double-double in your first start in the Wolves uniform?"
+        },
+        {
+          "speaker": "Trey Lyles",
+          "text": "Felt great. Hopefully could keep doing that as the season goes, but what's more important is that we won."
+        }
+      ],
+      "start_seconds": 37,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Trey Lyles on recording a double double in his first start for Minnesota. It felt great but what is more important is that we won.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Trey Lyles reacts to recording a double-double in his first start for the Minnesota Timberwolves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Trey Lyles",
+      "speakers": [
+        "Unidentified reporter",
+        "Trey Lyles"
+      ],
+      "timestamp": "00:45",
+      "summary_phrase": "Trey Lyles on maintaining team professionalism despite roster absences",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "We have a lot of guys that are out, unexpectedly Jaden tonight, so we all had to step up.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You guys keep finding ways to win. It is an next-man-up mentality, but you guys keep taking that to the extreme with all these guys in and out of the lineup. How do you guys continue to do that even with so many guys absent?"
+        },
+        {
+          "speaker": "Trey Lyles",
+          "text": "It just shows our professionalism as players, as individuals and as a whole. We have a lot of guys that are out, unexpectedly Jaden tonight, so we all had to step up and contribute and we continue to do that. We are staying ready in practice and we are staying positive with one another and that shows."
+        }
+      ],
+      "start_seconds": 45,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Trey Lyles credits the Timberwolves success despite injuries to the teams professionalism. We have a lot of guys out but we are staying ready in practice and staying positive with one another.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Trey Lyles explains how the team maintains professionalism and wins despite having players like Jaden McDaniels out of the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Trey Lyles",
+      "speakers": [
+        "Alan Horton",
+        "Trey Lyles"
+      ],
+      "timestamp": "01:12",
+      "summary_phrase": "Trey Lyles on his comfort shooting corner three-pointers",
+      "names_mentioned": [],
+      "excerpt": "I've shot, probably over hundreds of thousands of corner threes, so it's something that should be a layup.",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "Three more threes for you tonight. That is a shot that just looks very comfortable for you and the numbers kind of reflect that."
+        },
+        {
+          "speaker": "Trey Lyles",
+          "text": "When I came into the league 12 years ago, that was the first threes that they had me working on, so I've shot, probably over hundreds of thousands of corner threes, so it's something that should be a layup at this point."
+        }
+      ],
+      "start_seconds": 72,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Trey Lyles has been working on corner threes for 12 years. He says after shooting hundreds of thousands of them it should be a layup at this point.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Trey Lyles explains his comfort level shooting corner three-pointers after years of practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Trey Lyles",
+      "speakers": [
+        "Unidentified reporter",
+        "Trey Lyles"
+      ],
+      "timestamp": "01:31",
+      "summary_phrase": "Trey Lyles on the challenge of playing the same opponent three times",
+      "names_mentioned": [],
+      "excerpt": "It's just like a playoff series. It's tough to beat one team three times in a row.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "It's not easy to beat the team three times in a pretty short span, only 24 games to start the season. Was that part of it tonight, getting over an opponent that's seen a lot of you guys?"
+        },
+        {
+          "speaker": "Trey Lyles",
+          "text": "It's just like a playoff series. It's tough to beat one team three times in a row. 24 games into the season we are playing the same team three times, same with Portland. It just shows our capabilities as a team to stay resilient down the end, ending of the games being able to pull it out."
+        }
+      ],
+      "start_seconds": 91,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Trey Lyles compares playing the same opponent three times in a short span to a playoff series. It shows our capabilities as a team to stay resilient down the end of games.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Trey Lyles compares the challenge of playing the same opponent multiple times in a short period to a playoff series.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "9iIbBf9vzSQ",
+  "url": "https://www.youtube.com/watch?v=9iIbBf9vzSQ",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-07T03:08:17Z",
+  "duration_seconds": 126,
+  "processed_at": "2026-12-07T03:35:09Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}

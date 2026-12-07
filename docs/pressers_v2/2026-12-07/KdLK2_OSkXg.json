@@ -1,0 +1,154 @@
+{
+  "video_title": "Bones Hyland Postgame Interview With Sean Dorcellus | 12.06.26",
+  "speakers_seen": [
+    "Bones Hyland",
+    "Sean Dorcellus"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:10",
+      "summary_phrase": "Bones Hyland on the Timberwolves' resilience and team culture",
+      "names_mentioned": [],
+      "excerpt": "We don't never give up. We down guys, down soldiers, we just keep fighting, keep fighting, keep fighting.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Bones, back-to-back wins over the Clippers. What did it take to get this one done tonight?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "Man, it's everything. Resilience once again. You know, we've seen these guys once again. We don't never give up. We down guys, down soldiers, we just keep fighting, keep fighting, keep fighting. That's Timberwolves basketball right there, baby."
+        }
+      ],
+      "start_seconds": 10,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bones Hyland on the Timberwolves recent win over the Clippers: We down guys, down soldiers, we just keep fighting, keep fighting, keep fighting. That is Timberwolves basketball right there.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Bones Hyland discusses the Timberwolves' resilience following a victory over the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:26",
+      "summary_phrase": "Bones Hyland praises Jonathan Kuminga's development and impact",
+      "names_mentioned": [
+        "Jonathan Kuminga"
+      ],
+      "excerpt": "He's that glue guy for us. He does it on both ends, gets stops, he plays the dunker well.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "It's a resilient group of Wolves, including Jonathan Kuminga, who just finished that game-winner. What have you seen from him tonight and how proud are you to see how he's come along this season?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "Man, he's just that glue guy, you know what I'm saying? That glue guy for us. He does it on both ends, gets stops, he plays the dunker well. You know, in transition, he can hit the corner three. Man, JK is playing fabulous right now."
+        }
+      ],
+      "start_seconds": 26,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Bones Hyland on Jonathan Kuminga after his game winner: He is just that glue guy. He does it on both ends, gets stops, he plays the dunker well. JK is playing fabulous right now.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jonathan Kuminga"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bones Hyland praises Jonathan Kuminga for his performance and development after his game-winning play.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:45",
+      "summary_phrase": "Bones Hyland on team chemistry and energy",
+      "names_mentioned": [
+        "TJ",
+        "Trey"
+      ],
+      "excerpt": "We just love seeing each other's success, you know what I'm saying? Just seeing that joy, that swag.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "There was a play earlier in the game, you were checking in from the scorer's table, TJ to Trey, slam dunk. You were celebrating from the scorer's table. How connected is this team and how much better does it make the play on the court?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "Yeah, we just love seeing each other's success, you know what I'm saying? Just seeing that joy, that swag, that's what we do. Energy is everything. You create energy for yourself, for your teammates, it's always good. We showed that tonight and it came out with a win, man."
+        }
+      ],
+      "start_seconds": 45,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Bones Hyland on the chemistry of this Timberwolves team: We just love seeing each other success. Just seeing that joy, that swag, that is what we do. Energy is everything.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bones Hyland describes the team chemistry and energy displayed during a game against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "KdLK2_OSkXg",
+  "url": "https://www.youtube.com/watch?v=KdLK2_OSkXg",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-07T03:20:37Z",
+  "duration_seconds": 81,
+  "processed_at": "2026-12-07T03:35:03Z",
+  "run_id": "2026-12-07-overnight",
+  "is_one_off": false
+}
