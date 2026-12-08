@@ -1,0 +1,322 @@
+{
+  "video_title": "Jamahl Mosley | Pelicans vs. Warriors Pregame Interview 12/7/26",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:13",
+      "summary_phrase": "Jaylen Green's engagement and willingness to learn the team system",
+      "names_mentioned": [
+        "Jaylen Green",
+        "Steph"
+      ],
+      "excerpt": "it shows how engaged he is, how he's trying to figure the system out",
+      "quote": "It makes me happy. It's funny, we were going through the scout this morning, and he's a guy that has actually played against these guys in the playoffs. So he brought up a couple things and points that they used in that series. No one can guard Steph, but just some things that you throw out there. It shows how engaged he is, how he's trying to figure the system out and what we're doing and some things that I can add to the pot. So I really appreciate that, and he's willing to do whatever is necessary to obviously touch the floor, but also to add to what the team is doing.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley says Jaylen Green has been highly engaged in film sessions, even offering up insights from his own playoff experience against the Warriors to help the team prepare.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Green"
+        ],
+        "teams": [
+          "NOP",
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Jamahl Mosley discusses Jalen Green's engagement and contributions during a team film session ahead of the game against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:50",
+      "summary_phrase": "Jaylen Green's offensive and defensive fit with the team",
+      "names_mentioned": [
+        "Jaylen Green"
+      ],
+      "excerpt": "he's going to find a way to fit in",
+      "quote": "Obviously his skill set provides him a chance to step on the floor offensively, being able to get downhill, attack the basket, step into his shot cleanly, that quick first step that he has. Then defensively, he's trying to find ways to guard and add pieces to what we're doing. So right away, not necessarily how many minutes or time, but he's going to find a way to fit in.",
+      "text_blocks": [],
+      "start_seconds": 50,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on Jaylen Green's fit: He brings a quick first step and the ability to get downhill offensively, while continuing to work on finding his defensive role within the system.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Green"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Coach Jamahl Mosley evaluates Jalen Green's offensive and defensive fit within the team's system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:26",
+      "summary_phrase": "The competitive benefit of having a deep, healthy roster",
+      "names_mentioned": [
+        "Jaylen Green"
+      ],
+      "excerpt": "good problems to have when you're deciding who can be out there",
+      "quote": "We've said this from training camp, good problems to have when you're deciding who can be out there, the time they're going to be out there, how they add to what we're doing. I think it's so important, so critical, and guys are fighting for those moments on the floor. Now we're going against being able to compete against a team that you have the bodies to go up against.",
+      "text_blocks": [],
+      "start_seconds": 86,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley calls having a deep and healthy roster good problems to have, noting that players are fighting for minutes as the team prepares to face a tough opponent.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the competitive advantages of having a deep and healthy roster during a pregame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:56",
+      "summary_phrase": "The defensive impact of Steph Curry returning to the lineup",
+      "names_mentioned": [
+        "Jaylen Green",
+        "Steph"
+      ],
+      "excerpt": "him stepping back in the lineup with their team now gives them a boost of confidence",
+      "quote": "Just as we were talking about this morning with Jaylen, the things that he talked about with Steph and how you can guard him, what he does, how he moves off the ball, how you have to always be alert for him. I think him stepping back in the lineup with their team now gives them a boost of confidence knowing what he's capable of doing when he steps on the floor for them.",
+      "text_blocks": [],
+      "start_seconds": 116,
+      "end_seconds": 144,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on Steph Curry returning to the Warriors lineup: It gives them a boost of confidence knowing what he is capable of doing when he steps on the floor.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "NOP",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Coach Jamahl Mosley discusses the defensive challenges posed by Stephen Curry returning to the Warriors' lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:32",
+      "summary_phrase": "Jaylen Green's proactive role in film study and game planning",
+      "names_mentioned": [
+        "Jaylen Green"
+      ],
+      "excerpt": "he offered it up today within the film session about certain guys and what they do",
+      "quote": "He offered it up. I had gone back when we first acquired him and went back and watched some of the games of that series. I think it was game five of that series, he had a pretty good game and just watching him and what he did, the dynamic. But he offered it up today within the film session about certain guys and what they do, the dynamics of how they play. And then as we're going through the walk-through, we're covering a certain play and he chimes in about, here's what this looks like, this is what they do, is there any chance that we do this because that could work. And again, for him to be able to do that, say that, it shows how engaged he is.",
+      "text_blocks": [],
+      "start_seconds": 152,
+      "end_seconds": 202,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley praises Jaylen Green for being proactive in film study, noting that Green chimed in during a walkthrough to suggest adjustments based on his own experience playing against the Warriors.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Green"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamahl Mosley highlights Jalen Green's proactive involvement in film study and game planning for the upcoming matchup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:30",
+      "summary_phrase": "The evolution of Jaylen Green's game and free throw frequency",
+      "names_mentioned": [
+        "Jaylen Green",
+        "Randy",
+        "Oz"
+      ],
+      "excerpt": "the biggest thing that stands out with him is he's getting to the free throw line way more",
+      "quote": "The biggest thing that stands out with him and how he's been playing before he went down with the injury was he's getting to the free throw line way more. And I think it wasn't just relying on the chasing and flying off screens. Like when they when teams switch him, he no longer just tried to settle for the step back or get a big three on you. He's attacking the bigs, getting downhill, blowing up and getting to the free throw line. So I think him getting eight or nine free throws a game at one point before the injury was was big for big for him because of the range that he has and how you have to honor him every single place on the floor.",
+      "text_blocks": [],
+      "start_seconds": 210,
+      "end_seconds": 260,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley highlights Jaylen Green's evolution before his injury, specifically noting his improved ability to attack bigs and get to the free throw line instead of settling for step back jumpers.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Green"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Coach Jamahl Mosley analyzes the evolution of Jalen Green's offensive game and his ability to draw fouls prior to his injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:21",
+      "summary_phrase": "The importance of being the aggressor coming out of halftime",
+      "names_mentioned": [],
+      "excerpt": "coming out of the third quarter, you got to make sure you're the aggressor",
+      "quote": "Getting out there, getting a good warm-up in, that's that's a big start of it. You got to punch first, hit first. You talk about making them have the first take the first timeout. But with a team like this and us coming out of the third quarter, you got to make sure you're the aggressor. I think that's a big key. You got to set the tone early, just like you do in the beginning of the game. It's it's a reset. And so being aggressive early, coming out of out of halftime is going to be big for us as well.",
+      "text_blocks": [],
+      "start_seconds": 261,
+      "end_seconds": 301,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the importance of the third quarter: You have to punch first and hit first. Being the aggressor coming out of halftime is a big key for us.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the importance of being the aggressor when starting the third quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "05:03",
+      "summary_phrase": "The work ethic and basketball IQ of DQ",
+      "names_mentioned": [
+        "DQ",
+        "Randy",
+        "Oz"
+      ],
+      "excerpt": "he's in there the gym early on every single day, the first one in getting his work in",
+      "quote": "I think with DQ, what he's done first and foremost is the work he's been putting in. He's in there the gym early on every single day, the first one in getting his work in, both offensively and defensively, working individually with Coach Randy, Coach Oz. Seeing some of those things, that's the start of it. And then we talk about how he has such a great and high basketball IQ, and I think that transfers not just to the offense, but to the defense. Like how can you be in better position, how can you have the right footwork to when you're stabbing at the basketball in the pick-and-roll versus when you're in retreat mode. He has the ability to do that and be in the right position.",
+      "text_blocks": [],
+      "start_seconds": 303,
+      "end_seconds": 353,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley credits DQ for his high basketball IQ and work ethic, noting that he is consistently the first one in the gym every single day.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "DQ"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Coach Jamahl Mosley praises the work ethic and high basketball IQ of DQ.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "05:52",
+      "summary_phrase": "Evaluating DQ's early season performance and resilience",
+      "names_mentioned": [
+        "DQ",
+        "Steph"
+      ],
+      "excerpt": "to start the year he was incredible, his level of aggression",
+      "quote": "To start the year he was incredible, his level of aggression, how he was attacking the basket, how the team deferred to him in some ways. And then Steph goes down and then there was a big burden for him to carry for a while. I think him finding that balance was was great that he was able to go through that because he became a focal point in the scouting report. So his demeanor, his approach, his aggression, his his ability to step in and knock shots down behind screens, I think that's big for him.",
+      "text_blocks": [],
+      "start_seconds": 352,
+      "end_seconds": 389,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley reflects on DQ's early season performance, noting that he handled the burden well when he became a focal point of opposing scouting reports.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "DQ",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "NOP",
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jamahl Mosley reflects on DQ's early season performance and how he handled increased responsibility following Stephen Curry's injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "Dl9BDKDB09U",
+  "url": "https://www.youtube.com/watch?v=Dl9BDKDB09U",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-08T00:29:20Z",
+  "duration_seconds": 390,
+  "processed_at": "2026-12-08T03:31:11Z",
+  "run_id": "2026-12-08T0329Z-14utc",
+  "is_one_off": false
+}

@@ -1,0 +1,157 @@
+{
+  "video_title": "Steve Kerr details Warriors' plan for Steph Curry in return | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Steve Kerr"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Steve Kerr",
+      "timestamp": "00:55",
+      "summary_phrase": "Steve Kerr confirms Steph Curry will start upon return",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "We're going to start him, yeah. It's a bold move, but that's kind of coach I am.",
+      "quote": "We're going to start him, yeah. It's a bold move, but that's kind of coach I am. I'm a little bit of a risk taker.",
+      "text_blocks": [],
+      "start_seconds": 55,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Steve Kerr confirms Steph Curry will start upon his return to the lineup. Kerr joked about the decision, saying he is a little bit of a risk taker.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Steve Kerr confirms that Stephen Curry will return to the starting lineup for the Golden State Warriors.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Steve Kerr",
+      "timestamp": "02:16",
+      "summary_phrase": "Steve Kerr explains Steph Curry's minutes restriction plan",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "He doesn't even average 30 minutes a game. I think he's averaging 28, 29 minutes.",
+      "quote": "He doesn't even average 30 minutes a game. I think he's averaging 28, 29 minutes and that's by design. I wouldn't expect him to be above that, put it that way.",
+      "text_blocks": [],
+      "start_seconds": 136,
+      "end_seconds": 148,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Steve Kerr says Steph Curry will remain on a minutes restriction upon his return, noting that he does not expect Curry to play more than his usual 28 or 29 minutes per game.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr discusses the planned minutes restriction for Stephen Curry upon his return to the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Steve Kerr",
+      "timestamp": "05:32",
+      "summary_phrase": "Steve Kerr provides update on Gary Payton II's injury",
+      "names_mentioned": [
+        "Gary Payton II"
+      ],
+      "excerpt": "We held him back just with the flight and the potential for swelling with the long flights.",
+      "quote": "We held him back just with the flight and the potential for swelling with the long flights both ways. But he's day-to-day. We don't think this will be anything long-term.",
+      "text_blocks": [],
+      "start_seconds": 332,
+      "end_seconds": 344,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Gary Payton II remains day to day with his injury. Steve Kerr says the team held him back due to the potential for swelling from long flights, but they do not expect it to be a long term issue.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Gary Payton II"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Steve Kerr provides an update on the injury status of Gary Payton II following recent team travel.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Steve Kerr",
+      "timestamp": "07:36",
+      "summary_phrase": "Steve Kerr congratulates Bruce Bochy and Dusty Baker",
+      "names_mentioned": [
+        "Bruce Bochy",
+        "Dusty Baker"
+      ],
+      "excerpt": "I just want to congratulate Bruce Bochy and Dusty Baker, both nominated for the Hall of Fame.",
+      "quote": "I just want to congratulate Bruce Bochy and Dusty Baker, both confirmed for induction. Be half of the Warriors, I want to shout out to Bay Area legends and congratulate you both, Dusty and Bruce. We're excited for you.",
+      "text_blocks": [],
+      "start_seconds": 456,
+      "end_seconds": 471,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Steve Kerr took a moment during his media availability to congratulate Bay Area legends Bruce Bochy and Dusty Baker on their Hall of Fame inductions.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bruce Bochy",
+          "Dusty Baker"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr congratulates Bruce Bochy and Dusty Baker on their respective inductions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "q3QgYi6sPvQ",
+  "url": "https://www.youtube.com/watch?v=q3QgYi6sPvQ",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-08T00:12:50Z",
+  "duration_seconds": 543,
+  "processed_at": "2026-12-08T03:30:35Z",
+  "run_id": "2026-12-08T0329Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

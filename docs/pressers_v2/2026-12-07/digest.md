@@ -44,7 +44,15 @@ From: [Cavs vs Magic \| Donovan Mitchell, Jarrett Allen, & Peyton Watson Media A
 
 <small>[Clip it](presserclips://clip?v=ovYN3qMmVNw&t=942&q=15) · [Send to Slack](presserclips://clip?v=ovYN3qMmVNw&t=942&q=15&slack=1)</small>
 
-**5. Goga Bitadze — "we know when it's crunch time when we need a bucket, we can trust Franz." — Goga Bitadze on Franz Wagner's leadership and clutch performance** [06:15](https://www.youtube.com/watch?v=13-X2KU2aGo&t=375s)
+**5. Steve Kerr — "We held him back just with the flight and the potential for swelling with the long flights." — Steve Kerr provides update on Gary Payton II's injury** [05:32](https://www.youtube.com/watch?v=q3QgYi6sPvQ&t=332s)
+
+Steve Kerr: "We held him back just with the flight and the potential for swelling with the long flights both ways. But he's day-to-day. We don't think this will be anything long-term."
+
+[https://www.youtube.com/watch?v=q3QgYi6sPvQ&t=332s](https://www.youtube.com/watch?v=q3QgYi6sPvQ&t=332s)
+
+From: [Steve Kerr details Warriors' plan for Steph Curry in return \| NBC Sports Bay Area](https://www.youtube.com/watch?v=q3QgYi6sPvQ) · *Golden State Warriors*
+
+**6. Goga Bitadze — "we know when it's crunch time when we need a bucket, we can trust Franz." — Goga Bitadze on Franz Wagner's leadership and clutch performance** [06:15](https://www.youtube.com/watch?v=13-X2KU2aGo&t=375s)
 
 Goga Bitadze: "He's leading us, man. We know when it's crunch time when we need a bucket, we can trust Franz. He's going to find us, he's going to get everybody involved, but he's going to close out the games. He's a killer, so that's what he did today, and we expect him to do that every single game."
 
@@ -54,7 +62,7 @@ From: [POSTGAME SOUND: ORLANDO MAGIC VS. CLEVELAND CAVALIERS \| COACH SWEENEY, F
 
 <small>[Clip it](presserclips://clip?v=13-X2KU2aGo&t=375&q=8) · [Send to Slack](presserclips://clip?v=13-X2KU2aGo&t=375&q=8&slack=1)</small>
 
-**6. Toumani Camara — "I had Lamar Jackson but he's hurt so I had to veto. And then one of my main guys is Jamarr Gibbs." — Toumani Camara on his fantasy basketball team and roster management** [00:18](https://www.youtube.com/watch?v=3w7MlFil0XY&t=18s)
+**7. Toumani Camara — "I had Lamar Jackson but he's hurt so I had to veto. And then one of my main guys is Jamarr Gibbs." — Toumani Camara on his fantasy basketball team and roster management** [00:18](https://www.youtube.com/watch?v=3w7MlFil0XY&t=18s)
 
 Toumani Camara: "One of my team I had **Lamar Jackson** but he's hurt so I had to veto. And then one of my main guys is **Jamarr Gibbs**. I got **Jamarr Chase** too. I got a good team though. I had the number one pick yeah."
 
@@ -64,7 +72,7 @@ From: [Toumani Camara Media Availability \| Dec. 7, 2026 \| Portland Trail Blaze
 
 <small>[Clip it](presserclips://clip?v=3w7MlFil0XY&t=18&q=1) · [Send to Slack](presserclips://clip?v=3w7MlFil0XY&t=18&q=1&slack=1)</small>
 
-**7. Anfernee Simons — "he puts it right on the money and he zips it right into your shooting pocket." — Anfernee Simons on his favorite LeBron James pass** [04:13](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=253s)
+**8. Anfernee Simons — "he puts it right on the money and he zips it right into your shooting pocket." — Anfernee Simons on his favorite LeBron James pass** [04:13](https://www.youtube.com/watch?v=aWnq0rUfuRI&t=253s)
 
 Anfernee Simons: "The first one I could put on my mind was the first one I got from him in the New York game. He threw one baseline and I didn't expect to get through and it did because I kind of bobbled the ball a little bit. I missed the shot, but that was the first one. That was my first experience of getting a pass from him. They always say he kind of puts it right on the money and he zips it right into your shooting pocket, so that was probably the one I could remember."
 
@@ -74,7 +82,7 @@ From: [Philadelphia 76ers Practice Media Availability 🎙️ \| Anfernee Simons
 
 <small>[Clip it](presserclips://clip?v=aWnq0rUfuRI&t=253&q=6) · [Send to Slack](presserclips://clip?v=aWnq0rUfuRI&t=253&q=6&slack=1)</small>
 
-**8. Austin Reaves — "He is top point one percentile in competitive nature. You cannot teach it." — Austin Reaves on Luka Doncic's competitive nature** [09:00](https://www.youtube.com/watch?v=gOAsFdduz30&t=540s)
+**9. Austin Reaves — "He is top point one percentile in competitive nature. You cannot teach it." — Austin Reaves on Luka Doncic's competitive nature** [09:00](https://www.youtube.com/watch?v=gOAsFdduz30&t=540s)
 
 Austin Reaves: "He is top point one percentile in competitive nature. You cannot teach it. Not a lot of people have it, and it does not matter what it is, you know he is going to compete at the highest level. If he is good at it, if he is not good at it, he is going to figure out a way to be successful in whatever he does, and that just says a lot about his character and who he is as a person."
 
@@ -82,7 +90,7 @@ Austin Reaves: "He is top point one percentile in competitive nature. You cannot
 
 From: [Lakers vs Thunder \| Postgame Interviews x Highlights: December 6, 2026](https://www.youtube.com/watch?v=gOAsFdduz30) · *Los Angeles Lakers*
 
-**9. Donovan Mitchell — "he's holding us accountable in the film sessions. I think it's more so on the group." — Donovan Mitchell on Kenny Atkinson's leadership and team accountability** [01:54](https://www.youtube.com/watch?v=ovYN3qMmVNw&t=114s)
+**10. Donovan Mitchell — "he's holding us accountable in the film sessions. I think it's more so on the group." — Donovan Mitchell on Kenny Atkinson's leadership and team accountability** [01:54](https://www.youtube.com/watch?v=ovYN3qMmVNw&t=114s)
 
 Donovan Mitchell: "Kenny is holding us accountable in the film sessions. I think it's more so on the group. I think we got to be better. He's not switching on a ball screen, and this is nothing against Kenny. You could coach us in a few tells to do something, we have to execute it. Anybody could do that, we have to execute, and I think it's on us."
 
@@ -92,7 +100,7 @@ From: [Cavs vs Magic \| Donovan Mitchell, Jarrett Allen, & Peyton Watson Media A
 
 <small>[Clip it](presserclips://clip?v=ovYN3qMmVNw&t=114&q=3) · [Send to Slack](presserclips://clip?v=ovYN3qMmVNw&t=114&q=3&slack=1)</small>
 
-**10. Bones Hyland — "He's that glue guy for us. He does it on both ends, gets stops, he plays the dunker well." — Bones Hyland praises Jonathan Kuminga's development and impact** [00:26](https://www.youtube.com/watch?v=KdLK2_OSkXg&t=26s)
+**11. Bones Hyland — "He's that glue guy for us. He does it on both ends, gets stops, he plays the dunker well." — Bones Hyland praises Jonathan Kuminga's development and impact** [00:26](https://www.youtube.com/watch?v=KdLK2_OSkXg&t=26s)
 
 **Unidentified reporter:** "It's a resilient group of Wolves, including **Jonathan Kuminga**, who just finished that game-winner. What have you seen from him tonight and how proud are you to see how he's come along this season?"
 
@@ -104,7 +112,7 @@ From: [Bones Hyland Postgame Interview With Sean Dorcellus \| 12.06.26](https://
 
 <small>[Clip it](presserclips://clip?v=KdLK2_OSkXg&t=26&q=2) · [Send to Slack](presserclips://clip?v=KdLK2_OSkXg&t=26&q=2&slack=1)</small>
 
-**11. Norman Powell — "I thought I had too many defensive breakdowns, especially on Trae Young." — Norman Powell on defensive breakdowns against Trae Young** [02:09](https://www.youtube.com/watch?v=33LamNCdxeY&t=129s)
+**12. Norman Powell — "I thought I had too many defensive breakdowns, especially on Trae Young." — Norman Powell on defensive breakdowns against Trae Young** [02:09](https://www.youtube.com/watch?v=33LamNCdxeY&t=129s)
 
 Norman Powell: "Defensively, I thought I had too many defensive breakdowns, especially on **Trae Young**. I let him be a big factor in the game. We had some miscommunications on some of the pick-and-roll stuff, but I think we got to do a better job of upping the physicality at the end of the game."
 
@@ -114,7 +122,7 @@ From: [Postgame Interviews \| Dec. 6, 2026 \| LA Clippers](https://www.youtube.c
 
 <small>[Clip it](presserclips://clip?v=33LamNCdxeY&t=129&q=5) · [Send to Slack](presserclips://clip?v=33LamNCdxeY&t=129&q=5&slack=1)</small>
 
-**12. Trey Lyles — "We wanted the ball in Rudy's hands, we trust him in at the end of the game." — Trey Lyles on the team's trust in Rudy Gobert** [00:10](https://www.youtube.com/watch?v=9iIbBf9vzSQ&t=10s)
+**13. Trey Lyles — "We wanted the ball in Rudy's hands, we trust him in at the end of the game." — Trey Lyles on the team's trust in Rudy Gobert** [00:10](https://www.youtube.com/watch?v=9iIbBf9vzSQ&t=10s)
 
 **Alan Horton:** "That play, was that drawn up in the huddle? It looked like it was a well-executed play."
 
@@ -126,7 +134,7 @@ From: [Trey Lyles Postgame Interview With Alan Horton \| 12.06.26](https://www.y
 
 <small>[Clip it](presserclips://clip?v=9iIbBf9vzSQ&t=10&q=1) · [Send to Slack](presserclips://clip?v=9iIbBf9vzSQ&t=10&q=1&slack=1)</small>
 
-**13. Rudy Gobert — "It's not easy to get outside of the league and then to come back and have an important role." — Rudy Gobert on Jaden McDaniels' growth and value** [02:56](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=176s)
+**14. Rudy Gobert — "It's not easy to get outside of the league and then to come back and have an important role." — Rudy Gobert on Jaden McDaniels' growth and value** [02:56](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=176s)
 
 **Unidentified speaker:** "Jaden was telling us just like kind of what it means for him to go through what he's gone through and then to be in the starting lineup and 17 and 10, just what do you think it meant for him and says about the value that he has to this group that he kind of came through in that spot for you guys?"
 
@@ -138,7 +146,7 @@ From: [“I Thought We Did Great.” \| Rudy Gobert Postgame Sound \| 12.06.26](
 
 <small>[Clip it](presserclips://clip?v=A-w1F7gGBsc&t=176&q=5) · [Send to Slack](presserclips://clip?v=A-w1F7gGBsc&t=176&q=5&slack=1)</small>
 
-**14. Deni Avdija — "We have healthy discussions, healthy arguments sometimes, and I think it's part of the sport." — Deni Avdija on healthy team communication and his relationship with Damian Lillard** [00:43](https://www.youtube.com/watch?v=gdlwMHntixQ&t=43s)
+**15. Deni Avdija — "We have healthy discussions, healthy arguments sometimes, and I think it's part of the sport." — Deni Avdija on healthy team communication and his relationship with Damian Lillard** [00:43](https://www.youtube.com/watch?v=gdlwMHntixQ&t=43s)
 
 Deni Avdija: "I think it's very healthy. We're family here. We have healthy discussions, healthy arguments sometimes, and I think it's part of the sport, part of the game. **Damian Lillard** is a winner, he loves to win, he wants to win. You're always trying to see his perspective, and I think we just did a great job of communicating. It was very loud in the gym, that's why I stood up and tried to talk to him, but in the end of the day, his intentions and my intentions were both right. We both want to win, and we really believe in this team."
 
@@ -148,7 +156,7 @@ From: [Deni Avdija Media Availability \| Dec. 7, 2026 \| Portland Trail Blazers]
 
 <small>[Clip it](presserclips://clip?v=gdlwMHntixQ&t=43&q=2) · [Send to Slack](presserclips://clip?v=gdlwMHntixQ&t=43&q=2&slack=1)</small>
 
-**15. Cam Spencer — "when you can silence them it's a fun feeling for sure" — Cam Spencer on the feeling of silencing a road crowd** [00:00](https://www.youtube.com/watch?v=gtoh6rMMMiU&t=0s)
+**16. Cam Spencer — "when you can silence them it's a fun feeling for sure" — Cam Spencer on the feeling of silencing a road crowd** [00:00](https://www.youtube.com/watch?v=gtoh6rMMMiU&t=0s)
 
 **Unidentified reporter:** "When you nail a dagger to break a team spirit, how do you just describe that feeling?"
 
@@ -160,7 +168,7 @@ From: [Cam Spencer on hitting dagger shots and being overlooked](https://www.you
 
 <small>[Clip it](presserclips://clip?v=gtoh6rMMMiU&t=0&q=1) · [Send to Slack](presserclips://clip?v=gtoh6rMMMiU&t=0&q=1&slack=1)</small>
 
-**16. Dominick Barlow — "He was great last year, so the ball's coming out of his hands quicker on some of the plays." — Dominick Barlow on Joel Embiid's passing ability** [04:25](https://www.youtube.com/watch?v=eY9YE0fINbY&t=265s)
+**17. Dominick Barlow — "He was great last year, so the ball's coming out of his hands quicker on some of the plays." — Dominick Barlow on Joel Embiid's passing ability** [04:25](https://www.youtube.com/watch?v=eY9YE0fINbY&t=265s)
 
 Dominick Barlow: "He was great last year, so the ball's coming out of his hands quicker on some of the plays, and you know, he can score whenever he wants, but I think he's reading the floor, assessing, and continuing to make the right basketball play. Joel will be, so he's going to make the right play regardless, and we like when the ball's in his hands and we trust him to make the play, but his passing is good, it's been great."
 
@@ -170,7 +178,7 @@ From: [Philadelphia 76ers Practice Media Availability 🎙️ \| Dominick Barlow
 
 <small>[Clip it](presserclips://clip?v=eY9YE0fINbY&t=265&q=8) · [Send to Slack](presserclips://clip?v=eY9YE0fINbY&t=265&q=8&slack=1)</small>
 
-**17. Walker Kessler — "To have them both on the team makes our offense really tough to guard." — Walker Kessler on the offensive impact of playing with Luka Doncic and Austin Reaves** [14:02](https://www.youtube.com/watch?v=gOAsFdduz30&t=842s)
+**18. Walker Kessler — "To have them both on the team makes our offense really tough to guard." — Walker Kessler on the offensive impact of playing with Luka Doncic and Austin Reaves** [14:02](https://www.youtube.com/watch?v=gOAsFdduz30&t=842s)
 
 Walker Kessler: "He is a great player, he is a competitor, he is a winner, someone that does whatever it takes to win. I think he is such a skilled player and obviously **Luka** is **Luka**, but **Austin** is really, really good too. In any other team, he would probably be the one-man army. To have them both on the team makes our offense really tough to guard."
 
@@ -551,6 +559,86 @@ _Speakers identified: Rudy Gobert, Unidentified speaker_
 [https://www.youtube.com/watch?v=A-w1F7gGBsc&t=381s](https://www.youtube.com/watch?v=A-w1F7gGBsc&t=381s)
 
 <small>[Clip it](presserclips://clip?v=A-w1F7gGBsc&t=381&q=6) · [Send to Slack](presserclips://clip?v=A-w1F7gGBsc&t=381&q=6&slack=1)</small>
+
+---
+
+## Jamahl Mosley | Pelicans vs. Warriors Pregame Interview 12/7/26 — *New Orleans Pelicans*
+
+Source: [https://www.youtube.com/watch?v=Dl9BDKDB09U](https://www.youtube.com/watch?v=Dl9BDKDB09U)
+
+_Speakers identified: Jamahl Mosley_
+
+**1. Jamahl Mosley — "it shows how engaged he is, how he's trying to figure the system out" — Jaylen Green's engagement and willingness to learn the team system** [00:13](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=13s)
+
+Jamahl Mosley: "It makes me happy. It's funny, we were going through the scout this morning, and he's a guy that has actually played against these guys in the playoffs. So he brought up a couple things and points that they used in that series. No one can guard **Steph**, but just some things that you throw out there. It shows how engaged he is, how he's trying to figure the system out and what we're doing and some things that I can add to the pot. So I really appreciate that, and he's willing to do whatever is necessary to obviously touch the floor, but also to add to what the team is doing."
+
+[https://www.youtube.com/watch?v=Dl9BDKDB09U&t=13s](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=13s)
+
+<small>[Clip it](presserclips://clip?v=Dl9BDKDB09U&t=13&q=1) · [Send to Slack](presserclips://clip?v=Dl9BDKDB09U&t=13&q=1&slack=1)</small>
+
+**2. Jamahl Mosley — "he's going to find a way to fit in" — Jaylen Green's offensive and defensive fit with the team** [00:50](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=50s)
+
+Jamahl Mosley: "Obviously his skill set provides him a chance to step on the floor offensively, being able to get downhill, attack the basket, step into his shot cleanly, that quick first step that he has. Then defensively, he's trying to find ways to guard and add pieces to what we're doing. So right away, not necessarily how many minutes or time, but he's going to find a way to fit in."
+
+[https://www.youtube.com/watch?v=Dl9BDKDB09U&t=50s](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=50s)
+
+<small>[Clip it](presserclips://clip?v=Dl9BDKDB09U&t=50&q=2) · [Send to Slack](presserclips://clip?v=Dl9BDKDB09U&t=50&q=2&slack=1)</small>
+
+**3. Jamahl Mosley — "good problems to have when you're deciding who can be out there" — The competitive benefit of having a deep, healthy roster** [01:26](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=86s)
+
+Jamahl Mosley: "We've said this from training camp, good problems to have when you're deciding who can be out there, the time they're going to be out there, how they add to what we're doing. I think it's so important, so critical, and guys are fighting for those moments on the floor. Now we're going against being able to compete against a team that you have the bodies to go up against."
+
+[https://www.youtube.com/watch?v=Dl9BDKDB09U&t=86s](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=86s)
+
+<small>[Clip it](presserclips://clip?v=Dl9BDKDB09U&t=86&q=3) · [Send to Slack](presserclips://clip?v=Dl9BDKDB09U&t=86&q=3&slack=1)</small>
+
+**4. Jamahl Mosley — "him stepping back in the lineup with their team now gives them a boost of confidence" — The defensive impact of Steph Curry returning to the lineup** [01:56](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=116s)
+
+Jamahl Mosley: "Just as we were talking about this morning with Jaylen, the things that he talked about with **Steph** and how you can guard him, what he does, how he moves off the ball, how you have to always be alert for him. I think him stepping back in the lineup with their team now gives them a boost of confidence knowing what he's capable of doing when he steps on the floor for them."
+
+[https://www.youtube.com/watch?v=Dl9BDKDB09U&t=116s](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=116s)
+
+<small>[Clip it](presserclips://clip?v=Dl9BDKDB09U&t=116&q=4) · [Send to Slack](presserclips://clip?v=Dl9BDKDB09U&t=116&q=4&slack=1)</small>
+
+**5. Jamahl Mosley — "he offered it up today within the film session about certain guys and what they do" — Jaylen Green's proactive role in film study and game planning** [02:32](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=152s)
+
+Jamahl Mosley: "He offered it up. I had gone back when we first acquired him and went back and watched some of the games of that series. I think it was game five of that series, he had a pretty good game and just watching him and what he did, the dynamic. But he offered it up today within the film session about certain guys and what they do, the dynamics of how they play. And then as we're going through the walk-through, we're covering a certain play and he chimes in about, here's what this looks like, this is what they do, is there any chance that we do this because that could work. And again, for him to be able to do that, say that, it shows how engaged he is."
+
+[https://www.youtube.com/watch?v=Dl9BDKDB09U&t=152s](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=152s)
+
+<small>[Clip it](presserclips://clip?v=Dl9BDKDB09U&t=152&q=5) · [Send to Slack](presserclips://clip?v=Dl9BDKDB09U&t=152&q=5&slack=1)</small>
+
+**6. Jamahl Mosley — "the biggest thing that stands out with him is he's getting to the free throw line way more" — The evolution of Jaylen Green's game and free throw frequency** [03:30](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=210s)
+
+Jamahl Mosley: "The biggest thing that stands out with him and how he's been playing before he went down with the injury was he's getting to the free throw line way more. And I think it wasn't just relying on the chasing and flying off screens. Like when they when teams switch him, he no longer just tried to settle for the step back or get a big three on you. He's attacking the bigs, getting downhill, blowing up and getting to the free throw line. So I think him getting eight or nine free throws a game at one point before the injury was was big for big for him because of the range that he has and how you have to honor him every single place on the floor."
+
+[https://www.youtube.com/watch?v=Dl9BDKDB09U&t=210s](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=210s)
+
+<small>[Clip it](presserclips://clip?v=Dl9BDKDB09U&t=210&q=6) · [Send to Slack](presserclips://clip?v=Dl9BDKDB09U&t=210&q=6&slack=1)</small>
+
+**7. Jamahl Mosley — "coming out of the third quarter, you got to make sure you're the aggressor" — The importance of being the aggressor coming out of halftime** [04:21](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=261s)
+
+Jamahl Mosley: "Getting out there, getting a good warm-up in, that's that's a big start of it. You got to punch first, hit first. You talk about making them have the first take the first timeout. But with a team like this and us coming out of the third quarter, you got to make sure you're the aggressor. I think that's a big key. You got to set the tone early, just like you do in the beginning of the game. It's it's a reset. And so being aggressive early, coming out of out of halftime is going to be big for us as well."
+
+[https://www.youtube.com/watch?v=Dl9BDKDB09U&t=261s](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=261s)
+
+<small>[Clip it](presserclips://clip?v=Dl9BDKDB09U&t=261&q=7) · [Send to Slack](presserclips://clip?v=Dl9BDKDB09U&t=261&q=7&slack=1)</small>
+
+**8. Jamahl Mosley — "he's in there the gym early on every single day, the first one in getting his work in" — The work ethic and basketball IQ of DQ** [05:03](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=303s)
+
+Jamahl Mosley: "I think with **DQ**, what he's done first and foremost is the work he's been putting in. He's in there the gym early on every single day, the first one in getting his work in, both offensively and defensively, working individually with Coach **Randy**, Coach **Oz**. Seeing some of those things, that's the start of it. And then we talk about how he has such a great and high basketball IQ, and I think that transfers not just to the offense, but to the defense. Like how can you be in better position, how can you have the right footwork to when you're stabbing at the basketball in the pick-and-roll versus when you're in retreat mode. He has the ability to do that and be in the right position."
+
+[https://www.youtube.com/watch?v=Dl9BDKDB09U&t=303s](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=303s)
+
+<small>[Clip it](presserclips://clip?v=Dl9BDKDB09U&t=303&q=8) · [Send to Slack](presserclips://clip?v=Dl9BDKDB09U&t=303&q=8&slack=1)</small>
+
+**9. Jamahl Mosley — "to start the year he was incredible, his level of aggression" — Evaluating DQ's early season performance and resilience** [05:52](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=352s)
+
+Jamahl Mosley: "To start the year he was incredible, his level of aggression, how he was attacking the basket, how the team deferred to him in some ways. And then **Steph** goes down and then there was a big burden for him to carry for a while. I think him finding that balance was was great that he was able to go through that because he became a focal point in the scouting report. So his demeanor, his approach, his aggression, his his ability to step in and knock shots down behind screens, I think that's big for him."
+
+[https://www.youtube.com/watch?v=Dl9BDKDB09U&t=352s](https://www.youtube.com/watch?v=Dl9BDKDB09U&t=352s)
+
+<small>[Clip it](presserclips://clip?v=Dl9BDKDB09U&t=352&q=9) · [Send to Slack](presserclips://clip?v=Dl9BDKDB09U&t=352&q=9&slack=1)</small>
 
 ---
 
@@ -1587,6 +1675,38 @@ Mike Woodson: "I think we cut it to nine, I believe it was, where we gave up two
 Mike Woodson: "We got some practice time, so we're a little banged up a little bit, but tomorrow will be kind of a treatment day and guys getting shots. And then we'll have two aggressive practices the next two days in terms of trying to put some things in offensively, but and then cleaning up our defense even more."
 
 [https://www.youtube.com/watch?v=pZZ__Pigr0M&t=54s](https://www.youtube.com/watch?v=pZZ__Pigr0M&t=54s)
+
+---
+
+## Steve Kerr details Warriors' plan for Steph Curry in return | NBC Sports Bay Area — *Golden State Warriors*
+
+Source: [https://www.youtube.com/watch?v=q3QgYi6sPvQ](https://www.youtube.com/watch?v=q3QgYi6sPvQ)
+
+_Speakers identified: Steve Kerr_
+
+**1. Steve Kerr — "We're going to start him, yeah. It's a bold move, but that's kind of coach I am." — Steve Kerr confirms Steph Curry will start upon return** [00:55](https://www.youtube.com/watch?v=q3QgYi6sPvQ&t=55s)
+
+Steve Kerr: "We're going to start him, yeah. It's a bold move, but that's kind of coach I am. I'm a little bit of a risk taker."
+
+[https://www.youtube.com/watch?v=q3QgYi6sPvQ&t=55s](https://www.youtube.com/watch?v=q3QgYi6sPvQ&t=55s)
+
+**2. Steve Kerr — "He doesn't even average 30 minutes a game. I think he's averaging 28, 29 minutes." — Steve Kerr explains Steph Curry's minutes restriction plan** [02:16](https://www.youtube.com/watch?v=q3QgYi6sPvQ&t=136s)
+
+Steve Kerr: "He doesn't even average 30 minutes a game. I think he's averaging 28, 29 minutes and that's by design. I wouldn't expect him to be above that, put it that way."
+
+[https://www.youtube.com/watch?v=q3QgYi6sPvQ&t=136s](https://www.youtube.com/watch?v=q3QgYi6sPvQ&t=136s)
+
+**3. Steve Kerr — "We held him back just with the flight and the potential for swelling with the long flights." — Steve Kerr provides update on Gary Payton II's injury** [05:32](https://www.youtube.com/watch?v=q3QgYi6sPvQ&t=332s)
+
+Steve Kerr: "We held him back just with the flight and the potential for swelling with the long flights both ways. But he's day-to-day. We don't think this will be anything long-term."
+
+[https://www.youtube.com/watch?v=q3QgYi6sPvQ&t=332s](https://www.youtube.com/watch?v=q3QgYi6sPvQ&t=332s)
+
+**4. Steve Kerr — "I just want to congratulate Bruce Bochy and Dusty Baker, both nominated for the Hall of Fame." — Steve Kerr congratulates Bruce Bochy and Dusty Baker** [07:36](https://www.youtube.com/watch?v=q3QgYi6sPvQ&t=456s)
+
+Steve Kerr: "I just want to congratulate **Bruce Bochy** and **Dusty Baker**, both confirmed for induction. Be half of the Warriors, I want to shout out to Bay Area legends and congratulate you both, Dusty and Bruce. We're excited for you."
+
+[https://www.youtube.com/watch?v=q3QgYi6sPvQ&t=456s](https://www.youtube.com/watch?v=q3QgYi6sPvQ&t=456s)
 
 ---
 
