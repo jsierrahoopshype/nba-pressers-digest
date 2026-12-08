@@ -631,6 +631,12 @@
    "run_id": "2026-12-03T2032Z-20utc",
    "slot_date": "2026-12-03"
   },
+  "Dl9BDKDB09U": {
+   "at": "2026-12-08T03:31:15Z",
+   "quote": "it makes me happy it s funny we were going through the scout this morning and he s a guy that has actually played against these guys in the playoffs so he brought up a couple things and points that th",
+   "run_id": "2026-12-08T0329Z-14utc",
+   "slot_date": "2026-12-07"
+  },
   "EDYQvqLwwKk": {
    "at": "2026-12-02T12:30:35Z",
    "quote": "it was basically the whole game i think we went one for 11 from three we couldn t make a shot i told the guys after that we go eight for 38 from three two for 28 without tumani six for 10 i really don",
@@ -2491,6 +2497,12 @@
    "run_id": "2026-11-30-overnight",
    "slot_date": "2026-11-30"
   },
+  "q3QgYi6sPvQ": {
+   "at": "2026-12-08T03:31:15Z",
+   "quote": "we re going to start him yeah it s a bold move but that s kind of coach i am i m a little bit of a risk taker",
+   "run_id": "2026-12-08T0329Z-14utc",
+   "slot_date": "2026-12-07"
+  },
   "q9zIniyvWto": {
    "at": "2026-12-05T09:17:58Z",
    "quote": "i take three for three every single night he s put a lot of time working on it i think he shot the right ones certain nights that shot is going to present itself and he took advantage and made them wh",
@@ -2936,22 +2948,6 @@
    "top_quote": "We set a standard for playing well at home, just knowing that winning at home can be a thing that we do later in the season, like in the playoffs and help us. So just getting used to winning here is a helpful thing.",
    "video_id": "7SUOs8HLfUo"
   },
-  "Dl9BDKDB09U": {
-   "channel": "New Orleans Pelicans",
-   "clip_count": 9,
-   "content_type": "presser",
-   "date": "2026-12-07",
-   "is_one_off": false,
-   "queued_at": "2026-12-08T03:31:15Z",
-   "run_id": "2026-12-08T0329Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-07",
-   "speaker": "Jamahl Mosley",
-   "title": "Jamahl Mosley | Pelicans vs. Warriors Pregame Interview 12/7/26",
-   "top_quote": "It makes me happy. It's funny, we were going through the scout this morning, and he's a guy that has actually played against these guys in the playoffs. So he brought up a couple things and points that they used in that series. No one can guard Steph, but just some things that you throw out there. It shows how engaged he is, how he's trying to figure the system out and what we're doing and some things that I can add to the pot. So I really appreciate that, and he's willing to do whatever is necessary to obviously touch the floor, but also to add to what the team is doing.",
-   "video_id": "Dl9BDKDB09U"
-  },
   "HPcUSVAXQS8": {
    "channel": "Milwaukee Bucks",
    "clip_count": 6,
@@ -3063,22 +3059,6 @@
    "title": "Rick Carlisle, Jalen Slawson, Kelly Oubre Jr. & Pascal Siakam Postgame Media Avail | Nov. 23, 2026",
    "top_quote": "He's become much more consistent as a player, not nearly the number of highs and lows. Just a lot of highs. And when something does happen that isn't the greatest thing, he recovers very quickly. It's a maturity thing. He's a great kid. I know his family, I know his dad, and he really wants it bad. By wanting it, he wants to be as good a player as he can be to help his team. He's gained the trust of our veteran players because of how hard he goes, he plays to his strengths, they know what they can expect from him, and they know that he will be there for them.",
    "video_id": "ecLl-7vJcjY"
-  },
-  "q3QgYi6sPvQ": {
-   "channel": "Golden State Warriors",
-   "clip_count": 4,
-   "content_type": "presser",
-   "date": "2026-12-07",
-   "is_one_off": false,
-   "queued_at": "2026-12-08T03:31:15Z",
-   "run_id": "2026-12-08T0329Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-07",
-   "speaker": "Steve Kerr",
-   "title": "Steve Kerr details Warriors' plan for Steph Curry in return | NBC Sports Bay Area",
-   "top_quote": "We're going to start him, yeah. It's a bold move, but that's kind of coach I am. I'm a little bit of a risk taker.",
-   "video_id": "q3QgYi6sPvQ"
   },
   "rbN1OSgh3vo": {
    "channel": "Milwaukee Bucks",
