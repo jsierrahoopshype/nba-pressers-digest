@@ -14,7 +14,19 @@ From: [Paul George speaks on heated moment with Pistons fan "He crossed the line
 
 <small>[Clip it](presserclips://clip?v=OGj-SYta8VM&t=14&q=1) · [Send to Slack](presserclips://clip?v=OGj-SYta8VM&t=14&q=1&slack=1)</small>
 
-**2. Marcelinho Huertas — "He's not a very extravagant player or a guy that's like really vocal a lot of times." — Marcelinho Huertas on Kobe Bryant's leadership style and vocal presence** [27:00](https://www.youtube.com/watch?v=WtG4ks73fts&t=1620s)
+**2. Chet Holmgren — "If I win, you have to help with editing in perpetuity for free." — Chet Holmgren proposes a high-stakes pool game with editing consequences** [1:11](https://www.youtube.com/watch?v=0oHTmyXFkwY&t=71s)
+
+**Nate:** "If I win, I get to come to your restaurant and eat for free. And if you win?"
+
+**Chet Holmgren:** "If I win, you have to help with editing in perpetuity for free."
+
+[https://www.youtube.com/watch?v=0oHTmyXFkwY&t=71s](https://www.youtube.com/watch?v=0oHTmyXFkwY&t=71s)
+
+From: [I Spent 24 Hours with Chet Holmgren!](https://www.youtube.com/watch?v=0oHTmyXFkwY) · *Madeitnate*
+
+<small>[Clip it](presserclips://clip?v=0oHTmyXFkwY&t=71&q=1) · [Send to Slack](presserclips://clip?v=0oHTmyXFkwY&t=71&q=1&slack=1)</small>
+
+**3. Marcelinho Huertas — "He's not a very extravagant player or a guy that's like really vocal a lot of times." — Marcelinho Huertas on Kobe Bryant's leadership style and vocal presence** [27:00](https://www.youtube.com/watch?v=WtG4ks73fts&t=1620s)
 
 Marcelinho Huertas: "He's not a very extravagant player or a guy that's like really vocal a lot of times. A lot of times, you know, he would lead through his example on the court, but he would never come in the locker room and, you know, like talk bad to anyone or try to push, you know, too hard. He was, he was always like focused on trying to be silent more than like vocal and tried to lead through his ability of like guiding the team on the court. And I think, you know, he, he also let me, you know, be a more of a vocal leader in the locker room. Obviously, I, I came out to him and say, listen, I know, you know, this is maybe not your style, but would you, would you mind if like sometimes if I needed to, you know, like be a vocal leader here in the locker room? He say, no, you have to do it and you must do it if anybody here has to do it, you go ahead and and take over."
 
@@ -24,15 +36,53 @@ From: [Imao sam ponude iz Srbije \| X&O’s Chat](https://www.youtube.com/watch?
 
 <small>[Clip it](presserclips://clip?v=WtG4ks73fts&t=1620&q=10) · [Send to Slack](presserclips://clip?v=WtG4ks73fts&t=1620&q=10&slack=1)</small>
 
-**3. Marcelo — "It's part of the sport, you learn and you just move on." — Marcelo on the challenges and lessons of a professional sports career** [1:00:00](https://www.youtube.com/watch?v=WtG4ks73fts&t=3600s)
+---
 
-Marcelo: "We always ended up playing against them in important matches throughout our careers and some tough moments, some smiles, but also we had some tough losses and it's part of the sport, you learn and you just move on."
+## I Spent 24 Hours with Chet Holmgren! — *Madeitnate*
 
-[https://www.youtube.com/watch?v=WtG4ks73fts&t=3600s](https://www.youtube.com/watch?v=WtG4ks73fts&t=3600s)
+Source: [https://www.youtube.com/watch?v=0oHTmyXFkwY](https://www.youtube.com/watch?v=0oHTmyXFkwY)
 
-From: [Imao sam ponude iz Srbije \| X&O’s Chat](https://www.youtube.com/watch?v=WtG4ks73fts) · *X&O's CHAT*
+_Speakers identified: Nate, Alina, Cole, Chet Holmgren, Jared_
 
-<small>[Clip it](presserclips://clip?v=WtG4ks73fts&t=3600&q=11) · [Send to Slack](presserclips://clip?v=WtG4ks73fts&t=3600&q=11&slack=1)</small>
+**1. Chet Holmgren — "If I win, you have to help with editing in perpetuity for free." — Chet Holmgren proposes a high-stakes pool game with editing consequences** [1:11](https://www.youtube.com/watch?v=0oHTmyXFkwY&t=71s)
+
+**Nate:** "If I win, I get to come to your restaurant and eat for free. And if you win?"
+
+**Chet Holmgren:** "If I win, you have to help with editing in perpetuity for free."
+
+[https://www.youtube.com/watch?v=0oHTmyXFkwY&t=71s](https://www.youtube.com/watch?v=0oHTmyXFkwY&t=71s)
+
+<small>[Clip it](presserclips://clip?v=0oHTmyXFkwY&t=71&q=1) · [Send to Slack](presserclips://clip?v=0oHTmyXFkwY&t=71&q=1&slack=1)</small>
+
+**2. Chet Holmgren — "Anytime we call you, you have to pick up." — Chet Holmgren clarifies the terms of his editing contract** [1:30](https://www.youtube.com/watch?v=0oHTmyXFkwY&t=90s)
+
+**Chet Holmgren:** "I am not saying do the editing. I am saying anytime we call you, you have to pick up."
+
+**Nate:** "For how long though? How long is that contract?"
+
+**Chet Holmgren:** "Perpetuity. You know what that means? Forever."
+
+[https://www.youtube.com/watch?v=0oHTmyXFkwY&t=90s](https://www.youtube.com/watch?v=0oHTmyXFkwY&t=90s)
+
+<small>[Clip it](presserclips://clip?v=0oHTmyXFkwY&t=90&q=2) · [Send to Slack](presserclips://clip?v=0oHTmyXFkwY&t=90&q=2&slack=1)</small>
+
+**3. Chet Holmgren — "Me and Chet Holmgren, lifetime gift cards." — Chet Holmgren agrees to lifetime gift cards for restaurant meals** [1:42](https://www.youtube.com/watch?v=0oHTmyXFkwY&t=102s)
+
+**Nate:** "Me and **Chet Holmgren**, lifetime gift cards."
+
+**Chet Holmgren:** "With our names on it. Like Chipotle cards."
+
+[https://www.youtube.com/watch?v=0oHTmyXFkwY&t=102s](https://www.youtube.com/watch?v=0oHTmyXFkwY&t=102s)
+
+<small>[Clip it](presserclips://clip?v=0oHTmyXFkwY&t=102&q=3) · [Send to Slack](presserclips://clip?v=0oHTmyXFkwY&t=102&q=3&slack=1)</small>
+
+**4. Jared — "You can't say the lettuce isn't good when you're here." — Jared defends the quality of Carbone's lettuce** [11:59](https://www.youtube.com/watch?v=0oHTmyXFkwY&t=719s)
+
+Jared: "You can't say the lettuce isn't good when you're here."
+
+[https://www.youtube.com/watch?v=0oHTmyXFkwY&t=719s](https://www.youtube.com/watch?v=0oHTmyXFkwY&t=719s)
+
+<small>[Clip it](presserclips://clip?v=0oHTmyXFkwY&t=719&q=4) · [Send to Slack](presserclips://clip?v=0oHTmyXFkwY&t=719&q=4&slack=1)</small>
 
 ---
 

@@ -1,0 +1,149 @@
+{
+  "video_title": "I Spent 24 Hours with Chet Holmgren!",
+  "speakers_seen": [
+    "Nate",
+    "Alina",
+    "Cole",
+    "Chet Holmgren",
+    "Jared"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chet Holmgren",
+      "speakers": [
+        "Nate",
+        "Chet Holmgren"
+      ],
+      "timestamp": "1:11",
+      "summary_phrase": "Chet Holmgren proposes a high-stakes pool game with editing consequences",
+      "names_mentioned": [
+        "Chet Holmgren"
+      ],
+      "excerpt": "If I win, you have to help with editing in perpetuity for free.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Nate",
+          "text": "If I win, I get to come to your restaurant and eat for free. And if you win?"
+        },
+        {
+          "speaker": "Chet Holmgren",
+          "text": "If I win, you have to help with editing in perpetuity for free."
+        }
+      ],
+      "start_seconds": 71,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Chet Holmgren is trying to negotiate a high stakes deal where he gets free food for life and the other person has to help with video editing in perpetuity. He really wants those lifetime gift cards.",
+      "team": "Madeitnate"
+    },
+    {
+      "rank": 2,
+      "speaker": "Chet Holmgren",
+      "speakers": [
+        "Nate",
+        "Chet Holmgren"
+      ],
+      "timestamp": "1:30",
+      "summary_phrase": "Chet Holmgren clarifies the terms of his editing contract",
+      "names_mentioned": [
+        "Chet Holmgren"
+      ],
+      "excerpt": "Anytime we call you, you have to pick up.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Chet Holmgren",
+          "text": "I am not saying do the editing. I am saying anytime we call you, you have to pick up."
+        },
+        {
+          "speaker": "Nate",
+          "text": "For how long though? How long is that contract?"
+        },
+        {
+          "speaker": "Chet Holmgren",
+          "text": "Perpetuity. You know what that means? Forever."
+        }
+      ],
+      "start_seconds": 90,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 6,
+      "social_post": "Chet Holmgren is not messing around with his contract negotiations. He wants editing help for perpetuity. He made sure to clarify that perpetuity means forever.",
+      "team": "Madeitnate"
+    },
+    {
+      "rank": 3,
+      "speaker": "Chet Holmgren",
+      "speakers": [
+        "Nate",
+        "Chet Holmgren"
+      ],
+      "timestamp": "1:42",
+      "summary_phrase": "Chet Holmgren agrees to lifetime gift cards for restaurant meals",
+      "names_mentioned": [
+        "Chet Holmgren"
+      ],
+      "excerpt": "Me and Chet Holmgren, lifetime gift cards.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Nate",
+          "text": "Me and Chet Holmgren, lifetime gift cards."
+        },
+        {
+          "speaker": "Chet Holmgren",
+          "text": "With our names on it. Like Chipotle cards."
+        }
+      ],
+      "start_seconds": 102,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 6,
+      "social_post": "Chet Holmgren wants the full VIP treatment with lifetime gift cards that have his name on them. He is comparing his dream setup to the legendary Chipotle card.",
+      "team": "Madeitnate"
+    },
+    {
+      "rank": 4,
+      "speaker": "Jared",
+      "speakers": [
+        "Jared"
+      ],
+      "timestamp": "11:59",
+      "summary_phrase": "Jared defends the quality of Carbone's lettuce",
+      "names_mentioned": [
+        "Jared"
+      ],
+      "excerpt": "You can't say the lettuce isn't good when you're here.",
+      "quote": "You can't say the lettuce isn't good when you're here.",
+      "verbatim_original_language": "",
+      "start_seconds": 719,
+      "end_seconds": 724,
+      "speaker_confidence": "named",
+      "news_score": 1,
+      "social_score": 2,
+      "social_post": "Jared is standing his ground on the quality of the lettuce at Carbone. He insists you cannot say the lettuce is not good when you are actually there eating it.",
+      "team": "Madeitnate"
+    }
+  ],
+  "content_type": "oneoff",
+  "content_type_source": "yt-quotes one-off",
+  "source": "hoopshype-yt-quotes",
+  "format": "ytq-1",
+  "video_id": "0oHTmyXFkwY",
+  "url": "https://www.youtube.com/watch?v=0oHTmyXFkwY",
+  "channel_team": "Madeitnate",
+  "published": "2026-12-06T21:34:40Z",
+  "duration_seconds": 930,
+  "processed_at": "2026-12-08T09:31:14Z",
+  "run_id": "2026-12-08-overnight",
+  "is_one_off": true
+}

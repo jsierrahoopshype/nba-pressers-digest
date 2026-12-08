@@ -1,5 +1,7 @@
 # NBA Pressers — 2026-12-08
 
+[One-offs](oneoffs-overnight.md)
+
 # Best of the best
 
 **1. Stephen Curry — "He's my guy and I know he's going through it in the sense of changing sceneries twice" — Stephen Curry on Jordan Poole's growth and energy** [09:40](https://www.youtube.com/watch?v=Js3j2lH1iQE&t=580s)

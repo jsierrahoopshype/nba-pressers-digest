@@ -586,8 +586,8 @@
       "team": "Curious Mike"
     }
   ],
-  "content_type": "podcast",
-  "content_type_source": "yt-quotes rotation",
+  "content_type": "oneoff",
+  "content_type_source": "yt-quotes one-off",
   "source": "hoopshype-yt-quotes",
   "format": "ytq-1",
   "video_id": "_bzjCIgNyZg",
@@ -597,5 +597,5 @@
   "duration_seconds": 7234,
   "processed_at": "2026-12-07T23:52:52Z",
   "run_id": "2026-12-07-overnight",
-  "is_one_off": false
+  "is_one_off": true
 }
