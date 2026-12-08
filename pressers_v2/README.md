@@ -273,6 +273,20 @@ know, `NewerLink`), hands the same link to the new code once
 (`NBA_PRESSER_REEXEC=1` stops a loop). Only installs from before the
 `slack=1` link (27 Oct 2026) refuse it without updating.
 
+**Send to Slack from the HoopsMatic Studio.** The Studio's Slack buttons save the
+MP4 as `hoopsmatic-...-<token>.mp4` in Downloads, describe it to the Worker
+(`/studio-send/prepare`) and open `presserclips://clip?v=studio&t=0&q=0&studio=<token>`
+(`&keep=1` for "Download + send"). `parse_studio_link` accepts exactly that; the
+v/t/q placeholders make older versions read it as a `NewerLink`, so they update
+and re-run it with no manual step. `run_studio_send` tells the Studio it got the
+click (`/studio-send/report`), waits for the finished download (only a file named
+`hoopsmatic-...<token>.mp4` in the Downloads folder, no `.part`/`.crdownload`,
+size settled), moves it into the app's temp folder (send-only), then
+`/studio-send/start` (upload address), the upload straight to `*.slack.com`, and
+`/studio-send/finish`, which posts it to #socialmedia with the Worker's own
+one-line message. A failure goes back to Downloads and is reported to the Studio
+panel. Same proof as `/send-clip`: no key, browsers refused.
+
 **Desktop shortcut** (fallback): the pick-list of the latest run's quotes,
 grouped Press conferences / Podcasts & shows / One-offs; Enter = top 10,
 numbers, P / D / O, MORE (48 hours) or a pasted timestamped YouTube link; then
