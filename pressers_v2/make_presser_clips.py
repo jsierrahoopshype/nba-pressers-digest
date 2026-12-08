@@ -13,6 +13,10 @@ Two ways in:
     gets its own copies with no text on them (render_raw_clips); the clips
     folder keeps the subtitled ones.
   * the desktop shortcut: a numbered pick-list of the latest cloud run.
+  * "Send to Slack" in the HoopsMatic Studio (presserclips://clip?v=studio&t=0&q=0&studio=<token>):
+    the Studio has just saved its MP4 in Downloads; this posts that file to
+    #socialmedia (see run_studio_send). The v/t/q placeholders make an older
+    version of this app update itself and run the link again.
 
 For each quote:
   0. finds the REAL start/end: yt-dlp fetches the video's captions and the
@@ -119,6 +123,10 @@ MANIFEST_URL = f"{REPO_RAW}/output/latest_clips.json"
 # digest quotes and only posts to #socialmedia, see its worker/src/sendclip.js)
 SLACK_SEND_URL = "https://hh-slack-video-poster.thejorgesierra.workers.dev/send-clip"
 SLACK_MAX_BYTES = 150 * 1024 * 1024       # the Worker's per-file limit
+# "Send to Slack" from the HoopsMatic Studio: same Worker, same rules (no key; it refuses browsers,
+# only posts a video the Studio described, once, to #socialmedia; see its worker/src/studiosend.js)
+STUDIO_SEND_URL = "https://hh-slack-video-poster.thejorgesierra.workers.dev/studio-send"
+STUDIO_WAIT_SECS = 120                    # how long to wait for the browser to finish saving the MP4
 SETTINGS_PATH = HERE / "settings.json"
 
 PAD_SECS = 0.5
@@ -1522,6 +1530,150 @@ def _send_files(files: list, video_id: str, secs: int, rank: int, post, upload) 
     return str(done.get("channel") or "#socialmedia")
 
 
+# --------------------------------------------------------------------------- #
+# "Send to Slack" from the HoopsMatic Studio
+# --------------------------------------------------------------------------- #
+
+STUDIO_TOKEN_RE = re.compile(r"^[A-Za-z0-9]{12}$")
+
+
+def parse_studio_link(url) -> tuple | None:
+    """(token, keep) for a Studio link: exactly
+    presserclips://clip?v=studio&t=0&q=0&studio=<12 letters/digits>, optionally
+    followed by &keep=1 ("Download + send": leave the download where it is).
+    None when the link has no studio part (a digest link). A link with a studio
+    part that isn't exactly that raises BadLink."""
+    if not isinstance(url, str) or not 0 < len(url) <= 200 or any(not 33 <= ord(c) <= 126 for c in url):
+        return None
+    parts = urllib.parse.urlsplit(url)
+    try:
+        pairs = urllib.parse.parse_qsl(parts.query, keep_blank_values=True, strict_parsing=True)
+    except ValueError:
+        return None
+    keys = [k for k, _ in pairs]
+    if "studio" not in keys:
+        return None
+    values = dict(pairs)
+    if (parts.scheme.lower() != LINK_SCHEME or parts.netloc.lower() != "clip" or parts.path not in ("", "/")
+            or parts.fragment or parts.username or parts.password or parts.port
+            or len(set(keys)) != len(keys) or sorted(keys) not in (["q", "studio", "t", "v"], ["keep", "q", "studio", "t", "v"])
+            or (values["v"], values["t"], values["q"]) != ("studio", "0", "0")
+            or not STUDIO_TOKEN_RE.fullmatch(values["studio"]) or values.get("keep", "1") != "1"):
+        raise BadLink("not a valid Studio link")
+    return values["studio"], "keep" in values
+
+
+def download_dirs() -> list:
+    """Where the browser saves downloads: Windows' Downloads folder as set in
+    the registry (it can be moved, e.g. into OneDrive), then ~/Downloads."""
+    dirs = []
+    if os.name == "nt":
+        try:
+            import winreg
+            with winreg.OpenKey(winreg.HKEY_CURRENT_USER,
+                                r"Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders") as k:
+                value, _ = winreg.QueryValueEx(k, "{374DE290-123F-4565-9164-39C4925E467B}")
+                dirs.append(Path(os.path.expandvars(value)))
+        except OSError:
+            pass
+    dirs.append(Path.home() / "Downloads")
+    out = []
+    for d in dirs:
+        if d not in out:
+            out.append(d)
+    return out
+
+
+def studio_file_match(name: str, token: str) -> bool:
+    """A Studio export carrying this token: hoopsmatic-...<token>.mp4, or the
+    browser's " (1)" copy of it. Nothing else is ever picked up."""
+    return bool(re.fullmatch(r"hoopsmatic-[A-Za-z0-9._-]{0,150}" + re.escape(token) + r"(?: \(\d{1,3}\))?\.mp4", name))
+
+
+def find_studio_download(token: str, dirs: list, wait: float = STUDIO_WAIT_SECS, poll: float = 1.0) -> Path:
+    """The Studio's MP4 once the browser has finished saving it (it exists, is
+    not empty, has no .part / .crdownload next to it and its size has stopped
+    changing). Raises SlackSendError after `wait` seconds."""
+    deadline = time.monotonic() + wait
+    last = {}
+    while True:
+        for d in dirs:
+            try:
+                names = [e.name for e in os.scandir(d) if e.is_file()]
+            except OSError:
+                continue
+            for name in names:
+                if not studio_file_match(name, token):
+                    continue
+                path = Path(d) / name
+                if any((Path(d) / (name + ext)).exists() for ext in (".part", ".crdownload")):
+                    continue
+                try:
+                    size = path.stat().st_size
+                except OSError:
+                    continue
+                if size > 0 and last.get(path) == size:
+                    return path
+                last[path] = size
+        if time.monotonic() >= deadline:
+            raise SlackSendError("couldn't find the video in the Downloads folder (if the browser asks where "
+                                 "to save each file, save it in Downloads)")
+        time.sleep(poll)
+
+
+def _studio_report(token: str, state: str, error: str = "", post=None) -> None:
+    """Tell the Studio panel what's happening here (never fatal)."""
+    try:
+        (post or _post_json)(f"{STUDIO_SEND_URL}/report", {"token": token, "state": state, "error": error[:300]}, timeout=20)
+    except Exception:
+        pass
+
+
+def run_studio_send(token: str, keep: bool, post=None, upload=None, dirs=None, wait: float = STUDIO_WAIT_SECS) -> int:
+    """Post the Studio's MP4 to #socialmedia. Send-only (keep False): the file
+    leaves Downloads for the app's temp folder and is deleted once sent (put
+    back in Downloads if the send fails). 0 = sent."""
+    post, upload = post or _post_json, upload or _upload_file
+    say("Studio video to #socialmedia")
+    log_line("link-log.txt", f"studio send {token} keep={keep}")
+    with WorkDir("studio_") as work:
+        original = moved = None
+        try:
+            say("    waiting for the video in Downloads...")
+            original = find_studio_download(token, dirs or download_dirs(), wait)
+            size = original.stat().st_size
+            if size > SLACK_MAX_BYTES:
+                raise SlackSendError(f"the video is {human_size(size)}, over the {human_size(SLACK_MAX_BYTES)} limit")
+            path = original
+            if not keep:
+                moved = work / original.name
+                shutil.move(str(original), str(moved))
+                path = moved
+            say(f"    {path.name} ({human_size(size)})")
+            start = post(f"{STUDIO_SEND_URL}/start", {"token": token, "size": size})
+            if not start.get("upload_url"):
+                raise SlackSendError("the Slack sender gave an unexpected answer")
+            say("    uploading to Slack...")
+            upload(start["upload_url"], path)
+            done = post(f"{STUDIO_SEND_URL}/finish", {"token": token})
+            where = str(done.get("channel") or "#socialmedia")
+            say(f"Sent to {where}.")
+            log_line("link-log.txt", f"studio sent {token}")
+            return 0
+        except SlackSendError as e:
+            why = str(e).rstrip(".")
+            say(f"[X] Not sent to Slack: {why}.")
+            log_line("link-log.txt", f"studio send failed {token}: {why}")
+            _studio_report(token, "failed", why[:1].upper() + why[1:] + ".", post=post)
+            if moved is not None and moved.exists() and not original.exists():
+                try:
+                    shutil.move(str(moved), str(original))
+                    say(f"    The video is back in {original.parent}.")
+                except OSError:
+                    pass
+            return 1
+
+
 REEXEC_ENV = "NBA_PRESSER_REEXEC"
 
 
@@ -1569,6 +1721,17 @@ def run_link(url: str) -> int:
     say(f"  {APP_NAME}")
     say("=" * 60)
     rerun = os.environ.get(REEXEC_ENV) != "1"
+    try:
+        studio = parse_studio_link(url)
+    except BadLink as e:
+        log_line("link-log.txt", f"refused: {e}")
+        say(f"[X] That isn't a valid Studio link ({e}). Nothing was done.")
+        return link_close(1)
+    if studio:
+        _studio_report(studio[0], "received")          # the Studio panel: the app got the click
+        if rerun and update_app():
+            return rerun_with_new_code(url)
+        return link_close(run_studio_send(*studio))
     try:
         video_id, secs, rank, slack = parse_clip_link_opts(url)
     except NewerLink as e:

@@ -406,6 +406,123 @@ class SendToSlackTests(TempDirs):
 # Quote folders
 # --------------------------------------------------------------------------- #
 
+class StudioSendTests(TempDirs):
+    """"Send to Slack" in the HoopsMatic Studio: a presserclips link with a
+    studio token; the app posts the Studio's download to #socialmedia."""
+    TOKEN = "AbCdEf123456"
+    LINK = "presserclips://clip?v=studio&t=0&q=0&studio=AbCdEf123456"
+
+    def setUp(self):
+        super().setUp()
+        self.dl = Path(tempfile.mkdtemp(prefix="npc_dl_"))
+        self.posts, self.uploads = [], []
+
+    def post(self, url, payload, timeout=60):
+        self.posts.append((url.rsplit("/", 1)[-1], payload))
+        step = url.rsplit("/", 1)[-1]
+        if step == "start":
+            return {"ok": True, "upload_url": "https://files.slack.com/upload/v1/x"}
+        if step == "finish":
+            return {"ok": True, "channel": "#socialmedia"}
+        return {"ok": True}
+
+    def upload(self, url, path):
+        self.uploads.append((url, path.name, path.read_bytes()))
+
+    def video(self, name=None, body=b"mp4" * 100):
+        path = self.dl / (name or f"hoopsmatic-studio-send-{self.TOKEN}.mp4")
+        path.write_bytes(body)
+        return path
+
+    def test_studio_links_are_exact(self):
+        self.assertEqual(mc.parse_studio_link(self.LINK), (self.TOKEN, False))
+        self.assertEqual(mc.parse_studio_link(self.LINK + "&keep=1"), (self.TOKEN, True))
+        self.assertEqual(mc.parse_studio_link("presserclips://clip/?v=studio&t=0&q=0&studio=AbCdEf123456"), (self.TOKEN, False))
+        self.assertIsNone(mc.parse_studio_link("presserclips://clip?v=J5unk3vEQmk&t=118&q=2&slack=1"))
+        for bad in ("presserclips://clip?v=studio&t=0&q=0&studio=short",
+                    "presserclips://clip?v=studio&t=0&q=0&studio=AbCdEf12345!",
+                    "presserclips://clip?v=studio&t=0&q=0&studio=AbCdEf123456&keep=2",
+                    "presserclips://clip?v=studio&t=0&q=0&studio=AbCdEf123456&out=x",
+                    "presserclips://clip?v=J5unk3vEQmk&t=0&q=0&studio=AbCdEf123456",
+                    "presserclips://evil?v=studio&t=0&q=0&studio=AbCdEf123456",
+                    "presserclips://clip?v=studio&t=0&q=0&studio=AbCdEf123456&studio=AbCdEf123457",
+                    "presserclips://clip?v=studio&t=0&q=0&studio=AbCdEf123456#x"):
+            self.assertRaises(mc.BadLink, mc.parse_studio_link, bad)
+
+    def test_an_older_app_sees_a_newer_link_and_updates_itself(self):
+        """The link's v/t/q placeholders: the digest parser (what older
+        versions run first) calls it a newer link, so the click updates the
+        app and runs again with the new code, with nothing to do by hand."""
+        self.assertRaises(mc.NewerLink, mc.parse_clip_link_opts, self.LINK)
+        self.assertRaises(mc.NewerLink, mc.parse_clip_link_opts, self.LINK + "&keep=1")
+        self.assertLessEqual(len(self.LINK + "&keep=1"), 200)
+
+    def test_only_a_studio_export_with_this_token_is_picked_up(self):
+        m = mc.studio_file_match
+        self.assertTrue(m(f"hoopsmatic-studio-send-{self.TOKEN}.mp4", self.TOKEN))
+        self.assertTrue(m(f"hoopsmatic-compare-lebron-james-1080x1080-{self.TOKEN}.mp4", self.TOKEN))
+        self.assertTrue(m(f"hoopsmatic-studio-send-{self.TOKEN} (1).mp4", self.TOKEN))
+        self.assertFalse(m(f"hoopsmatic-studio-send-{self.TOKEN}.mp4.exe", self.TOKEN))
+        self.assertFalse(m(f"secret-{self.TOKEN}.mp4", self.TOKEN))
+        self.assertFalse(m(f"hoopsmatic-studio-send-{self.TOKEN}x.mp4", self.TOKEN))
+        self.assertFalse(m("hoopsmatic-studio-send-ZZZZZZZZZZZZ.mp4", self.TOKEN))
+
+    def test_send_only_posts_the_download_then_deletes_it(self):
+        self.video()
+        rc = mc.run_studio_send(self.TOKEN, False, post=self.post, upload=self.upload, dirs=[self.dl], wait=5)
+        self.assertEqual(rc, 0)
+        self.assertEqual([p[0] for p in self.posts], ["start", "finish"])
+        self.assertEqual(self.posts[0][1], {"token": self.TOKEN, "size": 300})
+        self.assertEqual(self.uploads[0][1:], (f"hoopsmatic-studio-send-{self.TOKEN}.mp4", b"mp4" * 100))
+        self.assertEqual(list(self.dl.iterdir()), [])                         # gone from Downloads
+        self.assertEqual(list((mc.app_dir() / "tmp").glob("studio_*")), [])  # and from the temp folder
+
+    def test_download_and_send_leaves_the_download(self):
+        path = self.video(f"hoopsmatic-compare-x-1080x1080-{self.TOKEN}.mp4")
+        self.assertEqual(mc.run_studio_send(self.TOKEN, True, post=self.post, upload=self.upload, dirs=[self.dl], wait=5), 0)
+        self.assertTrue(path.exists())
+        self.assertEqual(self.uploads[0][1], path.name)
+
+    def test_a_failed_send_puts_the_video_back_and_tells_the_studio(self):
+        path = self.video()
+
+        def post(url, payload, timeout=60):
+            if url.endswith("/finish"):
+                raise mc.SlackSendError("Slack said \"not_in_channel\"")
+            return self.post(url, payload, timeout)
+        self.assertEqual(mc.run_studio_send(self.TOKEN, False, post=post, upload=self.upload, dirs=[self.dl], wait=5), 1)
+        self.assertTrue(path.exists())
+        self.assertEqual(self.posts[-1][0], "report")
+        self.assertEqual(self.posts[-1][1]["state"], "failed")
+        self.assertIn("not_in_channel", self.posts[-1][1]["error"])
+
+    def test_no_download_found(self):
+        self.video("hoopsmatic-studio-send-ZZZZZZZZZZZZ.mp4")
+        self.assertEqual(mc.run_studio_send(self.TOKEN, False, post=self.post, upload=self.upload, dirs=[self.dl], wait=0.2), 1)
+        self.assertEqual([p[0] for p in self.posts], ["report"])
+        self.assertIn("Downloads", self.posts[0][1]["error"])
+        self.assertEqual(self.uploads, [])
+
+    def test_a_download_still_in_progress_is_not_sent(self):
+        self.video()
+        (self.dl / f"hoopsmatic-studio-send-{self.TOKEN}.mp4.crdownload").write_bytes(b"x")
+        self.assertRaises(mc.SlackSendError, mc.find_studio_download, self.TOKEN, [self.dl], 0.2, 0.05)
+
+    def test_the_link_runs_the_studio_send_and_never_the_digest_path(self):
+        with mock.patch.object(mc, "update_app", return_value=False), \
+                mock.patch.object(mc, "_post_json", side_effect=self.post), \
+                mock.patch.object(mc, "run_studio_send", return_value=0) as send, \
+                mock.patch.object(mc, "render_all", side_effect=AssertionError("no clip")):
+            self.assertEqual(mc.run_link(self.LINK + "&keep=1"), 0)
+        send.assert_called_once_with(self.TOKEN, True)
+        self.assertEqual(self.posts[0], ("report", {"token": self.TOKEN, "state": "received", "error": ""}))
+
+    def test_a_bad_studio_link_does_nothing(self):
+        with mock.patch.object(mc.subprocess, "run", side_effect=AssertionError("no update")), \
+                mock.patch.object(mc, "run_studio_send", side_effect=AssertionError("no send")):
+            self.assertEqual(mc.run_link("presserclips://clip?v=studio&t=0&q=0&studio=../../x"), 1)
+
+
 class NamingTests(TempDirs):
     def test_folder_name(self):
         self.assertEqual(mc.folder_name(CLIP), FOLDER)
