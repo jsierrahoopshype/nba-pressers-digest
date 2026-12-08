@@ -1,0 +1,365 @@
+{
+  "video_title": "Steve Kerr credits Steph Curry’s return for Warriors’ win | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Steve Kerr"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Steve Kerr",
+      "timestamp": "00:09",
+      "summary_phrase": "Steve Kerr on Steph Curry's unique impact as an athlete",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "I don't think there's ever been an athlete who could possibly be more fun to watch.",
+      "quote": "I don't think there's ever been an athlete who could possibly be more fun to watch for the fans. Honestly, the guy is a national treasure. He's such an incredible human being to go along with the exploits, the shooting, the flow, the grace, the beauty. I'm particularly happy that he played here tonight. It seems like he's missed the New Orleans circuit the last few years. We've had a bunch of back-to-backs where he's missed this game, so I'm happy for the fans here to be able to witness that. I can't imagine anybody be more entertaining than Steph.",
+      "text_blocks": [],
+      "start_seconds": 9,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Steve Kerr on Steph Curry: I don't think there's ever been an athlete who could possibly be more fun to watch for the fans. Honestly, the guy is a national treasure.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Steve Kerr praises Stephen Curry for his performance and impact on fans during the Warriors win against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Steve Kerr",
+      "timestamp": "01:02",
+      "summary_phrase": "Steve Kerr on Steph Curry's ability to win games",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "He's had so many incredible shooting nights, but he does it to win.",
+      "quote": "The fact that when he came back in with five minutes left, we were down seven, that's what was most spectacular. He's had so many incredible shooting nights, but he does it to win. I think we were down seven when he came back in, and he just completely flipped the game. A lot of guys helped and made big plays. I thought Kevon Looney really fought through a tough night and made some big plays, and Nicolas Batum obviously at both ends. Buddy Hield in the last few seconds making a couple of great plays. But Steph is the reason we had a chance to compete and win that game.",
+      "text_blocks": [],
+      "start_seconds": 62,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Steve Kerr says Steph Curry is the reason the Warriors were able to compete and win tonight: He just completely flipped the game.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry",
+          "Kevon Looney",
+          "Nicolas Batum",
+          "Buddy Hield"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Steve Kerr discusses how Stephen Curry led the Warriors to a comeback win with support from his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Steve Kerr",
+      "timestamp": "02:11",
+      "summary_phrase": "Steve Kerr on Steph Curry's elite conditioning and fitness",
+      "names_mentioned": [
+        "Steph Curry",
+        "Rick"
+      ],
+      "excerpt": "His conditioning level, his fitness level has always been so elite and probably underrated in a lot of ways.",
+      "quote": "His conditioning level, his fitness level has always been so elite and probably underrated in a lot of ways. Everyone focuses on the skill, but he's one of the best conditioned athletes in the world. When he's injured, he and Rick are in that gym basically all day getting prepared for the return. He's put in so much time on the court, in the weight room, in the training room. Our training staff does an amazing job, and there's so much trust between Rick and the staff and our players. It was beautiful to see him respond and return like that at a moment when we really needed him.",
+      "text_blocks": [],
+      "start_seconds": 131,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Steve Kerr on Steph Curry's conditioning: Everyone focuses on the skill, but he's one of the best conditioned athletes in the world.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr highlights the elite conditioning and work ethic of Stephen Curry during his injury recovery process.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Steve Kerr",
+      "timestamp": "03:22",
+      "summary_phrase": "Steve Kerr on Steph Curry's longevity and current skill level",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "He's as skilled as he's ever been in his career because he just puts in the work every day.",
+      "quote": "He's as skilled as he's ever been in his career because he just puts in the work every day and the years add up and he adds to his game. I don't think he's ever been more confident. The hard part is he's 38, so he just can't stay as healthy as he once could. He can't play as many minutes, but from a skill perspective, he's better than ever.",
+      "text_blocks": [],
+      "start_seconds": 202,
+      "end_seconds": 229,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Steve Kerr on Steph Curry at 38: From a skill perspective, he's better than ever. The hard part is he just can't stay as healthy as he once could.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr reflects on Stephen Curry's continued skill development despite the physical challenges of his age.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Steve Kerr",
+      "timestamp": "04:09",
+      "summary_phrase": "Steve Kerr on Buddy Hield's role and finger roll",
+      "names_mentioned": [
+        "Buddy Hield",
+        "George Gervin"
+      ],
+      "excerpt": "One thing Buddy can do is finger roll.",
+      "quote": "One thing Buddy can do is finger roll. Sorry, that's already been used. These guys are way too young. Look up George Gervin commercial, finger roll commercial. But no, Buddy played huge minutes. Without Al going out at halftime, we relied on Buddy for big minutes in the second half and he made plays at both ends. He got a big stop on the last play, and then obviously the roll. They're blitzing Steph and he rolls. Steph made a brilliant pass and Buddy's great inside. He's got good hands, really good touch around the hoop, and it's fun to see him hit what ended up being the game winner.",
+      "text_blocks": [],
+      "start_seconds": 249,
+      "end_seconds": 291,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Steve Kerr on Buddy Hield's game-winning play: Steph made a brilliant pass and Buddy's great inside. He's got good hands and really good touch around the hoop.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Buddy Hield",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Steve Kerr praises Buddy Hield for his performance and game-winning play against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Steve Kerr",
+      "timestamp": "05:25",
+      "summary_phrase": "Steve Kerr on managing Jonathan Kuminga's minutes",
+      "names_mentioned": [
+        "Jonathan Kuminga",
+        "Steph Curry",
+        "George"
+      ],
+      "excerpt": "We started George just because he had four, because Jonathan had four.",
+      "quote": "We started George just because he had four, because Jonathan had four. We wanted Jonathan to be on the court when Steph went off. I just told him at halftime, because of the four fouls, we'll bring you off the bench. Like I said, he was having a rough go out there, but that's a great sign for a young player to respond the way he did. He had a couple of big putbacks, had some really important plays, good passes, four assists, and stayed with it and made some big plays down the stretch.",
+      "text_blocks": [],
+      "start_seconds": 325,
+      "end_seconds": 362,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Steve Kerr explains the decision to bring Jonathan Kuminga off the bench: We wanted Jonathan to be on the court when Steph went off.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jonathan Kuminga",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Steve Kerr explains his decision to bring Jonathan Kuminga off the bench due to foul trouble.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Steve Kerr",
+      "timestamp": "06:04",
+      "summary_phrase": "Steve Kerr on Jaylen Green's fit in New Orleans",
+      "names_mentioned": [
+        "Jamal Mosley",
+        "Jaylen Green"
+      ],
+      "excerpt": "He's a talented player and obviously came right in immediately and hit three or four hoops.",
+      "quote": "I know he's a really talented player and obviously came right in immediately and hit three or four hoops and the crowd was into it. Yeah, he's a talented player, so I wish him well here in New Orleans.",
+      "text_blocks": [],
+      "start_seconds": 364,
+      "end_seconds": 379,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Steve Kerr on Jaylen Green: I know he's a really talented player and obviously came right in immediately and hit three or four hoops.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Green"
+        ],
+        "teams": [
+          "GSW",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Steve Kerr comments on the talent of Jalen Green following his performance against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Steve Kerr",
+      "timestamp": "06:48",
+      "summary_phrase": "Steve Kerr on Jonathan Kuminga's development",
+      "names_mentioned": [
+        "Jonathan Kuminga"
+      ],
+      "excerpt": "He's seeing everything right now, which is so good for him.",
+      "quote": "It was a tough night for him, especially the first half with the foul trouble. Couldn't really get going offensively, but this is par for the course for a rookie. He's seeing everything right now, which is so good for him. He's playing a ton, he's starting, we're relying on him, and his success, his progress is not going to be linear. He's going to have some tough nights. The main thing is to fight through it when you are having a tough night and still be able to contribute, which is exactly what he did tonight. So I think tonight was actually a big step in his development to understand that concept.",
+      "text_blocks": [],
+      "start_seconds": 408,
+      "end_seconds": 451,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Steve Kerr on Jonathan Kuminga's development: His success is not going to be linear. He's going to have some tough nights. The main thing is to fight through it.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jonathan Kuminga"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr discusses Jonathan Kuminga's development and his ability to contribute despite a difficult game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Steve Kerr",
+      "timestamp": "07:51",
+      "summary_phrase": "Steve Kerr on Jonathan Kuminga's defensive growth",
+      "names_mentioned": [
+        "Jonathan Kuminga"
+      ],
+      "excerpt": "That's all part of his growth, his development, seeing different defenses, different types of defenders.",
+      "quote": "That's all part of his growth, his development, seeing different defenses, different types of defenders, recognizing who he can attack, how to attack, all that. Like I said, every single night is a great learning experience for him right now.",
+      "text_blocks": [],
+      "start_seconds": 471,
+      "end_seconds": 486,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Steve Kerr on Kuminga's growth: Every single night is a great learning experience for him right now.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jonathan Kuminga"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Steve Kerr explains how facing different defensive schemes is part of Jonathan Kuminga's ongoing growth.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Steve Kerr",
+      "timestamp": "08:07",
+      "summary_phrase": "Steve Kerr on the decision not to call a timeout",
+      "names_mentioned": [
+        "Steph Curry",
+        "George"
+      ],
+      "excerpt": "We wanted to keep it in case we needed it.",
+      "quote": "We wanted to keep it in case we needed it. And so the idea, and what I told George as he went out there, was if you have an easy inbound to Steph, get it to him because they're going to foul immediately. And any problem at all, take the timeout, we'll advance it. I thought about it afterwards, maybe I should have taken it to advance the ball, but I always feel like if you can get it in easily enough, then you get it in, and if not, then take it. If you take it first and then you're stuck in the front court without a timeout, so there's that's kind of a 50-50 call. But yeah, it almost backfired and Buddy made two great plays to save us.",
+      "text_blocks": [],
+      "start_seconds": 487,
+      "end_seconds": 537,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Steve Kerr on the late game timeout decision: It almost backfired and Buddy made two great plays to save us.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry",
+          "Buddy Hield"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Steve Kerr explains his tactical decision-making regarding timeouts during the final moments of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "_kaKAY8FeP8",
+  "url": "https://www.youtube.com/watch?v=_kaKAY8FeP8",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-08T04:45:28Z",
+  "duration_seconds": 547,
+  "processed_at": "2026-12-08T05:14:19Z",
+  "run_id": "2026-12-08-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
