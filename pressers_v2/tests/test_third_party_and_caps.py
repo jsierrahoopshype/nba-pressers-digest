@@ -81,6 +81,32 @@ class TitleRuleTests(unittest.TestCase):
         self.assertFalse(self.keep("Yaxel Lendeborg’s Passing Can’t Be Overlooked", gsw))
         self.assertFalse(self.keep("GUI SANTOS HITS GAME WINNING BASKET AGAINST CLIPPERS | #shorts", gsw))
 
+    def test_warriors_undated_presser_titles(self):
+        # Dec 8 2026: real uploads on @warriors that the filter was missing.
+        gsw = next(c for c in CONFIG["channels"] if c["channel_id"] == "UCeYc_OjHs3QNxIjti2whKzg")
+        for t in ("Stephen Curry on His 47 Point Masterpiece vs. Pelicans",
+                  "Gui Santos & Yaxel Lendeborg Break Down Buzzer Beater vs. Clippers",
+                  "Steve Kerr Recaps Warriors Win Over Celtics | Nov. 22, 2026",
+                  "Stephen Curry Recaps 41-Point Performance vs. Magic"):
+            self.assertTrue(self.keep(t, gsw), t)
+        for t in ("All 50 Times Stephen Curry Broke the NBA with 9+ Threes",
+                  "Steph Curry Drops 47 POINTS in Warriors Return",
+                  "Golden State Warriors Plays of the Week | Week 7 (2026-27 NBA Season)",
+                  "Warriors Snapshots: Home Dub vs. Heat",
+                  "Yaxel Lendeborg Named NBA Western Conference Rookie of the Month for November",
+                  "Every Warriors Game-Winner with Less Than a Second Left (2000-2026)",
+                  "GUI SANTOS GAME WINNER BUZZER BEATER FOR WARRIORS WIN",
+                  "De'Anthony Melton Sizzles From Deep in Warriors Win vs. Kings",
+                  "How Draymond Green Leads in Year 15 | Warriors Way",
+                  "Brandin Podziemski Is EVERYWHERE vs. Pelicans"):
+            self.assertFalse(self.keep(t, gsw), t)
+
+    def test_nbc_warriors_off(self):
+        # Dec 8 2026: Jorge doesn't want the NBC Sports Bay Area Warriors videos.
+        nbc_gsw = channel("Golden State Warriors", "UCrGfdyiKjLQXk1vB5xkNv1Q")
+        self.assertFalse(nbc_gsw.get("active"))
+        self.assertTrue(channel("Sacramento Kings", "UCrGfdyiKjLQXk1vB5xkNv1Q").get("active"))
+
     def test_nets_press_conferences_clippable(self):
         nets = channel("Brooklyn Nets", "UCXyrfNPmBFzSc4Oyy7K3i4Q")
         self.assertIs(nets.get("clips"), True)
@@ -88,7 +114,9 @@ class TitleRuleTests(unittest.TestCase):
     def test_third_party_channels_flagged(self):
         for c in CONFIG["channels"]:
             if c.get("third_party"):
-                self.assertTrue(c.get("active"))
+                # the NBC Warriors entry was turned off on purpose (Dec 8 2026)
+                if c["channel_id"] != "UCrGfdyiKjLQXk1vB5xkNv1Q" or c["team"] != "Golden State Warriors":
+                    self.assertTrue(c.get("active"))
                 # a mixed channel must say which titles belong to this team
                 if c.get("any_title"):
                     self.assertTrue(c.get("title_must_include"))
