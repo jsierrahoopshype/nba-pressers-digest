@@ -1,0 +1,367 @@
+{
+  "video_title": "Rick Carlisle, Tyrese Haliburton and Pascal Siakam Discuss Win vs Heat | Postgame Media Availability",
+  "speakers_seen": [
+    "Rick Carlisle",
+    "Tyrese Haliburton",
+    "Pascal Siakam"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:17",
+      "summary_phrase": "Rick Carlisle praises Ivica Zubac's performance and impact on the game",
+      "names_mentioned": [
+        "Ivica Zubac",
+        "Bam Adebayo"
+      ],
+      "excerpt": "Zubac had one of his best games. He really adjusted well in the second half with Bam.",
+      "quote": "I thought Zubac had one of his best games. He did not play a ton of minutes because they were small a lot of the time, but 16 and 12, five for five, four assists. He really adjusted well in the second half with Bam and did a really solid job in the second half, particularly.",
+      "text_blocks": [],
+      "start_seconds": 17,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rick Carlisle on Ivica Zubac: He had one of his best games and adjusted well in the second half to do a really solid job.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ivica Zubac",
+          "Bam Adebayo"
+        ],
+        "teams": [
+          "IND",
+          "MIA",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle discusses the performance of Ivica Zubac and his adjustments against Bam Adebayo during a postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "01:25",
+      "summary_phrase": "Rick Carlisle discusses the impact of Giannis Antetokounmpo's absence on the game",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "Without Giannis playing, it changes their game and it makes it a break for us.",
+      "quote": "Without Giannis playing, it changes their game and it makes it a break for us that he was unable to go. But they had won their two previous games without him pretty handily as I recall, and they are never easy to play.",
+      "text_blocks": [],
+      "start_seconds": 85,
+      "end_seconds": 102,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rick Carlisle on playing without Giannis Antetokounmpo: It changes their game and it was a break for us that he was unable to go.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "IND",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle reflects on how the absence of Giannis Antetokounmpo impacted the game against the Milwaukee Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rick Carlisle",
+      "timestamp": "02:33",
+      "summary_phrase": "Rick Carlisle praises Tyrese Haliburton's impact on the game",
+      "names_mentioned": [
+        "Tyrese Haliburton"
+      ],
+      "excerpt": "He was an incredible difference maker tonight, particularly in the third quarter.",
+      "quote": "He was an incredible difference maker tonight, particularly in the third quarter. And the first game he came back, that wasn't in the cards. So, he got to I think 21 minutes tonight. We will see what Thursday holds, but indications are good. He came out in the first half with a sore right middle finger, got it taped up and was able to come back.",
+      "text_blocks": [],
+      "start_seconds": 153,
+      "end_seconds": 178,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Tyrese Haliburton returned to action tonight playing 21 minutes. Rick Carlisle says he dealt with a sore right middle finger but was able to return to the game.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyrese Haliburton"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rick Carlisle provides an update on Tyrese Haliburton's return to play and his sore finger injury after the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rick Carlisle",
+      "timestamp": "03:20",
+      "summary_phrase": "Rick Carlisle on how elite players change the game's geometry",
+      "names_mentioned": [
+        "Giannis Antetokounmpo",
+        "Tyrese Haliburton"
+      ],
+      "excerpt": "Great players change the geometry of the game. They change the game.",
+      "quote": "Great players change the geometry of the game. They change the game. The same way Giannis changes the game for them. And at the point guard position, it can be a situation where it's even more pronounced. Tyrese is so important to our whole situation, probably unfairly so, but it's just a fact.",
+      "text_blocks": [],
+      "start_seconds": 200,
+      "end_seconds": 220,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Rick Carlisle on Tyrese Haliburton: Great players change the geometry of the game. Tyrese is so important to our whole situation, probably unfairly so, but it is just a fact.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Tyrese Haliburton"
+        ],
+        "teams": [
+          "IND",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle explains how elite players like Tyrese Haliburton and Giannis Antetokounmpo influence the geometry of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rick Carlisle",
+      "timestamp": "05:23",
+      "summary_phrase": "Rick Carlisle calls Ivica Zubac an elite screener",
+      "names_mentioned": [
+        "Ivica Zubac"
+      ],
+      "excerpt": "He's an elite screener, probably one of the very best I've ever seen in this league.",
+      "quote": "He's an elite screener, probably one of the very best I've ever seen in this league. You've seen the problems that he causes. He's an elite screener.",
+      "text_blocks": [],
+      "start_seconds": 323,
+      "end_seconds": 333,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rick Carlisle calls Ivica Zubac an elite screener, saying he is probably one of the very best he has ever seen in the league.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ivica Zubac"
+        ],
+        "teams": [
+          "IND",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle praises Ivica Zubac for his effectiveness as a screener.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tyrese Haliburton",
+      "speakers": [
+        "Pascal Siakam",
+        "Tyrese Haliburton"
+      ],
+      "timestamp": "09:20",
+      "summary_phrase": "Tyrese Haliburton and Pascal Siakam on the team's pace and energy",
+      "names_mentioned": [
+        "Tyrese Haliburton",
+        "Pascal Siakam"
+      ],
+      "excerpt": "We played like our pace, what we do. Obviously having Tyrese back helps.",
+      "text_blocks": [
+        {
+          "speaker": "Pascal Siakam",
+          "text": "Obviously, just the pace we played like our pace, what we do. Obviously having Tyrese back helps. But I just thought like our, you know, our pace was good, attacking, making shots always feels good. But I just thought like our disposition to just continue to attack the paint, play fast, which is who we are."
+        },
+        {
+          "speaker": "Tyrese Haliburton",
+          "text": "Yeah, I mean it just felt good to play the right way in front of the home crowd and just get a win right now. You know, it's obviously big for us and we just got to keep stacking wins one game at a time, one day at a time."
+        }
+      ],
+      "start_seconds": 560,
+      "end_seconds": 601,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Tyrese Haliburton on the Pacers win: It felt good to play the right way in front of the home crowd and just get a win right now.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tyrese Haliburton and Pascal Siakam discuss the team's offensive pace and energy following a win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Pascal Siakam",
+      "timestamp": "10:10",
+      "summary_phrase": "Pascal Siakam on the team's defensive improvements in the second half",
+      "names_mentioned": [
+        "Pascal Siakam"
+      ],
+      "excerpt": "We were able to get stops. Obviously get rebounds, get stops. That's what was wrong.",
+      "quote": "We were able to get stops. Obviously get rebounds, get stops. That's what was wrong. I thought we got some stops in the first half, but just didn't get the rebounds. I thought we sat down, they were a really tough team to guard, but we were able to sit down and guard and then get some stops and then rebound.",
+      "text_blocks": [],
+      "start_seconds": 610,
+      "end_seconds": 633,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Pascal Siakam on the defensive turnaround: We were able to sit down and guard and then get some stops and then rebound.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Pascal Siakam explains the team's defensive adjustments and rebounding efforts in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "11:53",
+      "summary_phrase": "Tyrese Haliburton on how minutes restrictions have improved his shot selection",
+      "names_mentioned": [
+        "Tyrese Haliburton"
+      ],
+      "excerpt": "This little minutes restriction has made me be very aware of taking good looks.",
+      "quote": "Just take what the defense gives me. I think this little minutes restriction has made me be very aware of taking good looks, you know, because I don't really have a ton of time to get those back. So, it feels like it's kind of helped me in that way, pick my spots a little more.",
+      "text_blocks": [],
+      "start_seconds": 713,
+      "end_seconds": 735,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tyrese Haliburton says his minutes restriction has actually helped his shot selection: It has made me be very aware of taking good looks because I do not have a ton of time to get those back.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tyrese Haliburton discusses how playing under a minutes restriction has influenced his shot selection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "13:00",
+      "summary_phrase": "Tyrese Haliburton on the mental side of shooting and team belief",
+      "names_mentioned": [
+        "Tyrese Haliburton"
+      ],
+      "excerpt": "Half the battle is just having a real belief in shots going in.",
+      "quote": "I know that from the outside perspective of watching a basketball team or watching a basketball player, everybody can think when they're not making shots it has to do with a skill thing, not putting in enough work. But I feel like half the battle is just having a real belief in shots going in, you know, like kind of talking your way into making shots, believing in yourself when you shoot it.",
+      "text_blocks": [],
+      "start_seconds": 780,
+      "end_seconds": 808,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Tyrese Haliburton on shooting slumps: Half the battle is just having a real belief in shots going in, talking your way into making shots, and believing in yourself when you shoot it.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Tyrese Haliburton shares his perspective on the mental aspect of shooting and maintaining confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "14:43",
+      "summary_phrase": "Tyrese Haliburton explains his finger injury and celebration",
+      "names_mentioned": [
+        "Tyrese Haliburton",
+        "Davion Mitchell"
+      ],
+      "excerpt": "My fingers were numb and I looked down and I could pass this knuckle.",
+      "quote": "I caught the ball after the foul on Davion Mitchell at the rim and my fingers were numb and I looked down and I could pass this knuckle on my middle finger was like this. So, I was like, oh, I didn't want to look at it. So, I played like next couple possessions and I had caught the ball and it just didn't feel right, so I ran out. I got to the back, got an X-ray, everything's fine. I probably messed the tendon up or something, but I know I had to put the splint on and I'd be fine.",
+      "text_blocks": [],
+      "start_seconds": 883,
+      "end_seconds": 922,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "Tyrese Haliburton details his finger injury: My fingers were numb and I looked down and I could pass this knuckle on my middle finger was like this. I did not want to look at it. X-rays are fine.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Davion Mitchell"
+        ],
+        "teams": [
+          "IND",
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tyrese Haliburton describes the finger injury he sustained during a play involving Davion Mitchell.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "-wvmMQUty-s",
+  "url": "https://www.youtube.com/watch?v=-wvmMQUty-s",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-12-08T03:58:51Z",
+  "duration_seconds": 1159,
+  "processed_at": "2026-12-08T04:22:48Z",
+  "run_id": "2026-12-08-overnight",
+  "is_one_off": false
+}

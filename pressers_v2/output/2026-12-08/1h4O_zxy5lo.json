@@ -1,0 +1,140 @@
+{
+  "video_title": "Hornets at Raptors: Moussa Diabate Postgame Media Availability | 12/7/2026",
+  "speakers_seen": [
+    "Moussa Diabate"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Moussa Diabate",
+      "timestamp": "00:04",
+      "summary_phrase": "Moussa Diabate on Toronto's lineup adjustments and increased intensity",
+      "names_mentioned": [],
+      "excerpt": "when they went into their lineup, they changed the lineup, I think they went a little smaller.",
+      "quote": "When they went into their lineup, they changed the lineup, I think they went a little smaller. They picked up the intensity. We weren't able to match it. At that point we were just behind, just trying to get back into the game or so. And yeah, I mean, I think that it was really more so that. I think that was where the game kind of shifted.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Moussa Diabate says the game shifted when Toronto went smaller and increased their intensity, noting the Hornets were unable to match that energy level.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA",
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Moussa Diabate explains how the Raptors shifting to a smaller lineup increased their intensity and shifted the momentum of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Moussa Diabate",
+      "timestamp": "00:35",
+      "summary_phrase": "Moussa Diabate on the team's resilience in close games",
+      "names_mentioned": [],
+      "excerpt": "we know that we can make it a battle, we can make it competitive.",
+      "quote": "We are resilient. We know that we can make it a battle, we can make it competitive. Now it's just finding a way to not only just make it competitive, but also be able to finish it. I think that's really going to be the main thing.",
+      "verbatim_original_language": "",
+      "start_seconds": 35,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Moussa Diabate on the Hornets recent struggles in close games: We know we can make it a battle and be competitive, but now it is about finding a way to finish it.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Moussa Diabate discusses the team's ability to remain competitive in games and the need to improve their ability to close out wins.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Moussa Diabate",
+      "timestamp": "00:58",
+      "summary_phrase": "Moussa Diabate on trusting teammates in crunch time",
+      "names_mentioned": [],
+      "excerpt": "whatever decision they take, we don't trust them with it and we're going to live with it.",
+      "quote": "Those are our guys. Like I said, we trust them all the way. Whatever decision they take, we don't trust them with it and we're going to live with it.",
+      "verbatim_original_language": "",
+      "start_seconds": 58,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Moussa Diabate says the team maintains full trust in their teammates during crunch time decisions: Whatever decision they take we trust them with it and we are going to live with it.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Moussa Diabate expresses his confidence in his teammates to make the right decisions during crunch time situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Moussa Diabate",
+      "timestamp": "01:12",
+      "summary_phrase": "Moussa Diabate on his teammate's engagement and growth",
+      "names_mentioned": [],
+      "excerpt": "he's a student of the game. I think he wants us to get better.",
+      "quote": "He's a student of the game. I think he wants us to get better, he wants us to win and I mean he's doing everything he can to stay engaged and get better. I think that's really what it comes down to and I can't wait for him to come back.",
+      "verbatim_original_language": "",
+      "start_seconds": 72,
+      "end_seconds": 87,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Moussa Diabate praises an injured teammate for his continued engagement: He is a student of the game and he wants us to win. I cannot wait for him to come back.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Moussa Diabate praises an unnamed teammate for his dedication to improvement and expresses anticipation for his return to the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "1h4O_zxy5lo",
+  "url": "https://www.youtube.com/watch?v=1h4O_zxy5lo",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-08T03:48:06Z",
+  "duration_seconds": 87,
+  "processed_at": "2026-12-08T04:22:33Z",
+  "run_id": "2026-12-08-overnight",
+  "is_one_off": false
+}
