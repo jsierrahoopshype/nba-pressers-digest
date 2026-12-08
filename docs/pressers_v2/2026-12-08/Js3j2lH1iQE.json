@@ -1,0 +1,346 @@
+{
+  "video_title": "Steph Curry admits to ‘nerves’ before return for Warriors | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Stephen Curry"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Stephen Curry",
+      "timestamp": "00:16",
+      "summary_phrase": "Stephen Curry on his physical readiness for his return to the court",
+      "names_mentioned": [],
+      "excerpt": "I was very confident that I could physically go out and get back into the rhythm",
+      "quote": "I talked about when I saw y'all first, this was one that I could be on my feet pretty early, even though I couldn't go like game speed, but I could get the ball in my hand, get shots up. And then the last seven, eight days, I was saying, if you came and saw me workout, you probably wouldn't have known I had anything going on just because this was the last little bit of healing. So I was very confident that I could physically go out and get back into the rhythm of an NBA game and the actions that I'm used to. Obviously, it's nice to see the ball go in though.",
+      "verbatim_original_language": "",
+      "start_seconds": 16,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Stephen Curry says he felt confident he could return to game speed after his recent injury rehab. He noted that if you watched him workout over the last week you would not have known he had anything going on.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry discusses his physical readiness and recovery process before returning to the court after an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Stephen Curry",
+      "timestamp": "01:06",
+      "summary_phrase": "Stephen Curry on the first play with Draymond Green",
+      "names_mentioned": [
+        "Draymond Green",
+        "Zion Williamson",
+        "Klay Thompson"
+      ],
+      "excerpt": "It was more of me and Draymond getting into our pet action on the first possession",
+      "quote": "It was more of me and Draymond getting into our pet action on the first possession, which was kind of ironic and funny. Space the floor, him at the top of the key, I knew right away he's looking to my side and Klay worked out the and-one. I would have laughed and pointed at him the whole way down the court had I not got fouled, but it was more just on the way my first basket came.",
+      "verbatim_original_language": "",
+      "start_seconds": 66,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Stephen Curry on his first play back with Draymond Green: It was ironic and funny. I would have laughed and pointed at him the whole way down the court had I not got fouled.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Draymond Green",
+          "Klay Thompson"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephen Curry reflects on the first play of the game involving Draymond Green and Klay Thompson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Stephen Curry",
+      "timestamp": "01:54",
+      "summary_phrase": "Stephen Curry on the pride and work behind his injury recovery",
+      "names_mentioned": [
+        "Rick Celebrini",
+        "Klay Thompson",
+        "Kevon Looney"
+      ],
+      "excerpt": "There's pride and appreciation for the work that I get to put in",
+      "quote": "There's pride and appreciation for the work that I get to put in and from the offseason, how I started the year, to this rehab and all the other rehabs I've been through. You can decide to attack it in a way that it's not fun, the day-to-day of it, but you know you're building towards something and it's just the process of how you show up every day. So I do pride myself on that and the team that's been with me, with Rick and Carl and B. Payne and all the guys that I tap into, Q, the guys that help me take care of myself and give me the energy and the wisdom on what I need to do, then I got to go do it. So I do pride myself on all of that.",
+      "verbatim_original_language": "",
+      "start_seconds": 114,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Stephen Curry on his recovery process: You can decide to attack it in a way that it is not fun but you know you are building towards something and it is just the process of how you show up every day.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry expresses appreciation for the support staff and his own dedication during his injury rehabilitation process.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Stephen Curry",
+      "timestamp": "03:50",
+      "summary_phrase": "Stephen Curry on the nerves of returning to play",
+      "names_mentioned": [],
+      "excerpt": "I told my wife going on the way to the game, there's definitely nerves",
+      "quote": "I told my wife going on the way to the game, there's definitely nerves because you don't know how you're going to respond. And that's life. That's the beauty of what we do, especially getting at this stage. So I felt it coming in. You never know, but I felt good physically, I felt like this was healed and again, the work that I was able to put in, I felt like I could play 25, 26 minutes and got up to 31 and was fine. So I'm just grateful that I had the opportunity to come back and play.",
+      "verbatim_original_language": "",
+      "start_seconds": 230,
+      "end_seconds": 268,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Stephen Curry admits he felt nerves before his return to the court: I told my wife going on the way to the game there is definitely nerves because you do not know how you are going to respond. That is the beauty of what we do.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry admits to feeling nervous about his physical response to returning to game action after his injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Stephen Curry",
+      "timestamp": "04:42",
+      "summary_phrase": "Stephen Curry on the importance of availability for winning",
+      "names_mentioned": [],
+      "excerpt": "That's a byproduct of being healthy and understanding that we need to win",
+      "quote": "That's a byproduct of being healthy and understanding that we need to win and being available is a big part of that. So that's why it was such a tough break to know I was going to miss multiple weeks when I left Houston. And then now it's doing everything I can to stay on the court and hopefully that leads to 65 games and hopefully that leads to acknowledgements and all that. But that means that I'm available and we're winning. So I'm kind of taking it with that in mind instead of the end of the year.",
+      "verbatim_original_language": "",
+      "start_seconds": 282,
+      "end_seconds": 320,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Stephen Curry on his goal for the remainder of the season: I am doing everything I can to stay on the court and hopefully that leads to 65 games and hopefully that leads to acknowledgements. Being available is a big part of winning.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry emphasizes the importance of player availability and staying healthy to help the team win games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Stephen Curry",
+      "timestamp": "05:26",
+      "summary_phrase": "Stephen Curry on his conviction shot",
+      "names_mentioned": [
+        "Draymond Green"
+      ],
+      "excerpt": "Q, he knew it from the jump, he called it the conviction shot",
+      "quote": "Honestly, the first one, because Q, he knew it from the jump, he called it the conviction shot, which was I knew as soon as I think Draymond had it and I got the handoff, I was going to shoot it. And I did turn around because I just knew it was going in. So that was a good way to start from behind the arc.",
+      "verbatim_original_language": "",
+      "start_seconds": 326,
+      "end_seconds": 351,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Stephen Curry on his first shot back: Q called it the conviction shot. I knew as soon as I got the handoff I was going to shoot it. I did turn around because I just knew it was going in.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Draymond Green"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Stephen Curry describes his first successful shot of the game following a handoff from Draymond Green.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Stephen Curry",
+      "timestamp": "06:02",
+      "summary_phrase": "Stephen Curry on the value of playing road games",
+      "names_mentioned": [],
+      "excerpt": "The entertainment value and road games, all the different environments that we get to play in",
+      "quote": "The entertainment value and road games, all the different environments that we get to play in, it all matters. I know they don't have as much of a turnout, but it's still good vibes. You play on the road and get to put on a show. So I do appreciate all that. I know back-to-backs and injuries and all that type of stuff, some cities get the short end of the stick and that's just kind of how it goes and it's just tough. But I do get to appreciate checking the boxes on all the arenas that we get to go to.",
+      "verbatim_original_language": "",
+      "start_seconds": 362,
+      "end_seconds": 402,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Stephen Curry on playing road games: The entertainment value and all the different environments that we get to play in it all matters. I do get to appreciate checking the boxes on all the arenas that we get to go to.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Stephen Curry shares his thoughts on the value of playing in different road environments across the league.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Stephen Curry",
+      "timestamp": "08:04",
+      "summary_phrase": "Stephen Curry on the memories of playoff series",
+      "names_mentioned": [
+        "Draymond Green"
+      ],
+      "excerpt": "The memories, the wins, the losses, the playoff series that we've had all across the Western Conference",
+      "quote": "The memories, the wins, the losses, the playoff series that we've had all across the Western Conference, Cleveland, Toronto, Boston, like we remember all of those for sure. So it does bring back the appreciation of what's happening now that we're still doing it. I told Draymond, we're getting to that point where guys that we played against are on coaching staffs and still part of the game but in different positions and roles. So it's and then we've played two different iterations of a Houston team in the playoffs. Like this is crazy how the league is changing, we're still trying to do it. So those memories do make you feel good and glad that you're still out here hooping.",
+      "verbatim_original_language": "",
+      "start_seconds": 484,
+      "end_seconds": 531,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Stephen Curry on the longevity of his career: I told Draymond we are getting to that point where guys that we played against are on coaching staffs. It is crazy how the league is changing and we are still trying to do it.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Draymond Green"
+        ],
+        "teams": [
+          "GSW",
+          "CLE",
+          "TOR",
+          "BOS",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Stephen Curry reflects on his career memories and how the league has evolved since he started playing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Stephen Curry",
+      "timestamp": "09:05",
+      "summary_phrase": "Stephen Curry on the team's motivation to redeem themselves",
+      "names_mentioned": [
+        "Draymond Green"
+      ],
+      "excerpt": "I was at home when things didn't go our way when we were here last time",
+      "quote": "I was at home when things didn't go our way when we were here last time, so I know everybody had that in the back of the mind that we wanted to come out and kind of redeem ourselves. And thankfully it kind of, we had to grind and it was down to the last point one seconds and I'm proud of all of us because I know guys want to play better and shoot the ball better and we're going to get that. But to grind out a win the way we did, considering how it was a couple weeks ago when we were here, that's a big deal. So we got to continue to try to build on that.",
+      "verbatim_original_language": "",
+      "start_seconds": 545,
+      "end_seconds": 592,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Stephen Curry on grinding out a win: We had to grind and it was down to the last point one seconds. I am proud of all of us because I know guys want to play better and we are going to get that.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Stephen Curry discusses the team's motivation to secure a win after a previous poor performance at the same venue.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Stephen Curry",
+      "timestamp": "09:40",
+      "summary_phrase": "Stephen Curry on Jordan Poole's growth and energy",
+      "names_mentioned": [
+        "Jordan Poole",
+        "Draymond Green"
+      ],
+      "excerpt": "He's my guy and I know he's going through it in the sense of changing sceneries twice",
+      "quote": "He's my guy and I know he's going through it in the sense of changing sceneries twice and trying to find his role. But I saw the way he played tonight and the way he's been playing as of late, you know, coming off the bench, giving them a lot of energy, doing, you know, similar things to what he did for us when he was here. So he's got a lot to offer this league and it was a very high, high coming out of 22 and since then it's been, you know, tough for him. But I feel like his energy's in a great place. I feel like he's confident in himself and I want the best for him because he deserves that. He's, you know, a great, great dude who just loves the hoop. So I'm hoping that things continue to go his way.",
+      "verbatim_original_language": "",
+      "start_seconds": 580,
+      "end_seconds": 637,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 8,
+      "social_post": "Stephen Curry on Jordan Poole: He is my guy. I know he is going through it in the sense of changing sceneries twice but he has a lot to offer this league. I want the best for him because he deserves that.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jordan Poole"
+        ],
+        "teams": [
+          "GSW",
+          "WAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephen Curry comments on the growth and current performance of former teammate Jordan Poole.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "Js3j2lH1iQE",
+  "url": "https://www.youtube.com/watch?v=Js3j2lH1iQE",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-08T05:27:15Z",
+  "duration_seconds": 639,
+  "processed_at": "2026-12-08T06:06:13Z",
+  "run_id": "2026-12-08-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

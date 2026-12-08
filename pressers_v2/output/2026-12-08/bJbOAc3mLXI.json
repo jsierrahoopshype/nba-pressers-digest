@@ -1,0 +1,313 @@
+{
+  "video_title": "Steph Curry carries Warriors past Pelicans in injury return | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Chris Mullin",
+    "Festus Ezeli",
+    "Stephen Curry"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Festus Ezeli",
+      "speakers": [
+        "Bonta Hill",
+        "Festus Ezeli"
+      ],
+      "timestamp": "00:40",
+      "summary_phrase": "Stephen Curry's return provides a much-needed boost for the Warriors",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "This is the Warriors' first road win in 40 days.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Bonta Hill",
+          "text": "Wow, had to wait a second for that one, but the Warriors made all the winning plays down the stretch and it's good to have number 30 back."
+        },
+        {
+          "speaker": "Festus Ezeli",
+          "text": "It feels so good to have Steph back on the team. This is the Warriors' first road win in 40 days. And as you know, when you're struggling on the road and you have not gotten a win yet, to be able to break that streak, Steph Curry had to become superhuman tonight."
+        }
+      ],
+      "start_seconds": 40,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Festus Ezeli on the Warriors snapping their road losing streak: It is good to have number 30 back. Steph Curry had to become superhuman tonight to get that win.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW",
+          "NOP"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Festus Ezeli discusses Stephen Curry returning to the Warriors lineup after an injury to help the team secure a road win against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Stephen Curry",
+      "speakers": [
+        "Stephen Curry"
+      ],
+      "timestamp": "02:28",
+      "summary_phrase": "Stephen Curry on his recovery and return from injury",
+      "names_mentioned": [],
+      "excerpt": "I was fortunate even with this weird injury that I could be on my feet.",
+      "quote": "I talked about it when I was coming back that I was fortunate even with this weird injury that I could be on my feet and work while I was out, so the transition coming back wasn't going to be as rough as other injuries. It obviously showed and for us to grind the way we did, we had so many good looks in the first half, but I like when they go on a run, you're up two, you're up five and kind of keep the stiff arm on them and that helped us close it out down the stretch.",
+      "verbatim_original_language": "",
+      "start_seconds": 148,
+      "end_seconds": 187,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Stephen Curry on his return from injury: I was fortunate that I could be on my feet and work while I was out so the transition coming back was not as rough as other injuries.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry explains how his injury recovery allowed him to stay active and transition back into game play smoothly.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "9zdaLfgi_Jc",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Stephen Curry",
+      "speakers": [
+        "Stephen Curry"
+      ],
+      "timestamp": "03:28",
+      "summary_phrase": "Stephen Curry on his conditioning and confidence after injury",
+      "names_mentioned": [],
+      "excerpt": "If you watched me, you probably wouldn't know I was hurt just because it was that last little bit of healing.",
+      "quote": "The last week, maybe 10 days or so, I was joking with a lot of guys who saw me work out at our facility back home. If you watched me, you probably wouldn't know I was hurt just because it was that last little bit of healing and I was able to sprint, come off cuts, get shots up, volume and get my legs underneath me. So once the injury finally healed and I got cleared, it was kind of like I've been doing this for a week or so and felt pretty fresh. You never know how it's going to go. I came out with a lot of confidence and gratitude that I could get back out here and play and things worked out for me.",
+      "verbatim_original_language": "",
+      "start_seconds": 208,
+      "end_seconds": 257,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Stephen Curry says he felt fresh in his return to the court: Once the injury finally healed and I got cleared it was kind of like I have been doing this for a week or so.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry describes his workout routine and conditioning process during the final stages of his injury recovery.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "9zdaLfgi_Jc",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Stephen Curry",
+      "speakers": [
+        "Stephen Curry"
+      ],
+      "timestamp": "04:55",
+      "summary_phrase": "Stephen Curry on building a winning mentality for the Warriors",
+      "names_mentioned": [],
+      "excerpt": "I hope it doesn't take this crazy performance to win by one, but I like the fact that we're trying to build a winning mentality.",
+      "quote": "I'm trying to stay in the moment. I think for us, we're under a microscope and we know every game is going to be scrutinized and for us to get a win on the road, especially with how the last couple weeks have been since I've been out, I hope it doesn't take this crazy performance to win by one, but I like the fact that we're trying to build a winning mentality. For us, it has to literally be every day, one day at a time. I think for us to do anything special this year, we have to be honest with ourselves about how we can get better and come with the right approach every night.",
+      "verbatim_original_language": "",
+      "start_seconds": 295,
+      "end_seconds": 340,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Stephen Curry on the Warriors building a winning mentality: I hope it does not take this crazy performance to win by one but I like the fact that we are trying to build a winning mentality.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Stephen Curry discusses the importance of building a consistent winning mentality for the Warriors following his return from injury.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "9zdaLfgi_Jc",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Festus Ezeli",
+      "speakers": [
+        "Festus Ezeli",
+        "Bonta Hill",
+        "Festus Ezeli",
+        "Chris Mullin"
+      ],
+      "timestamp": "09:28",
+      "summary_phrase": "Festus Ezeli on the Warriors' reliance on Stephen Curry",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Draymond Green"
+      ],
+      "excerpt": "The Warriors needed every one of those baskets by Steph Curry tonight.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Festus Ezeli",
+          "text": "The Warriors needed every one of those baskets by Steph Curry tonight. I mean, it's a tough struggle for them. Steph went from the three-point line, he was nine for 12. The Warriors only made 14, so everybody else made five threes tonight. I got to say, for the Warriors, they've been averaging 90 points a game since he was injured, but tonight they scored 120. And with that, they've really, they really missed him. He scored 70."
+        },
+        {
+          "speaker": "Bonta Hill",
+          "text": "He scored 50."
+        },
+        {
+          "speaker": "Festus Ezeli",
+          "text": "So they actually scored 70."
+        },
+        {
+          "speaker": "Chris Mullin",
+          "text": "So they missed him, they missed the buckets, they missed the spacing. I think the Warriors really struggled, but it's about time for them to have him and start getting back whole."
+        }
+      ],
+      "start_seconds": 568,
+      "end_seconds": 613,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Festus Ezeli breaks down the Warriors reliance on Steph Curry: The Warriors have been averaging 90 points a game since he was injured but tonight they scored 120. They really missed the buckets and the spacing.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Festus Ezeli analyzes how the Warriors offense improved significantly with Stephen Curry back on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Mullin",
+      "speakers": [
+        "Chris Mullin"
+      ],
+      "timestamp": "14:30",
+      "summary_phrase": "Chris Mullin on Stephen Curry's MVP-caliber performance",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "It does to me reinforce his MVP case. He left, I had him in top three.",
+      "quote": "It does to me reinforce his MVP case. He left, I had him in top three. He might have moved up the ladder while he was out, while he was sitting out. I mean, while he was sitting, this team looked like a different team and so they got to get back to being slotted back into their original roles. I got to give some of these guys credit, but the ball's got to go through the basket here in the next couple days.",
+      "verbatim_original_language": "",
+      "start_seconds": 870,
+      "end_seconds": 902,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Chris Mullin says Steph Curry's absence actually helped his MVP case: He left and I had him in top three. He might have moved up the ladder while he was sitting out.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Chris Mullin shares his perspective on how Stephen Curry's performance reinforces his status as an MVP candidate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Festus Ezeli",
+      "speakers": [
+        "Festus Ezeli"
+      ],
+      "timestamp": "15:09",
+      "summary_phrase": "Festus Ezeli on the Warriors' need for roster consistency",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Brandon Williams",
+        "Charles Bassey"
+      ],
+      "excerpt": "They got to get back to being slotted back into their original roles.",
+      "quote": "I think the Warriors are really struggling, the confidence was a little shot, that's what it looked like tonight. I got to give some of these guys credit. Brandon Williams was great in the first half, 12 points in the first half, one of the supporting cast. Second half, I thought Charles Bassey came into the game, was doing a great job. I thought the rebounding was there, effort was there. I think they had 20 offensive rebounds, that shows effort. The ball just could not go through the basket for some reason and you got to, they got to figure it out here in the next couple days.",
+      "verbatim_original_language": "",
+      "start_seconds": 909,
+      "end_seconds": 951,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Festus Ezeli on the Warriors current struggles: The confidence was a little shot. The effort was there and they had 20 offensive rebounds but the ball just could not go through the basket.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brandon Williams",
+          "Charles Bassey"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Festus Ezeli evaluates the effort and performance of supporting players like Brandon Williams and Charles Bassey during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "default",
+  "format": "ytq-1",
+  "video_id": "bJbOAc3mLXI",
+  "url": "https://www.youtube.com/watch?v=bJbOAc3mLXI",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-08T05:22:31Z",
+  "duration_seconds": 1023,
+  "processed_at": "2026-12-08T06:06:11Z",
+  "run_id": "2026-12-08-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

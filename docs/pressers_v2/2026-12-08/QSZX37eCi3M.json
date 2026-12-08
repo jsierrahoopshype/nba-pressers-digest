@@ -1,0 +1,302 @@
+{
+  "video_title": "Jamahl Mosley | Pelicans vs. Warriors Postgame Interview 12/7/26",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:24",
+      "summary_phrase": "Steph Curry's 47-point performance was too much to overcome",
+      "names_mentioned": [
+        "Steph"
+      ],
+      "excerpt": "Steph having 47 doesn't help. Obviously he's a bad man",
+      "quote": "Steph having 47 doesn't help. Obviously he's a bad man and his ability to get his shot off at any time. You try to get out of his hands, he flies around, coming back off. He looked like he had fresh legs out there, but you can't give up 21 offensive rebounds. 21 offensive rebounds, so they're getting more opportunities. They got more possessions in this game.",
+      "start_seconds": 24,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on Steph Curry after his 47 point performance: Steph is a bad man and his ability to get his shot off at any time is tough to defend. We just cannot give up 21 offensive rebounds.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "NOP",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley discusses the difficulty of defending Stephen Curry after his 47-point performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:50",
+      "summary_phrase": "The team must play through contact on missed shots",
+      "names_mentioned": [],
+      "excerpt": "There was a lot of contact there, and we've got to play through the contact",
+      "quote": "You can't say that we missed easy shots in the rim. There was a lot of contact there, and we've got to play through the contact. A lot. I understand Z is down there getting hit, getting bumped, grabbed, getting held, and there were too many points that I just felt because of his size, because of his strength, because of his physicality, he's not going to get that same look.",
+      "start_seconds": 50,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says Zion Williamson is not getting fair treatment from officials because of his physicality. He feels Zion is getting bumped and held but not getting the calls because of his size and strength.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains that Zion Williamson needs to play through physical contact despite officiating frustrations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:37",
+      "summary_phrase": "The team needs to maintain energy and effort every night",
+      "names_mentioned": [
+        "Jaylen Green"
+      ],
+      "excerpt": "The energy, the effort, the spirit was there. That's how we have to play every night",
+      "quote": "The energy, the effort, the spirit was there. That's how we have to play every night just to give yourself a chance. That's how we have to play every single night. The result is not what we want, but to lose in a one-point game where you give up 21 rebounds, the best player on the team has 47 and you still have an opportunity, you gave yourself the opportunity because of how hard you played.",
+      "start_seconds": 97,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley was proud of the effort despite the loss to the Warriors. He said the spirit was there and that is how the team has to play every single night to give themselves a chance.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley praises the team's effort and energy despite a narrow loss to the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:55",
+      "summary_phrase": "The team needs to stop flopping and play through illegal screens",
+      "names_mentioned": [
+        "Z",
+        "Sadiq",
+        "Podemski"
+      ],
+      "excerpt": "You can't have it both ways. You can't flop and get an illegal screen",
+      "quote": "We push the envelope, it gets called against us. I couldn't tell you how many illegal screens there were, how many flop situations there were. And I say it, you can't have it both ways. You can't flop and get an illegal screen. One, it's got to be something. You got to either not reward the flop and let us play through it and we'll figure it out. But you can't say I'm going to get hit and clipped. I mean, Sadiq comes down, sets the same screens they've been setting all night long, illegal screen. Side of the floor, Podemski falls out of bounds. Blatantly knows what he's doing, credit to him, gets away with it, but that's a possession we can't get back.",
+      "start_seconds": 235,
+      "end_seconds": 283,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Jamahl Mosley is frustrated with the officiating after the loss to Golden State. He called out the inconsistency on illegal screens and flopping, saying you cannot have it both ways.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Brandin Podziemski"
+        ],
+        "teams": [
+          "NOP",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley criticizes the officiating regarding illegal screens and flopping during the game against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:47",
+      "summary_phrase": "Herb Jones is guarding the best players in the league",
+      "names_mentioned": [
+        "Herb"
+      ],
+      "excerpt": "He's guarding the best players. And these these best players are crafty at how they can get",
+      "quote": "He's guarding the best players. And these best players are crafty at how they can get to that free throw line. And he's doing everything in his power to play the high side, the low side, to not get caught. He's getting screened all over the court. So the moment he makes contact, guys are smart enough to make that whistle blow. And Herb just happens to be on the short end of that, but he does a hell of a job. Every task we've asked him to do, every person we've asked him to guard, he's doing it.",
+      "start_seconds": 287,
+      "end_seconds": 325,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley praised Herb Jones for his defensive effort against elite players, noting that Herb is often on the short end of whistles because opponents are smart enough to draw contact.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Herb Jones"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley defends Herb Jones's defensive performance against crafty offensive players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "05:41",
+      "summary_phrase": "Zion Williamson's steal on Steph Curry was a key moment",
+      "names_mentioned": [
+        "Z",
+        "Steph Curry"
+      ],
+      "excerpt": "The same one that he stole from underneath the basket is the exact same one",
+      "quote": "The same one that he stole from underneath the basket is the exact same one that he stole at the end of the game. Now it made look different, but it's the same steal. So this is where my question comes in, being able to how do I see it that way, because I just took the ball in front of you twice, but one of them's a foul, one's not. Just the consistency, that's all I need.",
+      "start_seconds": 341,
+      "end_seconds": 371,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jamahl Mosley questioned the consistency of the officiating regarding Zion Williamson, pointing out that Zion made the same steal twice but was only called for a foul on one of them.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "NOP",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley questions the consistency of officiating regarding Zion Williamson's defensive plays against Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "06:12",
+      "summary_phrase": "Jaylen Green's defensive impact against Golden State",
+      "names_mentioned": [
+        "Jaylen Green"
+      ],
+      "excerpt": "I thought our guys did a very good job of flying around",
+      "quote": "I thought our guys did a very good job of flying around. And I'll go back to it again, that you have to play that hard night in and night out against a great player and against a great team to give yourself an opportunity to be in a one-point, two-point game.",
+      "start_seconds": 372,
+      "end_seconds": 392,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley credited his team for flying around defensively, emphasizing that playing with that level of intensity is the only way to stay competitive against great teams.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley emphasizes the need for consistent defensive intensity when playing against elite teams.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "08:22",
+      "summary_phrase": "Integrating Jaylen Green into the team takes time",
+      "names_mentioned": [
+        "Jaylen"
+      ],
+      "excerpt": "I coached him at the select team and then obviously seeing him over the years",
+      "quote": "I coached him at the select team and then obviously seeing him over the years and what he's done and what he's capable of doing, knowing his game. And part of it is how does he fit in what we're doing and that to me that takes time. You see what he does tonight and have some practices, have some film sessions, how do we integrate him into what we're doing and how he becomes a part of that is going to be key, but those will be ongoing conversations about how we can get him acclimated, integrated in what we're doing.",
+      "start_seconds": 502,
+      "end_seconds": 541,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley says integrating Jaylen Green into the team will take time. He plans to use upcoming practices and film sessions to help Green get acclimated to the system.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Green"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the ongoing process of integrating Jalen Green into the team's system.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "08:58",
+      "summary_phrase": "The final play for Zion Williamson was a clean look",
+      "names_mentioned": [
+        "Zion"
+      ],
+      "excerpt": "We had gotten downhill three and four times, so it was working",
+      "quote": "We had gotten downhill three and four times, so it was working. They switched the matchup at the end, they put Bassie on him, he started to turn the corner, they bumped it back, he got the shot, he got a clean look. And that's the point of us crashing, we got on the glass, had an opportunity to get it. What's great, we put nobody on the basketball, we're able to get the steal, but that shot is, want the ball in his hands at the end of the game and he had a clean look.",
+      "start_seconds": 538,
+      "end_seconds": 575,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley defended the final play for Zion Williamson, stating he was happy with the look Zion got at the end of the game. He wants the ball in Zion's hands in those moments.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley reflects on the final play of the game and Zion Williamson's last shot attempt.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "QSZX37eCi3M",
+  "url": "https://www.youtube.com/watch?v=QSZX37eCi3M",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-08T05:38:10Z",
+  "duration_seconds": 671,
+  "processed_at": "2026-12-08T06:05:42Z",
+  "run_id": "2026-12-08-overnight",
+  "is_one_off": false
+}

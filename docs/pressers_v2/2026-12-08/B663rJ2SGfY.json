@@ -1,0 +1,360 @@
+{
+  "video_title": "Steve Kerr, Warriors break down thrilling win vs. Pelicans | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Steve Kerr",
+    "Draymond Green",
+    "Brandin Podziemski",
+    "Stephen Curry"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Steve Kerr",
+      "timestamp": "00:04",
+      "summary_phrase": "Steve Kerr on Stephen Curry's incredible performance and impact",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "I don't think there's ever been an athlete who could possibly be more fun to watch",
+      "quote": "I don't know what else to say about Steph, but there's I don't think there's ever been an athlete who could possibly be more fun to watch for the fans. Honestly, the guy's a national treasure. He's such an incredible human being to go along with the the exploits, the shooting, the flow, the grace, the beauty. I'm particularly happy that he played here tonight. It seems like he's missed the New Orleans circuit the last few years. We've had a bunch of back-to-backs where he's missed this game, so I'm happy for the fans here to be able to witness that. I can't imagine anybody being more entertaining than Steph, and it's really fun to coach him.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 7,
+      "social_post": "Steve Kerr on Stephen Curry: I do not think there has ever been an athlete who could possibly be more fun to watch for the fans. Honestly, the guy is a national treasure.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Steve Kerr praises Stephen Curry's performance and impact on fans during the post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "_kaKAY8FeP8",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Steve Kerr",
+      "timestamp": "02:11",
+      "summary_phrase": "Steve Kerr on Stephen Curry's elite conditioning and fitness",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Rick Celebrini"
+      ],
+      "excerpt": "He's one of the best conditioned athletes in the world",
+      "quote": "His conditioning level, his fitness level has always been so elite and probably underrated in a lot of ways. Everyone focuses on the skill, but he's one of the best conditioned athletes in the world. And when he's injured, he and Rick Celebrini are in that gym basically all day getting prepared for the return. And he's put in so much time on the court, in the weight room, in the training room, and our training staff just does an amazing job. There's so much trust between Rick and the staff and our players, and it was beautiful to see him respond and return like that at a moment when we really needed him.",
+      "text_blocks": [],
+      "start_seconds": 131,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Steve Kerr praises Stephen Curry for his elite conditioning and the work he puts in with the training staff to stay ready.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry",
+          "Rick Celebrini"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Steve Kerr discusses Stephen Curry's conditioning and the role of the training staff in his recovery from injury.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "_kaKAY8FeP8",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Steve Kerr",
+      "timestamp": "05:25",
+      "summary_phrase": "Steve Kerr on the decision to start George over Kuminga",
+      "names_mentioned": [
+        "George",
+        "Jonathan Kuminga",
+        "Stephen Curry"
+      ],
+      "excerpt": "We started George just because Jonathan Kuminga had four fouls and we wanted Jonathan Kuminga on the court",
+      "quote": "We started George just because Jonathan Kuminga had four fouls and we wanted Jonathan Kuminga on the court when Steph went off. And so I just told him at halftime, because of the four fouls, we'll bring you off the bench. And like I said, he was having a rough go out there, but that's a great sign for a young player to respond the way he did. Had a couple big putbacks, had some really important plays, good passes, four assists, and stayed with it and made some big plays down the stretch.",
+      "text_blocks": [],
+      "start_seconds": 325,
+      "end_seconds": 361,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Steve Kerr explains the decision to bring Jonathan Kuminga off the bench against the Pelicans due to early foul trouble.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jonathan Kuminga"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Steve Kerr explains the decision to bring Jonathan Kuminga off the bench due to foul trouble.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "_kaKAY8FeP8",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Draymond Green",
+      "timestamp": "09:06",
+      "summary_phrase": "Draymond Green on Stephen Curry's dominant performance",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Jonathan Kuminga"
+      ],
+      "excerpt": "I just think he was dominant the whole game",
+      "quote": "I just think he was dominant the whole game. He was aggressive out the gate. He kept that aggressiveness the entire night. When he needed to score, he scored. Down the stretch, they were sending two at him. He got off the ball fast, got Jonathan Kuminga a couple of buckets cutting. So, it was just all around goat-like performance.",
+      "text_blocks": [],
+      "start_seconds": 546,
+      "end_seconds": 569,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Draymond Green on Stephen Curry after his return: It was just an all around goat like performance.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry",
+          "Jonathan Kuminga"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Draymond Green reflects on Stephen Curry's dominant performance and his playmaking for teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Draymond Green",
+      "timestamp": "10:37",
+      "summary_phrase": "Draymond Green on Stephen Curry's physical strength",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "I also think he's stronger than he's ever been",
+      "quote": "I also think he's stronger than he's ever been. He just continues to get stronger and stronger, which allows him to play through all the contact, which allows him to shoot the ball the way he shoots the ball. Now, not losing legs with the strength, and so the skill level is definitely at an all-time high.",
+      "text_blocks": [],
+      "start_seconds": 637,
+      "end_seconds": 659,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Draymond Green says Stephen Curry is stronger than he has ever been, which allows him to play through contact while maintaining his shooting skill.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Draymond Green comments on Stephen Curry's physical strength and how it aids his performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "15:30",
+      "summary_phrase": "Brandin Podziemski on the team's need to maintain aggression",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "I feel that the other guys lessen their aggression across the board",
+      "quote": "It actually gets me nervous a little bit because I feel that the other guys lessen their aggression across the board. And not an aggressive meaning like just score or anything, but a lot of times we stand there and watch and it hurts us with offensive rebounding and stuff like that. And as much as we all love Steph getting going, which I'm they part of that, like I love seeing Steph succeed, a lot of the games that he does do this in, us other guys we get caught watching a lot. And so for us, I think it's like how do we compliment him and maintaining our aggression, putting force on the rim and in the paint, because then it just makes his job easier.",
+      "text_blocks": [],
+      "start_seconds": 930,
+      "end_seconds": 979,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Brandin Podziemski admits the Warriors sometimes get caught watching Stephen Curry instead of staying aggressive: It actually gets me nervous a little bit because I feel that the other guys lessen their aggression across the board.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandin Podziemski discusses the need for teammates to maintain aggression while playing alongside Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "56gIMw0wm4c",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Stephen Curry",
+      "timestamp": "18:36",
+      "summary_phrase": "Stephen Curry on his confidence returning from injury",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "I was very confident that I could physically go out and get back into the rhythm",
+      "quote": "I talked about it when I saw y'all first, like this is one I could be on my feet pretty early, even though I couldn't go like game speed. But I could get the ball in my hand, get shots up. And then the last seven days, I was saying if you came and saw me workout, you probably wouldn't have known I had anything going on, just because this was the last little bit of healing. So I was very confident that I could physically go out and get back into the rhythm of an NBA game and the actions that I'm used to. Obviously, it's nice to see the ball go in, though.",
+      "text_blocks": [],
+      "start_seconds": 1116,
+      "end_seconds": 1160,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Stephen Curry says he was confident he could return to game speed quickly after his injury because he was able to get shots up throughout his recovery.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry describes his confidence and physical readiness returning to the court after his recent injury.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Js3j2lH1iQE",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Stephen Curry",
+      "timestamp": "23:03",
+      "summary_phrase": "Stephen Curry on the importance of staying healthy to win",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "That's a byproduct of being healthy and understanding that we need to win",
+      "quote": "That's a byproduct of being healthy and understanding that we need to win, and being available is a big part of that. So that's why it was such a tough break to know I was going to miss multiple weeks when I left Houston. And then now it's doing everything I can to stay on the court, and hopefully that leads to 65 games and hopefully that leads to acknowledgments and all that, but that means that I'm available and we're winning. So I'm kind of taking it with that in mind instead of the end of the year.",
+      "text_blocks": [],
+      "start_seconds": 1383,
+      "end_seconds": 1421,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Stephen Curry on his health goals: Being available is a big part of winning. I am doing everything I can to stay on the court.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "HOU"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry emphasizes the importance of staying healthy and available to help the team win games.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Js3j2lH1iQE",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Stephen Curry",
+      "timestamp": "28:16",
+      "summary_phrase": "Stephen Curry on Jordan Poole's growth and role",
+      "names_mentioned": [
+        "Jordan Poole",
+        "Draymond Green"
+      ],
+      "excerpt": "He's going through it in the sense of changing sceneries twice and trying to find his role",
+      "quote": "That's my guy and I know he's going through it in the sense of changing sceneries twice and trying to find his role. But you saw the way he played tonight and the way he's been playing as of late, coming off the bench, giving them a lot of energy, doing, you know, similar things to what he did for us when he was here. So he's got a lot to offer this league and it was a very high, high in coming out of 22 and since then it's been tough for him, but I feel like his energy's in a great place. I feel like he's confident in himself and I want the best for him because he deserves that. He's a great, great dude who just loves the hoop, so I'm hoping that things continue to go his way.",
+      "text_blocks": [],
+      "start_seconds": 1696,
+      "end_seconds": 1751,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Stephen Curry on Jordan Poole: He has got a lot to offer this league. I want the best for him because he deserves that. He is a great dude who just loves the hoop.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jordan Poole"
+        ],
+        "teams": [
+          "GSW",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Stephen Curry shares his thoughts on Jordan Poole's growth and current role in the league.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Js3j2lH1iQE",
+        "rank": 10
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "B663rJ2SGfY",
+  "url": "https://www.youtube.com/watch?v=B663rJ2SGfY",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-08T05:53:33Z",
+  "duration_seconds": 1995,
+  "processed_at": "2026-12-08T06:05:45Z",
+  "run_id": "2026-12-08-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

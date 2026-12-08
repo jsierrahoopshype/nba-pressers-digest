@@ -1,0 +1,356 @@
+{
+  "video_title": "Jalen Green | Pelicans vs. Warriors Postgame Interview 12/7/26",
+  "speakers_seen": [
+    "Jalen Green",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jalen Green",
+      "speakers": [
+        "Unidentified reporter",
+        "Jalen Green"
+      ],
+      "timestamp": "00:28",
+      "summary_phrase": "Jalen Green on the crowd's reception in his first Pelicans game",
+      "names_mentioned": [],
+      "excerpt": "They showed a lot of love when I wasn't on the team too, so now that I'm part",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Jalen, did you hear the crowd cheer their approval when you first got in the game?"
+        },
+        {
+          "speaker": "Jalen Green",
+          "text": "Yeah, I heard it. It was cool. They showed a lot of love. I feel like they showed a lot of love when I wasn't on the team too, so now that I'm part of the team, it felt a little bit more special than when I wasn't."
+        }
+      ],
+      "start_seconds": 28,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Jalen Green on his first game as a Pelican: It felt a little bit more special than when I was not on the team. They showed a lot of love.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Jalen Green discusses the crowd reception during his first game as a member of the New Orleans Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jalen Green",
+      "speakers": [
+        "Unidentified speaker",
+        "Jalen Green"
+      ],
+      "timestamp": "01:08",
+      "summary_phrase": "Jalen Green on adjusting to the team's style of play",
+      "names_mentioned": [],
+      "excerpt": "You really just fit in with what the team is trying to do.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "It looked like that first play, the head coach said it was trying to get settled. It took 10 seconds to kind of know where you're going, but when you got the play by instinct and just off athleticism, you really just fit in with what the team is trying to do."
+        },
+        {
+          "speaker": "Jalen Green",
+          "text": "I mean, for the most part, I feel like the team in the whole is trying to play fast, get up and down the floor. Defense is the main priority, so getting stops and things like that allows us to get our run. I feel like, not only for me, but that's where a lot of guys are at their best."
+        }
+      ],
+      "start_seconds": 68,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jalen Green on the Pelicans style of play: The team is trying to play fast and get up and down the floor. Defense is the main priority.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jalen Green explains his adjustment to the Pelicans style of play and the team's focus on defensive intensity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jalen Green",
+      "speakers": [
+        "Unidentified reporter",
+        "Jalen Green"
+      ],
+      "timestamp": "01:40",
+      "summary_phrase": "Jalen Green on the team's need for better execution",
+      "names_mentioned": [],
+      "excerpt": "We just got to execute, get up a shot.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "This team's kind of struggled in the fourth quarter in games throughout the season. What do you think is going to take for this team to get over that hump?"
+        },
+        {
+          "speaker": "Jalen Green",
+          "text": "Just what I noticed, we just got to execute, get up a shot. It's got to be a good shot. I think towards the end, I think me and Z went flat. It was kind of low, almost to the three-point line. I need to bring it higher, and then it kind of got stagnant after we didn't get the switch. I got to get a better shot than the one I took, obviously, but I feel like just expanding the floor a little bit higher, getting guys lower down, and bringing Z up around near the half-court line will help me and his two-man game. But yeah, just overall, just got to get a shot."
+        }
+      ],
+      "start_seconds": 100,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jalen Green on late game execution: We just got to execute and get up a good shot. I need to bring it higher and it got stagnant after we did not get the switch.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jalen Green analyzes the team's fourth-quarter execution and his two-man game chemistry with Zion Williamson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jalen Green",
+      "speakers": [
+        "Unidentified reporter",
+        "Jalen Green"
+      ],
+      "timestamp": "02:32",
+      "summary_phrase": "Jalen Green on his communication with the coaching staff",
+      "names_mentioned": [],
+      "excerpt": "I didn't know the time I was coming in. DJ actually tapped me.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What was the dialogue like with the coaches heading into this? Did you know how many minutes you were going to play?"
+        },
+        {
+          "speaker": "Jalen Green",
+          "text": "No, I didn't know at all. I didn't know the time I was coming in. DJ actually tapped me. He was like, coming in at four. I said, how you know for sure? He's like, yeah, I just saw it. But yeah, I had no idea, but just made the best of it."
+        }
+      ],
+      "start_seconds": 152,
+      "end_seconds": 181,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Jalen Green on his Pelicans debut minutes: I had no idea when I was coming in. DJ actually tapped me and said coming in at four. I said how do you know for sure. I just made the best of it.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jalen Green describes his lack of prior knowledge regarding his substitution timing during his first game with the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jalen Green",
+      "speakers": [
+        "Unidentified reporter",
+        "Jalen Green"
+      ],
+      "timestamp": "02:58",
+      "summary_phrase": "Jalen Green on the coach's trust in his defensive role",
+      "names_mentioned": [],
+      "excerpt": "I know what his main priorities is on the defensive side, so obviously, got to impact there.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What does he say about the coach having the confidence to just leave you out there at the end of the game and just have you in the most important stretch of it?"
+        },
+        {
+          "speaker": "Jalen Green",
+          "text": "Yeah, that's love. I know what his main priorities is on the defensive side, so obviously, got to impact there. But you know, I think it makes it easier on both of each other's job when I'm making shots and playing defense, and it comes down to the stretch of the game."
+        }
+      ],
+      "start_seconds": 178,
+      "end_seconds": 211,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jalen Green on closing games: I know the coach's main priority is on the defensive side. It makes it easier on both of us when I am making shots and playing defense.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jalen Green discusses the importance of earning the coach's trust to remain on the floor during the final stretch of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jalen Green",
+      "speakers": [
+        "Unidentified reporter",
+        "Jalen Green"
+      ],
+      "timestamp": "03:25",
+      "summary_phrase": "Jalen Green on playing with Zion Williamson",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "He's such a force getting downhill, and I mean, he's willing, he's willing passer.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You played with Zion a lot of times. What was it like playing with Zion tonight for a change?"
+        },
+        {
+          "speaker": "Jalen Green",
+          "text": "Yeah, it's frustrating when you're on the other team and he's driving like that. But when you're on his team, it's great to see and great to be a part of. He's such a force getting downhill, and I mean, he's willing, he's willing passer. He wants to make the right read every time, so hopefully I can help him a lot in the two-man game and he's been another scorer on the wing."
+        }
+      ],
+      "start_seconds": 205,
+      "end_seconds": 241,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Jalen Green on playing with Zion Williamson: It is frustrating when you are on the other team and he is driving like that. But when you are on his team it is great to see.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Green shares his perspective on playing alongside Zion Williamson after previously competing against him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jalen Green",
+      "speakers": [
+        "Unidentified reporter",
+        "Jalen Green"
+      ],
+      "timestamp": "04:02",
+      "summary_phrase": "Jalen Green on the experience of facing Stephen Curry",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "Steph is a legend. There's so many things I could say about Steph.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You've seen Steph play over the years. How much do you appreciate when you get a chance to watch him go up against somebody like that?"
+        },
+        {
+          "speaker": "Jalen Green",
+          "text": "Yeah, Steph is a legend. There's so many things I could say about Steph, but it's just him coming in, it's just greatness right there. So shout out to Steph. He got fresh legs, so I had a feeling he was going to do something like that."
+        }
+      ],
+      "start_seconds": 242,
+      "end_seconds": 270,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Jalen Green on facing Steph Curry: Steph is a legend. There are so many things I could say about him but it is just greatness right there.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "NOP",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Jalen Green reflects on the experience of playing against Stephen Curry following the Pelicans game against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jalen Green",
+      "speakers": [
+        "Unidentified speaker",
+        "Jalen Green"
+      ],
+      "timestamp": "04:36",
+      "summary_phrase": "Jalen Green on returning to his natural position",
+      "names_mentioned": [],
+      "excerpt": "It felt great being back to what I normally do and what I can do.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "First game with a new team, but did it feel a little bit familiar playing, switching back to the two-guard, playing a little bit more off-ball, playing in this team that's preaching defense like the Pelicans are?"
+        },
+        {
+          "speaker": "Jalen Green",
+          "text": "Yeah, that's my natural position. It felt great being back to what I normally do and what I can do."
+        }
+      ],
+      "start_seconds": 276,
+      "end_seconds": 298,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jalen Green on his role with the Pelicans: Switching back to the two guard and playing off ball is my natural position. It felt great being back to what I normally do.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jalen Green comments on returning to his natural position as a two-guard in his debut with the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "PWnLEj5ez_8",
+  "url": "https://www.youtube.com/watch?v=PWnLEj5ez_8",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-08T05:38:14Z",
+  "duration_seconds": 322,
+  "processed_at": "2026-12-08T06:05:45Z",
+  "run_id": "2026-12-08-overnight",
+  "is_one_off": false
+}

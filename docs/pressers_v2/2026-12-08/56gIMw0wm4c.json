@@ -1,0 +1,127 @@
+{
+  "video_title": "Brandin Podziemski analyzes Steph Curry's return to Warriors | NBC Sports Bay Area",
+  "speakers_seen": [
+    "Brandin Podziemski"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "00:22",
+      "summary_phrase": "Brandin Podziemski on the team's need to maintain aggression",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "it actually gets me nervous a little bit because I feel that the other guys lessen their aggression",
+      "quote": "I don't want you to take this the wrong way, but it actually gets me nervous a little bit because I feel that the other guys lessen their aggression across the board. And not an aggressive meaning just score anything, but a lot of times we stand there and watch and it hurts us with offensive rebounding and stuff like that. And as much as we all love Steph getting going, which I'm they part of that, like I love seeing Steph succeed, a lot of the games that he does do this in, us other guys we get caught watching a lot. And so for us, I think it's like how do we complement him and maintaining our aggression, putting force on the rim and in the paint, because then it just makes his job easier.",
+      "text_blocks": [],
+      "start_seconds": 22,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Brandin Podziemski admits he gets nervous when Steph Curry takes over because the rest of the Warriors tend to stand around and watch instead of staying aggressive on the glass and in the paint",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandin Podziemski discusses how the Warriors players need to maintain their own aggression on the court when Stephen Curry is playing well.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "02:05",
+      "summary_phrase": "Brandin Podziemski on his relationship with Jordan Poole",
+      "names_mentioned": [
+        "Jordan"
+      ],
+      "excerpt": "me and Jordan have built a good relationship, obviously both being from Milwaukee.",
+      "quote": "I mean, I think it's cool. Me and Jordan have built a good relationship, obviously both being from Milwaukee. But, you know, it's cool. Obviously things happen, things people do they obviously regret in the past and all you can do is move forward and, you know, live in the given now. And I think both sides, at least from what you're saying, I don't know if they like each other, but it was cool that they showed, you know, respect for one another.",
+      "text_blocks": [],
+      "start_seconds": 125,
+      "end_seconds": 157,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Brandin Podziemski says he has a good relationship with Jordan Poole and believes both sides have moved on from the past to show respect for one another",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jordan Poole"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandin Podziemski reflects on his relationship with Jordan Poole and the importance of moving forward from past events.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "02:33",
+      "summary_phrase": "Brandin Podziemski on Charles Bassey's development and role",
+      "names_mentioned": [
+        "Charles Bassey",
+        "Steph Curry"
+      ],
+      "excerpt": "Charles's touch for a big man is, you know, up there with the best in the league",
+      "quote": "I mean, I think just knowing that they're going to put two people on Steph, pretty much when he touches the ball, just got to play four on three and make good plays. And Charles's touch for a big man is, you know, up there with the best in the league and he's obviously still learning. For me at least, just try to make him feel as comfortable as he can, put him in positions as a point guard to, you know, be successful. It's my job, so just keep hammering that home and giving him the most confidence he can have.",
+      "text_blocks": [],
+      "start_seconds": 153,
+      "end_seconds": 192,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Brandin Podziemski on playing alongside Steph Curry and the need to play four on three when defenses double team him",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry",
+          "Charles Bassey"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandin Podziemski explains his role in facilitating for teammates like Charles Bassey when opponents double-team Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "56gIMw0wm4c",
+  "url": "https://www.youtube.com/watch?v=56gIMw0wm4c",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-08T05:18:33Z",
+  "duration_seconds": 195,
+  "processed_at": "2026-12-08T06:06:25Z",
+  "run_id": "2026-12-08-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

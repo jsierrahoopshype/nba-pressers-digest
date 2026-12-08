@@ -1,0 +1,644 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Post Game vs Charlotte Hornets | December 07, 2026",
+  "speakers_seen": [
+    "Scottie Barnes",
+    "Unidentified speaker",
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Scottie Barnes",
+      "timestamp": "01:05",
+      "summary_phrase": "Scottie Barnes on running sets regardless of defensive coverage",
+      "names_mentioned": [],
+      "excerpt": "I feel like it's just helping our offense. Everyone's been composed, everyone's getting to the spots.",
+      "quote": "We've been continually trying to run our sets, figure out what's working. I think what's most satisfying for me is just us being able to run the sets no matter what the defense is throwing at us, and I feel like it's just helping our offense. Everyone's been composed, everyone's getting to the spots. We've been working on, you know, when double teams happen, hedges, all these different types of coverages, and I just feel like everyone's been in their spots. They've been doing a great job of finding me, being able to give me the ball, and it's been working out.",
+      "verbatim_original_language": "",
+      "start_seconds": 65,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on the Raptors offensive execution: We have been continually trying to run our sets and figure out what is working. It is helping our offense when everyone is composed and getting to their spots.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Scottie Barnes explains how the team is executing offensive sets regardless of the defensive coverage they face.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "13y3E6BajDI",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Scottie Barnes",
+      "timestamp": "02:13",
+      "summary_phrase": "Scottie Barnes on his increased aggression and recognizing mismatches",
+      "names_mentioned": [],
+      "excerpt": "People actually recognize when I have mismatches, when I feel like I have things going.",
+      "quote": "Just the willingness of being able to get to my spot. People actually recognize when I have mismatches, when I feel like I have things going. I feel like sometimes in the past, I would feel like I have a mismatch but sometimes they'll go to the other side or stuff like that. But everyone's just recognizing those mismatches and me being in my spots, and when I do get to my spots, everyone, you know, ready to crash, get on the rebounds. Everyone's just in the right spot. My mind is put pressure on the rim, put pressure on the defense, and then whatever shot I take after that, I'm just going to live with the results.",
+      "verbatim_original_language": "",
+      "start_seconds": 133,
+      "end_seconds": 178,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on his mindset: My mind is put pressure on the rim, put pressure on the defense, and then whatever shot I take after that, I am just going to live with the results.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes discusses his increased aggression and how his teammates are better at recognizing when he has a mismatch.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "13y3E6BajDI",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Scottie Barnes",
+      "timestamp": "03:11",
+      "summary_phrase": "Scottie Barnes on manipulating the game through screens",
+      "names_mentioned": [],
+      "excerpt": "A lot of great players today, they manipulate the game.",
+      "quote": "Manipulating the game. I feel like a lot of great players today, they manipulate the game. So just keep trying to find certain guys, and then quick being in the action, you know, teams are trying to stay connected to him or go over screens, and they don't really want a small guard on me. So just being able to manipulate the game and just finding out different spots where I can attack or different coverages. I think second, third quarter in the game, I was playing at the top of the key and we were manipulating through that area, just finding ways.",
+      "verbatim_original_language": "",
+      "start_seconds": 191,
+      "end_seconds": 231,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on his role: I feel like a lot of great players today, they manipulate the game. Just being able to manipulate the game and finding out different spots where I can attack.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes describes his approach to manipulating the game through screening and finding open spots on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "13y3E6BajDI",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Scottie Barnes",
+      "timestamp": "04:08",
+      "summary_phrase": "Scottie Barnes on his areas for continued development",
+      "names_mentioned": [],
+      "excerpt": "It's always room for development. I could be better on both ends of the floor.",
+      "quote": "It's always room for development. I could be better on both ends of the floor. You know, playmaker a little more, rebound a little more, play better defense. I can grow in all areas.",
+      "verbatim_original_language": "",
+      "start_seconds": 248,
+      "end_seconds": 261,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on his growth: It is always room for development. I could be better on both ends of the floor. Playmaker a little more, rebound a little more, play better defense. I can grow in all areas.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes reflects on his need to continue developing his playmaking, rebounding, and defensive skills.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "13y3E6BajDI",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Scottie Barnes",
+      "timestamp": "04:46",
+      "summary_phrase": "Scottie Barnes on his lack of expectations for his performance",
+      "names_mentioned": [],
+      "excerpt": "I really have no expectations. I'm just so focused on being in the moment.",
+      "quote": "I really have no expectations. I'm just so focused on being in the moment. We have a game today, I'm just focused on this game. I'm not really focused on, I don't know if I'm going to go crazy or I might play bad. I'm just playing the game, trying to win. And that's where my mindset is at. How can we win the basketball game? How can I affect on both ends of the floor? How can I be aggressive? How can I help my teammates? How can I motivate and inspire my teammates as well when they're out there on the floor? So how can I build people's confidence? That's what's going through my head.",
+      "verbatim_original_language": "",
+      "start_seconds": 286,
+      "end_seconds": 331,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on his approach: I really have no expectations. I am just so focused on being in the moment. I am not really focused on, I do not know if I am going to go crazy or I might play bad. I am just playing the game.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes explains his mindset of focusing on the present moment and winning rather than setting performance expectations.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "13y3E6BajDI",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Scottie Barnes",
+      "timestamp": "05:46",
+      "summary_phrase": "Scottie Barnes on focusing on winning and his inner circle",
+      "names_mentioned": [
+        "Jamal"
+      ],
+      "excerpt": "All I'm trying to do is just trying to focus on winning basketball games.",
+      "quote": "I'm just really focused on our circle, but shout out to Jamal. These guys, my family, those are the only people, my friends, you know, the only opinions I really care about. All I'm trying to do is just trying to focus on winning basketball games, and once we start winning basketball games, I think I'll be happier with what's going on in our situation. But you know, I'm just trying to be grateful for the moment right now.",
+      "verbatim_original_language": "",
+      "start_seconds": 346,
+      "end_seconds": 376,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Scottie Barnes on his inner circle: I am just really focused on our circle. These guys, my family, those are the only people, my friends, the only opinions I really care about.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes emphasizes that he only values the opinions of his inner circle and remains focused on winning games.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "13y3E6BajDI",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Scottie Barnes",
+      "timestamp": "07:00",
+      "summary_phrase": "Scottie Barnes on his need to attack the rim more",
+      "names_mentioned": [
+        "Jakob"
+      ],
+      "excerpt": "I just got to keep going to the rim more. Once I go to the rim more, obviously the bigs are going to help.",
+      "quote": "I don't know. I think my playmaking kind of went down a bit, but that's just I just got to keep going to the rim more. Once I go to the rim more, obviously the bigs are going to help, I find my shooters from there, find Jakob more. So, but I'm just in a mindset of how can I be aggressive right now, and I feel like that's just going to keep bringing, they start sending doubles, it's just going to help my teammates out. You know, they're going to start making shots, be able to create more closeouts. I think we need to create more closeouts as a team, and it's just going to keep building for more and more.",
+      "verbatim_original_language": "",
+      "start_seconds": 420,
+      "end_seconds": 467,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on his aggression: I just got to keep going to the rim more. Once I go to the rim more, obviously the bigs are going to help, I find my shooters from there.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jakob Poeltl"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes discusses his need to attack the rim more frequently to create opportunities for himself and teammates like Jakob Poeltl.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "13y3E6BajDI",
+        "rank": 7
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Scottie Barnes",
+      "timestamp": "08:02",
+      "summary_phrase": "Scottie Barnes on his awareness of the franchise record",
+      "names_mentioned": [],
+      "excerpt": "I just remember looking up at 38, like third quarter. Other than that, I was just in a groove.",
+      "quote": "I don't really know. I just remember looking up at 38, like third quarter. Other than that, I was just in a groove. Once I hit like the step-through left-hand float, I think I was just like in a groove after that point and everything was just flowing, going the right way. After that point, I was just going.",
+      "verbatim_original_language": "",
+      "start_seconds": 482,
+      "end_seconds": 505,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Scottie Barnes on his scoring groove: Once I hit that step through left hand float, I think I was just in a groove after that point and everything was just flowing, going the right way.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes describes entering a flow state during the game after hitting a specific step-through float shot.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Scottie Barnes",
+      "timestamp": "08:45",
+      "summary_phrase": "Scottie Barnes on the frustration of missing free throws",
+      "names_mentioned": [],
+      "excerpt": "Free throw did hurt. I ain't going to lie. That definitely hurt.",
+      "quote": "It was a great scoring night for sure. I definitely wanted to get the franchise record. Free throw did hurt. I ain't going to lie. That definitely hurt. It kind of hurt me from, stopped me from celebrating how I wanted to. But like I said, I just got to be grateful for the moment. It was a great night.",
+      "verbatim_original_language": "",
+      "start_seconds": 525,
+      "end_seconds": 548,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Scottie Barnes on missing out on the franchise record: I definitely wanted to get the franchise record. Free throw did hurt. I ain't going to lie. That definitely hurt. It kind of stopped me from celebrating how I wanted to.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes expresses disappointment about missing a free throw that prevented him from achieving a franchise record.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "13y3E6BajDI",
+        "rank": 8
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Scottie Barnes",
+      "timestamp": "09:10",
+      "summary_phrase": "Scottie Barnes on his first time selling a call",
+      "names_mentioned": [],
+      "excerpt": "That was the first time I, you know, really sold a call.",
+      "quote": "Yeah, that was the first time I, you know, really sold a call. I'm not really trying to sell calls, you know, I'm trying to play through all the physicality that's going out there. But yeah, that was the first time I really tried to sell a call, and I tried to get those two free throws.",
+      "verbatim_original_language": "",
+      "start_seconds": 550,
+      "end_seconds": 572,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 9,
+      "social_post": "Scottie Barnes admits to flopping: That was the first time I really sold a call. I am not really trying to sell calls, I am trying to play through all the physicality, but I tried to get those two free throws.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes admits that he attempted to sell a foul call for the first time to secure free throws.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "13y3E6BajDI",
+        "rank": 9
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "10:18",
+      "summary_phrase": "Coach on Scottie Barnes' impressive work ethic and growth",
+      "names_mentioned": [
+        "Scottie"
+      ],
+      "excerpt": "This is not the best Scottie that you're going to see as well.",
+      "quote": "No, I expected more. And this is not the best Scottie that you're going to see as well. It's just when you see his tenacity and the way he works and the way how he's figuring out the game, it's impressive. And he's, you know, I'm about to make a call of what we're going to run on offense, he's already trying to orchestrate the same thing. Like it's, he's thinking the game really, really well, you know, and when he's efficient like he was tonight, makes everybody's life easier.",
+      "verbatim_original_language": "",
+      "start_seconds": 618,
+      "end_seconds": 653,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Raptors coach on Scottie Barnes: This is not the best Scottie that you are going to see as well. It is just when you see his tenacity and the way he works and the way how he is figuring out the game, it is impressive.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "The coach praises Scottie Barnes for his high basketball IQ and ability to orchestrate the offense efficiently.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "lCcK0mnZ_ZY",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 12,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "11:04",
+      "summary_phrase": "Coach on the relationship between confidence and hard work",
+      "names_mentioned": [
+        "Scottie"
+      ],
+      "excerpt": "Confidence comes from work and he's been putting a lot of work.",
+      "quote": "Confidence comes from work and he's been putting a lot of work, you know. If you go back to our, you know, first time that we met for media day, you know, I said that we're going to see different type of Scottie this year just because I saw that he had amazing summer. How much he work put in on his body and how stronger he got and, you know, working on his run finishes, mid-range shots, playmaking, you know, it's, and then at the same time he's doing so much for us on defensive side of the ball as well.",
+      "verbatim_original_language": "",
+      "start_seconds": 664,
+      "end_seconds": 703,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Raptors coach on Scottie Barnes: Confidence comes from work and he has been putting a lot of work in. I said we were going to see a different type of Scottie this year just because I saw that he had an amazing summer.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "The coach attributes Scottie Barnes' confidence to the significant work he put in during the summer on his body and skill set.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "lCcK0mnZ_ZY",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 13,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "12:12",
+      "summary_phrase": "Coach on the value of Scottie Barnes' screening",
+      "names_mentioned": [
+        "Jamal",
+        "Elijah",
+        "Jameson Bill"
+      ],
+      "excerpt": "We see a lot of value when he's screening. It's a hard decision for defense to make.",
+      "quote": "We see a lot of value when he's screening. It's a hard decision for defense to make, you know. If they're going to be switching, now he can take advantage in the post-ups if they're staring in the coverage. We have guys that are aggressive, they can touch the paint and playmake from there. It also creates a window there when guys are attacking that we can find him in the short roll for his mid-range shots there as well. It's something that we're working on pretty much every day, you know. I think that also guards are doing really good job, whoever is in pick-and-roll with him. Today, you know, Jamal and Quick especially, but also today we saw Elijah in those situations and we saw Jameson Bill in those situations as well. It's really their patience to wait for a screen and, you know, to force defense to, you know, to adjust to that.",
+      "verbatim_original_language": "",
+      "start_seconds": 732,
+      "end_seconds": 792,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Raptors coach on offensive strategy: We see a lot of value when Scottie is screening. It is a hard decision for the defense to make. If they are going to be switching, now he can take advantage in the post ups.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Jamal Shead",
+          "Immanuel Quickley",
+          "Elijah Fisher",
+          "Jameson Bill"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "The coach explains the tactical value of Scottie Barnes' screening and the patience shown by teammates in pick-and-roll situations.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "lCcK0mnZ_ZY",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 14,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "13:15",
+      "summary_phrase": "Coach on Scottie Barnes' focus on winning over stats",
+      "names_mentioned": [
+        "Scottie"
+      ],
+      "excerpt": "If you ask Scottie, you know, would he sign up to have 25 and to win the game.",
+      "quote": "Because it's about winning, you know. 54 points, that's impressive. But if you ask Scottie, you know, would he sign up to have 25 and to win the game, he's going to sign up for 25 every night and to win the game. Because that's the most important thing for him, and he trusts his teammates as well, you know. He, you know, make the right play, you know. Back in the day, he was the rookie and he was a young player and he was standing in certain spots on the floor, the ball might not be coming to him, you know. But now when he has that ball in his hands, he has that obligation to trust his teammates and make the right plays and he's doing great job with that.",
+      "verbatim_original_language": "",
+      "start_seconds": 795,
+      "end_seconds": 846,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Raptors coach on Scottie Barnes: 54 points, that is impressive. But if you ask Scottie, would he sign up to have 25 and to win the game, he is going to sign up for 25 every night and to win the game.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "The coach highlights Scottie Barnes' commitment to winning over individual statistics and his growing trust in his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "lCcK0mnZ_ZY",
+        "rank": 4
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 15,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "14:08",
+      "summary_phrase": "Coach on constantly challenging Scottie Barnes to improve",
+      "names_mentioned": [
+        "Scottie"
+      ],
+      "excerpt": "It's constantly talking about the standard, you know, and there is no perfect player.",
+      "quote": "It's constantly talking about the standard, you know, and there is no perfect player, there is no perfect performance, there is always room for improvement. And Scottie recognizes that and then he challenges himself like he does not need a pep talk from me to to keep pushing him forward. He's doing great job himself with that.",
+      "verbatim_original_language": "",
+      "start_seconds": 848,
+      "end_seconds": 870,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Raptors coach on coaching Scottie Barnes: It is constantly talking about the standard. There is no perfect player, there is no perfect performance, there is always room for improvement.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "The coach notes that Scottie Barnes is self-motivated and constantly challenges himself to improve without needing external pep talks.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "lCcK0mnZ_ZY",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 16,
+      "speaker": "Unidentified speaker",
+      "timestamp": "14:32",
+      "summary_phrase": "Coach on areas for Scottie Barnes to improve",
+      "names_mentioned": [],
+      "excerpt": "Couple of those decisions, I thought that he could on some on those opportunities.",
+      "quote": "Couple of those decisions, I thought that he could on some on those opportunities that he had that he could go all the way to the rim. Couple of those could be better passes, angle of screen on some of those. There is always, there is always bunch of stuff that you can work on and improve.",
+      "verbatim_original_language": "",
+      "start_seconds": 872,
+      "end_seconds": 894,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Raptors coach on areas for improvement: Couple of those decisions, I thought that he could on some on those opportunities that he had that he could go all the way to the rim. Couple of those could be better passes.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "The coach identifies specific areas for Scottie Barnes to improve, including decision-making at the rim and screen angles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Unidentified speaker",
+      "timestamp": "15:13",
+      "summary_phrase": "Coach on the team's chemistry and taking games one by one",
+      "names_mentioned": [
+        "Yak"
+      ],
+      "excerpt": "We are just taking one game at the time and we're trying to play up to standard.",
+      "quote": "We are just taking one game at the time and we're trying to play up to standard and we're trying to improve and we're trying to win every single game. And it's super important that he's playing at this level now and it's also great to see that his teammates they are happy for him and they play around him and off of him. I think we're creating really good chemistry off of each other on the court there, you know. Yak tonight with 18 points and and 10 rebounds, majority of those came off of, you know, his drives and or double teams and, you know, opening opening up a lot for Yak there as well.",
+      "verbatim_original_language": "",
+      "start_seconds": 913,
+      "end_seconds": 958,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Raptors coach on team chemistry: We are just taking one game at the time. It is great to see that his teammates they are happy for him and they play around him and off of him.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Jakob Poeltl"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "The coach discusses the team's chemistry and how Scottie Barnes' playmaking creates scoring opportunities for Jakob Poeltl.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "15:56",
+      "summary_phrase": "Coach on Scottie Barnes' physical development and availability",
+      "names_mentioned": [
+        "Scottie"
+      ],
+      "excerpt": "He's definitely picking up a lot of, you know, we talked about him in the summer.",
+      "quote": "He is, he's definitely picking up a lot of, you know, we talked about him in the summer that that he needed to get healthy and available and he did outstanding job with his body to to get him in the season that he's going to be available and playing. And now he's, you know, he's catching up. You guys were pretty hard on him, not not they been you, but some guys were really hard on him early in the season, but I I told you, he's putting the work in and he's going to catch up. So I guess we're there right now.",
+      "verbatim_original_language": "",
+      "start_seconds": 956,
+      "end_seconds": 989,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Raptors coach on Scottie Barnes: You guys were pretty hard on him early in the season, but I told you, he is putting the work in and he is going to catch up. So I guess we are there right now.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "The coach commends Scottie Barnes for his physical development and dedication to staying healthy and available for the team.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "lCcK0mnZ_ZY",
+        "rank": 6
+      },
+      "speaker_source": "single-speaker video"
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "3G7pP-EY75w",
+  "url": "https://www.youtube.com/watch?v=3G7pP-EY75w",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-08T05:33:58Z",
+  "duration_seconds": 989,
+  "processed_at": "2026-12-08T06:06:11Z",
+  "run_id": "2026-12-08-overnight",
+  "is_one_off": false
+}
