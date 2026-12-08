@@ -206,13 +206,21 @@
       ],
       "_comment": "Jorge, Dec 1 2026: the Warriors' own channel posts pressers titled with 'media' or as 'Stephen Curry on His Injury, Return to Play Timeline | Nov. 29, 2026' (ends with a date), which the global presser words missed.",
       "include_title_patterns": [
-        "\\|\\s*[A-Z][a-z]{2,4}\\.?\\s+\\d{1,2},\\s+20\\d\\d\\s*$"
+        "\\|\\s*[A-Z][a-z]{2,4}\\.?\\s+\\d{1,2},\\s+20\\d\\d\\s*$",
+        "\\b(on (his|her|their|the|being|what|how|why)|recaps?|breaks? down|discuss(es)?|reflects? on|explains?|addresses|reacts? to|previews?)\\b"
+      ],
+      "_comment_dec8": "Jorge, Dec 8 2026: still no Warriors pressers. Their presser titles mostly carry no date and no presser word ('Stephen Curry on His 47 Point Masterpiece vs. Pelicans', 'Steve Kerr Recaps Warriors Win Over Celtics', 'Gui Santos & Yaxel Lendeborg Break Down Buzzer Beater vs. Clippers'), so the second pattern catches '<name> on his / recaps / breaks down ...'. Plays of the Week, Snapshots and Warriors Way are never pressers.",
+      "exclude_title_keywords": [
+        "plays of the week",
+        "snapshots",
+        "warriors way"
       ]
     },
     {
       "team": "Golden State Warriors",
       "channel_id": "UCrGfdyiKjLQXk1vB5xkNv1Q",
-      "active": true,
+      "active": false,
+      "_comment_dec8": "Jorge, Dec 8 2026: turned off. He doesn't want the NBC Sports Bay Area Warriors videos, only the Warriors' own pressers. The Kings entry on this same NBC channel is untouched.",
       "third_party": true,
       "source_name": "NBC Sports Bay Area & California",
       "title_must_include": [
