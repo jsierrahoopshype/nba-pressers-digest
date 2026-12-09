@@ -1,0 +1,316 @@
+{
+  "video_title": "Victor Wembanyama on Physical Win and Moving On To NBA Cup Finals",
+  "speakers_seen": [
+    "Victor Wembanyama"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "00:16",
+      "summary_phrase": "Victor Wembanyama on the team's physical win and turnovers",
+      "names_mentioned": [],
+      "excerpt": "Nice win, solid I would say. 12 turnovers, I think I had like three non-live ball, three get-back turnovers.",
+      "quote": "Nice win, solid I would say. 12 turnovers, I think I had like three non-live ball, three get-back turnovers. That's a solid win, good physicality, good rotations. It's a good sign, let's hope we stay healthy for the finals.",
+      "text_blocks": [],
+      "start_seconds": 16,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on the Spurs win over the physicality and rotations: That is a solid win, good physicality, good rotations. It is a good sign, let us hope we stay healthy for the finals.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama reflects on the team's performance and physical play following a win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "00:47",
+      "summary_phrase": "Wembanyama on the significance of reaching the NBA Cup Finals",
+      "names_mentioned": [],
+      "excerpt": "It really shows at what point we are in the season. It's a great sign actually.",
+      "quote": "It really shows at what point we are in the season. It means we are doing good. It's a great sign actually. And of course, we want to win it. It's also a revenge for us.",
+      "text_blocks": [],
+      "start_seconds": 47,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on reaching the NBA Cup Finals: It really shows at what point we are in the season. It means we are doing good. It is a great sign actually. And of course, we want to win it. It is also a revenge for us.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama discusses the significance of reaching the NBA Cup Finals.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "01:17",
+      "summary_phrase": "Wembanyama on playing in smaller college arenas",
+      "names_mentioned": [],
+      "excerpt": "I've played in smaller arenas a lot growing up. 9,000 is big for a number of fans.",
+      "quote": "I've played in smaller arenas a lot growing up. 9,000 is big for a number of fans. My last year in France we were playing in 3,000-seat arenas. It's going to be fun, hopefully it's a rocket.",
+      "text_blocks": [],
+      "start_seconds": 77,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on playing in smaller college arenas: I have played in smaller arenas a lot growing up. 9,000 is big for a number of fans. My last year in France we were playing in 3,000 seat arenas. It is going to be fun.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama shares his perspective on playing in smaller arena environments.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "01:44",
+      "summary_phrase": "Wembanyama on the importance of a strong start",
+      "names_mentioned": [],
+      "excerpt": "That's all you want from the start, you know. Gives us a good lead and then we got to sustain it.",
+      "quote": "That's all you want from the start, you know. Gives us a good lead and then we got to sustain it.",
+      "text_blocks": [],
+      "start_seconds": 104,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 1,
+      "social_post": "Victor Wembanyama on the importance of a strong start: That is all you want from the start, you know. Gives us a good lead and then we got to sustain it.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama emphasizes the importance of establishing a strong lead early in games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "01:52",
+      "summary_phrase": "Wembanyama on the motivation of the NBA Cup Finals",
+      "names_mentioned": [],
+      "excerpt": "It's a great motivation. It's a historic venue, apparently historic.",
+      "quote": "It's a great motivation. It's a historic venue, apparently historic. Much more petite than the ones in the G League. I have to see how it's going to happen.",
+      "verbatim_original_language": "C'est une grande motivation. C'est une salle historique, apparemment historique. Beaucoup plus petite que celles de la G League. J'ai hâte de voir comment ça va se passer.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on the NBA Cup Finals venue: It is a great motivation. It is a historic venue, apparently historic. Much more petite than the ones in the G League. I have to see how it is going to happen.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama comments on the motivation provided by the upcoming NBA Cup Finals venue.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "02:42",
+      "summary_phrase": "Wembanyama on Dylan Windler's health",
+      "names_mentioned": [
+        "Dylan Windler"
+      ],
+      "excerpt": "It looks like he's doing good, so we're going to keep our fingers crossed.",
+      "quote": "It looks like he's doing good, so we're going to keep our fingers crossed and pray for these guys to be healthy.",
+      "text_blocks": [],
+      "start_seconds": 162,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama provides a brief update on Dylan Windler: It looks like he is doing good, so we are going to keep our fingers crossed and pray for these guys to be healthy.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dylan Windler"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Victor Wembanyama provides an update on the health status of teammate Dylan Windler.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "03:17",
+      "summary_phrase": "Wembanyama on the experience of the opposing team",
+      "names_mentioned": [],
+      "excerpt": "It's still an experienced team who is used to high-stakes games, so their season vents.",
+      "quote": "It's still an experienced team who is used to high-stakes games, so their season vents. We obviously respect them, and you know, it's the finals, it's going to be fun.",
+      "text_blocks": [],
+      "start_seconds": 197,
+      "end_seconds": 209,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on the upcoming finals matchup: It is still an experienced team who is used to high stakes games. We obviously respect them, and you know, it is the finals, it is going to be fun.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama discusses the experience level of their upcoming opponent in the finals.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "03:43",
+      "summary_phrase": "Wembanyama on physical play and protecting himself",
+      "names_mentioned": [],
+      "excerpt": "Sometimes you shouldn't brace against that kind of guy. He's very strong and heavy.",
+      "quote": "Sometimes you shouldn't brace against that kind of guy. He's very strong and heavy. When you see the guy is going to foul you, sometimes you shouldn't brace, but I think I protected myself pretty well.",
+      "text_blocks": [],
+      "start_seconds": 223,
+      "end_seconds": 237,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Victor Wembanyama on protecting himself against physical defenders: Sometimes you should not brace against that kind of guy. He is very strong and heavy. When you see the guy is going to foul you, I think I protected myself pretty well.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama explains his approach to handling physical contact and protecting himself during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "04:17",
+      "summary_phrase": "Wembanyama on Brian Wright's team building",
+      "names_mentioned": [
+        "Brian Wright"
+      ],
+      "excerpt": "I think it's part of the way Brian Wright built that team. It's a huge part of culture.",
+      "quote": "I think it's part of the way Brian Wright built that team. It's a huge part of culture and our role models. It's not like none of us were here 15, 20 years ago, but we are inspired by this and we know how things are done in this organization.",
+      "text_blocks": [],
+      "start_seconds": 257,
+      "end_seconds": 276,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on the Spurs culture: It is part of the way Brian Wright built that team. It is a huge part of culture and our role models. We are inspired by this and we know how things are done in this organization.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brian Wright"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama credits general manager Brian Wright for building the team's culture.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "05:03",
+      "summary_phrase": "Wembanyama on continuity and his own identity",
+      "names_mentioned": [
+        "Brian Wright"
+      ],
+      "excerpt": "Obviously there was this idea of continuity with what has been done before.",
+      "quote": "Obviously there was this idea of continuity with what has been done before. But we also know that we're not the same and we have to do this with our touch and with my touch. Because to have strong identity, you can't play a role. You can get inspired and learn from the greats, but you have to also be yourself. The organization trusts me long-term, very long-term, and they also trust the person that I am, so all the discussions with Brian Wright were on this topic.",
+      "text_blocks": [],
+      "start_seconds": 303,
+      "end_seconds": 337,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Victor Wembanyama on his identity in San Antonio: To have strong identity, you cannot play a role. You can get inspired and learn from the greats, but you have to also be yourself. The organization trusts me long term.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brian Wright"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama discusses the organization's long-term trust in him and his conversations with Brian Wright.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "-WtuKkIcNoU",
+  "url": "https://www.youtube.com/watch?v=-WtuKkIcNoU",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-09T06:58:41Z",
+  "duration_seconds": 342,
+  "processed_at": "2026-12-09T07:34:46Z",
+  "run_id": "2026-12-09-overnight",
+  "is_one_off": false
+}

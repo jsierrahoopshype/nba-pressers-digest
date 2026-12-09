@@ -1,0 +1,211 @@
+{
+  "video_title": "Tuomas Iisalo Press Conference | Grizzlies vs. Spurs",
+  "speakers_seen": [
+    "Tuomas Iisalo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "01:05",
+      "summary_phrase": "Tuomas Iisalo on the team's struggles against the Spurs' half-court offense",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "a big issue for us was the half-court offense, especially in the Wembanyama minutes",
+      "quote": "A big issue for us was the half-court offense, especially in the Wembanyama minutes. That's not really new in this league, but we couldn't really crack it tonight. When we had chances to make a run and got it to single digits a couple of times, that one last push was missing.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo says the Grizzlies struggled to crack the Spurs half court defense tonight especially during the Wembanyama minutes noting that the final push was missing when they had chances to make a run",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo discusses the challenges his team faced against the Spurs half-court offense during their recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "02:04",
+      "summary_phrase": "Tuomas Iisalo on the value of playing a young, talented team",
+      "names_mentioned": [],
+      "excerpt": "we thought this was so valuable for us overall, not just because we're playing a very good team",
+      "quote": "We thought this was so valuable for us overall, not just because we're playing a very good team that's also a young team and already established in the league, but more so for the opportunity to go through the growing pains. The moment was big for us, and guys were focused, guys had a really high effort, but what came out, the actual process wasn't sound enough.",
+      "text_blocks": [],
+      "start_seconds": 124,
+      "end_seconds": 150,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo says playing a young and established team like the Spurs was a valuable experience for his group to go through growing pains even if the process was not sound enough tonight",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo reflects on the value of the game against the Spurs as a learning opportunity for his young team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "04:05",
+      "summary_phrase": "Tuomas Iisalo on Zach Edey's early foul trouble",
+      "names_mentioned": [
+        "Zach Edey",
+        "Victor Wembanyama"
+      ],
+      "excerpt": "Zach can play better than he did today, but he's always such a force in the middle",
+      "quote": "Zach can play better than he did today, but he's always such a force in the middle, especially defensively. I look at it, he played 19 minutes, he's minus-seven, and I feel like he still has a lot of room for improvement once he gets his rhythm down. On the other side, Wembanyama was rolling and then we made some adjustments also defensively and I think Zach felt more comfortable after this.",
+      "text_blocks": [],
+      "start_seconds": 245,
+      "end_seconds": 273,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo on Zach Edey after his foul trouble tonight Zach can play better than he did today but he is always such a force in the middle and has a lot of room for improvement once he gets his rhythm down",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach Edey",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "MEM",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo evaluates Zach Edey's performance and defensive adjustments made against Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "07:24",
+      "summary_phrase": "Tuomas Iisalo on Scotty Pippen Jr.'s debut and energy",
+      "names_mentioned": [
+        "Scotty Pippen Jr."
+      ],
+      "excerpt": "it was great to see Scotty out there, we really needed him and he brought us energy",
+      "quote": "It was great to see Scotty out there, we really needed him and he brought us a lot of energy on the defensive end, jump-started our transition game. Scotty is a very important guy, not just for the games but also for his overall affect. Always super positive and very talkative, has a fun way of trolling other guys, coaches, and players, but in a playful manner. He's somebody that really unites, and we have such a focused and serious group that I think guys like him are incredibly valuable for the collective.",
+      "text_blocks": [],
+      "start_seconds": 444,
+      "end_seconds": 480,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Tuomas Iisalo praises Scotty Pippen Jr for bringing energy and being a positive presence saying he has a fun way of trolling teammates and coaches which is incredibly valuable for their serious group",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scotty Pippen Jr."
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tuomas Iisalo praises the energy and impact of Scotty Pippen Jr. following his debut.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "09:05",
+      "summary_phrase": "Tuomas Iisalo on Victor Wembanyama's unique skill set",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "he has the runway to be the best player ever and for a long time",
+      "quote": "He's not even generational talent is not the right word. He has the runway to be the best player ever and for a long time. The answers, whatever they are, they might be still in the future, they might be in skill development phase. He's a tremendous pick-and-roll defender, so if you put him into actions, he's the best pick-and-roll defender in the era that it's been tracked in the league, but also he's very good at roaming off of other guys and still covering a lot of space.",
+      "text_blocks": [],
+      "start_seconds": 545,
+      "end_seconds": 579,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 8,
+      "social_post": "Tuomas Iisalo on Victor Wembanyama He has the runway to be the best player ever and for a long time He is the best pick and roll defender in the era that it has been tracked in the league",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "MEM",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo offers a high assessment of Victor Wembanyama's defensive capabilities and potential.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "11:01",
+      "summary_phrase": "Tuomas Iisalo on the difficulty of maintaining consistent effort",
+      "names_mentioned": [],
+      "excerpt": "it is incredibly difficult, it's very simple, but it's not easy",
+      "quote": "If we come out every night and we play together and we play hard, we're halfway there. And then that will be enough on a lot of nights. It is incredibly difficult, it's very simple, but it's not easy. And then the other part of playing better and better, that's a continuous process why you keep these two other factors, you keep adding and you keep improving.",
+      "text_blocks": [],
+      "start_seconds": 661,
+      "end_seconds": 687,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo on the challenge of consistency If we come out every night and we play together and we play hard we are halfway there It is incredibly difficult it is very simple but it is not easy",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo discusses the difficulty of maintaining consistent effort and team play throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "0ewK_3iZpZo",
+  "url": "https://www.youtube.com/watch?v=0ewK_3iZpZo",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-09T07:21:48Z",
+  "duration_seconds": 948,
+  "processed_at": "2026-12-09T07:34:46Z",
+  "run_id": "2026-12-09-overnight",
+  "is_one_off": false
+}

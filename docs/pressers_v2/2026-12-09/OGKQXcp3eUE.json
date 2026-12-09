@@ -1,0 +1,178 @@
+{
+  "video_title": "Cedric Coward Press Conference | Grizzlies vs. Spurs",
+  "speakers_seen": [
+    "Cedric Coward"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cedric Coward",
+      "timestamp": "00:37",
+      "summary_phrase": "Cedric Coward on the intensity of the Grizzlies' playoff-like atmosphere",
+      "names_mentioned": [],
+      "excerpt": "It's like a playoff atmosphere. Some of us have experience with it, others don't.",
+      "quote": "It's like a playoff atmosphere. Some of us have experience with it, others don't, myself included. But at the end of the day, it's just basketball. Whether the game was a playoff game or a cup game to go to the championship, you have to approach it the same way. We should have started off faster, and there are so many things we could have done better. We didn't play anywhere near our best game.",
+      "text_blocks": [],
+      "start_seconds": 37,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cedric Coward on the Grizzlies loss to the Spurs: We should have started off faster and we did not play anywhere near our best game.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Cedric Coward discusses the intensity of the game environment during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cedric Coward",
+      "timestamp": "01:46",
+      "summary_phrase": "Cedric Coward on the Grizzlies' roster depth and next-man-up mentality",
+      "names_mentioned": [
+        "Dylan Harper"
+      ],
+      "excerpt": "They lost Dylan Harper and that's a huge part of their team, but they find a way.",
+      "quote": "It's important to get our bodies right. We had a couple of guys questionable until we played, and we have some guys out. I'm not going to sit here and say we didn't have our full team. They lost Dylan Harper and that's a huge part of their team, but they find a way to make it work, and we find a way to make it work. It's just next-man-up mentality, and understanding that we have to play our game.",
+      "text_blocks": [],
+      "start_seconds": 106,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Cedric Coward on the Grizzlies approach to injuries and roster depth: It is just next man up mentality and understanding that we have to play our game.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dylan Harper"
+        ],
+        "teams": [
+          "MEM",
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Cedric Coward addresses the team's injury situation and the impact of Dylan Harper being sidelined.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cedric Coward",
+      "timestamp": "02:48",
+      "summary_phrase": "Cedric Coward on the Spurs as the standard for the league",
+      "names_mentioned": [],
+      "excerpt": "They are the standard. If you play any team that makes the finals, they're the standard.",
+      "quote": "They just came off a finals run. They are the second-best team apparently from last year, but they are the standard. If you play any team that makes the finals, they're the standard. We go into every game with confidence, no matter if we're playing the Spurs, Thunder, or Pistons. We go into every game with confidence because that's what you're supposed to do. We really believe in ourselves and what we're able to do.",
+      "text_blocks": [],
+      "start_seconds": 168,
+      "end_seconds": 197,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Cedric Coward says the Spurs are the standard for the league: If you play any team that makes the finals they are the standard.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "SAS",
+          "OKC",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Cedric Coward talks about the confidence the team maintains when facing high-level opponents like the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cedric Coward",
+      "timestamp": "04:06",
+      "summary_phrase": "Cedric Coward on the value of playing high-level competition early",
+      "names_mentioned": [
+        "Dylan Harper"
+      ],
+      "excerpt": "Getting games like that are valuable lessons. They teach you what your team is made of.",
+      "quote": "Getting games like that are valuable lessons. They teach you what your team is made of, and they teach you how you can get better from whatever mistakes you make. They have one of the best players in the world, especially at protecting the rim. Trying to navigate him, as well as navigating their dynamic guards, and our own navigation—we have some guys in new, worse spots, doing a couple of things differently depending on how teams are guarding us. Every starter except Dylan Harper played 30-plus minutes, and that's typical, but that's playoff basketball.",
+      "text_blocks": [],
+      "start_seconds": 246,
+      "end_seconds": 283,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cedric Coward on the challenge of facing the Spurs defense: Trying to navigate their rim protection as well as their dynamic guards is a valuable lesson.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dylan Harper"
+        ],
+        "teams": [
+          "MEM",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Cedric Coward reflects on the lessons learned from playing against a high-level opponent like the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cedric Coward",
+      "timestamp": "05:22",
+      "summary_phrase": "Cedric Coward on learning from early-season turnovers and defensive pressure",
+      "names_mentioned": [],
+      "excerpt": "The lesson for me in the Portland game was to just be myself and not take any margin.",
+      "quote": "The lesson for me in the Portland game was to just be myself and not take any margin for error, because I started out that game with turnovers and didn't shoot the ball particularly well at all, really. I didn't play my game, especially in the first half. It shouldn't take a whole half for me to play my game. Today, shots weren't falling as well as I would hope, but it's another thing you're learning from whatever is being thrown at you. You can be guarded by three, four different guys in one possession with them switching, and they have the reigning Defensive Player of the Year in protecting the rim. It's just finding ways that you can use your advantages, and I also have to take care of the ball.",
+      "text_blocks": [],
+      "start_seconds": 322,
+      "end_seconds": 373,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Cedric Coward reflects on his recent struggles: The lesson for me was to just be myself and not take any margin for error. I have to take care of the ball.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Cedric Coward discusses his personal performance and the challenges of playing against a team with a strong defensive presence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "OGKQXcp3eUE",
+  "url": "https://www.youtube.com/watch?v=OGKQXcp3eUE",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-09T07:23:47Z",
+  "duration_seconds": 427,
+  "processed_at": "2026-12-09T07:34:33Z",
+  "run_id": "2026-12-09-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,271 @@
+{
+  "video_title": "Stephon Castle on Looking Ahead to NBA Cup Championship and Finishing the Job",
+  "speakers_seen": [
+    "Stephon Castle"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Stephon Castle",
+      "timestamp": "00:30",
+      "summary_phrase": "Stephon Castle on the mindset needed for the NBA Cup",
+      "names_mentioned": [],
+      "excerpt": "I don't think it means much unless we take care of business.",
+      "quote": "I don't think it means much unless we take care of business. Honestly, we were in the same position last year and we let the game get away from us and obviously we didn't win. So, I think coming in with that mindset with something still to prove and understanding that it's a really good team on the other end. I mean, yeah, obviously this is one step closer towards our goal, but I don't think we've done much yet.",
+      "text_blocks": [],
+      "start_seconds": 30,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Stephon Castle says the Spurs are not satisfied with their current position in the NBA Cup: I don't think it means much unless we take care of business. We haven't done much yet.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle discusses the team's mindset heading into the NBA Cup championship game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Stephon Castle",
+      "timestamp": "01:43",
+      "summary_phrase": "Stephon Castle on his improved confidence shooting late-game threes",
+      "names_mentioned": [],
+      "excerpt": "I feel pretty confident shooting the ball.",
+      "quote": "I feel there's definitely a shift in the confidence with those. I feel overall, though, I wouldn't say just late game. I think overall throughout the game, especially when I get my feet right, get my footwork right, I feel pretty confident shooting the ball.",
+      "text_blocks": [],
+      "start_seconds": 103,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Stephon Castle on his shooting development: I feel there is definitely a shift in the confidence with those late game threes. When I get my feet right and my footwork right I feel pretty confident shooting the ball.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle reflects on his increased confidence when shooting three-pointers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Stephon Castle",
+      "timestamp": "02:16",
+      "summary_phrase": "Stephon Castle on his work with teammates to improve shooting",
+      "names_mentioned": [
+        "Jeremy Sochan"
+      ],
+      "excerpt": "Just not trying to overcoach myself. Just trying to stay consistent with my footwork.",
+      "quote": "Just not trying to overcoach myself. Just trying to stay consistent with my footwork. And most times when I'm ready to shoot and I'm active with my feet, usually I feel pretty good shooting the ball. So, just trying to do reps with everything feeling the same exact way.",
+      "text_blocks": [],
+      "start_seconds": 136,
+      "end_seconds": 155,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Stephon Castle on his shooting process: Just not trying to overcoach myself. Just trying to stay consistent with my footwork and do reps with everything feeling the same exact way.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle explains his focus on consistent footwork to improve his shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Stephon Castle",
+      "timestamp": "02:50",
+      "summary_phrase": "Stephon Castle on the team's ability to step up against physical opponents",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I feel like no matter who we play against, our guys usually tend to step up.",
+      "quote": "I feel like we've shown over and over again, when it's a big game like that and there's a lot of adversity, I feel like no matter who we play against, our guys usually tend to step up in different ways. Everybody doesn't always have a good shooting night or Victor doesn't grab 25 rebounds every single night, but I feel like every time there's a big game, everybody steps up in some way.",
+      "text_blocks": [],
+      "start_seconds": 170,
+      "end_seconds": 198,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Stephon Castle says the Spurs have proven they can handle adversity in big games: No matter who we play against our guys usually tend to step up in different ways.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephon Castle discusses how the team steps up during big games and mentions Victor Wembanyama's rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Stephon Castle",
+      "timestamp": "03:29",
+      "summary_phrase": "Stephon Castle on the team's growth and maturity since last year",
+      "names_mentioned": [],
+      "excerpt": "I feel like everybody is aware how good we are now.",
+      "quote": "I see a difference. I think the biggest difference is what our team is, is that I feel like everybody is aware how good we are now. And I feel like teams' approach is a lot different than it was a year ago. That means that we have to be on our stuff even more. We expect a lot more from guys on our team, knowing what we did last year, knowing how good our team is, and how connected we are.",
+      "text_blocks": [],
+      "start_seconds": 209,
+      "end_seconds": 241,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Stephon Castle on the Spurs' growth: The biggest difference is that everybody is aware how good we are now. Teams' approach is a lot different than it was a year ago.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle describes the team's growth and increased awareness of their potential compared to last season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Stephon Castle",
+      "timestamp": "04:40",
+      "summary_phrase": "Stephon Castle on the upcoming matchup against the Boston Celtics",
+      "names_mentioned": [
+        "Joe Mazzulla"
+      ],
+      "excerpt": "They're a really good team, well-coached by Joe.",
+      "quote": "They're a really good team, well-coached by Joe. I know they're going to be ready to play. I tried to watch most of their game today. They went up pretty early, Atlanta fought back, and they regained the lead right back. So, their guys are playing well and I think our guys are playing well too, so I think it'll be a fun one.",
+      "text_blocks": [],
+      "start_seconds": 280,
+      "end_seconds": 305,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Stephon Castle on facing the Celtics: They are a really good team and well coached. Their guys are playing well and our guys are playing well too so I think it will be a fun one.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Mazzulla"
+        ],
+        "teams": [
+          "SAS",
+          "BOS",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Stephon Castle previews the upcoming game against the Boston Celtics and praises their coaching.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Stephon Castle",
+      "timestamp": "05:27",
+      "summary_phrase": "Stephon Castle on the impact of Victor Wembanyama's aggressive starts",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "When he gets out to a start like that, it puts the defense in panic mode.",
+      "quote": "I think it opens up pretty much everybody's game. Teams already have to worry about Victor so much, whether he's got it going or not. So, when he gets out to a start like that, it puts the defense in panic mode. Everybody starts loading up to him. That's when guys get open shots, we get cuts, we get wide-open dunks, and that's really when the floodgates open for us. So, obviously he's the head of the snake, so when he sets the tone like that, it sets the tone for everybody for the rest of the game.",
+      "text_blocks": [],
+      "start_seconds": 327,
+      "end_seconds": 365,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Stephon Castle on Victor Wembanyama's impact: When he gets out to a start like that it puts the defense in panic mode. He is the head of the snake so when he sets the tone like that it sets the tone for everybody.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephon Castle explains how Victor Wembanyama's aggressive play creates opportunities for the rest of the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Stephon Castle",
+      "timestamp": "06:07",
+      "summary_phrase": "Stephon Castle on Victor Wembanyama's consistent high-level performance",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "Him putting up 35, 40 is starting to become a norm.",
+      "quote": "I mean, we've seen him make those kind of plays day in and day out, and I mean, like I said, it's starting to become a norm. Him putting up 35, 40 is starting to become a norm, which is crazy to say, but I think that's just who he is, honestly.",
+      "text_blocks": [],
+      "start_seconds": 367,
+      "end_seconds": 387,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Stephon Castle on Victor Wembanyama's scoring: Him putting up 35 or 40 is starting to become a norm which is crazy to say but I think that is just who he is.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephon Castle comments on Victor Wembanyama's ability to consistently put up high scoring numbers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "Tn-h6O_ibC0",
+  "url": "https://www.youtube.com/watch?v=Tn-h6O_ibC0",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-09T06:55:35Z",
+  "duration_seconds": 428,
+  "processed_at": "2026-12-09T07:34:47Z",
+  "run_id": "2026-12-09-overnight",
+  "is_one_off": false
+}
