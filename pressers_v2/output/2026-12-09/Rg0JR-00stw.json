@@ -1,0 +1,448 @@
+{
+  "video_title": "Lakers Practice Interview 2026-27 Season: Coach JJ Redick, Jake LaRavia, Sandro Mamukelashvili",
+  "speakers_seen": [
+    "JJ Redick",
+    "Jake LaRavia",
+    "Sandro Mamukelashvili"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "JJ Redick",
+      "timestamp": "00:00",
+      "summary_phrase": "JJ Redick on managing Luka Doncic and Anthony Davis's injuries",
+      "names_mentioned": [
+        "Luka Doncic",
+        "Anthony Davis"
+      ],
+      "excerpt": "he was off his feet today again with the contusion",
+      "quote": "Luka was off his feet today again with the contusion. Anthony Davis was off as well. He had a little soreness after the game in that heel. And then Kyrie was not with us today. He has an excused absence for personal reasons. He will be back in LA tonight.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 19,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "JJ Redick provides injury updates for the Lakers. Luka Doncic is out with a contusion, Anthony Davis is dealing with heel soreness, and Kyrie Irving has an excused absence for personal reasons.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic",
+          "Anthony Davis",
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Coach JJ Redick provides injury updates on Luka Doncic, Anthony Davis, and Kyrie Irving during a practice interview.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "01:03",
+      "summary_phrase": "JJ Redick on prioritizing pocket decision-making over shooting drills",
+      "names_mentioned": [
+        "Luka Doncic",
+        "Anthony Davis"
+      ],
+      "excerpt": "a lot of the stuff we needed to work on was pocket decision-making versus shots",
+      "quote": "A lot of the stuff we needed to work on was pocket decision-making versus shots. Luka and Anthony Davis are not going to be the guys that are making those decisions. So getting to simulate that live in three-on-three and four-on-four settings was really good for us.",
+      "text_blocks": [],
+      "start_seconds": 63,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JJ Redick says the Lakers are focusing on pocket decision making in practice, noting that Luka Doncic and Anthony Davis are not the primary players tasked with those specific reads.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic",
+          "Anthony Davis"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick explains the focus of practice drills regarding decision-making for players other than Luka Doncic and Anthony Davis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "JJ Redick",
+      "timestamp": "02:21",
+      "summary_phrase": "JJ Redick on his long-standing relationship with Bob Myers",
+      "names_mentioned": [
+        "Bob Myers"
+      ],
+      "excerpt": "I have known Bob for 12, 13 years now going back to the Clippers days",
+      "quote": "I have known Bob for 12, 13 years now going back to the Clippers days. He was gracious enough to come on my podcast at some point when we were doing our leadership series. So we have kept in contact. And then obviously working at ESPN, there were dialogues there. We have talked a few times since everything got announced in August.",
+      "text_blocks": [],
+      "start_seconds": 141,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "JJ Redick discusses his long history with Bob Myers, noting they have kept in contact since his time at ESPN and throughout his transition to the Lakers.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bob Myers"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses his long-standing professional relationship and communication with Bob Myers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "JJ Redick",
+      "timestamp": "03:00",
+      "summary_phrase": "JJ Redick on the consistency of his coaching philosophy",
+      "names_mentioned": [],
+      "excerpt": "the day-to-day work, culture building, decision-making, nothing's changed",
+      "quote": "The day-to-day work, culture building, decision-making, nothing's changed. It's the same as it was in year one, year two, year three.",
+      "text_blocks": [],
+      "start_seconds": 180,
+      "end_seconds": 188,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "JJ Redick says his coaching philosophy regarding culture building and decision making has remained consistent since he started his career.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick reflects on the consistency of his coaching philosophy and daily operations since he began his tenure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "JJ Redick",
+      "timestamp": "04:51",
+      "summary_phrase": "JJ Redick on his early evaluation of Austin Reaves as an All-Star",
+      "names_mentioned": [
+        "Austin Reaves"
+      ],
+      "excerpt": "I thought he had the ability to be an All-Star",
+      "quote": "Our first conversation was, I thought he had the ability to be an All-Star. Then he came to our summer league that year for a few days. He still says it's the first workout I did with him, he still says it's the hardest workout he's ever done in his life. I thought it was a B-minus workout in terms of difficulty, but everybody has different standards.",
+      "text_blocks": [],
+      "start_seconds": 291,
+      "end_seconds": 317,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "JJ Redick recalls his first workout with Austin Reaves, claiming Reaves still calls it the hardest workout of his life. Redick jokingly adds he thought it was only a B minus in terms of difficulty.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Austin Reaves"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick shares his early impressions of Austin Reaves and their first workout together.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "JJ Redick",
+      "timestamp": "06:15",
+      "summary_phrase": "JJ Redick on the necessity of calmness for successful playmaking",
+      "names_mentioned": [],
+      "excerpt": "you have to be calm and you have to be willing to make the hard passes",
+      "quote": "I think you have to be calm and you have to be willing to make the hard passes. You cannot have any hesitation. The window on get-in plays is so small and they happen so quickly. So that sense of calmness and being able to have conviction in your decision-making is really important.",
+      "text_blocks": [],
+      "start_seconds": 375,
+      "end_seconds": 395,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JJ Redick emphasizes the importance of calmness and conviction for his players, noting that the window for making the right play is extremely small.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick emphasizes the importance of calmness and conviction when making plays on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jake LaRavia",
+      "timestamp": "08:15",
+      "summary_phrase": "Jake LaRavia on his daily writing routine as a mental tool",
+      "names_mentioned": [],
+      "excerpt": "it's just a way for me to get my thoughts on paper",
+      "quote": "It's just a way for me to get my thoughts on paper and a way for me to lock in before the game and get what I want out there.",
+      "text_blocks": [],
+      "start_seconds": 495,
+      "end_seconds": 507,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Jake LaRavia shares his mental preparation routine, revealing he uses writing to get his thoughts on paper and lock in before games.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jake LaRavia explains his personal mental preparation routine involving writing before games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jake LaRavia",
+      "timestamp": "09:30",
+      "summary_phrase": "Jake LaRavia on the team's potential despite recent losses",
+      "names_mentioned": [],
+      "excerpt": "this team has what it takes I think to be a really, really good team",
+      "quote": "This team has what it takes I think to be a really, really good team. And I think we all know that. And I think this road trip showed that, regardless of the outcome.",
+      "text_blocks": [],
+      "start_seconds": 570,
+      "end_seconds": 583,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jake LaRavia remains confident in the Lakers despite recent losses, stating that the team has what it takes to be really good.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jake LaRavia expresses confidence in the team's potential following a recent road trip.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jake LaRavia",
+      "timestamp": "10:14",
+      "summary_phrase": "Jake LaRavia on the team's need for better transition defense",
+      "names_mentioned": [],
+      "excerpt": "we just need to work on our transition defense, which really just is communication and effort",
+      "quote": "We just need to work on our transition defense, which really just is communication and effort, and then finishing possessions, which again is just like finding bodies and making sure that we're rebounding. And a lot of times it's tough when we have lineups that walk's not in, so we just need to do a better job of just being more physical.",
+      "text_blocks": [],
+      "start_seconds": 614,
+      "end_seconds": 638,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jake LaRavia says the Lakers need to improve their transition defense, citing a need for better communication, effort, and physicality when finishing possessions.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jake LaRavia identifies areas for improvement, specifically transition defense and rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Sandro Mamukelashvili",
+      "timestamp": "12:10",
+      "summary_phrase": "Sandro Mamukelashvili on the value of competitive practice sessions",
+      "names_mentioned": [],
+      "excerpt": "it was actually like very competitive, it was fun",
+      "quote": "It was actually like very competitive, it was fun. When you get better, so it was really good. We had stations, then we had against coaches, then one-on-one, three-on-three, so it was actually like very competitive, it was fun.",
+      "text_blocks": [],
+      "start_seconds": 730,
+      "end_seconds": 745,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Sandro Mamukelashvili describes the intensity of recent Lakers practice sessions, highlighting the competitive nature of their one on one and three on three drills.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Sandro Mamukelashvili describes the competitive nature of the team's recent practice session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Sandro Mamukelashvili",
+      "timestamp": "13:33",
+      "summary_phrase": "Sandro Mamukelashvili on learning from close losses",
+      "names_mentioned": [],
+      "excerpt": "if you lose by like a point or two, like then you can learn something from it",
+      "quote": "Winning is great, that's what we want to do. We want to win as much games as possible. But like going against San Antonio, going against Houston, even the ones where we kind of come out with a win, it was a great lesson. If you lose by like a point or two, like then you can learn something from it, where you messed up, where you could have done better.",
+      "text_blocks": [],
+      "start_seconds": 813,
+      "end_seconds": 840,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Sandro Mamukelashvili says the team is using close losses as a learning experience to identify where they can improve execution.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL",
+          "SAS",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Sandro Mamukelashvili discusses the value of learning from close games against opponents like San Antonio and Houston.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Sandro Mamukelashvili",
+      "timestamp": "14:39",
+      "summary_phrase": "Sandro Mamukelashvili on maintaining confidence in his shot",
+      "names_mentioned": [],
+      "excerpt": "I just got to keep believing in it and keep shooting it",
+      "quote": "I just got to keep believing in it and keep shooting it. I'm sure that stretch is coming where I'm going to get hot and I'm going to knock down a few of those. So, you know, just got to stay with it, not too low, not too high, just level-headed and just keep going.",
+      "text_blocks": [],
+      "start_seconds": 879,
+      "end_seconds": 900,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Sandro Mamukelashvili remains confident in his shooting despite recent struggles, saying he is staying level headed and waiting for his rhythm to return.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Sandro Mamukelashvili talks about maintaining confidence in his shooting despite recent struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Sandro Mamukelashvili",
+      "timestamp": "15:08",
+      "summary_phrase": "Sandro Mamukelashvili on the importance of team resilience",
+      "names_mentioned": [],
+      "excerpt": "resiliency, you know, that was one of my main words always when I play basketball",
+      "quote": "Resiliency, you know, that was one of my main words always when I play basketball, just stay resilient, no matter what's happening. First thing I learned is the belief the group has in me, and that's amazing to have, especially when you come to a new team.",
+      "text_blocks": [],
+      "start_seconds": 908,
+      "end_seconds": 926,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Sandro Mamukelashvili credits the belief his new teammates have in him as a major factor in his transition to the Lakers.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Sandro Mamukelashvili highlights the importance of resilience and feeling supported by his new teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Sandro Mamukelashvili",
+      "timestamp": "16:08",
+      "summary_phrase": "Sandro Mamukelashvili on the team's depth and collective responsibility",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "he gets like double team almost every possession",
+      "quote": "You want to be an impactful player when you out there. He gets like double team almost every possession, so you want to be the guy who can make a play, make a right play, knock down the shot. The great thing about we're so deep, everybody can do it. It's a next-man-up mentality, everybody's always ready, everybody's locked in, dialed in.",
+      "text_blocks": [],
+      "start_seconds": 968,
+      "end_seconds": 992,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Sandro Mamukelashvili praises the depth of the Lakers roster, noting that the team relies on a next man up mentality to handle defensive pressure.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Sandro Mamukelashvili discusses the team's depth and the collective responsibility to step up when teammates are double-teamed.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "Rg0JR-00stw",
+  "url": "https://www.youtube.com/watch?v=Rg0JR-00stw",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-09T00:56:41Z",
+  "duration_seconds": 1012,
+  "processed_at": "2026-12-09T01:35:14Z",
+  "run_id": "2026-12-09-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

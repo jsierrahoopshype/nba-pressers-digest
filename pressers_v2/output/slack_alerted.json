@@ -2859,5 +2859,22 @@
    "slot_date": "2026-12-01"
   }
  },
- "pending": {}
+ "pending": {
+  "Rg0JR-00stw": {
+   "channel": "Los Angeles Lakers",
+   "clip_count": 14,
+   "content_type": "presser",
+   "date": "2026-12-09",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T01:35:14Z",
+   "run_id": "2026-12-09-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-09",
+   "speaker": "JJ Redick",
+   "title": "Lakers Practice Interview 2026-27 Season: Coach JJ Redick, Jake LaRavia, Sandro Mamukelashvili",
+   "top_quote": "Luka was off his feet today again with the contusion. Anthony Davis was off as well. He had a little soreness after the game in that heel. And then Kyrie was not with us today. He has an excused absence for personal reasons. He will be back in LA tonight.",
+   "video_id": "Rg0JR-00stw"
+  }
+ }
 }
