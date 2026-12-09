@@ -1,0 +1,219 @@
+{
+  "video_title": "“I Play The Same Regardless.” | Terrence Shannon Jr Practice Sound | 12.08.26",
+  "speakers_seen": [
+    "Terrence Shannon Jr"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Terrence Shannon Jr",
+      "timestamp": "00:19",
+      "summary_phrase": "Terrence Shannon Jr on the Timberwolves' defensive emphasis on contesting shots",
+      "names_mentioned": [],
+      "excerpt": "we need to contest shots more. We had a very low rate at contesting shots",
+      "quote": "Going into the season, coach emphasized that we need to contest shots more. We had a very low rate at contesting shots at the end of possessions. We play good defense, but it wouldn't be a shot contest, so I feel like we really locked in on that and we're doing a better job this year.",
+      "verbatim_original_language": "",
+      "start_seconds": 19,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Terrence Shannon Jr says the Timberwolves have made a major point of emphasis on contesting shots this season after struggling to finish defensive possessions last year",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Terrence Shannon Jr discusses the team's defensive focus on contesting shots as emphasized by the coaching staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Terrence Shannon Jr",
+      "timestamp": "01:07",
+      "summary_phrase": "Terrence Shannon Jr on his personal defensive improvement and attention to detail",
+      "names_mentioned": [],
+      "excerpt": "I feel like I've always been a pretty good defender. I just was lacking certain habits",
+      "quote": "Defensively, I feel like I've always been a pretty good defender. I just was lacking certain habits on the defensive end my first couple years in the NBA. Just playing closer attention to detail, knowing the scouting report better, studying more, watching for more film, and just putting in work, just shooting, just reps.",
+      "verbatim_original_language": "",
+      "start_seconds": 67,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Terrence Shannon Jr credits his defensive growth to better habits and film study saying he is paying closer attention to the scouting report and putting in the work",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Terrence Shannon Jr explains how he has improved his defensive habits through film study and attention to detail.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Terrence Shannon Jr",
+      "timestamp": "01:46",
+      "summary_phrase": "Terrence Shannon Jr on maintaining his game regardless of team availability",
+      "names_mentioned": [],
+      "excerpt": "I play the same regardless, whether everyone's here or whether everyone's not here",
+      "quote": "I feel like the way that I play, I play the same regardless, whether everyone's here or whether everyone's not here. I feel like my game translates as well, it meshes with anyone. It's not something that I think about. I just try to live day by day and I can't wait for everyone to come back and we all be full strength.",
+      "verbatim_original_language": "",
+      "start_seconds": 106,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Terrence Shannon Jr on his role while teammates are out I play the same regardless whether everyone is here or not My game meshes with anyone",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Terrence Shannon Jr reflects on his ability to maintain his style of play regardless of the team's current roster availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Terrence Shannon Jr",
+      "timestamp": "02:46",
+      "summary_phrase": "Terrence Shannon Jr on the importance of coaching staff telling players the truth",
+      "names_mentioned": [],
+      "excerpt": "just telling me the truth. I feel like that's the best way a player can get better",
+      "quote": "Just telling me the truth. I feel like that's the best way a player can get better is if they're told the truth, knowing exactly what they need to work on and how they can help the team win.",
+      "verbatim_original_language": "",
+      "start_seconds": 166,
+      "end_seconds": 181,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Terrence Shannon Jr says the best way for a player to improve is for the coaching staff to tell them the truth about what they need to work on to help the team win",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Terrence Shannon Jr discusses the importance of receiving honest feedback from the coaching staff to facilitate player growth.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Terrence Shannon Jr",
+      "timestamp": "03:10",
+      "summary_phrase": "Terrence Shannon Jr on his development through film study with coaches",
+      "names_mentioned": [
+        "See Hines"
+      ],
+      "excerpt": "See Hines, that's my PD coach. We watch film together, and I also watch film on myself",
+      "quote": "See Hines, that's my PD coach. We watch film together, and I also watch film on myself. I will say my first couple years, I didn't watch much NBA basketball, but now I watch a lot of NBA basketball now, like other teams, how other guys play, other teams are guarding other players, and I feel like that gets you better and it slows the game down for you.",
+      "verbatim_original_language": "",
+      "start_seconds": 190,
+      "end_seconds": 217,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Terrence Shannon Jr says he is watching much more NBA basketball now compared to his first few years in the league which has helped slow the game down for him",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Terrence Shannon Jr describes his development process, which includes watching film with his player development coach.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Terrence Shannon Jr",
+      "timestamp": "05:14",
+      "summary_phrase": "Terrence Shannon Jr on accepting hard truths from coaching staff",
+      "names_mentioned": [],
+      "excerpt": "Sometimes the truth ain't going to be good, you might not like it, but I like it",
+      "quote": "Sometimes the truth ain't going to be good, you might not like it, but I like it all the time because it'll get me better. I feel like if you're told the truth, that's the only way to get better. If someone's just lying to you and kissing your butt all the time, you ain't going to get better like that.",
+      "verbatim_original_language": "",
+      "start_seconds": 314,
+      "end_seconds": 337,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Terrence Shannon Jr on coaching feedback If someone is just lying to you and kissing your butt all the time you are not going to get better",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Terrence Shannon Jr emphasizes his preference for receiving direct and honest criticism from coaches to improve his performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Terrence Shannon Jr",
+      "timestamp": "07:26",
+      "summary_phrase": "Terrence Shannon Jr on improving his defensive readiness and rebounding",
+      "names_mentioned": [],
+      "excerpt": "my readiness off the ball, messing up sometimes on the, not messing up but like letting guys get",
+      "quote": "Just my readiness off the ball, not messing up but like letting guys get to their strong hand sometimes, you know, rebounding that I can do a better job with now as well. Just little things.",
+      "verbatim_original_language": "",
+      "start_seconds": 446,
+      "end_seconds": 460,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Terrence Shannon Jr is focused on cleaning up the little things defensively including his readiness off the ball and improving his rebounding",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Terrence Shannon Jr identifies specific areas for personal improvement, including off-ball defensive readiness and rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "wT2ZcqbroYY",
+  "url": "https://www.youtube.com/watch?v=wT2ZcqbroYY",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-08T19:38:56Z",
+  "duration_seconds": 490,
+  "processed_at": "2026-12-09T00:42:09Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false
+}

@@ -1,0 +1,193 @@
+{
+  "video_title": "Cavs Practice | James Harden Media Availability | 12.08.2026",
+  "speakers_seen": [
+    "James Harden"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "James Harden",
+      "timestamp": "00:06",
+      "summary_phrase": "James Harden on his leadership style during the team's struggles",
+      "names_mentioned": [],
+      "excerpt": "Still got to have freedom, still got to let guys be able to play basketball without overthinking.",
+      "quote": "Overcommunicating. Teach, but not overteach. Still got to have freedom, still got to let guys be able to play basketball without overthinking. So just picking and choosing when to pick my spots and when to say something. But I think for all of us, it's just getting back to the basics, finding the fundamentals of both ends of basketball, for consistent periods of time.",
+      "verbatim_original_language": "",
+      "start_seconds": 6,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "James Harden on his leadership approach during the current slump: Overcommunicating, teaching without overteaching, and finding the fundamentals of basketball for consistent periods of time.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "James Harden discusses his leadership approach and the importance of returning to basketball fundamentals during the team's recent struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "James Harden",
+      "timestamp": "00:44",
+      "summary_phrase": "James Harden on the team's need for versatility and protection",
+      "names_mentioned": [],
+      "excerpt": "Mentally, just versatility and rim protection, offensively, you know, finishing around the rim, knocking down threes.",
+      "quote": "Mentally, just versatility and rim protection, offensively, you know, finishing around the rim, knocking down threes. You know, another one of our playmakers. Whenever that time comes for him to be able to come back, we're all over-excited for that.",
+      "verbatim_original_language": "",
+      "start_seconds": 44,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "James Harden says the team is excited for the return of their injured big man, noting the need for his versatility, rim protection, and playmaking ability.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "James Harden discusses the team's need for versatility and rim protection while expressing excitement for an injured teammate's eventual return.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "James Harden",
+      "timestamp": "01:19",
+      "summary_phrase": "James Harden on the team's lack of consistency and defensive errors",
+      "names_mentioned": [],
+      "excerpt": "I think our room for error isn't great at all. And when your room for error isn't great, you got to be really good.",
+      "quote": "I think our room for error isn't great at all. And when your room for error isn't great, you got to be really good at what you do every single possession. And we do it sometimes, and sometimes we don't. And you can see it. So, I think the most important thing is working on our consistency on those things. And once we do that, then we'll be in a great place.",
+      "verbatim_original_language": "",
+      "start_seconds": 79,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "James Harden admits the team has a small margin for error right now: Our room for error is not great at all and we have to be really good at what we do every single possession.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "James Harden addresses the team's lack of consistency and the need to execute better on every possession.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "James Harden",
+      "timestamp": "02:05",
+      "summary_phrase": "James Harden on the impact of having a big man return",
+      "names_mentioned": [],
+      "excerpt": "Having a big to facilitate and handle the ball, get comfortable in that role, and being able to get to the rim.",
+      "quote": "Having a big to facilitate and handle the ball, get comfortable in that role, and being able to get to the rim and finish as well. So, I can use a different dynamic that we've been missing these last 11, 12 games.",
+      "verbatim_original_language": "",
+      "start_seconds": 125,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "James Harden says the team has been missing a specific dynamic over the last 12 games and expects the return of their big man to help facilitate and finish at the rim.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "James Harden explains the tactical impact of missing a big man who can facilitate and handle the ball over the last 12 games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "James Harden",
+      "timestamp": "03:00",
+      "summary_phrase": "James Harden on the team's early season slump",
+      "names_mentioned": [],
+      "excerpt": "What happens when, you know, we start off 16 and 2 and then go on a slump in the middle of the season.",
+      "quote": "What happens when, you know, we start off 16 and 2 and then go on a slump in the middle of the season. It's basketball, it's a sport. Everything isn't going to be perfect. So of course we're not happy with our record and it's a little frustrating, but the only job we have as professionals is to figure it out and do our job and try to be better every single day.",
+      "verbatim_original_language": "",
+      "start_seconds": 180,
+      "end_seconds": 208,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "James Harden on the team's mid-season slump: It is basketball, everything is not going to be perfect. We are not happy with our record, but our job is to figure it out and be better every single day.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "James Harden reflects on the team's recent slump following a strong start to the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "James Harden",
+      "timestamp": "04:35",
+      "summary_phrase": "James Harden on the importance of team pace and understanding roles",
+      "names_mentioned": [],
+      "excerpt": "Understanding everybody on the floor understanding what the job is, and the job is on the court that specific possession.",
+      "quote": "Understanding everybody on the floor understanding what the job is, and the job is on the court that specific possession. It might be three, four possessions, it might be an entire quarter, it might be an entire game. But understanding what the job is and everybody's on the same page and doing it. It doesn't have to be super, super fast, but everybody's on the same page is the most important thing.",
+      "verbatim_original_language": "",
+      "start_seconds": 275,
+      "end_seconds": 303,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "James Harden emphasizes the importance of team cohesion: Understanding what the job is on every specific possession and making sure everybody is on the same page is the most important thing.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "James Harden emphasizes the importance of team cohesion and understanding individual roles on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "m-9oGRaCE3c",
+  "url": "https://www.youtube.com/watch?v=m-9oGRaCE3c",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-08T19:08:16Z",
+  "duration_seconds": 336,
+  "processed_at": "2026-12-09T00:42:40Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false
+}

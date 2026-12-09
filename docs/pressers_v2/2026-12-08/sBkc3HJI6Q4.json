@@ -1,0 +1,367 @@
+{
+  "video_title": "PRACTICE SOUND: COACH SWEENEY, ANTHONY BLACK & DESMOND BANE PRESENTED BY SAS",
+  "speakers_seen": [
+    "Coach Jamahl Mosley",
+    "Anthony Black",
+    "Wendell Carter Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Jamahl Mosley",
+      "speakers": [
+        "Unidentified reporter",
+        "Coach Jamahl Mosley"
+      ],
+      "timestamp": "00:09",
+      "summary_phrase": "Coach Mosley on Franz Wagner's recent Eastern Conference Player of the Week honor",
+      "names_mentioned": [
+        "Franz Wagner"
+      ],
+      "excerpt": "Franz Wagner has been phenomenal all year and I think him getting recognized is well deserved.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Franz Wagner named Player of the Week. Just how impressed are you with the way that he's playing and continuing to elevate his game week by week?"
+        },
+        {
+          "speaker": "Coach Jamahl Mosley",
+          "text": "Impressed is an understatement. He has been phenomenal all year and I think him getting recognized for how well he's playing is well deserved. It also speaks to how we're playing as a team. Individual honors are because of your production and the team success. The way guys are playing, those guys should all take some pride in him being recognized."
+        }
+      ],
+      "start_seconds": 9,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Coach Jamahl Mosley on Franz Wagner winning Player of the Week: Impressed is an understatement. He has been phenomenal all year and I think him getting recognized for how well he is playing is well deserved.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Franz Wagner"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Jamahl Mosley reacts to Franz Wagner being named the Eastern Conference Player of the Week.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Jamahl Mosley",
+      "speakers": [
+        "Unidentified reporter",
+        "Coach Jamahl Mosley"
+      ],
+      "timestamp": "01:06",
+      "summary_phrase": "Coach Mosley on maintaining team confidence and consistent habits",
+      "names_mentioned": [],
+      "excerpt": "It's important to not lose sight of why you have that confidence. It's the habits.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Regardless of the result, how have the guys responded to the way you guys have been playing the past four or five games?"
+        },
+        {
+          "speaker": "Coach Jamahl Mosley",
+          "text": "Pretty well. In general, when you play well, you should have some confidence because of that. Now it's important to not lose sight of why you have that confidence. It's the habits that you're building, it's the fundamentals that you're executing. Often times in this league, you can replace the commitment that you need to those things with the confidence or the laxadaisical nature that may come with winning."
+        }
+      ],
+      "start_seconds": 66,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Mosley on maintaining focus during a winning streak: It is important to not lose sight of why you have that confidence. It is the habits that you are building and the fundamentals that you are executing.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Jamahl Mosley discusses the importance of maintaining consistent habits despite recent winning success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Jamahl Mosley",
+      "speakers": [
+        "Unidentified speaker",
+        "Coach Jamahl Mosley"
+      ],
+      "timestamp": "02:41",
+      "summary_phrase": "Coach Mosley on Wendell Carter Jr.'s injury recovery process",
+      "names_mentioned": [
+        "Wendell Carter Jr."
+      ],
+      "excerpt": "Each day he's seeing improvement and continuing to ramp up here.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Was Wendell Carter Jr. able to participate in practice today or is he still working out on his own?"
+        },
+        {
+          "speaker": "Coach Jamahl Mosley",
+          "text": "He's doing a little bit of both, but more on his own. Each day he's seeing improvement and continuing to ramp up here."
+        }
+      ],
+      "start_seconds": 161,
+      "end_seconds": 177,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Coach Mosley provides an update on Wendell Carter Jr. as he works his way back from injury: He is doing a little bit of both, but more on his own. Each day he is seeing improvement and continuing to ramp up.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Wendell Carter Jr."
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Coach Jamahl Mosley provides an update on Wendell Carter Jr.'s recovery process and participation in practice.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Anthony Black",
+      "speakers": [
+        "Unidentified reporter",
+        "Anthony Black"
+      ],
+      "timestamp": "03:45",
+      "summary_phrase": "Anthony Black on the team's four-game winning streak",
+      "names_mentioned": [],
+      "excerpt": "Just following the game plan, sticking to our principles and playing the right way.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What were you guys doing so well over that stretch that allowed you to come away with four straight wins?"
+        },
+        {
+          "speaker": "Anthony Black",
+          "text": "Just following the game plan, sticking to our principles and playing the right way."
+        }
+      ],
+      "start_seconds": 225,
+      "end_seconds": 238,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Anthony Black on the Magic winning four straight: Just following the game plan, sticking to our principles and playing the right way.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Anthony Black explains the team's success during their recent four-game winning streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Anthony Black",
+      "speakers": [
+        "Unidentified reporter",
+        "Anthony Black"
+      ],
+      "timestamp": "04:57",
+      "summary_phrase": "Anthony Black on the team's defensive identity and physicality",
+      "names_mentioned": [
+        "Franz Wagner",
+        "Tristan da Silva"
+      ],
+      "excerpt": "The next step you guys could take is just really bullying people on the defensive end.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Coach Mosley talked about the next iteration of this group. The next step you guys could take is just really bullying people on the defensive end. How much pride do you take on that end of the floor and that kind of mentality?"
+        },
+        {
+          "speaker": "Anthony Black",
+          "text": "A lot. Just trying to do what I can to help my team and it seems like that's the way to help my team. Me and other dudes definitely take pride in it and we're going to try to do that for sure going forward."
+        }
+      ],
+      "start_seconds": 297,
+      "end_seconds": 331,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Anthony Black says the Magic are embracing a physical defensive identity: Coach Mosley talked about the next iteration of this group. The next step is just really bullying people on the defensive end. We take a lot of pride in it.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Anthony Black discusses the team's defensive mentality and taking pride in being a physical defensive unit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Wendell Carter Jr.",
+      "speakers": [
+        "Unidentified reporter",
+        "Wendell Carter Jr."
+      ],
+      "timestamp": "05:51",
+      "summary_phrase": "Wendell Carter Jr. on Franz Wagner's Player of the Week honor",
+      "names_mentioned": [
+        "Franz Wagner"
+      ],
+      "excerpt": "Very deserving. A little overdue. What he's been able to do so far this season is remarkable.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "To see Franz Wagner be named NBA Eastern Conference Player of the Week, how proud are you for him and how much did he deserve that honor?"
+        },
+        {
+          "speaker": "Wendell Carter Jr.",
+          "text": "Very deserving. A little overdue. What he's been able to do so far this season is remarkable, both ends of the floor, really leading the charge for us offensively, taking on matchups defensively. He's the reason that we played so well over these last 10, 15 games or so and I don't see no signs of it slowing down."
+        }
+      ],
+      "start_seconds": 351,
+      "end_seconds": 384,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Wendell Carter Jr. on Franz Wagner winning Player of the Week: Very deserving. A little overdue. What he has been able to do so far this season is remarkable. He is the reason that we played so well.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Franz Wagner"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Wendell Carter Jr. shares his thoughts on Franz Wagner receiving the Eastern Conference Player of the Week honor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Wendell Carter Jr.",
+      "speakers": [
+        "Unidentified reporter",
+        "Wendell Carter Jr."
+      ],
+      "timestamp": "06:55",
+      "summary_phrase": "Wendell Carter Jr. on his evolving role and floor spacing",
+      "names_mentioned": [
+        "Franz Wagner",
+        "Anthony Black",
+        "Jalen Suggs",
+        "Kentavious Caldwell-Pope"
+      ],
+      "excerpt": "I find myself spacing the floor quite a bit and with the way that I can shoot.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You drove the ball a lot last year. You're driving not as much this season. Is that something you've been told to do or is that what led to that?"
+        },
+        {
+          "speaker": "Wendell Carter Jr.",
+          "text": "I think it's maximizing everybody's skill set. We got Franz, Anthony Black, Jalen Suggs, Kentavious Caldwell-Pope, who are all dynamic with the ball, can touch the paint. It's not one of those things where I'm going into the game thinking I'm not attacking the paint, but I find myself spacing the floor quite a bit and with the way that I can shoot the ball, it's a very efficient and good shot for our team if I'm able to get as many of those up as possible."
+        }
+      ],
+      "start_seconds": 415,
+      "end_seconds": 460,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Wendell Carter Jr. on his evolving role: I find myself spacing the floor quite a bit and with the way that I can shoot the ball, it is a very efficient and good shot for our team if I am able to get as many of those up as possible.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Wendell Carter Jr. explains his evolving role on offense and his focus on floor spacing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Wendell Carter Jr.",
+      "speakers": [
+        "Unidentified reporter",
+        "Wendell Carter Jr."
+      ],
+      "timestamp": "08:33",
+      "summary_phrase": "Wendell Carter Jr. on the team's defensive identity and two-big lineups",
+      "names_mentioned": [],
+      "excerpt": "We're just going to start bullying teams on the defensive side of the ball.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What is the next step evolution for this group as the season continues?"
+        },
+        {
+          "speaker": "Wendell Carter Jr.",
+          "text": "I think that we're just going to start bullying teams on the defensive side of the ball, really imposing our will and then offensively, even playing a lot of two-big lineups, and it's tough for other teams to deal with. I think that we're just going to impose our will on teams."
+        }
+      ],
+      "start_seconds": 513,
+      "end_seconds": 538,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Wendell Carter Jr. on the Magic's defensive identity: We are just going to start bullying teams on the defensive side of the ball, really imposing our will.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Wendell Carter Jr. discusses the team's defensive identity and the effectiveness of playing two-big lineups.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "sBkc3HJI6Q4",
+  "url": "https://www.youtube.com/watch?v=sBkc3HJI6Q4",
+  "channel_team": "Orlando Magic",
+  "published": "2026-12-08T17:27:01Z",
+  "duration_seconds": 579,
+  "processed_at": "2026-12-09T00:43:07Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false
+}

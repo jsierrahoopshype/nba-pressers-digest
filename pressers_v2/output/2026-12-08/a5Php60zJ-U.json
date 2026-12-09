@@ -1,0 +1,205 @@
+{
+  "video_title": "Knicks have 'been through this before' says Ian Begley on 5-game losing streak",
+  "speakers_seen": [
+    "Ian Begley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ian Begley",
+      "timestamp": "00:56",
+      "summary_phrase": "Mike Brown's concerns about the Knicks' offensive rebounding",
+      "names_mentioned": [
+        "Mike Brown"
+      ],
+      "excerpt": "the Knicks simply aren't crashing with the velocity and the frequency that they had been previously",
+      "quote": "Mike Brown talked a lot about offensive rebounding for the Knicks. It's fallen off recently. Earlier in the year, they were a top offensive rebounding team in the league, top five in offensive rebounding percentage. It hasn't been that way of late. I asked Mike Brown about it, and he said that the Knicks simply aren't crashing with the velocity and the frequency that they had been previously. He said that's just one of those details that the Knicks need to get back to. Winning teams are crashing consistently. He talked about the challenge of doing that because if you crash ten times, maybe you'll get one offensive rebound. It's a thankless job, but it's something that the Knicks had been relying on to win the possession battle in games.",
+      "verbatim_original_language": "",
+      "start_seconds": 56,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Ian Begley notes that Mike Brown is concerned about the Knicks offensive rebounding, saying the team is not crashing with the same velocity and frequency as they were earlier in the season.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Mike Brown"
+        ],
+        "teams": [
+          "NYK",
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ian Begley reports on Mike Brown's observations regarding the Knicks' decline in offensive rebounding performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ian Begley",
+      "timestamp": "01:45",
+      "summary_phrase": "Mike Brown's emphasis on faster pace and transition play",
+      "names_mentioned": [
+        "Mike Brown",
+        "Andre Drummond",
+        "Jalen Brunson"
+      ],
+      "excerpt": "any player that can handle the ball has to push it off of a rebound",
+      "quote": "Mike Brown was talking about playing faster generally, getting into the offensive sets faster. Any player that can handle the ball has to push it off of a rebound. Obviously, Andre Drummond is not going to push it off a rebound, but any player that can handle the ball has to push it off of a rebound rather than standing, getting the rebound, and then looking for Jalen Brunson. He would prefer that player to push the ball, Brunson to push up the floor, and for the Knicks to get the ball ahead via the pass. That would obviously improve their pace. That's something that he had noticed lately.",
+      "verbatim_original_language": "",
+      "start_seconds": 105,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Brown wants the Knicks to play faster and push the ball in transition rather than waiting for Jalen Brunson to set up the offense.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Mike Brown",
+          "Andre Drummond",
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "NYK",
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ian Begley discusses Mike Brown's preference for the Knicks to play at a faster pace and push the ball in transition.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ian Begley",
+      "timestamp": "02:21",
+      "summary_phrase": "Josh Hart takes responsibility for providing energy to the team",
+      "names_mentioned": [
+        "Josh Hart"
+      ],
+      "excerpt": "he's the energy guy for this Knicks team and he hadn't really made an energy play",
+      "quote": "Josh Hart was chiding himself, critiquing himself, saying that he's the energy guy for this Knicks team and he hadn't really made an energy play in the last five games. So he put that on himself to really spark the group, to get the group going. There are a few elements there where the Knicks feel like if they correct these things, these small details, it will translate into wins.",
+      "verbatim_original_language": "",
+      "start_seconds": 141,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Josh Hart is taking accountability for the Knicks recent struggles, admitting he has not made an energy play in the last five games and needs to do more to spark the group.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Josh Hart"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Ian Begley explains that Josh Hart is taking personal responsibility for the team's lack of energy during their losing streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ian Begley",
+      "timestamp": "04:38",
+      "summary_phrase": "Upcoming trade deadline and potential for player movement",
+      "names_mentioned": [
+        "Norman Powell",
+        "Jakob Poeltl",
+        "Mo Wagner",
+        "Trey Murphy III"
+      ],
+      "excerpt": "December 15th coming up, which is kind of the unofficial start of the NBA trade deadline",
+      "quote": "You have December 15th coming up, which is kind of the unofficial start of the NBA trade deadline because that is when most players who signed as free agents over the last summer can be traded or are eligible to be traded. You can expect a lot of discussion to pick up there. Players we've talked about in the past, whether it's Norman Powell in Chicago, Jakob Poeltl in Toronto, Mo Wagner in Brooklyn, and then more broadly, you're looking at the situation in New Orleans. Will the Pelicans move on from some of their veterans, Trey Murphy III among them? You're going to have a lot of teams, including the Knicks, looking to improve their frontcourt.",
+      "verbatim_original_language": "",
+      "start_seconds": 278,
+      "end_seconds": 323,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 4,
+      "social_post": "With December 15 approaching, trade rumors are heating up. Ian Begley reports that the Knicks are among the teams expected to look for frontcourt improvements as trade eligibility opens for summer free agents.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Norman Powell",
+          "Jakob Poeltl",
+          "Mo Wagner",
+          "Trey Murphy III"
+        ],
+        "teams": [
+          "NYK",
+          "CHI",
+          "TOR",
+          "BKN",
+          "NOP"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Ian Begley discusses the upcoming December 15th trade eligibility date and potential targets for the Knicks.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ian Begley",
+      "timestamp": "06:12",
+      "summary_phrase": "Karl-Anthony Towns' contract extension and team financial flexibility",
+      "names_mentioned": [
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "because Towns is willing to go where he's willing to go in terms of salaries",
+      "quote": "We've talked about Karl-Anthony Towns and the extension talks and the idea that because Towns is willing to go where he's willing to go in terms of salaries, willing to accept, there's not a huge gap there between that, what Towns is looking for and what the Knicks have offered. I think that's just a credit to Towns being open to taking on a team-friendly deal because he's playing at a level where he can certainly go out and get a max deal in free agency. He could be a free agent this coming summer if he opted out of his contract. So that's a factor here as we get closer to the trade deadline.",
+      "verbatim_original_language": "",
+      "start_seconds": 372,
+      "end_seconds": 416,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 4,
+      "social_post": "Karl-Anthony Towns is reportedly open to a team-friendly extension with the Knicks, despite being in a position to potentially command a max deal in free agency.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Ian Begley provides an update on the status of contract extension negotiations between Karl-Anthony Towns and the Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "content_type": "podcast",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "a5Php60zJ-U",
+  "url": "https://www.youtube.com/watch?v=a5Php60zJ-U",
+  "channel_team": "New York Knicks",
+  "published": "2026-12-08T22:23:32Z",
+  "duration_seconds": 492,
+  "processed_at": "2026-12-09T00:41:30Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

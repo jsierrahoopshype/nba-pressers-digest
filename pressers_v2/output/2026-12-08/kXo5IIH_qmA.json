@@ -1,0 +1,154 @@
+{
+  "video_title": "Denver Nuggets Players Get Interviewed By Kids",
+  "speakers_seen": [
+    "Javi",
+    "Nikola Jokić",
+    "Elliot",
+    "Marvin Bagley III",
+    "Demar Derozan",
+    "Hunter",
+    "Trevon Brazile",
+    "Levi",
+    "Spencer Jones"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Marvin Bagley III",
+      "speakers": [
+        "Elliot",
+        "Marvin Bagley III"
+      ],
+      "timestamp": "01:48",
+      "summary_phrase": "Marvin Bagley III promises to gift Elliot a signed jersey",
+      "names_mentioned": [
+        "Marvin Bagley III"
+      ],
+      "excerpt": "I'm gonna go and a jersey, so I'm gonna get that to you.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Elliot",
+          "text": "Can I borrow twenty bucks?"
+        },
+        {
+          "speaker": "Marvin Bagley III",
+          "text": "Twenty bucks? You know what, after we get off camera, I got you. I'm gonna go and a jersey, so I'm gonna get that to you."
+        }
+      ],
+      "start_seconds": 108,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 8,
+      "social_post": "Marvin Bagley III is a man of his word. After a young fan asked him for twenty bucks, Bagley promised to hook him up with a signed jersey instead.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Marvin Bagley III responds to a child interviewer asking to borrow money by promising to give him a signed jersey.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Trevon Brazile",
+      "speakers": [
+        "Hunter",
+        "Trevon Brazile"
+      ],
+      "timestamp": "04:34",
+      "summary_phrase": "Trevon Brazile discusses his ideal basketball superpower",
+      "names_mentioned": [],
+      "excerpt": "I'd probably do invisibility so I could disappear, come back, get a steal and then reappear.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Hunter",
+          "text": "If you had any superpower for a game, what would it be and why?"
+        },
+        {
+          "speaker": "Trevon Brazile",
+          "text": "I'd probably do invisibility so I could disappear, come back, get a steal and then reappear."
+        }
+      ],
+      "start_seconds": 274,
+      "end_seconds": 286,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 6,
+      "social_post": "Trevon Brazile has the perfect basketball superpower. He says he would choose invisibility so he could disappear, get a steal, and then reappear.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Trevon Brazile answers a child interviewer about what basketball superpower he would choose to have during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Trevon Brazile",
+      "speakers": [
+        "Unidentified reporter",
+        "Trevon Brazile"
+      ],
+      "timestamp": "04:47",
+      "summary_phrase": "Trevon Brazile emphasizes consistency for aspiring NBA players",
+      "names_mentioned": [],
+      "excerpt": "There's a lot of work that goes into it, so just putting in the work and being consistent.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What advice would you give to someone who wants to play in the NBA when they grow up?"
+        },
+        {
+          "speaker": "Trevon Brazile",
+          "text": "Just to be consistent with what you do. There's a lot of work that goes into it, so just putting in the work and being consistent."
+        }
+      ],
+      "start_seconds": 287,
+      "end_seconds": 304,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Trevon Brazile shares his advice for young players looking to reach the NBA: Just to be consistent with what you do. There is a lot of work that goes into it.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Trevon Brazile provides advice to a child interviewer on what it takes to become an NBA player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "kXo5IIH_qmA",
+  "url": "https://www.youtube.com/watch?v=kXo5IIH_qmA",
+  "channel_team": "Denver Nuggets",
+  "published": "2026-12-08T19:00:03Z",
+  "duration_seconds": 449,
+  "processed_at": "2026-12-09T00:42:57Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false
+}

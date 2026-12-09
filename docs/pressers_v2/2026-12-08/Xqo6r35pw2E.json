@@ -1,0 +1,278 @@
+{
+  "video_title": "Jordan Goodwin Practice Media Availability | 12-8-26",
+  "speakers_seen": [
+    "Jordan Goodwin"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Goodwin",
+      "timestamp": "00:07",
+      "summary_phrase": "Jordan Goodwin on integrating new players after recent trades",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "getting to look like a newer, newer team. Trying to get Devin Booker in the rhythm with us.",
+      "quote": "We have a lot of stuff going on with the trade and stuff like that, so getting to look like a newer, newer team. Trying to get Devin Booker in the rhythm with us. Hopefully he can help us out Thursday. I think adding him will help out with a lot of the ball movement on the offensive end and help us defensively as well.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jordan Goodwin says the Suns are working to get Devin Booker into the rhythm of the team and expects his presence to improve ball movement and defensive intensity.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "trades",
+          "teammates"
+        ],
+        "context": "Jordan Goodwin discusses integrating Devin Booker into the Phoenix Suns rotation following recent team trades.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Goodwin",
+      "timestamp": "00:25",
+      "summary_phrase": "Jordan Goodwin emphasizes rebounding as the team's primary focus",
+      "names_mentioned": [],
+      "excerpt": "We got to rebound. I think that's our main emphasis right now.",
+      "quote": "We got to rebound. I think that's our main emphasis right now. To help us win games, the rebounding.",
+      "text_blocks": [],
+      "start_seconds": 25,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 1,
+      "social_post": "Jordan Goodwin identifies rebounding as the primary focus for the Suns right now to help the team start winning games.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Goodwin explains that improving team rebounding is the primary focus for the Phoenix Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Goodwin",
+      "timestamp": "00:40",
+      "summary_phrase": "Jordan Goodwin on team size and defensive rebounding responsibilities",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "we're going to need us guards to come help the bigs rebound.",
+      "quote": "Understanding that we're undersized, so we're going to need us guards to come help the bigs rebound. It has to be everybody. We just can't point at our bigs. Me, Devin Booker, wings, we got to go get five, six, Ryan, got to go in there. We got to be a team effort.",
+      "text_blocks": [],
+      "start_seconds": 40,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Goodwin says the Suns are undersized and need a total team effort on the boards, noting that guards like himself and Devin Booker must help the bigs rebound.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jordan Goodwin emphasizes that the Phoenix Suns guards must assist the big men with rebounding due to the team's lack of size.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Goodwin",
+      "timestamp": "01:07",
+      "summary_phrase": "Jordan Goodwin on Devin Booker's leadership and teaching",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "already talking to me, showing me things, teaching me things already.",
+      "quote": "It's just his approach to the game. I only been here for a couple days, already talking to me, showing me things, teaching me things already. I watched him in the league early, especially in the Spurs days, so I'm a fan. But I'm really excited to play alongside him, especially on the defensive end.",
+      "text_blocks": [],
+      "start_seconds": 67,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jordan Goodwin is impressed by Devin Booker's leadership, saying he has already been teaching him things after just a few days with the team.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jordan Goodwin shares his positive impressions of Devin Booker's leadership and willingness to teach new teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordan Goodwin",
+      "timestamp": "01:34",
+      "summary_phrase": "Jordan Goodwin on the difficulty of guarding Devin Booker",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "Don't know if he going to shoot it, pass it. He just does everything well at a high level.",
+      "quote": "Just his pace. Don't know if he going to shoot it, pass it. He just does everything well at a high level. And then he picking you up full court as a star guard in the league, so that's not normal.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 110,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jordan Goodwin on the difficulty of guarding Devin Booker: It is not normal for a star guard in this league to be picking you up full court.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Goodwin describes the challenges of defending against Devin Booker's pace and versatility.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jordan Goodwin",
+      "timestamp": "02:01",
+      "summary_phrase": "Jordan Goodwin on the defensive impact of playing with Devin Booker",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "I know if I'm picking the ball up full court, I know I got somebody right there behind me.",
+      "quote": "I know if I'm picking the ball up full court, I know I got somebody right there behind me that's really pressuring, and I'll be the same thing when he picking up full court.",
+      "text_blocks": [],
+      "start_seconds": 121,
+      "end_seconds": 134,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Goodwin says he is looking forward to the defensive pressure he and Devin Booker can create by picking up opposing players full court.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Goodwin discusses the defensive synergy he expects to have while playing alongside Devin Booker.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jordan Goodwin",
+      "timestamp": "02:20",
+      "summary_phrase": "Jordan Goodwin on fixing defensive rebounding and second-chance points",
+      "names_mentioned": [],
+      "excerpt": "we're forcing a lot of misses. It's just the second chances that are hurting us.",
+      "quote": "We're forcing a lot of misses. It's just the second chances that are hurting us. It's hurting us and it's killing possessions, and that kills the vibe. You guard for 23 seconds, 22 seconds, now we get a rebound, now 14 seconds we guard again. So those are the things we got to get those rebounds.",
+      "text_blocks": [],
+      "start_seconds": 140,
+      "end_seconds": 162,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Goodwin says giving up second chance points is killing the vibe for the Suns defense after they work hard to force misses.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Goodwin explains how defensive rebounding struggles are negatively impacting the team's defensive possessions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jordan Goodwin",
+      "timestamp": "03:02",
+      "summary_phrase": "Jordan Goodwin on Devin Booker's communication during practice",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "his first practice here he pulled me, Ryan and Luke to the side and told us",
+      "quote": "I think he just going to complement everybody. And I think with like what, his first practice here he pulled me, Ryan and Luke to the side and told us like, yo, when I'm out there and I swing it to y'all, be ready to shoot. Just little things like that, hearing that come from him just shows where his head is.",
+      "text_blocks": [],
+      "start_seconds": 182,
+      "end_seconds": 206,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jordan Goodwin shares that Devin Booker pulled teammates aside during his first practice to tell them to be ready to shoot when he swings the ball to them.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jordan Goodwin recounts Devin Booker providing specific instructions to teammates during his first practice with the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "Xqo6r35pw2E",
+  "url": "https://www.youtube.com/watch?v=Xqo6r35pw2E",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-08T21:49:48Z",
+  "duration_seconds": 253,
+  "processed_at": "2026-12-09T00:41:43Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false
+}

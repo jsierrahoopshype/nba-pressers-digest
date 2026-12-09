@@ -1,0 +1,121 @@
+{
+  "video_title": "Philadelphia 76ers Practice Media Availability 🎙️ | Kentavious Caldwell-Pope | 12.08.26",
+  "speakers_seen": [
+    "Kentavious Caldwell-Pope"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kentavious Caldwell-Pope",
+      "timestamp": "02:03",
+      "summary_phrase": "Kentavious Caldwell-Pope on Tyrese Maxey's role in the second unit",
+      "names_mentioned": [
+        "Tyrese Maxey"
+      ],
+      "excerpt": "We are going to need you, continue to play your game, especially in the second unit.",
+      "quote": "Me and Tyrese Maxey, we talk a lot. That is one thing I always tell him, we are going to need you, continue to play your game, especially in the second unit when he is out there. This is time where you get going, you get your shots. For me, he has been better at being a point guard in that second unit, bringing the ball up the floor, making sure he controls the pace of the game. Also his passes and his finishing, he has been great as far as what I have been seeing.",
+      "text_blocks": [],
+      "start_seconds": 123,
+      "end_seconds": 160,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kentavious Caldwell-Pope says Tyrese Maxey has been better at being a point guard in the second unit. He says Maxey is doing a great job controlling the pace and making plays for the Sixers.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Maxey"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kentavious Caldwell-Pope discusses the role and performance of Tyrese Maxey while leading the second unit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kentavious Caldwell-Pope",
+      "timestamp": "02:49",
+      "summary_phrase": "Kentavious Caldwell-Pope on LeBron James's relentless work ethic",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "No matter who it is, he is going to go at the best guy that is on the floor.",
+      "quote": "Just how relentless he is, and just him, no matter who it is, he is going to go at the best guy that is on the floor. He is going to switch whenever we need him to, and also just being locked in on that end. He gets a lot of steals, he rebounds outside his position, which is great for us. That is one thing that we do need.",
+      "text_blocks": [],
+      "start_seconds": 169,
+      "end_seconds": 196,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Kentavious Caldwell-Pope on LeBron James: He is going to go at the best guy on the floor no matter who it is. He also says LeBron is rebounding outside his position which is great for the team.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LeBron James"
+        ],
+        "teams": [
+          "PHI",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Kentavious Caldwell-Pope describes the defensive intensity and work ethic of LeBron James.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kentavious Caldwell-Pope",
+      "timestamp": "03:28",
+      "summary_phrase": "Kentavious Caldwell-Pope on LeBron James's continued high-level production",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "He is going to come in, he is going to give you everything he has got.",
+      "quote": "For me, it does not surprise me. We talk a lot, especially in training camp this year. He would just like give us to December, and see what happens. For me, just, LeBron is LeBron. He is going to come in, he is going to give you everything he has got to this game, and we are starting to see that it is starting to pick up for him and for us.",
+      "text_blocks": [],
+      "start_seconds": 208,
+      "end_seconds": 236,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "LeBron is LeBron. Kentavious Caldwell-Pope says he is not surprised by the high level of production from James, noting that he gives everything he has to the game every time he steps on the floor.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LeBron James"
+        ],
+        "teams": [
+          "PHI",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Kentavious Caldwell-Pope comments on LeBron James maintaining his high level of production during the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "wsOZC6ieh3Y",
+  "url": "https://www.youtube.com/watch?v=wsOZC6ieh3Y",
+  "channel_team": "Philadelphia 76ers",
+  "published": "2026-12-08T19:14:14Z",
+  "duration_seconds": 345,
+  "processed_at": "2026-12-09T00:42:24Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false
+}

@@ -1,0 +1,270 @@
+{
+  "video_title": "Philadelphia 76ers Practice Media Availability 🎙️ | VJ Edgecombe | 12.08.26",
+  "speakers_seen": [
+    "VJ Edgecombe"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "VJ Edgecombe",
+      "timestamp": "00:14",
+      "summary_phrase": "VJ Edgecombe on learning from veteran star teammates",
+      "names_mentioned": [],
+      "excerpt": "He's a basketball mind, he understands roles and you know playing alongside star players.",
+      "quote": "I didn't see the podcast, but I appreciate it. He's a basketball mind, he understands roles and you know playing alongside star players. He was in my position at a point where he played alongside greats, Hall of Famers, and he won, he accepted the role, and that's something I just try to make sure that I'm doing exceptionally well at. Just making sure that I'm excelling, you know, I'm just trying to make sure I excel every day, help this team excel, help us reach goals that we set for ourselves.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "VJ Edgecombe on learning his role from veteran teammates: He understands what it means to play alongside greats and Hall of Famers, and that is something I am trying to make sure I am doing exceptionally well at.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "VJ Edgecombe discusses learning from veteran teammates who have played alongside Hall of Famers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "VJ Edgecombe",
+      "timestamp": "01:14",
+      "summary_phrase": "VJ Edgecombe on maintaining aggressive play style",
+      "names_mentioned": [],
+      "excerpt": "I just try to stay aggressive at all times. Some games it's going to come more than others.",
+      "quote": "I just try to stay aggressive at all times. Some games it's going to come more than others. Like the Denver game was different than the New York game, it's going to come different at times and I'm willing, I just want to win, and I'm going to just go out there and do my best, you know, just try to make sure that we win.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "VJ Edgecombe on his approach to the game: I just try to stay aggressive at all times. Some games it is going to come more than others, but I am willing and I just want to win.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI",
+          "DEN",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "VJ Edgecombe explains his approach to maintaining an aggressive play style across different games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "VJ Edgecombe",
+      "timestamp": "02:08",
+      "summary_phrase": "VJ Edgecombe on the impact of Joel Embiid's absence",
+      "names_mentioned": [
+        "Joel Embiid"
+      ],
+      "excerpt": "He's a scorer, he's a defender, and he's a leader.",
+      "quote": "He's a scorer, he's a defender, and he's a leader. We have a bunch of guys that can do all those, but obviously everyone knows he's an All-Star, he's a superstar. You're always going to feel when his superstar presence is missing. So I'm for me, he knows, you can ask him all the time, but just take your time, your health is the most important thing. I just want to see him healthy and he's aiming, he's getting there, he's getting there.",
+      "text_blocks": [],
+      "start_seconds": 128,
+      "end_seconds": 160,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 4,
+      "social_post": "VJ Edgecombe on Joel Embiid: You are always going to feel when his superstar presence is missing. I just want to see him healthy, and he is getting there.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joel Embiid"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "VJ Edgecombe comments on the impact of Joel Embiid's absence and emphasizes the importance of his health.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "VJ Edgecombe",
+      "timestamp": "03:10",
+      "summary_phrase": "VJ Edgecombe on tracking rebounds and reading the game",
+      "names_mentioned": [
+        "Dennis Rodman"
+      ],
+      "excerpt": "I watched the Last Dance and seen how Dennis Rodman was just like tracking rebounds.",
+      "quote": "As an offensive player, you know what other teams want, what teams don't want. I try to just make sure I'm in certain spots at times, know what's coming before the play happens. And obviously with the rebounding piece, I kind of track rebounds. I watched the Last Dance and seen how Dennis Rodman was just like tracking rebounds and I think that kind of stuck with me from then. So I just try my best to just make sure I'm in the right spot at the right time.",
+      "text_blocks": [],
+      "start_seconds": 190,
+      "end_seconds": 224,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "VJ Edgecombe says he learned how to track rebounds by watching The Last Dance and studying Dennis Rodman: I think that kind of stuck with me from then. So I just try my best to make sure I am in the right spot at the right time.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "VJ Edgecombe describes how he studies the game and tracks rebounds, inspired by Dennis Rodman.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "VJ Edgecombe",
+      "timestamp": "03:46",
+      "summary_phrase": "VJ Edgecombe on adjusting to the NBA season",
+      "names_mentioned": [],
+      "excerpt": "This wasn't the situation we were expecting. Nobody's expecting this to happen.",
+      "quote": "It's been tricky. You know it's tricky. Obviously, I've talked about this a lot, but obviously this wasn't the situation we were expecting. Nobody's expecting this to happen. If you say you were, you were lying, but nobody expected the team to be the team we have today. But I'm surrounded in year two, you know, I can't take this for granted. I don't want to be full of myself or just be cocky or anything, you know, I just want to make sure that I'm humble and I'm willing to learn.",
+      "text_blocks": [],
+      "start_seconds": 226,
+      "end_seconds": 261,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "VJ Edgecombe on the Sixers season so far: This was not the situation we were expecting. Nobody expected the team to be the team we have today, but I cannot take this for granted.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "VJ Edgecombe reflects on the challenges of his second NBA season and the team's current situation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "VJ Edgecombe",
+      "timestamp": "05:18",
+      "summary_phrase": "VJ Edgecombe on Kentavious Caldwell-Pope's role",
+      "names_mentioned": [
+        "Kentavious Caldwell-Pope"
+      ],
+      "excerpt": "He's a 3-and-D player. He's going to play hard every time he's on the floor.",
+      "quote": "He's a 3-and-D player. He's going to play hard every time he's on the floor, make timely shots. He's a shooter obviously, and he defends, so he kind of helped me a lot, you know, in ways that, you know, if me and him are on the floor at the same time, he can kind of take it like he'll be like, okay, let me go guard it, you know, just we kind of interchange, so I think he's been really good for us.",
+      "text_blocks": [],
+      "start_seconds": 318,
+      "end_seconds": 350,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "VJ Edgecombe on playing with Kentavious Caldwell-Pope: He is a 3-and-D player. He is going to play hard every time he is on the floor, make timely shots, and he defends.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kentavious Caldwell-Pope"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "VJ Edgecombe discusses the defensive contributions and role of teammate Kentavious Caldwell-Pope.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "VJ Edgecombe",
+      "timestamp": "05:59",
+      "summary_phrase": "VJ Edgecombe on team improvement during time off",
+      "names_mentioned": [],
+      "excerpt": "First of all, we got a little more rest, which is important.",
+      "quote": "First of all, we got a little more rest, which is important. We were able to get in the gym and obviously, we watch film, see where we got to get better at. We now we're able to rep it out, different scenarios, different situations, you know, and we're just trying, like I said, we're trying our best to just keep improving our defense. It's obviously, it's a core factor for us, and just making sure that we're defending at a high level, just trying to make like difficult for the opponents.",
+      "text_blocks": [],
+      "start_seconds": 359,
+      "end_seconds": 394,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "VJ Edgecombe on the team using their time off to focus on defense: We are just trying our best to keep improving our defense. It is a core factor for us and we are making sure we are defending at a high level.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "VJ Edgecombe explains how the team is using recent time off to focus on film study and defensive improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "VJ Edgecombe",
+      "timestamp": "06:59",
+      "summary_phrase": "VJ Edgecombe on his relationship with Jaylen Brown",
+      "names_mentioned": [
+        "Jaylen Brown"
+      ],
+      "excerpt": "That's my dog, man. He's a great person off the floor.",
+      "quote": "That's my dog, man. I said that's my that's my dog, man. I said he's a he's a great person off the floor. So we're able to we're able to gel, he's at he's adventurous, you know, that's the type of things like, you know, I like, you know, I like, because I just be asking him a bunch of questions about places he's been and just stuff like that. We just kind of just kind of click. We we we be fighting here and there, you know what I'm saying? A little creek, a little tussle. Like I finished somebody going like sneaking right now, you know what I'm saying? So, yeah, we I said that's our that's our relationship, man. I think that just kind of sums it up. We're we're just we're just really close, man.",
+      "text_blocks": [],
+      "start_seconds": 419,
+      "end_seconds": 459,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 8,
+      "social_post": "VJ Edgecombe on his close relationship with Jaylen Brown: That is my dog. We just kind of click. We be fighting here and there, a little creek, a little tussle. That just kind of sums it up.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaylen Brown"
+        ],
+        "teams": [
+          "PHI",
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "VJ Edgecombe describes his close personal relationship and friendship with Jaylen Brown.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "Qnm4CzVg1BU",
+  "url": "https://www.youtube.com/watch?v=Qnm4CzVg1BU",
+  "channel_team": "Philadelphia 76ers",
+  "published": "2026-12-08T18:58:32Z",
+  "duration_seconds": 459,
+  "processed_at": "2026-12-09T00:42:57Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false
+}

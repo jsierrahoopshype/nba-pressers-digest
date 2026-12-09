@@ -1,0 +1,98 @@
+{
+  "video_title": "Jamahl Mosley on officiating and flops against Pelicans",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:00",
+      "summary_phrase": "Jamahl Mosley on the inconsistency of officiating physical play",
+      "names_mentioned": [],
+      "excerpt": "You can't flop and get an illegal screen. One it's gotta be something.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Within the bounds of the game, teams are being more physical, they're grabbing, they're pulling, and they're trying to see what they can get away with. As a point of emphasis, do you lose ground as a team if every other team is doing it?"
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "Should every team really be trying to push the envelope and see what they do? The hard part about it is we push the envelope, it gets called against us. I couldn't tell you how many illegal screens there were, how many flop situations there were. I say it, you can't have it both ways. You can't flop and get an illegal screen. One it's gotta be something. You gotta either not reward the flop and let us play through it and we'll figure it out."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Jamahl Mosley"
+      ],
+      "reporter_split": true,
+      "start_seconds": 0,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley is frustrated with officiating inconsistency saying you cannot have it both ways when it comes to flops and illegal screens. He argues the league needs to stop rewarding flops and let teams play through the physicality.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the inconsistency of officiating regarding physical play and flopping during a game against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:41",
+      "summary_phrase": "Mosley on Herb Jones's defensive impact and foul trouble",
+      "names_mentioned": [
+        "Herb Jones",
+        "Pademskey"
+      ],
+      "excerpt": "He's guarding the best players and these best players are crafty at how they can get to that free throw line.",
+      "quote": "Sadiq comes down, sets the same screen they've been setting all night long, illegal screen, side of the floor. Pademskey falls out of bounds, blatantly knows what he's doing, credit to him, gets away with it. But that's a possession we can't get back. Those are the things that you get upset about because we're teaching physicality, we're teaching toughness. But you've got to be able to play through it and they got to recognize when it's happening and who's doing it. He's guarding the best players and these best players are crafty at how they can get to that free throw line. He's doing everything in his power to play the high side, the low side, to not get caught. He's getting screened all over the court, so the moment he makes contact, guys are smart enough to to make that whistle blow.",
+      "text_blocks": [],
+      "start_seconds": 41,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley defends his players against crafty opponents who draw fouls saying guys are smart enough to make that whistle blow. He notes that his team is being taught toughness but is struggling with how games are being called.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Herb Jones"
+        ],
+        "teams": [
+          "ORL",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley reacts to a specific illegal screen call and discusses how Herb Jones is being targeted by opponents drawing fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "ds6bmsM8TOE",
+  "url": "https://www.youtube.com/watch?v=ds6bmsM8TOE",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-08T16:55:08Z",
+  "duration_seconds": 125,
+  "processed_at": "2026-12-09T00:43:05Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false
+}

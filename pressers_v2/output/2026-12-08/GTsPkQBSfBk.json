@@ -1,0 +1,355 @@
+{
+  "video_title": "“These Guys Need To Know Who They Are.” | Chris Finch Practice Sound | 12.08.26",
+  "speakers_seen": [
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "timestamp": "01:13",
+      "summary_phrase": "Chris Finch on the importance of player self-awareness in development",
+      "names_mentioned": [],
+      "excerpt": "the first thing with young player development is that player has to realize who he is",
+      "quote": "The first thing with young player development is that player has to realize who he is as a player. Things go down the wrong path when that player thinks that he is somebody else or needs to do something else at that point in his career. It does not mean they cannot grow or develop into different roles or have added responsibility, but the reality is these guys need to know who they are and then just be really good at that. All these guys get to the league by being good at something.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch on young player development: These guys need to know who they are as players. Things go down the wrong path when a player thinks he is somebody else or needs to do something else at that point in his career.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the importance of young players understanding their specific roles and identities within the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "02:12",
+      "summary_phrase": "Chris Finch explains the two-track approach to player development",
+      "names_mentioned": [],
+      "excerpt": "we look at player development in two ways. There is individual player development... and system development",
+      "quote": "We look at player development in two ways. There is individual player development, which is more of a medium, sometimes longer-term approach. And then we look at what we call more of a long line of system development, like what you need to do for us now to get on the floor. And oftentimes that is more concept-based. It could be something that you are not comfortable with that we need to do in our system, and we can just rep that out and you will get better at that in a hurry.",
+      "text_blocks": [],
+      "start_seconds": 132,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Finch on his development philosophy: We look at it in two ways. Individual development is a longer term approach, while system development is about what you need to do for us now to get on the floor.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch explains the two-track approach the team uses for individual player development and system-based training.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "03:10",
+      "summary_phrase": "Chris Finch on the value of former players on coaching staff",
+      "names_mentioned": [
+        "Kelly",
+        "Pablo",
+        "Will"
+      ],
+      "excerpt": "the player perspective or ex-player perspective is invaluable for a lot of different reasons",
+      "quote": "The player perspective or ex-player perspective is invaluable for a lot of different reasons. But the most impressive thing about all those guys is that they want to be coaches. They do not want to be ex-players that are still coaching, they want to actually be coaches. So they are committed to the lifestyle and to the craft of coaching, and that is where they themselves can provide the best value to us.",
+      "text_blocks": [],
+      "start_seconds": 190,
+      "end_seconds": 218,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Chris Finch on his coaching staff: The ex player perspective is invaluable, but the most impressive thing about these guys is that they want to be coaches. They are committed to the craft of coaching.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the value of having former players on his coaching staff who are committed to the craft of coaching.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "03:42",
+      "summary_phrase": "Chris Finch on the impact of Rudy Gobert's defensive presence",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "he is a unique defensive piece... what he did against Ingram in that last game",
+      "quote": "He is a unique defensive piece. What he did against Ingram in that last game and beginning of the season against some of the bigger guys, it has meant a lot to the group to have that size. It is a large part of our defensive rating, of course. It gives us multiple guys to put on him or those types of players. We have talked about the physicality that he brings even though he might be giving up size at times. He takes those challenges personally.",
+      "text_blocks": [],
+      "start_seconds": 222,
+      "end_seconds": 255,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Chris Finch on Rudy Gobert: He is a unique defensive piece. It has meant a lot to the group to have that size. He takes those challenges personally.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rudy Gobert",
+          "Brandon Ingram"
+        ],
+        "teams": [
+          "MIN",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Chris Finch highlights the defensive impact and versatility Rudy Gobert provides to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "04:30",
+      "summary_phrase": "Chris Finch on the development of Jaden McDaniels and Anthony Edwards",
+      "names_mentioned": [
+        "Dante",
+        "Jaden"
+      ],
+      "excerpt": "it was great to see those guys getting up and down in a really live and spirited environment",
+      "quote": "Yesterday was a great day. It was great to see those guys getting up and down in a really live and spirited environment. I know that they were looking forward to it. Thanks to the Iowa group for making the effort to stop by. It gives us all a good gauge of where they might be. It is not just yesterday, it is today and it is the recovery from something like that, but they played a full simulated game and it was great. It was good to see them catch the rhythm and just play.",
+      "text_blocks": [],
+      "start_seconds": 270,
+      "end_seconds": 307,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Finch on the return of Jaden McDaniels and Anthony Edwards: It was great to see those guys getting up and down in a really live and spirited environment. They played a full simulated game and it was great.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaden McDaniels",
+          "Anthony Edwards"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch provides an update on the recovery and progress of Jaden McDaniels and Anthony Edwards following a simulated game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "05:25",
+      "summary_phrase": "Chris Finch on the uncertainty of the team's full-strength rotation",
+      "names_mentioned": [
+        "Dante",
+        "Jaden",
+        "Anthony Edwards",
+        "Karl-Anthony Towns",
+        "Jaden McDaniels"
+      ],
+      "excerpt": "we don't really know when that will be. We are worried about the guys that are out here now",
+      "quote": "We do not really know when that will be. We are worried about the guys that are out here now and how we can keep shifting things around based on that group and playing to that group's strengths. We do not know what shape of health will be in other places, so we will deal with that when it happens and hopefully it does happen. That is really I think the only thing that helps keep me sane.",
+      "text_blocks": [],
+      "start_seconds": 325,
+      "end_seconds": 355,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Finch on the uncertainty of the full strength rotation: We do not really know when that will be. We are worried about the guys that are out here now and how we can keep shifting things around based on that group.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch discusses the uncertainty regarding the team's full-strength rotation due to ongoing injury concerns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Chris Finch",
+      "timestamp": "08:13",
+      "summary_phrase": "Chris Finch on the team's balanced scoring approach",
+      "names_mentioned": [
+        "Io",
+        "Jaden"
+      ],
+      "excerpt": "we don't have a top-50 scorer, so our scoring has been balanced which we really like",
+      "quote": "Someone was telling me yesterday we do not have a top-50 scorer, so our scoring has been balanced which we really like. The guys that are benefiting from the game are the guys where the game is coming to them naturally based on matchups or whatever it might be. Right now, Io and Jaden are getting a lot of attention. They have not had a ton of clean looks. Other guys have been able to pick up the slack, which is an indication of things just kind of evening out across the roster.",
+      "text_blocks": [],
+      "start_seconds": 493,
+      "end_seconds": 529,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch on the Wolves balanced scoring: Someone was telling me we do not have a top 50 scorer, so our scoring has been balanced which we really like. It is an indication of things evening out across the roster.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch explains the team's balanced scoring approach and how other players step up when key contributors face defensive attention.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Chris Finch",
+      "timestamp": "09:34",
+      "summary_phrase": "Chris Finch on the challenges of managing player minutes and schedules",
+      "names_mentioned": [
+        "Lamelo"
+      ],
+      "excerpt": "in theory, it is driven a lot by minutes restrictions, the overall schedule",
+      "quote": "In theory, it is driven a lot by minutes restrictions, the overall schedule. There will be back-to-backs that cannot be played in. It is going to be different for each guy to some degree. It is pretty hard to predict, but that is where you start. You certainly start from what are they able to do point of view.",
+      "text_blocks": [],
+      "start_seconds": 574,
+      "end_seconds": 597,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Finch on managing minutes: It is driven a lot by minutes restrictions and the overall schedule. There will be back to backs that cannot be played in. It is pretty hard to predict.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch describes the challenges of managing player minutes and schedules throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Chris Finch",
+      "timestamp": "10:25",
+      "summary_phrase": "Chris Finch on the team's depth and winning with different lineups",
+      "names_mentioned": [
+        "Lamelo",
+        "Anthony",
+        "Dante",
+        "Jalen"
+      ],
+      "excerpt": "every time you drop a big rock in a little pond you get a lot of ripples",
+      "quote": "Every time you drop a big rock in a little pond you get a lot of ripples. But we won with Lamelo too. We won with Anthony. And we won with Dante. So they are all winning players, so we will be happy to have them all back. Jalen too. It is a continually adjusting. This team has done a good job of that. Going the other way, losing a bunch of people, they are going to have to do a good job of it when we get people back.",
+      "text_blocks": [],
+      "start_seconds": 625,
+      "end_seconds": 660,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Finch on team depth: Every time you drop a big rock in a little pond you get a lot of ripples. We won with Lamelo, we won with Anthony, and we won with Dante. They are all winning players.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "LaMelo Ball",
+          "Anthony Edwards",
+          "Dante Exum",
+          "Jalen Williams"
+        ],
+        "teams": [
+          "MIN",
+          "CHA",
+          "DAL",
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch reflects on the team's ability to win with different lineups and looks forward to the return of injured players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Chris Finch",
+      "timestamp": "11:15",
+      "summary_phrase": "Chris Finch on Dante's impressive recovery and return to play",
+      "names_mentioned": [
+        "Dante"
+      ],
+      "excerpt": "it is very impressive the work that he has done, the work that the whole medical staff has done",
+      "quote": "It is very impressive the work that he has done, the work that the whole medical staff has done alongside of him and the PD staff in support of him. When they say it takes a village, it really does, because there was about 100 people in here just for Dante yesterday, which is exactly how we want it. It was fun. Just fun to watch him, I know he really enjoyed it. It is just step one, but again, it is how you react to these things which is what really indicates where you are in your recovery.",
+      "text_blocks": [],
+      "start_seconds": 675,
+      "end_seconds": 712,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch on Dante's recovery: It is very impressive the work that he has done. When they say it takes a village, it really does. It is just step one, but it is how you react to these things that indicates where you are.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dante Exum"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch praises the medical staff and Dante Exum for the work put into his recovery process.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "GTsPkQBSfBk",
+  "url": "https://www.youtube.com/watch?v=GTsPkQBSfBk",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-08T19:38:59Z",
+  "duration_seconds": 712,
+  "processed_at": "2026-12-09T00:42:12Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false
+}

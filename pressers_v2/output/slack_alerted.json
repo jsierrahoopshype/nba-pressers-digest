@@ -271,12 +271,6 @@
    "run_id": "2026-12-02T1225Z-14utc",
    "slot_date": "2026-12-01"
   },
-  "4FBoeCDx_0o": {
-   "at": "2026-11-24T23:29:20Z",
-   "quote": "no matter how many minutes i was playing or not i just felt good to get a win and see me and my guys compete i think it s just been a long time coming i think we ve had the right mindset for the past ",
-   "run_id": "2026-11-24T2327Z-14utc",
-   "slot_date": "2026-11-24"
-  },
   "4FXEo5SaHKU": {
    "at": "2026-11-30T09:39:21Z",
    "quote": "it came down to the last second break down that play where gui santos gets a wide open layup we actually ran it completely wrong a bunch of us were confused out there we ran it completely wrong but fo",
@@ -709,12 +703,6 @@
    "run_id": "2026-12-02-overnight",
    "slot_date": "2026-12-02"
   },
-  "GSeb2kM6nAM": {
-   "at": "2026-11-24T23:29:20Z",
-   "quote": "it was great to break through set it last night obviously we ve put ourselves in positions in recent games i think the process the last couple weeks of our guys trying we re still trying to find our i",
-   "run_id": "2026-11-24T2327Z-14utc",
-   "slot_date": "2026-11-24"
-  },
   "GXXrpHsVKFM": {
    "at": "2026-11-26T09:46:05Z",
    "quote": "i think that we always talk about and gill and his staff in player development do a really good job about talking about pictures just keeping it simple and all the short sided games and all the cla st",
@@ -1010,12 +998,6 @@
    "run_id": "2026-11-30-overnight",
    "slot_date": "2026-11-30"
   },
-  "MWe2xFjDP0E": {
-   "at": "2026-11-24T23:29:20Z",
-   "quote": "i think we just got to get better contest you know just make them don t give up no wide open shots i think that s the only way it s going to let me i mean they re nba players you know they re going to",
-   "run_id": "2026-11-24T2327Z-14utc",
-   "slot_date": "2026-11-24"
-  },
   "MkdvgAtaFS4": {
    "at": "2026-12-03T20:35:17Z",
    "quote": "i ve been telling the team stay connected stay connected throughout all this i told them those specific words at halftime i said hey great first half a lot of good things it s clean up a couple things",
@@ -1305,12 +1287,6 @@
    "quote": "it is not just the bulls record the fact that they are winning it is the way that they are winning it is not kramer falling ass backwards into things kind of winning it is really they have a plan when",
    "run_id": "2026-12-04-overnight",
    "slot_date": "2026-12-04"
-  },
-  "TyPQdZkhb5E": {
-   "at": "2026-11-24T23:29:20Z",
-   "quote": "it s good you know a win is always good i only got the second one though so just gotta keep pushing it s not where we want to be and the record is really bad so just gotta keep pushing and take this w",
-   "run_id": "2026-11-24T2327Z-14utc",
-   "slot_date": "2026-11-24"
   },
   "TydU41FZnCU": {
    "at": "2026-12-02T16:07:08Z",
@@ -2231,12 +2207,6 @@
    "run_id": "2026-12-01-overnight",
    "slot_date": "2026-12-01"
   },
-  "njVQjFi8d1E": {
-   "at": "2026-11-24T23:29:20Z",
-   "quote": "with how long have they been playing together eight years they have been playing together for a long time their chemistry they got an unbreakable bond and they want a championship together so it s jus",
-   "run_id": "2026-11-24T2327Z-14utc",
-   "slot_date": "2026-11-24"
-  },
   "nzLNFB1RvRM": {
    "at": "2026-12-02T12:30:35Z",
    "quote": "i think it was not fair game i think it s very hard to play a game five versus eight and when scottie barnes gets three two shots in a game and he gets only three free throws in a game and we got 14 f",
@@ -2406,12 +2376,6 @@
    "quote": "it s always going to be up and down throughout a season but it s trending up always and we re just building off experience we re getting more and more",
    "run_id": "2026-11-30T0155Z-20utc",
    "slot_date": "2026-11-29"
-  },
-  "qd6VIngupU8": {
-   "at": "2026-11-24T23:29:20Z",
-   "quote": "very physical ball game obviously gets to overtime and phoenix made some more plays than you did but a lot of little things kind of added up to you falling a little bit short tonight",
-   "run_id": "2026-11-24T2327Z-14utc",
-   "slot_date": "2026-11-24"
   },
   "qr4wZE3_G9M": {
    "at": "2026-12-04T22:01:29Z",
@@ -2689,12 +2653,6 @@
    "run_id": "2026-12-01T0439Z-14utc",
    "slot_date": "2026-11-30"
   },
-  "xoH7GrTUPtE": {
-   "at": "2026-11-24T23:29:20Z",
-   "quote": "first of all they outplayed us their energy and hustle in general was excellent throughout the game but the big thing is the three point shooting it s hard to lose by 10 on that particular stat 10 mak",
-   "run_id": "2026-11-24T2327Z-14utc",
-   "slot_date": "2026-11-24"
-  },
   "xub0EJw5huE": {
    "at": "2026-11-27T22:41:10Z",
    "quote": "the biggest thing is discipline he plays at his own pace it s hard to speed him up so when he gets to certain spots on the floor if you re not disciplined that s where he really hurts you with drawing",
@@ -2786,5 +2744,310 @@
    "slot_date": "2026-12-01"
   }
  },
- "pending": {}
+ "pending": {
+  "7K-8B17z2E4": {
+   "channel": "Oklahoma City Thunder",
+   "clip_count": 10,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-08",
+   "speaker": "Kenrich Williams",
+   "title": "Practice Media Availability with Kenrich Williams | December 8, 2026 | OKC Thunder",
+   "top_quote": "You have to be careful not to chase your shadow, and we try not to do that. We try to look at things in five, 10-game segments, and there are definitely trends in those segments. I thought we did a good amount of things the other night that gave us a good chance. I thought our pressure was as good as it's been in a while. I thought our discipline to the game plan, having them out of their patterns on a lot of possessions, held Luka Doncic to a pretty mild night for his standards. Josh Richardson obviously got a little bit more, but I thought everything was earned. I thought we took a step forward defensively against a very good offensive team.",
+   "video_id": "7K-8B17z2E4"
+  },
+  "A63yuo8fXhM": {
+   "channel": "Philadelphia 76ers",
+   "clip_count": 9,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-08",
+   "speaker": "Nick Nurse",
+   "title": "Philadelphia 76ers Practice Media Availability 🎙️ | Coach Nurse | 12.08.26",
+   "top_quote": "He was pretty good. He was allowed to do some half court live work and he was moving pretty good. He looked good.",
+   "video_id": "A63yuo8fXhM"
+  },
+  "GTsPkQBSfBk": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 10,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-08",
+   "speaker": "Chris Finch",
+   "title": "“These Guys Need To Know Who They Are.” | Chris Finch Practice Sound | 12.08.26",
+   "top_quote": "The first thing with young player development is that player has to realize who he is as a player. Things go down the wrong path when that player thinks that he is somebody else or needs to do something else at that point in his career. It does not mean they cannot grow or develop into different roles or have added responsibility, but the reality is these guys need to know who they are and then just be really good at that. All these guys get to the league by being good at something.",
+   "video_id": "GTsPkQBSfBk"
+  },
+  "IplexUrS8rk": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-08",
+   "speaker": "Ayo Dosunmu",
+   "title": "“We Are Now The Hunted.” | Ayo Dosunmu Practice Sound | 12.08.26",
+   "top_quote": "Just being able to contest every shot gives you a chance to ultimately get a stop. And I think overtimes, people don't understand, but in the NBA, it's the best players in the world. So sometimes a light contest, players are so good that they don't even see you. And it can be also sometimes the best contest in the world also, and they still can make the shot. So it's all about doing it on a consistent basis and really having that be your foundation and be something a part of who you are, your identity.",
+   "video_id": "IplexUrS8rk"
+  },
+  "K44BO6dxGBU": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-08",
+   "speaker": "Devin Vassell",
+   "title": "Devin Vassell on Spurs Strategy Heading Into NBA Cup Semifinals Against Memphis",
+   "top_quote": "Just being myself. Being aggressive. If the game is calling for me to be aggressive and shoot, it's that. If I got a screen, if I got a guard, whatever the case may be, just being aggressive in everything that I do. And the coaches and my teammates have a lot of trust in me, so I just got to keep doing that.",
+   "video_id": "K44BO6dxGBU"
+  },
+  "Qnm4CzVg1BU": {
+   "channel": "Philadelphia 76ers",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-08",
+   "speaker": "VJ Edgecombe",
+   "title": "Philadelphia 76ers Practice Media Availability 🎙️ | VJ Edgecombe | 12.08.26",
+   "top_quote": "I didn't see the podcast, but I appreciate it. He's a basketball mind, he understands roles and you know playing alongside star players. He was in my position at a point where he played alongside greats, Hall of Famers, and he won, he accepted the role, and that's something I just try to make sure that I'm doing exceptionally well at. Just making sure that I'm excelling, you know, I'm just trying to make sure I excel every day, help this team excel, help us reach goals that we set for ourselves.",
+   "video_id": "Qnm4CzVg1BU"
+  },
+  "RGR9PO9PBuM": {
+   "channel": "Boston Celtics",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-08",
+   "speaker": "Sean Grande",
+   "title": "Live from Atlanta: NBA Cup Semifinals Pregame Show",
+   "top_quote": "I don't know about you, but I've been impressed with some of the environments that I have seen around the NBA for this tournament. What about you, on the ground, what are you feeling out there? I think there's going to be a lot of buzz in the building tonight. If you watched their game against Philadelphia, their quarterfinal game, it felt very much like a playoff game. And here, what the Celtics know a little bit about, because there have been a lot of playoff series with the Hawks over the last 20 years. I think there's still a healthy amount of skepticism and cynicism about the NBA Cup, how it pertains to the schedule, but as far as the actual thing itself and the games and competing for an in-season championship, you cannot deny that it has gained momentum.",
+   "video_id": "RGR9PO9PBuM"
+  },
+  "TcuocNELqLY": {
+   "channel": "Cleveland Cavaliers",
+   "clip_count": 14,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-08",
+   "speaker": "Kenny Atkinson",
+   "title": "Cavs Practice | Kenny Atkinson Media Availability | 12.08.2026",
+   "top_quote": "It just puts everybody back in their natural position, which is helpful.",
+   "video_id": "TcuocNELqLY"
+  },
+  "U3nBMVxdwlQ": {
+   "channel": "Cleveland Cavaliers",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-08",
+   "speaker": "Evan Mobley",
+   "title": "Cavs Practice | Evan Mobley Media Availability | 12.08.2026",
+   "top_quote": "This is big to use it a lot. Every single day you walk around, you are using it. It is kind of like a hand, finger, or anything. It will heal, but sometimes you get certain impacts that you still feel it a little bit. So, I just want to make sure I was all the way good, all the way back and ready to go, and so that is what we have been working towards.",
+   "video_id": "U3nBMVxdwlQ"
+  },
+  "Xqo6r35pw2E": {
+   "channel": "Phoenix Suns",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-08",
+   "speaker": "Jordan Goodwin",
+   "title": "Jordan Goodwin Practice Media Availability | 12-8-26",
+   "top_quote": "We have a lot of stuff going on with the trade and stuff like that, so getting to look like a newer, newer team. Trying to get Devin Booker in the rhythm with us. Hopefully he can help us out Thursday. I think adding him will help out with a lot of the ball movement on the offensive end and help us defensively as well.",
+   "video_id": "Xqo6r35pw2E"
+  },
+  "ds6bmsM8TOE": {
+   "channel": "HoopsHype",
+   "clip_count": 2,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-08",
+   "speaker": "Jamahl Mosley",
+   "title": "Jamahl Mosley on officiating and flops against Pelicans",
+   "top_quote": "Within the bounds of the game, teams are being more physical, they're grabbing, they're pulling, and they're trying to see what they can get away with. As a point of emphasis, do you lose ground as a team if every other team is doing it? Should every team really be trying to push the envelope and see what they do? The hard part about it is we push the envelope, it gets called against us. I couldn't tell you how many illegal screens there were, how many flop situations there were. I say it, you can't have it both ways. You can't flop and get an illegal screen. One it's gotta be something. You gotta either not reward the flop and let us play through it and we'll figure it out.",
+   "video_id": "ds6bmsM8TOE"
+  },
+  "g47QRsIeeLI": {
+   "channel": "Denver Nuggets",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-08",
+   "speaker": "Trevon Brazile",
+   "title": "Denver Nuggets Full Practice Media Availability | 12.8.26",
+   "top_quote": "No, they were telling me keep doing what I'm doing, you know, little things, rebounding, defense, hitting open threes, and you know, just being an impact on both sides of the ball.",
+   "video_id": "g47QRsIeeLI"
+  },
+  "iiHxt4L817U": {
+   "channel": "HoopsHype",
+   "clip_count": 10,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-08",
+   "speaker": "Cyro Asseo",
+   "title": "Top 10 NBA Rookies In 2026-27 Per HoopsHype Global Rating",
+   "top_quote": "Allen Graves, the Toronto Raptors. Seven points and four boards a night for Toronto and his ratings modest but his adjusted plus-minus ranks 39th in the entire NBA, adding more than a point and a half per hundred possessions.",
+   "video_id": "iiHxt4L817U"
+  },
+  "kXo5IIH_qmA": {
+   "channel": "Denver Nuggets",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-08",
+   "speaker": "Marvin Bagley III",
+   "title": "Denver Nuggets Players Get Interviewed By Kids",
+   "top_quote": "Can I borrow twenty bucks? Twenty bucks? You know what, after we get off camera, I got you. I'm gonna go and a jersey, so I'm gonna get that to you.",
+   "video_id": "kXo5IIH_qmA"
+  },
+  "m-9oGRaCE3c": {
+   "channel": "Cleveland Cavaliers",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-08",
+   "speaker": "James Harden",
+   "title": "Cavs Practice | James Harden Media Availability | 12.08.2026",
+   "top_quote": "Overcommunicating. Teach, but not overteach. Still got to have freedom, still got to let guys be able to play basketball without overthinking. So just picking and choosing when to pick my spots and when to say something. But I think for all of us, it's just getting back to the basics, finding the fundamentals of both ends of basketball, for consistent periods of time.",
+   "video_id": "m-9oGRaCE3c"
+  },
+  "sBkc3HJI6Q4": {
+   "channel": "Orlando Magic",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-08",
+   "speaker": "Coach Jamahl Mosley",
+   "title": "PRACTICE SOUND: COACH SWEENEY, ANTHONY BLACK & DESMOND BANE PRESENTED BY SAS",
+   "top_quote": "Franz Wagner named Player of the Week. Just how impressed are you with the way that he's playing and continuing to elevate his game week by week? Impressed is an understatement. He has been phenomenal all year and I think him getting recognized for how well he's playing is well deserved. It also speaks to how we're playing as a team. Individual honors are because of your production and the team success. The way guys are playing, those guys should all take some pride in him being recognized.",
+   "video_id": "sBkc3HJI6Q4"
+  },
+  "uxnjt14QhM4": {
+   "channel": "Golden State Warriors",
+   "clip_count": 12,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-08",
+   "speaker": "Stephen Curry",
+   "title": "Stephen Curry on His 47 Point Masterpiece vs. Pelicans",
+   "top_quote": "I talked about it when I saw y'all first. This was one that could be on my feet pretty early, even though I couldn't go game speed, but I could get the ball in my hand and get shots up. The last seven days, if you came and saw me work out, you probably wouldn't have known I had anything going on just because this was the last little bit of healing. I was very confident that I could physically go out and get back into the rhythm of an NBA game and the actions that I'm used to. Obviously, it's nice to see the ball go in though.",
+   "video_id": "uxnjt14QhM4"
+  },
+  "wT2ZcqbroYY": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-08",
+   "speaker": "Terrence Shannon Jr",
+   "title": "“I Play The Same Regardless.” | Terrence Shannon Jr Practice Sound | 12.08.26",
+   "top_quote": "Going into the season, coach emphasized that we need to contest shots more. We had a very low rate at contesting shots at the end of possessions. We play good defense, but it wouldn't be a shot contest, so I feel like we really locked in on that and we're doing a better job this year.",
+   "video_id": "wT2ZcqbroYY"
+  },
+  "wsOZC6ieh3Y": {
+   "channel": "Philadelphia 76ers",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-08",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T00:43:28Z",
+   "run_id": "2026-12-09T0040Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-08",
+   "speaker": "Kentavious Caldwell-Pope",
+   "title": "Philadelphia 76ers Practice Media Availability 🎙️ | Kentavious Caldwell-Pope | 12.08.26",
+   "top_quote": "Me and Tyrese Maxey, we talk a lot. That is one thing I always tell him, we are going to need you, continue to play your game, especially in the second unit when he is out there. This is time where you get going, you get your shots. For me, he has been better at being a point guard in that second unit, bringing the ball up the floor, making sure he controls the pace of the game. Also his passes and his finishing, he has been great as far as what I have been seeing.",
+   "video_id": "wsOZC6ieh3Y"
+  }
+ }
 }

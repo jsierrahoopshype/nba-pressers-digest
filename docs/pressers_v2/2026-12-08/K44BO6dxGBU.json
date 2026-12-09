@@ -1,0 +1,200 @@
+{
+  "video_title": "Devin Vassell on Spurs Strategy Heading Into NBA Cup Semifinals Against Memphis",
+  "speakers_seen": [
+    "Devin Vassell"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Devin Vassell",
+      "timestamp": "00:17",
+      "summary_phrase": "Devin Vassell on his aggressive offensive mindset for the Spurs",
+      "names_mentioned": [],
+      "excerpt": "If the game is calling for me to be aggressive and shoot, it's that.",
+      "quote": "Just being myself. Being aggressive. If the game is calling for me to be aggressive and shoot, it's that. If I got a screen, if I got a guard, whatever the case may be, just being aggressive in everything that I do. And the coaches and my teammates have a lot of trust in me, so I just got to keep doing that.",
+      "text_blocks": [],
+      "start_seconds": 17,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Vassell on his mindset heading into the NBA Cup semifinals: If the game is calling for me to be aggressive and shoot, it is that. The coaches and my teammates have a lot of trust in me, so I just have to keep doing that.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Devin Vassell discusses his personal approach to being aggressive on the offensive end.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Devin Vassell",
+      "timestamp": "00:43",
+      "summary_phrase": "Devin Vassell on the team's selfless culture and winning objective",
+      "names_mentioned": [],
+      "excerpt": "Everybody's selfless on this team. You see it on the court, off the court, we're all super close.",
+      "quote": "Everybody's selfless on this team. You see it on the court, off the court, we're all super close. All we want to do is win. That's our main objective is to win. And so whatever that takes, if there's three people scoring 20, there's one person scoring 20, everybody has a steal, it doesn't matter. Whatever it takes to win, that's what we're going to do and nobody cares about the points per game or this or that. It's just as long as you win, we're good.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 76,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Devin Vassell on the Spurs culture: Everybody is selfless on this team. We are all super close. All we want to do is win. It does not matter who is scoring, as long as you win, we are good.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Devin Vassell describes the selfless team culture within the San Antonio Spurs locker room.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Devin Vassell",
+      "timestamp": "01:10",
+      "summary_phrase": "Devin Vassell on preparing for Memphis without Tyrese Jerome",
+      "names_mentioned": [
+        "Tyrese Jerome"
+      ],
+      "excerpt": "He's definitely a huge factor for them, of course, so obviously a change is yes.",
+      "quote": "He's definitely a huge factor for them, of course, so obviously a change is yes, but I mean they still have a really good team. They have a good record, good coaches, so we know it's going to be tough no matter if he was playing or if it's not. We can't take anything for granted and we're excited to be here and we're excited to get this game going.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Devin Vassell on facing Memphis without Tyrese Jerome: He is a huge factor for them, but they still have a really good team. We know it is going to be tough no matter who is playing.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Jerome"
+        ],
+        "teams": [
+          "SAS",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Devin Vassell discusses the upcoming game against Memphis and the impact of Tyrese Jerome's absence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Devin Vassell",
+      "timestamp": "01:36",
+      "summary_phrase": "Devin Vassell on managing shooting slumps and maintaining confidence",
+      "names_mentioned": [],
+      "excerpt": "You can't control your missing and your makes, but at the end of the day you control your effort.",
+      "quote": "It's a make-or-miss league and we've had this conversation many times before of me maybe not shooting a ball how I want to and then I go on a stretch where I don't miss a shot. That's just how basketball is. You can't control your missing and your makes, but at the end of the day you control your effort. And I know at the end of the day I'm not going to end off the season shooting where I'm shooting right now. So just staying confident, don't get too high, don't get too low, and just keep being myself and I know everything will even out.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Devin Vassell on his shooting struggles: It is a make or miss league. You cannot control your makes, but you control your effort. I know I am not going to end the season shooting where I am right now. Just stay confident.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Devin Vassell explains his mindset regarding his current shooting performance and maintaining confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Devin Vassell",
+      "timestamp": "02:07",
+      "summary_phrase": "Devin Vassell on bouncing back from slumps during his career",
+      "names_mentioned": [
+        "CP"
+      ],
+      "excerpt": "A couple years ago, I think with CP was here, I had a slump for like two months.",
+      "quote": "A couple years ago, I think with CP was here, I had a slump for like two months where I just couldn't make a shot. But at the end of the day you just, like I said, you never get too high, never get too low and at the end of the day it's going to, as long as you keep working and you keep having confidence in yourself, it's going to turn. A bunch of great shooters have gone through a slump, whatever the case may be, but you go through slumps, it is what it is.",
+      "text_blocks": [],
+      "start_seconds": 127,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Devin Vassell on dealing with slumps: A couple years ago I had a slump for like two months where I just could not make a shot. You never get too high, never get too low. As long as you keep working, it is going to turn.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chris Paul"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Devin Vassell reflects on a past shooting slump he experienced while playing alongside Chris Paul.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Devin Vassell",
+      "timestamp": "02:49",
+      "summary_phrase": "Devin Vassell on the Spurs' hunger to win the In-Season Tournament",
+      "names_mentioned": [],
+      "excerpt": "We're hungry. This is one of the things that we wanted this year was to win the in-season tournament.",
+      "quote": "We're hungry. This is one of the things that we wanted this year was to win the in-season tournament and this is a big game. This is first to go to Indiana, so we're excited for it. We lost obviously last year, we lost in the finals last year, so we're coming for everything this year.",
+      "text_blocks": [],
+      "start_seconds": 169,
+      "end_seconds": 186,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Devin Vassell says the Spurs are hungry to win the NBA Cup: This is one of the things that we wanted this year. We lost in the finals last year, so we are coming for everything this year.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Devin Vassell expresses the team's motivation to win the NBA Cup after falling short last year.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "K44BO6dxGBU",
+  "url": "https://www.youtube.com/watch?v=K44BO6dxGBU",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-08T21:08:55Z",
+  "duration_seconds": 186,
+  "processed_at": "2026-12-09T00:41:51Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false
+}

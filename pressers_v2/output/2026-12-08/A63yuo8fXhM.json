@@ -1,0 +1,287 @@
+{
+  "video_title": "Philadelphia 76ers Practice Media Availability 🎙️ | Coach Nurse | 12.08.26",
+  "speakers_seen": [
+    "Nick Nurse"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Nick Nurse",
+      "timestamp": "00:01",
+      "summary_phrase": "Nick Nurse on the progress of a player's injury recovery",
+      "names_mentioned": [],
+      "excerpt": "he was allowed to do some half court live work and he was moving pretty good.",
+      "quote": "He was pretty good. He was allowed to do some half court live work and he was moving pretty good. He looked good.",
+      "verbatim_original_language": "",
+      "start_seconds": 1,
+      "end_seconds": 10,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Nick Nurse says an injured player was able to do some half court live work today and was moving pretty good.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Nick Nurse provides an update on an injured player who participated in half-court live work during practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Nick Nurse",
+      "timestamp": "00:15",
+      "summary_phrase": "Nick Nurse on the timeline for a player's full return",
+      "names_mentioned": [],
+      "excerpt": "there's still no full court yet and all that stuff so I would imagine there's still a couple steps.",
+      "quote": "I don't know. That's all going to be medical. There's still no full court yet and all that stuff so I would imagine there's still a couple steps to go. I would just wait to see what they say, how he comes out of today and where we progress tomorrow, if there was a progression.",
+      "verbatim_original_language": "",
+      "start_seconds": 15,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Nick Nurse says there is no timeline for a full return for their injured player yet as there are still a couple steps to go in the medical process.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Nick Nurse discusses the medical recovery process and the remaining steps for an injured player to return to full-court activity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Nick Nurse",
+      "timestamp": "01:29",
+      "summary_phrase": "Nick Nurse on the need for the starting five to play together",
+      "names_mentioned": [],
+      "excerpt": "I know the five starters haven't played together maybe eight times and I don't know what the full complement has been.",
+      "quote": "I think it would be great and I think we need it. I know the five starters haven't played together maybe eight times and I don't know what the full complement has been, but probably very few. I just think we need to see it. Obviously, probably our best version is that, and we'd like to get it out there and just see what rotations look like and minutes look like so we can start at least getting some data to figure out what adjustments we could possibly make.",
+      "verbatim_original_language": "",
+      "start_seconds": 89,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Nick Nurse says the Sixers need to see their starting five play together to figure out rotations and adjustments. The group has played very few games together this season.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Nick Nurse explains the importance of getting the starting five lineup together to evaluate rotations and collect data.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Nick Nurse",
+      "timestamp": "02:05",
+      "summary_phrase": "Nick Nurse on the impact of a player's absence",
+      "names_mentioned": [],
+      "excerpt": "he's a scorer, first of all, so you certainly feel that impact, but just the depth in there at the middle.",
+      "quote": "Just the depth. He's a scorer, first of all, so you certainly feel that impact, but just the depth in there at the middle, the wing, the four, the three, gives us a little more flexibility of who's in the game.",
+      "verbatim_original_language": "",
+      "start_seconds": 125,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Nick Nurse discusses the impact of a player's absence on team depth, noting that the player's scoring ability and versatility on the wing and at the four are missed.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Nick Nurse describes how the absence of a scoring player affects the team's depth and positional flexibility.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Nick Nurse",
+      "timestamp": "02:38",
+      "summary_phrase": "Nick Nurse on integrating a player back into the rotation",
+      "names_mentioned": [],
+      "excerpt": "we spent a lot of time with like the top eight or nine guys interchanging and getting out there.",
+      "quote": "The nice thing about getting him back today is we spent a lot of time with like the top eight or nine guys interchanging and getting out there and getting the feel of that. When you're out for an extended period again, there's little wrinkles and little additions to plays, new play, all these things that go on, and sometimes when you're out, those go by you pretty quick. Being able to have a couple days to get him up to speed on that and just a little bit more feel of being out there with his guys that he'll be out there with should help that.",
+      "verbatim_original_language": "",
+      "start_seconds": 158,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nick Nurse says getting an injured player back in practice is crucial to get them up to speed on new plays and wrinkles added to the system while they were out.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nick Nurse explains the process of reintegrating a player into the rotation after an extended absence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Nick Nurse",
+      "timestamp": "03:36",
+      "summary_phrase": "Nick Nurse on the constant need for team chemistry adjustments",
+      "names_mentioned": [],
+      "excerpt": "you're kind of always adjusting that depending on people coming in and out.",
+      "quote": "You want to pick up where you left off, but I think it does, you know, we talk about this all the time, like sometimes we have a set lineup one way or the other. Let's say three guys come back from injury and it looks like the chemistry gets a little, takes a game maybe, and then two games later that group's rolling again. So I think you're kind of always adjusting that depending on people coming in and out, but usually, hopefully it doesn't take a whole game. Usually after a quarter or a half, you kind of start feeling some chemistry getting more connected.",
+      "verbatim_original_language": "",
+      "start_seconds": 216,
+      "end_seconds": 257,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Nick Nurse on team chemistry: It usually takes a quarter or a half for a group to get connected when players return from injury.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nick Nurse discusses the challenges of maintaining team chemistry when players are frequently entering and exiting the lineup due to injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Nick Nurse",
+      "timestamp": "04:34",
+      "summary_phrase": "Nick Nurse on the team's professionalism and work ethic",
+      "names_mentioned": [],
+      "excerpt": "we've talked a lot about his kind of presence and leadership and professionalism and work ethic.",
+      "quote": "I mean, I think we've talked a lot about his kind of presence and leadership and professionalism and work ethic and all that stuff. That's all positives for the team. I think for the most part, we've thought there would be a little bit more attention, maybe a little bit more storylines out there, whatever. We had a little bit early, but it just seems a little bit matter-of-factly now. We're getting to the games, we're getting to work, we're getting to the film room.",
+      "verbatim_original_language": "",
+      "start_seconds": 274,
+      "end_seconds": 307,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Nick Nurse says the team's focus has shifted to being matter of fact about their work and film study, noting that the outside storylines have quieted down.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Nick Nurse comments on the team's professional approach and focus on daily work despite external storylines.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Nick Nurse",
+      "timestamp": "05:15",
+      "summary_phrase": "Nick Nurse on the team's depth and resilience",
+      "names_mentioned": [],
+      "excerpt": "the depth is decent and we should be able to withstand guys being out a little bit better.",
+      "quote": "The depth is decent and we should be able to withstand guys being out a little bit better. We've had our share of guys out, but we've also withstood it pretty well too and that was kind of the hope so far. I mean, I think we need to keep pushing. There's plenty to get better at, a lot to improve on and that's what we're just trying to hammer home every day.",
+      "verbatim_original_language": "",
+      "start_seconds": 315,
+      "end_seconds": 343,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nick Nurse says the team's depth is decent and they have been able to withstand injuries well, but there is still plenty to improve on.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Nick Nurse reflects on the team's ability to maintain performance levels despite dealing with various player absences.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Nick Nurse",
+      "timestamp": "06:05",
+      "summary_phrase": "Nick Nurse on the importance of player movement and cutting",
+      "names_mentioned": [],
+      "excerpt": "our cutting game is certainly improved. It's really important about part of what we're doing.",
+      "quote": "I think our cutting game is certainly improved. It's really important about part of what we're doing. I think we need to amp that up even. We need more cutting. I mean, hey, listen, Joe's throwing great passes this year too. We got a couple guys that can really fire it to cutters and I think we've improved it. The quality and the quantity needs to both continue to rise.",
+      "verbatim_original_language": "",
+      "start_seconds": 365,
+      "end_seconds": 392,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nick Nurse says the team's cutting game has improved but needs to be amped up even more, noting that they have guys who can really fire passes to cutters.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Joe"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Nick Nurse evaluates the team's improvement in cutting and passing, specifically highlighting Joe's playmaking ability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "A63yuo8fXhM",
+  "url": "https://www.youtube.com/watch?v=A63yuo8fXhM",
+  "channel_team": "Philadelphia 76ers",
+  "published": "2026-12-08T19:35:39Z",
+  "duration_seconds": 445,
+  "processed_at": "2026-12-09T00:42:27Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false
+}

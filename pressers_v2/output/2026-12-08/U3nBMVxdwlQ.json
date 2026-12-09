@@ -1,0 +1,165 @@
+{
+  "video_title": "Cavs Practice | Evan Mobley Media Availability | 12.08.2026",
+  "speakers_seen": [
+    "Evan Mobley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Evan Mobley",
+      "timestamp": "00:06",
+      "summary_phrase": "Evan Mobley on his recovery process and physical readiness",
+      "names_mentioned": [],
+      "excerpt": "I just want to make sure I was all the way good, all the way back",
+      "quote": "This is big to use it a lot. Every single day you walk around, you are using it. It is kind of like a hand, finger, or anything. It will heal, but sometimes you get certain impacts that you still feel it a little bit. So, I just want to make sure I was all the way good, all the way back and ready to go, and so that is what we have been working towards.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Evan Mobley says he is focused on being all the way back and ready to go as he manages his recovery process.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Evan Mobley discusses his physical recovery and readiness to return to the court during a media availability session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Evan Mobley",
+      "timestamp": "01:21",
+      "summary_phrase": "Evan Mobley on the team's defensive struggles and necessary improvements",
+      "names_mentioned": [],
+      "excerpt": "I think we just got to be better on the ball.",
+      "quote": "I think we just got to be better on the ball. A lot of teams are just getting to our paint too easily, and I think that just comes with a little bit more effort and a little bit more smarts on who we are guarding and knowing their tendencies. If we know their tendencies and what they want to do, and we play those games, I think we can do a better job of keeping them out of the paint and getting to what they want to do.",
+      "text_blocks": [],
+      "start_seconds": 81,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Evan Mobley says the Cavs need to be better on the ball and stop letting teams get into the paint so easily.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley explains the need for better individual defensive effort and awareness to prevent opponents from reaching the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Evan Mobley",
+      "timestamp": "02:16",
+      "summary_phrase": "Evan Mobley's primary focus for his return to the court",
+      "names_mentioned": [],
+      "excerpt": "My main focus when I come back is the defensive end",
+      "quote": "My main focus when I come back is the defensive end and making sure we get our defense back up and running on all cylinders as best as possible. Also rebounding as well, coming in and trying to affect the rebounding game as well. I feel like we have been struggling in those two areas, so I feel like those are two of my strong suits, so I am going to try to come in and boost those up and from there just get it flowing back home.",
+      "text_blocks": [],
+      "start_seconds": 136,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Evan Mobley says his main focus upon returning is boosting the team defense and rebounding.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley identifies defense and rebounding as the primary areas he intends to improve upon his return to the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Evan Mobley",
+      "timestamp": "03:22",
+      "summary_phrase": "Evan Mobley on maintaining urgency during the team's losing stretch",
+      "names_mentioned": [],
+      "excerpt": "We cannot panic, but we have to have a sense of urgency to get it going",
+      "quote": "There have been teams that struggled early in the years before and made it to the championship rounds. So, we know we have to get it going, but we cannot panic, but we have to have a sense of urgency to get it going and start playing at the level we know we can play at. So, I think that is the main focus right now is just locking in day by day and chipping away and just keep continuing to get better and start getting some wins going.",
+      "text_blocks": [],
+      "start_seconds": 202,
+      "end_seconds": 236,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Evan Mobley on the Cavs losing stretch: We cannot panic but we have to have a sense of urgency to get it going.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley discusses the team's mindset and the need for urgency during their current losing stretch.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Evan Mobley",
+      "timestamp": "04:33",
+      "summary_phrase": "Evan Mobley on the value of player-led meetings",
+      "names_mentioned": [],
+      "excerpt": "It was a good player-led meeting and I think everyone spoke up and talked",
+      "quote": "This last one that we had was really involved, just trying to bring some spirit into our guys and get them locked in to where we do not have certain lapses in certain things that we cannot have during the game. I think it was a good player-led meeting and I think everyone spoke up and talked and got their point across and everyone was understood and now we just got to execute that.",
+      "text_blocks": [],
+      "start_seconds": 273,
+      "end_seconds": 301,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Evan Mobley says the recent player led meeting was really involved and helped get everyone on the same page.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Evan Mobley reflects on the effectiveness of a recent player-led meeting aimed at improving team focus and execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "U3nBMVxdwlQ",
+  "url": "https://www.youtube.com/watch?v=U3nBMVxdwlQ",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-08T19:09:44Z",
+  "duration_seconds": 367,
+  "processed_at": "2026-12-09T00:42:36Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false
+}

@@ -1,0 +1,479 @@
+{
+  "video_title": "Cavs Practice | Kenny Atkinson Media Availability | 12.08.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:05",
+      "summary_phrase": "Evan Mobley's return restores the team's natural defensive positioning",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "It just puts everybody back in their natural position, which is helpful.",
+      "quote": "It just puts everybody back in their natural position, which is helpful.",
+      "verbatim_original_language": "",
+      "start_seconds": 5,
+      "end_seconds": 10,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says Evan Mobley returning to the lineup helps the Cavs because it puts everyone back in their natural positions.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Head coach Kenny Atkinson discusses how Evan Mobley returning to the lineup helps the team's defensive positioning.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:21",
+      "summary_phrase": "Evan Mobley provides essential secondary rim protection for the defense",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "I think it's a secondary rim protector that's so important that we've relied on over these last couple years.",
+      "quote": "I think it's a secondary rim protector that's so important that we've relied on over these last couple years.",
+      "verbatim_original_language": "",
+      "start_seconds": 21,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson emphasizes the importance of Evan Mobley as a secondary rim protector for the Cavs defense.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson highlights the importance of Evan Mobley as a secondary rim protector for the Cavaliers defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:35",
+      "summary_phrase": "Evan Mobley adds a new dimension as a secondary ball-handler",
+      "names_mentioned": [
+        "Evan Mobley",
+        "Darius Garland"
+      ],
+      "excerpt": "He gives us that secondary ball-handler, third ball-handler, it leaves Darius Garland a little from having to play pick-and-roll all the time.",
+      "quote": "He gives us that secondary ball-handler, third ball-handler, it leaves Darius Garland a little from having to play pick-and-roll all the time. Evan Mobley can play inverted pick-and-roll, catches it in our open action, and just gives us another option and not just shoot. He shot the ball really well this year.",
+      "verbatim_original_language": "",
+      "start_seconds": 35,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson says Evan Mobley gives the Cavs a secondary ball-handler, which takes pressure off Darius Garland to run pick-and-roll constantly.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley",
+          "Darius Garland"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson explains how Evan Mobley's playmaking ability relieves pressure on Darius Garland in the offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:04",
+      "summary_phrase": "Evan Mobley has become more vocal during his injury absence",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "He's in all the film sessions obviously and very vocal, more vocal than he was even last year.",
+      "quote": "He's in all the film sessions obviously and very vocal, more vocal than he was even last year and he made big jumps, but more vocal than ever, which is great.",
+      "verbatim_original_language": "",
+      "start_seconds": 64,
+      "end_seconds": 76,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson notes that Evan Mobley has been more vocal than ever while sidelined, staying active in film sessions.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson notes that Evan Mobley has become more vocal while sidelined with his injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:33",
+      "summary_phrase": "Evan Mobley's impact on winning is his primary contribution",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "Evan Mobley impacts winning. That's been his MO since he's gotten in the league.",
+      "quote": "Evan Mobley impacts winning. That's been his MO since he's gotten in the league, so it's so many different ways he helps our team and puts guys in the right, right spots again.",
+      "verbatim_original_language": "",
+      "start_seconds": 93,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson on Evan Mobley: He impacts winning. That has been his MO since he got in the league.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson describes how Evan Mobley consistently impacts winning for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:57",
+      "summary_phrase": "Dean Wade playing heavy minutes due to Evan Mobley's absence",
+      "names_mentioned": [
+        "Evan Mobley",
+        "Dean Wade"
+      ],
+      "excerpt": "You have to play Dean Wade at the four a lot, especially when we play these bigs.",
+      "quote": "You have to play Dean Wade at the four a lot, especially when we play these bigs, the Miamis, the Orlandos, these teams that have these two bigs. Obviously, it's not as, you know, we miss him in that sense.",
+      "verbatim_original_language": "",
+      "start_seconds": 117,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson explains that Dean Wade has been playing heavy minutes at the four to help the Cavs match up against teams with two bigs.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dean Wade",
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE",
+          "MIA",
+          "ORL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Kenny Atkinson explains the necessity of playing Dean Wade at the four due to Evan Mobley's absence.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:36",
+      "summary_phrase": "Managing Evan Mobley's workload upon his return to the lineup",
+      "names_mentioned": [
+        "Evan Mobley",
+        "Steve"
+      ],
+      "excerpt": "I'll just, like I always do, rely on Steve and our performance team to have a great rapport.",
+      "quote": "I'll just, like I always do, rely on Steve and our performance team to have a great rapport. I'll get that, that'll be usually day of the game I get that.",
+      "verbatim_original_language": "",
+      "start_seconds": 156,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Kenny Atkinson says he will rely on the performance team to manage Evan Mobley's workload upon his return.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Kenny Atkinson discusses his process for managing Evan Mobley's workload upon his return to the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:58",
+      "summary_phrase": "The team needs to prioritize getting stops to improve pace",
+      "names_mentioned": [],
+      "excerpt": "Starts with getting stops. We got to get stops.",
+      "quote": "Starts with getting stops. We got to get stops. It's easier to score when you're not taking it out of the basket, so, you know, high outlets, kick aheads, kick acrosses, that we're so good at, but that's a big part of our emphasis today in practice, playing with more pace.",
+      "verbatim_original_language": "",
+      "start_seconds": 178,
+      "end_seconds": 198,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavs need to prioritize getting stops to improve their pace: It is easier to score when you are not taking it out of the basket.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson emphasizes the need for the team to get stops to improve their offensive pace.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:34",
+      "summary_phrase": "Improving team movement and cutting principles remains a priority",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "We're still not there. There's still some flunkiness with that.",
+      "quote": "We're still not there. There's still some flunkiness with that. We just got to keep drilling it. I think Evan Mobley coming back, he knows exactly what we're doing, I think that's going to help us.",
+      "verbatim_original_language": "",
+      "start_seconds": 214,
+      "end_seconds": 228,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Kenny Atkinson says the Cavs are still drilling movement and cutting principles to clean up some flunkiness in the offense.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the team's ongoing need to drill movement principles and how Evan Mobley's return will assist.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:59",
+      "summary_phrase": "Finding the right balance between isolation and team offense",
+      "names_mentioned": [
+        "Donovan Mitchell",
+        "Darius Garland"
+      ],
+      "excerpt": "I think we found a good balance of that where we're not overly reliant on one.",
+      "quote": "I think we found a good balance of that where we're not overly reliant on one. We're always trying to find that balance and that diversity that helps our offense, so I think we're in a decent place with it.",
+      "verbatim_original_language": "",
+      "start_seconds": 239,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Kenny Atkinson believes the Cavs have found a good balance between isolation and team offense.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson reflects on the team's balance between isolation scoring and team-oriented offensive sets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "04:25",
+      "summary_phrase": "Evan Mobley's role as a third ball-handler in the playoffs",
+      "names_mentioned": [
+        "Evan Mobley",
+        "Donovan Mitchell",
+        "Darius Garland"
+      ],
+      "excerpt": "We really had to go to Evan Mobley as that third ball-handler when they took away Donovan Mitchell and Darius Garland.",
+      "quote": "I think you look at the playoffs last year, that's the prime example where we really had to go to Evan Mobley as that third ball-handler when they took away Donovan Mitchell and Darius Garland. He's really capable of doing that and gives us more balance in the offense.",
+      "verbatim_original_language": "",
+      "start_seconds": 265,
+      "end_seconds": 284,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson highlights Evan Mobley's role as a third ball-handler, noting it was crucial in the playoffs when teams took away Donovan Mitchell and Darius Garland.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley",
+          "Donovan Mitchell",
+          "Darius Garland"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson explains why Evan Mobley is a vital secondary ball-handler during playoff scenarios.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "05:04",
+      "summary_phrase": "Kenny Atkinson's relationship with Darius Garland continues to grow",
+      "names_mentioned": [
+        "Darius Garland"
+      ],
+      "excerpt": "It just grows even stronger and sometimes through the difficult times, that's when you really get even closer.",
+      "quote": "It just grows even stronger and sometimes through the difficult times, that's when you really get even closer with someone. I have a great relationship with him. I think he's probably the guy I talked the most to offline and on the phone, so I enjoy those conversations.",
+      "verbatim_original_language": "",
+      "start_seconds": 304,
+      "end_seconds": 322,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Kenny Atkinson says his relationship with Darius Garland has grown stronger through difficult times, noting he talks to him more than anyone else.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson describes his strong personal and professional relationship with Darius Garland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "05:25",
+      "summary_phrase": "Evan Mobley is nearing a breakthrough performance",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "I feel like he's ready. He's going to turn the corner here.",
+      "quote": "I feel like he's ready. He's going to turn the corner here. He needs a big game to get him going, but it's, and saw today in practice, he's getting close to turning the corner.",
+      "verbatim_original_language": "",
+      "start_seconds": 325,
+      "end_seconds": 338,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson feels Evan Mobley is ready to turn the corner: He needs a big game to get him going.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson expresses confidence that Evan Mobley is nearing a breakthrough performance after observing him in practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "06:01",
+      "summary_phrase": "Avoiding over-reliance on Evan Mobley's return",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "It's not Evan Mobley put your cape on and save us.",
+      "quote": "It's not Evan Mobley put your cape on and save us. It's just be the Evan Mobley that's impacted winning since he's been here. I think that's all we need. We don't need a cape, we need a push and need to get everybody in their right spots.",
+      "verbatim_original_language": "",
+      "start_seconds": 361,
+      "end_seconds": 379,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson on Evan Mobley's return: It is not Evan Mobley put your cape on and save us. It is just be the Evan Mobley that has impacted winning since he has been here.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson clarifies that the team does not need Evan Mobley to be a savior upon his return, just his usual self.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "TcuocNELqLY",
+  "url": "https://www.youtube.com/watch?v=TcuocNELqLY",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-08T19:06:59Z",
+  "duration_seconds": 395,
+  "processed_at": "2026-12-09T00:42:49Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false
+}

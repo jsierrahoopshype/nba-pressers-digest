@@ -1,0 +1,351 @@
+{
+  "video_title": "Practice Media Availability with Kenrich Williams | December 8, 2026 | OKC Thunder",
+  "speakers_seen": [
+    "Kenrich Williams",
+    "Jalen Williams"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenrich Williams",
+      "timestamp": "00:16",
+      "summary_phrase": "Kenrich Williams on OKC's defensive pressure and game plan discipline",
+      "names_mentioned": [
+        "Luka Doncic",
+        "Josh Richardson"
+      ],
+      "excerpt": "I thought our pressure was as good as it's been in a while.",
+      "quote": "You have to be careful not to chase your shadow, and we try not to do that. We try to look at things in five, 10-game segments, and there are definitely trends in those segments. I thought we did a good amount of things the other night that gave us a good chance. I thought our pressure was as good as it's been in a while. I thought our discipline to the game plan, having them out of their patterns on a lot of possessions, held Luka Doncic to a pretty mild night for his standards. Josh Richardson obviously got a little bit more, but I thought everything was earned. I thought we took a step forward defensively against a very good offensive team.",
+      "verbatim_original_language": "",
+      "start_seconds": 16,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenrich Williams on the Thunder defensive approach against Luka Doncic and the Mavs: We tried to keep him out of his patterns and I thought our discipline to the game plan was good.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic",
+          "Josh Richardson"
+        ],
+        "teams": [
+          "OKC",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Kenrich Williams discusses the Thunder defensive performance and game plan against the Mavericks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenrich Williams",
+      "timestamp": "01:10",
+      "summary_phrase": "Kenrich Williams on OKC's offensive execution against hard double-teams",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "Even in the Brooklyn games, they doubled us quite a bit and I thought our attacks were decisive.",
+      "quote": "Even in the Brooklyn games, they doubled us quite a bit and I thought our attacks were decisive. It all works together. You have to space well. Shai Gilgeous-Alexander has to have the right blend of attacking it and engaging it and also getting off it early when he feels like there's not a play to be made. I thought his balance of that last game was outstanding, and it showed up in the assists. Once the ball comes out, the guys have to make quick decisions and good decisions and finish the plays, and I thought we did that pretty well.",
+      "verbatim_original_language": "",
+      "start_seconds": 70,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenrich Williams on the Thunder offensive execution against double teams: Shai Gilgeous-Alexander has to have the right blend of attacking it and engaging it and also getting off it early when he feels like there is not a play to be made.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC",
+          "BKN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kenrich Williams explains the team offensive execution against double-teams and Shai Gilgeous-Alexander's decision making.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenrich Williams",
+      "timestamp": "01:57",
+      "summary_phrase": "Kenrich Williams on Ousmane Dieng's return and defensive impact",
+      "names_mentioned": [
+        "Ousmane Dieng",
+        "Luka Doncic"
+      ],
+      "excerpt": "It's certainly normalized us in terms of not having to play small out of weakness.",
+      "quote": "It's certainly normalized us in terms of not having to play small out of weakness. That's been a huge positive. We tried to keep his minutes down against Brooklyn and just try to get him back in the flow of things, and I thought he was right back to where he left off last game. He was really impactful out of the dunker, offensive rebounding, finishing plays. That's a tough cover for him. With Luka Doncic, we want to be up a little higher with him, and that's not his natural state as a pick-and-roll defender, so that was a little uncomfortable for him. I thought he got better as the game went on.",
+      "verbatim_original_language": "",
+      "start_seconds": 117,
+      "end_seconds": 161,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenrich Williams on Ousmane Dieng returning to the lineup: It has certainly normalized us in terms of not having to play small out of weakness. That has been a huge positive.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ousmane Dieng",
+          "Luka Doncic"
+        ],
+        "teams": [
+          "OKC",
+          "BKN",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Kenrich Williams discusses the impact of Ousmane Dieng returning to the lineup and his defensive challenges.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenrich Williams",
+      "timestamp": "02:42",
+      "summary_phrase": "Kenrich Williams on Ousmane Dieng's foundational improvement as a player",
+      "names_mentioned": [
+        "Ousmane Dieng"
+      ],
+      "excerpt": "Because he's a five, he's in a ton of pick-and-rolls defensively and his fundamentals have been really good.",
+      "quote": "Because he's a five, he's in a ton of pick-and-rolls defensively and his fundamentals have been really good there. He's improved his rebounding since the beginning of the season. That's happening every possession that there's a shot that doesn't go in on both ends. And then offensively, his pick-and-roll game and his spacing are two foundational things that we want to start every big, especially with. He's checked the boxes on all that stuff in a way that allows his talent to rise to the surface and for him to be very impactful in his minutes.",
+      "verbatim_original_language": "",
+      "start_seconds": 162,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenrich Williams on Ousmane Dieng development: His pick and roll game and his spacing are two foundational things that we want to start every big with.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ousmane Dieng"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Kenrich Williams analyzes the fundamental improvements and development of Ousmane Dieng.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenrich Williams",
+      "timestamp": "03:44",
+      "summary_phrase": "Kenrich Williams on Ousmane Dieng's growing confidence and experience",
+      "names_mentioned": [
+        "Ousmane Dieng",
+        "Cason Wallace",
+        "Chet Holmgren"
+      ],
+      "excerpt": "Confidence comes from the experience. He's now played 20-something games that he hadn't played 20 games ago.",
+      "quote": "Confidence comes from the experience. He's now played 20-something games that he hadn't played 20 games ago. I also think the fundamental stuff, I know I pound that drum all the time, I think that gives you confidence because every night you know that in the predictable parts of the game, you're going to be able to rise to the occasion on things that are happening all the time and helpful to the team. Cason Wallace is a great example of that, Chet Holmgren, they're great in our system fundamentals, and they're very confident players as a result.",
+      "verbatim_original_language": "",
+      "start_seconds": 224,
+      "end_seconds": 262,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kenrich Williams on how young players build confidence: Confidence comes from the experience. I know I pound that drum all the time, but the fundamental stuff gives you confidence.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ousmane Dieng",
+          "Cason Wallace",
+          "Chet Holmgren"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Kenrich Williams talks about how experience and fundamentals build confidence for young players like Ousmane Dieng.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenrich Williams",
+      "timestamp": "05:15",
+      "summary_phrase": "Kenrich Williams on the importance of rim protection and rebounding",
+      "names_mentioned": [
+        "Jalen Williams",
+        "Chet Holmgren"
+      ],
+      "excerpt": "Defensively, the rim is a reliable place to score from.",
+      "quote": "Defensively, the rim is a reliable place to score from. If you give a team a lot of rim attempts, they're going to score more than if you give them a lot of contested jump shots. The free-throw line is a predictable source of offense for teams, and those rim-protecting lineups tend to protect the paint and the rim, and they tend to keep teams off the free-throw line. It puts a lot of pressure on teams to make jump shots. We're in a stretch right now where teams have made a lot of jump shots against us, but that's a little more variable than if teams were just living at the rim against us.",
+      "verbatim_original_language": "",
+      "start_seconds": 315,
+      "end_seconds": 359,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenrich Williams on defensive philosophy: If you give a team a lot of rim attempts, they are going to score more than if you give them a lot of contested jump shots.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Kenrich Williams explains the defensive philosophy regarding rim protection versus perimeter jump shots.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jalen Williams",
+      "timestamp": "06:44",
+      "summary_phrase": "Jalen Williams on the team's rim protection and interior defense",
+      "names_mentioned": [
+        "Chet Holmgren"
+      ],
+      "excerpt": "We got two really good bigs down there that kind of play the rim well.",
+      "quote": "First thing is like, we got two really good bigs down there that kind of play the rim well. They make plays at the rim with Chet Holmgren and Ousmane Dieng. When Ousmane Dieng was out, we just kind of forced a lot of shots, I guess, because you're able to switch and guys aren't going to the basket as much. But overall, it's just those two guys down there holding the paint down.",
+      "verbatim_original_language": "",
+      "start_seconds": 404,
+      "end_seconds": 432,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jalen Williams on the importance of rim protection: When Ousmane Dieng was out, we just kind of forced a lot of shots because you are able to switch and guys are not going to the basket as much.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chet Holmgren",
+          "Ousmane Dieng"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jalen Williams discusses the importance of rim protection provided by Chet Holmgren and Ousmane Dieng.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jalen Williams",
+      "timestamp": "07:44",
+      "summary_phrase": "Jalen Williams on the impact of getting Jalen Williams and Chet Holmgren back",
+      "names_mentioned": [
+        "Jalen Williams",
+        "Chet Holmgren"
+      ],
+      "excerpt": "Chet Holmgren was all-defensive and he's just a presence at the rim, on the perimeter.",
+      "quote": "It's going to be huge. Chet Holmgren was all-defensive and he's just a presence at the rim, on the perimeter. Jalen Williams is like one of the best charge takers in the league, puts his body on the line every night. So you combine those two things with just that energy and effort and that spark plug that those two bring, it's going to help our team tremendously.",
+      "verbatim_original_language": "",
+      "start_seconds": 464,
+      "end_seconds": 490,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Jalen Williams on the return of Chet Holmgren: He is just a presence at the rim and on the perimeter. You combine that with the energy and effort he brings and it is going to help our team tremendously.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chet Holmgren"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jalen Williams discusses the impact of having Chet Holmgren and Jalen Williams back in the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jalen Williams",
+      "timestamp": "08:33",
+      "summary_phrase": "Jalen Williams on the role of faith and leadership within the team",
+      "names_mentioned": [
+        "Jesus"
+      ],
+      "excerpt": "I wouldn't be here without my faith and my faith in Jesus.",
+      "quote": "It's very important. Our faith is kind of what brought us here today. I know for me, I wouldn't be here without my faith and my faith in Jesus. Being able to kind of be that shoulder for the guys and they can lean on me and I take pride in that. I know that the NBA season could be a roller coaster if you don't have a foundation, because there's so many highs and lows and wins and losses and good nights and bad nights. I'm just trying to be the guy that people can lean on.",
+      "verbatim_original_language": "",
+      "start_seconds": 513,
+      "end_seconds": 551,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 8,
+      "social_post": "Jalen Williams on leadership and the grind of the NBA season: I know the season can be a roller coaster if you do not have a foundation. I am just trying to be the guy that people can lean on.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jalen Williams reflects on the role of faith and leadership in navigating the NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jalen Williams",
+      "timestamp": "09:39",
+      "summary_phrase": "Jalen Williams on the benefits of having extra practice time",
+      "names_mentioned": [],
+      "excerpt": "It's very rare during the season that you get this many days off.",
+      "quote": "It's very rare during the season that you get this many days off. I think it's really good for us, able to get guys healthy, able to kind of recover, and just mentally take a step back, get a mini break, which is good for us. I think the last few years we've been playing during this time or traveling with the cup, so of course you don't want to lose those games, but you definitely appreciate the days off.",
+      "verbatim_original_language": "",
+      "start_seconds": 579,
+      "end_seconds": 610,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jalen Williams on the benefit of the Thunder having extra practice time: It is very rare during the season that you get this many days off. It is really good for us to get guys healthy and mentally take a step back.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jalen Williams discusses the benefits of having an unusual amount of practice time during the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "7K-8B17z2E4",
+  "url": "https://www.youtube.com/watch?v=7K-8B17z2E4",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-08T20:20:49Z",
+  "duration_seconds": 623,
+  "processed_at": "2026-12-09T00:42:03Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false
+}

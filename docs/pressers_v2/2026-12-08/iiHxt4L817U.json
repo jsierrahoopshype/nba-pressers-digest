@@ -1,0 +1,351 @@
+{
+  "video_title": "Top 10 NBA Rookies In 2026-27 Per HoopsHype Global Rating",
+  "speakers_seen": [
+    "Cyro Asseo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cyro Asseo",
+      "timestamp": "00:13",
+      "summary_phrase": "Allen Graves' impact on Toronto Raptors' adjusted plus-minus",
+      "names_mentioned": [
+        "Allen Graves"
+      ],
+      "excerpt": "his adjusted plus-minus ranks 39th in the entire NBA, adding more than a point and a half",
+      "quote": "Allen Graves, the Toronto Raptors. Seven points and four boards a night for Toronto and his ratings modest but his adjusted plus-minus ranks 39th in the entire NBA, adding more than a point and a half per hundred possessions.",
+      "verbatim_original_language": "",
+      "start_seconds": 13,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Allen Graves is quietly making an impact for the Raptors. Despite modest counting stats, he ranks 39th in the entire NBA in adjusted plus minus.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Allen Graves"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Cyro Asseo discusses the statistical impact of rookie Allen Graves on the Toronto Raptors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cyro Asseo",
+      "timestamp": "00:27",
+      "summary_phrase": "Meleek Thomas's performance as a second-round pick for Cleveland",
+      "names_mentioned": [
+        "Meleek Thomas"
+      ],
+      "excerpt": "Pretty good for a second round pick that probably would go in the first in a redraft",
+      "quote": "Meleek Thomas, Cleveland Cavaliers. 12.5 points a game for Cleveland. Pretty good for a second round pick that probably would go in the first in a redraft already.",
+      "verbatim_original_language": "",
+      "start_seconds": 27,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Meleek Thomas is proving to be a steal for the Cavaliers. Averaging 12.5 points as a second round pick, he would likely be a first rounder in a redraft.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Meleek Thomas"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Cyro Asseo evaluates the performance of Cleveland Cavaliers rookie Meleek Thomas.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cyro Asseo",
+      "timestamp": "00:38",
+      "summary_phrase": "Keaton Wagler's role in the Clippers' Zubac trade",
+      "names_mentioned": [
+        "Keaton Wagler",
+        "Zubac"
+      ],
+      "excerpt": "At least they got him in the Zubac trade",
+      "quote": "Keaton Wagler. 11 points a night for a Clippers team that sits at 5 and 17. At least they got him in the Zubac trade.",
+      "verbatim_original_language": "",
+      "start_seconds": 38,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "The Clippers are struggling at 5 and 17, but Keaton Wagler has been a bright spot since the Zubac trade, contributing 11 points a night.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Keaton Wagler",
+          "Ivica Zubac"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Cyro Asseo mentions Keaton Wagler's acquisition by the Clippers in the trade involving Ivica Zubac.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cyro Asseo",
+      "timestamp": "00:47",
+      "summary_phrase": "Brayden Burries' durability and production for the Milwaukee Bucks",
+      "names_mentioned": [
+        "Brayden Burries"
+      ],
+      "excerpt": "He's played 24 games tied for the most amongst rookies",
+      "quote": "Brayden Burries, the Milwaukee Bucks. 11.5 points and nearly six rebounds for Milwaukee. He's played 24 games tied for the most amongst rookies.",
+      "verbatim_original_language": "",
+      "start_seconds": 47,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Brayden Burries has been a model of durability for the Bucks, playing 24 games while averaging 11.5 points and nearly six rebounds.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Brayden Burries"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Cyro Asseo highlights the durability and production of Milwaukee Bucks rookie Brayden Burries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cyro Asseo",
+      "timestamp": "00:59",
+      "summary_phrase": "Aday Mara's development as a bright spot for the Thunder",
+      "names_mentioned": [
+        "Aday Mara"
+      ],
+      "excerpt": "He was fourth last month but his minutes keep him just outside the top five",
+      "quote": "Aday Mara, the Oklahoma City Thunder. 10 points and 7.5 rebounds a night. He was fourth last month but his minutes keep him just outside the top five and he's one of the few bright spots for the Thunder this year.",
+      "verbatim_original_language": "",
+      "start_seconds": 59,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Aday Mara remains a rare bright spot for the Thunder this season, averaging 10 points and 7.5 rebounds per game.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Aday Mara"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Cyro Asseo discusses the development of Aday Mara as a bright spot for the Oklahoma City Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Cyro Asseo",
+      "timestamp": "01:14",
+      "summary_phrase": "AJ Dybantsa's progression as the number one overall pick",
+      "names_mentioned": [
+        "AJ Dybantsa"
+      ],
+      "excerpt": "The number one pick moves up into the top five",
+      "quote": "AJ Dybantsa, the Washington Wizards. The number one pick moves up into the top five. 17 points, 7.5 rebounds and three assists a night. He keeps getting better every single game.",
+      "verbatim_original_language": "",
+      "start_seconds": 74,
+      "end_seconds": 86,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Number one overall pick AJ Dybantsa is hitting his stride in Washington, putting up 17 points, 7.5 rebounds and three assists while getting better every single game.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "AJ Dybantsa"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Cyro Asseo reviews the progression of number one overall pick AJ Dybantsa for the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Cyro Asseo",
+      "timestamp": "01:28",
+      "summary_phrase": "Cameron Boozer's long-term potential for the Memphis Grizzlies",
+      "names_mentioned": [
+        "Cameron Boozer"
+      ],
+      "excerpt": "Boozer, he's gonna be a stud for them for a long time",
+      "quote": "Cameron Boozer, Memphis Grizzlies. 16.5 points, nine rebounds and five assists. He has missed eight games but Memphis is 16 and 8 anyway and Boozer, he's gonna be a stud for them for a long time.",
+      "verbatim_original_language": "",
+      "start_seconds": 88,
+      "end_seconds": 102,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cameron Boozer is looking like a future stud for the Grizzlies. Despite missing some time, he is averaging 16.5 points, nine rebounds and five assists for a winning Memphis squad.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Cameron Boozer"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Cyro Asseo discusses Cameron Boozer's production and missed games for the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Cyro Asseo",
+      "timestamp": "01:43",
+      "summary_phrase": "Darryn Peterson's emergence as a young Devin Booker",
+      "names_mentioned": [
+        "Darryn Peterson",
+        "Devin Booker"
+      ],
+      "excerpt": "Starting to look like a young Devin Booker who's a pretty good shot blocker",
+      "quote": "Darryn Peterson, Utah Jazz. Nearly 17 points a night and he has not missed a game for Utah. Starting to look like a young Devin Booker who's a pretty good shot blocker.",
+      "verbatim_original_language": "",
+      "start_seconds": 103,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Darryn Peterson is starting to look like a young Devin Booker for the Jazz. He has not missed a game and is showing impressive shot blocking ability alongside his 17 points per night.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Darryn Peterson",
+          "Devin Booker"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Cyro Asseo compares the playstyle of Utah Jazz rookie Darryn Peterson to Devin Booker.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Cyro Asseo",
+      "timestamp": "01:54",
+      "summary_phrase": "Darius Acuff Jr.'s impact on the struggling Sacramento Kings",
+      "names_mentioned": [
+        "Darius Acuff Jr."
+      ],
+      "excerpt": "At least he gives them a hope that the beam might light",
+      "quote": "Darius Acuff Jr., the Sacramento Kings. He scores almost 25 a night with nearly seven assists and he does it for the Sacramento Kings who are 2 and 20, the worst record in the league and hey, at least he gives them a hope that the beam might light.",
+      "verbatim_original_language": "",
+      "start_seconds": 114,
+      "end_seconds": 133,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Darius Acuff Jr. is putting up massive numbers for the struggling Kings, averaging 25 points and seven assists. He is the only reason for hope in Sacramento right now.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Darius Acuff Jr."
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Cyro Asseo evaluates the individual performance of Darius Acuff Jr. for the struggling Sacramento Kings.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Cyro Asseo",
+      "timestamp": "02:09",
+      "summary_phrase": "Yaxel Lendeborg's dominant rookie season for the Golden State Warriors",
+      "names_mentioned": [
+        "Yaxel Lendeborg",
+        "Curry"
+      ],
+      "excerpt": "A rating of 16.5, more than four points clear of anyone else",
+      "quote": "Yaxel Lendeborg, Golden State Warriors. A rating of 16.5, more than four points clear of anyone else. He gives Golden State 19.5 points, seven rebounds and 3.5 assists a night. The Warriors are 12 and 10, ninth in the West and Curry's back.",
+      "verbatim_original_language": "",
+      "start_seconds": 129,
+      "end_seconds": 146,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Yaxel Lendeborg is running away with the rookie race. With a rating four points clear of the field, he is a major reason the Warriors are holding steady at 12 and 10.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Yaxel Lendeborg",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Cyro Asseo highlights the dominant rookie season of Yaxel Lendeborg for the Golden State Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "iiHxt4L817U",
+  "url": "https://www.youtube.com/watch?v=iiHxt4L817U",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-09T00:22:26Z",
+  "duration_seconds": 155,
+  "processed_at": "2026-12-09T00:41:31Z",
+  "run_id": "2026-12-09T0040Z-14utc",
+  "is_one_off": false
+}
