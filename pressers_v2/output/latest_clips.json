@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T05:00:05Z",
+  "generated_at": "2026-12-09T05:51:40Z",
   "latest_run_id": "2026-12-09-overnight",
-  "run_slot": "20utc",
+  "run_slot": "overnight",
   "window_hours": 48,
   "count": 601,
   "clips": [
