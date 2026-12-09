@@ -1,0 +1,202 @@
+{
+  "video_title": "Mitch Johnson on Spurs NBA Cup Semifinals Matchup at Memphis Grizzlies",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:05",
+      "summary_phrase": "Mitch Johnson on the development of a young Spurs player",
+      "names_mentioned": [],
+      "excerpt": "I think he's right where he should be. I think he's worked hard in terms of what we've asked of him.",
+      "quote": "I think he's right where he should be. I think he's worked hard in terms of what we've asked of him and tried to get a hold of our brand and identity of play and what his game will look like within that. Time is on his side and that's what he needs. Sometimes for young players, a byproduct of minutes has nothing to do with what you're doing or what he's doing, and then you get some opportunities like this and he'll be good from it.",
+      "start_seconds": 5,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says a young Spurs player is right where he should be in his development and that time is on his side as he adjusts to the team identity.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the development of a young player on the Spurs roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:58",
+      "summary_phrase": "Mitch Johnson on the team's chemistry and collective effort",
+      "names_mentioned": [],
+      "excerpt": "I think it starts and stops with their willingness and enthusiasm to play with each other and for each other.",
+      "quote": "I think it starts and stops with their willingness and enthusiasm to play with each other and for each other. I think anything else would probably be coach speak in terms of you have nine guys who have either averaged 20 points on our team or are and will in this league. It's a math problem with points and minutes and shots, and we've talked about it since day one and acknowledged it, and they've done nothing but have their actions speak a lot louder than the words in terms of wanting to play the right way and play for each other.",
+      "start_seconds": 58,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on managing a roster full of scorers: It is a math problem with points and minutes and shots but the players have done a great job wanting to play the right way.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mitch Johnson comments on the team chemistry and the willingness of his players to share the ball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:02",
+      "summary_phrase": "Mitch Johnson on the benefits of the NBA Cup tournament",
+      "names_mentioned": [],
+      "excerpt": "The pool play has added enthusiasm, excitement, I believe around it.",
+      "quote": "It's just an opportunity along the way to have game or games that are added attention and enthusiasm around them. We knew and have experienced if you play in this deal, especially when you get to the knockout rounds, the pool play has added enthusiasm, excitement, I believe around it. When you get to the knockout rounds, it's pretty fair to say those are teams playing some good basketball. And so you get to add games in middle of December against teams playing good basketball with stakes in terms of if you win you go this way, if you lose you go that way, I don't see how that's not beneficial.",
+      "start_seconds": 122,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mitch Johnson believes the NBA Cup is beneficial because it provides added intensity and meaningful games against high quality opponents in the middle of December.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson shares his perspective on the benefits of participating in the NBA Cup tournament.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:36",
+      "summary_phrase": "Mitch Johnson on the challenge of playing against star-studded teams",
+      "names_mentioned": [
+        "Donovan Mitchell"
+      ],
+      "excerpt": "It can be a contradictory approach for a lot of times when we talk about that.",
+      "quote": "It can be a contradictory approach for a lot of times when we talk about that. This is a star-discussed league a lot, rightfully so. And so when you play those stars, when we play the Lakers, when you play the Rockets, when you play the Thunder, everybody starts with the same thing at the start of the scout report, rightfully so. And when you play some really, really good teams like Memphis, who have a variety of ways where they can be the best version of themselves, it can create a different type of challenge.",
+      "start_seconds": 216,
+      "end_seconds": 253,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson discusses the challenge of facing star heavy teams like the Lakers and Thunder noting that every scout report starts with the same focus on those players.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "LAL",
+          "HOU",
+          "OKC",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains the challenge of preparing for teams with star players like the Lakers, Rockets, Thunder, and Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "05:13",
+      "summary_phrase": "Mitch Johnson on the Grizzlies' brand of basketball",
+      "names_mentioned": [
+        "Tomas"
+      ],
+      "excerpt": "I know they're playing really good basketball. I know they got a lot of really good young players.",
+      "quote": "I know they're playing really good basketball. I know they got a lot of really good young players on their team and Tomas has done a great job of taking guys and putting them in spots and building a brand here in his time. And I think that's one thing that I have felt watching them on film this year. They have a brand of basketball, no matter who's on the floor for them or who they're playing against, they have a brand that they've built.",
+      "start_seconds": 313,
+      "end_seconds": 346,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson praises the Grizzlies for their consistency saying they have built a clear brand of basketball no matter who is on the floor.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Taylor Jenkins"
+        ],
+        "teams": [
+          "SAS",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson praises the brand of basketball established by Taylor Jenkins with the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "07:28",
+      "summary_phrase": "Mitch Johnson on the status of Tobias Harris's return",
+      "names_mentioned": [
+        "Tobias Harris"
+      ],
+      "excerpt": "We are not not playing him tonight because it's NBA Cup.",
+      "quote": "I don't think we were waiting for NBA Cup to be over, but I think there's obviously a timing is important. He's getting to that stage where I think you start hoping and thinking it's getting closer and closer. And so we just have to see, but we are not not playing him tonight because it's NBA Cup. I understand your question, but I think the most important thing is we want Tobias Harris to be ready and in the spot where we were comfortable with him playing, which again as I've said multiple times, that's not just to play his first game back, that's to be able now to play the next 50, 60 games left.",
+      "start_seconds": 448,
+      "end_seconds": 493,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Mitch Johnson provides an update on Tobias Harris saying the team is focused on him being ready to play the remainder of the season rather than rushing him back for a specific game.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tobias Harris"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson provides an update on the injury recovery status of Tobias Harris.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "fSiCrzTj8TQ",
+  "url": "https://www.youtube.com/watch?v=fSiCrzTj8TQ",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-09T01:44:51Z",
+  "duration_seconds": 541,
+  "processed_at": "2026-12-09T02:26:37Z",
+  "run_id": "2026-12-09-overnight",
+  "is_one_off": false
+}
