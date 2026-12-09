@@ -1,0 +1,206 @@
+{
+  "video_title": "Mitch Johnson on Spurs Advancing to NBA Cup Championship After Win Over Grizzlies",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:12",
+      "summary_phrase": "Mitch Johnson on the team's offensive execution against the Grizzlies",
+      "names_mentioned": [],
+      "excerpt": "I thought he did a good job just in terms of playing with a good pace.",
+      "quote": "I thought he did a good job just in terms of playing with a good pace. He obviously made some shots, but I thought he did a good job with some screening angles which got his teammates some advantages, and then he just played offense, spaced, and made some shots early.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson praised the offensive execution against the Grizzlies, noting that the team did a good job playing with pace and creating advantages through screening angles.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the offensive performance of a player during the win against the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:35",
+      "summary_phrase": "Mitch Johnson on the competitive value of the NBA Cup",
+      "names_mentioned": [],
+      "excerpt": "I don't see how it doesn't serve us well and I think the guys will be really excited.",
+      "quote": "I think another opportunity to play a very competitive game with the tension, enthusiasm, excitement, and stakes on the line. I don't see how it doesn't serve us well and I think the guys will be really excited to go to Indianapolis.",
+      "text_blocks": [],
+      "start_seconds": 35,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson says the Spurs are looking forward to the NBA Cup championship in Indianapolis, calling it a great opportunity to play in a game with high stakes and intensity.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson shares his thoughts on the competitive value of the NBA Cup tournament.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:10",
+      "summary_phrase": "Mitch Johnson on player ownership and team accountability",
+      "names_mentioned": [],
+      "excerpt": "the team has to, the players take ownership, that's the strongest team you can have.",
+      "quote": "I think that's a goal that they set on themselves, which is again, the team has to, the players take ownership, that's the strongest team you can have. And I think that we got a lot of hungry guys, and so whatever that may be, I think when they have something in front of them, they want to go attack it. I think it serves us well and I think we'll continue to grow that way.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the Spurs culture: The strongest team you can have is one where the players take ownership. We have a lot of hungry guys who want to go attack whatever is in front of them.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the importance of player ownership and accountability within the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:10",
+      "summary_phrase": "Mitch Johnson on adjusting to unique defensive schemes",
+      "names_mentioned": [
+        "Edy"
+      ],
+      "excerpt": "we get guarded pretty differently or uniquely almost every game.",
+      "quote": "We get guarded pretty differently or uniquely almost every game, and I'll be honest, there's a lot of games where we're not quite sure how they're going to match up. There were times where they took Edy and cross-matched him on somebody else, and so we don't necessarily know if they're going to start the game like that, or start the game more traditional in terms of putting their bigger player on Victor. So there's just a lot of different ways that we have to be prepared to play and continue to execute through those different things.",
+      "text_blocks": [],
+      "start_seconds": 130,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says the Spurs are forced to adapt to unique defensive schemes every night, noting that opponents often use unconventional cross-matching strategies against Victor Wembanyama.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains how the team prepares for unique defensive schemes and cross-matching against Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:54",
+      "summary_phrase": "Mitch Johnson on Victor Wembanyama's competitive nature",
+      "names_mentioned": [
+        "Victor"
+      ],
+      "excerpt": "I think Victor is extremely competitive.",
+      "quote": "I think Victor is extremely competitive, and I don't think there'll be any extra motivation, but I just think he's going to find something that's going to continue to push him. I understand there may be some narrative around that, but I think he's going to find, no matter what the circumstances are, to put a chip on his shoulder and something to go attack, and he has some rightful reasons to go do that, and I think he'll use it to the good.",
+      "text_blocks": [],
+      "start_seconds": 174,
+      "end_seconds": 206,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Mitch Johnson on Victor Wembanyama: I think he is going to find something to put a chip on his shoulder no matter the circumstances. He will find a way to push himself.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson comments on Victor Wembanyama's competitive nature and his ability to find motivation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:30",
+      "summary_phrase": "Mitch Johnson on the contributions of Terrence Reed and Jordan McLaughlin",
+      "names_mentioned": [
+        "Terrence Reed",
+        "Jordan McLaughlin"
+      ],
+      "excerpt": "Terrence Reed's not going to probably have his box score talked about too much but the kid was plus-one.",
+      "quote": "I thought, you know, Terrence Reed's not going to probably have his box score talked about too much but the kid was plus-one, which in the game was a good 11 minutes. I thought Jordan McLaughlin's poised composure was absolutely vital at times for us when we were a little helter-skelter. I thought overall we, you know, 48 minutes long game we got a little off probably at times with our competitiveness or our composure just in terms of channeling it the right way, but I thought we reset pretty good tonight.",
+      "text_blocks": [],
+      "start_seconds": 210,
+      "end_seconds": 245,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson highlighted the contributions of Terrence Reed and Jordan McLaughlin, noting that McLaughlin's poise was vital when the team felt a little helter-skelter.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Terrence Reed",
+          "Jordan McLaughlin"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mitch Johnson highlights the contributions of Terrence Reed and Jordan McLaughlin in the win against the Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "VwuCQt1hQU8",
+  "url": "https://www.youtube.com/watch?v=VwuCQt1hQU8",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-09T06:39:20Z",
+  "duration_seconds": 267,
+  "processed_at": "2026-12-09T06:43:05Z",
+  "run_id": "2026-12-09-overnight",
+  "is_one_off": false
+}
