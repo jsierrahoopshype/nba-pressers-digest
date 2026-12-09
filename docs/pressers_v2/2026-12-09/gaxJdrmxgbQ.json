@@ -1,0 +1,107 @@
+{
+  "video_title": "Hawks vs Celtics Postgame Press Conference: Head Coach Quin Snyder",
+  "speakers_seen": [
+    "Quin Snyder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:04",
+      "summary_phrase": "Quin Snyder praises Boston's focus and execution in victory",
+      "names_mentioned": [],
+      "excerpt": "give Boston credit for the way that they played. They were focused and made plays",
+      "quote": "First of all, give Boston credit for the way that they played. They were focused and made plays, defended, played all aspects of the game. I was proud of our guys for fighting back, cutting the lead to where we did, six or something around that. Not enough. We can point to a number of things that, as I've said before, hopefully experiences like this can help us get better.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Quin Snyder gives credit to Boston for their focus and execution in tonight's win, noting that while he was proud of his team for fighting back, they ultimately fell short.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Quin Snyder discusses the Atlanta Hawks' performance following their loss to the Boston Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:45",
+      "summary_phrase": "Quin Snyder on the toll of missing shots and mental toughness",
+      "names_mentioned": [],
+      "excerpt": "not making shots can take a toll on you over time. But we've been pretty tough mentally",
+      "quote": "Not making shots can take a toll on you over time. But we've been pretty tough mentally to power through that. But tonight, when you have a team that's as good as they are, it's tough. But as I said, give them down the line, everything they did, they were obviously prepared to play, but they played well.",
+      "verbatim_original_language": "",
+      "start_seconds": 45,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quin Snyder on the Hawks' shooting struggles: Not making shots can take a toll on you over time, but the team has been mentally tough enough to power through it.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Quin Snyder comments on the team's mental toughness and the difficulty of playing against a strong opponent like the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Quin Snyder",
+      "timestamp": "01:13",
+      "summary_phrase": "Quin Snyder reflects on the team's competitive effort in the series",
+      "names_mentioned": [],
+      "excerpt": "I feel good about the effort we gave and how competitive we were to hang in there",
+      "quote": "I think that what we've had an opportunity to do with this cup is, as I said, I feel good about the effort we gave and how competitive we were to hang in there too and grinding back. And we had another situation where I think our fans lifted us too, and that's been really important for us during this stretch.",
+      "verbatim_original_language": "",
+      "start_seconds": 73,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Quin Snyder reflects on the team's competitive effort and the impact of the home crowd, saying the fans lifted the team during the game.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder reflects on the team's competitive effort and the support from the fans during the recent stretch of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "gaxJdrmxgbQ",
+  "url": "https://www.youtube.com/watch?v=gaxJdrmxgbQ",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-09T04:06:15Z",
+  "duration_seconds": 110,
+  "processed_at": "2026-12-09T04:09:06Z",
+  "run_id": "2026-12-09-overnight",
+  "is_one_off": false
+}

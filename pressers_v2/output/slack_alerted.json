@@ -559,12 +559,6 @@
    "run_id": "2026-12-08-overnight",
    "slot_date": "2026-12-08"
   },
-  "BBRXVZl21Cc": {
-   "at": "2026-11-25T03:33:09Z",
-   "quote": "i just try to get the guys going the best way i can everybody know we got to take our game up another notch we are down three starters now tonight so everybody just had to step the game up but do it t",
-   "run_id": "2026-11-25T0331Z-20utc",
-   "slot_date": "2026-11-24"
-  },
   "BBqVQAMFJqk": {
    "at": "2026-11-26T09:46:05Z",
    "quote": "it is tough especially given the existing history of the relationship i think everything is all about the betterment of the team but the communication aspect is huge how it went down how it happened t",
@@ -1088,12 +1082,6 @@
    "run_id": "2026-11-29-overnight",
    "slot_date": "2026-11-29"
   },
-  "P2vn_s0VagM": {
-   "at": "2026-11-25T03:33:09Z",
-   "quote": "the main one was turnovers the first quarter i thought we did a pretty good job of taking care of the basketball and attacking didn t necessarily have great results but i thought we did a good job of ",
-   "run_id": "2026-11-25T0331Z-20utc",
-   "slot_date": "2026-11-24"
-  },
   "PF-QWBsOSl8": {
    "at": "2026-11-30T01:56:58Z",
    "quote": "i personally felt when i got injured the first preseason game then i let down everyone like ownership front office coaches my teammate i know how much i want to be out there how much i can help and wh",
@@ -1575,12 +1563,6 @@
    "quote": "i think our guys are beginning to really feel and understand that the things that you do for one another by running and spacing crushing the offensive glass even if you don t get it all those invisibl",
    "run_id": "2026-11-30-overnight",
    "slot_date": "2026-11-30"
-  },
-  "YSuOMkC9cdg": {
-   "at": "2026-11-25T03:33:09Z",
-   "quote": "he practiced we did some light scrimmage stuff where we re executing stuff against our coaches it s live but it s not quite player on player he made it through everything and he s questionable for tom",
-   "run_id": "2026-11-25T0331Z-20utc",
-   "slot_date": "2026-11-24"
   },
   "Ya8XtZM4JOI": {
    "at": "2026-11-30T01:56:58Z",
@@ -2303,12 +2285,6 @@
    "run_id": "2026-12-02T1225Z-14utc",
    "slot_date": "2026-12-01"
   },
-  "nzfasZQ2WbI": {
-   "at": "2026-11-25T03:33:09Z",
-   "quote": "just the grit that we showed the toughness that we played with i thought our defense was elite tonight on a night where we were down some offense obviously we knew we were going to have to hang our ha",
-   "run_id": "2026-11-25T0331Z-20utc",
-   "slot_date": "2026-11-24"
-  },
   "oGWsEo03UVs": {
    "at": "2026-11-29T09:46:42Z",
    "quote": "definitely not a little bit of a slow start that was a terrible start to the game i think that we all know that you have to come out with a better focus a better competitive joy executing on both ends",
@@ -2786,12 +2762,6 @@
    "run_id": "2026-11-26-overnight",
    "slot_date": "2026-11-26"
   },
-  "yCA8UofB80U": {
-   "at": "2026-11-25T03:33:09Z",
-   "quote": "nil what are your thoughts about nil and just how it s affected college and everything just these kids and also what would have been like back then maybe for you too with a little nil i worry a little",
-   "run_id": "2026-11-25T0331Z-20utc",
-   "slot_date": "2026-11-24"
-  },
   "yDbLSV35iT8": {
    "at": "2026-11-28T09:34:15Z",
    "quote": "even without cooper s minutes we were able to hold it down it gives us confidence and belief obviously we lean on kai for a lot and for us to simply stay with it and max come in stay ready and get tho",
@@ -2891,6 +2861,22 @@
    "title": "Mitch Johnson on Spurs NBA Cup Semifinals Matchup at Memphis Grizzlies",
    "top_quote": "I think he's right where he should be. I think he's worked hard in terms of what we've asked of him and tried to get a hold of our brand and identity of play and what his game will look like within that. Time is on his side and that's what he needs. Sometimes for young players, a byproduct of minutes has nothing to do with what you're doing or what he's doing, and then you get some opportunities like this and he'll be good from it.",
    "video_id": "fSiCrzTj8TQ"
+  },
+  "gaxJdrmxgbQ": {
+   "channel": "Atlanta Hawks",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-09",
+   "is_one_off": false,
+   "queued_at": "2026-12-09T04:09:07Z",
+   "run_id": "2026-12-09-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-09",
+   "speaker": "Quin Snyder",
+   "title": "Hawks vs Celtics Postgame Press Conference: Head Coach Quin Snyder",
+   "top_quote": "First of all, give Boston credit for the way that they played. They were focused and made plays, defended, played all aspects of the game. I was proud of our guys for fighting back, cutting the lead to where we did, six or something around that. Not enough. We can point to a number of things that, as I've said before, hopefully experiences like this can help us get better.",
+   "video_id": "gaxJdrmxgbQ"
   }
  }
 }
