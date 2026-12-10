@@ -82,9 +82,9 @@
       "start_seconds": 102,
       "end_seconds": 151,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 5,
-      "social_post": "Harrison Sanford on the leverage of super agents: If I was a general manager, part of me would hate having a relationship with Rich Paul. I would be more cutthroat. I would be like, yo, I know you are great, but I also don't know if I can trust you.",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Harrison Sanford on the leverage of super agents: If I am going to make the move for Anthony Davis, there is some level of commitment that I have to give him beyond this current season. I would be more cutthroat.",
       "team": "Danny Green x Inside the Green Room"
     },
     {
@@ -108,7 +108,7 @@
       "speaker_confidence": "named",
       "news_score": 7,
       "social_score": 3,
-      "social_post": "Danny Green breaks down a hypothetical Anthony Davis trade to the Thunder: I think Anthony Davis with the combination of Isaiah Hartenstein and Ousmane Dieng can help them make them more competitive right now.",
+      "social_post": "Danny Green breaks down why the Thunder should target Anthony Davis: Anthony Davis with the combination of Isaiah Hartenstein and Ousmane Dieng can help them make them more competitive right now.",
       "team": "Danny Green x Inside the Green Room"
     },
     {
@@ -127,9 +127,9 @@
       "start_seconds": 390,
       "end_seconds": 442,
       "speaker_confidence": "named",
-      "news_score": 7,
+      "news_score": 6,
       "social_score": 3,
-      "social_post": "Danny Green on the Indiana Pacers: I think Indiana would be exciting and fun for Anthony Davis and make the East even tougher. They need another guy that can score or give them that dynamic, a rebounding and shot-blocking at the rim.",
+      "social_post": "Danny Green thinks the Indiana Pacers should be in the mix for Anthony Davis: I think Indiana would be exciting and fun for him and make the East even tougher.",
       "team": "Danny Green x Inside the Green Room"
     },
     {
@@ -148,9 +148,9 @@
       "start_seconds": 436,
       "end_seconds": 507,
       "speaker_confidence": "named",
-      "news_score": 7,
-      "social_score": 4,
-      "social_post": "Danny Green on a potential Anthony Davis trade to Toronto: You get Anthony Davis over there, now you are talking. A team that can compete with Philly, the Knicks, in those type of battlefields, that would be interesting.",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Danny Green on a potential Raptors trade for Anthony Davis: You add Anthony Davis to that team. You get Scottie Barnes and Anthony Davis together, like people are going to be tuning in.",
       "team": "Danny Green x Inside the Green Room"
     },
     {
@@ -170,9 +170,9 @@
       "start_seconds": 590,
       "end_seconds": 648,
       "speaker_confidence": "named",
-      "news_score": 8,
+      "news_score": 7,
       "social_score": 6,
-      "social_post": "Danny Green on Anthony Davis to Boston: This is a team that his dad said he would never play for, but I think it would be a great fit for him. That could be some steam, man. That could be some lamb chops.",
+      "social_post": "Danny Green on Anthony Davis to Boston: You see Anthony Davis in Boston, bro. That could be some steam, man. That could be some lamb chops. It might not be no beef, but it could be some lamb chops.",
       "team": "Danny Green x Inside the Green Room"
     },
     {
@@ -193,7 +193,7 @@
       "speaker_confidence": "named",
       "news_score": 7,
       "social_score": 4,
-      "social_post": "Danny Green on the Minnesota Timberwolves: Imagine if they had a guy that can catch and dunk and score and also protect the rim. Maybe not to the level as he used to before, but Naz Reid has been a solid backup.",
+      "social_post": "Danny Green on the Timberwolves: Imagine if they had a guy that can catch and dunk and score and also protect the rim. Maybe not to the level as he used to before, but Naz Reid has been a solid backup.",
       "team": "Danny Green x Inside the Green Room"
     },
     {
@@ -226,7 +226,7 @@
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 7,
-      "social_post": "Harrison Sanford on Scottie Barnes: People were saying in the comments, it is not just Kawhi, it is like Giannis mixed with Kawhi because he has the powerful downhill nature of Giannis, but the mid-range efficiency of Kawhi.",
+      "social_post": "Harrison Sanford on the Scottie Barnes hype: People were saying in the comments, it is not just Kawhi, it is like, it is like Giannis mixed with Kawhi because he has the powerful downhill nature of Giannis, but the mid-range efficiency of Kawhi.",
       "team": "Danny Green x Inside the Green Room"
     },
     {
@@ -245,7 +245,7 @@
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "Danny Green on the Raptors going all-in: You already have Scottie Barnes, who is your franchise guy, playing at an all-time, all-NBA level. If you want to win and want to win with him before he is done, why would not get the pieces now?",
+      "social_post": "Danny Green on the Raptors going all-in: You already have Scottie Barnes, who is your franchise guy, playing at an all-time, all-NBA level. If you want to win, why would you not get the pieces now?",
       "team": "Danny Green x Inside the Green Room"
     },
     {
@@ -264,9 +264,9 @@
       "start_seconds": 1158,
       "end_seconds": 1231,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 5,
       "social_score": 3,
-      "social_post": "Harrison Sanford on the risks of trading for AD: I cannot double that risk with Anthony Davis, even if it gives me a better chance to win, because I have already made it clear I am going to take this Kawhi risk.",
+      "social_post": "Harrison Sanford on the risks of an AD trade: I cannot double that risk with Anthony Davis, even if it gives me a better chance to win, because I have already made it clear I am going to take this Kawhi risk.",
       "team": "Danny Green x Inside the Green Room"
     },
     {
@@ -283,8 +283,8 @@
       "end_seconds": 1445,
       "speaker_confidence": "named",
       "news_score": 8,
-      "social_score": 8,
-      "social_post": "Harrison Sanford on who the Raptors should actually target: You know who I would go all-in on? Kyrie Irving. Yeah. That is who I would go all-in on. Get me like, get me like one more big. That is it.",
+      "social_score": 7,
+      "social_post": "Harrison Sanford on who the Raptors should actually target: You know who I would go all-in on? Kyrie Irving. Yeah. That is who I would go all-in on.",
       "team": "Danny Green x Inside the Green Room"
     }
   ],
@@ -297,7 +297,7 @@
   "channel_team": "Danny Green x Inside the Green Room",
   "published": "2026-12-09T19:00:38Z",
   "duration_seconds": 1468,
-  "processed_at": "2026-12-10T08:50:54Z",
-  "run_id": "2026-12-10T0850Z-20utc",
+  "processed_at": "2026-12-10T09:20:52Z",
+  "run_id": "2026-12-10-overnight",
   "is_one_off": true
 }

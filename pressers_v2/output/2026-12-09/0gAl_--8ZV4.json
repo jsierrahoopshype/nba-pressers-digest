@@ -19,7 +19,7 @@
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "Rudy Gobert says the Timberwolves have very high expectations this season, noting that winning a championship is the goal and it all starts with their defensive identity.",
+      "social_post": "Rudy Gobert says the Timberwolves have set very high standards for themselves this season with a clear goal of winning a championship despite dealing with injuries and adversity.",
       "team": "Malika Andrews - ESPN"
     },
     {
@@ -37,8 +37,8 @@
       "end_seconds": 117,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 5,
-      "social_post": "Rudy Gobert on the Timberwolves chemistry: We love each other, we want to see each other succeed, and we are not scared to tell each other the truth.",
+      "social_score": 4,
+      "social_post": "Rudy Gobert credits the Timberwolves success to the team chemistry saying the players are not scared to tell each other the truth and they push each other to be the best they can be.",
       "team": "Malika Andrews - ESPN"
     },
     {
@@ -56,8 +56,8 @@
       "end_seconds": 183,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 4,
-      "social_post": "Rudy Gobert says he has enjoyed getting to know LaMelo Ball, praising his energy and the way he cares about his teammates.",
+      "social_score": 5,
+      "social_post": "Rudy Gobert says he has loved getting to know LaMelo Ball as a teammate noting that he did not know him well as a person before but appreciates his energy and how he cares about his teammates.",
       "team": "Malika Andrews - ESPN"
     },
     {
@@ -74,7 +74,7 @@
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "Rudy Gobert says it is a good feeling to sense that everyone on the Timberwolves is aligned on their goal.",
+      "social_post": "Rudy Gobert says it is a good feeling to sense that everyone on the Timberwolves is aligned on their goal and that adding joy to that commitment is the perfect recipe for success.",
       "team": "Malika Andrews - ESPN"
     },
     {
@@ -91,9 +91,9 @@
       "start_seconds": 251,
       "end_seconds": 286,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "Rudy Gobert says the identity of the Timberwolves is simply making the right play and trusting one another.",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rudy Gobert says the identity of the Timberwolves is trusting one another and making the right play rather than focusing on individual highlights.",
       "team": "Malika Andrews - ESPN"
     },
     {
@@ -110,7 +110,7 @@
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 7,
-      "social_post": "Rudy Gobert on his mindset: I wake up every day thinking that I am the best in the world in what I do.",
+      "social_post": "Rudy Gobert on his defensive mindset: I wake up every day thinking that I am the best in the world in what I do. That is just who I am.",
       "team": "Malika Andrews - ESPN"
     }
   ],
@@ -123,7 +123,7 @@
   "channel_team": "Malika Andrews - ESPN",
   "published": "2026-12-09T21:18:23Z",
   "duration_seconds": 409,
-  "processed_at": "2026-12-10T08:50:51Z",
-  "run_id": "2026-12-10T0850Z-20utc",
+  "processed_at": "2026-12-10T09:20:49Z",
+  "run_id": "2026-12-10-overnight",
   "is_one_off": true
 }

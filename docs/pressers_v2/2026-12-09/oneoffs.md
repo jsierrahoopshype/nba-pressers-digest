@@ -36,17 +36,7 @@ From: ["He Could Play Any Sport": Cade Cunningham on Lebron's NFL Chances & Bein
 
 <small>[Clip it](presserclips://clip?v=mG4InOKTnjc&t=3863&q=25) · [Send to Slack](presserclips://clip?v=mG4InOKTnjc&t=3863&q=25&slack=1)</small>
 
-**4. Michael Scotto — "The Sacramento Kings have interest in Brooklyn Nets forward Julius Randle" — Sacramento Kings have interest in New York Knicks forward Julius Randle** [03:04](https://www.youtube.com/watch?v=nSekjTInZ1E&t=184s)
-
-Michael Scotto: "The Sacramento Kings have interest in Brooklyn Nets forward **Julius Randle**, as noted on our Deals and Dunks show on SiriusXM earlier today."
-
-[https://www.youtube.com/watch?v=nSekjTInZ1E&t=184s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=184s)
-
-From: [Should the Sacramento Kings trade Domantas Sabonis for Julius Randle?](https://www.youtube.com/watch?v=nSekjTInZ1E) · *Sactown Sports 1140*
-
-<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=184&q=1) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=184&q=1&slack=1)</small>
-
-**5. Ron Wyden — "if the Blazers aren't going to play ball, if the new ownership isn't going to play ball" — Ron Wyden criticizes Blazers' ownership for not playing ball with the city** [1:00:08](https://www.youtube.com/watch?v=6JvTGUOVeTg&t=3608s)
+**4. Ron Wyden — "if the Blazers aren't going to play ball, if the new ownership isn't going to play ball" — Ron Wyden criticizes Blazers' ownership for not playing ball with the city** [1:00:08](https://www.youtube.com/watch?v=6JvTGUOVeTg&t=3608s)
 
 **Ron Wyden:** "Shout out to **Ron Wyden** who has been saying if the Blazers aren't going to play ball, if the new ownership isn't going to play ball, if Rip City Rising isn't going to play ball with the city, then we need to find someone who will."
 
@@ -58,7 +48,7 @@ From: [Trail Blazers in CRISIS after Damian Lillard-Deni Avdija fight](https://w
 
 <small>[Clip it](presserclips://clip?v=6JvTGUOVeTg&t=3608&q=11) · [Send to Slack](presserclips://clip?v=6JvTGUOVeTg&t=3608&q=11&slack=1)</small>
 
-**6. James Ham — "He's a big piece to the puzzle. I mean, ain't no doubt about that." — Mike Woodson discusses Malik Monk's status in the rotation** [06:18](https://www.youtube.com/watch?v=BTWxYZfhAKU&t=378s)
+**5. James Ham — "He's a big piece to the puzzle. I mean, ain't no doubt about that." — Mike Woodson discusses Malik Monk's status in the rotation** [06:18](https://www.youtube.com/watch?v=BTWxYZfhAKU&t=378s)
 
 **James Ham:** "Mike, where are we at with **Malik Monk**? I know we had the situation last week, he didn't play last Wednesday, but then again this weekend he didn't play for you. Is he out of the rotation or is this going to be one of those things that eventually things will change again?"
 
@@ -70,7 +60,7 @@ From: [Mike Woodson is the NEW SHERIFF IN TOWN, what does that mean for the Sacr
 
 <small>[Clip it](presserclips://clip?v=BTWxYZfhAKU&t=378&q=3) · [Send to Slack](presserclips://clip?v=BTWxYZfhAKU&t=378&q=3&slack=1)</small>
 
-**7. Jalen Brunson — "When you're able to play free and you're not really worried about compensation like that." — Jalen Brunson on the benefits of signing his contract extension early** [12:32](https://www.youtube.com/watch?v=Bg4ZMx30LVc&t=752s)
+**6. Jalen Brunson — "When you're able to play free and you're not really worried about compensation like that." — Jalen Brunson on the benefits of signing his contract extension early** [12:32](https://www.youtube.com/watch?v=Bg4ZMx30LVc&t=752s)
 
 Jalen Brunson: "When you're able to play free and you're not really worried about compensation like that. Yes, is there a lot of money if I would have waited a year? Absolutely. But I'm seeing the benefits of waiting now. So I think whenever people ask me that now, I guess I can say, well, I guess you're seeing the result of it. So I'm thankful for what I did and I don't regret it one bit."
 
@@ -80,7 +70,7 @@ From: [Jalen Brunson is TIME's 2026 Athlete of the Year](https://www.youtube.com
 
 <small>[Clip it](presserclips://clip?v=Bg4ZMx30LVc&t=752&q=5) · [Send to Slack](presserclips://clip?v=Bg4ZMx30LVc&t=752&q=5&slack=1)</small>
 
-**8. Caroline — "If that is his lifeline, if that is how he's built his entire reputation, he has to keep Rich Paul happy." — Caroline on the symbiotic relationship between Rich Paul and Shams Charania** [04:07](https://www.youtube.com/watch?v=L6Z5uV_zit0&t=247s)
+**7. Caroline — "If that is his lifeline, if that is how he's built his entire reputation, he has to keep Rich Paul happy." — Caroline on the symbiotic relationship between Rich Paul and Shams Charania** [04:07](https://www.youtube.com/watch?v=L6Z5uV_zit0&t=247s)
 
 Caroline: "If that is his lifeline, if that is how he's built his entire reputation, he has to keep **Rich Paul** happy. And **Rich Paul** also has a bottom line. So if **Rich Paul** can use Shams to get to his bottom line, he's going to do it. And Shams also has to keep him happy. So he's going to report what **Rich Paul** tells him to report. So everybody here is protecting their bottom line."
 
@@ -90,7 +80,7 @@ From: [Are sports insiders really reporting or just creating content?](https://w
 
 <small>[Clip it](presserclips://clip?v=L6Z5uV_zit0&t=247&q=4) · [Send to Slack](presserclips://clip?v=L6Z5uV_zit0&t=247&q=4&slack=1)</small>
 
-**9. Fenton — "So now if you're Rich Paul and you want to make sure that you get it out into the ethos." — Fenton on how agents use Shams to pressure organizations** [08:55](https://www.youtube.com/watch?v=L6Z5uV_zit0&t=535s)
+**8. Fenton — "So now if you're Rich Paul and you want to make sure that you get it out into the ethos." — Fenton on how agents use Shams to pressure organizations** [08:55](https://www.youtube.com/watch?v=L6Z5uV_zit0&t=535s)
 
 Fenton: "So now if you're **Rich Paul** and you want to make sure that you get it out into the ethos, **Anthony Davis** doesn't want to be here, we want to get a trade worked out. Or, Anthony really wants to play with LeBron, we want to get that worked out. Hey, we want to start to put pressure on the organization. How do you do that? You don't necessarily do that, like the easiest way to do that is to call Shams and say, hey, this is what AD wants, this is what we want, get it out there. And it's that simple."
 
@@ -100,7 +90,7 @@ From: [Are sports insiders really reporting or just creating content?](https://w
 
 <small>[Clip it](presserclips://clip?v=L6Z5uV_zit0&t=535&q=6) · [Send to Slack](presserclips://clip?v=L6Z5uV_zit0&t=535&q=6&slack=1)</small>
 
-**10. Yossi Gozlan — "That contract is so potentially detrimental and you're so stuck with it." — The potential detriment of Joel Embiid's contract** [1:00:00](https://www.youtube.com/watch?v=WKltq4cffNY&t=3600s)
+**9. Yossi Gozlan — "That contract is so potentially detrimental and you're so stuck with it." — The potential detriment of Joel Embiid's contract** [1:00:00](https://www.youtube.com/watch?v=WKltq4cffNY&t=3600s)
 
 Yossi Gozlan: "Draft capital to get you to take the **Joel Embiid** contract, right? That contract is so potentially detrimental and you're so stuck with it. If you don't like the fit with **Alex Sarr** or whoever, you're probably not moving it for at least 18 more months. So, you have to talk about the value of getting Anthony Davis on top of the value of taking on **Joel Embiid**, and I think combined that might be right at the limit of what Philly can do."
 
@@ -110,17 +100,7 @@ From: [Anthony Davis Trade Rumors: Top Destinations, Potential Returns, & Extens
 
 <small>[Clip it](presserclips://clip?v=WKltq4cffNY&t=3600&q=11) · [Send to Slack](presserclips://clip?v=WKltq4cffNY&t=3600&q=11&slack=1)</small>
 
-**11. Danny Green — "you add Anthony Davis with Jayson Tatum and with the crew they got, Paul George" — Boston Celtics as a trade destination for Anthony Davis** [09:50](https://www.youtube.com/watch?v=d3NmpL1P0is&t=590s)
-
-Danny Green: "At number two, this is a team that his dad said he would never play for, but I think it would be a great fit for him. Boston. You see **Anthony Davis** in Boston, bro. That could be some steam, man. That could be some lamb chops. You know, it might not be no beef. It might not be no beef, but it could be some lamb chops, you know what I am saying? Like, **Jayson Tatum** is solid, don't get me wrong. **Mitchell Robinson** is solid, don't get me wrong. You add **Anthony Davis** with **Jayson Tatum** and with the crew they got, **Paul George**, and where they shoot and run, and all he needs to do is got to protect the rim and it could be some fireworks, bro. And I know his pops like, oh, never play there. Bro, listen, it would be a good spot for you."
-
-[https://www.youtube.com/watch?v=d3NmpL1P0is&t=590s](https://www.youtube.com/watch?v=d3NmpL1P0is&t=590s)
-
-From: [Anthony Davis to Boston?! Danny Green’s Top 5 AD Trade Destinations!](https://www.youtube.com/watch?v=d3NmpL1P0is) · *Danny Green x Inside the Green Room*
-
-<small>[Clip it](presserclips://clip?v=d3NmpL1P0is&t=590&q=7) · [Send to Slack](presserclips://clip?v=d3NmpL1P0is&t=590&q=7&slack=1)</small>
-
-**12. Harrison Sanford — "you know who I would go all-in on? Kyrie Irving" — Kyrie Irving as a potential trade target for the Raptors** [23:53](https://www.youtube.com/watch?v=d3NmpL1P0is&t=1433s)
+**10. Harrison Sanford — "you know who I would go all-in on? Kyrie Irving" — Kyrie Irving as a potential trade target for the Raptors** [23:53](https://www.youtube.com/watch?v=d3NmpL1P0is&t=1433s)
 
 Harrison Sanford: "You know who I would go all-in on? **Kyrie Irving**. Yeah. That is who I would go all-in on. Get me like, get me like one more big. That is it."
 
@@ -130,7 +110,7 @@ From: [Anthony Davis to Boston?! Danny Green’s Top 5 AD Trade Destinations!](h
 
 <small>[Clip it](presserclips://clip?v=d3NmpL1P0is&t=1433&q=12) · [Send to Slack](presserclips://clip?v=d3NmpL1P0is&t=1433&q=12&slack=1)</small>
 
-**13. Aday Mara — "It is funny because the first game of the season is against Wembanyama." — Aday Mara on his first game against Victor Wembanyama** [18:19](https://www.youtube.com/watch?v=iAOTEeQQRZk&t=1099s)
+**11. Aday Mara — "It is funny because the first game of the season is against Wembanyama." — Aday Mara on his first game against Victor Wembanyama** [18:19](https://www.youtube.com/watch?v=iAOTEeQQRZk&t=1099s)
 
 Aday Mara: "It is funny because the first game of the season is against Wembanyama. I was talking with my family, with my parents, and it is funny because the first game of the season is against Wembanyama."
 
@@ -140,7 +120,37 @@ From: [🇪🇸❤️ Prime Timeout - Cocinando con ADAY MARA](https://www.youtu
 
 <small>[Clip it](presserclips://clip?v=iAOTEeQQRZk&t=1099&q=5) · [Send to Slack](presserclips://clip?v=iAOTEeQQRZk&t=1099&q=5&slack=1)</small>
 
-**14. Cade Cunningham — "LeBron, first couple times I played him, bro, unbelievable, bro." — Cade Cunningham on playing against LeBron James** [31:22](https://www.youtube.com/watch?v=mG4InOKTnjc&t=1882s)
+**12. Cade Cunningham — "LeBron, first couple times I played him, bro, unbelievable, bro." — Cade Cunningham on playing against LeBron James** [31:22](https://www.youtube.com/watch?v=mG4InOKTnjc&t=1882s)
+
+Cade Cunningham: "LeBron, first couple times I played him, bro, unbelievable, bro. He was already about 40 years old, bro. It's crazy, and he had a play where we're playing them in LA, bro, and somebody got a steal, I think all three of us got a steal, kicked it over to LeBron, and LeBron's got the lane, right? And he about to go through his signature little tomahawk joint, and fam, when he took them gather steps, bro, the floor like bent a little bit with him."
+
+[https://www.youtube.com/watch?v=mG4InOKTnjc&t=1882s](https://www.youtube.com/watch?v=mG4InOKTnjc&t=1882s)
+
+From: ["He Could Play Any Sport": Cade Cunningham on Lebron's NFL Chances & Being a Cowboys Fan in Detroit](https://www.youtube.com/watch?v=mG4InOKTnjc) · *St. Brown Podcast*
+
+<small>[Clip it](presserclips://clip?v=mG4InOKTnjc&t=1882&q=17) · [Send to Slack](presserclips://clip?v=mG4InOKTnjc&t=1882&q=17&slack=1)</small>
+
+**13. Rudy Gobert — "for me it is just impact my teammates and make sure that I help my team" — Rudy Gobert on his personal goal to impact his teammates** [05:20](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s)
+
+Rudy Gobert: "Of course, I think about winning before, but of course, as I always say, for me it is just impact my teammates and make sure that I help my team be the best team overall. My role is to have the team be the best defensive team in the league. I wake up every day thinking that I am the best in the world in what I do. That is just who I am."
+
+[https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s)
+
+From: [‘Everyone is aligned on our goal’ - Rudy Gobert on the Timberwolves' success this season \| NBA Today](https://www.youtube.com/watch?v=0gAl_--8ZV4) · *Malika Andrews - ESPN*
+
+<small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=320&q=6) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=320&q=6&slack=1)</small>
+
+**14. Danny Green — "Oklahoma City is really in dire need of help" — Oklahoma City Thunder as a potential destination for Anthony Davis** [05:41](https://www.youtube.com/watch?v=d3NmpL1P0is&t=341s)
+
+Danny Green: "I am going to put your Oklahoma City idea at number five. That is because Oklahoma City is really in dire need of help. **Chet Holmgren** will be back soon, but he is a different dynamic than Chet. We know that Chet does not have a good rapport when it comes to matchups with **Victor Wembanyama**. So, I think **Anthony Davis** with the combination of **Isaiah Hartenstein** and then maybe **Ousmane Dieng**, who is pretty good, can help them make them more competitive right now. And if you get a **Cason Wallace** back, one of those guys, **Jalen Williams**, which I don't think you will get **Jalen Williams** back, maybe **Cason Wallace** can put you right back in the contention talk as soon as March and April happen."
+
+[https://www.youtube.com/watch?v=d3NmpL1P0is&t=341s](https://www.youtube.com/watch?v=d3NmpL1P0is&t=341s)
+
+From: [Anthony Davis to Boston?! Danny Green’s Top 5 AD Trade Destinations!](https://www.youtube.com/watch?v=d3NmpL1P0is) · *Danny Green x Inside the Green Room*
+
+<small>[Clip it](presserclips://clip?v=d3NmpL1P0is&t=341&q=4) · [Send to Slack](presserclips://clip?v=d3NmpL1P0is&t=341&q=4&slack=1)</small>
+
+**15. Keegan Murray — "My base just kept getting a little wider, so I was looking back on film." — Keegan Murray details his shooting form tweak** [17:26](https://www.youtube.com/watch?v=BTWxYZfhAKU&t=1046s)
 
 Cade Cunningham: "LeBron, first couple times I played him, bro, unbelievable, bro. He was already about 40 years old, bro. It's crazy, and he had a play where we're playing them in LA, bro, and somebody got a steal, I think all three of us got a steal, kicked it over to LeBron, and LeBron's got the lane, right? And he about to go through his signature little tomahawk joint, and fam, when he took them gather steps, bro, the floor like bent a little bit with him."
 
@@ -167,6 +177,62 @@ Rudy Gobert: "Of course, I think about winning before, but of course, as I alway
 [https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s)
 
 From: [‘Everyone is aligned on our goal’ - Rudy Gobert on the Timberwolves' success this season \| NBA Today](https://www.youtube.com/watch?v=0gAl_--8ZV4) · *Malika Andrews - ESPN*
+
+<small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=320&q=6) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=320&q=6&slack=1)</small>
+
+---
+
+## ‘Everyone is aligned on our goal’ - Rudy Gobert on the Timberwolves' success this season | NBA Today — *Malika Andrews - ESPN*
+
+Source: [https://www.youtube.com/watch?v=0gAl_--8ZV4](https://www.youtube.com/watch?v=0gAl_--8ZV4)
+
+_Speakers identified: Malika Andrews, Rudy Gobert_
+
+**1. Rudy Gobert — "we set very high standards for ourselves as a team" — Rudy Gobert on the Timberwolves' high expectations and defensive identity** [00:43](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=43s)
+
+Rudy Gobert: "I would say it starts with defense. We have obviously very high expectations this year, very high goal, which is winning a championship, and we set very high standards for ourselves as a team. We had obviously a lot of injuries, which are never easy, but are part of the NBA, part of the game. Lots of adversity, but it has been fun to have some guys been able to step up."
+
+[https://www.youtube.com/watch?v=0gAl_--8ZV4&t=43s](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=43s)
+
+<small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=43&q=1) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=43&q=1&slack=1)</small>
+
+**2. Rudy Gobert — "we love each other, we want to see each other succeed" — Rudy Gobert on the team chemistry with Anthony Edwards and LaMelo Ball** [01:32](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=92s)
+
+Rudy Gobert: "Those guys are both very genuine competitors, obviously very good at basketball, but very good humans before anything. That is the story about our team, is that we love each other, we want to see each other succeed. We are not scared to tell each other the truth and we push each other to be the best that we can be, and that translates into winning."
+
+[https://www.youtube.com/watch?v=0gAl_--8ZV4&t=92s](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=92s)
+
+<small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=92&q=2) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=92&q=2&slack=1)</small>
+
+**3. Rudy Gobert — "until you get to meet someone, spend time with him, you can never really know who they are" — Rudy Gobert on his evolving relationship with teammate LaMelo Ball** [02:25](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=145s)
+
+Rudy Gobert: "These are always narratives about anybody, but I like to make my own opinion on people. Until you get to meet someone, spend time with him, you can never really know who they are. I have loved being around him, especially. I did not know him as a person. We played one All-Star game together a few years ago, but it was very quick. Just getting to know him, see his energy, see how he carries himself every day, how he cares about his teammates, it has been very cool and really fun to have him part of the family."
+
+[https://www.youtube.com/watch?v=0gAl_--8ZV4&t=145s](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=145s)
+
+<small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=145&q=3) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=145&q=3&slack=1)</small>
+
+**4. Rudy Gobert — "it is a good feeling when you can sense that everyone is aligned on our goal" — Rudy Gobert on the team's shared commitment to winning** [03:22](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=202s)
+
+Rudy Gobert: "I do not know if I would compare, but it is definitely up there. It is a good feeling when you can sense that everyone is aligned on our goal. And when you add that joy on top of that, I think it is the perfect recipe. We are going to keep working and keep trying to do our best to achieve our goal."
+
+[https://www.youtube.com/watch?v=0gAl_--8ZV4&t=202s](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=202s)
+
+<small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=202&q=4) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=202&q=4&slack=1)</small>
+
+**5. Rudy Gobert — "I am just more pleased by the fact that we just made the right play" — Rudy Gobert on the importance of making the right play** [04:11](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=251s)
+
+Rudy Gobert: "I am just making the right play. Those plays in the pocket happen every game. It just happened to be the game winner of the night. I was more pleased by the fact that we just made the right play. I think that is really the identity of our team, just doing what the team needs and trusting one another. That way, we still have a lot of room to grow, but having that trust for one another, I think is what is going to take us a long way."
+
+[https://www.youtube.com/watch?v=0gAl_--8ZV4&t=251s](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=251s)
+
+<small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=251&q=5) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=251&q=5&slack=1)</small>
+
+**6. Rudy Gobert — "for me it is just impact my teammates and make sure that I help my team" — Rudy Gobert on his personal goal to impact his teammates** [05:20](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s)
+
+Rudy Gobert: "Of course, I think about winning before, but of course, as I always say, for me it is just impact my teammates and make sure that I help my team be the best team overall. My role is to have the team be the best defensive team in the league. I wake up every day thinking that I am the best in the world in what I do. That is just who I am."
+
+[https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s)
 
 <small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=320&q=6) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=320&q=6&slack=1)</small>
 
@@ -1517,135 +1583,3 @@ Cade Cunningham: "I had a left-hand dunk at home on, I think I jumped off my lef
 [https://www.youtube.com/watch?v=mG4InOKTnjc&t=4230s](https://www.youtube.com/watch?v=mG4InOKTnjc&t=4230s)
 
 <small>[Clip it](presserclips://clip?v=mG4InOKTnjc&t=4230&q=30) · [Send to Slack](presserclips://clip?v=mG4InOKTnjc&t=4230&q=30&slack=1)</small>
-
----
-
-## Should the Sacramento Kings trade Domantas Sabonis for Julius Randle? — *Sactown Sports 1140*
-
-Source: [https://www.youtube.com/watch?v=nSekjTInZ1E](https://www.youtube.com/watch?v=nSekjTInZ1E)
-
-_Speakers identified: Kevin Gleason, Allen Stiles, Michael Scotto_
-
-**1. Michael Scotto — "The Sacramento Kings have interest in Brooklyn Nets forward Julius Randle" — Sacramento Kings have interest in New York Knicks forward Julius Randle** [03:04](https://www.youtube.com/watch?v=nSekjTInZ1E&t=184s)
-
-Michael Scotto: "The Sacramento Kings have interest in Brooklyn Nets forward **Julius Randle**, as noted on our Deals and Dunks show on SiriusXM earlier today."
-
-[https://www.youtube.com/watch?v=nSekjTInZ1E&t=184s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=184s)
-
-<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=184&q=1) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=184&q=1&slack=1)</small>
-
-**2. Allen Stiles — "The Kings would still need a center, but maybe their thought is we get Julius Randle for now" — Kings need a center and could target Julius Randle** [05:25](https://www.youtube.com/watch?v=nSekjTInZ1E&t=325s)
-
-**Allen Stiles:** "They are both floor-raisers, but they just don't fit, right? Or **Domantas Sabonis** doesn't fit out here. Now, the Kings would still need a center, but maybe their thought is we get **Julius Randle** for now, we will figure out the center thing. There is a good bit of centers in the draft, and in the meantime, we give **Maxime** and **Dylan Cardwell**. We still have precious a bunch of run."
-
-**Kevin Gleason:** "And I know a lot of Kings fans probably wouldn't like that. I'm just saying that this is more of the world and you're looking at this, Whitey."
-
-[https://www.youtube.com/watch?v=nSekjTInZ1E&t=325s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=325s)
-
-<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=325&q=2) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=325&q=2&slack=1)</small>
-
-**3. Allen Stiles — "If the Kings get Julius Randle, they'll just be counting down the days till they can get rid of him" — Kings trading for Julius Randle would be a temporary fix** [08:38](https://www.youtube.com/watch?v=nSekjTInZ1E&t=518s)
-
-**Allen Stiles:** "If the Kings get **Julius Randle**, they'll just be counting down the days till they can get rid of him, but getting rid of **Domantas Sabonis** would be a plus."
-
-**Kevin Gleason:** "Yeah, that's from Rob M. So is that a yes or no, Rob?"
-
-[https://www.youtube.com/watch?v=nSekjTInZ1E&t=518s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=518s)
-
-<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=518&q=3) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=518&q=3&slack=1)</small>
-
-**4. Michael Scotto — "The Sacramento Kings have interest in Brooklyn Nets forward Julius Randle, and he hinted at a potential swap" — Michael Scotto reports Kings interest in Julius Randle and potential Sabonis swap** [10:03](https://www.youtube.com/watch?v=nSekjTInZ1E&t=603s)
-
-Michael Scotto: "The Sacramento Kings have interest in Brooklyn Nets forward **Julius Randle**, and he hinted at a potential swap for **Domantas Sabonis**. This is according to heavy.com. Quote, the Sacramento Kings have interest in Brooklyn Nets forward **Julius Randle**. League sources have told me so. Some context here, Kings GM Scott Perry and Randle were both together as part of the New York Knicks previously. And I do think that it's also worth noting that Kings big man **Domantas Sabonis** also played for Brooklyn Nets head coach **Jordi Fernandez**. The two were together in Sacramento during the **Mike Brown** era."
-
-[https://www.youtube.com/watch?v=nSekjTInZ1E&t=603s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=603s)
-
-<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=603&q=4) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=603&q=4&slack=1)</small>
-
-**5. Allen Stiles — "The Kings ultimately traded Tyrese Haliburton for Julius Randle and Terance Mann" — Speculation on a hypothetical Kings trade for Randle and Mann** [11:47](https://www.youtube.com/watch?v=nSekjTInZ1E&t=707s)
-
-**Allen Stiles:** "The Kings ultimately traded **Tyrese Haliburton** for **Julius Randle** and **Terance Mann**. Now, obviously that's a stretch and a half, but somebody will, so we might as well get ahead of it."
-
-**Kevin Gleason:** "I'm sorry, because I know you mentioned this before, where are you getting **Terance Mann**?"
-
-[https://www.youtube.com/watch?v=nSekjTInZ1E&t=707s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=707s)
-
-<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=707&q=5) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=707&q=5&slack=1)</small>
-
-**6. Allen Stiles — "Terance Mann doesn't fit their timeline. There's nobody else. Daron Sharp, who's another center, he's restricted for another week" — Terance Mann's fit and contract status with the Kings** [12:08](https://www.youtube.com/watch?v=nSekjTInZ1E&t=728s)
-
-**Allen Stiles:** "It's just the money. It's just the money. Yeah, it's just the money. I don't know who else. There's and he just doesn't fit their timeline. There's nobody else. **Daron Sharp**, who's another center, he's restricted for another week until December 15th. They do have **Mo Wagner**, so if they liked **Mo Wagner** more than **Daron Sharp**, who's 25 years old, **Mo Wagner**'s 29, maybe it's **Mo Wagner**, but I just don't think the Kings would want another center."
-
-**Kevin Gleason:** "If you're moving Domantas Sabonis, it's kind of perfect because you get an opportunity to bring in a center that you want if you don't think that center is already on the roster."
-
-[https://www.youtube.com/watch?v=nSekjTInZ1E&t=728s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=728s)
-
-<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=728&q=6) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=728&q=6&slack=1)</small>
-
-**7. Allen Stiles — "I don't know about Julius Randle and Jonathan Kuminga. I don't know about that one" — Doubts regarding a potential Julius Randle and Jonathan Kuminga pairing** [15:06](https://www.youtube.com/watch?v=nSekjTInZ1E&t=906s)
-
-**Allen Stiles:** "I don't know about **Julius Randle** and **Jonathan Kuminga**. I don't know about that one. Not to put the cart before the horse, but both like the ball too much. And then you still have **A-Cuff**. I don't know. I don't know. I just don't I think **A-Cuff** distributes the basketball, but to you're promising Kuminga something, you know, **Julius Randle** would still be making, what is it, 35 mil, something like that."
-
-**Kevin Gleason:** "Yeah, he'd be at that. Well, if he opts in, 35.8 next year."
-
-[https://www.youtube.com/watch?v=nSekjTInZ1E&t=906s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=906s)
-
-<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=906&q=7) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=906&q=7&slack=1)</small>
-
----
-
-## Paul Pierce Tells The Truth About Dating A NBA Player. | PrizePicks — *The Truth After Dark*
-
-Source: [https://www.youtube.com/watch?v=vwYpc-IzcKw](https://www.youtube.com/watch?v=vwYpc-IzcKw)
-
-_Speakers identified: Azar, Paul Pierce_
-
-**1. Paul Pierce — "It's bigger than just us NBA players. Yeah, we're in the limelight, we're on TV, we're young." — Paul Pierce on the challenges of dating NBA players** [00:59](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=59s)
-
-Paul Pierce: "This has been a question that's been around forever. But why don't we throw this question of how about let's not make it be an NBA player? Because let's say how about a young guy doing well in entertainment? It's bigger than just us NBA players. Yeah, we're in the limelight, we're on TV, we're young, we're making a lot of money. But what about young actors who aren't NBA players? Young singers? The statistics go across any young person that's making a lot of money."
-
-[https://www.youtube.com/watch?v=vwYpc-IzcKw&t=59s](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=59s)
-
-<small>[Clip it](presserclips://clip?v=vwYpc-IzcKw&t=59&q=1) · [Send to Slack](presserclips://clip?v=vwYpc-IzcKw&t=59&q=1&slack=1)</small>
-
-**2. Paul Pierce — "The difference is with NBA players, we're one of the more recognizable people on the planet." — NBA players are more recognizable and scrutinized than other entertainers** [01:44](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=104s)
-
-Paul Pierce: "The difference is with NBA players, we're one of the more recognizable people on the planet. Our salaries are put on the internet. It's like, damn, but the same things go on in, oh, he just made this movie over here, now he with her, he divorced her, baby by her. But that don't hit the limelight or the tabloids as much as NBA players. And the reason it is, we tear down each other because when shit be happening, it hits the fan with black athletes, it's front page news."
-
-[https://www.youtube.com/watch?v=vwYpc-IzcKw&t=104s](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=104s)
-
-<small>[Clip it](presserclips://clip?v=vwYpc-IzcKw&t=104&q=2) · [Send to Slack](presserclips://clip?v=vwYpc-IzcKw&t=104&q=2&slack=1)</small>
-
-**3. Paul Pierce — "We can't just be the poster boys of infidelity. We can't be the poster boys of mistresses." — NBA players shouldn't be the poster boys for infidelity** [02:41](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=161s)
-
-Paul Pierce: "We can't just be the poster boys of infidelity. We can't be the poster boys of mistresses and cheating on our wives. It can't be that. You get a motherfucker who got a normal job, they faithful. Then why ain't more women geared toward that lifestyle then? Don't give me that because if the statistics say that half of America is divorced and if you making this amount of money per year, which is not only NBA players, it's people in entertainment who make millions, the statistics show 80% of them get divorced. 80% of them go through infidelity issues."
-
-[https://www.youtube.com/watch?v=vwYpc-IzcKw&t=161s](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=161s)
-
-<small>[Clip it](presserclips://clip?v=vwYpc-IzcKw&t=161&q=3) · [Send to Slack](presserclips://clip?v=vwYpc-IzcKw&t=161&q=3&slack=1)</small>
-
-**4. Azar — "I do think that other relationships do get spread on the media too." — Azar and Paul Pierce discuss media coverage of athlete relationships** [03:56](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=236s)
-
-**Azar:** "I do think that other relationships do get spread on the media too. Maybe not to the degree, but I do think that they do. Because I think that like rappers, they're very much in the media all the time. There's white people, I think it just depends on what you're watching. Because there's still show like **Brad Pitt** and **Angelina Jolie** and all the stuff that happens with that or **Leonardo DiCaprio**. Like they show certain stuff."
-
-**Paul Pierce:** "Who are you talking about? Black people still. Black entertainment. I think that they're the most in the media, but there's white people. I think it just depends on what you're watching."
-
-[https://www.youtube.com/watch?v=vwYpc-IzcKw&t=236s](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=236s)
-
-<small>[Clip it](presserclips://clip?v=vwYpc-IzcKw&t=236&q=4) · [Send to Slack](presserclips://clip?v=vwYpc-IzcKw&t=236&q=4&slack=1)</small>
-
-**5. Azar — "Basketball players specifically have been coddled from a very young age because people knew they were going." — NBA players are coddled from a young age** [05:16](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=316s)
-
-Azar: "Basketball players specifically have been coddled from a very young age because people knew they were going to be athletes, so they have a personality of like the world revolves around them and they're difficult to be in a relationship with because they have more of a like, it's me and what my life is type of ego."
-
-[https://www.youtube.com/watch?v=vwYpc-IzcKw&t=316s](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=316s)
-
-<small>[Clip it](presserclips://clip?v=vwYpc-IzcKw&t=316&q=5) · [Send to Slack](presserclips://clip?v=vwYpc-IzcKw&t=316&q=5&slack=1)</small>
-
-**6. Azar — "Maintaining your own identity while being part of that lifestyle that's largely dictated by someone else's career." — Maintaining identity while dating someone with a big career** [06:55](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=415s)
-
-Azar: "Maintaining your own identity while being part of that lifestyle that's largely dictated by someone else's career. That's hard for anyone. It's like we talked about **Ayesha Curry**. When you're behind someone who has this larger than life personality and career and things of that nature, trying to create and have your own identity is hard, whether that's **Stephen Curry** or whether that's **Morris Chestnut**. It is what it is. So I think that you just have to understand the responsibility that comes with dating a person in that lane."
-
-[https://www.youtube.com/watch?v=vwYpc-IzcKw&t=415s](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=415s)
-
-<small>[Clip it](presserclips://clip?v=vwYpc-IzcKw&t=415&q=6) · [Send to Slack](presserclips://clip?v=vwYpc-IzcKw&t=415&q=6&slack=1)</small>
