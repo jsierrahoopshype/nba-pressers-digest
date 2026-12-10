@@ -2949,5 +2949,81 @@
    "slot_date": "2026-12-01"
   }
  },
- "pending": {}
+ "pending": {
+  "0gAl_--8ZV4": {
+   "channel": "Malika Andrews - ESPN",
+   "clip_count": 6,
+   "content_type": "oneoff",
+   "date": "2026-12-09",
+   "is_one_off": true,
+   "queued_at": "2026-12-10T08:51:13Z",
+   "run_id": "2026-12-10T0850Z-20utc",
+   "run_slot": "20utc",
+   "slot_date": "2026-12-09",
+   "speaker": "Rudy Gobert",
+   "title": "‘Everyone is aligned on our goal’ - Rudy Gobert on the Timberwolves' success this season | NBA Today",
+   "top_quote": "I would say it starts with defense. We have obviously very high expectations this year, very high goal, which is winning a championship, and we set very high standards for ourselves as a team. We had obviously a lot of injuries, which are never easy, but are part of the NBA, part of the game. Lots of adversity, but it has been fun to have some guys been able to step up.",
+   "video_id": "0gAl_--8ZV4"
+  },
+  "d3NmpL1P0is": {
+   "channel": "Danny Green x Inside the Green Room",
+   "clip_count": 12,
+   "content_type": "oneoff",
+   "date": "2026-12-09",
+   "is_one_off": true,
+   "queued_at": "2026-12-10T08:51:13Z",
+   "run_id": "2026-12-10T0850Z-20utc",
+   "run_slot": "20utc",
+   "slot_date": "2026-12-09",
+   "speaker": "Harrison Sanford",
+   "title": "Anthony Davis to Boston?! Danny Green’s Top 5 AD Trade Destinations!",
+   "top_quote": "Shams Charania came out with a report today, and we knew this was coming. There was no way in the world that Anthony Davis was truly going to play out this season with the Washington Wizards without getting an extension. Without getting an extension, without getting an extension. The writing was on the wall. They got him for six months. What was the purpose? We don't know.",
+   "video_id": "d3NmpL1P0is"
+  },
+  "mG4InOKTnjc": {
+   "channel": "St. Brown Podcast",
+   "clip_count": 30,
+   "content_type": "oneoff",
+   "date": "2026-12-09",
+   "is_one_off": true,
+   "queued_at": "2026-12-10T08:51:13Z",
+   "run_id": "2026-12-10T0850Z-20utc",
+   "run_slot": "20utc",
+   "slot_date": "2026-12-09",
+   "speaker": "Cade Cunningham",
+   "title": "\"He Could Play Any Sport\": Cade Cunningham on Lebron's NFL Chances & Being a Cowboys Fan in Detroit",
+   "top_quote": "The track back to where I want to be didn't necessarily go exactly how I wanted. I wanted to already be back. I wanted it to be a two-game thing, but just to get it right is the main thing. It's the most important. So, I got to take my time with it and get the results I want.",
+   "video_id": "mG4InOKTnjc"
+  },
+  "nSekjTInZ1E": {
+   "channel": "Sactown Sports 1140",
+   "clip_count": 7,
+   "content_type": "oneoff",
+   "date": "2026-12-09",
+   "is_one_off": true,
+   "queued_at": "2026-12-10T08:51:13Z",
+   "run_id": "2026-12-10T0850Z-20utc",
+   "run_slot": "20utc",
+   "slot_date": "2026-12-09",
+   "speaker": "Michael Scotto",
+   "title": "Should the Sacramento Kings trade Domantas Sabonis for Julius Randle?",
+   "top_quote": "The Sacramento Kings have interest in Brooklyn Nets forward Julius Randle, as noted on our Deals and Dunks show on SiriusXM earlier today.",
+   "video_id": "nSekjTInZ1E"
+  },
+  "vwYpc-IzcKw": {
+   "channel": "The Truth After Dark",
+   "clip_count": 6,
+   "content_type": "oneoff",
+   "date": "2026-12-09",
+   "is_one_off": true,
+   "queued_at": "2026-12-10T08:51:13Z",
+   "run_id": "2026-12-10T0850Z-20utc",
+   "run_slot": "20utc",
+   "slot_date": "2026-12-09",
+   "speaker": "Paul Pierce",
+   "title": "Paul Pierce Tells The Truth About Dating A NBA Player. | PrizePicks",
+   "top_quote": "This has been a question that's been around forever. But why don't we throw this question of how about let's not make it be an NBA player? Because let's say how about a young guy doing well in entertainment? It's bigger than just us NBA players. Yeah, we're in the limelight, we're on TV, we're young, we're making a lot of money. But what about young actors who aren't NBA players? Young singers? The statistics go across any young person that's making a lot of money.",
+   "video_id": "vwYpc-IzcKw"
+  }
+ }
 }
