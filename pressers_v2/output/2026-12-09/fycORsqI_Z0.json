@@ -1,0 +1,632 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Practice | December 9, 2026",
+  "speakers_seen": [
+    "Emmanuel Quickley",
+    "Scottie Barnes",
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Emmanuel Quickley",
+      "timestamp": "00:05",
+      "summary_phrase": "Scottie Barnes' impact on the team's offensive spacing",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Kobe",
+        "AG"
+      ],
+      "excerpt": "He gets a lot of wide open shots, so it just makes my job a lot easier.",
+      "quote": "I feel like he just has a lot of gravity. Obviously, he is seeing a lot of double teams, a lot of traps, especially in the post. I get a lot of wide open shots, so it just makes my job a lot easier. Throughout the game, his man is like, I don't want to leave Scottie, he has 40 points, he has 45 points. So not only for myself, it opens it up for my teammates. Kobe gets a lot of open looks, AG gets a lot of open looks, so it is great for our team.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Emmanuel Quickley on Scottie Barnes' gravity: He sees so many double teams and traps in the post that it makes the job easier for everyone else. When he has 40 or 45 points, his man does not want to leave him, which opens up the floor for us.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Emmanuel Quickley explains how Scottie Barnes' gravity as a scorer creates open shot opportunities for his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Emmanuel Quickley",
+      "timestamp": "01:03",
+      "summary_phrase": "The team's need to improve execution in closing out games",
+      "names_mentioned": [],
+      "excerpt": "I think just understanding how to close out games when we get up 10 and things like that.",
+      "quote": "I think just understanding how to close out games when we get up 10 and things like that. Just trying to find a way to put teams away. I think we have to continue to find ways to be better, especially down the stretch execution. I think those are the biggest things.",
+      "text_blocks": [],
+      "start_seconds": 63,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Emmanuel Quickley says the Raptors are focused on improving their late game execution: I think just understanding how to close out games when we get up 10 and things like that. Just trying to find a way to put teams away.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Emmanuel Quickley discusses the team's need to improve their late-game execution to secure wins.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Emmanuel Quickley",
+      "timestamp": "01:25",
+      "summary_phrase": "Scottie Barnes' vocal leadership and communication on the court",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "Open communication just makes the basketball stuff really easy.",
+      "quote": "Just his command. His leadership as far as just talking to guys, whether it's pulling guys aside. I tell him all the time, just tell me what you need me to do. I feel like open communication just makes the basketball stuff really easy when guys are able to hold each other accountable, not always coming from the coaches. I feel like he does a good job of that. He's made a big jump.",
+      "text_blocks": [],
+      "start_seconds": 85,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Emmanuel Quickley on Scottie Barnes' growth as a leader: His command and his leadership as far as just talking to guys. I tell him all the time just tell me what you need me to do. He has made a big jump.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Emmanuel Quickley praises Scottie Barnes for his improved vocal leadership and communication on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Emmanuel Quickley",
+      "timestamp": "01:57",
+      "summary_phrase": "The importance of trusting the work and staying aggressive",
+      "names_mentioned": [],
+      "excerpt": "As long as you're not skipping steps and you're doing everything you can to make sure you're prepared.",
+      "quote": "As long as you're not skipping steps and you're doing everything you can to make sure you're prepared, I think it's just trusting your work. Honestly, making sure that we're all on the same page. Right now, there's a lot of guys going through script plays that we need to run with certain lineups. Just things like that, watching the film, if you see something, texting somebody on the side or during the plane, showing somebody some extra film, I think stuff like that helps each other.",
+      "text_blocks": [],
+      "start_seconds": 117,
+      "end_seconds": 150,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Emmanuel Quickley on the team's preparation process: As long as you are not skipping steps and you are doing everything you can to make sure you are prepared, I think it is just trusting your work.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Emmanuel Quickley talks about the importance of preparation and staying on the same page as a team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Emmanuel Quickley",
+      "timestamp": "02:40",
+      "summary_phrase": "The nature of close games in the NBA",
+      "names_mentioned": [],
+      "excerpt": "Pretty much every NBA game is close. You're not really going to get a lot of 20-point wins.",
+      "quote": "Pretty much every NBA game is close. You're not really going to get a lot of 20-point wins in the NBA. Most of the games are decided by five, six points, a couple possessions here and there throughout the game. The more you experience it, the better you get, and I think it's all about staying aggressive throughout the whole game. That's something that I've learned throughout the league.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 187,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Emmanuel Quickley on the reality of the NBA schedule: Pretty much every NBA game is close. You are not really going to get a lot of 20 point wins. Most of the games are decided by five, six points, a couple possessions here and there.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Emmanuel Quickley reflects on the competitive nature of the NBA and the frequency of close games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Emmanuel Quickley",
+      "timestamp": "03:10",
+      "summary_phrase": "The lesson that team records don't dictate game outcomes",
+      "names_mentioned": [],
+      "excerpt": "That was probably the biggest thing, just not looking at a team's record.",
+      "quote": "That was probably the biggest thing, just not looking at a team's record. They played a really well game, and we're going to have to learn from that for sure.",
+      "text_blocks": [],
+      "start_seconds": 190,
+      "end_seconds": 202,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Emmanuel Quickley on the team's mindset: That was probably the biggest thing, just not looking at a team's record. They played a really well game, and we are going to have to learn from that for sure.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Emmanuel Quickley emphasizes the need to focus on performance rather than an opponent's record.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Emmanuel Quickley",
+      "timestamp": "03:28",
+      "summary_phrase": "Addressing foul trouble and body positioning",
+      "names_mentioned": [
+        "Grayson Allen"
+      ],
+      "excerpt": "A little bit of body position, a little bit. A couple of them just got unlucky.",
+      "quote": "A little bit of body position, a little bit. A couple of them just got unlucky. I rarely foul three-point shooters, but got unlucky with the Grayson Allen one. A little bit just comes to body position, not using my hands a little bit and being in the right spot.",
+      "text_blocks": [],
+      "start_seconds": 208,
+      "end_seconds": 227,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Emmanuel Quickley on his recent foul trouble: A little bit of body position. A couple of them just got unlucky. I rarely foul three point shooters, but got unlucky with the Grayson Allen one.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Grayson Allen"
+        ],
+        "teams": [
+          "TOR",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Emmanuel Quickley discusses his recent foul trouble and the need to improve his body positioning on defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Emmanuel Quickley",
+      "timestamp": "03:54",
+      "summary_phrase": "The need for discipline over aggression in the bonus",
+      "names_mentioned": [],
+      "excerpt": "We're programmed almost to be so aggressive with our hands and things like that.",
+      "quote": "We're programmed almost to be so aggressive with our hands and things like that, but we're getting in foul trouble so much that it's like when we're in the bonus, we've got to kind of not let up our aggressiveness but kind of be a little bit more disciplined in a way. We've been talking a lot about that, so got to defend without fouling.",
+      "text_blocks": [],
+      "start_seconds": 234,
+      "end_seconds": 259,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Emmanuel Quickley on the need for defensive discipline: We are programmed to be so aggressive with our hands, but we are getting in foul trouble so much. We have to be a little bit more disciplined in a way.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Emmanuel Quickley talks about the need for more defensive discipline to avoid foul trouble while in the bonus.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Scottie Barnes",
+      "timestamp": "06:53",
+      "summary_phrase": "Scottie Barnes on the challenges of playing heavy minutes",
+      "names_mentioned": [
+        "Scottie",
+        "Quick",
+        "RJ",
+        "Jak"
+      ],
+      "excerpt": "I think playing more is definitely something that I had to get used to.",
+      "quote": "I think playing more is definitely something that I had to get used to, because you know, I'm using a lot of energy out there and having to do it for a longer period of time. That's something that I've had to get used to, you know, playing with elite players, figuring out how to play off them, dudes like Scottie, dudes like Quick, RJ, like Jak, playing with all them. Obviously, they've been in the league longer than me, so they just got a different feel to the game, so just learning from them, they've been helping me out a lot.",
+      "text_blocks": [],
+      "start_seconds": 413,
+      "end_seconds": 452,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on adjusting to heavy minutes: Playing more is definitely something that I had to get used to because I am using a lot of energy out there and having to do it for a longer period of time.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Emmanuel Quickley",
+          "RJ Barrett",
+          "Jakob Poeltl"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes discusses the physical adjustment of playing heavy minutes and learning from veteran teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Scottie Barnes",
+      "timestamp": "07:44",
+      "summary_phrase": "Scottie Barnes on the adjustment to playing against first units",
+      "names_mentioned": [],
+      "excerpt": "I don't think any part is hard, honestly. I think it's still just basketball.",
+      "quote": "I don't think any part is hard, honestly. I think it's still just basketball. I think it's just playing against the first unit more than the second unit.",
+      "text_blocks": [],
+      "start_seconds": 464,
+      "end_seconds": 475,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on the adjustment to playing against first units: I do not think any part is hard, honestly. I think it is still just basketball. I think it is just playing against the first unit more than the second unit.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes shares his perspective on the transition to playing against starting units.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Scottie Barnes",
+      "timestamp": "08:13",
+      "summary_phrase": "Scottie Barnes on learning to manage foul trouble",
+      "names_mentioned": [],
+      "excerpt": "Definitely just understanding the foul count, I think that definitely changes how aggressive we can be.",
+      "quote": "Definitely just understanding the foul count, I think that definitely changes how aggressive we can be or can't be, when when you could take a gamble, when you can't take a gamble. I think I'm pretty always active, my hands are always pretty active, so it's definitely hard for me to, you know, adjust to the foul count sometimes, but yeah, I'm still learning.",
+      "text_blocks": [],
+      "start_seconds": 493,
+      "end_seconds": 518,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on learning to manage foul trouble: Definitely just understanding the foul count, I think that definitely changes how aggressive we can be or can't be, when you could take a gamble, when you can't take a gamble.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes discusses the challenge of managing his aggressive defensive style to avoid foul trouble.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Scottie Barnes",
+      "timestamp": "08:45",
+      "summary_phrase": "Scottie Barnes on RJ Barrett's return and offensive impact",
+      "names_mentioned": [
+        "RJ"
+      ],
+      "excerpt": "We all know RJ can score that rock when we need a bucket.",
+      "quote": "We all know RJ can score that rock when we need a bucket, you know, he's very good at getting to the paint and creating and playmaking from there, whether that's drawing everybody in and making the easy read out or just getting to get into his spots, knocking down a floater, getting to the free throw line, you know, he brings high-level offense for us, and I think that's definitely something that we've been missing.",
+      "text_blocks": [],
+      "start_seconds": 525,
+      "end_seconds": 554,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on the return of RJ Barrett: We all know RJ can score that rock when we need a bucket. He brings high level offense for us, and I think that is definitely something that we have been missing.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Scottie Barnes highlights the offensive impact RJ Barrett brings to the team upon his return.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Scottie Barnes",
+      "timestamp": "09:23",
+      "summary_phrase": "Scottie Barnes on the benefits of the schedule break",
+      "names_mentioned": [],
+      "excerpt": "Just being able to settle down, I guess, you know, just watch some games, kind of ease your mind.",
+      "quote": "Just being able to settle down, I guess, you know, just watch some games, kind of ease your mind a little bit, you know, get in the gym, just knock down shots, practice, work on the things that we've we've been needing to work on all year. I definitely think that this break has given us time to really dissect how the season's been going, look at the areas that we need to improve in, and with all these practice days, we've definitely been able to tune those things up.",
+      "text_blocks": [],
+      "start_seconds": 563,
+      "end_seconds": 598,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on the benefits of the recent schedule break: This break has given us time to really dissect how the season has been going, look at the areas that we need to improve in, and with all these practice days, we have been able to tune up.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes explains how the recent schedule break has allowed the team to practice and address areas for improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Scottie Barnes",
+      "timestamp": "10:46",
+      "summary_phrase": "Scottie Barnes on emulating Scottie's versatile style of play",
+      "names_mentioned": [
+        "Scottie"
+      ],
+      "excerpt": "I think his energy. I mean, Scottie's definitely like a one-of-a-kind player anyway.",
+      "quote": "I think his energy. I mean, Scottie's definitely like a one-of-a-kind player anyway. Not too many too many people can replicate the way that he plays. I feel like he can do it all for real. One through five, he can guard one through five, play one through five offensively. He gets to his spots, his tough shots over two, baseline. So there's really not much I can replicate, but I definitely think just watching how he approaches the game, his mindset, and the energy he brings on both ends, it's something that I can take, just knowing the player that I am and how I can affect the game.",
+      "text_blocks": [],
+      "start_seconds": 646,
+      "end_seconds": 688,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Scottie Barnes on his approach to the game: Scottie is definitely like a one of a kind player. There is really not much I can replicate, but I definitely think just watching how he approaches the game and his mindset is something I can take.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes discusses his admiration for the versatile playing style and energy of a teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "14:08",
+      "summary_phrase": "Darko Rajakovic on the team's need for high-level focus",
+      "names_mentioned": [],
+      "excerpt": "You got to have antennas up, you got to be ready, you got to be ready to compete.",
+      "quote": "You got to have antennas up, you got to be ready, you got to be ready to compete. You know, Milwaukee has a lot of young players, talented players, they're fighting for a job, fighting for contracts, fighting for their status on a team. They have a new coach, they have a great coach, and you know, we got to be on our best, we got to perform high level, and we we got to be really, you know, take that game very seriously from the from the jump and take it that way for 48 minutes.",
+      "text_blocks": [],
+      "start_seconds": 848,
+      "end_seconds": 885,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on the upcoming matchup: You got to have antennas up, you got to be ready to compete. Milwaukee has a lot of young players fighting for a job, fighting for contracts, fighting for their status on a team.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic emphasizes the need for high-level focus and intensity when preparing to face the Milwaukee Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "14:45",
+      "summary_phrase": "Darko Rajakovic on the team's ball movement and execution",
+      "names_mentioned": [
+        "Scottie"
+      ],
+      "excerpt": "Our team had 33 assists, so we still found a way to play off of each other.",
+      "quote": "Scottie was a force in that game, but our team had 33 assists, so we still found a way to play off of each other and share the ball and make each other better. You know, we were trying to to take our advantages where we saw that we have some advantages there, and we stayed competitive during the whole game. We were able to to close the game, not just offensively, but defensively we did a lot of good stuff there in the fourth quarter.",
+      "text_blocks": [],
+      "start_seconds": 885,
+      "end_seconds": 918,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on the team's ball movement: Scottie was a force in that game, but our team had 33 assists, so we still found a way to play off of each other and share the ball and make each other better.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic praises the team's ball movement and collective effort in a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "15:22",
+      "summary_phrase": "Darko Rajakovic on the benefits of a lighter schedule",
+      "names_mentioned": [],
+      "excerpt": "Two games a week, no back-to-backs, that would be my preference.",
+      "quote": "Two games a week, no back-to-backs, that would be my preference. But if that means that my paycheck is going to be cut in half, then that means I'm okay with 82 games. All jokes aside, anytime that we have opportunity to to practice, it's it's so important for us. Opportunities that we can address things offensively and details and teach. You know, we're not we're not coaching this group, we're teaching this group. There is a lot of things that we need to teach on details of execution, or what we need to do, where we need to get on the floor, how we need to be guarding, how to avoid screens, how to use hands. There is a lot of teaching.",
+      "text_blocks": [],
+      "start_seconds": 922,
+      "end_seconds": 969,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Darko Rajakovic on the 82 game schedule: Two games a week, no back to backs, that would be my preference. But if that means that my paycheck is going to be cut in half, then that means I am okay with 82 games.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darko Rajakovic discusses the importance of practice time for teaching and developing the team's execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "16:36",
+      "summary_phrase": "Darko Rajakovic on the importance of defensive discipline",
+      "names_mentioned": [],
+      "excerpt": "Fouls are an issue, it's a question of discipline.",
+      "quote": "Fouls are an issue, it's a question of discipline. I would not say teach not to foul. I do think that 16 fouls in every game are free fouls, if you use them the right way, okay? So if you finish the quarter and we have zero fouls, I'm going to be mad. You know, I don't like that. But we cannot be fouling in the penalty, and we cannot be picking up fouls there like silly fouls. You know, that we are just like unforced, gambling, undisciplined and those those kind of things.",
+      "text_blocks": [],
+      "start_seconds": 996,
+      "end_seconds": 1032,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on defensive discipline: Fouls are an issue. I do think that 16 fouls in every game are free fouls if you use them the right way. But we cannot be picking up silly fouls. We are just unforced, gambling, undisciplined.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic explains his philosophy on defensive discipline and the difference between necessary and undisciplined fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "19:45",
+      "summary_phrase": "Darko Rajakovic on the league-wide trend of offensive rebounding",
+      "names_mentioned": [],
+      "excerpt": "More and more teams are crashing offensive glass and it's the question of numbers.",
+      "quote": "Offensively, I think there is a trend around the league that more and more teams are crashing offensive glass and it's the question of numbers. You know, when you send all five players to rebound and defense, all you need is one defensive player to fall asleep a little bit and you're creating advantages, numbers advantages. And on defensive end is like same same problem. If you have one player who's not locked in and not doing their job, it makes it really hard.",
+      "text_blocks": [],
+      "start_seconds": 1185,
+      "end_seconds": 1217,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on the league trend of offensive rebounding: There is a trend around the league that more and more teams are crashing offensive glass and it is the question of numbers. If you have one player not locked in, it makes it hard.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the league-wide trend of teams aggressively crashing the offensive glass.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 20,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "23:37",
+      "summary_phrase": "Darko Rajakovic on the difference between competitors and winners",
+      "names_mentioned": [
+        "Scottie"
+      ],
+      "excerpt": "You have talented players, you have great competitors, and you have winners.",
+      "quote": "In this league, you have a lot of talent. This is the most talented league in the world, you know, and you have talented players, you have great competitors, and you have winners. Okay? And there is a slight difference between competitor and a winner. Competitor is the guy who's going to go out there and like compete every single moment of the game. Winners do that, plus they make winning plays when the game is on the line. And it's never one thing. It's not like, oh, you need to make shots now, or you need to knock down a free throw. Every game presents different kind of of issues, and sometimes you just need to get the rebound. Sometimes you need that one defensive stop that's going to make the difference in the game. Sometimes you need to say, I'm going to get that guy there and stop him, he's the problem right now. And that's what I was seeing from Scottie from day one.",
+      "text_blocks": [],
+      "start_seconds": 1417,
+      "end_seconds": 1481,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Darko Rajakovic on the difference between competitors and winners: Competitor is the guy who is going to go out there and compete every moment. Winners do that, plus they make winning plays when the game is on the line.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic distinguishes between being a competitor and a winner while highlighting Scottie Barnes' development.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "fycORsqI_Z0",
+  "url": "https://www.youtube.com/watch?v=fycORsqI_Z0",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-09T22:50:43Z",
+  "duration_seconds": 1498,
+  "processed_at": "2026-12-10T05:02:57Z",
+  "run_id": "2026-12-10T0500Z-14utc",
+  "is_one_off": false
+}

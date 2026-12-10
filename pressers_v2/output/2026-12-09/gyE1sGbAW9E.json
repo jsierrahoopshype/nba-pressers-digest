@@ -1,0 +1,124 @@
+{
+  "video_title": "Can Kings’ Keegan Murray regain his three-point shooting success? | NBC Sports CA",
+  "speakers_seen": [
+    "Deuce Mason"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Deuce Mason",
+      "timestamp": "00:11",
+      "summary_phrase": "Keegan Murray's shooting struggles and the need for offensive consistency",
+      "names_mentioned": [
+        "Keegan Murray"
+      ],
+      "excerpt": "What happened to the three-point shot?",
+      "quote": "Keegan signed the extension and I get why fans have questions. The production hasn't been there and one of the big questions, what happened to the three-point shot? In his rookie season, he made 206 threes. That was a rookie record at the time. He hit 41 percent from downtown that season, the offense was humming. The next season, he had a game against Utah where he hit 12 threes in a game. But since his rookie year, the three-point percentage has dipped each year. The roster's changed, you've had coaching changes, style of play has shifted, his role has shifted as well, but the three-point shooting hasn't been there at all since he set that rookie record.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Keegan Murray's three-point percentage has dipped every year since his rookie record-setting season. With the roster and role changes in Sacramento, finding that consistency from deep remains the biggest question for his development.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Keegan Murray"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Deuce Mason discusses Keegan Murray's recent shooting struggles and his contract extension with the Sacramento Kings.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Deuce Mason",
+      "timestamp": "00:52",
+      "summary_phrase": "Keegan Murray's mechanical adjustments to improve shooting stability",
+      "names_mentioned": [
+        "Keegan Murray"
+      ],
+      "excerpt": "Keegan said his base had gotten wider, so he watched tape from his college days",
+      "quote": "Keegan went to the film and what did he notice? Look at his feet. Keegan said his base had gotten wider, so he watched tape from his college days at Iowa and his early NBA career and he brought his feet closer together. He noticed he's much more stable when he's shooting the basketball. The result against Denver, he was five of eight from downtown in that game.",
+      "text_blocks": [],
+      "start_seconds": 52,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Keegan Murray is making mechanical adjustments to his shot. After reviewing film from his Iowa days, he noticed his base had gotten too wide and is now bringing his feet closer together to improve stability.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Keegan Murray"
+        ],
+        "teams": [
+          "SAC",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Deuce Mason explains the mechanical adjustments Keegan Murray made to his shooting form to improve stability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Deuce Mason",
+      "timestamp": "01:15",
+      "summary_phrase": "Impact of Keegan Murray's shooting consistency on the Kings' offense",
+      "names_mentioned": [
+        "Keegan Murray",
+        "Domantas Sabonis"
+      ],
+      "excerpt": "If he could find some consistency from downtown, it would be a game changer",
+      "quote": "The biggest question is, can he do it consistently? I'm going to be watching what it looks like on the second night of a back-to-back or that third game in four nights when you've got heavy legs. He's asked to do a lot defensively, but if he could find some consistency from downtown, it would be a game changer for the Kings' offense. And it also gives Domantas Sabonis a lot more room to operate.",
+      "text_blocks": [],
+      "start_seconds": 75,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "The Kings need Keegan Murray to find consistency from three to open up the floor for Domantas Sabonis. It will be interesting to see if he can maintain his shooting form through the fatigue of a long NBA schedule.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Keegan Murray",
+          "Domantas Sabonis"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Deuce Mason analyzes how consistent three-point shooting from Keegan Murray would impact the Kings' offensive spacing for Domantas Sabonis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "default",
+  "format": "ytq-1",
+  "video_id": "gyE1sGbAW9E",
+  "url": "https://www.youtube.com/watch?v=gyE1sGbAW9E",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-10T04:35:30Z",
+  "duration_seconds": 104,
+  "processed_at": "2026-12-10T05:02:17Z",
+  "run_id": "2026-12-10T0500Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

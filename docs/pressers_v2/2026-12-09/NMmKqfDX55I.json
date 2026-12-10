@@ -1,0 +1,658 @@
+{
+  "video_title": "Lakers Practice Interview 2026-27 Season: Coach JJ Redick, Quentin Grimes, Matisse Thybulle",
+  "speakers_seen": [
+    "JJ Redick",
+    "Quentin Grimes",
+    "Matisse Thybulle"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "JJ Redick",
+      "timestamp": "00:08",
+      "summary_phrase": "JJ Redick on Luka Doncic's injury status and return timeline",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "He will be in some capacity on the injury report at four-five, but no firm update on tomorrow.",
+      "quote": "He will be in some capacity on the injury report at four-five, but no firm update on tomorrow. He was not a participant today. Everybody else was, except for a dude who was a little under the weather. So, we will have an update on Luka later today.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 26,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "JJ Redick says Luka Doncic did not participate in practice today and his status for tomorrow remains uncertain. The team will provide a further update later today.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL",
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "JJ Redick provides an update on Luka Doncic's injury status and his participation level at practice.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "00:36",
+      "summary_phrase": "JJ Redick on the criteria for MVP and individual awards",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "I am asking for reason, so yes. Yes.",
+      "quote": "I am asking for reason, so yes. Yes. Eventually we are going to have to get into more, but when it comes to specifically Coach of the Year award, there is just so much that goes into it. Assists are such a big part of that. You have to be where you go to for a couple of years or a few years. What should voters know specifically like what should go into that award when factoring in, when it comes to a forward?",
+      "text_blocks": [],
+      "start_seconds": 36,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JJ Redick discusses the complexity of the Coach of the Year award and the difficulty of defining the criteria for voters.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses the complexity and criteria involved in voting for individual NBA awards like Coach of the Year.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "JJ Redick",
+      "timestamp": "01:23",
+      "summary_phrase": "JJ Redick on the volatility of the Coach of the Year award",
+      "names_mentioned": [
+        "George Karl",
+        "Lionel Hollins"
+      ],
+      "excerpt": "That is an award where now that I am in it, I don't even want to think about that one.",
+      "quote": "I know it was at least two with George Karl and Lionel Hollins, but maybe it was three where a guy got Coach of the Year and then he got fired. So, that is an award where now that I am in it, I don't even want to think about that one. I guess part of it is I played, and so when you play, you are paying attention to like MVP, Sixth Man of the Year, whatever, Defensive Player of the Year. That is an award that was so far beyond my comprehension when I played that I tried to block that one out.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "JJ Redick admits he tries to block out the Coach of the Year award because of its volatility, noting that some winners have been fired shortly after receiving the honor.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick reflects on the volatility of the Coach of the Year award and his perspective as a former player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "JJ Redick",
+      "timestamp": "02:00",
+      "summary_phrase": "JJ Redick on the importance of self-evaluation for the coaching staff",
+      "names_mentioned": [],
+      "excerpt": "It is all about self-evaluation and self-auditing, both as individuals and as the collective staff.",
+      "quote": "It is all about self-evaluation and self-auditing, both as individuals and as the collective staff. That is kind of our, we are not paying attention to other stuff. We know which coaches are doing a great job and we know which teams are really freaking good and we are trying to coach against those teams.",
+      "text_blocks": [],
+      "start_seconds": 120,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JJ Redick emphasizes the importance of self-auditing for his coaching staff, focusing on internal growth rather than external noise.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick explains the importance of self-evaluation and auditing for his coaching staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "JJ Redick",
+      "timestamp": "02:56",
+      "summary_phrase": "JJ Redick on how new players impact winning",
+      "names_mentioned": [],
+      "excerpt": "When our new guys are playing and being the best version of themselves, they impact winning.",
+      "quote": "When our new guys are playing and being the best version of themselves, they impact winning. That is just why we wanted them on this team. I think there is a growth process that happens individually and collectively as a team when you are a newer group that you have to go through throughout the season.",
+      "text_blocks": [],
+      "start_seconds": 176,
+      "end_seconds": 198,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "JJ Redick on the growth process for new players, noting that they impact winning when they are playing as the best versions of themselves.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses how new players on the roster contribute to the team's growth and winning process.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "JJ Redick",
+      "timestamp": "03:45",
+      "summary_phrase": "JJ Redick on Walker's role as a winning player",
+      "names_mentioned": [
+        "Walker"
+      ],
+      "excerpt": "He knows who he is as a player and the biggest thing for him is he really wants to keep getting better.",
+      "quote": "He knows who he is as a player and the biggest thing for him is he really wants to keep getting better and he is not satisfied with who he is now and he knows for us and for himself, there is lots of room to grow. It is something we talked about during his free agency meeting here in this building back in, I guess it was June 30th, because technically it was 3:00 p.m. So, we feel very confident that he is going to keep getting better.",
+      "text_blocks": [],
+      "start_seconds": 225,
+      "end_seconds": 259,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "JJ Redick praises Walker's work ethic and desire to improve, noting the team felt confident in his growth potential since his free agency meeting in June.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Walker Kessler"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses Walker Kessler's growth mindset and his free agency recruitment process.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "JJ Redick",
+      "timestamp": "04:45",
+      "summary_phrase": "JJ Redick on the nature of Luka Doncic's injury",
+      "names_mentioned": [
+        "Luka",
+        "AR"
+      ],
+      "excerpt": "The heel contusion that AR had I guess was a little different because you are constantly putting weight on that part.",
+      "quote": "The heel contusion that AR had I guess was a little different because you are constantly putting weight on that part every time you step. So, this is a little bit different. I don't know how I would describe that one.",
+      "text_blocks": [],
+      "start_seconds": 285,
+      "end_seconds": 301,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "JJ Redick notes that Luka Doncic's current injury is different from the heel contusion AR previously dealt with, though he stopped short of a specific description.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL",
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "JJ Redick compares the nature of Luka Doncic's current injury to a previous heel contusion suffered by Austin Reaves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "JJ Redick",
+      "timestamp": "05:14",
+      "summary_phrase": "JJ Redick on expectations for Quentin Grimes in his third year",
+      "names_mentioned": [
+        "Quentin Grimes"
+      ],
+      "excerpt": "Initiate and organize, I think is a big thing. Apply ball pressure.",
+      "quote": "Initiate and organize, I think is a big thing. Apply ball pressure. And I think for a number of these guys at this point in the season, a lot of it is staying ready. That is part of your job. I went through that for multiple years of my career where part of my job was to stay ready and know that there is an opportunity that is coming at some point.",
+      "text_blocks": [],
+      "start_seconds": 314,
+      "end_seconds": 342,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JJ Redick on Quentin Grimes' role: stay ready, apply ball pressure, and organize the offense when the opportunity arises.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Quentin Grimes"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick outlines his expectations for Quentin Grimes regarding his role and the importance of staying ready.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Quentin Grimes",
+      "timestamp": "06:23",
+      "summary_phrase": "Quentin Grimes on the mindset shift of being a first option",
+      "names_mentioned": [],
+      "excerpt": "It is a whole different mindset, I mean being that first option and kind of that first guy on scouting report.",
+      "quote": "It is a whole different mindset, I mean being that first option and kind of that first guy on scouting report. It is a different mind, a different way of preparing for the game, knowing the best defender is going to be on you. You have to kind of work at your game even more, looking at film, more different coverages of guys who are going to be guarding you. I feel like that was a big step in my development when I once I got to Philly and having the ball in much of my hands and having those big scoring games.",
+      "text_blocks": [],
+      "start_seconds": 383,
+      "end_seconds": 423,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Quentin Grimes on the shift to being a first option: it requires a different mindset, more film study, and preparing for the best defender to be on you every night.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Quentin Grimes describes the mental shift required when transitioning to a first-option role on offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Quentin Grimes",
+      "timestamp": "07:04",
+      "summary_phrase": "Quentin Grimes on learning from other players in similar situations",
+      "names_mentioned": [],
+      "excerpt": "I think in this league everybody is super talented for a reason.",
+      "quote": "I think in this league everybody is super talented for a reason, you know what I mean, even though some some guys may not get that opportunity, but you know that kind of on any given night, people can go for 20 and 30 and 40 as we have seen in this league.",
+      "text_blocks": [],
+      "start_seconds": 424,
+      "end_seconds": 444,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Quentin Grimes on the talent level in the NBA: anybody can go for 20, 30, or 40 on any given night if they get the opportunity.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Quentin Grimes comments on the high level of talent across the NBA and the potential for any player to have a big scoring night.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Quentin Grimes",
+      "timestamp": "07:32",
+      "summary_phrase": "Quentin Grimes on learning from big games and atmosphere",
+      "names_mentioned": [
+        "Walker",
+        "Donovan Mitchell"
+      ],
+      "excerpt": "You can just tell, you know what I mean, if it is a national television game, bigger matchup.",
+      "quote": "You can just tell, you know what I mean, if it is a national television game, bigger matchup. I think playing with the Knicks and the G, everybody kind of kind of like here with the Lakers, everybody is trying to play their best game. They usually have their best game against us when we were in New York, so we had a lot of early games, especially with him, putting me on like some of the best defenders early in my early on in my career. Those games to kind of amp up even more when it is a big time matchup coming to the garden. So, that that kind of helped my development early and then Walker like you said, Lakers a whole different, it is a different beast when you got that Lakers on your jersey and then he did a good job especially with down in San Antonio winning for that kind of being his first big prime time game for sure.",
+      "text_blocks": [],
+      "start_seconds": 452,
+      "end_seconds": 516,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Quentin Grimes reflects on his development, noting that playing for the Knicks and Lakers brings out the best in opponents every single night.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Walker Kessler"
+        ],
+        "teams": [
+          "LAL",
+          "NYK",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Quentin Grimes reflects on his early career development in New York and playing in high-pressure matchups.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Quentin Grimes",
+      "timestamp": "08:44",
+      "summary_phrase": "Quentin Grimes on the attention level change after big games",
+      "names_mentioned": [],
+      "excerpt": "Yeah, I think I went to the grocery store and I was like let me hurry even get out of here.",
+      "quote": "Yeah, I think I went to the grocery store and I was like let me hurry even get out of here and grab what I and grab what I need. So, but it is definitely a good feeling for sure.",
+      "text_blocks": [],
+      "start_seconds": 524,
+      "end_seconds": 539,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 5,
+      "social_post": "Quentin Grimes admits he tries to hurry through the grocery store now after big games, but says the added attention is definitely a good feeling.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Quentin Grimes shares a brief anecdote about the increased public attention he receives after big games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Quentin Grimes",
+      "timestamp": "09:18",
+      "summary_phrase": "Quentin Grimes on finding rhythm as a role player",
+      "names_mentioned": [],
+      "excerpt": "You can find your rhythm anyway, really kind of like the first first year in Philly.",
+      "quote": "You can find your rhythm anyway, really kind of like the first first year in Philly and the first full season last year is kind of like same thing here, like come off the bench, score as well, but with the ball in my hands, you can I have kind of played every role in a sense early on in my career where I got to earn minutes when in New York and then go to Dallas, kind of same rotation, Philly kind of be the first second option, you first get there and then last year kind of being that that microwave score off the bench and starting just having that the ball in my hands a lot more last year. So I feel like here is pretty similar in kind of a mix of everything I went through in a little bit, because some guy, one of the guys are out then I kind of get thrown into that that second option, whether it is being with Luka or AR. So I feel like everything I have learned in the league is kind of preparing me for whatever I go through here and now for sure.",
+      "text_blocks": [],
+      "start_seconds": 558,
+      "end_seconds": 634,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Quentin Grimes says his experience playing various roles across different teams has prepared him for his current responsibilities with the Lakers.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL",
+          "PHI",
+          "DAL",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Quentin Grimes explains how his previous roles in New York, Dallas, and Philadelphia prepared him for his current role with the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Quentin Grimes",
+      "timestamp": "10:02",
+      "summary_phrase": "Quentin Grimes on his favorite play of the season",
+      "names_mentioned": [],
+      "excerpt": "Got to be the game winner, I mean that that was kind of a highlight so far.",
+      "quote": "Got to be the game winner, I mean that that was kind of a highlight so far of my Lakers stint right now. So playing that hitting that that game time shot to force overtime and having that be the day of my mom's birthday and everything was pretty special.",
+      "text_blocks": [],
+      "start_seconds": 602,
+      "end_seconds": 621,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 7,
+      "social_post": "Quentin Grimes calls his game-tying shot to force overtime his highlight of the season so far, especially since it happened on his mom's birthday.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Quentin Grimes identifies a recent game-winning shot as the highlight of his time with the Lakers so far.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Matisse Thybulle",
+      "timestamp": "10:35",
+      "summary_phrase": "Matisse Thybulle on his desire to visit Idaho",
+      "names_mentioned": [
+        "Scotty"
+      ],
+      "excerpt": "Really want to go to Idaho, like Coeur d'Alene where Scotty lives, yeah, that is my dream.",
+      "quote": "Really want to go to Idaho, like Coeur d'Alene where Scotty lives, yeah, that is my dream.",
+      "text_blocks": [],
+      "start_seconds": 635,
+      "end_seconds": 642,
+      "speaker_confidence": "named",
+      "news_score": 1,
+      "social_score": 8,
+      "social_post": "Matisse Thybulle reveals his dream travel destination is Coeur d'Alene, Idaho.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Matisse Thybulle expresses his personal interest in visiting Idaho.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Matisse Thybulle",
+      "timestamp": "11:10",
+      "summary_phrase": "Matisse Thybulle on adjusting his role as a player",
+      "names_mentioned": [
+        "Luka"
+      ],
+      "excerpt": "I think you just have to change the rubric that you grade yourself with.",
+      "quote": "I think you just have to change the rubric that you grade yourself with. Like as a role player like myself, it is hard for me to really move the needle. I am a guy who comes in and helps move it one, two, three percent. I am not Luka who is moving 50 percent, 70 percent of the load and feel like for me it in situations I have been like that it is just like am I doing and practicing winning habits and then being more specific and just refining what that means to myself.",
+      "text_blocks": [],
+      "start_seconds": 670,
+      "end_seconds": 707,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Matisse Thybulle on his role: I am not Luka moving 70 percent of the load, so I focus on refining my habits and moving the needle in my own way.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Matisse Thybulle discusses how he adjusts his mindset and self-evaluation as a role player compared to star players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Matisse Thybulle",
+      "timestamp": "12:09",
+      "summary_phrase": "Matisse Thybulle on Walker's character and work ethic",
+      "names_mentioned": [
+        "Walker"
+      ],
+      "excerpt": "It just speaks a lot to his character and his work ethic.",
+      "quote": "It just speaks a lot to his character and his work ethic. To go from the roles that he was a part of which it is like it wasn't really winning basketball, he was a talented player on a team that wasn't doing great and now being one of the focal points of our offense and defense on one of the best teams in the NBA and playing for two extremely talented and ball dominant guards. I think it takes an extremely humble person and you don't see a lot of humility. It is hard to find humility in guys of that caliber. Walker I think is an all-defensive caliber player, one of the top bigs in the NBA and to have to go into a new team and then completely reinvent yourself and not necessarily reinvent yourself in the way of what I want to do, but reinvent yourself in the way of this is what they need me to do.",
+      "text_blocks": [],
+      "start_seconds": 729,
+      "end_seconds": 791,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Matisse Thybulle praises Walker's humility, noting it is rare to find a player of his caliber willing to reinvent himself to fit a team's needs.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Walker Kessler"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Matisse Thybulle praises Walker Kessler's character, work ethic, and ability to adapt to a new team's needs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Matisse Thybulle",
+      "timestamp": "13:06",
+      "summary_phrase": "Matisse Thybulle on his shooting regimen",
+      "names_mentioned": [],
+      "excerpt": "I just I just don't miss days. Yeah, like there is there is like a running joke.",
+      "quote": "I just I just don't miss days. Yeah, like there is there is like a running joke of just like no off days. Like even if it is something light, but just for me it is like the mental part of shooting is just knowing that I come in and I have touched it. Like it doesn't have to be I got up a thousand shots but just knowing that I touched the foundation of my shooting and and I stay in tune with how I am connected to my shot, how it feels. I think that helps me stay on any noise that may be coming that could try and impact my confidence.",
+      "text_blocks": [],
+      "start_seconds": 786,
+      "end_seconds": 830,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Matisse Thybulle on his shooting routine: I just don't miss days. Even if it is light, I have to touch the foundation of my shot to keep my confidence.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Matisse Thybulle explains his daily shooting regimen and the importance of maintaining his mental confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Matisse Thybulle",
+      "timestamp": "14:04",
+      "summary_phrase": "Matisse Thybulle on the importance of teammate validation",
+      "names_mentioned": [
+        "Luka",
+        "AR",
+        "Joel",
+        "Jane Turner"
+      ],
+      "excerpt": "The thing that is always told me that I am doing a good job is if my teammates like playing with me.",
+      "quote": "The thing that is always told me that I am doing a good job is if my teammates like playing with me. Specifically like the Lukas and the ARs and like really in my career was Joel or Jane Turner. Like when those guys want you on the court it usually speaks to something that you are doing well that helps them help you win games.",
+      "text_blocks": [],
+      "start_seconds": 844,
+      "end_seconds": 869,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Matisse Thybulle says the ultimate validation for him is knowing that stars like Luka Doncic or Joel Embiid want him on the court.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic",
+          "Austin Reaves",
+          "Joel Embiid",
+          "Myles Turner"
+        ],
+        "teams": [
+          "LAL",
+          "DAL",
+          "PHI",
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Matisse Thybulle explains that he gauges his success by whether his teammates enjoy playing with him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 20,
+      "speaker": "Matisse Thybulle",
+      "timestamp": "15:30",
+      "summary_phrase": "Matisse Thybulle on JJ Redick's leadership style",
+      "names_mentioned": [
+        "JJ"
+      ],
+      "excerpt": "He doesn't come into the locker room berating us for every mistake that we made.",
+      "quote": "After every game he talks to the team and there is been a few games that just have not gone well for us and he doesn't come into the locker room berating us for every mistake that we made. He puts everything into the context of the bigger picture and like for us that is like this hero's journey of what the team is going through and the team being the hero in the journey. And I think as a player when you see the guy in charge, your leader taking our mistakes and not freaking out and like letting them live in the context of this bigger picture, it helps you as an individual not feel the like each thing feel being so heavy.",
+      "text_blocks": [],
+      "start_seconds": 930,
+      "end_seconds": 978,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Matisse Thybulle on JJ Redick's coaching: He doesn't berate us after losses. He puts mistakes into the context of a bigger picture, which helps us stay level-headed.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "JJ Redick"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Matisse Thybulle discusses JJ Redick's leadership style and how he keeps team mistakes in the context of the bigger picture.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "NMmKqfDX55I",
+  "url": "https://www.youtube.com/watch?v=NMmKqfDX55I",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-09T23:06:21Z",
+  "duration_seconds": 1102,
+  "processed_at": "2026-12-10T05:02:53Z",
+  "run_id": "2026-12-10T0500Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

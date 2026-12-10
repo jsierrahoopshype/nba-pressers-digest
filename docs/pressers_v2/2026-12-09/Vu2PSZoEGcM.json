@@ -1,0 +1,271 @@
+{
+  "video_title": "NBA's Best Value Contracts: 12 Players Outplaying Their Salaries",
+  "speakers_seen": [
+    "Cyro Asseo",
+    "Sam Yip"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cyro Asseo",
+      "timestamp": "00:00",
+      "summary_phrase": "LeBron James's value on a veteran minimum contract",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "LeBron James, 41, year 23, making a minimum, still one of the best players on the floor.",
+      "quote": "LeBron James, 41, year 23, making a minimum, still one of the best players on the floor. If you watch the game that they got eliminated from the NBA Cup, he was the only guy on that Sixers team that could do something in the fourth quarter, albeit they did lose.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 20,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "LeBron James at age 41 is still one of the best players on the floor. Even in a loss, he remains the only guy who can do something in the fourth quarter.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "LeBron James"
+        ],
+        "teams": [
+          "LAL",
+          "PHI"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Cyro Asseo discusses the value of LeBron James playing on a veteran minimum contract.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cyro Asseo",
+      "speakers": [
+        "Cyro Asseo",
+        "Sam Yip"
+      ],
+      "timestamp": "02:01",
+      "summary_phrase": "Deni Avdija and Damian Lillard's impact on the Trail Blazers",
+      "names_mentioned": [
+        "Deni Avdija",
+        "Damian Lillard"
+      ],
+      "excerpt": "Deni Avdija and Damian Lillard, they're both making in the teens.",
+      "text_blocks": [
+        {
+          "speaker": "Cyro Asseo",
+          "text": "Deni Avdija and Damian Lillard, they're both making in the teens. Deni is an all-NBA player, top 15 guy, maybe a top 10 guy in the NBA. And Damian Lillard, he obviously isn't what he once was, but he's pretty darn close, 80% of the way there."
+        },
+        {
+          "speaker": "Sam Yip",
+          "text": "He's definitely up there in terms of all-NBA caliber of player. This year he's making 13 million really. And on the other side, Damian is kind of ironic. Damian Lillard, he's out right now, but his numbers, he's averaging almost 21, three rebounds, four assists on 58% true shooting percentage. You take him off the court and Portland is not what it was when he was on the court."
+        }
+      ],
+      "start_seconds": 121,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Deni Avdija is playing like a top 15 guy in the NBA right now. He and Damian Lillard are providing massive value for the Trail Blazers relative to their contracts.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Deni Avdija",
+          "Damian Lillard"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "contracts",
+          "injuries"
+        ],
+        "context": "Cyro Asseo analyzes the performance and contract value of Deni Avdija and Damian Lillard for the Trail Blazers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cyro Asseo",
+      "speakers": [
+        "Cyro Asseo",
+        "Sam Yip"
+      ],
+      "timestamp": "05:28",
+      "summary_phrase": "Cam Spencer and Ty Jerome's value for the Grizzlies",
+      "names_mentioned": [
+        "Cam Spencer",
+        "Ty Jerome",
+        "Davion Mitchell",
+        "Tomasi Salo"
+      ],
+      "excerpt": "Cam Spencer and Ty Jerome are playing 11-12 dudes a night like hockey subs.",
+      "text_blocks": [
+        {
+          "speaker": "Cyro Asseo",
+          "text": "There's a chance that the first month of the season you were thinking Ty Jerome's the runaway most improved player of the year, maybe Davion Mitchell. But now it's a three-headed race with Davion Mitchell facing two Grizzlies players, Cam Spencer and Ty Jerome. What is your thoughts of the analytical machine that is the Memphis Grizzlies system that has allowed Ty Jerome, who was already playing great in his limited minutes for the Grizzlies before, as well as Cam Spencer taking the opportunities and kind of even being a better version of Ty in that same role? Tomasi Salo taking advantage of what he can do."
+        },
+        {
+          "speaker": "Sam Yip",
+          "text": "I think these two guys are in a way they complement each other really well, Cam off the bench and Ty Jerome starting. And obviously when Ty's hurt, which he kind of does get hurt quite a bit often, Cam is right away able to step in and play as a starting point guard. But the coach, Tomasi Salo, he's able to really sub guys in and just play them all in a way everyone gets to eat in a way kind of a rotation. And these two guys, not one being way better than the other allows there's like ego aspect, and that doesn't because they're both very, they come from humble beginnings, right? They had to fight their way, claw their way to get to an NBA rotation and a roster and then now they're kind of making a bit of a name for themselves in Memphis."
+        }
+      ],
+      "start_seconds": 328,
+      "end_seconds": 426,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "The Memphis Grizzlies system is allowing Cam Spencer and Ty Jerome to thrive. It is a three headed race for most improved player between them and Davion Mitchell.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Ty Jerome",
+          "Davion Mitchell",
+          "Cam Spencer",
+          "Tomasi Salo"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "contracts",
+          "injuries"
+        ],
+        "context": "Cyro Asseo and Sam Yip discuss the impact of Ty Jerome and Cam Spencer within the Memphis Grizzlies system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cyro Asseo",
+      "speakers": [
+        "Cyro Asseo",
+        "Sam Yip"
+      ],
+      "timestamp": "08:13",
+      "summary_phrase": "Jaden McDaniels and Ayo Dosunmu's importance to the Timberwolves",
+      "names_mentioned": [
+        "Jaden McDaniels",
+        "Ayo Dosunmu",
+        "Anthony Edwards"
+      ],
+      "excerpt": "Jaden McDaniels might end up being an all-star this season, even if Anthony Edwards comes back.",
+      "text_blocks": [
+        {
+          "speaker": "Cyro Asseo",
+          "text": "Jaden McDaniels might end up being an all-star this season, even if Anthony Edwards comes back and gets selected. I think if Edwards ends up missing it and Jaden McDaniels is an outright all-star, I think he could be the replacement for them. And Ayo Dosunmu showing that he was worth every penny they gave him. What is your thoughts on the Timberwolves and those two players who have been key cogs for them this season?"
+        },
+        {
+          "speaker": "Sam Yip",
+          "text": "I feel like if you talk to the players in the locker room, they're not surprised. A lot of these guys have been saying for years in terms of Jaden McDaniels, he's like a star. They obviously Anthony Edwards is there, his usage is really kind of takes him with the ball, but his teammates will tell you Jaden McDaniels, the stats don't really stand out, but if you watch him on the court, he's making all the little stuff that you don't see in the box score. I'm not surprised he took a step up, but to the point where he's averaging almost 18 points right now, it's over six and a half rebounds, over almost four assists a game with a true shooting percentage over 62%."
+        }
+      ],
+      "start_seconds": 493,
+      "end_seconds": 571,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Jaden McDaniels is playing like an All Star this season. His teammates are not surprised by his jump as he continues to do all the little things that do not show up in the box score.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Jaden McDaniels",
+          "Anthony Edwards",
+          "Ayo Dosunmu"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Cyro Asseo and Sam Yip discuss the performance and value of Jaden McDaniels and Ayo Dosunmu for the Timberwolves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cyro Asseo",
+      "speakers": [
+        "Cyro Asseo",
+        "Sam Yip"
+      ],
+      "timestamp": "16:14",
+      "summary_phrase": "Jalen Johnson, Nickeil Alexander-Walker, and Dyson Daniels' value for the Hawks",
+      "names_mentioned": [
+        "Jalen Johnson",
+        "Nickeil Alexander-Walker",
+        "Dyson Daniels",
+        "Shai Gilgeous-Alexander",
+        "Victor Wembanyama",
+        "Trae Young",
+        "CJ McCollum",
+        "Onyeka Okongwu",
+        "Quin Snyder"
+      ],
+      "excerpt": "Jalen Johnson, Nickeil Alexander-Walker, and Dyson Daniels, this whole team is just on good contracts.",
+      "text_blocks": [
+        {
+          "speaker": "Cyro Asseo",
+          "text": "Jalen Johnson, Nickeil Alexander-Walker, and Dyson Daniels, this whole team is just on good contracts. And you can even throw CJ McCollum as a guy who's on a bargain, Onyeka Okongwu. Like this whole team is just on good contracts. What is your thoughts right there on the Atlanta Hawks?"
+        },
+        {
+          "speaker": "Sam Yip",
+          "text": "I feel like since Quin Snyder's joined the Hawks, him and his staff, they just hit on almost every single move that they've been making. They got Nickeil Alexander-Walker, but it seems like they're just going at the Pelicans. But a lot of these guys come from the Pelicans too. So it's just, it all gets that talent, they just kind of haven't really figured it out. But I mean, Dyson, he kind of reminds me of like a guard version of Draymond, not the playmaking ability, but like the defense, the defensive end, like he can change games. He can playmake, but not like Draymond in his prime, you know what I mean? Like not that level of playmaking, but he can playmake too himself. His scoring is not like, he can score, but he's not like, he doesn't need to score. He'll let everyone else kind of, if he has an open layup, he'll take it, open three, he'll take it. But him on the court, like defensively, it's crazy how many deflections he gets on the court."
+        }
+      ],
+      "start_seconds": 974,
+      "end_seconds": 1062,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Dyson Daniels is like a guard version of Draymond Green. His defensive impact is changing games for the Hawks and he is a huge part of why their roster is full of bargain contracts.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Jalen Johnson",
+          "Nickeil Alexander-Walker",
+          "Dyson Daniels",
+          "CJ McCollum",
+          "Onyeka Okongwu",
+          "Quin Snyder",
+          "Draymond Green"
+        ],
+        "teams": [
+          "ATL",
+          "NOP",
+          "GSW"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Cyro Asseo evaluates the roster construction and contract value of several Atlanta Hawks players under coach Quin Snyder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "Vu2PSZoEGcM",
+  "url": "https://www.youtube.com/watch?v=Vu2PSZoEGcM",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-09T22:05:35Z",
+  "duration_seconds": 1463,
+  "processed_at": "2026-12-10T05:03:23Z",
+  "run_id": "2026-12-10T0500Z-14utc",
+  "is_one_off": false
+}

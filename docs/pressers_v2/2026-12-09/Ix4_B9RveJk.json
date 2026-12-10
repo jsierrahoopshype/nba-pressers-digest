@@ -1,0 +1,343 @@
+{
+  "video_title": "The greatest role players in NBA history",
+  "speakers_seen": [
+    "Cyro Asseo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cyro Asseo",
+      "timestamp": "00:18",
+      "summary_phrase": "Dennis Rodman's unique impact as an elite role player",
+      "names_mentioned": [
+        "Dennis Rodman",
+        "Michael Jordan",
+        "Scottie Pippen"
+      ],
+      "excerpt": "He's arguably the best role player ever.",
+      "quote": "Dennis Rodman scored seven in a night but he grabbed 13 rebounds, won five titles, two Defensive Player of the Year awards and seven All-Defensive First Team selections. He's arguably the best role player ever.",
+      "text_blocks": [],
+      "start_seconds": 18,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Dennis Rodman scored seven a night but grabbed 13 rebounds and won five titles. He is arguably the best role player ever.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Dennis Rodman"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Cyro Asseo discusses the historical impact of Dennis Rodman as a role player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cyro Asseo",
+      "timestamp": "00:30",
+      "summary_phrase": "Steve Kerr's unmatched efficiency and clutch performance",
+      "names_mentioned": [
+        "Steve Kerr"
+      ],
+      "excerpt": "Steve Kerr owns the best three-point percentage for a career in NBA history at 45%.",
+      "quote": "Steve Kerr owns the best three-point percentage for a career in NBA history at 45%. He hit the game winner in Game 6 of the 1997 Finals and won five rings.",
+      "text_blocks": [],
+      "start_seconds": 30,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Steve Kerr owns the best three point percentage for a career in NBA history at 45 percent. He hit the game winner in Game 6 of the 1997 Finals and won five rings.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Steve Kerr"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Cyro Asseo highlights Steve Kerr's career three-point efficiency and clutch performances.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cyro Asseo",
+      "timestamp": "00:42",
+      "summary_phrase": "Derek Fisher's clutch shot-making ability in the playoffs",
+      "names_mentioned": [
+        "Derek Fisher",
+        "Kobe Bryant"
+      ],
+      "excerpt": "He hit the 0.4 second shot against the Spurs and two huge threes in the 2009 Finals.",
+      "quote": "Derek Fisher won five rings too. He hit the 0.4 second shot against the Spurs and two huge threes in the 2009 Finals.",
+      "text_blocks": [],
+      "start_seconds": 42,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Derek Fisher won five rings and delivered iconic moments like the 0.4 second shot against the Spurs and two huge threes in the 2009 Finals.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Derek Fisher"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Cyro Asseo reviews the clutch playoff shooting moments of Derek Fisher.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cyro Asseo",
+      "timestamp": "00:52",
+      "summary_phrase": "Danny Green's defensive impact and championship versatility",
+      "names_mentioned": [
+        "Danny Green",
+        "LeBron James"
+      ],
+      "excerpt": "In the 2020 playoffs, the Lakers were 16 points per 100 possessions better with him on the floor.",
+      "quote": "Danny Green won titles with three different teams. In the 2020 playoffs, the Lakers were 16 points per 100 possessions better with him on the floor.",
+      "text_blocks": [],
+      "start_seconds": 52,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Danny Green won titles with three different teams. In the 2020 playoffs, the Lakers were 16 points per 100 possessions better with him on the floor.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Danny Green"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Cyro Asseo analyzes the defensive impact of Danny Green during his time with the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cyro Asseo",
+      "timestamp": "01:00",
+      "summary_phrase": "Bruce Bowen's elite perimeter defense recognition",
+      "names_mentioned": [
+        "Bruce Bowen",
+        "Kobe Bryant"
+      ],
+      "excerpt": "Bruce Bowen scored six a night and finished top two in Defensive Player of the Year voting.",
+      "quote": "Bruce Bowen scored six a night and finished top two in Defensive Player of the Year voting, three straight years.",
+      "text_blocks": [],
+      "start_seconds": 60,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Bruce Bowen scored six a night and finished top two in Defensive Player of the Year voting three straight years.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Bruce Bowen"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Cyro Asseo discusses the defensive recognition received by Bruce Bowen throughout his career.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Cyro Asseo",
+      "timestamp": "01:07",
+      "summary_phrase": "Michael Cooper's Hall of Fame defensive legacy",
+      "names_mentioned": [
+        "Michael Cooper",
+        "Pat Riley"
+      ],
+      "excerpt": "Pat Riley calls him the greatest perimeter defender ever.",
+      "quote": "Michael Cooper scored nine a night, won five titles and made the Hall of Fame. Pat Riley calls him the greatest perimeter defender ever.",
+      "text_blocks": [],
+      "start_seconds": 67,
+      "end_seconds": 76,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Michael Cooper scored nine a night, won five titles and made the Hall of Fame. Pat Riley calls him the greatest perimeter defender ever.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Michael Cooper",
+          "Pat Riley"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Cyro Asseo notes Pat Riley's assessment of Michael Cooper as a perimeter defender.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Cyro Asseo",
+      "timestamp": "01:15",
+      "summary_phrase": "Vinnie Johnson's clutch performance in the 1990 Finals",
+      "names_mentioned": [
+        "Vinnie Johnson"
+      ],
+      "excerpt": "Vinnie Johnson hit a jumper with 0.7 seconds left to clinch the 1990 title.",
+      "quote": "Vinnie Johnson, the Microwave, hit a jumper with 0.7 seconds left to clinch the 1990 title for the Detroit Pistons.",
+      "text_blocks": [],
+      "start_seconds": 75,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Vinnie Johnson, the Microwave, hit a jumper with 0.7 seconds left to clinch the 1990 title for the Detroit Pistons.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Vinnie Johnson"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Cyro Asseo describes Vinnie Johnson's game-winning shot in the 1990 NBA Finals.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Cyro Asseo",
+      "timestamp": "01:25",
+      "summary_phrase": "Andre Iguodala's defensive impact on LeBron James",
+      "names_mentioned": [
+        "Andre Iguodala",
+        "LeBron James"
+      ],
+      "excerpt": "Andre Iguodala stole and won the 2015 Finals by guarding LeBron James.",
+      "quote": "Andre Iguodala stole and won the 2015 Finals by guarding LeBron James.",
+      "text_blocks": [],
+      "start_seconds": 85,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Andre Iguodala stole and won the 2015 Finals by guarding LeBron James.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Andre Iguodala",
+          "LeBron James"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Cyro Asseo highlights Andre Iguodala's defensive performance against LeBron James in the 2015 Finals.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Cyro Asseo",
+      "timestamp": "01:31",
+      "summary_phrase": "Alex Caruso's value to the Thunder and Lakers",
+      "names_mentioned": [
+        "Alex Caruso",
+        "Lu Dort"
+      ],
+      "excerpt": "Oklahoma City traded Lu Dort to keep him.",
+      "quote": "Alex Caruso has two rings and Oklahoma City traded Lu Dort to keep him.",
+      "text_blocks": [],
+      "start_seconds": 91,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Alex Caruso has two rings and Oklahoma City traded Lu Dort to keep him.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Alex Caruso",
+          "Lu Dort"
+        ],
+        "teams": [
+          "OKC",
+          "LAL"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Cyro Asseo discusses the value of Alex Caruso and a trade involving Lu Dort.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Cyro Asseo",
+      "timestamp": "01:36",
+      "summary_phrase": "Robert Horry's historic clutch playoff shooting",
+      "names_mentioned": [
+        "Robert Horry"
+      ],
+      "excerpt": "Horry holds the highest clutch playoff three-point percentage in NBA history since 1997.",
+      "quote": "Horry holds the highest clutch playoff three-point percentage in NBA history since 1997 at nearly 47%. He won seven rings with three different franchises.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Robert Horry holds the highest clutch playoff three point percentage in NBA history since 1997 at nearly 47 percent. He won seven rings with three different franchises.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Robert Horry"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Cyro Asseo summarizes the clutch playoff shooting statistics of Robert Horry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "Ix4_B9RveJk",
+  "url": "https://www.youtube.com/watch?v=Ix4_B9RveJk",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-10T01:40:40Z",
+  "duration_seconds": 122,
+  "processed_at": "2026-12-10T05:02:20Z",
+  "run_id": "2026-12-10T0500Z-14utc",
+  "is_one_off": false
+}

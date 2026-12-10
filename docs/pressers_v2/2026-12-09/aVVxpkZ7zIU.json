@@ -1,0 +1,366 @@
+{
+  "video_title": "Devin Booker Practice Media Availability | 12-9-26",
+  "speakers_seen": [
+    "Devin Booker",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Unidentified reporter",
+        "Devin Booker"
+      ],
+      "timestamp": "00:06",
+      "summary_phrase": "Devin Booker on the impact of Deonte Burton's arrival",
+      "names_mentioned": [
+        "Deonte"
+      ],
+      "excerpt": "we're getting a competitor, somebody that plays both sides of the ball, somebody that has a high IQ",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Ever looking at Deonte coming in, what thing is jumping out to you right away in practice that letting you believe okay, this is something that can work for you guys?"
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "I didn't really need this two short days. We've been in it long enough, we've competed against each other for long enough to understand we're getting a competitor, somebody that plays both sides of the ball, somebody that has a high IQ for the game. So all the things that make up a good point guard."
+        }
+      ],
+      "start_seconds": 6,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Devin Booker on the addition of Deonte Burton: We are getting a competitor, somebody that plays both sides of the ball, and somebody that has a high IQ for the game. All the things that make up a good point guard.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Deonte Burton"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Devin Booker discusses the immediate impact and skills of new teammate Deonte Burton during a practice media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Unidentified reporter",
+        "Devin Booker"
+      ],
+      "timestamp": "00:36",
+      "summary_phrase": "Devin Booker on the importance of having multiple playmakers",
+      "names_mentioned": [],
+      "excerpt": "it releases pressure from everybody if everybody can pass, dribble and shoot as simple as it sounds",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "One of the things obviously you're going to continue to pound the ball, but it's nice to have someone that can initiate for you. How are you looking at that now knowing there are moments you're going to initiate but knowing that you know someone that pretty much every time he has it he can initiate?"
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "It's important. Ideally you want all five guys out there to be able to do so. I think it releases pressure from everybody if everybody can pass, dribble and shoot as simple as it sounds. But it's an important part to be versatile like that and I keep preaching about the other side of the ball. He competes defensively. He's been matched up and been my defender plenty of times and he's somebody that whether you have it going or not, he's going to make you work for it."
+        }
+      ],
+      "start_seconds": 36,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Devin Booker on the team's playmaking: Ideally you want all five guys out there to be able to initiate. It releases pressure from everybody if everybody can pass, dribble and shoot as simple as it sounds.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Devin Booker explains the importance of having multiple playmakers on the floor to reduce pressure on individual players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Unidentified reporter",
+        "Devin Booker"
+      ],
+      "timestamp": "01:20",
+      "summary_phrase": "Devin Booker on his past conversations with Kevin Durant",
+      "names_mentioned": [
+        "Kevin Durant"
+      ],
+      "excerpt": "somebody that I always respected from a distance, you can never really gauge who you end up crossing paths with",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "He mentioned about the All-Star game he was in. I always remember that Kevin was actually calling plays in practice. But he talked about you guys talking and maybe one day playing together. Do you remember that conversation?"
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "Yeah, we've talked over the years, especially when I got his number and it was already saved and you can see the previous conversations from years ago. So somebody that I always respected from a distance, you can never really gauge who you end up crossing paths with, but I'm happy we did."
+        }
+      ],
+      "start_seconds": 80,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Devin Booker on his long history with Kevin Durant: I have always respected him from a distance. You can never really gauge who you end up crossing paths with, but I am happy we did.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevin Durant"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker reflects on his long-standing relationship and past conversations with teammate Kevin Durant.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Unidentified reporter",
+        "Devin Booker"
+      ],
+      "timestamp": "01:57",
+      "summary_phrase": "Devin Booker on the team's sense of urgency",
+      "names_mentioned": [],
+      "excerpt": "we showed it in spots this season, we just need it more often than not",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Another thing I had was you always play with a sense of urgency. How much is that this move, okay, you're wanting to get it turned around and maybe start playing the kind of basketball that you guys want?"
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "Yeah, we showed it in spots this season, we just need it more often than not. So time will tell how it works out. I'm excited for it, excited to jump things off tomorrow. We've had a lot of days in between these games to get everybody acquainted and on the same page, so I'm looking forward to it."
+        }
+      ],
+      "start_seconds": 117,
+      "end_seconds": 155,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Devin Booker on the Suns' sense of urgency: We have shown it in spots this season, we just need it more often than not. Time will tell how it works out.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker addresses the team's need for a consistent sense of urgency as they prepare for upcoming games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Unidentified speaker",
+        "Devin Booker"
+      ],
+      "timestamp": "02:32",
+      "summary_phrase": "Devin Booker on the benefits of an in-season trade",
+      "names_mentioned": [
+        "Kevin Durant"
+      ],
+      "excerpt": "he's been asking all the right questions, he's been mentally engaged the whole time",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "I think the last time there was an in-season trade it was Kevin Durant and you guys are learning what can be regular season games together. So I guess it's obvious, but the difference between having close to 60 games together, what what that will be like?"
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "Every time we go out there I think it's going to get a little bit better. But like I said, he's been asking all the right questions, he's been mentally engaged the whole time, so I think it's going to be an easy transition."
+        }
+      ],
+      "start_seconds": 152,
+      "end_seconds": 187,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Devin Booker on integrating new players: Every time we go out there I think it is going to get a little bit better. He has been asking all the right questions and has been mentally engaged the whole time.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevin Durant"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Devin Booker discusses the transition process for new teammates following an in-season trade.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Unidentified speaker",
+        "Devin Booker"
+      ],
+      "timestamp": "03:03",
+      "summary_phrase": "Devin Booker on the potential of his partnership with Kevin Durant",
+      "names_mentioned": [
+        "Kevin Durant"
+      ],
+      "excerpt": "he has the ability to unlock that for me I believe",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Devin, you talked about what are the challenges you see at the MVP caliber level that he sees your game being able to get to. How valuable is it to have someone that can be in two-tier situations with that mindset, how do you see him having the kind of relationship with you to push you there?"
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "He has the ability to unlock that for me I believe. I think he knows, like I said, we've competed against each other for a long time and there's been a mutual respect there. So for him to even say those words, he sees it in there, and I'm looking forward to showing that. More importantly, just win the most games that we can, and me performing at that level allows us to do so."
+        }
+      ],
+      "start_seconds": 183,
+      "end_seconds": 234,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Devin Booker on Kevin Durant's belief in his MVP potential: He has the ability to unlock that for me. For him to even say those words, he sees it in there, and I am looking forward to showing that.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevin Durant"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Devin Booker discusses how Kevin Durant can help elevate his performance to an MVP level.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Unidentified speaker",
+        "Devin Booker"
+      ],
+      "timestamp": "03:46",
+      "summary_phrase": "Devin Booker on his approach to shot selection",
+      "names_mentioned": [],
+      "excerpt": "I've been saying the three ball I feel like unlocks everything for me once that's rolling",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You see about as much help as anybody when you try to get to the basket, so you can't get there as much. But when you do get there, you have a career best efficiency right now. What kind of goes into that working, knowing you're not always able to get all the way there but methodically working your opportunities?"
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "Just trying to be balanced, have a balanced shot diet all over the court. I've been saying the three ball I feel like unlocks everything for me once that's rolling. But obviously getting in the teeth of the defense and getting super easy ones helps too, but just trying to find a balance of all of it."
+        }
+      ],
+      "start_seconds": 226,
+      "end_seconds": 271,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Booker on his shot selection: Just trying to be balanced, have a balanced shot diet all over the court. I have been saying the three ball I feel like unlocks everything for me once that is rolling.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker explains his approach to maintaining a balanced shot selection and efficiency on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Unidentified reporter",
+        "Devin Booker"
+      ],
+      "timestamp": "04:21",
+      "summary_phrase": "Devin Booker on the culture of the Phoenix Suns",
+      "names_mentioned": [],
+      "excerpt": "I know everybody that ends up putting the jersey on it ends up being their favorite destination",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "When a new player comes to such a book, what do you think they notice about the culture that might be different here than maybe they have felt elsewhere?"
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "I haven't been anywhere else, so it's kind of tough for me to answer. But I know everybody that ends up putting the jersey on it ends up being their favorite destination through their career. Obviously people don't want to leave here, a lot of people want to come here. It's a great place to play, it's a basketball town, and then with our situation now, you're around a lot of people that care about it, that care about the game of basketball, everyone's on the same page in that department."
+        }
+      ],
+      "start_seconds": 261,
+      "end_seconds": 307,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Devin Booker on the Suns culture: I know everybody that ends up putting the jersey on it ends up being their favorite destination through their career. Obviously people do not want to leave here, a lot of people want to come here.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker shares his perspective on the culture of the Phoenix Suns and why players enjoy being part of the organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "aVVxpkZ7zIU",
+  "url": "https://www.youtube.com/watch?v=aVVxpkZ7zIU",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-09T21:38:36Z",
+  "duration_seconds": 309,
+  "processed_at": "2026-12-10T05:03:16Z",
+  "run_id": "2026-12-10T0500Z-14utc",
+  "is_one_off": false
+}

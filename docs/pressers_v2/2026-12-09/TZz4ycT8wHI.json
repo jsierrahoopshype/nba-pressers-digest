@@ -1,0 +1,263 @@
+{
+  "video_title": "Media Availability (12/9/26) | LA Clippers",
+  "speakers_seen": [
+    "Tyronn Lue",
+    "Bones Hyland",
+    "Terance Mann"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:00",
+      "summary_phrase": "Tyronn Lue on Clippers' need for better late-game execution",
+      "names_mentioned": [],
+      "excerpt": "when you're up, you know the close the game out last two minutes, we got to be better",
+      "quote": "I think just getting to a better rhythm to playing with each other. A lot of guys being in and out, new guys playing more minutes, playing with different combinations. Just understanding the biggest ones are down the stretch. When you're up, you know the close the game out last two minutes, we got to be better. We got to get shots on goal, can't turn the basketball over. Those are the things that have been hurting us. All last four losses are just losing four games by a total of six points and being up in all those games. It's just disappointing.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tyronn Lue says the Clippers must improve their late game execution after losing four straight games by a total of six points. Lue notes the team has been up in all those games and needs to stop turning the ball over in the final two minutes.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tyronn Lue discusses the team's struggles with late-game execution and closing out games during a media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:35",
+      "summary_phrase": "Tyronn Lue on reducing unforced turnovers",
+      "names_mentioned": [],
+      "excerpt": "the balls going through our hand or dribbling out of bounds or catching the basketball, we got to take those away",
+      "quote": "We watched today all of our turnovers. Just the ones that we can control. The ball is going through our hand or dribbling out of bounds or catching the basketball, we got to take those away. Those are the turnovers we got to take away. We change the plan, the blitzing or they're pulling in helping at the net, whatever, but those are the ones you can live with. But just catching the basketball and dribbling out of bounds or, yeah, just things like that we got to be able to control.",
+      "text_blocks": [],
+      "start_seconds": 35,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Tyronn Lue is focused on cutting out unforced turnovers like catching the ball or dribbling out of bounds. He says the team watched film today to address the mistakes they can control.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue explains that the team reviewed film to address unforced turnovers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyronn Lue",
+      "timestamp": "01:22",
+      "summary_phrase": "Tyronn Lue on managing unique roster combinations",
+      "names_mentioned": [],
+      "excerpt": "it's probably the most unique combination of vets and young players that you've had since you've been here",
+      "quote": "We're just trying to get our full team, get healthy, and then kind of see how it looks. And then after that, you got to reassess and kind of give us something different. Our young guys when they get in the game, the energy they bring we need, because we're a slow team. But we also have veterans that deserve to play as well. So it's a hard mix, hard combination, but our young guys have been a breath of fresh air. When they get a chance to play, they do execute and do things the right way.",
+      "text_blocks": [],
+      "start_seconds": 82,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tyronn Lue admits balancing the roster is a hard mix as he tries to integrate young players who bring needed energy with veterans who deserve minutes. He calls the young guys a breath of fresh air.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tyronn Lue discusses the challenge of balancing playing time between young players and veterans while waiting for the full roster to get healthy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyronn Lue",
+      "timestamp": "03:32",
+      "summary_phrase": "Tyronn Lue on the need for crucial defensive stops",
+      "names_mentioned": [],
+      "excerpt": "up three, up four, come up with a huge stop to win the game",
+      "quote": "A lot of times I think we've been turning the basketball over, which has been tough, and getting stops has been key to be up three, up four, come up with a huge stop to win the game, and we haven't been able to get those stops this year.",
+      "text_blocks": [],
+      "start_seconds": 212,
+      "end_seconds": 231,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 1,
+      "social_post": "Tyronn Lue says the Clippers have struggled to get the crucial defensive stops needed to close out games this season.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue identifies the team's inability to secure crucial defensive stops as a primary reason for recent losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Bones Hyland",
+      "timestamp": "04:06",
+      "summary_phrase": "Bones Hyland on improving late-game execution",
+      "names_mentioned": [],
+      "excerpt": "it's probably a lot of late game execution both offensively and defensively",
+      "quote": "It's probably a lot of late game execution both offensively and defensively. There's been some of the games where we've had some late turnovers that have costed us. But then there's been also other games where we've gotten the right shots that we wanted, but we just didn't get them to fall. And then defensively, we just got to be more disciplined. Today we watched film and figured out how we're going to guard late game scenarios depending on what the score is, however much we're down or up.",
+      "text_blocks": [],
+      "start_seconds": 246,
+      "end_seconds": 280,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Bones Hyland says the Clippers are working on late game defensive discipline after reviewing film on how to guard different scenarios depending on the score.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Bones Hyland discusses the team's film session regarding late-game defensive discipline and offensive execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Bones Hyland",
+      "timestamp": "05:23",
+      "summary_phrase": "Bones Hyland on his development as a rhythm player",
+      "names_mentioned": [
+        "Isaiah Hartenstein"
+      ],
+      "excerpt": "especially Isaiah, who I've been playing with a lot and that's just kind of the chemistry that we've built together",
+      "quote": "Knowing how teams are going to guard me, especially when I get in there and kind of see what they're doing at the start of the game, because you never really know. Because defenses guard me differently than DG. So yeah, just when I get in there, I am kind of a rhythm player, but that's something that I've learned is that coming off the bench you got to be ready, especially because you never know how much you're going to play. I've gotten a lot more lobs off to, especially Isaiah, who I've been playing with a lot and that's just kind of the chemistry that we've built together and I think that I'm just getting a lot more comfortable when you want to make plays down there and finish through contact.",
+      "text_blocks": [],
+      "start_seconds": 323,
+      "end_seconds": 374,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Bones Hyland says he is learning to be a rhythm player off the bench and building chemistry with Isaiah Hartenstein on lobs. He notes he is getting more comfortable finishing through contact.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Isaiah Hartenstein"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bones Hyland talks about his development as a rhythm player coming off the bench and building chemistry with Isaiah Hartenstein.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Terance Mann",
+      "timestamp": "07:54",
+      "summary_phrase": "Terance Mann on chemistry with Bones Hyland",
+      "names_mentioned": [
+        "Bones Hyland"
+      ],
+      "excerpt": "it's been real good, it's been real fun, Bones the young guy coming in the league",
+      "quote": "It's been real good, it's been real fun, Bones the young guy coming in the league kind of finding his own, but we've been working, I mean, on pick and roll and stuff and just learning his game and he learning my game. I think it's been growing and it's been working out for us real well.",
+      "text_blocks": [],
+      "start_seconds": 474,
+      "end_seconds": 496,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Terance Mann says his chemistry with Bones Hyland has been growing as they work on pick and roll sets and learn each other's games.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bones Hyland"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Terance Mann discusses the growing chemistry and work he has put in with teammate Bones Hyland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Terance Mann",
+      "timestamp": "09:53",
+      "summary_phrase": "Terance Mann on team accountability and communication",
+      "names_mentioned": [],
+      "excerpt": "after games we've been talking about our mistakes and what we could do better",
+      "quote": "For us, that's one thing we could say we've been doing really well. I think after games we've been talking about our mistakes and what we could do better. It's not like everybody's pointing fingers or anything. I think we're in this spot mentally that we know what we need to do and we've been talking and keep trying to motivate the young guys. It's not going to be like this forever, it's temporary, things that we can fix.",
+      "text_blocks": [],
+      "start_seconds": 593,
+      "end_seconds": 623,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Terance Mann says the Clippers are maintaining accountability without pointing fingers after recent losses. He believes the team is in a good spot mentally and that their current struggles are temporary.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Terance Mann describes the team's approach to accountability and communication following recent losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "TZz4ycT8wHI",
+  "url": "https://www.youtube.com/watch?v=TZz4ycT8wHI",
+  "channel_team": "LA Clippers",
+  "published": "2026-12-10T00:28:38Z",
+  "duration_seconds": 664,
+  "processed_at": "2026-12-10T05:02:24Z",
+  "run_id": "2026-12-10T0500Z-14utc",
+  "is_one_off": false
+}

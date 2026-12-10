@@ -1,0 +1,195 @@
+{
+  "video_title": "Taylor Jenkins Media Availability | 12.09.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:06",
+      "summary_phrase": "Taylor Jenkins on the team's schedule and practice plan",
+      "names_mentioned": [],
+      "excerpt": "there is no right answer when it comes to the NBA schedule, the ebbs and flows",
+      "quote": "There is no right answer when it comes to the NBA schedule, the ebbs and flows and trying to capture where our group was at. It felt like an appropriate time, three days in between the game last week and this week, to take a unique opportunity to take two days, which I think can be beneficial on a lot of fronts. Obviously, you have to shake off some rust, which we were hopefully able to do today in practice. We have a great challenge tomorrow in Toronto, but let everyone have a quality of life experience, smack dab early part of the season. You don't get another one until All-Star break, and everyone talks about the grind of the season.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Taylor Jenkins explains the decision to give the team two days off to recharge early in the season, noting that it is a rare opportunity for quality of life before the grind of the schedule picks up again.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins explains his decision to give the team two days off during a gap in the schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:22",
+      "summary_phrase": "Taylor Jenkins on the importance of personal life balance",
+      "names_mentioned": [],
+      "excerpt": "I am a big believer in being able to fill up your cup in your personal life",
+      "quote": "I am a big believer in being able to fill up your cup in your personal life too so that you can max out what you are doing in your career. We ask a lot of our group. They have been putting in great work. This was nothing about resting on our laurels. We took a beating the other day in Utah, didn't live up to our standards, and guys came in re-energized and focused. I just try to read the room, have a feel for my guys, and understand what they need at any given moment.",
+      "text_blocks": [],
+      "start_seconds": 82,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins on his coaching philosophy: I am a big believer in being able to fill up your cup in your personal life so that you can max out what you are doing in your career.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the importance of personal balance for his players after a recent loss to Utah.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:56",
+      "summary_phrase": "Taylor Jenkins on maintaining team standards on the road",
+      "names_mentioned": [],
+      "excerpt": "our standards travel. I can say it, but we have to live it every single day",
+      "quote": "Our standards travel. I can say it, but we have to live it every single day. I feel like even the games before that, dating back to Philly and Toronto and even the Detroit one which slipped away from us, our guys are coming in with a good focus on what we have to accomplish defensively and offensively about us, and then apply it to our opponents. It is something that I lean into and I tell the guys routinely, it doesn't matter what time the game is, who is playing, what is the jersey, we are home or away, this is what we care about.",
+      "text_blocks": [],
+      "start_seconds": 116,
+      "end_seconds": 157,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says the team is focused on consistency regardless of the venue, stating that their standards have to travel and that they must live them every single day.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins emphasizes the importance of maintaining team standards regardless of the opponent or location.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "03:04",
+      "summary_phrase": "Taylor Jenkins on applying lessons from the Toronto win",
+      "names_mentioned": [],
+      "excerpt": "one of the biggest things outside of our own standards is our attention to detail",
+      "quote": "One of the biggest things outside of our own standards is our attention to detail with our opponents, the game plan that we need to execute offensively and defensively. First time you play a team, you have a best guess based off of the film that you watch, but having played Toronto the time before, the good moments and then the struggles offensively against them, I thought we did a much better job attacking where we needed to attack and having a good menu to utilize in the game for 48 minutes.",
+      "text_blocks": [],
+      "start_seconds": 184,
+      "end_seconds": 219,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Taylor Jenkins discusses the importance of attention to detail when playing a team for the second time, noting the team did a better job attacking Toronto by having a better menu to utilize for 48 minutes.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins reflects on the team's ability to execute a game plan against Toronto after playing them previously.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "04:26",
+      "summary_phrase": "Taylor Jenkins on the rookie learning curve for GG Jackson",
+      "names_mentioned": [
+        "GG Jackson"
+      ],
+      "excerpt": "he has shown a lot of promise and this is the great learning journey of a rookie season",
+      "quote": "He has shown a lot of promise and this is the great learning journey of a rookie season. You are going to have highs and you are going to have some difficult moments as well. As I have said repeatedly about him, he responds, he figures out the next day. If it is not his night, he quickly learns and understands. He leans into conversations with me, but also teammates and his coaches about what is going on and where can I get better. He may have a rough first half and he responds in the second half.",
+      "text_blocks": [],
+      "start_seconds": 266,
+      "end_seconds": 304,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins praises rookie GG Jackson for his ability to respond to difficult moments, noting that he leans into conversations with coaches and teammates to figure out how to get better.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "GG Jackson"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Taylor Jenkins discusses the development and learning curve of rookie GG Jackson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "05:22",
+      "summary_phrase": "Taylor Jenkins on the importance of the Bucks staff",
+      "names_mentioned": [],
+      "excerpt": "we cannot do our jobs without their support",
+      "quote": "This is a team effort organizationally with what the Bucks do all season long, but all year long. We have so many great colleagues over in Schlitz that we wanted to spread some holiday cheer to, but also just pass on our thanks and our gratitude for everything they do behind the scenes. Ticket sales to marketing to partnerships, sponsors, you name it, in-game ops. It takes a lot of people, HR, finance, you just go down the list. We cannot do our jobs without their support.",
+      "text_blocks": [],
+      "start_seconds": 322,
+      "end_seconds": 355,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 1,
+      "social_post": "Taylor Jenkins expresses gratitude for the Bucks organization, highlighting the work of staff members from ticket sales to marketing who support the team behind the scenes.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins expresses gratitude toward the Milwaukee Bucks front office and support staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "PWCHjDmHrlM",
+  "url": "https://www.youtube.com/watch?v=PWCHjDmHrlM",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-09T22:45:53Z",
+  "duration_seconds": 385,
+  "processed_at": "2026-12-10T05:02:40Z",
+  "run_id": "2026-12-10T0500Z-14utc",
+  "is_one_off": false
+}

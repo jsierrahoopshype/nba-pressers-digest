@@ -1,0 +1,285 @@
+{
+  "video_title": "Are the Knicks really unfazed by the losing streak? | The Putback with Ian Begley",
+  "speakers_seen": [
+    "Ian Begley",
+    "Lee Escobedo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ian Begley",
+      "speakers": [],
+      "timestamp": "01:14",
+      "summary_phrase": "Mike Brown's critique of the Knicks' transition pace",
+      "names_mentioned": [
+        "Mike Brown",
+        "Mitchell Robinson",
+        "Jaylen Brunson"
+      ],
+      "excerpt": "Brown wants whoever gets the rebound to push the ball up the floor and have Jaylen Brunson sprint ahead.",
+      "quote": "Mike Brown was talking about a few things that he wanted to see cleaned up and one of which was pace and trying to get the ball up the floor quicker off of a rebound. He was not singling any player out, but he mentioned as an example Mitchell Robinson. When he gets a rebound, he tended to look for Jaylen Brunson and then go up the floor. Brown wants whoever gets the rebound to push the ball up the floor and have Jaylen Brunson sprint ahead and then either push the ball ahead with a pass or dribble and get into something.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mike Brown wants the Knicks to push the pace off rebounds. He specifically noted that Mitchell Robinson needs to stop looking for Jalen Brunson and instead push the ball himself to let Brunson sprint ahead.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Mitchell Robinson",
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Ian Begley discusses Mike Brown's critique regarding the Knicks' transition pace and decision-making after defensive rebounds.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Lee Escobedo",
+      "speakers": [],
+      "timestamp": "02:44",
+      "summary_phrase": "Lee Escobedo on the Knicks' struggling wing rotation",
+      "names_mentioned": [
+        "Jaylen Brunson"
+      ],
+      "excerpt": "A big part of that is how poorly the Knicks' three wings are playing at the same time.",
+      "quote": "A big part of that is how poorly the Knicks' three wings are playing at the same time. If you look at the shooting splits, you typically have periods where Mikal Bridges is struggling or Josh Hart is struggling. Right now we have all three struggling at the same time, as well as Jaylen Brunson shooting one of his most inefficient seasons of his career. So that compounded, as well as the opposing teams that have been playing, really starting to scheme out the flex options and the pick and roll of the New York Knicks.",
+      "text_blocks": [],
+      "start_seconds": 164,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "The Knicks are struggling with Mikal Bridges, Josh Hart, and Jalen Brunson all shooting inefficiently at the same time. Opposing teams have clearly figured out how to scheme against the Knicks flex options and pick and roll.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Mikal Bridges",
+          "Josh Hart",
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Lee Escobedo analyzes the simultaneous shooting struggles of key Knicks players and the team's offensive inefficiency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ian Begley",
+      "speakers": [],
+      "timestamp": "03:46",
+      "summary_phrase": "Mike Brown's concerns about the Knicks' lack of offensive rebounding",
+      "names_mentioned": [
+        "Mike Brown"
+      ],
+      "excerpt": "Guys are not crashing with the assertiveness and the frequency that they should be.",
+      "quote": "We went to practice yesterday and I was asking Mike Brown about that and he said basically guys are not crashing with the assertiveness and the frequency that they should be. He said it's a thankless job. You are going to get an offensive rebound or a tip maybe one times out of ten when you are crashing and giving a full effort, but he said that hasn't happened enough and it's one of the little things that the Knicks can clean up on the margins which would likely improve the result.",
+      "text_blocks": [],
+      "start_seconds": 226,
+      "end_seconds": 261,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mike Brown is calling out the Knicks for a lack of assertiveness on the offensive glass. He calls it a thankless job but insists the team needs to crash the boards with more frequency to clean up their margins.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Ian Begley reports on Mike Brown's concerns regarding the lack of assertiveness and frequency of the Knicks' offensive rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Lee Escobedo",
+      "speakers": [],
+      "timestamp": "05:04",
+      "summary_phrase": "Lee Escobedo on the Knicks' defensive struggles and lack of backup center",
+      "names_mentioned": [
+        "Jaylen Brunson",
+        "Karl-Anthony Towns",
+        "Mike Brown"
+      ],
+      "excerpt": "The Knicks are allowing 109 points per 100 possessions through 18 games, so their defense is falling apart.",
+      "quote": "It's a coalescing of a lot of really difficult struggles the Knicks are going through. Some of that is offensive rebounding, some of that is shooting from the perimeter, some of that is allowing opposing teams to really score on them in the paint. The Knicks are allowing 109 points per 100 possessions through 18 games, so their defense is falling apart as well. Their shell of a defense is not contained to the point of attack, which has been something that Mike Brown has pointed around, as well as crunch time. The crunch time minutes have been really bad, specifically with Jaylen Brunson as well. When the Knicks are at their best, when Brunson and Karl-Anthony Towns are sharing the floor, and right now we don't have a tertiary shot creator outside those two to complement one of the other when those minutes are being staggered.",
+      "text_blocks": [],
+      "start_seconds": 304,
+      "end_seconds": 361,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "The Knicks defense is falling apart. Beyond the rebounding and shooting woes, the team is struggling at the point of attack and lacks a tertiary shot creator to help when Jalen Brunson and Karl-Anthony Towns are staggered.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Jalen Brunson",
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Lee Escobedo breaks down the Knicks' defensive struggles and the team's need for a tertiary shot creator.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Lee Escobedo",
+      "speakers": [],
+      "timestamp": "09:17",
+      "summary_phrase": "Lee Escobedo on Karl-Anthony Towns' MVP-level performance",
+      "names_mentioned": [
+        "Karl-Anthony Towns",
+        "Victor Wembanyama",
+        "Luka Doncic",
+        "Shai Gilgeous-Alexander",
+        "Carmelo Anthony",
+        "Willis Reed"
+      ],
+      "excerpt": "He hasn't just been the best player on the Knicks, he's been the best player in the NBA.",
+      "quote": "I didn't mention him in all the issues that I was listing because to me he hasn't just been the best player on the Knicks, he's been the best player in the NBA. There's an argument for Victor Wembanyama, there's an argument for Luka Doncic, potentially Shai Gilgeous-Alexander, but to me he has been the Knicks' point forward this entire NBA, but the Knicks' offense as well. Now he has struggled defensively, but I think on offense you can't deny 21, 13, 54% shooting overall, 38% from three. He's had double-double in all 21 games that he's played. We all know about the streaks, surpassing Willis Reed, but also the outcome of the Knicks in four quarters and in crunch time, he's been 9 of 14 from the field, 4 of 7 from three.",
+      "text_blocks": [],
+      "start_seconds": 557,
+      "end_seconds": 609,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 6,
+      "social_post": "Karl-Anthony Towns has been the best player in the NBA this season. Despite defensive struggles, his offensive output and double-double streak have been nothing short of elite for the Knicks.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns",
+          "Victor Wembanyama",
+          "Luka Doncic",
+          "Shai Gilgeous-Alexander",
+          "Willis Reed"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Lee Escobedo evaluates Karl-Anthony Towns' high-level offensive performance despite the team's overall struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Lee Escobedo",
+      "speakers": [],
+      "timestamp": "18:06",
+      "summary_phrase": "Lee Escobedo's trade strategy for the Knicks",
+      "names_mentioned": [
+        "James Wiseman",
+        "Andre Drummond",
+        "Moussa Diabate",
+        "Yves Missi"
+      ],
+      "excerpt": "I would consolidate some of these guards for a backup center.",
+      "quote": "I would consolidate some of these guards for a backup center. Now, the James Wiseman criticism is low hanging fruit, agreed. This is why I opened with having you as that lighthouse in the storm. There's so much Knicks for clicks garbage, people trying to have the attention grabbing headline and missing the eye test about what's actually happening on the court. Concerning trades, we need a backup center who can defend the rim, who can defend at the level, and defend the pick and roll. That does not describe James Wiseman, it does not describe Andre Drummond. It could describe, in portions, Yves Missi or Moussa Diabate.",
+      "text_blocks": [],
+      "start_seconds": 1086,
+      "end_seconds": 1128,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 5,
+      "social_post": "The Knicks need to consolidate their guards for a defensive-minded backup center. Names like James Wiseman or Andre Drummond are not the answer, but players like Yves Missi or Moussa Diabate could fit the defensive need.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "James Wiseman",
+          "Andre Drummond",
+          "Yves Missi",
+          "Moussa Diabate"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Lee Escobedo suggests the Knicks should trade for a defensive-minded backup center to address current roster weaknesses.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Lee Escobedo",
+      "speakers": [],
+      "timestamp": "24:25",
+      "summary_phrase": "Lee Escobedo on the potential impact of an Anthony Davis trade",
+      "names_mentioned": [
+        "Anthony Davis",
+        "Rashid Wallace",
+        "Herb Jones",
+        "Mitchell Robinson"
+      ],
+      "excerpt": "If Boston was to get Anthony Davis, that would put them more as a level set.",
+      "quote": "I think Boston. If Boston was to get Anthony Davis, right, where it kind of becomes one of those situations like with Detroit did when they brought in Rashid Wallace to be that last piece, that would probably be the one scenario where I would have a little bit of worry matching up with them in the playoffs. Right now I think we would beat them in five, actually. I see the Knicks to be playoff risers. If Boston was able to finagle a trade where they they got Anthony Davis, that I think would put them more as a level set to be a real contender at every position. Maybe the out going pieces is that Mitchell Robinson they brought in who hasn't been a clean fit and and other, maybe a guard to match that as well.",
+      "text_blocks": [],
+      "start_seconds": 1465,
+      "end_seconds": 1518,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "The only scenario where the Knicks should worry about Boston in the playoffs is if the Celtics somehow trade for Anthony Davis. Otherwise, the Knicks are playoff risers who could beat Boston in five.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Anthony Davis",
+          "Rasheed Wallace",
+          "Mitchell Robinson"
+        ],
+        "teams": [
+          "NYK",
+          "BOS",
+          "DET"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Lee Escobedo discusses the potential impact of a hypothetical trade involving Anthony Davis to the Boston Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "content_type": "podcast",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "7uJB4Iw45pI",
+  "url": "https://www.youtube.com/watch?v=7uJB4Iw45pI",
+  "channel_team": "New York Knicks",
+  "published": "2026-12-09T21:30:03Z",
+  "duration_seconds": 1804,
+  "processed_at": "2026-12-10T05:03:30Z",
+  "run_id": "2026-12-10T0500Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

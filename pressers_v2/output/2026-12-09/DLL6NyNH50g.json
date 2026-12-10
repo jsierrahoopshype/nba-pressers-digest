@@ -1,0 +1,335 @@
+{
+  "video_title": "Rick Carlisle, Andrew Nembhard, Kelly Oubre Jr. & Ivica Zubac Media Availability | December 9, 2026",
+  "speakers_seen": [
+    "Rick Carlisle",
+    "Andrew Nembhard",
+    "Kelly Oubre Jr.",
+    "Ivica Zubac"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:00",
+      "summary_phrase": "Rick Carlisle on the timeline for a player's return from surgery",
+      "names_mentioned": [],
+      "excerpt": "It's possible he could return sometime in March.",
+      "quote": "It's possible he could return sometime in March.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 5,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "Rick Carlisle says a player recovering from surgery could potentially return to the court in March.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rick Carlisle discusses the expected recovery timeline for a player following a recent surgery.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:20",
+      "summary_phrase": "Rick Carlisle explains the decision for a player to undergo surgery",
+      "names_mentioned": [
+        "Obi Toppin"
+      ],
+      "excerpt": "Reduced probability of reinjury. Pretty significant percentage. It's essentially, well it's quite similar to Obi's situation last year.",
+      "quote": "Reduced probability of reinjury. Pretty significant percentage. It's essentially, well it's quite similar to Obi's situation last year. There's no reason not to mitigate as much risk as possible, even if it costs us some time on the front end.",
+      "text_blocks": [],
+      "start_seconds": 20,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Rick Carlisle explains the decision for a player to undergo surgery now to mitigate long term risk despite the time missed on the front end.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Obi Toppin"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rick Carlisle explains the medical reasoning behind a player undergoing surgery to mitigate future injury risks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rick Carlisle",
+      "timestamp": "01:04",
+      "summary_phrase": "Rick Carlisle on the team's need to improve ball distribution",
+      "names_mentioned": [],
+      "excerpt": "We're missing opportunities to get him the ball. We've done better, but we need to do better.",
+      "quote": "We improved in practice today because we worked on it more, because we're missing opportunities to get him the ball. We've done better, but we need to do better. It's a two-way responsibility. He has to show big when there's opportunities. We would like to do it as much as possible out of our movement game and not get into a lot of arduous play calling.",
+      "text_blocks": [],
+      "start_seconds": 64,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rick Carlisle says the Pacers are working on better ball distribution and need to avoid getting into too many arduous play calls.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle addresses the need for better ball distribution and movement within the team's offensive system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rick Carlisle",
+      "timestamp": "02:22",
+      "summary_phrase": "Rick Carlisle on Kelly Oubre Jr.'s basketball IQ and impact",
+      "names_mentioned": [
+        "Kelly Oubre Jr.",
+        "Zuo",
+        "Trey Young"
+      ],
+      "excerpt": "Oubre just has a great feel for the game. He does the peripheral things people don't talk about.",
+      "quote": "Oubre just has a great feel for the game. He does the peripheral things people don't talk about, the running, the timely cutting. He flashed and threw a high-low pass to Zuo last game for a dunk. He has an innate basketball sense for those kinds of plays. It's one of the beauties of his game, you don't have to run plays for him, and he just finds ways to get involved.",
+      "text_blocks": [],
+      "start_seconds": 142,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Rick Carlisle praises Kelly Oubre Jr for his high basketball IQ and ability to make plays without needing specific sets run for him.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kelly Oubre Jr.",
+          "Ivica Zubac"
+        ],
+        "teams": [
+          "IND",
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rick Carlisle praises Kelly Oubre Jr. for his basketball IQ and ability to make plays without set calls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rick Carlisle",
+      "timestamp": "03:37",
+      "summary_phrase": "Rick Carlisle on the need for defensive versatility against high-scoring wings",
+      "names_mentioned": [
+        "Trey Young",
+        "George",
+        "Johnson"
+      ],
+      "excerpt": "We'll need him probably to guard Trey Young along with their wings. They got some wings.",
+      "quote": "We'll need him probably to guard Trey Young along with their wings. They got some wings that can really score. George killed us last game, Johnson hit a bunch of shots. They got a lot of guys that are very talented and they're playing a lot better.",
+      "text_blocks": [],
+      "start_seconds": 217,
+      "end_seconds": 235,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Rick Carlisle notes the defensive challenge ahead against high scoring wings like Trey Young and George.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Trae Young"
+        ],
+        "teams": [
+          "IND",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle discusses the defensive strategy required to contain high-scoring opponents in upcoming games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kelly Oubre Jr.",
+      "timestamp": "07:52",
+      "summary_phrase": "Kelly Oubre Jr. on his respect for Reggie Miller's legacy",
+      "names_mentioned": [
+        "Reggie Miller"
+      ],
+      "excerpt": "This is the only player I've ever cried for when he retired too.",
+      "quote": "This is the only player I've ever cried for when he retired too, and I had no ties to him or Indiana. But the way he affected the game, you know, his energy and all his celebrations, shout out Reggie Miller, man.",
+      "text_blocks": [],
+      "start_seconds": 472,
+      "end_seconds": 488,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "Kelly Oubre Jr admits he actually cried when Reggie Miller retired. Shout out to the legend.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Reggie Miller"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Kelly Oubre Jr. shares his admiration for Reggie Miller and the impact he had on his appreciation for the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kelly Oubre Jr.",
+      "timestamp": "08:36",
+      "summary_phrase": "Kelly Oubre Jr. on the impact of a teammate's gravity on the floor",
+      "names_mentioned": [],
+      "excerpt": "He was able to implement himself into the game the best way he has all year.",
+      "quote": "He was able to implement himself into the game the best way he has all year as far as to show his superstar-dom, his gravity, the way he kind of affects a game and you know, pull a team out of slumps or pull somebody forward. So, it's just a testament to who he is and you know, when he's at his best, how we can be great.",
+      "text_blocks": [],
+      "start_seconds": 516,
+      "end_seconds": 542,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Kelly Oubre Jr on the impact of a superstar teammate: when he is at his best he shows his gravity and pulls the team forward.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kelly Oubre Jr. discusses the positive impact a teammate's gravity and superstar presence has on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Ivica Zubac",
+      "timestamp": "11:33",
+      "summary_phrase": "Ivica Zubac on the impact of pick-and-roll play on team offense",
+      "names_mentioned": [],
+      "excerpt": "Obviously there's more pick and rolls involved, but just from a pace standpoint and someone who can break.",
+      "quote": "Obviously there's more pick and rolls involved, but just from a pace standpoint and someone who can break the line on defense, get in the paint and kick out or you know, heavy on a roll or whatever, it changes everything for us, so good to have him back.",
+      "text_blocks": [],
+      "start_seconds": 693,
+      "end_seconds": 712,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ivica Zubac says having a playmaker back who can break the defensive line and get into the paint changes everything for their offense.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Ivica Zubac explains how increased pick-and-roll usage and pace improve the team's offensive efficiency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Ivica Zubac",
+      "timestamp": "13:26",
+      "summary_phrase": "Ivica Zubac on adjusting his role to fit the team's offensive system",
+      "names_mentioned": [],
+      "excerpt": "Whenever I get a chance, whenever my guys are off my body, duck in.",
+      "quote": "Whenever I get a chance, whenever my guys are off my body, duck in and even if I don't get it, it's going to take out the help man on the defensive end. It's getting better. I'm watching a lot of film and all the game reps, I can see opportunities where it happens and I think I'm getting better at it, but there's still a lot I can improve on.",
+      "text_blocks": [],
+      "start_seconds": 806,
+      "end_seconds": 833,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ivica Zubac says he is watching film to improve his positioning and help his team by pulling the help defender away.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Ivica Zubac discusses his efforts to improve his positioning and offensive awareness through film study.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Ivica Zubac",
+      "timestamp": "15:28",
+      "summary_phrase": "Ivica Zubac on the importance of the process leading to a hook shot",
+      "names_mentioned": [],
+      "excerpt": "It's not about the hook shot, it's more about the process getting to a hook shot.",
+      "quote": "It's not about the hook shot, it's more about the process getting to a hook shot and I think that's where I'm getting better. Once I do everything right, the hook shot is just, you know, it's automatic.",
+      "text_blocks": [],
+      "start_seconds": 928,
+      "end_seconds": 943,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Ivica Zubac on his signature move: It is not about the hook shot, it is about the process getting to it. Once I do everything right, the shot is automatic.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Ivica Zubac reflects on the importance of the process and positioning required to execute his hook shot effectively.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "DLL6NyNH50g",
+  "url": "https://www.youtube.com/watch?v=DLL6NyNH50g",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-12-09T19:01:04Z",
+  "duration_seconds": 964,
+  "processed_at": "2026-12-10T05:03:54Z",
+  "run_id": "2026-12-10T0500Z-14utc",
+  "is_one_off": false
+}

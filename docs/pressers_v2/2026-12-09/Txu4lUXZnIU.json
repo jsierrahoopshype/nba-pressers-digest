@@ -1,0 +1,227 @@
+{
+  "video_title": "Tyler Herro Media Availability | 12.09.26",
+  "speakers_seen": [
+    "Tyler Herro"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyler Herro",
+      "timestamp": "00:17",
+      "summary_phrase": "Tyler Herro on the team's reset after the Utah loss",
+      "names_mentioned": [],
+      "excerpt": "it was a good reset, got two days off after the Utah game",
+      "quote": "it was a good reset, got two days off after the Utah game. I spent some time with my family, my kids. I am sure all the other guys had fun being able to go home, travel, if not, came back to Milwaukee and just relaxed and get those two days to just reset. But we had a great practice today, a lot of five-on-five, player-on-player, scoring up against each other trying to get ready for tomorrow.",
+      "text_blocks": [],
+      "start_seconds": 17,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tyler Herro on the team's recent break: It was a good reset, got two days off after the Utah game. I spent some time with my family, my kids. We had a great practice today, a lot of five-on-five, player-on-player, trying to get ready for tomorrow.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Tyler Herro discusses how the team used their two days off following a loss to the Utah Jazz to reset.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyler Herro",
+      "timestamp": "01:00",
+      "summary_phrase": "Tyler Herro on the team's need for consistent defensive effort",
+      "names_mentioned": [],
+      "excerpt": "trying to find consistency in our play is the theme of what we're trying to do",
+      "quote": "it is definitely not how we wanted it to go. I think trying to find consistency in our play is the theme of what we're trying to do. Just continue to play the right way, playing for each other, covering for each other on defense. It is going to be a process, like we've all said, but that energy, the effort, the urgency has to be there every night. I think that was one thing that we felt like we didn't have in Utah, kind of was just dead throughout the whole game.",
+      "text_blocks": [],
+      "start_seconds": 60,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tyler Herro on the Bucks' recent struggles: Trying to find consistency in our play is the theme. The energy, the effort, the urgency has to be there every night. That was one thing we felt like we didn't have in Utah.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Tyler Herro addresses the team's need for consistent defensive effort and urgency following a poor performance against the Utah Jazz.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyler Herro",
+      "timestamp": "01:47",
+      "summary_phrase": "Tyler Herro on creating energy through defensive stops",
+      "names_mentioned": [],
+      "excerpt": "creating that energy, I think starts on the defensive end for us",
+      "quote": "we got to lean on each other. This is, like I said, we've had some games where the arenas seem a little more dead than others, and being able to create that energy, I think starts on the defensive end for us. Relying on creating turnovers, being able to run in transition, kind of just feeds into energy, and then from there, rallying around each other, hyping each other up, doing things like that just to get the energy going. We have to create that for ourselves ultimately.",
+      "text_blocks": [],
+      "start_seconds": 107,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyler Herro says the Bucks need to manufacture their own energy: Being able to create that energy starts on the defensive end for us. Relying on creating turnovers, being able to run in transition, kind of just feeds into energy.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro explains that the team must generate their own energy through defensive stops and transition play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyler Herro",
+      "timestamp": "02:32",
+      "summary_phrase": "Tyler Herro on maintaining a positive locker room culture",
+      "names_mentioned": [],
+      "excerpt": "it is about being able to bounce back and how you respond to those bad games",
+      "quote": "I mean just staying positive. I think the NBA is a long season. There's highs and lows. You obviously want to have more highs than lows at the end of the day, so one low, one bad game is not the end of the world. We all have them, and at the end of the day, it is about being able to bounce back and how you respond to those bad games or bad shooting nights, whatever it may be. But I think for the most part, everyone is trying to stay positive and feed into the team.",
+      "text_blocks": [],
+      "start_seconds": 152,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyler Herro on keeping the locker room positive: The NBA is a long season. There are highs and lows. One bad game is not the end of the world. We all have them, and at the end of the day, it is about being able to bounce back.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro speaks about the importance of maintaining a positive mindset and bouncing back after difficult games during the long NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tyler Herro",
+      "timestamp": "03:22",
+      "summary_phrase": "Tyler Herro on the team's community outreach initiatives",
+      "names_mentioned": [],
+      "excerpt": "it was cool to go over there and see that side of it, the business side",
+      "quote": "it was cool. I didn't even know we had another building, so it was cool to go over there and see that side of it, the business side. Met with some of them, showed, spread some holiday spirit, holiday joy. They do a lot for us as an organization. They are doing a lot of the behind-the-scenes work that the people don't see, and that's a lot that is not able to be seen or get done without them.",
+      "text_blocks": [],
+      "start_seconds": 202,
+      "end_seconds": 232,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Tyler Herro on visiting the Bucks business offices: It was cool to see that side of it, the business side. They do a lot for us as an organization. They are doing a lot of the behind-the-scenes work that the people don't see.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro reflects on his experience visiting the team's business office and interacting with staff members.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tyler Herro",
+      "timestamp": "03:58",
+      "summary_phrase": "Tyler Herro on managing physical and mental fatigue",
+      "names_mentioned": [],
+      "excerpt": "human nature is like mentally you may slip a little bit or your movements",
+      "quote": "I feel like some naturally just rest, right? Being able to get days off is like a good thing for the body, I guess. But human nature is like mentally you may slip a little bit or your movements or not being in the gym as much can kind of cause that. I think today's practice was really good to just get back in the flow, playing five-on-five, and we will have shootaround tomorrow. We will sure do some things to just make sure we're not rusty going into tomorrow night.",
+      "text_blocks": [],
+      "start_seconds": 238,
+      "end_seconds": 273,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tyler Herro on shaking off the rust after time off: Human nature is like mentally you may slip a little bit or your movements or not being in the gym as much can cause that. Today's practice was really good to just get back in the flow.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro discusses the balance between physical rest and maintaining mental sharpness during practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Tyler Herro",
+      "timestamp": "05:11",
+      "summary_phrase": "Tyler Herro on playing with Ryan and Brayden",
+      "names_mentioned": [
+        "Ryan",
+        "Brayden"
+      ],
+      "excerpt": "as long as we're sharing the ball and feeding off each other, creating for each other",
+      "quote": "I have to look back on it on the film and things like that. I feel like it's been a small sample size, but it's three really dynamic players. I think as long as we're sharing the ball and feeding off each other, creating for each other, that's when we're at our best as a team anyways.",
+      "text_blocks": [],
+      "start_seconds": 311,
+      "end_seconds": 333,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyler Herro on playing alongside Ryan and Brayden: It has been a small sample size, but it is three really dynamic players. As long as we are sharing the ball and feeding off each other, that is when we are at our best.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ryan",
+          "Brayden"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tyler Herro comments on the potential of playing alongside teammates Ryan and Brayden.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "Txu4lUXZnIU",
+  "url": "https://www.youtube.com/watch?v=Txu4lUXZnIU",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-09T22:45:21Z",
+  "duration_seconds": 338,
+  "processed_at": "2026-12-10T05:02:59Z",
+  "run_id": "2026-12-10T0500Z-14utc",
+  "is_one_off": false
+}

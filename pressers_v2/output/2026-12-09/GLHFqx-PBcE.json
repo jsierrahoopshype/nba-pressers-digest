@@ -1,0 +1,259 @@
+{
+  "video_title": "Denver Nuggets Full Practice Media Availability | 12.9.26",
+  "speakers_seen": [
+    "David Adelman",
+    "Nikola Jokic",
+    "Marvin Bagley III"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "David Adelman",
+      "timestamp": "00:08",
+      "summary_phrase": "David Adelman on the need for improved team communication",
+      "names_mentioned": [],
+      "excerpt": "communication, togetherness, it's gotten better over the course of the last week.",
+      "quote": "I think on the court it's fine. Off the court, yeah, I think it has to improve. I think the communication, togetherness, it's gotten better over the course of the last week. I think some of that is we got lucky with this practice time. It was a brand new team. I don't know if you guys realize that, but it's a completely new bench, all new people. So when you have a one-week training camp, basically, and you start, this has been really good for us.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "David Adelman says the Nuggets bench is still adjusting after a short training camp. He notes that the team is brand new and they are using this practice time to build togetherness.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Assistant coach David Adelman discusses the team's need to improve communication and togetherness during practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "David Adelman",
+      "timestamp": "01:42",
+      "summary_phrase": "David Adelman on Aaron Gordon's role and offensive rhythm",
+      "names_mentioned": [
+        "Aaron Gordon"
+      ],
+      "excerpt": "Aaron is a winning player. As you get older and things change, there's a million ways to win.",
+      "quote": "Aaron is a winning player. As you get older and things change, there's a million ways to win. And I think with Aaron trying to find his flow offensively, that's one thing, but I thought the other night what he did really well is he dominated the glass early. He got on the rim, and he has that ability to really change games. And the flow is going to come for him.",
+      "text_blocks": [],
+      "start_seconds": 102,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "David Adelman on Aaron Gordon finding his offensive rhythm. He says Gordon has the ability to change games by dominating the glass and that the flow will come for him.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "David Adelman discusses Aaron Gordon's offensive rhythm and his ability to impact games through rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "David Adelman",
+      "timestamp": "03:12",
+      "summary_phrase": "David Adelman on Aaron Gordon's starting position",
+      "names_mentioned": [
+        "Aaron Gordon"
+      ],
+      "excerpt": "Aaron Gordon is our starting power forward. So until that he is not, that conversation is very limited.",
+      "quote": "I know Aaron Gordon is our starting power forward. So until that he is not, that conversation is very limited, if not at all. And I just think also, at a fairness to the other guys, I think sometimes everybody wants the fix to happen, but they don't talk about what the result is after that. So is who starts, why? How does that affect the rest of the team, the chemistry of the team?",
+      "text_blocks": [],
+      "start_seconds": 192,
+      "end_seconds": 221,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "David Adelman shuts down any talk of a lineup change regarding Aaron Gordon. He says he is the starting power forward and that changing the lineup requires considering the impact on team chemistry.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "David Adelman addresses questions regarding Aaron Gordon's status as the starting power forward for the Nuggets.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Nikola Jokic",
+      "timestamp": "09:34",
+      "summary_phrase": "Nikola Jokic on the importance of playing hard",
+      "names_mentioned": [],
+      "excerpt": "I think first you need to start playing and then you need to play hard.",
+      "quote": "I think communication helps, but I think first you need to start playing and then you need to play hard. Without playing hard, you can talk. It's not easy, it shouldn't be easy, so I think without playing hard, that's the first step.",
+      "text_blocks": [],
+      "start_seconds": 574,
+      "end_seconds": 591,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Nikola Jokic on the Nuggets defensive struggles. He says communication helps but playing hard is the first step. It is not easy and it should not be easy.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic emphasizes the importance of playing hard as the fundamental first step for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Nikola Jokic",
+      "timestamp": "12:17",
+      "summary_phrase": "Nikola Jokic on being aggressive and taking open shots",
+      "names_mentioned": [],
+      "excerpt": "I'm trying to play the right way, but if I'm open, I need to shoot it.",
+      "quote": "I'm trying to play the right way, but if I'm open, I need to shoot it. And not just me, I think everybody, if you're open, you need to shoot because you cannot skip the open looks and good shots.",
+      "text_blocks": [],
+      "start_seconds": 737,
+      "end_seconds": 752,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Nikola Jokic says he is trying to play the right way but emphasizes that if you are open you need to shoot. He says you cannot skip open looks and good shots.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic discusses his mindset regarding shooting the ball when he is open during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Marvin Bagley III",
+      "timestamp": "16:27",
+      "summary_phrase": "Marvin Bagley III on improving team communication",
+      "names_mentioned": [],
+      "excerpt": "constantly talking to each other, out there just communicating with each other.",
+      "quote": "I think constantly talking to each other, out there just communicating with each other. We do it sometimes, but there's times when I feel like we can do it a little bit better, but we've been working on it and trying to improve in that area. So we just keep chipping away at it and keep every day just trying to improve in that area.",
+      "text_blocks": [],
+      "start_seconds": 987,
+      "end_seconds": 1012,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Marvin Bagley III says the Nuggets are working on improving their communication on the court. He notes they do it sometimes but need to be more consistent.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Marvin Bagley III reflects on the team's ongoing efforts to improve communication on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Marvin Bagley III",
+      "timestamp": "17:16",
+      "summary_phrase": "Marvin Bagley III on team sacrifice and execution",
+      "names_mentioned": [],
+      "excerpt": "everyone on a team has to be willing to get themselves up to get what we want.",
+      "quote": "I feel like everyone on a team has to be willing to get themselves up to get what we want as a team. You got to sacrifice a little bit, got to be able to make the next play for your teammate, and you got to understand that some nights it's going to be your night, some nights it's not going to be your night. You're going to make shots some nights, you're going to miss some shots some nights, but controlling what you can control and bringing the energy to the game and giving yourself up, making that extra play, those things that people don't really pay attention to and don't get enough praise or glory, those are what helps you win games.",
+      "text_blocks": [],
+      "start_seconds": 1036,
+      "end_seconds": 1084,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Marvin Bagley III on team sacrifice. He says winning requires making the next play for your teammate and controlling what you can control even when shots are not falling.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Marvin Bagley III discusses the necessity of sacrifice and making the extra play to help the team win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Marvin Bagley III",
+      "timestamp": "22:16",
+      "summary_phrase": "Marvin Bagley III on his consistent three-point shooting",
+      "names_mentioned": [],
+      "excerpt": "Just shooting it more, letting it go, not hesitating, and just working on it all the time.",
+      "quote": "Just shooting it more, letting it go, not hesitating, and just working on it all the time. Just having the confidence to go out there and just let it fly when I'm open, taking the shots that are given to me within the flow of the game, and just let it go. That's what my mindset is, and I'm very confident in my shot, and if the ball comes to me and I'm open, I just shoot it and trust the work.",
+      "text_blocks": [],
+      "start_seconds": 1336,
+      "end_seconds": 1368,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Marvin Bagley III on his three point shooting. He says his mindset is to not hesitate and just let it fly when he is open.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Marvin Bagley III explains his mindset and confidence regarding his three-point shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "GLHFqx-PBcE",
+  "url": "https://www.youtube.com/watch?v=GLHFqx-PBcE",
+  "channel_team": "Denver Nuggets",
+  "published": "2026-12-09T21:00:43Z",
+  "duration_seconds": 1517,
+  "processed_at": "2026-12-10T05:03:43Z",
+  "run_id": "2026-12-10T0500Z-14utc",
+  "is_one_off": false
+}
