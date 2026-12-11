@@ -1,0 +1,251 @@
+{
+  "video_title": "Houston Rockets Postgame: Ime Udoka talks Kevin Durant’s Big Night",
+  "speakers_seen": [
+    "Ime Udoka"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:05",
+      "summary_phrase": "Ime Udoka on Kevin Durant's aggressive start and offensive impact",
+      "names_mentioned": [
+        "Kevin Durant"
+      ],
+      "excerpt": "He's gotten off to some really hot starts this year and more often than not when that happens",
+      "quote": "It's aggressiveness. He's making shots. He's gotten off to some really hot starts this year and more often than not when that happens, we're going to ride him that quarter. I love the guys sharing the ball, him being aggressive looking for a shot, and then when the doubles or hits came, he got off the ball and that's reflective in our assist numbers.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ime Udoka on Kevin Durant's hot starts and offensive aggression: When he gets going early we are going to ride him that quarter. It is great to see the guys sharing the ball and him looking for his shot.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kevin Durant"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka discusses Kevin Durant's aggressive offensive start and his impact on the team's ball movement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:32",
+      "summary_phrase": "Ime Udoka on his rotation strategy for Kevin Durant",
+      "names_mentioned": [
+        "Kevin Durant"
+      ],
+      "excerpt": "I've kind of ran him nine minutes usually, but whenever he does have one, I'll run him the quarter",
+      "quote": "I've kind of ran him nine minutes usually, but whenever he does have one, I'll run him the quarter. We had a discussion last week and he likes playing the quarter, so we've been going with that a little bit more lately.",
+      "text_blocks": [],
+      "start_seconds": 32,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Ime Udoka says he and Kevin Durant had a discussion last week about his rotation and Durant prefers playing the full quarter. They have been adjusting his minutes accordingly.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kevin Durant"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ime Udoka explains his decision to adjust Kevin Durant's rotation to allow him to play the full quarter.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:48",
+      "summary_phrase": "Ime Udoka on Kevin Durant's versatility and Steven Adams' impact",
+      "names_mentioned": [
+        "Kevin Durant",
+        "Steven Adams"
+      ],
+      "excerpt": "Kevin, you can plug him in with any lineup and he's going to do what he does",
+      "quote": "Kevin, you can plug him in with any lineup and he's going to do what he does and keep the group afloat regardless. Just a different look with Steven. Alpi is obviously a post threat and what Alpi does is another triple-double, but Steven is one of the best screen setters, frees up guys on and off ball, extra possessions on offensive rebounds. You saw some of those kick-outs for Kevin.",
+      "text_blocks": [],
+      "start_seconds": 48,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ime Udoka breaks down the difference between Alperen Sengun and Steven Adams: Steven is one of the best screen setters and he frees up guys on and off the ball while providing extra possessions.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kevin Durant",
+          "Steven Adams",
+          "Alperen Sengun"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka compares the different impacts of Steven Adams and Alperen Sengun when playing alongside Kevin Durant.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ime Udoka",
+      "timestamp": "01:17",
+      "summary_phrase": "Ime Udoka on Tari Eason's development and defensive versatility",
+      "names_mentioned": [
+        "Tari Eason"
+      ],
+      "excerpt": "We challenged guys to come back a better player and he's done that",
+      "quote": "Overall, everything. We challenged guys to come back a better player and he's done that. His recognition of reads and touching the paint, making some really nice passes is good. He's always going to be disruptive and do what he does instinctually, but his shot is falling and he's being aggressive hunting that. If he's not getting that shot, he's slashing, getting offensive rebounds, and being a menace on defense.",
+      "text_blocks": [],
+      "start_seconds": 77,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ime Udoka on Tari Eason's growth: We challenged guys to come back a better player and he has done that. He is always going to be disruptive but his shot is falling and he is being aggressive hunting that.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tari Eason"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka evaluates the overall development and versatility of Tari Eason's game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ime Udoka",
+      "timestamp": "01:55",
+      "summary_phrase": "Ime Udoka on Alperen Sengun's passing and patience against double teams",
+      "names_mentioned": [
+        "Alperen Sengun"
+      ],
+      "excerpt": "Great vision, great patience, not rushing the score against some smaller defenders",
+      "quote": "Great vision, great patience, not rushing the score against some smaller defenders. They cross-match quite a bit and we know if Lopez isn't on him, they're going to bring the double eventually. So he baited them at times, kind of that last play with Kevin to get him wide open three, but kind of took what the game gave him. He wasn't extra aggressive offensively, was very patient and made the right play.",
+      "text_blocks": [],
+      "start_seconds": 115,
+      "end_seconds": 143,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ime Udoka praises Alperen Sengun for his patience against double teams: He baited them at times and took what the game gave him. He was not extra aggressive offensively and made the right play.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alperen Sengun",
+          "Kevin Durant"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka praises Alperen Sengun for his patience and passing ability when facing double teams.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ime Udoka",
+      "timestamp": "02:37",
+      "summary_phrase": "Ime Udoka on Kevin Durant's role adjustment within the team",
+      "names_mentioned": [
+        "Kevin Durant",
+        "Fred VanVleet"
+      ],
+      "excerpt": "We want him to be who he is and he's adaptable to all the lineups",
+      "quote": "We want him to be who he is and he's adaptable to all the lineups and how we're playing. Like I talked about in depth how reliant we were on him last year and a lot of isolation, a lot of him in pick and roll where we can move them all around the place now and off ball, on ball with Fred back out there and just a scoring threat everywhere on the court. You can't really zero in on him as easily as last year due to that.",
+      "text_blocks": [],
+      "start_seconds": 157,
+      "end_seconds": 192,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Ime Udoka says the Rockets are less reliant on Kevin Durant isolation this year because they can move him all around the court. You cannot zero in on him as easily as last year.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kevin Durant",
+          "Fred VanVleet"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka discusses how Kevin Durant's role has evolved to be more adaptable within the team's current offensive system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Ime Udoka",
+      "timestamp": "03:25",
+      "summary_phrase": "Ime Udoka on the team's three-point shooting and offensive balance",
+      "names_mentioned": [],
+      "excerpt": "We're not relying on threes like a lot of other teams",
+      "quote": "We're shooting our best percentage, so you want to get more reps up, but I think we have really good mid-range guys as well and good post-up isolation threats. We're not relying on threes like a lot of other teams, but specifically transition, kick-outs off offensive rebounds, and on those double teams we want to get them up and not pass up those shots for a tougher two.",
+      "text_blocks": [],
+      "start_seconds": 205,
+      "end_seconds": 231,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ime Udoka on the Rockets offensive balance: We are not relying on threes like a lot of other teams. We have good mid range guys and good post up isolation threats.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka comments on the team's offensive balance and their approach to three-point shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "YIj75RFjfM0",
+  "url": "https://www.youtube.com/watch?v=YIj75RFjfM0",
+  "channel_team": "Houston Rockets",
+  "published": "2026-12-11T12:40:11Z",
+  "duration_seconds": 243,
+  "processed_at": "2026-12-11T16:30:32Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

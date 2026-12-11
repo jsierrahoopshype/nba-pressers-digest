@@ -1,0 +1,162 @@
+{
+  "video_title": "Cavs at Heat | James Harden & Evan Mobley Post Game | 12.10.2026",
+  "speakers_seen": [
+    "James Harden",
+    "Evan Mobley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "James Harden",
+      "timestamp": "00:05",
+      "summary_phrase": "James Harden on defensive lapses and lack of resistance",
+      "names_mentioned": [],
+      "excerpt": "we got to stop talking and just go out there and do it",
+      "quote": "No resistance defensively. The entire game they basically got whatever they wanted in the paint, perimeter-wise, from the beginning of the game. We got to stop talking and just go out there and do it. It is meeting after meeting and talks and individual meetings and group meetings. It is like you got to go out there and do your job individually as a unit to the best of your ability. And if you can't, then other conversations need to be had, but there is too much talking and that is what is going on.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "James Harden is fed up with the defensive effort in Cleveland. He says there is too much talking and not enough doing, adding that if players cannot do their jobs, other conversations need to be had.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "James Harden discusses the team's defensive struggles and lack of execution following a loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "James Harden",
+      "timestamp": "01:08",
+      "summary_phrase": "James Harden on the need for immediate team improvement",
+      "names_mentioned": [],
+      "excerpt": "hopefully we can come out with some fire and that translates to a really good win",
+      "quote": "Hopefully something changes next game. Hopefully we can come out with some fire and that translates to a really good win at home and then carry over into racking up some wins. I think we don't worry about the overall record. I think we just focus on playing well for a quarter and then compound it to another quarter and then just doing it because there is times where we are playing well and then there is times where we just let go of the rope and tonight was one of those times.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "James Harden says the team needs to stop worrying about the overall record and focus on compounding good quarters, noting that tonight they just let go of the rope.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "James Harden reflects on the need for the team to maintain focus and consistency throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Evan Mobley",
+      "timestamp": "02:46",
+      "summary_phrase": "Evan Mobley on the need for better all-around execution",
+      "names_mentioned": [],
+      "excerpt": "we got to be better all around, better defensively, better starting the game off, offensively as well",
+      "quote": "We got to be better all around, better defensively, better starting the game off, offensively as well, making easy ones. Yeah, just all around.",
+      "text_blocks": [],
+      "start_seconds": 166,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Evan Mobley says the Cavaliers need to be better all around, specifically pointing to defensive effort and finishing easy shots.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley addresses the need for the team to improve their overall execution on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Evan Mobley",
+      "timestamp": "03:39",
+      "summary_phrase": "Evan Mobley on the team's need to overcome recent losses",
+      "names_mentioned": [],
+      "excerpt": "we're better than that, we all know we're better than that",
+      "quote": "We're better than that, we all know we're better than that. So we got to come together and figure it out. That can't be happening.",
+      "text_blocks": [],
+      "start_seconds": 219,
+      "end_seconds": 229,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Evan Mobley says the team knows they are better than their recent performance and they need to come together to figure it out.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley comments on the team's need to regroup and perform better after recent losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Evan Mobley",
+      "timestamp": "04:00",
+      "summary_phrase": "Evan Mobley on maintaining team confidence despite poor results",
+      "names_mentioned": [],
+      "excerpt": "confidence shouldn't really waver, I know mine doesn't",
+      "quote": "Confidence shouldn't really waver, I know mine doesn't. I know a lot of us on the team it doesn't waver. We all know that we're way better than this and what we've been showing and we all know that we're capable of doing a lot more. We did it last year, so we all know we can. It's just we got to come out and do it and figure out how we're going to do it every single night.",
+      "text_blocks": [],
+      "start_seconds": 240,
+      "end_seconds": 270,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Evan Mobley says his confidence has not wavered despite the recent losses, insisting the team knows they are capable of much more because they proved it last year.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley discusses the importance of maintaining team confidence despite poor recent performances.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "D88sdCnVNqs",
+  "url": "https://www.youtube.com/watch?v=D88sdCnVNqs",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-11T14:23:36Z",
+  "duration_seconds": 386,
+  "processed_at": "2026-12-11T16:30:35Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false
+}

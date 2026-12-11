@@ -3114,5 +3114,38 @@
    "slot_date": "2026-12-01"
   }
  },
- "pending": {}
+ "pending": {
+  "D88sdCnVNqs": {
+   "channel": "Cleveland Cavaliers",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-11",
+   "is_one_off": false,
+   "queued_at": "2026-12-11T16:30:37Z",
+   "run_id": "2026-12-11-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-11",
+   "speaker": "James Harden",
+   "title": "Cavs at Heat | James Harden & Evan Mobley Post Game | 12.10.2026",
+   "top_quote": "No resistance defensively. The entire game they basically got whatever they wanted in the paint, perimeter-wise, from the beginning of the game. We got to stop talking and just go out there and do it. It is meeting after meeting and talks and individual meetings and group meetings. It is like you got to go out there and do your job individually as a unit to the best of your ability. And if you can't, then other conversations need to be had, but there is too much talking and that is what is going on.",
+   "video_id": "D88sdCnVNqs"
+  },
+  "YIj75RFjfM0": {
+   "channel": "Houston Rockets",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-11",
+   "is_one_off": false,
+   "queued_at": "2026-12-11T16:30:37Z",
+   "run_id": "2026-12-11-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-11",
+   "speaker": "Ime Udoka",
+   "title": "Houston Rockets Postgame: Ime Udoka talks Kevin Durant’s Big Night",
+   "top_quote": "It's aggressiveness. He's making shots. He's gotten off to some really hot starts this year and more often than not when that happens, we're going to ride him that quarter. I love the guys sharing the ball, him being aggressive looking for a shot, and then when the doubles or hits came, he got off the ball and that's reflective in our assist numbers.",
+   "video_id": "YIj75RFjfM0"
+  }
+ }
 }

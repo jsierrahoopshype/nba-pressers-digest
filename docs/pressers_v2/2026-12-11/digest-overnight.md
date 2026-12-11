@@ -22,7 +22,17 @@ From: [Full Denver Nuggets Postgame Media Availability vs. GSW 🎙](https://www
 
 <small>[Clip it](presserclips://clip?v=a3QL9lUh7Pc&t=708&q=9) · [Send to Slack](presserclips://clip?v=a3QL9lUh7Pc&t=708&q=9&slack=1)</small>
 
-**3. Mike Woodson — "I did not come here to be the head coach, I came here to support Doug and Scott." — Mike Woodson reflects on taking over the coaching role** [06:28](https://www.youtube.com/watch?v=_iHypAqbRL8&t=388s)
+**3. James Harden — "we got to stop talking and just go out there and do it" — James Harden on defensive lapses and lack of resistance** [00:05](https://www.youtube.com/watch?v=D88sdCnVNqs&t=5s)
+
+James Harden: "No resistance defensively. The entire game they basically got whatever they wanted in the paint, perimeter-wise, from the beginning of the game. We got to stop talking and just go out there and do it. It is meeting after meeting and talks and individual meetings and group meetings. It is like you got to go out there and do your job individually as a unit to the best of your ability. And if you can't, then other conversations need to be had, but there is too much talking and that is what is going on."
+
+[https://www.youtube.com/watch?v=D88sdCnVNqs&t=5s](https://www.youtube.com/watch?v=D88sdCnVNqs&t=5s)
+
+From: [Cavs at Heat \| James Harden & Evan Mobley Post Game \| 12.10.2026](https://www.youtube.com/watch?v=D88sdCnVNqs) · *Cleveland Cavaliers*
+
+<small>[Clip it](presserclips://clip?v=D88sdCnVNqs&t=5&q=1) · [Send to Slack](presserclips://clip?v=D88sdCnVNqs&t=5&q=1&slack=1)</small>
+
+**4. Mike Woodson — "I did not come here to be the head coach, I came here to support Doug and Scott." — Mike Woodson reflects on taking over the coaching role** [06:28](https://www.youtube.com/watch?v=_iHypAqbRL8&t=388s)
 
 Mike Woodson: "This is new for me. I did not come here to be the head coach, I came here to support **Doug** and **Scott** and try to do my job. But this is the ugly part of this business when coaches get fired and somebody has got to take over. This is the first time I have experienced it because in New York, **Dan Tony** stepped away himself and they asked me if I would take the job and I did. But this has been tough, you know, because **Doug** and I have become very close. I did not know **Doug** prior to coming here, man, and he treated me and my wife and my family beautifully. I just hate to see what happened, but I am here now and I got to try to fix it. That is my job."
 
@@ -30,7 +40,7 @@ Mike Woodson: "This is new for me. I did not come here to be the head coach, I c
 
 From: [Mike Woodson acclimating to new coaching role with Kings \| NBC Sports California](https://www.youtube.com/watch?v=_iHypAqbRL8) · *Sacramento Kings*
 
-**4. Jake Laravia — "it just all comes down to not being complacent when you're up." — Jake Laravia on avoiding complacency when holding a double-digit lead** [12:00](https://www.youtube.com/watch?v=i0E7HE5xs1w&t=720s)
+**5. Jake Laravia — "it just all comes down to not being complacent when you're up." — Jake Laravia on avoiding complacency when holding a double-digit lead** [12:00](https://www.youtube.com/watch?v=i0E7HE5xs1w&t=720s)
 
 Jake Laravia: "It just all comes down to not being complacent when you're up. You go up 16 in the third and 18 or whatever it was and you sit back and you kind of relax a little bit. We've been in the situation too many times, so we just got to be better at not getting complacent and keeping our foot on the gas and finishing out the game."
 
@@ -38,7 +48,7 @@ Jake Laravia: "It just all comes down to not being complacent when you're up. Yo
 
 From: [Lakers vs Jazz \| Postgame Interviews x Highlights: December 10, 2026](https://www.youtube.com/watch?v=i0E7HE5xs1w) · *Los Angeles Lakers*
 
-**5. Quentin Grimes — "he's been big anytime LeBron stepped out. He always steps up." — Quentin Grimes on the team's need to support LeBron James' leadership** [13:34](https://www.youtube.com/watch?v=i0E7HE5xs1w&t=814s)
+**6. Quentin Grimes — "he's been big anytime LeBron stepped out. He always steps up." — Quentin Grimes on the team's need to support LeBron James' leadership** [13:34](https://www.youtube.com/watch?v=i0E7HE5xs1w&t=814s)
 
 Quentin Grimes: "He's been big anytime LeBron stepped out. He always steps up and I feel like we got to just give him, be better as a team on making collectively they kind of help him with that support. We know we can't fill LeBron's shoes, one guy, and I feel like collectively as a team, we put ourselves in a good position to win the game and just didn't execute late game for sure."
 
@@ -46,7 +56,7 @@ Quentin Grimes: "He's been big anytime LeBron stepped out. He always steps up an
 
 From: [Lakers vs Jazz \| Postgame Interviews x Highlights: December 10, 2026](https://www.youtube.com/watch?v=i0E7HE5xs1w) · *Los Angeles Lakers*
 
-**6. Darius Acuff Jr. — "It's great to have two guys like that, both around the 6'6" to 6'8" range." — Darius Acuff Jr. on the impact of Kegan and DeAndre** [00:43](https://www.youtube.com/watch?v=2DsoKd9YC_0&t=43s)
+**7. Darius Acuff Jr. — "It's great to have two guys like that, both around the 6'6" to 6'8" range." — Darius Acuff Jr. on the impact of Kegan and DeAndre** [00:43](https://www.youtube.com/watch?v=2DsoKd9YC_0&t=43s)
 
 Darius Acuff Jr.: "It helps a lot. I try to look for them a lot because they both talented and they both two-way players. They going to give you effort on the defensive end and they going to come down, they can get a bucket too. It's great to have two guys like that, both around the 6'6" to 6'8" range. So, that's definitely great too and it helps a lot for sure. I love when those guys be aggressive and it takes not just me, it helps everybody out, makes it easier for the whole team."
 
@@ -54,7 +64,17 @@ Darius Acuff Jr.: "It helps a lot. I try to look for them a lot because they bot
 
 From: [Darius Acuff Jr. credits Kings’ practices to defensive turnaround \| NBC Sports California](https://www.youtube.com/watch?v=2DsoKd9YC_0) · *Sacramento Kings*
 
-**7. Bones Hyland — "I feel like it just came down to better defense" — Bones Hyland on the need for better defensive consistency** [07:31](https://www.youtube.com/watch?v=U6YPwGiVtRg&t=451s)
+**8. Evan Mobley — "we got to be better all around, better defensively, better starting the game off, offensively as well" — Evan Mobley on the need for better all-around execution** [02:46](https://www.youtube.com/watch?v=D88sdCnVNqs&t=166s)
+
+Evan Mobley: "We got to be better all around, better defensively, better starting the game off, offensively as well, making easy ones. Yeah, just all around."
+
+[https://www.youtube.com/watch?v=D88sdCnVNqs&t=166s](https://www.youtube.com/watch?v=D88sdCnVNqs&t=166s)
+
+From: [Cavs at Heat \| James Harden & Evan Mobley Post Game \| 12.10.2026](https://www.youtube.com/watch?v=D88sdCnVNqs) · *Cleveland Cavaliers*
+
+<small>[Clip it](presserclips://clip?v=D88sdCnVNqs&t=166&q=3) · [Send to Slack](presserclips://clip?v=D88sdCnVNqs&t=166&q=3&slack=1)</small>
+
+**9. Bones Hyland — "I feel like it just came down to better defense" — Bones Hyland on the need for better defensive consistency** [07:31](https://www.youtube.com/watch?v=U6YPwGiVtRg&t=451s)
 
 Bones Hyland: "I feel like it just came down to better defense. I feel like I had a couple mistakes that gave to easy buckets for them in the last quarter. But overall, I feel like if we're able to control better the defensive side of the court, we have enough resources and talent on the offensive end to fight back. It's just making them take tougher shots and shots they don't really want to take, so that we can punch back on the other side."
 
@@ -64,7 +84,7 @@ From: [Postgame Interviews \| Dec. 10, 2026 \| LA Clippers](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=U6YPwGiVtRg&t=451&q=11) · [Send to Slack](presserclips://clip?v=U6YPwGiVtRg&t=451&q=11&slack=1)</small>
 
-**8. Demar Derozan — "We let them get a rhythm. Team like that, you get them any type of rhythm, they're going to run away." — Demar Derozan on team rhythm and defensive physicality** [13:10](https://www.youtube.com/watch?v=a3QL9lUh7Pc&t=790s)
+**10. Demar Derozan — "We let them get a rhythm. Team like that, you get them any type of rhythm, they're going to run away." — Demar Derozan on team rhythm and defensive physicality** [13:10](https://www.youtube.com/watch?v=a3QL9lUh7Pc&t=790s)
 
 Demar Derozan: "We let them get a rhythm. I think first half we did a good job kind of mixing it up, making it difficult on them, not really letting them get in a rhythm. Second half, team like that, you get them any type of rhythm, they're going to run away with it. We wasn't physical, we let it get away from us early."
 
@@ -73,14 +93,6 @@ Demar Derozan: "We let them get a rhythm. I think first half we did a good job k
 From: [Full Denver Nuggets Postgame Media Availability vs. GSW 🎙](https://www.youtube.com/watch?v=a3QL9lUh7Pc) · *Denver Nuggets*
 
 <small>[Clip it](presserclips://clip?v=a3QL9lUh7Pc&t=790&q=10) · [Send to Slack](presserclips://clip?v=a3QL9lUh7Pc&t=790&q=10&slack=1)</small>
-
-**9. Keegan Murray — "I have kind of found a little bit of a rhythm just where I am supposed to be." — Keegan Murray on finding his offensive rhythm** [06:49](https://www.youtube.com/watch?v=zfdDy7mLqn8&t=409s)
-
-Keegan Murray: "To start the season I was trying to figure out where I was offensively, what kind of role I was playing on this team. For me, I have kind of found a little bit of a rhythm just where I am supposed to be, where my shots are going to be and things like that. So I feel like right now I have a lot of confidence in my game and I am just trying to continue to move forward and continue to progress with that."
-
-[https://www.youtube.com/watch?v=zfdDy7mLqn8&t=409s](https://www.youtube.com/watch?v=zfdDy7mLqn8&t=409s)
-
-From: [Mike Woodson, Kings break down comeback win vs. Timberwolves \| NBC Sports California](https://www.youtube.com/watch?v=zfdDy7mLqn8) · *Sacramento Kings*
 
 ---
 
@@ -178,6 +190,54 @@ Kevin Durant: "It's more space for everyone. It's just like you got more shooter
 
 ---
 
+## Cavs at Heat | James Harden & Evan Mobley Post Game | 12.10.2026 — *Cleveland Cavaliers*
+
+Source: [https://www.youtube.com/watch?v=D88sdCnVNqs](https://www.youtube.com/watch?v=D88sdCnVNqs)
+
+_Speakers identified: James Harden, Evan Mobley_
+
+**1. James Harden — "we got to stop talking and just go out there and do it" — James Harden on defensive lapses and lack of resistance** [00:05](https://www.youtube.com/watch?v=D88sdCnVNqs&t=5s)
+
+James Harden: "No resistance defensively. The entire game they basically got whatever they wanted in the paint, perimeter-wise, from the beginning of the game. We got to stop talking and just go out there and do it. It is meeting after meeting and talks and individual meetings and group meetings. It is like you got to go out there and do your job individually as a unit to the best of your ability. And if you can't, then other conversations need to be had, but there is too much talking and that is what is going on."
+
+[https://www.youtube.com/watch?v=D88sdCnVNqs&t=5s](https://www.youtube.com/watch?v=D88sdCnVNqs&t=5s)
+
+<small>[Clip it](presserclips://clip?v=D88sdCnVNqs&t=5&q=1) · [Send to Slack](presserclips://clip?v=D88sdCnVNqs&t=5&q=1&slack=1)</small>
+
+**2. James Harden — "hopefully we can come out with some fire and that translates to a really good win" — James Harden on the need for immediate team improvement** [01:08](https://www.youtube.com/watch?v=D88sdCnVNqs&t=68s)
+
+James Harden: "Hopefully something changes next game. Hopefully we can come out with some fire and that translates to a really good win at home and then carry over into racking up some wins. I think we don't worry about the overall record. I think we just focus on playing well for a quarter and then compound it to another quarter and then just doing it because there is times where we are playing well and then there is times where we just let go of the rope and tonight was one of those times."
+
+[https://www.youtube.com/watch?v=D88sdCnVNqs&t=68s](https://www.youtube.com/watch?v=D88sdCnVNqs&t=68s)
+
+<small>[Clip it](presserclips://clip?v=D88sdCnVNqs&t=68&q=2) · [Send to Slack](presserclips://clip?v=D88sdCnVNqs&t=68&q=2&slack=1)</small>
+
+**3. Evan Mobley — "we got to be better all around, better defensively, better starting the game off, offensively as well" — Evan Mobley on the need for better all-around execution** [02:46](https://www.youtube.com/watch?v=D88sdCnVNqs&t=166s)
+
+Evan Mobley: "We got to be better all around, better defensively, better starting the game off, offensively as well, making easy ones. Yeah, just all around."
+
+[https://www.youtube.com/watch?v=D88sdCnVNqs&t=166s](https://www.youtube.com/watch?v=D88sdCnVNqs&t=166s)
+
+<small>[Clip it](presserclips://clip?v=D88sdCnVNqs&t=166&q=3) · [Send to Slack](presserclips://clip?v=D88sdCnVNqs&t=166&q=3&slack=1)</small>
+
+**4. Evan Mobley — "we're better than that, we all know we're better than that" — Evan Mobley on the team's need to overcome recent losses** [03:39](https://www.youtube.com/watch?v=D88sdCnVNqs&t=219s)
+
+Evan Mobley: "We're better than that, we all know we're better than that. So we got to come together and figure it out. That can't be happening."
+
+[https://www.youtube.com/watch?v=D88sdCnVNqs&t=219s](https://www.youtube.com/watch?v=D88sdCnVNqs&t=219s)
+
+<small>[Clip it](presserclips://clip?v=D88sdCnVNqs&t=219&q=4) · [Send to Slack](presserclips://clip?v=D88sdCnVNqs&t=219&q=4&slack=1)</small>
+
+**5. Evan Mobley — "confidence shouldn't really waver, I know mine doesn't" — Evan Mobley on maintaining team confidence despite poor results** [04:00](https://www.youtube.com/watch?v=D88sdCnVNqs&t=240s)
+
+Evan Mobley: "Confidence shouldn't really waver, I know mine doesn't. I know a lot of us on the team it doesn't waver. We all know that we're way better than this and what we've been showing and we all know that we're capable of doing a lot more. We did it last year, so we all know we can. It's just we got to come out and do it and figure out how we're going to do it every single night."
+
+[https://www.youtube.com/watch?v=D88sdCnVNqs&t=240s](https://www.youtube.com/watch?v=D88sdCnVNqs&t=240s)
+
+<small>[Clip it](presserclips://clip?v=D88sdCnVNqs&t=240&q=5) · [Send to Slack](presserclips://clip?v=D88sdCnVNqs&t=240&q=5&slack=1)</small>
+
+---
+
 ## Postgame Interviews | Dec. 10, 2026 | LA Clippers — *LA Clippers*
 
 Source: [https://www.youtube.com/watch?v=U6YPwGiVtRg](https://www.youtube.com/watch?v=U6YPwGiVtRg)
@@ -271,6 +331,56 @@ Bones Hyland: "I feel like it just came down to better defense. I feel like I ha
 [https://www.youtube.com/watch?v=U6YPwGiVtRg&t=451s](https://www.youtube.com/watch?v=U6YPwGiVtRg&t=451s)
 
 <small>[Clip it](presserclips://clip?v=U6YPwGiVtRg&t=451&q=11) · [Send to Slack](presserclips://clip?v=U6YPwGiVtRg&t=451&q=11&slack=1)</small>
+
+---
+
+## Houston Rockets Postgame: Ime Udoka talks Kevin Durant’s Big Night — *Houston Rockets*
+
+Source: [https://www.youtube.com/watch?v=YIj75RFjfM0](https://www.youtube.com/watch?v=YIj75RFjfM0)
+
+_Speakers identified: Ime Udoka_
+
+**1. Ime Udoka — "He's gotten off to some really hot starts this year and more often than not when that happens" — Ime Udoka on Kevin Durant's aggressive start and offensive impact** [00:05](https://www.youtube.com/watch?v=YIj75RFjfM0&t=5s)
+
+Ime Udoka: "It's aggressiveness. He's making shots. He's gotten off to some really hot starts this year and more often than not when that happens, we're going to ride him that quarter. I love the guys sharing the ball, him being aggressive looking for a shot, and then when the doubles or hits came, he got off the ball and that's reflective in our assist numbers."
+
+[https://www.youtube.com/watch?v=YIj75RFjfM0&t=5s](https://www.youtube.com/watch?v=YIj75RFjfM0&t=5s)
+
+**2. Ime Udoka — "I've kind of ran him nine minutes usually, but whenever he does have one, I'll run him the quarter" — Ime Udoka on his rotation strategy for Kevin Durant** [00:32](https://www.youtube.com/watch?v=YIj75RFjfM0&t=32s)
+
+Ime Udoka: "I've kind of ran him nine minutes usually, but whenever he does have one, I'll run him the quarter. We had a discussion last week and he likes playing the quarter, so we've been going with that a little bit more lately."
+
+[https://www.youtube.com/watch?v=YIj75RFjfM0&t=32s](https://www.youtube.com/watch?v=YIj75RFjfM0&t=32s)
+
+**3. Ime Udoka — "Kevin, you can plug him in with any lineup and he's going to do what he does" — Ime Udoka on Kevin Durant's versatility and Steven Adams' impact** [00:48](https://www.youtube.com/watch?v=YIj75RFjfM0&t=48s)
+
+Ime Udoka: "Kevin, you can plug him in with any lineup and he's going to do what he does and keep the group afloat regardless. Just a different look with Steven. Alpi is obviously a post threat and what Alpi does is another triple-double, but Steven is one of the best screen setters, frees up guys on and off ball, extra possessions on offensive rebounds. You saw some of those kick-outs for Kevin."
+
+[https://www.youtube.com/watch?v=YIj75RFjfM0&t=48s](https://www.youtube.com/watch?v=YIj75RFjfM0&t=48s)
+
+**4. Ime Udoka — "We challenged guys to come back a better player and he's done that" — Ime Udoka on Tari Eason's development and defensive versatility** [01:17](https://www.youtube.com/watch?v=YIj75RFjfM0&t=77s)
+
+Ime Udoka: "Overall, everything. We challenged guys to come back a better player and he's done that. His recognition of reads and touching the paint, making some really nice passes is good. He's always going to be disruptive and do what he does instinctually, but his shot is falling and he's being aggressive hunting that. If he's not getting that shot, he's slashing, getting offensive rebounds, and being a menace on defense."
+
+[https://www.youtube.com/watch?v=YIj75RFjfM0&t=77s](https://www.youtube.com/watch?v=YIj75RFjfM0&t=77s)
+
+**5. Ime Udoka — "Great vision, great patience, not rushing the score against some smaller defenders" — Ime Udoka on Alperen Sengun's passing and patience against double teams** [01:55](https://www.youtube.com/watch?v=YIj75RFjfM0&t=115s)
+
+Ime Udoka: "Great vision, great patience, not rushing the score against some smaller defenders. They cross-match quite a bit and we know if Lopez isn't on him, they're going to bring the double eventually. So he baited them at times, kind of that last play with Kevin to get him wide open three, but kind of took what the game gave him. He wasn't extra aggressive offensively, was very patient and made the right play."
+
+[https://www.youtube.com/watch?v=YIj75RFjfM0&t=115s](https://www.youtube.com/watch?v=YIj75RFjfM0&t=115s)
+
+**6. Ime Udoka — "We want him to be who he is and he's adaptable to all the lineups" — Ime Udoka on Kevin Durant's role adjustment within the team** [02:37](https://www.youtube.com/watch?v=YIj75RFjfM0&t=157s)
+
+Ime Udoka: "We want him to be who he is and he's adaptable to all the lineups and how we're playing. Like I talked about in depth how reliant we were on him last year and a lot of isolation, a lot of him in pick and roll where we can move them all around the place now and off ball, on ball with Fred back out there and just a scoring threat everywhere on the court. You can't really zero in on him as easily as last year due to that."
+
+[https://www.youtube.com/watch?v=YIj75RFjfM0&t=157s](https://www.youtube.com/watch?v=YIj75RFjfM0&t=157s)
+
+**7. Ime Udoka — "We're not relying on threes like a lot of other teams" — Ime Udoka on the team's three-point shooting and offensive balance** [03:25](https://www.youtube.com/watch?v=YIj75RFjfM0&t=205s)
+
+Ime Udoka: "We're shooting our best percentage, so you want to get more reps up, but I think we have really good mid-range guys as well and good post-up isolation threats. We're not relying on threes like a lot of other teams, but specifically transition, kick-outs off offensive rebounds, and on those double teams we want to get them up and not pass up those shots for a tougher two."
+
+[https://www.youtube.com/watch?v=YIj75RFjfM0&t=205s](https://www.youtube.com/watch?v=YIj75RFjfM0&t=205s)
 
 ---
 
