@@ -1,0 +1,416 @@
+{
+  "video_title": "Lakers vs Jazz | Postgame Interviews x Highlights: December 10, 2026",
+  "speakers_seen": [
+    "JJ Redick",
+    "Walker Kessler",
+    "Austin Reaves",
+    "Jake Laravia",
+    "Quentin Grimes"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "JJ Redick",
+      "timestamp": "00:32",
+      "summary_phrase": "JJ Redick on the team's failure to execute in the final seconds",
+      "names_mentioned": [],
+      "excerpt": "ultimately when you're playing that game in the last 30 seconds, you got to make your free throws.",
+      "quote": "Did some good things to execute and did some really poor things to execute. Ultimately when you're playing that game in the last 30 seconds, which a lot of teams do, you got to make your free throws.",
+      "text_blocks": [],
+      "start_seconds": 32,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JJ Redick on the Lakers late game struggles: Did some good things to execute and did some really poor things to execute. Ultimately when you are playing that game in the last 30 seconds, you got to make your free throws.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL",
+          "UTA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick discusses the team's failure to execute during the final seconds of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "01:43",
+      "summary_phrase": "JJ Redick confirms Matas Buzelis is the team's primary inbounder",
+      "names_mentioned": [
+        "Matas Buzelis"
+      ],
+      "excerpt": "Matas is going to be the inbounder. There's no one else to do it.",
+      "quote": "Matas is going to be the inbounder. There's no one else to do it.",
+      "text_blocks": [],
+      "start_seconds": 103,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "JJ Redick confirms Matas Buzelis is the team primary inbounder: Matas is going to be the inbounder. There is no one else to do it.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Matas Buzelis"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick confirms that Matas Buzelis is designated as the team's primary inbounder.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Walker Kessler",
+      "timestamp": "02:49",
+      "summary_phrase": "Walker Kessler on the team's missed opportunities and late-game execution",
+      "names_mentioned": [
+        "JJ Redick"
+      ],
+      "excerpt": "we did everything we had to to be in the game. We just missed threes, missed free throws.",
+      "quote": "JJ made the point. We did everything we had to to be in the game. We just missed threes, missed a lot of free throws obviously. We've won games with the last-minute shot, so it's basketball and he had a tough shot. He's a good player and hit a good shot.",
+      "text_blocks": [],
+      "start_seconds": 169,
+      "end_seconds": 189,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Walker Kessler on the loss to the Lakers: We did everything we had to to be in the game. We just missed threes, missed a lot of free throws obviously. We have won games with the last minute shot, so it is basketball.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Walker Kessler reflects on the team's missed shots and late-game execution against the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Walker Kessler",
+      "timestamp": "03:27",
+      "summary_phrase": "Walker Kessler on his need for continued aggression and defensive rim deterrence",
+      "names_mentioned": [],
+      "excerpt": "continue aggression towards the basket, continued rim deterrent on the defensive side, whether that's blocking shots.",
+      "quote": "Continue aggression towards the basket, continued rim deterrent on the defensive side, whether that's blocking shots or just being in the right spot at the right time. Just playing with more quicker movements in the small little moments. I've got a lot of improvement in a lot of ways, but it's part of basketball. It's why I love this game, you can always get better.",
+      "text_blocks": [],
+      "start_seconds": 207,
+      "end_seconds": 232,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Walker Kessler on his development: Continue aggression towards the basket, continued rim deterrent on the defensive side. I have got a lot of improvement in a lot of ways, but it is part of basketball.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Walker Kessler discusses his personal need for continued aggression and defensive rim protection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Austin Reaves",
+      "timestamp": "08:38",
+      "summary_phrase": "Austin Reaves on the team's defensive inconsistency throughout the game",
+      "names_mentioned": [],
+      "excerpt": "we had some stretches that we were good defensively and we had some stretches where we were bad.",
+      "quote": "We had some stretches that we were good defensively and we had some stretches where we were bad. Look, and cleaned it up.",
+      "text_blocks": [],
+      "start_seconds": 518,
+      "end_seconds": 527,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Austin Reaves on the defensive effort: We had some stretches that we were good defensively and we had some stretches where we were bad. Look, and cleaned it up.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves comments on the team's inconsistent defensive performance throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Austin Reaves",
+      "timestamp": "09:09",
+      "summary_phrase": "Austin Reaves on the reality of an 82-game season and moving forward",
+      "names_mentioned": [],
+      "excerpt": "we play 82 games. You want to win them all. Unfortunately, that's not going to happen.",
+      "quote": "We play 82 games. You want to win them all. Unfortunately, that's not going to happen. It's never been done. You really want to win games you should have won, and that was tonight. We didn't. The sun will come up tomorrow and we move forward.",
+      "text_blocks": [],
+      "start_seconds": 549,
+      "end_seconds": 567,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Austin Reaves on the 82 game grind: You want to win them all. Unfortunately, that is not going to happen. It is never been done. You really want to win games you should have won, and that was tonight. The sun will come up tomorrow.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves discusses the reality of the 82-game season after a difficult loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Austin Reaves",
+      "timestamp": "09:49",
+      "summary_phrase": "Austin Reaves on the frustration of high turnover counts",
+      "names_mentioned": [],
+      "excerpt": "it's frustrating. I think we forced 25 turnovers and I've been on the other end of having 25 turnovers.",
+      "quote": "It's frustrating. I think we forced 25 turnovers and I've been on the other end of having 25 turnovers and it's hard to win those games. So they did it.",
+      "text_blocks": [],
+      "start_seconds": 589,
+      "end_seconds": 601,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Austin Reaves on the turnover battle: It is frustrating. I think we forced 25 turnovers and I have been on the other end of having 25 turnovers and it is hard to win those games. So they did it.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Austin Reaves expresses frustration regarding the high number of turnovers in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jake Laravia",
+      "timestamp": "10:30",
+      "summary_phrase": "Jake Laravia on the team's need to improve at closing out games",
+      "names_mentioned": [],
+      "excerpt": "we just got to be better at closing out games and getting to finish.",
+      "quote": "We've been in this situation before this season and this same situation has happened before. We just got to be better at closing out games and getting to finish.",
+      "text_blocks": [],
+      "start_seconds": 630,
+      "end_seconds": 641,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jake Laravia on the team closing issues: We have been in this situation before this season and this same situation has happened before. We just got to be better at closing out games and getting to finish.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Jake Laravia discusses the team's need to improve at closing out games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jake Laravia",
+      "timestamp": "12:00",
+      "summary_phrase": "Jake Laravia on avoiding complacency when holding a double-digit lead",
+      "names_mentioned": [],
+      "excerpt": "it just all comes down to not being complacent when you're up.",
+      "quote": "It just all comes down to not being complacent when you're up. You go up 16 in the third and 18 or whatever it was and you sit back and you kind of relax a little bit. We've been in the situation too many times, so we just got to be better at not getting complacent and keeping our foot on the gas and finishing out the game.",
+      "text_blocks": [],
+      "start_seconds": 720,
+      "end_seconds": 746,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jake Laravia on blowing leads: It comes down to not being complacent when you are up. You go up 16 in the third and you sit back and you kind of relax a little bit. We have been in the situation too many times.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Jake Laravia explains the need to avoid complacency when holding a double-digit lead.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Quentin Grimes",
+      "timestamp": "13:05",
+      "summary_phrase": "Quentin Grimes on the team's need to improve late-game execution",
+      "names_mentioned": [],
+      "excerpt": "we had an 18 point lead and it kind of walked it down a little bit.",
+      "quote": "We had an 18 point lead and it kind of walked it down a little bit. We just got to be better with the ball, better as a team in those situations when the team is kind of making a run like that. So we just got to get back, we got practice tomorrow, watch film on it and see we can get better at as a team for sure.",
+      "text_blocks": [],
+      "start_seconds": 785,
+      "end_seconds": 812,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quentin Grimes on the 18 point lead collapse: We had an 18 point lead and it kind of walked it down a little bit. We just got to be better with the ball, better as a team in those situations when the team is kind of making a run.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Quentin Grimes discusses the team's need to improve late-game execution after losing an 18-point lead.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Quentin Grimes",
+      "timestamp": "13:34",
+      "summary_phrase": "Quentin Grimes on the team's need to support LeBron James' leadership",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "he's been big anytime LeBron stepped out. He always steps up.",
+      "quote": "He's been big anytime LeBron stepped out. He always steps up and I feel like we got to just give him, be better as a team on making collectively they kind of help him with that support. We know we can't fill LeBron's shoes, one guy, and I feel like collectively as a team, we put ourselves in a good position to win the game and just didn't execute late game for sure.",
+      "text_blocks": [],
+      "start_seconds": 814,
+      "end_seconds": 842,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Quentin Grimes on supporting LeBron James: We know we cannot fill LeBron shoes, one guy, and I feel like collectively as a team, we put ourselves in a good position to win the game and just did not execute late game for sure.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LeBron James"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Quentin Grimes discusses the team's responsibility to provide collective support for LeBron James.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Quentin Grimes",
+      "timestamp": "15:02",
+      "summary_phrase": "Quentin Grimes on the team's need to match intensity in the fourth quarter",
+      "names_mentioned": [],
+      "excerpt": "the fourth quarter is a different kind of game in the sense from the first three quarters.",
+      "quote": "The fourth quarter is a different kind of game in the sense from the first three quarters. It's a different pace in the game and that fourth quarter, everybody is a little more locked in, a little more detail-oriented. I feel like that's where we got to be better at because teams are going to be playing super hard, they want to win the game as well. So that fourth quarter is a different kind of game in the sense from the first three quarters, so we have to know we have to match that energy from those guys, those teams that are coming out and trying to build, come back from a lead that we've already built.",
+      "text_blocks": [],
+      "start_seconds": 902,
+      "end_seconds": 947,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quentin Grimes on fourth quarter intensity: The fourth quarter is a different kind of game. It is a different pace in the game and that fourth quarter, everybody is a little more locked in, a little more detail oriented.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Quentin Grimes explains the need to match the intensity of opponents during the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Quentin Grimes",
+      "timestamp": "17:14",
+      "summary_phrase": "Quentin Grimes on Carson Cooper's positive impact despite limited minutes",
+      "names_mentioned": [
+        "Carson Cooper"
+      ],
+      "excerpt": "he's been great for a guy that hasn't even got a lot of reps.",
+      "quote": "He's been great for a guy that hasn't even got a lot of reps because we haven't been able to practice as much with his games. So good for him to come in and kind of have a positive impact on the game, even though it may not show up on the box score, it's been huge for us.",
+      "text_blocks": [],
+      "start_seconds": 1034,
+      "end_seconds": 1057,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Quentin Grimes on Carson Cooper: He has been great for a guy that has not even got a lot of reps. Good for him to come in and kind of have a positive impact on the game, even though it may not show up on the box score.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Carson Cooper"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Quentin Grimes praises the positive impact of Carson Cooper despite his limited playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "i0E7HE5xs1w",
+  "url": "https://www.youtube.com/watch?v=i0E7HE5xs1w",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-11T07:47:07Z",
+  "duration_seconds": 1059,
+  "processed_at": "2026-12-11T08:56:53Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
