@@ -1,0 +1,276 @@
+{
+  "video_title": "Mike Woodson acclimating to new coaching role with Kings | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:24",
+      "summary_phrase": "Mike Woodson emphasizes player responsibility in securing a win",
+      "names_mentioned": [],
+      "excerpt": "It is not about me. It is about the players. They need a win.",
+      "quote": "It is not about me. It is about the players. They need a win. I am along for the ride, trying to get them to understand it is okay to win, and losing is not acceptable. I am anxious, excited, and hopefully we can get one tonight for these guys.",
+      "text_blocks": [],
+      "start_seconds": 24,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson on his new role with the Kings: It is not about me. It is about the players. They need a win. I am along for the ride, trying to get them to understand it is okay to win, and losing is not acceptable.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses his mindset and goals as he takes over coaching duties for the Sacramento Kings.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:06",
+      "summary_phrase": "Mike Woodson views player positions as interchangeable in modern NBA",
+      "names_mentioned": [
+        "Keegan",
+        "Dray"
+      ],
+      "excerpt": "I really do not look at positions because these guys are all interchangeable when they are out.",
+      "quote": "I really do not look at positions because these guys are all interchangeable when they are out on the floor. The league in general, twos, threes, and ones pretty much all do the same thing, and some fours. I thought the second half of the Denver game, Keegan did some things in terms of shooting the ball and moving without it, and got shots that way. He and Dray had one of his better games across the board in terms of rebounding a little bit and putting the ball in the hole. We are going to need those two, Keegan and Dray, to score the ball.",
+      "text_blocks": [],
+      "start_seconds": 66,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson on modern NBA positions: I really do not look at positions because these guys are all interchangeable when they are out on the floor. The league in general, twos, threes, and ones pretty much all do the same thing.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keegan Murray",
+          "Draymond Green"
+        ],
+        "teams": [
+          "SAC",
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson explains his philosophy on player positions and highlights the recent performance of Keegan Murray and Draymond Green.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:52",
+      "summary_phrase": "Mike Woodson on the necessity of developing young players",
+      "names_mentioned": [
+        "Sharps",
+        "Max",
+        "Dylan"
+      ],
+      "excerpt": "They are still a big piece to the puzzle. I mean, we got to develop them.",
+      "quote": "They are still a big piece to the puzzle. I mean, we got to develop them. I made the statement when I got the job about the veterans needing to do their job. These young men are still trying to figure out a lot of things on and off the floor, and they are going to make mistakes because they have not played in the NBA that long. I need the veterans to help more in that area when they are out on the floor, talking to them and giving them some directions in terms of their play. We still got to develop those young men; they are the future of our team.",
+      "text_blocks": [],
+      "start_seconds": 172,
+      "end_seconds": 215,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson on developing young players: They are still a big piece to the puzzle. I need the veterans to help more in that area when they are out on the floor, talking to them and giving them some directions in terms of their play.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the importance of veteran leadership in the development of the team's younger players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Woodson",
+      "timestamp": "04:09",
+      "summary_phrase": "Mike Woodson prioritizes defensive improvement and ball movement",
+      "names_mentioned": [
+        "Acuff"
+      ],
+      "excerpt": "We got to get better from a defensive standpoint and guarding the ball.",
+      "quote": "We have added a few things, but it is still, and this is no knock against what we have done in the past, we got to enhance what we have done, but we got to get better from a defensive standpoint and guarding the ball, being in gaps, and getting back in transition and rebounding the ball. All those things play a major role in winning basketball games. Your offense come and go. We got to get better ball movement, and where we are not depending on Acuff to have to always make all the plays offensively.",
+      "text_blocks": [],
+      "start_seconds": 249,
+      "end_seconds": 286,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson on the Kings offense: We got to get better ball movement, and where we are not depending on Acuff to have to always make all the plays offensively.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ace Bailey"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson outlines his priorities for improving the team's defensive intensity and offensive ball movement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Woodson",
+      "timestamp": "05:37",
+      "summary_phrase": "Mike Woodson identifies key defensive areas for improvement",
+      "names_mentioned": [],
+      "excerpt": "Transition buckets was a huge, keeping them out of the paint is going to be huge tonight.",
+      "quote": "Transition buckets was a huge, keeping them out of the paint is going to be huge tonight, and then rebounding. I thought we rebounded the ball well against them. And then guarding off the bounce individually. I mean, we got to guard two, three dribbles. It cannot just be blow-bys and now we are scrambling to stop the ball and now they are spreading it for threes or making layups, man. We got to protect the paint, though, play in to get out.",
+      "text_blocks": [],
+      "start_seconds": 337,
+      "end_seconds": 369,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson on defensive priorities: We got to guard two, three dribbles. It cannot just be blow-bys and now we are scrambling to stop the ball and now they are spreading it for threes or making layups.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson identifies specific defensive focus areas including transition defense and protecting the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mike Woodson",
+      "timestamp": "06:28",
+      "summary_phrase": "Mike Woodson reflects on taking over the coaching role",
+      "names_mentioned": [
+        "Doug",
+        "Scott",
+        "Dan Tony"
+      ],
+      "excerpt": "I did not come here to be the head coach, I came here to support Doug and Scott.",
+      "quote": "This is new for me. I did not come here to be the head coach, I came here to support Doug and Scott and try to do my job. But this is the ugly part of this business when coaches get fired and somebody has got to take over. This is the first time I have experienced it because in New York, Dan Tony stepped away himself and they asked me if I would take the job and I did. But this has been tough, you know, because Doug and I have become very close. I did not know Doug prior to coming here, man, and he treated me and my wife and my family beautifully. I just hate to see what happened, but I am here now and I got to try to fix it. That is my job.",
+      "text_blocks": [],
+      "start_seconds": 388,
+      "end_seconds": 442,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "Mike Woodson on taking over after the coaching change: This is the ugly part of this business when coaches get fired. I did not come here to be the head coach. I just hate to see what happened, but I am here now and I got to try to fix it.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Doug Christie"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson reflects on the difficulty of taking over as head coach following the firing of his colleague Doug Christie.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mike Woodson",
+      "timestamp": "08:05",
+      "summary_phrase": "Mike Woodson focuses on team performance over fan reception",
+      "names_mentioned": [],
+      "excerpt": "It is about these players that wear the uniform, and I am just trying to get them.",
+      "quote": "Again, this is not about me. I mean, this fan base, again, I said it the other day, 41 years ago I was here, man, and this fan base has not changed a lick. They come out, they try to support, they want to see good basketball, and they want to win, and I get it. It is about these players that wear the uniform, and I am just trying to get them to understand that and understand that they got good people in their corner rooting them on, and they just got to play harder and try to muster up some wins.",
+      "text_blocks": [],
+      "start_seconds": 485,
+      "end_seconds": 525,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Mike Woodson on the Sacramento fan base: 41 years ago I was here, man, and this fan base has not changed a lick. They come out, they try to support, they want to see good basketball, and they want to win, and I get it.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the support of the Sacramento fan base and his focus on the players' performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Mike Woodson",
+      "timestamp": "08:41",
+      "summary_phrase": "Mike Woodson aims to instill discipline and hard play",
+      "names_mentioned": [
+        "Bill Smith",
+        "Cotton Fitz Simmons",
+        "Bobby Knight",
+        "Red Holzman",
+        "Larry Brown"
+      ],
+      "excerpt": "I just want to bring discipline and guys understanding organization and playing hard.",
+      "quote": "You can name a lot of them, Red Holzman, Larry Brown, it is a lot of wonderful coaches that I played for. I just want to bring discipline and guys understanding organization and playing hard. I mean, that is a big part of it. If I can get these guys to understand that we are not playing hard enough, I got to push them to play harder and be more disciplined about their approach. I am so anxious to get to the game because we have had three really good practices, so I just want to see if the carryover happens for our team and that equates to a win. That is what it is all about.",
+      "text_blocks": [],
+      "start_seconds": 521,
+      "end_seconds": 566,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson on his coaching philosophy: I just want to bring discipline and guys understanding organization and playing hard. If I can get these guys to understand that we are not playing hard enough, I got to push them to play harder.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson explains his desire to instill discipline and hard work into the team following recent practices.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "_iHypAqbRL8",
+  "url": "https://www.youtube.com/watch?v=_iHypAqbRL8",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-11T02:08:54Z",
+  "duration_seconds": 594,
+  "processed_at": "2026-12-11T08:03:01Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

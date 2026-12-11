@@ -1,0 +1,609 @@
+{
+  "video_title": "Mike Woodson, Kings break down comeback win vs. Timberwolves | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson",
+    "Keegan Murray",
+    "Darius Acuff Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:43",
+      "summary_phrase": "Mike Woodson on the team's defensive turnaround in the fourth quarter",
+      "names_mentioned": [],
+      "excerpt": "I thought our defense really came to life. We had been playing pretty decent defense.",
+      "quote": "We were down, I think 13 with 5:40 on the clock. We had nowhere to go but up. I thought our defense really came to life. We had been playing pretty decent defense. As you hold this team to 106 points, you are doing a pretty good job defensively. There is just a lot of things we still got to clean up, but I thought in that five-minute mark our defense really got good and we got stops, got the rebounding, and we were able to push the ball and get a few buckets.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mike Woodson on the Kings defensive turnaround vs the Timberwolves: We had nowhere to go but up. I thought our defense really came to life.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the team's defensive effort during the fourth quarter comeback victory against the Timberwolves.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "lBNV-kLxRRQ",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:30",
+      "summary_phrase": "Mike Woodson on the team's total effort and offensive needs",
+      "names_mentioned": [],
+      "excerpt": "I still got to help them offensively. We had a lot of dry spells within this game.",
+      "quote": "I thought it was a total team effort. I thought it was carryover from when we started this journey five days ago in practice. Our practices have been pretty competitive and been good. I have been able to get a few things in, but I still got to help them offensively. We had a lot of dry spells within this game and I got to help them in that regard, but I thought for the most part we competed for 48 minutes and that means a lot.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson admits he still has work to do on the offensive end: We had a lot of dry spells within this game and I got to help them in that regard.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson reflects on the team's competitive practices and the need for offensive improvement.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "lBNV-kLxRRQ",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "03:34",
+      "summary_phrase": "Mike Woodson on his coaching philosophy and demanding accountability",
+      "names_mentioned": [
+        "Larry Brown"
+      ],
+      "excerpt": "Sometimes you just got to be straightforward. I want the same thing that these guys want.",
+      "quote": "I have learned from some of the best, the Larry Browns. I have worked for a lot of great coaches and sometimes you just got to be straightforward. There is no disrespect or anything like that. I want the same thing that these guys want. I want to win. Sometimes it is demanding, but you got to know when to be demanding and you got to know when to pat them on the butt too, and that is what good coaches do.",
+      "text_blocks": [],
+      "start_seconds": 214,
+      "end_seconds": 246,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Mike Woodson on his coaching style: Sometimes you just got to be straightforward. You got to know when to be demanding and you got to know when to pat them on the butt too.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson explains his coaching philosophy regarding accountability and demanding effort from his players.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "lBNV-kLxRRQ",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Woodson",
+      "timestamp": "04:43",
+      "summary_phrase": "Mike Woodson on the expected roles of Zach and Monk",
+      "names_mentioned": [
+        "Zach",
+        "Monk",
+        "Acuff"
+      ],
+      "excerpt": "You get Zach back, that is what he is supposed to do. Monk can score the ball.",
+      "quote": "When you look at our roster, they are supposed to do that. You get Zach back, that is what he is supposed to do. He is supposed to score the ball. Monk can score the ball. I just got to put them in the best position possible to help us score the basketball, but it is not just scoring. They got to compete on the other end too because those positions are played at a high level and I got to have them competing at a high level when it comes to that.",
+      "text_blocks": [],
+      "start_seconds": 283,
+      "end_seconds": 319,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mike Woodson on Zach and Monk: They are supposed to score the ball. I just got to put them in the best position possible to help us score the basketball.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach",
+          "Monk"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson discusses the expected scoring and defensive roles for Zach and Monk.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "lBNV-kLxRRQ",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Keegan Murray",
+      "timestamp": "06:08",
+      "summary_phrase": "Keegan Murray on the impact of recent intense practices",
+      "names_mentioned": [],
+      "excerpt": "We had three tough long practices and I think those have kind of helped us.",
+      "quote": "We had three tough long practices and I think those have kind of helped us figure out our chemistry, figure out what we are doing on both sides of the ball. I feel like today we played almost a complete game of what we are trying to do.",
+      "text_blocks": [],
+      "start_seconds": 368,
+      "end_seconds": 386,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Keegan Murray credits three tough long practices for the team's improved chemistry and performance today.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Keegan Murray credits recent intense practices for helping the team improve their chemistry and execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Keegan Murray",
+      "timestamp": "06:49",
+      "summary_phrase": "Keegan Murray on finding his offensive rhythm",
+      "names_mentioned": [],
+      "excerpt": "I have kind of found a little bit of a rhythm just where I am supposed to be.",
+      "quote": "To start the season I was trying to figure out where I was offensively, what kind of role I was playing on this team. For me, I have kind of found a little bit of a rhythm just where I am supposed to be, where my shots are going to be and things like that. So I feel like right now I have a lot of confidence in my game and I am just trying to continue to move forward and continue to progress with that.",
+      "text_blocks": [],
+      "start_seconds": 409,
+      "end_seconds": 442,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Keegan Murray on finding his offensive rhythm: I have kind of found a little bit of a rhythm just where I am supposed to be, where my shots are going to be and things like that.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Keegan Murray describes finding his offensive rhythm and confidence after a slow start to the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Keegan Murray",
+      "timestamp": "08:03",
+      "summary_phrase": "Keegan Murray on the importance of team communication",
+      "names_mentioned": [],
+      "excerpt": "The guys on the bench have been really good at telling the guys on the court.",
+      "quote": "It is just continuing to talk to each other, that is the biggest thing. The guys on the bench have been really good at telling the guys on the court what they are seeing, because they see a different game than we do. So I feel like that communication has been really good and I think just overall we are just trying to be more connected as a team and look like a basketball team and I think today was a good example of that.",
+      "text_blocks": [],
+      "start_seconds": 483,
+      "end_seconds": 516,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Keegan Murray says the biggest key for the Kings right now is continuing to talk to each other and staying connected as a team.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Keegan Murray emphasizes the importance of communication between players on the court and the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Keegan Murray",
+      "timestamp": "09:04",
+      "summary_phrase": "Keegan Murray on Mike Woodson's old-school coaching style",
+      "names_mentioned": [
+        "Woody"
+      ],
+      "excerpt": "Woody is an old-school coach so he likes those games where it is in the 90s.",
+      "quote": "Woody is an old-school coach so he likes those games where it is in the 90s, it is in the low hundreds, things like that. He is confident in our group that we can win those type of games.",
+      "text_blocks": [],
+      "start_seconds": 544,
+      "end_seconds": 559,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Keegan Murray on Mike Woodson: Woody is an old-school coach so he likes those games where it is in the 90s, it is in the low hundreds.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike Woodson"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Keegan Murray discusses Mike Woodson's old-school coaching style and his preference for lower-scoring games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Keegan Murray",
+      "timestamp": "09:49",
+      "summary_phrase": "Keegan Murray on the focus of recent practices",
+      "names_mentioned": [
+        "Woody"
+      ],
+      "excerpt": "It is a lot of fundamentals, a lot of going over our offense, going over our defense.",
+      "quote": "It is a lot of fundamentals, a lot of going over our offense, going over our defense, a lot of talking through things, a lot of player-on-player stuff and things like that. So I think that is just good. Obviously not every team needs that kind of stuff, but for us and where we are at in this state of the season, I think that is something that we needed and Woody has been able to provide that.",
+      "text_blocks": [],
+      "start_seconds": 589,
+      "end_seconds": 619,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Keegan Murray says the team needed the recent focus on fundamentals and player-on-player drills.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike Woodson"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Keegan Murray details the focus on fundamentals and player-on-player drills during recent practices led by Mike Woodson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "12:31",
+      "summary_phrase": "Darius Acuff Jr. on his fourth-quarter performance",
+      "names_mentioned": [],
+      "excerpt": "Just staying with it, not panicking, just trying to stay in kill mode.",
+      "quote": "Just staying with it, not panicking, just trying to stay in kill mode. I knew I was going to at some point find a rhythm. I think I was just rushing into most of my shots and that was the reason I was missing bad. I just had to pick it up in the fourth and come out with the win for real.",
+      "text_blocks": [],
+      "start_seconds": 751,
+      "end_seconds": 775,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Darius Acuff Jr on his fourth quarter surge: I was just rushing into most of my shots. I just had to pick it up in the fourth and come out with the win for real.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Darius Acuff Jr. explains his mindset during the fourth quarter after struggling with his shot earlier in the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "2DsoKd9YC_0",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "13:05",
+      "summary_phrase": "Darius Acuff Jr. on the importance of having two-way players",
+      "names_mentioned": [],
+      "excerpt": "They both talented and they both two-way players. They going to give you effort on defensive end.",
+      "quote": "I try to look for them a lot because they both talented and they both two-way players. They going to give you effort on defensive end and they going to come down, they can get a bucket too. So it is great to have two guys like that, both around the 6'6 to 6'8 range. It makes it easier for the whole team, so it was definitely great to see them do that.",
+      "text_blocks": [],
+      "start_seconds": 785,
+      "end_seconds": 813,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darius Acuff Jr praises his teammates: It is great to have two guys like that. It makes it easier for the whole team.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darius Acuff Jr. praises the versatility of his teammates who contribute on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "2DsoKd9YC_0",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "14:27",
+      "summary_phrase": "Darius Acuff Jr. on the team's defensive execution",
+      "names_mentioned": [],
+      "excerpt": "I think it was good. I think we executed the game plan, you know, great.",
+      "quote": "I think it was good. I think we executed the game plan, you know, great. Like I said, paying attention to scout is important to know what they going to do on the offensive end. I think, you know, we we went out there and our game plan worked a little bit. We had a couple mistakes of course, that is going to happen, but I think as a unit we had a great defensive game.",
+      "text_blocks": [],
+      "start_seconds": 867,
+      "end_seconds": 896,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darius Acuff Jr on the defensive effort: We executed the game plan great. We had a couple mistakes of course, but I think as a unit we had a great defensive game.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Darius Acuff Jr. evaluates the team's defensive execution and adherence to the scouting report.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "2DsoKd9YC_0",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "15:21",
+      "summary_phrase": "Darius Acuff Jr. on the importance of rebounding",
+      "names_mentioned": [],
+      "excerpt": "It was important. They was crashing today, so we had to go in there and help.",
+      "quote": "It was important. They was crashing today, so we had to go in there and help a little bit. They got a couple free throw offensive rebounds and we never want that. So just going in there and helping out a little bit, sticking your nose in there is always important for sure.",
+      "text_blocks": [],
+      "start_seconds": 921,
+      "end_seconds": 941,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Darius Acuff Jr on the importance of rebounding: Sticking your nose in there is always important for sure.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Darius Acuff Jr. highlights the importance of crashing the boards to prevent second-chance opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "16:43",
+      "summary_phrase": "Darius Acuff Jr. on the benefits of extra practice time",
+      "names_mentioned": [
+        "Woody"
+      ],
+      "excerpt": "It was great. We had a couple days off, so it was great. Woody was pushing us.",
+      "quote": "It was great. We had a couple days off, so it was great. Woody was pushing us hard and, you know, he expects a lot from us and we just got to go out there and do it for him because he wants to win and we all want to win. So it was great, you know, to practice. We practiced hard, we competed, we worked on a couple defensive drills, a couple offensive drills and just cleaned some stuff up.",
+      "text_blocks": [],
+      "start_seconds": 1003,
+      "end_seconds": 1034,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darius Acuff Jr on the team's recent practice intensity: Woody was pushing us hard and you know he expects a lot from us.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike Woodson"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Darius Acuff Jr. discusses the benefits of recent practice time and Mike Woodson's high expectations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "18:13",
+      "summary_phrase": "Darius Acuff Jr. on building chemistry with Max",
+      "names_mentioned": [
+        "Max"
+      ],
+      "excerpt": "We built a lot of chemistry in the summertime for sure. He was the first person I saw.",
+      "quote": "We built a lot of chemistry in the summertime for sure. He was the first person I saw when I came for my draft workout, he was at the dinner. So, you know, we built chemistry from the start and it is great. He got a great touch, you know, he is smart, he is always communicating, he reads the game, he watches film and he works. So when you got all that as a player, he got a special future coming for sure and I am excited to build with him.",
+      "text_blocks": [],
+      "start_seconds": 1093,
+      "end_seconds": 1128,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Darius Acuff Jr on building chemistry with Max: He got a great touch, he is smart, he is always communicating. He got a special future coming for sure.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Max"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darius Acuff Jr. describes building chemistry with Max since the draft process.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "2DsoKd9YC_0",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "19:07",
+      "summary_phrase": "Darius Acuff Jr. on the feeling of winning a close game",
+      "names_mentioned": [],
+      "excerpt": "It feels great, man. It is even better when you come out with a win.",
+      "quote": "It feels great, man. It is even better when you come out with a win. None of it matters if you lose, so just to come out with the win, that is the best part. It is a great, great day, a great win and I am glad we came out with it.",
+      "text_blocks": [],
+      "start_seconds": 1147,
+      "end_seconds": 1167,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Darius Acuff Jr on the win: It feels great, man. None of it matters if you lose, so just to come out with the win, that is the best part.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Darius Acuff Jr. expresses the importance of securing a win in a close game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "19:35",
+      "summary_phrase": "Darius Acuff Jr. on his mentality during a slow start",
+      "names_mentioned": [],
+      "excerpt": "Just keep going, just staying in mode, staying in kill the whole game.",
+      "quote": "Just keep going, just staying in mode, staying in kill the whole game. Don't let no shot, you know, dwell on my my whole performance because you never know what can happen. I stayed with it, stayed in the game and I pulled through for my teammates and they pulled through for me, so we came out with the win.",
+      "text_blocks": [],
+      "start_seconds": 1175,
+      "end_seconds": 1198,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Darius Acuff Jr on his mentality: Just keep going, just staying in mode, staying in kill the whole game. Don't let no shot dwell on my performance.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darius Acuff Jr. reflects on maintaining a consistent mentality throughout the game to support his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "TZg6mhp_PbM",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "19:59",
+      "summary_phrase": "Darius Acuff Jr. on the team's defensive focus",
+      "names_mentioned": [],
+      "excerpt": "I would probably say focusing on the scout, knowing what they going to do and executing.",
+      "quote": "I would probably say focusing on the scout, knowing what they going to do and coming out here and executing it a little bit. We messed up some schemes of course, you going to do that this 48 minutes, but I think we had a lot more, you know, great stuff on the defensive end that translated to our offense in the late game. Just paying attention to the scout, listening to the coaches and, you know, we had a great game plan and we came out with the win.",
+      "text_blocks": [],
+      "start_seconds": 1199,
+      "end_seconds": 1234,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darius Acuff Jr on the defensive focus: We had a lot more great stuff on the defensive end that translated to our offense in the late game.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Darius Acuff Jr. credits the team's defensive focus and execution for fueling their late-game offense.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "TZg6mhp_PbM",
+        "rank": 2
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "zfdDy7mLqn8",
+  "url": "https://www.youtube.com/watch?v=zfdDy7mLqn8",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-11T07:18:23Z",
+  "duration_seconds": 1297,
+  "processed_at": "2026-12-11T08:02:31Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

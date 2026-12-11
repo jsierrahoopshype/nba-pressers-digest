@@ -1,0 +1,257 @@
+{
+  "video_title": "LIVE: Pelicans vs. Nets Postgame Interviews 12/10/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "01:13",
+      "summary_phrase": "Pelicans' turnover and rebounding performance against the Nets",
+      "names_mentioned": [],
+      "excerpt": "we did a great job of turning them over 23 times for 25 points",
+      "quote": "They had more possessions. We did a great job of turning them over 23 times for 25 points, so we gave ourselves a chance there. 15 offensive rebounds, one too many, two too many in general. Being able to get our guards in there flying in there to help rebound because there was a battle down there for our bigs.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the Pelicans defensive effort against the Nets: We did a great job of turning them over 23 times for 25 points, so we gave ourselves a chance there.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Pelicans head coach Jamahl Mosley discusses the team's rebounding and turnover performance in the postgame press conference following the loss to the Nets.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "sMoE6EcE_gA",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "01:32",
+      "summary_phrase": "The critical late-game jump ball and subsequent Nets three-pointer",
+      "names_mentioned": [
+        "Herb"
+      ],
+      "excerpt": "I call in timeout, they don't get it, they hit a big time three",
+      "quote": "Us being able to come up with that last 50-50 ball was big. I thought jump ball, I call in timeout, they don't get it, they hit a big time three that that was a big play in the game.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 92,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley reflects on the late game sequence: Us being able to come up with that last 50-50 ball was big. I thought jump ball, I call in timeout, they don't get it, they hit a big time three.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley reflects on a critical late-game jump ball and the subsequent three-pointer made by the Nets.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "sMoE6EcE_gA",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "01:46",
+      "summary_phrase": "Coaching frustration regarding late-game timeout communication",
+      "names_mentioned": [
+        "Herb"
+      ],
+      "excerpt": "I'm standing next to him screaming timeout, timeout, timeout with no possessions",
+      "quote": "At worst a jump ball, but I'm standing next to him screaming timeout, timeout, timeout with no possessions and I think Herb was actually calling timeout as well. I guess they didn't see it and so now that's a big time three that they hit. Worst case scenario it is a jump ball, but they come out with a big three that gives them that opportunity.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 106,
+      "end_seconds": 131,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Jamahl Mosley expresses frustration with the officiating regarding a late game timeout: I am standing next to him screaming timeout, timeout, timeout with no possessions and I think Herb was actually calling timeout as well.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Herb Jones"
+        ],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jamahl Mosley expresses frustration regarding a missed timeout call by the officials during the final moments of the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "sMoE6EcE_gA",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "02:17",
+      "summary_phrase": "Addressing the team's physical play and foul calls",
+      "names_mentioned": [
+        "Z",
+        "J Green"
+      ],
+      "excerpt": "him getting knocked off his path is still a foul regardless of his size",
+      "quote": "We've said this before, I don't mind physicality. I don't, I really, really don't. We've shot 28 free throws so it's hard to say a lot of those things, but again Z getting downhill, him getting knocked off his path is still a foul regardless of his size, regardless of his physical stature. He's getting knocked off his path. I thought there was a few plays down the stretch that J Green goes downhill, gets knocked into the stanchions, he's out of bounds. Again, this is the pathway and he's not creating the contact, they're coming into him so that's why he's getting knocked off his path.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 137,
+      "end_seconds": 178,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on the physicality of the game: Z getting downhill, him getting knocked off his path is still a foul regardless of his size, regardless of his physical stature.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson",
+          "Jalen Green"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley addresses the officiating regarding the physicality and foul calls involving Zion Williamson and Jalen Green.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "sMoE6EcE_gA",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "03:19",
+      "summary_phrase": "Assessing the current level of play from Z",
+      "names_mentioned": [
+        "Z",
+        "Sham",
+        "Randy"
+      ],
+      "excerpt": "I think he's playing with a level of confidence, a belief in what he's been",
+      "quote": "I think he's playing with a level of confidence, a belief in what he's been the work he's put in with Sham and Randy and his teammates trusting him and believing what he's capable of doing and I think he's showing that. He's stepping in, the ball is in his hands, making the right decision, making the right play.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 199,
+      "end_seconds": 222,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on the recent play of Z: I think he is playing with a level of confidence, a belief in the work he has put in and his teammates trusting him and believing what he is capable of doing.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley praises Zion Williamson for his recent level of confidence and decision-making on the court.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "sMoE6EcE_gA",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "04:15",
+      "summary_phrase": "Focusing on rebounding margins and small details for improvement",
+      "names_mentioned": [
+        "MPJ",
+        "Daron Sharp",
+        "Danny Wolf"
+      ],
+      "excerpt": "you focus on the margins. What are the small things and the small details",
+      "quote": "You focus on the margins. What are the small things and the small details that we can continue to get better at? Tonight it happened to be the rebounding battle. We got to have somebody with more than six rebounds. I think that's just big. They had MPJ gets 13 rebounds, Daron Sharp gets 12, 13 rebounds, Danny Wolf gets 12 rebounds. We've got to have guys be able to step in there and get big rebounds and that's not just on the bigs, that's on our guards to fly in there to help.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 255,
+      "end_seconds": 291,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the rebounding battle: We have got to have somebody with more than six rebounds. That is not just on the bigs, that is on our guards to fly in there to help.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Michael Porter Jr.",
+          "Day'Ron Sharpe",
+          "Danny Wolf"
+        ],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley emphasizes the need for better rebounding efforts from the entire team after the Nets dominated the glass.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "sMoE6EcE_gA",
+        "rank": 6
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "W4ux0FUTfgI",
+  "url": "https://www.youtube.com/watch?v=W4ux0FUTfgI",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-11T03:35:11Z",
+  "duration_seconds": 374,
+  "processed_at": "2026-12-11T08:02:34Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false
+}

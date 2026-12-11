@@ -1,0 +1,392 @@
+{
+  "video_title": "Full Denver Nuggets Postgame Media Availability vs. GSW 🎙",
+  "speakers_seen": [
+    "Coach Adelman",
+    "Jamal Murray",
+    "Nikola Jokic",
+    "Demar Derozan"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Adelman",
+      "timestamp": "00:04",
+      "summary_phrase": "Coach Adelman on Golden State's pace and Steph Curry's impact",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "Steph found people behind our defense which leads to rotations and mistakes and on top of that he made shots.",
+      "quote": "I just thought their pace was much better than ours. They got behind us in the paint, which sometimes is going to happen with Steph, he's a unique player. We gave them both in the second half. Steph found people behind our defense which leads to rotations and mistakes and on top of that he made shots, which is a growing process for some of the young guys that are out there. Guys have to understand it's a different kind of switching against him. You've got to make him drive with the basket. We didn't do that well enough, we didn't do anything well enough tonight.",
+      "start_seconds": 4,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Coach Adelman on the Nuggets defensive struggles against Steph Curry: You have to make him drive with the basket. We did not do that well enough tonight.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "DEN",
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Adelman discusses the defensive challenges of containing Stephen Curry and the Warriors' pace.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Adelman",
+      "timestamp": "01:10",
+      "summary_phrase": "Coach Adelman on defensive rebounding struggles against Golden State",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "It's guys crashing from the top of the key and you have to win that battle.",
+      "quote": "It's a competition. The shot goes up, we talked about it, watch film on it. It's guys crashing from the top of the key and you have to win that battle and understand that you're in rotations with Steph sometimes, so it's not going to be your man that you're going to block out. We talked about that, I thought we failed at it at multiple times where we had really good possessions defensively, made them take a bad shot, and then you give them an extra possession. It's a backbreaker, it happened multiple times when they were on runs.",
+      "start_seconds": 70,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 1,
+      "social_post": "Coach Adelman on defensive rebounding: It is a competition. You have to win that battle and understand that you are in rotations with Steph sometimes, so it is not going to be your man that you are going to block out.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "DEN",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Coach Adelman explains the team's failure to secure defensive rebounds against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Adelman",
+      "timestamp": "02:56",
+      "summary_phrase": "Coach Adelman on defensive perimeter breakdown against Warriors",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "We're not running these guys off. There's only a few people you'd run off the three-point line.",
+      "quote": "I think it's closing to touch, we talk about it all the time. We're not running these guys off. There's only a few people you'd run off the three-point line in an NBA game. You don't want driving and kick to be everywhere, but I didn't think we were physical enough on the catch. Guys were hoping they're going to miss with the contest. The contest doesn't matter to an NBA player unless it's a very unique contest like a Steph. So as a team, just closing out appropriately better, it's on film, it's got to be better. You can't give up drives to the paint, you give up the paint and you can't give up threes and rhythm.",
+      "start_seconds": 176,
+      "end_seconds": 222,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 1,
+      "social_post": "Coach Adelman on perimeter defense: I did not think we were physical enough on the catch. Guys were hoping they were going to miss with the contest. The contest does not matter to an NBA player unless it is a very unique contest like a Steph.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "DEN",
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Adelman critiques the team's lack of physicality and poor perimeter defensive execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Coach Adelman",
+      "timestamp": "03:50",
+      "summary_phrase": "Coach Adelman on team frustration and reaction to adversity",
+      "names_mentioned": [],
+      "excerpt": "The challenge for us is our reaction to negativity. Things have gone really well for us.",
+      "quote": "The problem is that everybody is very frustrated. It's been such an up and down season and I think the challenge for us is our reaction to negativity. Things have gone really well for us for a long time where we could just flow with the game and the game would come to us, and that's not the case right now. You have to fight through that mentally as a team. It's not a lack of engagement with our guys, I think it's just understanding that it's a different kind of year and how you mentally prepare yourself for these games and understand that when they go on a run, it can't be hanging your head and go away from each other.",
+      "start_seconds": 230,
+      "end_seconds": 277,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Coach Adelman on the Nuggets season: The problem is that everybody is very frustrated. It has been such an up and down season and I think the challenge for us is our reaction to negativity.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Coach Adelman addresses the team's mental struggle and frustration during a difficult season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamal Murray",
+      "timestamp": "05:00",
+      "summary_phrase": "Jamal Murray on Golden State's rhythm and bench performance",
+      "names_mentioned": [],
+      "excerpt": "I don't think they got into rhythm way too quick. We had one really good stint with the bench unit.",
+      "quote": "I don't think they got into rhythm way too quick. We had one really good stint with the bench unit, just with a lot of ball pressure and getting into guys and you could feel them struggling to find the offense. They were turning it over and we weren't scoring as well, but I felt like that was the way we had to play to kind of stay in the game. As soon as we let that off, they're in rhythm, they're flowing, they started making cuts and getting easy shots.",
+      "start_seconds": 300,
+      "end_seconds": 335,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamal Murray on the Nuggets bench unit: We had one really good stint with the bench unit, just with a lot of ball pressure and getting into guys and you could feel them struggling to find the offense.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamal Murray analyzes the bench unit's performance and the Warriors' ability to find offensive rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamal Murray",
+      "timestamp": "06:19",
+      "summary_phrase": "Jamal Murray on rebounding struggles and long shots",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "Long shots, long rebounds. Even if we got four guys in the paint, that ball goes out.",
+      "quote": "Long shots, long rebounds. Even if we got four guys in the paint, that ball goes out. I missed one, I remember it just went over my head. Moments like that they come back, Steph Curry threes, those ones really hurt. I just feel like our defensive intensity, not intensity but pressure, lacked once we took that off and then on top of not making shots, it kind of went down from there.",
+      "start_seconds": 379,
+      "end_seconds": 407,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamal Murray on long rebounds: Even if we got four guys in the paint, that ball goes out. I missed one, I remember it just went over my head. Moments like that they come back, Steph Curry threes, those ones really hurt.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "DEN",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Jamal Murray discusses how defensive lapses and missed shots contributed to the loss against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Nikola Jokic",
+      "timestamp": "09:10",
+      "summary_phrase": "Nikola Jokic on team performance and second unit impact",
+      "names_mentioned": [],
+      "excerpt": "Our second unit was definitely saved us in that second quarter. They played really good.",
+      "quote": "I think even in the first half they controlled the game. We made them turn the ball over a bunch of times, but I think they were the one who were controlling the game. Our second unit was definitely saved us in that second quarter. They played really good, they brought energy and they were fighting. I think we had a lead in one moment, but they played really good.",
+      "start_seconds": 550,
+      "end_seconds": 577,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Nikola Jokic on the Nuggets second unit: Our second unit definitely saved us in that second quarter. They played really good, they brought energy and they were fighting.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nikola Jokic reflects on the game flow and the positive impact of the Nuggets' second unit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Nikola Jokic",
+      "timestamp": "10:09",
+      "summary_phrase": "Nikola Jokic on DeMar DeRozan's calming presence",
+      "names_mentioned": [
+        "DeMar DeRozan"
+      ],
+      "excerpt": "He is definitely calming us out there and giving us another version.",
+      "quote": "Sometimes people just see him as a player, if he scored, if he doesn't score. But I think he is definitely calming us out there and giving us another version.",
+      "start_seconds": 609,
+      "end_seconds": 621,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Nikola Jokic on DeMar DeRozan: Sometimes people just see him as a player, if he scored, if he does not score. But I think he is definitely calming us out there and giving us another version.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "DeMar DeRozan"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nikola Jokic praises DeMar DeRozan for the calming influence he provides on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Nikola Jokic",
+      "timestamp": "11:48",
+      "summary_phrase": "Nikola Jokic on team frustration and personal responsibility",
+      "names_mentioned": [],
+      "excerpt": "I think I'm not a loser. I think we need to find a way to be better.",
+      "quote": "I think it's not just me, I think it's everybody. I think I'm not a loser. I think we need to find a way to be better. I don't know how or when because we are talking since the beginning of the season, we need to find a way and we still don't find a way. But it starts with me, obviously. I always say that, it starts with me. I need to be much better than I was today in the beginning of the season.",
+      "start_seconds": 708,
+      "end_seconds": 741,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 8,
+      "social_post": "Nikola Jokic on the Nuggets struggles: I think I am not a loser. I think we need to find a way to be better. It starts with me, obviously. I always say that, it starts with me.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic takes personal responsibility for the team's ongoing struggles and inability to find consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Demar Derozan",
+      "timestamp": "13:10",
+      "summary_phrase": "Demar Derozan on team rhythm and defensive physicality",
+      "names_mentioned": [],
+      "excerpt": "We let them get a rhythm. Team like that, you get them any type of rhythm, they're going to run away.",
+      "quote": "We let them get a rhythm. I think first half we did a good job kind of mixing it up, making it difficult on them, not really letting them get in a rhythm. Second half, team like that, you get them any type of rhythm, they're going to run away with it. We wasn't physical, we let it get away from us early.",
+      "start_seconds": 790,
+      "end_seconds": 814,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Demar DeRozan on the loss to the Warriors: We let them get a rhythm. Second half, team like that, you get them any type of rhythm, they are going to run away with it. We was not physical, we let it get away from us early.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "DeMar DeRozan explains how the team allowed the Warriors to establish a rhythm in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Demar Derozan",
+      "timestamp": "13:33",
+      "summary_phrase": "Demar Derozan on defending the Warriors' pace",
+      "names_mentioned": [],
+      "excerpt": "You got to be aware of the shots you take, being aggressive, so they don't get out and play.",
+      "quote": "You got to be aware of the shots you take, being aggressive, so they don't get out and play in a rhythm in transition. Then we got to muck it up, we got to be more physical, we got to slow them down, put hands on them, make everything difficult.",
+      "start_seconds": 813,
+      "end_seconds": 832,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Demar DeRozan on defensive strategy: We got to muck it up, we got to be more physical, we got to slow them down, put hands on them, make everything difficult.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "DeMar DeRozan outlines the need for increased physicality to slow down the Warriors' transition game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Demar Derozan",
+      "timestamp": "14:43",
+      "summary_phrase": "Demar Derozan on collective defensive effort against Steph Curry",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "It's not just one person. We got to know personnel, we got to understand plays.",
+      "quote": "It's not just one person. We got to know personnel, we got to understand plays, we got to understand what they're looking for. We got to kind of make them do other things other than get to their strengths. It's a difficult task when you're playing against the greatest shooter in the world, the gravity he carries when he has the ball, they're well coached, so it's tough, but it's a collective thing that we got to do.",
+      "start_seconds": 883,
+      "end_seconds": 913,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Demar DeRozan on defending Steph Curry: It is a difficult task when you are playing against the greatest shooter in the world, the gravity he carries when he has the ball, it is a collective thing that we got to do.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "DEN",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "DeMar DeRozan emphasizes the collective defensive effort required to guard Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "a3QL9lUh7Pc",
+  "url": "https://www.youtube.com/watch?v=a3QL9lUh7Pc",
+  "channel_team": "Denver Nuggets",
+  "published": "2026-12-11T07:13:24Z",
+  "duration_seconds": 916,
+  "processed_at": "2026-12-11T08:03:45Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false
+}

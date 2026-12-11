@@ -1,0 +1,244 @@
+{
+  "video_title": "Joe Mazzulla PRESSES Reporter About Shakespeare Knowledge 😂 | NBA Cup Final Media Day",
+  "speakers_seen": [
+    "Joe Mazzulla"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "00:12",
+      "summary_phrase": "Joe Mazzulla on Oscar Robertson's legacy and free agency impact",
+      "names_mentioned": [
+        "Oscar Robertson"
+      ],
+      "excerpt": "People forget the role he had in free agency and just creating the path for what these guys have today.",
+      "quote": "They are unveiling a statue to Oscar Robertson over at his high school as we speak and honoring him tonight. People forget the role he had in free agency and just creating the path for what these guys have today. Do you ever stop to think about the fact that this guy's legacy is as good as probably anybody's ever been involved in the game?",
+      "start_seconds": 12,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Joe Mazzulla reflects on Oscar Robertson's legacy and his role in creating the path for modern free agency.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Oscar Robertson"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla discusses the legacy of Oscar Robertson and his contributions to NBA free agency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "00:41",
+      "summary_phrase": "Joe Mazzulla on the importance of honoring NBA legends",
+      "names_mentioned": [
+        "Michael Jordan",
+        "Russell Westbrook"
+      ],
+      "excerpt": "In order to appreciate where we are now, you have to appreciate the people that have come before you.",
+      "quote": "When I think of triple-doubles, it's the first name that I think of. I also believe he went back-to-back in college. At the end of the day, yes, in order to appreciate where we are now, you have to appreciate the people that have come before you. You kind of saw that too with Michael Jordan donating money to the Players Association and paying it forward to the game. We are where we are because of the people that have come before us. That's why the league is still around, that's why the opportunity to go after things is still around. When you think of triple-doubles, I think of him and Russell Westbrook. You have to have a little gratitude for the people that have paved the way.",
+      "start_seconds": 41,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla emphasizes the importance of gratitude for NBA legends like Oscar Robertson who paved the way for today's game.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Oscar Robertson",
+          "Michael Jordan",
+          "Russell Westbrook"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla reflects on the importance of honoring NBA legends and the historical figures who paved the way for current players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "02:09",
+      "summary_phrase": "Joe Mazzulla on maintaining team focus during losing stretches",
+      "names_mentioned": [],
+      "excerpt": "I want to see how we respond to this, who are we on the other side of this?",
+      "quote": "I want to see how we respond to this. How can we to this, what's next? That to me is always the test. I want to see how we respond to this, who are we on the other side of this? In the present moment, it can seem as if if you're winning, you can seem as if you're on top of the world, and if you're losing, you can seem as if you're in the depths of hell. In reality, it's just where you are. It's who you become on the other side of that. You can't be distracted by either one. There was clear communication and understanding about are we playing good basketball or are we not. You can win and play really shitty basketball. You can lose and play good basketball.",
+      "start_seconds": 129,
+      "end_seconds": 181,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Joe Mazzulla on team focus during losing streaks: You can win and play really shitty basketball or you can lose and play good basketball.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla explains his philosophy on team focus and how to maintain perspective during winning or losing streaks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "04:03",
+      "summary_phrase": "Joe Mazzulla on the unique atmosphere of the NBA Cup",
+      "names_mentioned": [],
+      "excerpt": "You can't simulate what the quarterfinals, semis, and what this is going to be, the pool play.",
+      "quote": "You have to notice the differences of the staffing and the people that operate. You walk into the team hotel in a regular season game and there's not 25 Letterman's jackets with big ass trophies on them, and then you walk into this one and there is. You can't simulate what the quarterfinals, semis, and what this is going to be, the pool play. You have to be able to think proactively and say this is what it's going to feel like. We didn't come into the season saying we wanted to get to this point, we came in saying we want to win every single game. If we can win every single game, you look up and now you're there.",
+      "start_seconds": 243,
+      "end_seconds": 290,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla on the NBA Cup atmosphere: You have to be able to think proactively and say this is what it is going to feel like.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla shares his observations on the unique atmosphere and preparation required for the NBA Cup tournament.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "06:12",
+      "summary_phrase": "Joe Mazzulla on using books to build team connections",
+      "names_mentioned": [],
+      "excerpt": "This just gives you an opportunity to build a different connection with the guys.",
+      "quote": "This just gives you an opportunity to build a different connection with the guys. Trying not to just build a basketball connection with them, it's one piece of it. If you can just open up your experiences, open up your perspectives, try to build a different connection with the guys and have understanding what they are, a good conversation starter can obviously learn something about yourself and other people. We're trying to do it in different ways, sometimes books, sometimes it's just conversations.",
+      "start_seconds": 372,
+      "end_seconds": 404,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Joe Mazzulla explains his unique approach to team building: Sometimes we use books, sometimes it is just conversations to build a different connection.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla discusses his methods for building deeper personal connections with his players beyond basketball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "06:40",
+      "summary_phrase": "Joe Mazzulla on the importance of perspective and Shakespeare",
+      "names_mentioned": [],
+      "excerpt": "Nothing is good or bad, thinking makes it so.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Did you not read Hamlet?"
+        },
+        {
+          "speaker": "Joe Mazzulla",
+          "text": "Scene two, act two. Nothing is good or bad, thinking makes it so. I told you we went over this the other day. It's who we need to be on the other side of that. I can tell you as a coach, on the playing yesterday, I was preparing that question of who do we want to be on the other side of Saturday morning at 10:00 AM. Regardless of what the result is, we have a constant chance to define the small identities that you're trying to create as a team throughout the season."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Joe Mazzulla"
+      ],
+      "reporter_split": true,
+      "start_seconds": 400,
+      "end_seconds": 438,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 9,
+      "social_post": "Joe Mazzulla quizzes a reporter on Shakespeare: Did you not read Hamlet? Nothing is good or bad, thinking makes it so.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla references Shakespeare while discussing team identity and mindset with a reporter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "08:30",
+      "summary_phrase": "Joe Mazzulla on Stefan Castle's shooting and defensive strategy",
+      "names_mentioned": [
+        "Stefan Castle"
+      ],
+      "excerpt": "The first line of defense is your offense, and you have to play high-level efficient offense.",
+      "quote": "When you play against great teams, there's always a cost-benefit analysis of what you're willing to live with, what you're willing to take away. You have to start with the controllables before you get into the things that are less uncontrollable. To me, it starts with the 15 free throws that we gave them and the transition defense off of our live ball turnovers. You can't defend them if you're not going to control those things. The first line of defense is your offense, and you have to play high-level efficient offense, and that's the beginning of defending them.",
+      "start_seconds": 510,
+      "end_seconds": 548,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla on defensive strategy: The first line of defense is your offense, and you have to play high level efficient offense.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephon Castle"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Joe Mazzulla analyzes defensive strategy and the importance of controlling turnovers and free throws against high-level opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media day",
+  "format": "ytq-1",
+  "video_id": "Mt8cu7Wzbe8",
+  "url": "https://www.youtube.com/watch?v=Mt8cu7Wzbe8",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-10T20:33:46Z",
+  "duration_seconds": 598,
+  "processed_at": "2026-12-11T08:04:21Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

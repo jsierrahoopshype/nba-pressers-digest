@@ -1,0 +1,204 @@
+{
+  "video_title": "Victor Wembanyama on Competing in the NBA Cup Championship",
+  "speakers_seen": [
+    "Victor Wembanyama",
+    "Tim Reynolds",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "00:31",
+      "summary_phrase": "Victor Wembanyama on his motivation to play in the NBA Cup",
+      "names_mentioned": [],
+      "excerpt": "I love basketball. I love competing at the highest level.",
+      "quote": "Because I love basketball. It's right when you put it like this, maybe 85 more games, it's kind of scary, but one game at a time and this game matters, you know. I love basketball. I love competing at the highest level and I feel like I also want the staff and the two ways and the players to get the cup money as well.",
+      "text_blocks": [],
+      "start_seconds": 31,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Victor Wembanyama says he wants to play in the NBA Cup because he wants the staff and the two way players to get the cup money",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama explains his motivation for playing in the NBA Cup during a media availability session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "01:41",
+      "summary_phrase": "Victor Wembanyama confirms his intention to play every game",
+      "names_mentioned": [],
+      "excerpt": "I intend to play every game in my career.",
+      "quote": "I intend to play every game in my career, so yeah.",
+      "text_blocks": [],
+      "start_seconds": 101,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Victor Wembanyama on his availability moving forward: I intend to play every game in my career",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama states his intention to play in every game throughout his NBA career.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "02:45",
+      "summary_phrase": "Victor Wembanyama on his personal approach to Spurs culture",
+      "names_mentioned": [],
+      "excerpt": "I love maximizing the performance in this aspect.",
+      "quote": "On a personal level, there are a lot of things at the level of the performance that are important to me, and notably a lot of things that make the bridge between all the scientists, all the nerds, the people who know their subject on the tip of the fingers, whether it's physical, mental, statistics, and what happens on the terrain and the coaches. I like to democratize certain processes and I really like to make the voice of these people heard because there are a lot at the Spurs, but their voice doesn't weigh necessarily a lot all the time. And for me, these are subjects that interest me, and I like maximizing the performance in this aspect.",
+      "verbatim_original_language": "À côté très personnel, il y a beaucoup de choses au niveau de la perf qui me tiennent à cœur, qui sont très importantes pour moi et notamment beaucoup de choses qui font le pont entre tous les scientifiques, tous les nerds, les gens qui connaissent leur sujet sur le bout des doigts, que ce soit physique, mental, statistiques, et ce qui se passe sur le terrain et les coachs. Et quand même, je veux porter ma propre touche. J'aime vraiment faire valoir la voix de ces gens-là parce qu'il y en a beaucoup aux Spurs, mais leur voix ne pèse pas forcément beaucoup tout le temps. Et moi, c'est des sujets qui m'intéressent et j'aime maximiser la performance dans cet aspect-là.",
+      "text_blocks": [],
+      "start_seconds": 165,
+      "end_seconds": 211,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama discusses his interest in bridging the gap between the Spurs coaching staff and the team scientists and statisticians to maximize performance",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama discusses his interest in integrating scientific and analytical processes into the team's performance culture.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "04:46",
+      "summary_phrase": "Victor Wembanyama on Jeremy Sochan's development and role",
+      "names_mentioned": [
+        "Jeremy Sochan"
+      ],
+      "excerpt": "I think he's still trying to figure out how to what kind of identity he wants to offer us.",
+      "quote": "I'm eager to find out. I feel like he hasn't had all of his opportunity yet, you know, he's going to get more of it. And I've seen, I've competed against him for a few months during the summer. I've seen how he works, you know, and I've seen what he can do, how he can impact the game. I think he's still trying to figure out how to what kind of identity he wants to offer us, but I'm really eager to find out. I think he fits with this group.",
+      "text_blocks": [],
+      "start_seconds": 286,
+      "end_seconds": 321,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Victor Wembanyama says he is eager to see Jeremy Sochan's development this season and believes he fits well with the current group",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jeremy Sochan"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama shares his thoughts on Jeremy Sochan's development and his fit within the Spurs roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "05:25",
+      "summary_phrase": "Victor Wembanyama on the impact of Keldon Johnson's injury",
+      "names_mentioned": [
+        "Keldon Johnson"
+      ],
+      "excerpt": "It always sucks to see Keldon sidelined.",
+      "quote": "It always sucks to see Keldon sidelined. It doesn't feel right. We're going to, as he knows, you know, we're going to hold the boat for him, you know, and we're going to make it work until he gets healthy.",
+      "text_blocks": [],
+      "start_seconds": 325,
+      "end_seconds": 340,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 4,
+      "social_post": "Victor Wembanyama on Keldon Johnson being sidelined: It always sucks to see Keldon sidelined. It does not feel right. We are going to hold the boat for him until he gets healthy",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Keldon Johnson"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Victor Wembanyama reacts to Keldon Johnson being sidelined due to an injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "06:11",
+      "summary_phrase": "Victor Wembanyama on the importance of community engagement projects",
+      "names_mentioned": [],
+      "excerpt": "Everybody's goal should be to have impact that goes beyond ourselves.",
+      "quote": "It means a lot. I feel like everybody's goal should be to have impact that goes beyond ourselves. And I feel like this is a 100% positive thing for people and for the league and for the culture. So I'm really glad. Really, it's my goal to those kind of projects that they influence people in the right way and then they also develop on their own, you know, and grow on their own, and it goes beyond what I could ever do by myself.",
+      "text_blocks": [],
+      "start_seconds": 371,
+      "end_seconds": 404,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama discusses the importance of community engagement projects and his goal to have an impact that goes beyond himself",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama discusses the importance of his community engagement projects and their impact beyond basketball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "M6r8xdNNHV8",
+  "url": "https://www.youtube.com/watch?v=M6r8xdNNHV8",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-10T23:02:08Z",
+  "duration_seconds": 464,
+  "processed_at": "2026-12-11T08:04:00Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false
+}

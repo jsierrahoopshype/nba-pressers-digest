@@ -1,0 +1,258 @@
+{
+  "video_title": "Dusty May & Zaccharie Risacher | Dallas Mavericks Practice Interviews (Dec. 8)",
+  "speakers_seen": [
+    "Dusty May",
+    "Zaccharie Risacher"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "speakers": [],
+      "timestamp": "00:12",
+      "summary_phrase": "Dusty May on the team's rebounding and defensive deficiencies",
+      "names_mentioned": [],
+      "excerpt": "the margins are so small when you look at the teams that are good in this category",
+      "quote": "Sometimes when you have that deficiency, it is always a little bit of everything. The margins are so small when you look at the teams that are good in this category, it might be a 1.08 points per possession versus a 1.05. So the margins are so small. But more than anything else, when we are in rotations, we have trouble getting it. We do not play big. We do not have guys that are career big-time rebounders. There is a lot that goes into this. It has just got to be a cumulative effort where everyone has got to do a little bit more. Obviously, the enemy has a vote. These other teams are big, strong, athletic, physical too. So at times, it is a matter of will, and we have got to be more aggressive to go get them.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Dusty May says the Mavericks are struggling on the glass because they do not play big and lack career rebounders. He emphasizes it must be a cumulative effort to be more aggressive.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the team's ongoing struggles with rebounding and defensive rotations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "speakers": [],
+      "timestamp": "01:08",
+      "summary_phrase": "Dusty May on the team's expectations for Dereck Lively II",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "we are asking him to do a lot and so as a coaching staff you are always weighing",
+      "quote": "We are asking him to do a lot and so as a coaching staff you are always weighing what is the next rabbit to chase. Dereck Lively II offensive rebounding with his instincts, we just think it is a way for him to exert a little bit more energy and there will be some low-hanging fruit. Maybe that allows him to conserve in some other areas. We just think with his instincts, and we are 25th in three-point percentage shooting, there is a lot of them that are coming off that we have an opportunity to get. So we have just got to recommit to finding more possessions, especially in the shot battle.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Dusty May on Dereck Lively II: The staff is pushing him to focus on offensive rebounding instincts to create extra possessions while the team works to improve their 25th ranked three-point shooting.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May explains the coaching staff's expectations for Dereck Lively II regarding his offensive rebounding instincts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "speakers": [],
+      "timestamp": "02:27",
+      "summary_phrase": "Dusty May on the potential of Dereck Lively II and Daniel Gafford playing together",
+      "names_mentioned": [
+        "Dereck Lively II",
+        "Daniel Gafford"
+      ],
+      "excerpt": "it allows us to play guys at what their natural positions going forward are",
+      "quote": "It allows us to play guys at what their natural positions going forward are. A lot of times you are playing out of necessity at times. I think you get a better version of Daniel Gafford. One of the guys said when those two played together, you had 48 really good minutes at the five spot. And that probably allows you to have 48 really, really good minutes, productive minutes, fresh minutes at the five spot whenever that may happen. Nonetheless, it gives us a lot more lineup versatility and variability.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 147,
+      "end_seconds": 182,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Dusty May believes playing Dereck Lively II and Daniel Gafford together provides more lineup versatility and ensures the team gets 48 minutes of fresh, productive play at the five spot.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II",
+          "Daniel Gafford"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dusty May discusses the potential for playing Dereck Lively II and Daniel Gafford together to improve lineup versatility.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "speakers": [],
+      "timestamp": "03:05",
+      "summary_phrase": "Dusty May on the strengths of the Portland Trail Blazers",
+      "names_mentioned": [
+        "Clingan",
+        "Denny",
+        "Dame"
+      ],
+      "excerpt": "they play with good pace, they are athletic, they are on the glass",
+      "quote": "They play with good pace, they are athletic, they are on the glass. They are relentless, Clingan is around the basket a lot and he carves out some space. And then their wings and guards, they go with purpose and conviction on almost every shot. So they generate second looks and then Denny is having an All-Star type of season. Dame when he is healthy is back to being Dame of old. Drew Holiday looks like he is in the prime of his career again. And then they have just those guys that the point of attack defense with Tamani and Sissoko and they just got a really good blend of skill, athleticism, but most importantly, they play extremely hard.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 185,
+      "end_seconds": 231,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dusty May breaks down the Portland Trail Blazers, noting they are relentless on the glass and praising the play of Deni Avdija and the team's overall effort level.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donovan Clingan",
+          "Deni Avdija",
+          "Damian Lillard",
+          "Jrue Holiday",
+          "Toumani Camara",
+          "Ibou Badji"
+        ],
+        "teams": [
+          "DAL",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Dusty May evaluates the strengths and key players of the Portland Trail Blazers ahead of their matchup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Zaccharie Risacher",
+      "speakers": [],
+      "timestamp": "05:23",
+      "summary_phrase": "Zaccharie Risacher on the team's need for defensive connectivity",
+      "names_mentioned": [],
+      "excerpt": "we working on like being a little bit more connecting on defense",
+      "quote": "We working on like being a little bit more connecting on defense and I feel like it goes from that because when we make a stop, then we are able to run the floor and be efficient on the other end too. So I feel like that is something we we have been working on and I feel like that is something we need to work on too.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 323,
+      "end_seconds": 349,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Zaccharie Risacher says the Mavericks are focusing on defensive connectivity, noting that getting stops is the key to unlocking their transition offense.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher discusses the team's focus on improving defensive connectivity to fuel their transition offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Zaccharie Risacher",
+      "speakers": [],
+      "timestamp": "07:04",
+      "summary_phrase": "Zaccharie Risacher on the team's need for more offensive aggression",
+      "names_mentioned": [],
+      "excerpt": "being maybe a little bit more aggressive and like I said more connected on defense",
+      "quote": "Being maybe a little bit more aggressive and like I said more connected on defense. I am sure it is going to help us like on the other end too. But I feel like overall we like when we playing good and we connecting with each other, we we playing hard, I feel like we really hard to stop and it is just like training those habits.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 424,
+      "end_seconds": 450,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Zaccharie Risacher emphasizes the need for more offensive aggression and building better habits to ensure the team remains hard to stop.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher emphasizes the need for the team to play with more offensive aggression and defensive unity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Zaccharie Risacher",
+      "speakers": [],
+      "timestamp": "09:23",
+      "summary_phrase": "Zaccharie Risacher on the team's need to improve rebounding",
+      "names_mentioned": [],
+      "excerpt": "we needed to do more on the glass because that is the we got to finish plays",
+      "quote": "We needed to do more on the glass because that is the we got to finish plays. We got to finish plays and those like it is a big part of what we needed to do to improve and that is what we keep doing. We keep practicing this at practice, we keep talking about it during film session, so so it is a yeah, it is a big something that we need to work on and that is an adjustment.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 563,
+      "end_seconds": 594,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Zaccharie Risacher admits rebounding is a major point of emphasis in practice and film sessions, calling it a necessary adjustment for the team to finish plays.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher explains that the team is prioritizing rebounding and finishing defensive possessions in practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "gKfLNdjxcKs",
+  "url": "https://www.youtube.com/watch?v=gKfLNdjxcKs",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-10T16:04:53Z",
+  "duration_seconds": 623,
+  "processed_at": "2026-12-11T08:04:59Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

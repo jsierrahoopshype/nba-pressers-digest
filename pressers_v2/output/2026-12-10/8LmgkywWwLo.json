@@ -1,0 +1,200 @@
+{
+  "video_title": "Stephon Castle 2026 NBA Cup Final Interview",
+  "speakers_seen": [
+    "Stephon Castle"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Stephon Castle",
+      "timestamp": "01:16",
+      "summary_phrase": "Stephon Castle on improving his shooting through better footwork",
+      "names_mentioned": [],
+      "excerpt": "I think just honing in on my footwork really, trying to attack that with really every shot.",
+      "quote": "I think I said it before, I think just honing in on my footwork really, trying to attack that with really every shot. And just with the reps, I think just the confidence just built over time and I feel like it put me in a good spot.",
+      "text_blocks": [],
+      "start_seconds": 76,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Stephon Castle says his shooting improvement comes down to honing in on his footwork and getting consistent reps to build confidence over time.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle discusses his personal development and focus on improving his shooting mechanics through better footwork.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Stephon Castle",
+      "timestamp": "02:12",
+      "summary_phrase": "Stephon Castle on the impact of the Spurs' new three-guard lineup",
+      "names_mentioned": [],
+      "excerpt": "Obviously with our new lineup, having the three guards out there, I think just knowing I was going to be off the ball a lot more.",
+      "quote": "Obviously with our new lineup, having the three guards out there, I think just knowing I was going to be off the ball a lot more, so trying to sprint to corners, sprint to space, you know, trying to watch a lot of film on our spacing, understanding where I could get shots from. And I think when I do a good job at that, I usually get pretty good looks.",
+      "text_blocks": [],
+      "start_seconds": 132,
+      "end_seconds": 159,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Stephon Castle on the Spurs new three guard lineup: I knew I was going to be off the ball a lot more so I am trying to sprint to corners and watch film on our spacing to get better looks.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Stephon Castle explains how the Spurs' new three-guard lineup has changed his role and movement on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Stephon Castle",
+      "timestamp": "02:45",
+      "summary_phrase": "Stephon Castle on how defensive attention opens up the Spurs' offense",
+      "names_mentioned": [
+        "Dylan"
+      ],
+      "excerpt": "Teams are jumping out a lot more, shifting a lot higher, you know, running us off the line a lot more.",
+      "quote": "I definitely can feel the difference. Teams are jumping out a lot more, shifting a lot higher, you know, running us off the line a lot more. So I think just having that open up our drives and make it a lot easier. So, yeah, you can definitely see the shift in the scouting report. And I think not even for only us, but with us having Vic, I think as a roller, if we can force teams to go over, I think it makes it really tough.",
+      "text_blocks": [],
+      "start_seconds": 165,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Stephon Castle says he can feel the shift in scouting reports as teams jump out higher on the Spurs shooters which opens up driving lanes and makes things easier for Victor Wembanyama as a roller.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle describes how opposing defensive attention on the Spurs and Victor Wembanyama creates better offensive opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Stephon Castle",
+      "timestamp": "03:37",
+      "summary_phrase": "Stephon Castle on his approach to guarding Jayson Tatum",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "JT is really good, he makes a lot of tough shots, so just trying to make it as tough as consistent as I can for him.",
+      "quote": "JT is really good, he makes a lot of tough shots, so just trying to make it as tough as consistent as I can for him. And I mean obviously he is going to make some tough shots, but not getting discouraged by that and trying to force him to make some tough twos against us.",
+      "text_blocks": [],
+      "start_seconds": 217,
+      "end_seconds": 239,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Stephon Castle on guarding Jayson Tatum: He is really good and makes tough shots so the goal is to not get discouraged and just try to force him into taking tough twos.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "SAS",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle discusses his defensive strategy for guarding Jayson Tatum during the NBA Cup Final.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Stephon Castle",
+      "timestamp": "04:43",
+      "summary_phrase": "Stephon Castle on his technical focus to improve shooting comfort",
+      "names_mentioned": [],
+      "excerpt": "I think just being shot ready, you know, not letting the ball kind of catch up to me.",
+      "quote": "I think just being shot ready, you know, not letting the ball kind of catch up to me. You know, trying to work on having like early feet rather than late coming into shots. And I feel like when my rhythm and flow is going into it, I feel pretty good as a shooter.",
+      "text_blocks": [],
+      "start_seconds": 283,
+      "end_seconds": 304,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Stephon Castle says his focus is on being shot ready and having early feet rather than letting the ball catch up to him to improve his rhythm and flow as a shooter.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle elaborates on the technical adjustments he is making to his shooting rhythm and preparation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Stephon Castle",
+      "timestamp": "05:16",
+      "summary_phrase": "Stephon Castle on maintaining defensive intensity while playing offense",
+      "names_mentioned": [],
+      "excerpt": "I've been accustomed to playing that way for as long as I can remember.",
+      "quote": "I've been accustomed to playing that way for as long as I can remember. I think just as a competitor, even when I feel like my defense wasn't as good as it is now, I think just exerting as much energy as I can on that end, you know, just I feel like that's just the competitiveness in me to to play that hard. But but yeah, just not really trying to pace myself either. So I feel like it's just over time, I just got used to it.",
+      "text_blocks": [],
+      "start_seconds": 316,
+      "end_seconds": 350,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Stephon Castle on his defensive intensity: I am not really trying to pace myself. It is just the competitiveness in me to play that hard.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle explains his mindset regarding maintaining high defensive intensity while managing offensive responsibilities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "8LmgkywWwLo",
+  "url": "https://www.youtube.com/watch?v=8LmgkywWwLo",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-10T19:22:16Z",
+  "duration_seconds": 351,
+  "processed_at": "2026-12-11T08:04:30Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false
+}

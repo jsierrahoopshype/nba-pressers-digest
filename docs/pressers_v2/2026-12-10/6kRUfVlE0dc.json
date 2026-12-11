@@ -1,0 +1,29 @@
+{
+  "video_title": "BTS: Lakers Media Day Bloopers 🤣 #nba",
+  "speakers_seen": [
+    "Luka Dončić",
+    "Austin Reaves",
+    "Jarred Vanderbilt",
+    "Anthony Davis",
+    "D'Angelo Russell",
+    "Gabe Vincent",
+    "Jalen Hood-Schifino",
+    "Jaxson Hayes",
+    "Cam Reddish",
+    "Max Christie"
+  ],
+  "quotes": [],
+  "reporter_check": 2,
+  "reporter_check_source": "rules",
+  "content_type": "presser",
+  "content_type_source": "keyword: media day",
+  "format": "ytq-1",
+  "video_id": "6kRUfVlE0dc",
+  "url": "https://www.youtube.com/watch?v=6kRUfVlE0dc",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-10T23:33:25Z",
+  "duration_seconds": 67,
+  "processed_at": "2026-12-11T08:03:07Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,334 @@
+{
+  "video_title": "Shootaround Media Availability with Jared McCain | December 10, 2026 | OKC Thunder",
+  "speakers_seen": [
+    "Jared McCain",
+    "Nick Gallo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jared McCain",
+      "timestamp": "00:05",
+      "summary_phrase": "Jared McCain on the Thunder's improved execution and defensive principles",
+      "names_mentioned": [],
+      "excerpt": "our aggressiveness was good. I think our execution was there, especially since the past few games.",
+      "quote": "Our aggressiveness was good. I think our execution was there, especially since the past few games. The level was brought up, which obviously we want to win every game, but looking at our process, I think we did a good job of understanding the team we are playing, understanding defensive principles. I think we did a good job of that.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jared McCain says the Thunder are focused on improving their execution and defensive principles as they look to build consistency in their process.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain discusses the team's recent improvement in execution and defensive principles during a media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jared McCain",
+      "timestamp": "00:33",
+      "summary_phrase": "Jared McCain on the importance of ball security against Phoenix",
+      "names_mentioned": [],
+      "excerpt": "just being able to take care of the ball. We can pressure them as well.",
+      "quote": "Just being able to take care of the ball. We can pressure them as well. Just being able to get into our positions, get into our spots at a quick pace, because they do pressure the ball. So being able to just be strong, be physical, will help us for sure.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jared McCain on the keys to facing Phoenix tonight: ball security and staying physical against their pressure.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jared McCain explains the importance of ball security and physical play in preparation for an upcoming game against the Phoenix Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jared McCain",
+      "timestamp": "01:37",
+      "summary_phrase": "Jared McCain on the playmaking and versatility of his teammate",
+      "names_mentioned": [],
+      "excerpt": "him being able to make good reads and make good reads off of not knowing",
+      "quote": "Him being able to make good reads and make good reads off of not knowing if he is going to shoot it every time or if he is going to throw a lob to a guy or something, or just make the extra pass, I think that always helps, or makes the defender not know what to do, whether to close out to him too aggressive or be able to go to the next pass. But he is just a smart player. He knows what he is doing out there and even as a rookie, he knows what he is doing.",
+      "text_blocks": [],
+      "start_seconds": 97,
+      "end_seconds": 136,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jared McCain praises his teammate for his high basketball IQ and playmaking ability, noting that even as a rookie, he knows exactly what he is doing on the floor.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jared McCain praises the playmaking ability and high basketball IQ of an unnamed rookie teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jared McCain",
+      "timestamp": "02:04",
+      "summary_phrase": "Jared McCain on the Thunder's need for experience in clutch situations",
+      "names_mentioned": [],
+      "excerpt": "just being able to understand time and score situations. There are little stretches where we get lost",
+      "quote": "Just being able to understand time and score situations. There are little stretches where we get lost in times and those are the ones we got to clean up. So I don't know if it's a missing ingredient, but I think just that experience of getting these reps of these clutch times and just helping each other out. We are learning to be a team and be together, and I think that's the most important thing.",
+      "text_blocks": [],
+      "start_seconds": 124,
+      "end_seconds": 153,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jared McCain says the Thunder are still learning how to handle clutch situations and that the team needs more experience to clean up late game execution.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain discusses the need for the team to gain experience in closing out games during clutch situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jared McCain",
+      "speakers": [
+        "Nick Gallo",
+        "Jared McCain"
+      ],
+      "timestamp": "02:46",
+      "summary_phrase": "Nick Gallo and Jared McCain on the team's process-oriented culture",
+      "names_mentioned": [],
+      "excerpt": "it seems like you are just chipping away and chipping away right now.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Nick Gallo",
+          "text": "What is the experience that you guys have accumulated up to this point? What is it building inside of you guys because it seems like you are just chipping away and chipping away right now."
+        },
+        {
+          "speaker": "Jared McCain",
+          "text": "I think that's how we have to look at it. Just chipping away at just knowing the principles, knowing in these big games or close games, tight games, being able to close those gaps or extend it if we have the lead. That's what we are learning and I think that's what all this experience is going to help us and bring us all together."
+        }
+      ],
+      "start_seconds": 166,
+      "end_seconds": 204,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jared McCain on the Thunder's development: we are learning how to close gaps and extend leads in tight games by chipping away at our principles.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain reflects on how the team is learning to close out games and build chemistry through shared experience.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jared McCain",
+      "speakers": [
+        "Unidentified reporter",
+        "Jared McCain"
+      ],
+      "timestamp": "03:24",
+      "summary_phrase": "Nick Gallo and Jared McCain on the Thunder's process-driven mindset",
+      "names_mentioned": [],
+      "excerpt": "it's easy to say when you got an amazing record and the wins are always coming your way.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "This team for the last two decades has been process-oriented, not outcome-driven. How are you guys maybe internalizing that? It's easy to say when you got an amazing record and the wins are always coming your way. What does that like for you guys to really internalize and be that process-driven team right now?"
+        },
+        {
+          "speaker": "Jared McCain",
+          "text": "I think a lot of it comes down to our film and what we are looking at, what coach is showing us. Because it's not, obviously you look at the wins and losses and it's not where we want to be, but trying to be that not that outcome, the process-driven people and looking at what can we get better at, what are we doing good, what can we keep doing good stuff at. So I think a lot of it is like it's hard. That's the hardest part is when you are going through adversity is to be process-driven. But I think that's the beauty of life in general is like you get to learn from it and you get to be in that adversity and grow from it."
+        }
+      ],
+      "start_seconds": 204,
+      "end_seconds": 275,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jared McCain admits that staying process-driven is the hardest part of going through adversity, but says it is the beauty of growing as a team.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain discusses the challenge of maintaining a process-driven mindset during periods of adversity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jared McCain",
+      "timestamp": "04:32",
+      "summary_phrase": "Jared McCain on maintaining a routine during challenging times",
+      "names_mentioned": [],
+      "excerpt": "a lot of it is just like routine-based, like not changing a lot of things.",
+      "quote": "A lot of it is just like routine-based, like not changing a lot of things. There are a lot of things you can look at and be like, oh I need to fix something. But sometimes it just happens. You go through adversity in life and everything and just being able to stick to your routine and trust, trusting your faith, trusting God and whatever you stick to. And that's what I have been doing my whole life.",
+      "text_blocks": [],
+      "start_seconds": 272,
+      "end_seconds": 302,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Jared McCain on how he handles tough stretches: sticking to his routine and trusting his faith.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain explains how he relies on his personal routine and faith to navigate challenging times.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jared McCain",
+      "timestamp": "05:03",
+      "summary_phrase": "Jared McCain on the Thunder's familiarity with the Suns' physicality",
+      "names_mentioned": [],
+      "excerpt": "they pressure, they are physical, they crash the boards a lot.",
+      "quote": "Playing against them in the playoffs last year, we are very familiar. They pressure, they are physical, they crash the boards a lot. So just being able to fix those little things, whether it is boxing out, rebounding, withstanding that pressure, getting to our stuff, executing. Kind of the same principles, but with this team it's a very good team we got to be on our stuff tonight.",
+      "text_blocks": [],
+      "start_seconds": 303,
+      "end_seconds": 329,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jared McCain says the Thunder are ready for the physicality of the Suns, noting that their playoff history makes them very familiar with what to expect tonight.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jared McCain discusses the team's familiarity with the Phoenix Suns' physical style of play following their playoff series last season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jared McCain",
+      "timestamp": "05:36",
+      "summary_phrase": "Jared McCain on the Thunder's offensive execution against double teams",
+      "names_mentioned": [],
+      "excerpt": "being able to make those reads. If they are up on us, being able to make the extra pass.",
+      "quote": "It was good because we worked on that throughout the days before of if whatever they are going to do with Shai, being able to make those reads. If they are up on us, being able to make the extra pass or drive it. If they are not, being able to knock that step into it with confidence and knock it down. So I think it definitely translated and these past few days it translates for tonight.",
+      "text_blocks": [],
+      "start_seconds": 336,
+      "end_seconds": 366,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jared McCain says the team has been working specifically on how to handle double teams on Shai Gilgeous-Alexander and making the right reads.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain explains how the team has practiced making reads when opponents double-team Shai Gilgeous-Alexander.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jared McCain",
+      "timestamp": "06:18",
+      "summary_phrase": "Jared McCain on the Thunder's defensive strategy with two bigs",
+      "names_mentioned": [],
+      "excerpt": "we want to funnel them to our bigs, of course, like with really good elite rim protection.",
+      "quote": "I think just knowing when we have those two bigs out there, we can pressure the ball. We want to funnel them to our bigs, of course, like with really good elite rim protection. So I think just having that understanding of knowing who is behind us, if we are going small, being able to get back a little bit. But if those bigs are in, pressure, pressure, make them try to go finish over some seven-footers because I know it's tough for me, so it's got to be tough for a lot of people.",
+      "text_blocks": [],
+      "start_seconds": 378,
+      "end_seconds": 407,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jared McCain on the Thunder defensive strategy with two bigs: we want to pressure the ball and funnel opponents into our elite rim protection.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain describes the defensive strategy of funneling opponents toward the team's rim protectors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "7bSj0xEy9QA",
+  "url": "https://www.youtube.com/watch?v=7bSj0xEy9QA",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-10T19:04:42Z",
+  "duration_seconds": 407,
+  "processed_at": "2026-12-11T08:04:57Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false
+}

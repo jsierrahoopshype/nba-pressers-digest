@@ -1,0 +1,252 @@
+{
+  "video_title": "LIVE: Pelicans vs. Nets Pregame w/ Jamahl Mosley 12/10/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "05:44",
+      "summary_phrase": "Jamahl Mosley on the Pelicans' recent struggles against the Nets",
+      "names_mentioned": [],
+      "excerpt": "our defensive energy and focus wasn't there that game and going back and watching the film",
+      "quote": "Looking back at our last game, their size and physicality, they took advantage of that. They made a ton of shots, 23 made threes that last game, 50 points in the paint. We turned it over 16 times for 23 points. Our defensive energy and focus wasn't there that game and going back and watching the film, that was a big point that stood out.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 344,
+      "end_seconds": 369,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the Pelicans defensive energy and focus were not there in their last matchup against the Nets where they gave up 23 threes and 50 points in the paint",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley discusses the team's defensive failures in their previous game against the Brooklyn Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "06:15",
+      "summary_phrase": "Jamahl Mosley on the benefits of an extended road trip",
+      "names_mentioned": [],
+      "excerpt": "how can you continue to build that camaraderie, that chemistry, being in the hotels together",
+      "quote": "You always look at it as how can you continue to build that camaraderie, that chemistry, being in the hotels together, the bus rides, getting a practice in when we landed. I think those are big keys for us just to continue to build that continuity, especially as we add new bodies and faces, and guys coming back getting healthy.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 375,
+      "end_seconds": 398,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley believes the current road trip is a key opportunity for the Pelicans to build chemistry and continuity as they integrate new players and get guys back from injury",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains how the team uses extended road trips to build chemistry and integrate new players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "06:45",
+      "summary_phrase": "Jamahl Mosley praises the Nets' current level of play",
+      "names_mentioned": [],
+      "excerpt": "they play hard, they play extremely hard, they play with a level of toughness",
+      "quote": "They've got them playing really good basketball right now. They play hard, they play extremely hard, they play with a level of toughness. I think that's one thing that stands out the most. But the way they're sharing and moving the basketball, you got a ton of guys that are making shots, but they crash the glass aggressively and their ability to find the assist, guys are willing to step into their shot for the catch and shoot.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 405,
+      "end_seconds": 435,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley praises the Nets for their toughness and ball movement noting that they play extremely hard and are willing to share the basketball",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley praises the Brooklyn Nets for their toughness and ball movement ahead of their matchup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "07:26",
+      "summary_phrase": "Jamahl Mosley on Zion Williamson's increased offensive responsibility",
+      "names_mentioned": [
+        "Zion Williamson",
+        "Jaylen"
+      ],
+      "excerpt": "he's also been able to distribute and make the right play and make the right pass",
+      "quote": "I love it. And we go back to what his statement of wanting more responsibility, wanting more shots, wanting more touches. And with that same responsibility, he's also been able to distribute and make the right play and make the right pass, having the ball in his hands, being the facilitator. He's just looking more aggressive, not afraid of those moments, looking to take the big shot or make the right play down the stretch.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 446,
+      "end_seconds": 475,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Jamahl Mosley on Zion Williamson taking on more responsibility and touches: He is looking more aggressive and is not afraid of those moments to take the big shot or make the right play",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses Zion Williamson's increased offensive role and his development as a facilitator.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "08:10",
+      "summary_phrase": "Jamahl Mosley on Jaylen's development and comfort in the offense",
+      "names_mentioned": [
+        "Jaylen"
+      ],
+      "excerpt": "I think he's getting there. We've had two and a half practices",
+      "quote": "I think he's getting there. We've had two and a half practices and I think being able to watch the film back, seeing different lineups, different rotations, I think being able to see that on film, as well as go through it with different lineups in practice, I think he's getting more and more comfortable with different units that he'll be out there with.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 490,
+      "end_seconds": 515,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says Jaylen is getting more comfortable with different units as the team continues to work through film and practice rotations",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaylen"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jamahl Mosley evaluates the progress and comfort level of a player named Jaylen within the team's offensive rotations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "08:53",
+      "summary_phrase": "Jamahl Mosley on Day'Ron Sharpe's effectiveness and versatility",
+      "names_mentioned": [
+        "Day'Ron Sharpe",
+        "Jordi"
+      ],
+      "excerpt": "he plays hard and I've told that to all of our guys and what you know that",
+      "quote": "He plays hard and I've told that to all of our guys and what you know that to be able to be in this league, you have to play hard. He has a very good skill set, being able to pass, knock down shots in our game, being able to distribute the ball, rebounds the basketball and can guard multiple positions and he accepts that role. And I think Jordi's done a great job with him as well as the rest of these guys of being able to accept what they do and how they can do it well together.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 533,
+      "end_seconds": 571,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley highlights DayRon Sharpe for his versatility and willingness to accept his role noting that he can pass shoot rebound and guard multiple positions",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Day'Ron Sharpe"
+        ],
+        "teams": [
+          "BKN",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the skill set and versatility of Brooklyn Nets player Day'Ron Sharpe.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "09:55",
+      "summary_phrase": "Jamahl Mosley on the league-wide trend of increased player injuries",
+      "names_mentioned": [],
+      "excerpt": "the league is doing a heck of a job trying to study and find out what that looks like",
+      "quote": "The league is doing a heck of a job trying to study and find out what that looks like, whether it's the pace, whether it's the sleep, whether it's the travel, whether it's the games, the intensity, the practice time. All of those things are being looked at. I don't know if you can pinpoint one thing and say here is the reason why. It's going to have to take a lot more digging into to help find out exactly what that looks like.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 595,
+      "end_seconds": 627,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on the league wide trend of player injuries: I do not know if you can pinpoint one thing and say here is the reason why it is going to have to take a lot more digging into",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jamahl Mosley comments on the league-wide efforts to investigate the causes of increased player injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "sOUejol6si8",
+  "url": "https://www.youtube.com/watch?v=sOUejol6si8",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-10T23:09:07Z",
+  "duration_seconds": 681,
+  "processed_at": "2026-12-11T08:03:38Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false
+}

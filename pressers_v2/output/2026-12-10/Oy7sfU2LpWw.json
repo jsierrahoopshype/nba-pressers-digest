@@ -1,0 +1,109 @@
+{
+  "video_title": "Neemias Queta: We're ALL EXCITED for the NBA Cup | Full Interview",
+  "speakers_seen": [
+    "Neemias Queta"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Neemias Queta",
+      "timestamp": "00:00",
+      "summary_phrase": "Neemias Queta on playing in the NBA Cup tournament",
+      "names_mentioned": [],
+      "excerpt": "always fun to play in a neutral site and it's always new, so I think we're all excited",
+      "quote": "Always good to come back to a college setting. Nice setup. Always fun to play in a neutral site and it's always new, so I think we're all excited to go out here and fight for something.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 14,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Neemias Queta says the Celtics are excited to compete in the NBA Cup and enjoy the unique atmosphere of playing in a college setting.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Neemias Queta discusses his excitement about playing in the NBA Cup tournament at a neutral site.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Neemias Queta",
+      "timestamp": "00:24",
+      "summary_phrase": "Neemias Queta on managing the heavy travel schedule",
+      "names_mentioned": [],
+      "excerpt": "I try not to go into pilot mode that much, but when you're in this type of setting",
+      "quote": "I try not to go into pilot mode that much, but when you're in this type of setting where you're constantly traveling, you try and embrace it daily and just not try and think how you spent 30, 33 days out of 44 on the road. Just accept it. Be around with the guys, just be having fun with them, just enjoying creating connectivity, being able to go to dinners, just enjoying each other's time and that's really what we've been doing and I think it's been connecting us really well.",
+      "verbatim_original_language": "",
+      "start_seconds": 24,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Neemias Queta on the Celtics heavy road schedule: You just have to accept it and focus on building connectivity with the guys during dinners and time off the court.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Neemias Queta explains how the team is managing the heavy travel schedule by bonding with teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Neemias Queta",
+      "timestamp": "01:09",
+      "summary_phrase": "Neemias Queta on professional preparation for a busy schedule",
+      "names_mentioned": [],
+      "excerpt": "you prepare the same way as always, you know, like I think we're professionals",
+      "quote": "You prepare the same way as always, you know, like I think we're professionals, you understand that our job is really long. You got to think about it long-term and your body is your tool so you got to take care of that. But the best way to think about it is just win, win tomorrow. Whoever else is after, we don't even worry about it. We just worried about the next game and it just makes it easier for the mind.",
+      "verbatim_original_language": "",
+      "start_seconds": 69,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Neemias Queta on managing a long NBA season: You have to treat your body like a tool and just focus on winning the next game rather than looking at the long-term schedule.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Neemias Queta describes his professional approach to maintaining his body and focusing on the next game during a long season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "Oy7sfU2LpWw",
+  "url": "https://www.youtube.com/watch?v=Oy7sfU2LpWw",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-10T22:06:03Z",
+  "duration_seconds": 97,
+  "processed_at": "2026-12-11T08:03:52Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,181 @@
+{
+  "video_title": "Dejounte Murray Shootaround Media Availability | 12-10-26",
+  "speakers_seen": [
+    "Dejounte Murray"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dejounte Murray",
+      "timestamp": "01:15",
+      "summary_phrase": "Dejounte Murray on Devin Booker's MVP potential and work ethic",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "If he has another gear and we're winning games, that's the MVP caliber type player, right or wrong?",
+      "quote": "It isn't really just asking, it's belief. What he's accomplished already in this league, and I don't think he's a guy that's just content and comfortable. He has a great work ethic, he takes care of himself, and then he has another gear. If he has another gear and we're winning games, that's the MVP caliber type player, right or wrong? So, be there to help, just like I know he'll be there to help me. It's about helping each other, growing with each other, and the goal is to win games.",
+      "text_blocks": [],
+      "start_seconds": 75,
+      "end_seconds": 110,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Dejounte Murray believes Devin Booker has another gear that could put him in the MVP conversation if the Suns keep winning games",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dejounte Murray discusses Devin Booker's work ethic and his potential to be an MVP caliber player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dejounte Murray",
+      "timestamp": "02:08",
+      "summary_phrase": "Dejounte Murray on his process for learning the team's system",
+      "names_mentioned": [],
+      "excerpt": "I like breaking the game down. I like watching the game a lot.",
+      "quote": "I'm just trying to get an understanding. I like breaking the game down. I like watching the game a lot. It's going to take time because it's all about the live reps and getting out there and making mistakes or doing great things. That's how you do get the film to learn from things. Me just seeing what they're trying to do and see any ways I can help and trying to get caught on sooner than later.",
+      "text_blocks": [],
+      "start_seconds": 128,
+      "end_seconds": 158,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dejounte Murray on learning the Suns system: It is going to take time because it is all about the live reps and getting out there and making mistakes",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dejounte Murray explains his process for learning the Phoenix Suns system through film study and live game repetitions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dejounte Murray",
+      "timestamp": "03:31",
+      "summary_phrase": "Dejounte Murray on his developing partnership with Devin Booker",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "Just helping him, and him helping me, and being on the same page.",
+      "quote": "Just helping him, and him helping me, and being on the same page. Every team's different, every game, every rep's different, so being able to adjust on the fly. But for him, he's young, so you don't want to try to push him in his development right now, right now. But obviously, he's doing great under the circumstances of what's going on right now. I see him working every day, he's smiling, he's got high energy, so that's a great thing and a great person to be around.",
+      "text_blocks": [],
+      "start_seconds": 211,
+      "end_seconds": 245,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Dejounte Murray on his partnership with Devin Booker: We are just helping each other and being on the same page",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dejounte Murray talks about building chemistry and his developing partnership with teammate Devin Booker.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dejounte Murray",
+      "timestamp": "04:55",
+      "summary_phrase": "Dejounte Murray on his long-standing relationship with Devin Booker",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "I've been playing Devin since we were in high school.",
+      "quote": "Especially someone like him, he's always played hard. I've been playing Devin since we were in high school. We played in the national thing out in New York, our high schools played against each other, and then obviously college, I was at UW, he was at Oregon, and obviously the NBA. We were both blessed to turn our dreams into reality and compete at the highest level. I respect his work and how hard he worked to get to where he's at today.",
+      "text_blocks": [],
+      "start_seconds": 295,
+      "end_seconds": 327,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Dejounte Murray reflects on his long history with Devin Booker: We have been playing against each other since high school and we were both blessed to turn our dreams into reality",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dejounte Murray reflects on his long-standing relationship with Devin Booker dating back to their high school and college careers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dejounte Murray",
+      "timestamp": "06:06",
+      "summary_phrase": "Dejounte Murray on Devin Booker's defensive impact",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "He defends without fouling, which is a really important thing.",
+      "quote": "He talks, he defends without fouling, which is a really important thing, especially going against an MVP guy and SGA. You got to be able to defend without fouling. I think Devin does really well with that from what I've watched in the teams he's played on. Even to see him here finding a home, and just the excitement of wanting to win basketball games, I think that's what it come down to. You're going to do whatever it takes to win.",
+      "text_blocks": [],
+      "start_seconds": 366,
+      "end_seconds": 398,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dejounte Murray praises Devin Bookers defensive impact: He talks and he defends without fouling which is a really important thing",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker",
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "PHX",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Dejounte Murray praises Devin Booker's defensive discipline and ability to defend without fouling.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "eTDY9s2_h84",
+  "url": "https://www.youtube.com/watch?v=eTDY9s2_h84",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-10T18:54:59Z",
+  "duration_seconds": 446,
+  "processed_at": "2026-12-11T08:04:44Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false
+}

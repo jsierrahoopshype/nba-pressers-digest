@@ -1,0 +1,171 @@
+{
+  "video_title": "Mike Conley KNEW Celtics Would Turn It Around | NBA Cup Interview",
+  "speakers_seen": [
+    "Mike Conley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Conley",
+      "timestamp": "01:05",
+      "summary_phrase": "Mike Conley on the historical significance of the Indiana arena",
+      "names_mentioned": [],
+      "excerpt": "I try to explain as much as I can to the guys, a lot of them are too young",
+      "quote": "We mentioned it a little bit, just the history of the whole place. I try to explain as much as I can to the guys, a lot of them are too young to realize what they are walking into. Being from the area and having watched Hoosiers and played in the arena before, I just try to explain a little bit about it. Hopefully they can grasp that a little more.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mike Conley says he tries to explain the history of the Indiana arena to his younger teammates who do not realize what they are walking into.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mike Conley discusses the historical significance of the Indiana arena with reporters.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Conley",
+      "timestamp": "01:33",
+      "summary_phrase": "Mike Conley on his memories of playing in the Indiana arena",
+      "names_mentioned": [
+        "Greg Oden"
+      ],
+      "excerpt": "I remember some of those games being earlier in the day and the sunlight beaming through the window",
+      "quote": "It was special, still is. It is super special coming here and playing. I remember some of those games being earlier in the day and the sunlight beaming through the window, and just that whole feel was unique for a high school player to be able to come and play in a place like that. Just a lot of great memories and the whole vibe was amazing.",
+      "text_blocks": [],
+      "start_seconds": 93,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Mike Conley reflects on the unique atmosphere of the Indiana arena, recalling the sunlight beaming through the windows and the special vibe of playing there as a high schooler.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mike Conley reflects on his personal memories of playing in the Indiana arena as a high school player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Conley",
+      "timestamp": "02:34",
+      "summary_phrase": "Mike Conley on the importance of Butler head coach Thad Matta",
+      "names_mentioned": [
+        "Greg Oden"
+      ],
+      "excerpt": "He really shows his appreciation towards us every day what we do for him in Boston",
+      "quote": "It means a lot. He really shows his appreciation towards us every day what we do for him in Boston. For us to be able to get him to come back here and represent his team, both his teams, Boston and being a Butler Bulldog head coach and stuff that he has done for this school, just excited for him. Hopefully he gets to see a lot of people, a lot of familiar faces and enjoys his time.",
+      "text_blocks": [],
+      "start_seconds": 154,
+      "end_seconds": 184,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Mike Conley shares his appreciation for Thad Matta and the impact he has had on the team, noting how special it is to have him back at Butler.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Thad Matta"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mike Conley discusses the importance of Thad Matta and his connection to both Boston and Butler.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Conley",
+      "timestamp": "03:04",
+      "summary_phrase": "Mike Conley on the team's resilience during the NBA Cup",
+      "names_mentioned": [],
+      "excerpt": "It tells you that all the games matter to us and how well we prepare",
+      "quote": "I honestly think it is a good precursor of putting you in situations for later in the year. It tells you that all the games matter to us and how well we prepare, how well we fight. We had to win all our games on the road to get here against really good teams and just shows you who we can be at our best moments and even at our worst moments and how we can be better, fighting through that and be resilient.",
+      "text_blocks": [],
+      "start_seconds": 184,
+      "end_seconds": 216,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Conley believes the NBA Cup is a good precursor for the rest of the season, showing the team how they can fight and be resilient even during their worst moments.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mike Conley explains how the NBA Cup serves as a precursor for the team's performance later in the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Conley",
+      "timestamp": "03:48",
+      "summary_phrase": "Mike Conley on the team's road trip and chemistry",
+      "names_mentioned": [],
+      "excerpt": "Being on the road together, it forces you to even be even more connected",
+      "quote": "This is the first road trip situation I have been on where we have been gone for 30 some days out of 40. Definitely unique, it feels like you just never really get to put your head down and rest. But the way that we snapped out of the losing streak, which I knew we would, just says a lot about the unit. Being on the road together, it forces you to even be even more connected. A lot of teams might be tired of each other right now, and we are just getting more and more sewn together as far as our relationships and our connection on the court.",
+      "text_blocks": [],
+      "start_seconds": 228,
+      "end_seconds": 270,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Mike Conley says the long road trip has actually brought the team closer together, noting that while other teams might be tired of each other, they are just getting more sewn together.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mike Conley discusses how the team's long road trip has helped build chemistry and connection among the players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "dNeDieZR6B0",
+  "url": "https://www.youtube.com/watch?v=dNeDieZR6B0",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-10T21:54:37Z",
+  "duration_seconds": 277,
+  "processed_at": "2026-12-11T08:03:57Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

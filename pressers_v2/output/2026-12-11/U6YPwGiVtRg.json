@@ -1,0 +1,366 @@
+{
+  "video_title": "Postgame Interviews | Dec. 10, 2026 | LA Clippers",
+  "speakers_seen": [
+    "Tyronn Lue",
+    "Bones Hyland"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:34",
+      "summary_phrase": "Tyronn Lue on defensive struggles and first-half points allowed",
+      "names_mentioned": [],
+      "excerpt": "you give a team 70 points in the first half, it's hard to come back",
+      "quote": "I just thought in that first half we gave up 11 threes and 19 free throws and so it's hard to come back. You give a team 70 points in the first half, it's hard to come back. They had everything going offensively, the three-point shot, in the paint, the offensive rebounds, and so it was just hard for us to recover.",
+      "text_blocks": [],
+      "start_seconds": 34,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyronn Lue on the Clippers defensive struggles against the Rockets: You give a team 70 points in the first half, it is hard to come back.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue discusses the team's defensive struggles and the high number of points allowed in the first half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyronn Lue",
+      "timestamp": "01:02",
+      "summary_phrase": "Tyronn Lue on Kevin Durant's early impact and defensive challenges",
+      "names_mentioned": [
+        "Kevin Durant"
+      ],
+      "excerpt": "once he gets to a spot, you just got to hope he misses",
+      "quote": "He definitely came out and set the tone early. Five quick points to start the game and once he gets to a spot, you just got to hope he misses. Your contest doesn't hurt him, you're not going to block his shot. Just being able to try to pressure him, get him out of his spots, but he got to his spots all night tonight.",
+      "text_blocks": [],
+      "start_seconds": 62,
+      "end_seconds": 87,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Tyronn Lue on defending Kevin Durant: Once he gets to a spot, you just have to hope he misses. Your contest does not hurt him, you are not going to block his shot.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kevin Durant"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue explains the difficulty of defending Kevin Durant after his strong start to the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyronn Lue",
+      "timestamp": "01:30",
+      "summary_phrase": "Tyronn Lue on Bones Hyland's energy and pick-and-roll play",
+      "names_mentioned": [
+        "Bones Hyland"
+      ],
+      "excerpt": "his juice really gave us a lot of energy, especially in the pick-and-roll game",
+      "quote": "Some life, some speed, some pace, the ability to roll, sprinting second and third actions. I thought his juice really gave us a lot of energy, especially in the pick-and-roll game, the way he was able to sprint into the pick-and-rolls, get out of it quick, and it was good to see him play well.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tyronn Lue praised Bones Hyland for his impact against Houston: I thought his juice really gave us a lot of energy, especially in the pick and roll game.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bones Hyland"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tyronn Lue praises the energy and pace Bones Hyland provided during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyronn Lue",
+      "timestamp": "01:50",
+      "summary_phrase": "Tyronn Lue on the difficulty of defending Alperen Sengun",
+      "names_mentioned": [
+        "Alperen Sengun"
+      ],
+      "excerpt": "when he has the ball at the top of the key, he was much tougher to guard",
+      "quote": "When he had the ball at the top of the key, he was much tougher to guard. They got a lot of good looks. A lot of it came off of you guys bringing that second to double him and he's pass, pass, swing, swing, open jump shot. He leads their team in points, rebounds, and assists, so he's a tough cover and when we're small, we got to double-team him or he just punishes you around the basket.",
+      "text_blocks": [],
+      "start_seconds": 110,
+      "end_seconds": 140,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tyronn Lue on the challenge of guarding Alperen Sengun: He leads their team in points, rebounds, and assists, so he is a tough cover and when we are small, we have to double-team him or he just punishes you.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alperen Sengun"
+        ],
+        "teams": [
+          "LAC",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue explains the tactical challenges of defending Alperen Sengun and the team's decision to double-team him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tyronn Lue",
+      "timestamp": "02:40",
+      "summary_phrase": "Tyronn Lue on the need for better transition offense",
+      "names_mentioned": [],
+      "excerpt": "when we get out in transition, when we run, we're really efficient",
+      "quote": "We need energy, we need speed, we need pop. When we get out in transition, when we run, we're really efficient. I think we're top two or three, but we don't do it enough. Even when we get stops, all five guys are not running, which takes away from us getting easy points and easy baskets. We've been talking about it all year long, we've been talking about it in film sessions, and I don't think we're taking advantage of when we do get stops.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 193,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyronn Lue on the Clippers transition offense: We need energy, we need speed, we need pop. Even when we get stops, all five guys are not running.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue emphasizes the need for the team to improve their transition offense and overall effort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tyronn Lue",
+      "timestamp": "03:28",
+      "summary_phrase": "Tyronn Lue on Bones Hyland's playmaking and passing",
+      "names_mentioned": [
+        "Bones Hyland"
+      ],
+      "excerpt": "creating shots for other guys, making it play for your teammate, which has been our theme",
+      "quote": "Creating shots for other guys, making it play for your teammate, which has been our theme all year long. But the way they junk it up defensively makes it kind of tough to run your offense because you're putting small guys in the five-man position, so it's tough to ask. But when that happens, you just got to play through the game, understanding, getting to our next actions, and the ball will find where the ball is supposed to go.",
+      "text_blocks": [],
+      "start_seconds": 208,
+      "end_seconds": 239,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyronn Lue on offensive execution: When they junk it up defensively it is kind of tough to run your offense because you are putting small guys in the five-man position.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue discusses the challenges of running the offense against defensive schemes that utilize smaller players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Bones Hyland",
+      "timestamp": "04:17",
+      "summary_phrase": "Bones Hyland on playing with high-IQ teammates",
+      "names_mentioned": [
+        "Bones Hyland"
+      ],
+      "excerpt": "it makes the game a lot easier with players like Key who reads the game so well",
+      "quote": "I feel like playing with such talented, high-IQ players is really fun and it makes the game a lot easier with players like Key who reads the game so well and makes the right reads consistently. That lob, I wish I would have made it, but it was a great pass by him.",
+      "text_blocks": [],
+      "start_seconds": 257,
+      "end_seconds": 277,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Bones Hyland on playing with high-IQ teammates: It makes the game a lot easier with players like Key who reads the game so well and makes the right reads consistently.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Key"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bones Hyland comments on the ease of playing alongside high-IQ teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Bones Hyland",
+      "timestamp": "04:45",
+      "summary_phrase": "Bones Hyland on his role and impact on the team",
+      "names_mentioned": [],
+      "excerpt": "I feel like that's just my role right now, coming in and try to do the best",
+      "quote": "I feel like that's just my role right now, coming in and try to do the best I can and help the team on both sides of the floor. Eventually, as I earn more minutes throughout my career, I'll be able to expand my game, but right now it's just energy, defense, run the floor, and make my teammates better.",
+      "text_blocks": [],
+      "start_seconds": 285,
+      "end_seconds": 308,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Bones Hyland on his current role with the Clippers: Eventually, as I earn more minutes throughout my career, I will be able to expand my game, but right now it is just energy, defense, run the floor, and make my teammates better.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Bones Hyland describes his current role and focus on providing energy and defense for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Bones Hyland",
+      "timestamp": "05:20",
+      "summary_phrase": "Bones Hyland on learning from Tyronn Lue's film sessions",
+      "names_mentioned": [
+        "Tyronn Lue"
+      ],
+      "excerpt": "the main thing that he emphasized was just playing hard, playing with energy",
+      "quote": "I feel like the main thing that he emphasized was just playing hard, playing with energy. So I feel like that's something that that I can do and bring to the table, and it's something that I hold myself to a high standard when it comes to that. It was a good film session for all of us to learn.",
+      "text_blocks": [],
+      "start_seconds": 320,
+      "end_seconds": 343,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Bones Hyland on film sessions with Tyronn Lue: The main thing that he emphasized was just playing hard, playing with energy. It was a good film session for all of us to learn.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Bones Hyland reflects on a recent film session where Tyronn Lue emphasized playing with high energy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Bones Hyland",
+      "timestamp": "05:53",
+      "summary_phrase": "Bones Hyland on the influence of veteran teammates and coaching",
+      "names_mentioned": [
+        "Tyronn Lue",
+        "Brook Lopez",
+        "Isaiah Hartenstein"
+      ],
+      "excerpt": "he's been probably the most important piece to my development since I've been here",
+      "quote": "I have great people around me that are helping me ever since I got here. Coach J, that's my guy. He's been probably the most important piece to my development since I've been here just because he's consistently there to help me. And then Brook and Isaiah, they're great players. Just the poise and patience that Brook plays with, the confidence he plays with, it's super impressive. He always helps me through walk-throughs whenever I have a question about coverages or how to guard certain situations.",
+      "text_blocks": [],
+      "start_seconds": 353,
+      "end_seconds": 386,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Bones Hyland credits his development to his teammates: Brook and Isaiah, they are great players. Just the poise and patience that Brook plays with, the confidence he plays with, it is super impressive.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brook",
+          "Isaiah"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bones Hyland credits his development to the guidance of coaching staff and veteran teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Bones Hyland",
+      "timestamp": "07:31",
+      "summary_phrase": "Bones Hyland on the need for better defensive consistency",
+      "names_mentioned": [
+        "Kevin Durant"
+      ],
+      "excerpt": "I feel like it just came down to better defense",
+      "quote": "I feel like it just came down to better defense. I feel like I had a couple mistakes that gave to easy buckets for them in the last quarter. But overall, I feel like if we're able to control better the defensive side of the court, we have enough resources and talent on the offensive end to fight back. It's just making them take tougher shots and shots they don't really want to take, so that we can punch back on the other side.",
+      "text_blocks": [],
+      "start_seconds": 451,
+      "end_seconds": 483,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Bones Hyland on the loss: I feel like it just came down to better defense. If we are able to control better the defensive side of the court, we have enough resources and talent on the offensive end to fight back.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Bones Hyland identifies defensive consistency as the key factor for the team to compete effectively.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "U6YPwGiVtRg",
+  "url": "https://www.youtube.com/watch?v=U6YPwGiVtRg",
+  "channel_team": "LA Clippers",
+  "published": "2026-12-11T07:43:34Z",
+  "duration_seconds": 503,
+  "processed_at": "2026-12-11T08:02:22Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false
+}

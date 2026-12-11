@@ -1,0 +1,177 @@
+{
+  "video_title": "Darius Acuff Jr. credits Kings’ practices to defensive turnaround | NBC Sports California",
+  "speakers_seen": [
+    "Darius Acuff Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "00:09",
+      "summary_phrase": "Darius Acuff Jr. on his mindset during the fourth quarter",
+      "names_mentioned": [],
+      "excerpt": "just stay with it, not panicking. Just trying to stay in kill mode.",
+      "quote": "Just stay with it, not panicking. Just trying to stay in kill mode. I knew I was going to at some point find a rhythm. I think I was just rushing into most of my shots and that was the reason I was missing bad. I just had to pick it up in the fourth, come out with the win for real.",
+      "text_blocks": [],
+      "start_seconds": 9,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Darius Acuff Jr. on his fourth quarter mindset: I knew I was going to at some point find a rhythm. I was just rushing into most of my shots early on.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Darius Acuff Jr. discusses his mindset and shot selection during the fourth quarter of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "00:43",
+      "summary_phrase": "Darius Acuff Jr. on the impact of Kegan and DeAndre",
+      "names_mentioned": [
+        "Kegan",
+        "DeAndre"
+      ],
+      "excerpt": "It's great to have two guys like that, both around the 6'6\" to 6'8\" range.",
+      "quote": "It helps a lot. I try to look for them a lot because they both talented and they both two-way players. They going to give you effort on the defensive end and they going to come down, they can get a bucket too. It's great to have two guys like that, both around the 6'6\" to 6'8\" range. So, that's definitely great too and it helps a lot for sure. I love when those guys be aggressive and it takes not just me, it helps everybody out, makes it easier for the whole team.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Darius Acuff Jr. on playing with Kegan and DeAndre: It is great to have two guys like that. I love when those guys be aggressive and it makes it easier for the whole team.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kegan Murray",
+          "DeAndre Hunter"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darius Acuff Jr. explains how the versatility of his teammates Kegan Murray and DeAndre Hunter helps the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "02:05",
+      "summary_phrase": "Darius Acuff Jr. on the team's defensive execution",
+      "names_mentioned": [],
+      "excerpt": "I think we executed the game plan, great. Paying attention to scout is important.",
+      "quote": "I think it was good. I think we executed the game plan, great. Like I said, paying attention to scout is important to know what they going to do on the offensive end. I think we went out there and our game plan worked a little bit. We had a couple of mistakes, of course, that's going to happen, but I think as a unit we had a great defensive game. We was giving effort. We tried to avoid middle drives. I think we had a couple of good possessions on that tonight.",
+      "text_blocks": [],
+      "start_seconds": 125,
+      "end_seconds": 161,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darius Acuff Jr. credits the defensive turnaround to sticking to the game plan: We executed the game plan great and were giving effort to avoid middle drives.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Darius Acuff Jr. evaluates the team's defensive execution and adherence to the game plan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "02:40",
+      "summary_phrase": "Darius Acuff Jr. on the importance of defensive stops",
+      "names_mentioned": [],
+      "excerpt": "Just trying to get more stops because that's going to translate easy, easy buckets on the offensive end.",
+      "quote": "I think that's kind of been our problem a little bit. So, that's probably the main point for real. Just trying to get more stops because that's going to translate easy, easy buckets on the offensive end.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darius Acuff Jr. says the team is focused on getting more stops because that translates to easy buckets on the offensive end.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Darius Acuff Jr. emphasizes the importance of getting defensive stops to create easier scoring opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darius Acuff Jr.",
+      "timestamp": "05:51",
+      "summary_phrase": "Darius Acuff Jr. on his chemistry with Max",
+      "names_mentioned": [
+        "Max"
+      ],
+      "excerpt": "We built a lot of chemistry in the summertime for sure.",
+      "quote": "We built a lot of chemistry in the summertime for sure. He was the first person I saw when I came for my draft workout, he was at the dinner. So, we built chemistry from the start and it's great. He got great touch, he's smart, he's always communicating, he reads the game, he watches film, and he works. So, when you got all that as a player, he got a special future coming for sure and I'm excited to build with him.",
+      "text_blocks": [],
+      "start_seconds": 351,
+      "end_seconds": 383,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Darius Acuff Jr. on his chemistry with Max: He is smart, he is always communicating, he reads the game, he watches film, and he works. He has a special future coming.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Max Christie"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darius Acuff Jr. discusses the chemistry he has built with his teammate Max Christie since the summer.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "2DsoKd9YC_0",
+  "url": "https://www.youtube.com/watch?v=2DsoKd9YC_0",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-11T07:16:54Z",
+  "duration_seconds": 389,
+  "processed_at": "2026-12-11T08:02:13Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

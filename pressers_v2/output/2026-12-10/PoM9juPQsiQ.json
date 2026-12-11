@@ -1,0 +1,290 @@
+{
+  "video_title": "Dusty May & Santi Aldama | Dallas Mavericks Practice Interviews (Dec. 7)",
+  "speakers_seen": [
+    "Dusty May",
+    "Santi Aldama"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "speakers": [
+        "Unidentified reporter",
+        "Dusty May"
+      ],
+      "timestamp": "00:43",
+      "summary_phrase": "Derek Lively II's recovery progress and team impact",
+      "names_mentioned": [
+        "Derek Lively II"
+      ],
+      "excerpt": "everyone's better because he's around. When he's on the court, he's such a great communicator",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What does that mean for his group and his progression as he tries to get back?"
+        },
+        {
+          "speaker": "Dusty May",
+          "text": "It means a lot for all of us because he's one of those guys that everyone's better because he's around. When he's on the court, he's such a great communicator, his energy never wavers, his attitude never changes. He's someone that is really, really steady, but does so many things on the court as far as especially in intangibles. We've had several film sessions where he just says, 'I feel like I could have helped in several of those areas,' and none of them are scoring or shooting threes or lobs or anything. They were all about helping the team win. Because he has that mindset and has the energy and size and everything to back it up, we can't wait till he's ready to go."
+        }
+      ],
+      "start_seconds": 43,
+      "end_seconds": 98,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May says Derek Lively II is a vital communicator for the Mavericks and his presence makes everyone around him better as he works toward his return.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Coach Dusty May discusses the recovery progress and positive team impact of injured player Dereck Lively II.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "speakers": [
+        "Unidentified reporter",
+        "Dusty May"
+      ],
+      "timestamp": "02:34",
+      "summary_phrase": "The impact of Derek Lively II's return on team rotations",
+      "names_mentioned": [
+        "Derek Lively II",
+        "PJ Washington"
+      ],
+      "excerpt": "would allow us to play a little bit bigger. When we come in with Rez at the five",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How important is it to get back to that?"
+        },
+        {
+          "speaker": "Dusty May",
+          "text": "It would allow us to play a little bit bigger. When we come in with Rez at the five or with Santi at the five, we're not quite as imposing defensively. Obviously, we're going to play some small lineups throughout the year where maybe we need to score, but with those two guys, you can cover the 48 minutes at the five, and then you can play a little bit bigger at the four, and then the trickle down with PJ showing such an expanded offensive game with his decision making off the dribble, his floaters, his power in the paint against a mismatch allows us to slide him down some to the three, and just gives us more lineup variability."
+        }
+      ],
+      "start_seconds": 154,
+      "end_seconds": 204,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Dusty May says getting Derek Lively II back will allow the Mavericks to play bigger and increase their lineup variability, including sliding PJ Washington down to the three.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II",
+          "PJ Washington"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Dusty May explains how the return of Dereck Lively II will allow for more lineup variability and larger defensive rotations.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Santi Aldama",
+      "speakers": [
+        "Unidentified reporter",
+        "Santi Aldama"
+      ],
+      "timestamp": "08:29",
+      "summary_phrase": "Santi Aldama's focus on rebounding and aggressive play",
+      "names_mentioned": [],
+      "excerpt": "sometimes you just got to hit it, go get it and offensive boards were one of our points",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What did you see as far as the way you attacked the glass?"
+        },
+        {
+          "speaker": "Santi Aldama",
+          "text": "Just being aggressive. Sometimes I focus a lot on my guy and not getting the ball. Sometimes you just got to hit it, go get it and offensive boards were one of our points of emphasis for the game and in general, but for the game, the goal was just crash, crash, crash. So if you crash every time, you have a higher chance of getting a bigger number."
+        }
+      ],
+      "start_seconds": 509,
+      "end_seconds": 541,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Santi Aldama on his rebounding approach: The goal is just crash, crash, crash. If you crash every time, you have a higher chance of getting a bigger number.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama explains his aggressive approach to rebounding during a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Santi Aldama",
+      "speakers": [
+        "Unidentified reporter",
+        "Santi Aldama"
+      ],
+      "timestamp": "09:20",
+      "summary_phrase": "Santi Aldama's excitement to play alongside Sergio Lull",
+      "names_mentioned": [
+        "Sergio Lull"
+      ],
+      "excerpt": "I'm very excited to share the court with him. Obviously super young guy but super mature",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How excited are you to play with him?"
+        },
+        {
+          "speaker": "Santi Aldama",
+          "text": "Very. I played with him with the national team for one summer, it was great. So I'm very excited to share the court with him. Obviously super young guy but super mature, great basketball mind, so I'm just excited to be out there with him. Anytime I get a chance to shoot with him, it's fun."
+        }
+      ],
+      "start_seconds": 560,
+      "end_seconds": 585,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Santi Aldama is excited to share the court with Sergio Lull again, calling him a super mature player with a great basketball mind.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Sergio Llull"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Santi Aldama expresses his excitement about playing alongside teammate Sergio Llull.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Santi Aldama",
+      "speakers": [
+        "Unidentified reporter",
+        "Santi Aldama"
+      ],
+      "timestamp": "10:14",
+      "summary_phrase": "Santi Aldama's versatility in his role on the team",
+      "names_mentioned": [],
+      "excerpt": "I'm always ready to shoot, I'm always ready to rebound. Sometimes the defense will guard me better",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How have you kind of adjusted to that role?"
+        },
+        {
+          "speaker": "Santi Aldama",
+          "text": "For me, it's just doing my job every time. So I'm always ready to shoot, I'm always ready to rebound. Sometimes the defense will guard me better and if my presence opens up shots for teammates, that's still doing my job. Rebounding is going every time. Like I said, if you go 100% of the time, then you're more likely to get more than if you go half the time."
+        }
+      ],
+      "start_seconds": 614,
+      "end_seconds": 644,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Santi Aldama on his role with the Mavericks: For me, it is just doing my job every time. I am always ready to shoot, I am always ready to rebound.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama describes how he adjusts his role on the court to help his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Santi Aldama",
+      "speakers": [
+        "Unidentified reporter",
+        "Santi Aldama"
+      ],
+      "timestamp": "11:03",
+      "summary_phrase": "Santi Aldama's observations on Derek Lively II's positive attitude",
+      "names_mentioned": [
+        "Derek Lively II"
+      ],
+      "excerpt": "he's always the most positive guy around and that's not easy. I say from experience",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What have you observed from him?"
+        },
+        {
+          "speaker": "Santi Aldama",
+          "text": "For me, what's been the most impressive thing about him is just his voice, his activity. He's been out for a while and he's always the most positive guy around and that's not easy. I say from experience, I've been out for longer than I've wanted to and sometimes you just see the guys play and you're like, 'Damn,' but he's always thinking about the other guys and just lifting us up."
+        }
+      ],
+      "start_seconds": 663,
+      "end_seconds": 693,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Santi Aldama says he is impressed by Derek Lively II's positive attitude while injured, noting that he is always thinking about lifting up his teammates.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Santi Aldama praises the positive attitude and leadership of injured teammate Dereck Lively II while he is sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "PoM9juPQsiQ",
+  "url": "https://www.youtube.com/watch?v=PoM9juPQsiQ",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-10T16:04:52Z",
+  "duration_seconds": 822,
+  "processed_at": "2026-12-11T08:05:06Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

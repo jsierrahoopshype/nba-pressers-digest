@@ -1,0 +1,625 @@
+{
+  "video_title": "Full San Antonio Spurs NBA Cup Championship Media Availability",
+  "speakers_seen": [
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Unidentified speaker",
+      "timestamp": "00:03",
+      "summary_phrase": "Spurs player on taking it day by day",
+      "names_mentioned": [],
+      "excerpt": "taking it step by step, day by day, treat it by treatment",
+      "quote": "It feels good. Obviously just taking it step by step, day by day, treat it by treatment. But we're just trying to get better, but it feels good.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 14,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Spurs player on the recovery process: It feels good. Obviously just taking it step by step, day by day, treat it by treatment. But we are just trying to get better.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "A Spurs player discusses his approach to the season and taking things day by day.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Unidentified speaker",
+      "timestamp": "00:13",
+      "summary_phrase": "Spurs player on the team's loss and learning from it",
+      "names_mentioned": [],
+      "excerpt": "You can't be mad at it, you just got to try to figure out how to avoid it",
+      "quote": "The foot slid under my mind, and I didn't really have nowhere else to land. That's basketball, it happens a lot in our league. You can't be mad at it, you just got to try to figure out how to avoid it next time.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 30,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "On landing on a foot: The foot slid under my mind, and I did not really have nowhere else to land. That is basketball, it happens a lot in our league. You cannot be mad at it.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "A Spurs player reflects on a recent injury incident during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Unidentified speaker",
+      "timestamp": "01:06",
+      "summary_phrase": "Spurs player on his father's emotional post",
+      "names_mentioned": [],
+      "excerpt": "It was funny, his emotional posts were obviously cool",
+      "quote": "It was funny, his emotional posts were obviously cool. You see the pictures that were taken on the baseline. I don't know where he got the pictures, those weren't his pictures, so I didn't know where it came from, but it definitely means a lot. Obviously, he played his two cents in the NBA, so I can't even imagine how that feels for a dad.",
+      "text_blocks": [],
+      "start_seconds": 66,
+      "end_seconds": 91,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Spurs player on his father's viral emotional posts: It was funny, his emotional posts were obviously cool. He played his two cents in the NBA, so I cannot even imagine how that feels for a dad.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "A Spurs player reacts to his father's emotional social media posts following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Unidentified speaker",
+      "timestamp": "01:31",
+      "summary_phrase": "Spurs player on the significance of playing at Hinkle Fieldhouse",
+      "names_mentioned": [
+        "Mitch"
+      ],
+      "excerpt": "playing at a legendary arena like this and a legendary coach's place",
+      "quote": "I think it's more so when we get on the court, we walk through it, walk through the building. This is my first time here, but playing at a legendary arena like this and a legendary coach's place, obviously there's a lot that has happened here. We're just hoping we add to history.",
+      "text_blocks": [],
+      "start_seconds": 91,
+      "end_seconds": 111,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Playing at Hinkle Fieldhouse: This is my first time here, but playing at a legendary arena like this and a legendary coach's place, obviously there is a lot that has happened here. We are just hoping we add to history.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "A Spurs player shares his thoughts on playing at the historic Hinkle Fieldhouse.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Unidentified speaker",
+      "timestamp": "02:37",
+      "summary_phrase": "Spurs player on balancing injuries and playing time",
+      "names_mentioned": [
+        "Big"
+      ],
+      "excerpt": "I want to play every game. If there's any game I'm available and healthy enough to play, I'll play.",
+      "quote": "I want to play every game. If there's any game I'm available and healthy enough to play, I'll play. But obviously, like you said, it's the middle of the year, but it means Big feel healthy, ready to go. Pretty sure we're going to go.",
+      "text_blocks": [],
+      "start_seconds": 157,
+      "end_seconds": 174,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "I want to play every game. If there is any game I am available and healthy enough to play, I will play. But obviously, it is the middle of the year, but it means I feel healthy, ready to go.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "A Spurs player discusses his desire to play every game while managing his health.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Unidentified speaker",
+      "timestamp": "03:00",
+      "summary_phrase": "Spurs player on the team's reliance on Big",
+      "names_mentioned": [
+        "Big"
+      ],
+      "excerpt": "Big, he's the energy guy, he's the glue guy, he's the guy that brings us all together.",
+      "quote": "Big, he's the energy guy, he's the glue guy, he's the guy that brings us all together. He's kind of the guy who allows us to be ourselves and allows us to kind of match his energy. And we're going to miss it on and off the court. On the court, he does everything. He rebounds at a high level, can score the ball, defends, everything.",
+      "text_blocks": [],
+      "start_seconds": 180,
+      "end_seconds": 205,
+      "speaker_confidence": "inferred",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "On the importance of Big: He is the energy guy, he is the glue guy, he is the guy that brings us all together. He is kind of the guy who allows us to be ourselves and allows us to kind of match his energy.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "A Spurs player praises a teammate referred to as Big for his energy and impact on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Unidentified speaker",
+      "timestamp": "03:42",
+      "summary_phrase": "Spurs player on returning to St. John's",
+      "names_mentioned": [],
+      "excerpt": "It feels cool. Obviously it's a familiar background, different game at stake, so it should be fun.",
+      "quote": "It feels cool. Obviously it's a familiar background, different game at stake, so it should be fun.",
+      "text_blocks": [],
+      "start_seconds": 222,
+      "end_seconds": 229,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Returning to St. John's: It feels cool. Obviously it is a familiar background, different game at stake, so it should be fun.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "A Spurs player comments on returning to the St. John's area for a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Unidentified speaker",
+      "timestamp": "04:10",
+      "summary_phrase": "Spurs player on the NBA Cup",
+      "names_mentioned": [],
+      "excerpt": "I thought it was pretty cool to see it actually come into play, and be able to compete for it.",
+      "quote": "Nothing has changed for me. I thought it was pretty cool to see it actually come into play, and be able to compete for it. So, I think it's been pretty fun.",
+      "text_blocks": [],
+      "start_seconds": 250,
+      "end_seconds": 262,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "On the NBA Cup: Nothing has changed for me. I thought it was pretty cool to see it actually come into play, and be able to compete for it. So, I think it has been pretty fun.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "A Spurs player shares his perspective on the NBA Cup tournament.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Unidentified speaker",
+      "timestamp": "05:33",
+      "summary_phrase": "Spurs player on the NBA Cup tournament",
+      "names_mentioned": [],
+      "excerpt": "First opportunity this year for us to get a championship, so it's going to be a good test",
+      "quote": "Of course, it's the NBA Cup. First opportunity this year for us to get a championship, so it's going to be a good test for us, a good way for us to go out, compete, and yeah, we got to we got to chip to win it. So we're going to lock in today on practice and get ready for tomorrow.",
+      "text_blocks": [],
+      "start_seconds": 333,
+      "end_seconds": 356,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "First opportunity this year for us to get a championship, so it is going to be a good test for us, a good way for us to go out, compete, and yeah, we got to chip to win it.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "A Spurs player discusses the importance of the NBA Cup as a championship opportunity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Unidentified speaker",
+      "timestamp": "06:03",
+      "summary_phrase": "Spurs player on his role and coaching staff",
+      "names_mentioned": [],
+      "excerpt": "I feel like the coaching staff has been helping me a lot, you know, simplifying my role",
+      "quote": "I feel like the coaching staff has been helping me a lot, you know, simplifying my role and making it as simple as possible. So, knowing what I have to do on the court each and every time, you know, go out there, play hard, be physical, screen, roll, and do my do my thing on the glass, and then everything else will take care of itself.",
+      "text_blocks": [],
+      "start_seconds": 363,
+      "end_seconds": 389,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "On his role: The coaching staff has been helping me a lot, simplifying my role and making it as simple as possible. Go out there, play hard, be physical, screen, roll, and do my thing on the glass.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "A Spurs player explains how the coaching staff has helped simplify his role on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Unidentified speaker",
+      "timestamp": "06:28",
+      "summary_phrase": "Spurs player on the opportunity to play",
+      "names_mentioned": [],
+      "excerpt": "It's a good opportunity, this is the way you look at it. It's an opportunity for me to play.",
+      "quote": "It's a good opportunity, this is the way you look at it. It's an opportunity for me to play, what, 15, 20 minutes. I haven't done that in a while, so really get my wind up, conditioning, you know, get to play have fun with the with the guys and you know, just like I said, just take advantage of the opportunity.",
+      "text_blocks": [],
+      "start_seconds": 388,
+      "end_seconds": 412,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "It is a good opportunity for me to play, what, 15, 20 minutes. I have not done that in a while, so really get my wind up, conditioning, get to play, have fun with the guys and just take advantage of the opportunity.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "A Spurs player talks about the opportunity to increase his playing time and conditioning.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Unidentified speaker",
+      "timestamp": "08:22",
+      "summary_phrase": "Spurs player on the atmosphere at Hinkle Fieldhouse",
+      "names_mentioned": [],
+      "excerpt": "The atmosphere is special, you know, Hinkle Fieldhouse, you know, the movie Hoosiers, I believe.",
+      "quote": "The atmosphere is special, you know, Hinkle Fieldhouse, you know, the movie Hoosiers, I believe. Yeah, this is the arena and I think the first game I played here I was sick. My stomach was hurting and the second game, you know, we end up winning, but it's a great environment.",
+      "text_blocks": [],
+      "start_seconds": 502,
+      "end_seconds": 522,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "The atmosphere is special, you know, Hinkle Fieldhouse, the movie Hoosiers. I think the first game I played here I was sick. My stomach was hurting and the second game, we end up winning, but it is a great environment.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "A Spurs player describes the atmosphere at Hinkle Fieldhouse.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Unidentified speaker",
+      "timestamp": "09:49",
+      "summary_phrase": "Spurs player on the team's lack of ego",
+      "names_mentioned": [],
+      "excerpt": "It's a group of young guys that's hungry, and there's no egos on the team.",
+      "quote": "I feel like we're all just energetic. I feel like we all just bond together, you know, it's a it's a big, it's a group of young guys that's hungry, and there's no egos on the team, you know, everyone, everyone is in it to help help the next man. So I feel like that's been the best part, especially my rookie season, just having guys around that really just care for each other.",
+      "text_blocks": [],
+      "start_seconds": 589,
+      "end_seconds": 617,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "On the Spurs culture: It is a group of young guys that is hungry, and there is no egos on the team. Everyone is in it to help the next man. That has been the best part, especially my rookie season.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "A Spurs player discusses the lack of ego and the strong bond within the young team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Unidentified speaker",
+      "timestamp": "10:13",
+      "summary_phrase": "Spurs player on advice from a veteran",
+      "names_mentioned": [],
+      "excerpt": "He is the face of the league, he's the best player in the world",
+      "quote": "Just keep going, you know, stick to the stick to the course. He is the face of the league, he's the best player in the world, so having a guy like him just give us, especially the rookies, you know, encouragement, just hey, stick to the course, keep going, like this is what's going to be needed of you, really helps a lot.",
+      "text_blocks": [],
+      "start_seconds": 613,
+      "end_seconds": 637,
+      "speaker_confidence": "inferred",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "On veteran leadership: He is the face of the league, he is the best player in the world, so having a guy like him just give us, especially the rookies, encouragement, just hey, stick to the course, keep going.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "A Spurs player shares advice he received from a veteran leader on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Unidentified speaker",
+      "timestamp": "12:01",
+      "summary_phrase": "Spurs player on his finger wave origin",
+      "names_mentioned": [
+        "Isabella"
+      ],
+      "excerpt": "My cousin, Isabella, a little baby cousin. She's always do it, messing around",
+      "quote": "My cousin, Isabella, a little baby cousin. She's always do it, messing around and then it just kind of became a thing.",
+      "text_blocks": [],
+      "start_seconds": 721,
+      "end_seconds": 729,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 8,
+      "social_post": "The origin of the finger wave: My cousin, Isabella, a little baby cousin. She is always doing it, messing around and then it just kind of became a thing.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "A Spurs player explains the origin of his signature finger wave gesture.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Unidentified speaker",
+      "timestamp": "12:27",
+      "summary_phrase": "Spurs player on playing in a college arena",
+      "names_mentioned": [],
+      "excerpt": "I'm excited. I'm excited. It was funny, because I was actually, I forgot who I was talking about",
+      "quote": "I'm excited. I'm excited. It was funny, because I was actually, I forgot who I was talking about this with, but there was a few of us kind of talking about it and we were like, man, like, obviously, we're here at Butler, about to play tomorrow, but like imagine if for all the cup games it was like, all right, if the Spurs have a home game, like, we're playing it at UTSA.",
+      "text_blocks": [],
+      "start_seconds": 747,
+      "end_seconds": 775,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "On playing in college arenas: Imagine if for all the cup games it was like, all right, if the Spurs have a home game, like, we are playing it at UTSA.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "A Spurs player expresses excitement about playing in a college arena.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Unidentified speaker",
+      "timestamp": "13:44",
+      "summary_phrase": "Spurs player on getting tips from Jason Tatum",
+      "names_mentioned": [
+        "Jason Tatum"
+      ],
+      "excerpt": "It seemed like you were asking him some tips.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "I was in his first ever elite camp. Yeah, can you talk about that kind of being in his camp and then what he kind of told you after that game?"
+        },
+        {
+          "speaker": "Unidentified speaker",
+          "text": "It seemed like you were asking him some tips. Yeah, it was um, it's crazy that I was in his first ever elite camp. I remember, um, he was chilling at the end of the camp, kind of pulling me. I was like, man, like I hope I get an opportunity to play against you in the NBA one day."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Unidentified speaker"
+      ],
+      "reporter_split": true,
+      "start_seconds": 824,
+      "end_seconds": 859,
+      "speaker_confidence": "inferred",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "On Jayson Tatum: It is crazy that I was in his first ever elite camp. I remember he was chilling at the end of the camp, kind of pulling me. I was like, man, I hope I get an opportunity to play against you in the NBA one day.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "SAS",
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "A Spurs player recounts his experience attending Jayson Tatum's elite camp as a youth.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Unidentified speaker",
+      "timestamp": "17:47",
+      "summary_phrase": "Spurs player on consistency and team defense",
+      "names_mentioned": [],
+      "excerpt": "I think the biggest thing is after playing Boston, not too long ago, it's being consistent.",
+      "quote": "I think the biggest thing is after playing Boston, not too long ago, it's being consistent. Obviously, they're a really good basketball team, and they make you work on both sides of the floor, so as consistent as we can be in 48 minutes, that's what we want to try to do.",
+      "text_blocks": [],
+      "start_seconds": 1067,
+      "end_seconds": 1087,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "The biggest thing is after playing Boston, not too long ago, it is being consistent. They make you work on both sides of the floor, so as consistent as we can be in 48 minutes, that is what we want to try to do.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "A Spurs player emphasizes the need for consistency after facing the Boston Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Unidentified speaker",
+      "timestamp": "20:35",
+      "summary_phrase": "Spurs player on why he stopped playing 2K",
+      "names_mentioned": [],
+      "excerpt": "I stopped playing 2K, probably when my daughter was born, man. Just the time for the game",
+      "quote": "You know, I stopped playing 2K, probably when my daughter was born, man. Just the time for the game, and my time with my kids, it just, yeah.",
+      "text_blocks": [],
+      "start_seconds": 1235,
+      "end_seconds": 1246,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "I stopped playing 2K, probably when my daughter was born, man. Just the time for the game, and my time with my kids, it just, yeah.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "A Spurs player explains why he stopped playing the NBA 2K video game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 20,
+      "speaker": "Unidentified speaker",
+      "timestamp": "25:01",
+      "summary_phrase": "Spurs player on his shooting process",
+      "names_mentioned": [],
+      "excerpt": "I think just, obviously with our new lineup, having the three guards out there, I think just knowing",
+      "quote": "I think just, obviously with our new lineup, having the three guards out there, I think just knowing I was going to be off the ball a lot more, so trying to sprint to corners, sprint to space, you know, trying to watch a lot of film on our spacing, understanding where I could get shots from, and I think when I do a good job at that, I usually get pretty good looks.",
+      "text_blocks": [],
+      "start_seconds": 1501,
+      "end_seconds": 1529,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "On his shooting process: Knowing I was going to be off the ball a lot more, so trying to sprint to corners, sprint to space, trying to watch a lot of film on our spacing, understanding where I could get shots from.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "A Spurs player discusses adjusting his shooting process to fit the team's new lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "hQ-Xt1cGVe0",
+  "url": "https://www.youtube.com/watch?v=hQ-Xt1cGVe0",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-11T01:05:07Z",
+  "duration_seconds": 1968,
+  "processed_at": "2026-12-11T08:03:06Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,175 @@
+{
+  "video_title": "De'Aaron Fox on Playing in the NBA Cup Tournament",
+  "speakers_seen": [
+    "De'Aaron Fox"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "De'Aaron Fox",
+      "timestamp": "00:26",
+      "summary_phrase": "De'Aaron Fox on whether the NBA Cup identifies future title contenders",
+      "names_mentioned": [],
+      "excerpt": "the better teams in the league find their way into the tournament and then winning big games",
+      "quote": "The cup is still early, this is only the fourth year, but so far, teams who have gotten this far have played for a title over the past two years of the tournament. I think this event is simply identifying teams that might be ready to make a finals run early on. The better teams in the league find their way into the tournament and then winning big games. That is what happens throughout the course of a season when you have big games, and that is what happens throughout the playoffs. I do not think it is an outlier. Clearly, for the last few years, there has been enough information to see the trend, but we will see what the future holds.",
+      "start_seconds": 26,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "De'Aaron Fox believes the NBA Cup is a legitimate indicator of title contenders, noting that teams who advance in the tournament have consistently proven they are ready to make a deep run in the playoffs.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "De'Aaron Fox shares his perspective on whether the NBA Cup tournament serves as an indicator for future championship contenders.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "De'Aaron Fox",
+      "timestamp": "01:47",
+      "summary_phrase": "De'Aaron Fox on Keegan Murray's development and role",
+      "names_mentioned": [
+        "Keegan Murray",
+        "Victor Wembanyama",
+        "Nikola Jokic"
+      ],
+      "excerpt": "the hardest position in the NBA is being the backup to Victor Wembanyama and Nikola Jokic",
+      "quote": "Keegan Murray is ready and he is continuing to get there. When you do not play a lot of minutes, especially as a rookie, and then you get those minutes and you are playing behind Victor Wembanyama and Nikola Jokic, that could be very nerve-wracking. I have said it before, the hardest position in the NBA is being the backup to Victor Wembanyama and Nikola Jokic. People always talk about how those 12 to 16 minutes look when they are not on the court, and it is not just about him, it is about the four other guys that are on the court with him when he is out there. For us, we do not want him to think too much. We want him to do what he does, and that is screen, roll, and rebound. We do not want to ask him to do what Victor Wembanyama does because no one can do what he does.",
+      "start_seconds": 107,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "De'Aaron Fox says the hardest job in the NBA is being the backup to stars like Victor Wembanyama and Nikola Jokic. He wants Keegan Murray to focus on his role and stop overthinking his minutes.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Keegan Murray",
+          "Victor Wembanyama",
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "SAC",
+          "SAS",
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "De'Aaron Fox discusses the development of Keegan Murray and the challenges of playing behind stars like Victor Wembanyama and Nikola Jokic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "De'Aaron Fox",
+      "timestamp": "03:01",
+      "summary_phrase": "De'Aaron Fox on the unique atmosphere of NBA Cup games",
+      "names_mentioned": [],
+      "excerpt": "there is always a different type of feel when you are in a college facility",
+      "quote": "I think it is cool. Being able to do things that are out of the ordinary, and obviously teams are going overseas and playing two games. That type of travel is a little different, but if we can do it when we are doing things like that here in the States, I think it is cool. I have liked it. I was not in college very long, but there is always a different type of feel when you are in a college facility and then playing at a college arena. I think there will be a great feel to it tomorrow.",
+      "start_seconds": 181,
+      "end_seconds": 220,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "De'Aaron Fox says he enjoys the unique atmosphere of NBA Cup games, noting that playing in different venues and the change of pace brings a different feel to the regular season.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "De'Aaron Fox comments on the unique atmosphere and travel associated with NBA Cup games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "De'Aaron Fox",
+      "timestamp": "05:10",
+      "summary_phrase": "De'Aaron Fox on player competitiveness in the NBA Cup",
+      "names_mentioned": [],
+      "excerpt": "players take it more seriously than people seem to think",
+      "quote": "I think players take it more seriously than people seem to think. That is from people being competitive. If you throw a random tournament out there, guys are going to try to win regardless of what they are playing for. Obviously, if you make it to the championship, you play an extra game throughout the season, but we are already playing 82 games in the course of a season, what is 83? If people question how guys in the locker room are taking it, guys want to win. If you put a trophy in front of them, if you put 10 dollars in front of them, guys do shooting contests for money, guys want to win. That is just competitors being competitive.",
+      "start_seconds": 310,
+      "end_seconds": 357,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "De'Aaron Fox on why players take the NBA Cup seriously: If you put a trophy or even 10 dollars in front of NBA players, they are going to try to win. That is just competitors being competitive.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "De'Aaron Fox explains why NBA players take the NBA Cup tournament seriously due to their inherent competitive nature.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "De'Aaron Fox",
+      "timestamp": "07:11",
+      "summary_phrase": "De'Aaron Fox on managing injuries during the NBA season",
+      "names_mentioned": [
+        "Jaylen Brown"
+      ],
+      "excerpt": "when you are in the league for so long, no one is 100 percent after mid December",
+      "quote": "You get banged up throughout the course of the year. Beginning of the year I was fine, and then I get kicked in the same ankle and I would not say I am 100 percent, but when you are in the league for so long, no one is 100 percent after mid December, January. No one is 100 percent throughout the course of the season. Even like last year, New York wins the finals and you hear Jaylen Brown and Jaylen gets surgery. No one is 100 percent throughout the course of the season, so you have to still figure out ways to win regardless of who steps out there.",
+      "start_seconds": 431,
+      "end_seconds": 470,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "De'Aaron Fox admits he is not 100 percent healthy, but says that is the reality of the NBA. No one is fully healthy after mid December, and you have to figure out ways to win regardless.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaylen Brown"
+        ],
+        "teams": [
+          "SAC",
+          "BOS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "De'Aaron Fox discusses the reality of playing through injuries during the long NBA season and references Jaylen Brown's post-season surgery.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "6sDv2a6KZEg",
+  "url": "https://www.youtube.com/watch?v=6sDv2a6KZEg",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-10T23:06:32Z",
+  "duration_seconds": 470,
+  "processed_at": "2026-12-11T08:03:21Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false
+}

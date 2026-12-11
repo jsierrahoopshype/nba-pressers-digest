@@ -1,0 +1,358 @@
+{
+  "video_title": "Jordan Walsh HASN'T Watched Hoosiers | NBA Cup Interview",
+  "speakers_seen": [
+    "Jordan Walsh",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Walsh",
+      "speakers": [
+        "Unidentified speaker",
+        "Jordan Walsh"
+      ],
+      "timestamp": "00:27",
+      "summary_phrase": "Jordan Walsh names his best college basketball team of all time",
+      "names_mentioned": [],
+      "excerpt": "my Arkansas team. For sure.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "With this being NBA University for the series NBA Cup, I have to know, who do you think is the best college basketball team of all time?"
+        },
+        {
+          "speaker": "Jordan Walsh",
+          "text": "My Arkansas team. For sure."
+        }
+      ],
+      "start_seconds": 27,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Jordan Walsh is keeping it real about his college basketball loyalties. When asked for the best team of all time, he did not hesitate: My Arkansas team. For sure.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jordan Walsh is asked to name the best college basketball team of all time during an interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Walsh",
+      "speakers": [
+        "Unidentified reporter",
+        "Jordan Walsh"
+      ],
+      "timestamp": "00:36",
+      "summary_phrase": "Jordan Walsh on the intimacy of playing in smaller college arenas",
+      "names_mentioned": [],
+      "excerpt": "you can really feel each fan's voice. I think that makes a big difference.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Do you like playing in a college arena like this?"
+        },
+        {
+          "speaker": "Jordan Walsh",
+          "text": "Yeah, I think it makes it more intimate because it's smaller. You can really feel each fan's voice. I think that makes a big difference. Every game has felt like a finals game anyway, but I think in a smaller arena it's even going to pop off even more."
+        }
+      ],
+      "start_seconds": 36,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jordan Walsh says playing in smaller college arenas makes a difference. He thinks the intimacy of the crowd makes the game feel like a finals atmosphere.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jordan Walsh shares his thoughts on playing in smaller college arenas during an NBA Cup interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Walsh",
+      "speakers": [
+        "Unidentified speaker",
+        "Jordan Walsh"
+      ],
+      "timestamp": "00:52",
+      "summary_phrase": "Jordan Walsh wants to play at Kentucky's arena",
+      "names_mentioned": [],
+      "excerpt": "Kentucky. Be fire. Definitely Kentucky. I think that's the one that everybody's kind of like, I want to play there.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Arkansas of course, but any other arenas you'd like to see it go to in the future?"
+        },
+        {
+          "speaker": "Jordan Walsh",
+          "text": "Kentucky. Be fire. Definitely Kentucky. I think that's the one that everybody's kind of like, I want to play there and then get that feel."
+        }
+      ],
+      "start_seconds": 52,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "If Jordan Walsh could pick any other arena to play in, he has his eyes on Kentucky. He says playing there would be fire.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jordan Walsh mentions which college arena he would like to play in during an interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Walsh",
+      "speakers": [
+        "Unidentified reporter",
+        "Jordan Walsh"
+      ],
+      "timestamp": "01:06",
+      "summary_phrase": "Jordan Walsh on the Celtics' turnaround after recent losses",
+      "names_mentioned": [],
+      "excerpt": "this team's coming together and now is rallied around the NBA Cup",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What's the biggest factor in you guys turning it around after losing six out of seven last month?"
+        },
+        {
+          "speaker": "Jordan Walsh",
+          "text": "The factor is just losing those games. I've talked to a lot of guys and they said a lot of past teams that they've been on, when they go through a time like that, it shuts down. People start giving up and feeling bad for themselves. But this team's coming together and now is rallied around the NBA Cup, and so now we have 15 guys who are just committed to winning this game, and that's what makes it special."
+        }
+      ],
+      "start_seconds": 66,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jordan Walsh on the Celtics turnaround: He says while past teams might have shut down after a rough stretch, this group has rallied around the NBA Cup with 15 guys committed to winning.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jordan Walsh discusses how the Celtics team rallied together after a difficult stretch of losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordan Walsh",
+      "speakers": [
+        "Unidentified speaker",
+        "Jordan Walsh"
+      ],
+      "timestamp": "01:34",
+      "summary_phrase": "Jordan Walsh on managing personal struggles and team adversity",
+      "names_mentioned": [],
+      "excerpt": "I've got used to that. How can I manage it when I am in and when I am playing?",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You were going through a couple things at that time, sitting for two games, 16 out of 21 on the road, and obviously those struggles were maybe the first time in your career. How did you handle all that individually, the travel, going through those couple games you were out and all the losing?"
+        },
+        {
+          "speaker": "Jordan Walsh",
+          "text": "There's nothing new about the losing, obviously, but when you have a good group of guys who want to come back from that, it's easy to come back. When it comes to the other stuff, it's nothing different. Last year I was in a similar position where I would not play some games and then come out starting five in a row. So on that part, it's like, I've got used to that. How can I manage it when I am in and when I am playing to get the best results so that I can stay in that position? So it's just managing that is probably the biggest thing."
+        }
+      ],
+      "start_seconds": 94,
+      "end_seconds": 157,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jordan Walsh on handling rotation changes and personal adversity: He says he is focused on managing his opportunities to get the best results so he can stay in the rotation.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jordan Walsh explains how he manages his personal role and playing time within the team rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jordan Walsh",
+      "speakers": [
+        "Unidentified reporter",
+        "Jordan Walsh"
+      ],
+      "timestamp": "02:17",
+      "summary_phrase": "Jordan Walsh on the motivation behind bringing Brad Stevens back",
+      "names_mentioned": [
+        "Brad Stevens",
+        "Mike",
+        "PG"
+      ],
+      "excerpt": "we're wanting to do it for like Mike and PG",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "To what degree was it a motivating factor for you guys to get Brad Stevens back in this building?"
+        },
+        {
+          "speaker": "Jordan Walsh",
+          "text": "I think a big thing was we're wanting to do it for like Mike and PG, and then of course the younger guys, the two-way guys, and then the staff. Everybody gets to eat off of this game, and it can change a lot of things for a lot of people. So that's the factor that we've kept on our minds in this tournament."
+        }
+      ],
+      "start_seconds": 137,
+      "end_seconds": 169,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jordan Walsh says the Celtics are motivated in the NBA Cup because they want to win for the staff and younger players. He notes that the tournament success can change a lot of things for a lot of people in the organization.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brad Stevens"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jordan Walsh discusses the team's motivation during the NBA Cup and the importance of the tournament for the organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jordan Walsh",
+      "speakers": [
+        "Unidentified reporter",
+        "Jordan Walsh"
+      ],
+      "timestamp": "02:41",
+      "summary_phrase": "Jordan Walsh on Mike's leadership and role as the team glue",
+      "names_mentioned": [
+        "Mike"
+      ],
+      "excerpt": "he keeps the team together. He's kind of like the glue that holds everybody together",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You mentioned Mike. What's his value been to this team as a veteran player?"
+        },
+        {
+          "speaker": "Jordan Walsh",
+          "text": "He's been a great leader, a guy I talk to off the court as well. Really good dude, but he keeps the team together. He's kind of like the glue that holds everybody together, and then when the coaches are not at their best, he holds them accountable, and the players aren't at their best, he holds us accountable. So he's kind of that glue that keeps the organization together right now."
+        }
+      ],
+      "start_seconds": 161,
+      "end_seconds": 194,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jordan Walsh calls his teammate the glue that holds the Celtics together. He says he keeps everyone accountable, from the players to the coaches, when they are not at their best.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike Muscala"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jordan Walsh describes the leadership value that veteran teammate Mike Muscala brings to the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jordan Walsh",
+      "speakers": [
+        "Unidentified reporter",
+        "Jordan Walsh"
+      ],
+      "timestamp": "03:01",
+      "summary_phrase": "Jordan Walsh on the financial impact of the NBA Cup",
+      "names_mentioned": [],
+      "excerpt": "everybody knows what's at stake in this tournament, and so having those guys come along the road",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "It sounds like you guys are really aware of how much the money could mean to some guys. Is that something you talked about in the past, or is this kind of the first time you guys have done that, and what has been the message about that?"
+        },
+        {
+          "speaker": "Jordan Walsh",
+          "text": "This is the first example we've had of this or the first change or challenge we have. It's the first time it's come up. Everybody knows what's at stake in this tournament, and so having those guys come along the road to bring that support and that energy, it makes much more of a difference."
+        }
+      ],
+      "start_seconds": 181,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jordan Walsh admits the Celtics are very aware of the financial stakes of the NBA Cup. He says the team understands what is on the line and that awareness brings extra support and energy to the court.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jordan Walsh discusses the team's awareness of the financial incentives associated with the NBA Cup tournament.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "vB-s-6hIaT0",
+  "url": "https://www.youtube.com/watch?v=vB-s-6hIaT0",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-10T21:14:14Z",
+  "duration_seconds": 210,
+  "processed_at": "2026-12-11T08:04:08Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
