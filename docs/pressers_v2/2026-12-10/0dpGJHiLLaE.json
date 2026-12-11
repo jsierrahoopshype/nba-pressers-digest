@@ -1,0 +1,223 @@
+{
+  "video_title": "Cavs at Heat | Kenny Atkinson Post Game | 12.10.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:08",
+      "summary_phrase": "Kenny Atkinson on the team's locker room response to blowout loss",
+      "names_mentioned": [],
+      "excerpt": "you lose by 50 plus points, you got things to talk about. We talk about things as a group",
+      "quote": "You lose by 50 plus points, you got things to talk about. We talk about things as a group and as a family. It stays in house, but I think it's sometimes good to talk things out.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Kenny Atkinson on the Cavs locker room after a 50 point loss: You lose by 50 plus points you got things to talk about. We talk about things as a group and as a family. It stays in house but I think it is sometimes good to talk things out.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the team's internal response following a significant blowout loss to the Miami Heat.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:26",
+      "summary_phrase": "Kenny Atkinson credits Miami Heat for hot shooting performance",
+      "names_mentioned": [],
+      "excerpt": "got really hot in the first quarter with the threes, and then it snowballed from there",
+      "quote": "Listen, first, they played -- first, we'll give them a lot of credit. I think they were they were great. Got really hot in the first quarter with the threes, and then it snowballed from there. So, just got to give them a lot of credit. We weren't up to the task.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson gives credit to the Heat for their hot shooting performance: They were great. Got really hot in the first quarter with the threes and then it snowballed from there. We were not up to the task.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson credits the Miami Heat for their strong shooting performance during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:51",
+      "summary_phrase": "Kenny Atkinson on maintaining team culture after a blowout loss",
+      "names_mentioned": [],
+      "excerpt": "we have a high character group that can talk to each other, talk to each other respectfully",
+      "quote": "Listen, I think anytime you lose a big like this, you have honest conversations. We have a high character group that can talk to each other, talk to each other respectfully. And I love our leadership, I love how they approach things. We can have honest conversations with each other, but professional, adult. It's good to talk things out sometimes.",
+      "text_blocks": [],
+      "start_seconds": 51,
+      "end_seconds": 74,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Atkinson on maintaining team culture after the blowout: I think anytime you lose big like this you have honest conversations. We have a high character group that can talk to each other respectfully. I love our leadership.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson reflects on the team's character and leadership following a lopsided defeat.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:27",
+      "summary_phrase": "Kenny Atkinson on player-led accountability within the team",
+      "names_mentioned": [],
+      "excerpt": "we're a player led group, so these are times where players have to talk amongst each other",
+      "quote": "These are, you know, we're a player led group, so these are times where players have to talk amongst each other.",
+      "text_blocks": [],
+      "start_seconds": 87,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson emphasizes player accountability after the loss: We are a player led group so these are times where players have to talk amongst each other.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kenny Atkinson emphasizes the importance of player-led accountability within the locker room.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:49",
+      "summary_phrase": "Kenny Atkinson critiques team transition defense against Miami",
+      "names_mentioned": [],
+      "excerpt": "they ran by us, you know, way too many times. That's the number one disappointing thing",
+      "quote": "They ran by us, you know, way too many times. That's the number one disappointing thing. Way too many layups and easy baskets in transition. Credit to them, they they played with great pace, great force.",
+      "text_blocks": [],
+      "start_seconds": 109,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson on the Cavs transition defense: They ran by us way too many times. That is the number one disappointing thing. Way too many layups and easy baskets in transition.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson critiques the team's transition defense and the ease with which Miami scored.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:11",
+      "summary_phrase": "Kenny Atkinson remains confident in team's ability to bounce back",
+      "names_mentioned": [],
+      "excerpt": "17 and 16 last year, went to the conference finals. We obviously got to look at everything",
+      "quote": "Yeah, of course. 17 and 16 last year, went to the conference finals. We obviously got to look at everything. Everything's on the board when, you know, in situations like this. We got to really study it, see what adjustments we can make.",
+      "text_blocks": [],
+      "start_seconds": 131,
+      "end_seconds": 148,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Atkinson remains confident the Cavs can bounce back: We obviously got to look at everything. Everything is on the board in situations like this. We got to really study it and see what adjustments we can make.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson expresses confidence in the team's ability to bounce back and evaluate necessary adjustments.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:32",
+      "summary_phrase": "Kenny Atkinson outlines path to fixing team performance",
+      "names_mentioned": [],
+      "excerpt": "I think it starts tonight, I think starts with conversations, honest conversations amongst the group",
+      "quote": "I think it starts tonight, I think starts with conversations, honest conversations amongst the group. And then as a coaching staff, we got to, you know, study it and figure out what we can give them to help them.",
+      "text_blocks": [],
+      "start_seconds": 152,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson on the path to fixing the team performance: It starts tonight with honest conversations amongst the group. As a coaching staff we have to study it and figure out what we can give them to help them.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson outlines the immediate steps the team and coaching staff will take to address the performance issues.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "0dpGJHiLLaE",
+  "url": "https://www.youtube.com/watch?v=0dpGJHiLLaE",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-11T03:38:20Z",
+  "duration_seconds": 171,
+  "processed_at": "2026-12-11T07:10:43Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

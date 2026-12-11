@@ -1,0 +1,165 @@
+{
+  "video_title": "Tyler Herro Postgame Media Availability | 12.10.26",
+  "speakers_seen": [
+    "Tyler Herro"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyler Herro",
+      "timestamp": "00:20",
+      "summary_phrase": "Tyler Herro on the team's lack of defensive urgency",
+      "names_mentioned": [],
+      "excerpt": "we didn't have a sense of urgency on that side of the floor",
+      "quote": "We didn't have a sense of urgency on that side of the floor. Defensively is, like I said the other day, where we can hang our hat whether shots are falling or not. But we have to commit to it at the end of the day as a group.",
+      "text_blocks": [],
+      "start_seconds": 20,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tyler Herro says the Bucks lacked a sense of urgency on the defensive end tonight. He emphasized that defense is where the team needs to hang their hat regardless of whether shots are falling.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro discusses the team's lack of defensive urgency following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyler Herro",
+      "timestamp": "00:55",
+      "summary_phrase": "Tyler Herro on finding consistency in offensive and defensive play",
+      "names_mentioned": [],
+      "excerpt": "we're trying to find a consistency to our offensive games",
+      "quote": "The same way we're trying to find a consistency to our offensive games, I think defensively we got to find a way that defense can show up every night. It's energy, effort, the want to do it, and then having guys be on a string and flying around and playing for each other.",
+      "text_blocks": [],
+      "start_seconds": 55,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyler Herro on the team defensive struggles: We have to find a way to make sure the defense shows up every night. It comes down to energy, effort, and the want to do it.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro explains the need for consistent defensive effort and energy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyler Herro",
+      "timestamp": "01:23",
+      "summary_phrase": "Tyler Herro on the challenges of a condensed NBA schedule",
+      "names_mentioned": [],
+      "excerpt": "it's a tough league no matter how many games you play back-to-backs",
+      "quote": "It's a little change to the schedule, you know, usually you play every other day, but you got to be ready to play every night. It's a tough league no matter how many games you play back-to-backs, days off, you got to be ready to play, that's our job.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 102,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Tyler Herro on the condensed NBA schedule: It is a tough league no matter how many games you play. You have to be ready to play every night because that is our job.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Tyler Herro comments on the challenges of maintaining readiness during a condensed NBA schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyler Herro",
+      "timestamp": "02:05",
+      "summary_phrase": "Tyler Herro on his teammate's aggressive play and rebounding",
+      "names_mentioned": [],
+      "excerpt": "he's asserted himself on the offensive glass",
+      "quote": "He's asserted himself, I think, on the offensive glass, getting extra possessions for us, and he gets his opportunities to attack downhill, I think that's when he's at his best. Obviously he can shoot it as well, but he looked good tonight being aggressive, getting on the glass, and obviously got rewarded with some free throws.",
+      "text_blocks": [],
+      "start_seconds": 125,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tyler Herro praises a teammate for his aggressive play on the offensive glass: He is at his best when he is attacking downhill and getting extra possessions for us.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tyler Herro praises an unnamed teammate for his aggressive play and rebounding performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tyler Herro",
+      "timestamp": "02:32",
+      "summary_phrase": "Tyler Herro on controlling energy and effort as a rookie",
+      "names_mentioned": [],
+      "excerpt": "the one thing you can control is the energy and the effort",
+      "quote": "Each game is different. The one thing you can control is the energy and the effort, and that's why I said I think controlling his ability to attack, coach wants us tagging up on every three, so being able to attack, get the offensive rebounds, create that extra possessions for us, I think that's big.",
+      "text_blocks": [],
+      "start_seconds": 152,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyler Herro highlights the importance of controlling energy and effort: The one thing you can control is the energy and the effort and that is big for us.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tyler Herro discusses the importance of controlling energy and following coaching instructions regarding rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "yz7yCRwGMJw",
+  "url": "https://www.youtube.com/watch?v=yz7yCRwGMJw",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-11T04:33:21Z",
+  "duration_seconds": 179,
+  "processed_at": "2026-12-11T07:09:41Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

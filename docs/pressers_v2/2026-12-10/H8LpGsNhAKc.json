@@ -1,0 +1,235 @@
+{
+  "video_title": "“We Need To Execute On Offense & Shut Them Down On Defense.” | Zyon Pullin Postgame Sound | 12.10.26",
+  "speakers_seen": [
+    "Zyon Pullin"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Zyon Pullin",
+      "speakers": [],
+      "timestamp": "00:07",
+      "summary_phrase": "Zyon Pullin on Minnesota's fourth-quarter defensive lapses",
+      "names_mentioned": [],
+      "excerpt": "we got to find a way to execute down the stretch and then get stops",
+      "quote": "I think some shots didn't fall and defensively they made some tough ones. We got to find a way to execute down the stretch and then get stops. When A-Cuff and those guys start getting it rolling, we got to cut their water off.",
+      "verbatim_original_language": "",
+      "start_seconds": 7,
+      "end_seconds": 24,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Zyon Pullin on the Timberwolves late game struggles against the Kings: We got to find a way to execute down the stretch and then get stops. When they start getting it rolling we got to cut their water off.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Zyon Pullin discusses the Timberwolves' defensive struggles and offensive execution during the fourth quarter of their game against the Kings.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Zyon Pullin",
+      "speakers": [],
+      "timestamp": "00:27",
+      "summary_phrase": "Zyon Pullin on his growing confidence and role",
+      "names_mentioned": [],
+      "excerpt": "the more I play, the more comfortable I get",
+      "quote": "It's definitely been helping, just instilling that confidence in me. The more I play, the more comfortable I get. It's just good the coach trusts me to be in the game in certain situations, and I just keep building off of it.",
+      "verbatim_original_language": "",
+      "start_seconds": 27,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Zyon Pullin on his role with the Timberwolves: The more I play the more comfortable I get. It is just good the coach trusts me to be in the game in certain situations and I just keep building off of it.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Zyon Pullin reflects on his increasing comfort level and the trust he is building with the coaching staff to play in high-leverage situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Zyon Pullin",
+      "speakers": [],
+      "timestamp": "00:46",
+      "summary_phrase": "Zyon Pullin on his aggressive offensive approach",
+      "names_mentioned": [],
+      "excerpt": "being aggressive, trying to make the right play is the biggest thing",
+      "quote": "Being aggressive, trying to make the right play is the biggest thing. Whatever the defense gives me, I try to take advantage of it. Clearly, touching the paint and trying to make the right decision from there.",
+      "verbatim_original_language": "",
+      "start_seconds": 46,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Zyon Pullin on his offensive approach: Being aggressive trying to make the right play is the biggest thing. Whatever the defense gives me I try to take advantage of it. Touching the paint and trying to make the right decision from there.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Zyon Pullin explains his offensive mindset and focus on being aggressive while making the right decisions after penetrating the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Zyon Pullin",
+      "speakers": [],
+      "timestamp": "01:07",
+      "summary_phrase": "Zyon Pullin on building trust with the coaching staff",
+      "names_mentioned": [],
+      "excerpt": "trying to keep building that trust with the coaching staff",
+      "quote": "It's definitely continuing to grow. The more I play, being here in the summer and preseason, I'm just trying to keep building that trust with the coaching staff and keep building off it for the next game.",
+      "verbatim_original_language": "",
+      "start_seconds": 67,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Zyon Pullin on his relationship with the coaching staff: The more I play being here in the summer and preseason I am just trying to keep building that trust with the coaching staff and keep building off it for the next game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Zyon Pullin discusses his ongoing efforts to earn and maintain the trust of the coaching staff through his performance and preparation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Zyon Pullin",
+      "speakers": [],
+      "timestamp": "01:28",
+      "summary_phrase": "Zyon Pullin on the impact of the Kings' crowd",
+      "names_mentioned": [],
+      "excerpt": "their crowd definitely got them involved and definitely helped the momentum",
+      "quote": "I think their crowd definitely got them involved and definitely helped the momentum-wise. Their stops led to some loud buckets. We just got to find a way to get stops down the stretch and execute offensively.",
+      "verbatim_original_language": "",
+      "start_seconds": 88,
+      "end_seconds": 102,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Zyon Pullin on the atmosphere in Sacramento: I think their crowd definitely got them involved and helped momentum wise. Their stops led to some loud buckets. We just got to find a way to get stops down the stretch.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Zyon Pullin comments on how the Sacramento Kings' home crowd influenced the momentum of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Zyon Pullin",
+      "speakers": [],
+      "timestamp": "01:49",
+      "summary_phrase": "Zyon Pullin on defending De'Aaron Fox",
+      "names_mentioned": [
+        "De'Aaron Fox"
+      ],
+      "excerpt": "he's super aggressive, clearly very talented",
+      "quote": "He's super aggressive, clearly very talented. I thought we did pretty solid on him defensively, and then he made some good ones towards the end. We just got to find a way to get some stops.",
+      "verbatim_original_language": "",
+      "start_seconds": 109,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Zyon Pullin on defending DeAaron Fox: He is super aggressive clearly very talented. I thought we did pretty solid on him defensively and then he made some good ones towards the end. We just got to find a way to get some stops.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "De'Aaron Fox"
+        ],
+        "teams": [
+          "MIN",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Zyon Pullin evaluates the Timberwolves' defensive performance against De'Aaron Fox during their recent matchup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Zyon Pullin",
+      "speakers": [],
+      "timestamp": "02:21",
+      "summary_phrase": "Zyon Pullin on his preparation for increased playing time",
+      "names_mentioned": [],
+      "excerpt": "I feel like I've been preparing my whole life",
+      "quote": "I feel like I've been preparing my whole life to have that opportunity for whenever it comes. I'm staying ready, staying in the gym, making sure I'm doing the right things, taking care of my body—those little things so when I do get the opportunity, I can try to take advantage of it.",
+      "verbatim_original_language": "",
+      "start_seconds": 141,
+      "end_seconds": 161,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Zyon Pullin on staying ready for his opportunity: I feel like I have been preparing my whole life to have that opportunity for whenever it comes. I am staying ready staying in the gym and taking care of my body.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Zyon Pullin describes his personal preparation and dedication to staying ready for increased playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "H8LpGsNhAKc",
+  "url": "https://www.youtube.com/watch?v=H8LpGsNhAKc",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-11T06:36:08Z",
+  "duration_seconds": 176,
+  "processed_at": "2026-12-11T07:08:13Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

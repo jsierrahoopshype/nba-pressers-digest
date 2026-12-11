@@ -1,0 +1,213 @@
+{
+  "video_title": "Mike Woodson reveals message that sparked Kings’ comeback win | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:43",
+      "summary_phrase": "Mike Woodson on the team's defensive turnaround in the fourth quarter",
+      "names_mentioned": [],
+      "excerpt": "I thought our defense really came to life. You hold this team to 106 points, you doing a pretty good job.",
+      "quote": "We were down 13 with 5:40 on the clock. We had nowhere to go but up, and I thought our defense really came to life. We had been playing pretty decent defense. You hold this team to 106 points, you doing a pretty good job. There are a lot of things we still got to clean up, but I thought in that five-minute mark our defense really got good and we got stops, got the rebound and we were able to push the ball and get a few buckets.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mike Woodson on the Kings comeback win: We were down 13 with 5:40 on the clock. We had nowhere to go but up, and I thought our defense really came to life.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the team's defensive turnaround during the final minutes of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:30",
+      "summary_phrase": "Mike Woodson on the team's collective effort and need for offensive improvement",
+      "names_mentioned": [],
+      "excerpt": "I thought it was a total team effort. I thought it was carryover from when we started this journey.",
+      "quote": "I thought it was a total team effort. I thought it was carryover from when we started this journey five days ago in practice. Our practices have been pretty competitive and been good. I have been able to get a few things in, but I still got to help them offensively. We had a lot of dry spells within this game and I got to help them in that regard, but I thought for the most part we competed for 48 minutes and that means a lot.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson admits the team is still struggling offensively: We had a lot of dry spells within this game and I got to help them in that regard.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson reflects on the team's competitive practices and his need to improve the offensive execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:20",
+      "summary_phrase": "Mike Woodson on the importance of defensive stops in securing the win",
+      "names_mentioned": [],
+      "excerpt": "It was the difference in winning and losing this game tonight.",
+      "quote": "It was the difference in winning and losing this game tonight. Guys stepped up and we weren't giving straight-line drives. We kept bodies in front of us and when shots were taken, we were challenging shots and we were in position to rebound the ball. That's a perfect combination when you're doing that and then we executed pretty well coming down the stretch to make the big shots that we needed to make.",
+      "text_blocks": [],
+      "start_seconds": 140,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson on the keys to the win: Guys stepped up and we weren't giving straight-line drives. We kept bodies in front of us and when shots were taken, we were challenging shots.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson explains how defensive stops and rebounding were the keys to winning the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Woodson",
+      "timestamp": "03:34",
+      "summary_phrase": "Mike Woodson on his coaching style and demanding accountability from players",
+      "names_mentioned": [
+        "Larry Brown"
+      ],
+      "excerpt": "You got to know when to be demanding and you got to know when to pat them on the butt too.",
+      "quote": "I've learned from some of the best, the Larry Browns, and I've worked for a lot of great coaches. Sometimes you just got to be straightforward. There's no disrespect or anything like that, man. I want the same thing that these guys want. I want to win. Sometimes it's demanding, but you got to know when to be demanding and you got to know when to pat them on the butt too, and that's what good coaches do. I try to be very consistent in that regard.",
+      "text_blocks": [],
+      "start_seconds": 214,
+      "end_seconds": 247,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Mike Woodson on his coaching philosophy: Sometimes you just got to be straightforward. I want the same thing that these guys want. I want to win. Sometimes it's demanding, but you got to know when to pat them on the butt too.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Larry Brown"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson describes his coaching philosophy and how he balances being demanding with supporting his players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Woodson",
+      "timestamp": "04:43",
+      "summary_phrase": "Mike Woodson on the expected roles of Zach Collins and Doug McDermott",
+      "names_mentioned": [
+        "Zach Collins",
+        "Doug McDermott"
+      ],
+      "excerpt": "You get Zach back, that's what he's supposed to do. He's supposed to score the ball. Monk can score the ball.",
+      "quote": "When you look at our roster, they're supposed to do that. You get Zach back, that's what he's supposed to do. He's supposed to score the ball. Monk can score the ball. I just got to put them in the best position possible to help us score the basketball. It's not just scoring, they got to compete on the other end too because those positions are played at a high level and I got to have them competing at a high level when it comes to that.",
+      "text_blocks": [],
+      "start_seconds": 283,
+      "end_seconds": 316,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mike Woodson on the roles of Zach Collins and Monk: They are supposed to do that. They are supposed to score the ball. I just got to put them in the best position possible to help us score the basketball.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach Collins",
+          "Doug McDermott",
+          "Malik Monk"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson discusses the scoring expectations and roles for Zach Collins, Doug McDermott, and Malik Monk.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mike Woodson",
+      "timestamp": "05:25",
+      "summary_phrase": "Mike Woodson on the defensive contributions of Gabe Vincent and the team's small lineups",
+      "names_mentioned": [
+        "Gabe Vincent"
+      ],
+      "excerpt": "I got enough faith in Gabe because he defends, he gets up and really tries to defend.",
+      "quote": "We're small, but I got enough faith in Gabe because he defends, he gets up and really tries to defend. I got to get a-cuff doing the same thing and Monk has got to just be a little more solid. We can play that lineup some because all those guys can handle the ball and with Gabe out there it takes the ball out of a-cuff's hands and relieves him a little bit.",
+      "text_blocks": [],
+      "start_seconds": 325,
+      "end_seconds": 353,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson on playing small ball: We are small, but I have enough faith in Gabe because he defends, he gets up and really tries to defend.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Gabe Vincent",
+          "Malik Monk"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson explains his reasoning for using smaller lineups and the defensive responsibilities of Gabe Vincent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "lBNV-kLxRRQ",
+  "url": "https://www.youtube.com/watch?v=lBNV-kLxRRQ",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-11T06:59:09Z",
+  "duration_seconds": 358,
+  "processed_at": "2026-12-11T07:08:10Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

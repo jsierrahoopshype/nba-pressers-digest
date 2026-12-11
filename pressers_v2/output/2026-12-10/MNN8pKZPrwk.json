@@ -1,0 +1,209 @@
+{
+  "video_title": "Erik Spoelstra Talks Miami Heat Blowout of Cavs, Giannis Return, Defense Improving, Dru Smith Steals",
+  "speakers_seen": [
+    "Erik Spoelstra"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "00:08",
+      "summary_phrase": "Erik Spoelstra on the Heat's defensive intensity and accountability",
+      "names_mentioned": [],
+      "excerpt": "Those are the type of games that we take pride in, having somebody out, you defend.",
+      "quote": "It started yesterday, the approach of the guys. Nobody felt good about that game in Indiana. We felt like those are the type of games that we take pride in, having somebody out, you defend at a great level and then somehow come out of the building with a one-point win, and we were everything opposite of that. But we had a good film session yesterday, guys took everything to heart, took accountability for it, and then we just went to work to figure out what we can do better.",
+      "start_seconds": 8,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Erik Spoelstra says the Heat took accountability after their loss to Indiana. They had a productive film session and focused on fixing their defensive intensity.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses the team's defensive response following a disappointing loss to the Indiana Pacers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "01:16",
+      "summary_phrase": "Erik Spoelstra on Dru Smith's development and defensive impact",
+      "names_mentioned": [
+        "Dru Smith",
+        "Nick"
+      ],
+      "excerpt": "He's been doing this in practice. Everybody's had an opportunity at the minutes, except for Nick.",
+      "quote": "He's been doing this in practice. Everybody's had an opportunity at the minutes, either the ninth man or the tenth man, except for Nick. But everybody else has had an opportunity at it and Dru has just been plugging away. So when he had an opportunity early in the season, for whatever reason, when he was in there it wasn't going great. It's not necessarily an indictment on him, so he just stayed with it and that's what he's built on is that type of grit and fortitude to stay ready until he got his next opportunity.",
+      "start_seconds": 76,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Erik Spoelstra praises Dru Smith for his grit and staying ready. He notes that Smith has been plugging away in practice and earned his opportunity.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dru Smith"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra praises Dru Smith for his persistence and development while waiting for playing opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "01:57",
+      "summary_phrase": "Erik Spoelstra on the team's focus on point-of-attack defense",
+      "names_mentioned": [],
+      "excerpt": "Point of attack defense is something that we've really been focusing on, we've been drilling on it.",
+      "quote": "Point of attack defense is something that we've really been focusing on, we've been drilling on it in practice when we've had practice time and he's been reminding us in practice of what he's capable of doing defensively. He can be a total game changer and not that we needed a reminder, but we need more guys that are stepping up and taking the challenge in pick and roll basketball and he's one of our better defenders there and he showed it tonight.",
+      "start_seconds": 117,
+      "end_seconds": 149,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Erik Spoelstra emphasizes the importance of point of attack defense. He says the team has been drilling it in practice and needs more players to step up and take the challenge in pick and roll situations.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dru Smith"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra highlights Dru Smith's defensive impact and his ability to defend pick and roll situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "02:50",
+      "summary_phrase": "Erik Spoelstra on the team's response to defensive adversity",
+      "names_mentioned": [],
+      "excerpt": "It's not about overreacting to one game. There's enough signs there that our defense has to be.",
+      "quote": "It's not about overreacting to one game. There's enough signs there that all right, that's one game, but our defense has to be at a higher level to be able to win a game like that on the road without our leading scorer, and it wasn't. So that was something that everybody took to heart. We're not as bad as our defensive ranking is for the season, but you are what your ranking is. But there's a reason why we've won more games. We have big moment defensive performances.",
+      "start_seconds": 170,
+      "end_seconds": 204,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Erik Spoelstra on the Heat defense: We are not as bad as our ranking, but you are what your ranking is. He says the team is focused on having big moment defensive performances.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra addresses the team's defensive performance and the need for consistency throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "03:55",
+      "summary_phrase": "Erik Spoelstra on Ryan's shooting development and offensive role",
+      "names_mentioned": [
+        "Ryan",
+        "Clay",
+        "Pella",
+        "D-Mitch",
+        "Timmy",
+        "Simo"
+      ],
+      "excerpt": "It's a big part of our offense, so you can see what happens when it's a two-man action.",
+      "quote": "It's a big part of our offense, so you can see what happens when it's a two-man action with Clay coming off. So he's been drilling on those same type of situations that Clay does and if you're a young guy in our program, if Clay shoots a hundred of those, the young guy is going to shoot thousands of those and just get those reps. And our bigs are gaining more confidence in going to him on a dribble handoff. Maybe the first few games they would bypass him and go to the next guy, well he's earning that trust now. The more guys you can have that can create that kind of trigger on a handoff, the better for our team. Obviously that's Clay, that's him, that's also Pella and D-Mitch in their own way, usually goes under and then we can twist it and we still get what we want, just looks a little bit different. Timmy for sure, and then Simo as well. Ryan sees the possibilities for growth and that helps our offense.",
+      "start_seconds": 235,
+      "end_seconds": 303,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Erik Spoelstra explains how the Heat are building trust in their young players like Ryan to handle dribble handoffs, noting that earning that trust is key to their offensive flow.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ryan Arcidiacono"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses the development of Ryan Arcidiacono's shooting and his growing role in the team's offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "05:20",
+      "summary_phrase": "Erik Spoelstra on the protocol process for Giannis",
+      "names_mentioned": [
+        "Giannis"
+      ],
+      "excerpt": "He passed all the protocols. He was able to do a lot of work yesterday.",
+      "quote": "I'll let him speak to that more, but he passed all the protocols. He was able to do a lot of work yesterday. He came in today this morning and was able to get a lot of treatment and then do some court work and then go through our pre-game walkthrough and then go through all the testing from that point. He said he was good to go, the training staff cleared him and that was the decision.",
+      "start_seconds": 320,
+      "end_seconds": 350,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Erik Spoelstra confirms that Giannis passed all protocols and was cleared by the training staff to return to action after completing treatment and court work.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MIA",
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Erik Spoelstra explains the medical clearance process that allowed Giannis Antetokounmpo to return to play.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "MNN8pKZPrwk",
+  "url": "https://www.youtube.com/watch?v=MNN8pKZPrwk",
+  "channel_team": "Miami Heat",
+  "published": "2026-12-11T04:37:17Z",
+  "duration_seconds": 364,
+  "processed_at": "2026-12-11T07:09:39Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

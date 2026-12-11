@@ -1,0 +1,205 @@
+{
+  "video_title": "Nate Ament Postgame Media Availability | 12.10.26",
+  "speakers_seen": [
+    "Nate Ament"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Nate Ament",
+      "timestamp": "00:19",
+      "summary_phrase": "Nate Ament on his aggressive play against Toronto's defense",
+      "names_mentioned": [],
+      "excerpt": "a lot of times I'll be in action more and more involved",
+      "quote": "Especially with such a good defensive team like Toronto, a lot of times I'll be in action more and more involved. So I think that was kind of what it was, and then I mean just try to make quick decisions tonight.",
+      "text_blocks": [],
+      "start_seconds": 19,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nate Ament on his approach against Toronto: I just try to make quick decisions tonight.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Nate Ament discusses his offensive approach during the game against the Toronto defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Nate Ament",
+      "timestamp": "01:01",
+      "summary_phrase": "Nate Ament on the competitive nature of playing against Scotty Pippen Jr.",
+      "names_mentioned": [
+        "Scotty Pippen Jr."
+      ],
+      "excerpt": "Scotty brings the energy every night. The whole team really",
+      "quote": "They're such a competitive team. Scotty brings the energy every night. The whole team really. We play them three times, this is our third time playing them, so it's always fun going against those guys who are going to compete every night. So just trying to bring that competitive nature back to the game.",
+      "text_blocks": [],
+      "start_seconds": 61,
+      "end_seconds": 82,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Nate Ament on facing Scotty Pippen Jr and the Grizzlies: It is always fun going against those guys who are going to compete every night.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scotty Pippen Jr."
+        ],
+        "teams": [
+          "MIL",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Nate Ament reflects on the competitive energy brought by Scotty Pippen Jr. and his team during their third matchup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Nate Ament",
+      "timestamp": "01:23",
+      "summary_phrase": "Nate Ament on his personal growth and season progress",
+      "names_mentioned": [],
+      "excerpt": "progress and everything isn't always linear. There's going to be ups and downs",
+      "quote": "Progress and everything isn't always linear. There's going to be ups and downs, but overall I just want to keep going like this. I had a little struggle a little bit, a couple of games before, but I'm trying to get back on track here. But I mean ultimately it's just what can I do to impact winning, and I think when I focus on those things is when I play my best.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Nate Ament on his rookie season: Progress and everything is not always linear. There are going to be ups and downs.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Nate Ament reflects on his personal development and maintaining consistency throughout his rookie season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Nate Ament",
+      "timestamp": "01:58",
+      "summary_phrase": "Nate Ament on learning from veteran teammates",
+      "names_mentioned": [],
+      "excerpt": "them leading by example. MT is someone who I've seen who's always in the facility",
+      "quote": "I think more so it's just them leading by example. MT is someone who I've seen who's always in the facility, in early, leaves late, working on his body, making sure to take care of himself. So seeing that, and that's really the whole group. So seeing all my teammates be that intentional with working on their bodies has kind of helped me pick up some things and some habits.",
+      "text_blocks": [],
+      "start_seconds": 118,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Nate Ament on learning from his veteran teammates: Seeing all my teammates be that intentional with working on their bodies has helped me pick up some habits.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "MT"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nate Ament explains how he learns professional habits by observing his veteran teammates like MT.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Nate Ament",
+      "timestamp": "02:36",
+      "summary_phrase": "Nate Ament on the challenges of being a rookie",
+      "names_mentioned": [],
+      "excerpt": "not having pity for yourself and not feeling sorry for yourself",
+      "quote": "It is tough, and I think the biggest thing is just not having pity for yourself and not feeling sorry for yourself, not comparing yourself to other rookies or what other people are doing, but kind of just staying ready when your name is called. I know that if I stay ready then that'll give me more opportunity in the future, so just trying to stay with that and it is hard, so I'm trying to stick with it.",
+      "text_blocks": [],
+      "start_seconds": 156,
+      "end_seconds": 186,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Nate Ament on the rookie experience: The biggest thing is just not having pity for yourself and not comparing yourself to other rookies.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Nate Ament discusses the mental challenges of navigating his rookie season in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Nate Ament",
+      "timestamp": "03:24",
+      "summary_phrase": "Nate Ament on the difficulty of defending Scotty Pippen Jr.",
+      "names_mentioned": [
+        "Scotty Pippen Jr."
+      ],
+      "excerpt": "Scotty was doing a great job of getting everyone involved",
+      "quote": "Props to their team, props to Scotty. He was doing a great job of getting everyone involved and Battle hit eight threes. So Scotty was doing a great job of finding everybody, and it's tough to defend a player like that when you're so worried about him getting to the paint and the rim, but then he has such a good feel for the game where he's making plays for others. So that was tough.",
+      "text_blocks": [],
+      "start_seconds": 204,
+      "end_seconds": 233,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Nate Ament on the challenge of defending Scotty Pippen Jr: It is tough to defend a player like that when you are so worried about him getting to the paint and the rim.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scotty Pippen Jr.",
+          "Battle"
+        ],
+        "teams": [
+          "MIL",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Nate Ament describes the difficulty of defending Scotty Pippen Jr. and his ability to create shots for teammates like Battle.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "MuVYIOkV-cI",
+  "url": "https://www.youtube.com/watch?v=MuVYIOkV-cI",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-11T04:35:27Z",
+  "duration_seconds": 242,
+  "processed_at": "2026-12-11T07:09:39Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

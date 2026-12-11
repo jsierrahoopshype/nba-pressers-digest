@@ -1,0 +1,223 @@
+{
+  "video_title": "Darko Rajakovic | Post Game vs Milwaukee Bucks | December 10, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:04",
+      "summary_phrase": "Darko Rajakovic praises Scottie Barnes and Immanuel Quickley's playmaking",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "Scottie and Quick they were really leading the way and making the right plays",
+      "quote": "Definitely satisfied with the number of assists, the way we were moving with the ball. Scottie and Quick they were really leading the way and making the right plays throughout the whole game.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 17,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic was pleased with the ball movement against Milwaukee, specifically highlighting the playmaking of Scottie Barnes and Immanuel Quickley as they led the way for the Raptors.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Darko Rajakovic discusses the team's ball movement and playmaking after a game against the Milwaukee Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:35",
+      "summary_phrase": "Darko Rajakovic criticizes team's high free throw count",
+      "names_mentioned": [],
+      "excerpt": "34 free throws is way too much. We got to be smarter, we got to be more disciplined",
+      "quote": "At the same time, a lot of stuff for us that we need to work on and improve on. We continue to foul a lot and 34 free throws is way too much. We got to be smarter, we got to be more disciplined and we got to do better job with that.",
+      "verbatim_original_language": "",
+      "start_seconds": 35,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says the Raptors must improve their discipline after giving up 34 free throws to the Bucks. He called the high foul count way too much.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic addresses the team's high number of fouls committed during the game against the Milwaukee Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:56",
+      "summary_phrase": "Darko Rajakovic explains rotation strategy with Jakob Poeltl and Jamal Shead",
+      "names_mentioned": [
+        "Jakob Poeltl",
+        "Jamal Shead"
+      ],
+      "excerpt": "Jakob does a great job when he comes off the bench and gives us a spark",
+      "quote": "Jakob does a great job when he comes off the bench and gives us a spark when he's together in the lineups with Jamal. Usually it's Jamal, Jakob and CMB coming in together and those three guys defensively, that was something that those guys did really, really good job last season and we need to recreate that same feeling.",
+      "verbatim_original_language": "",
+      "start_seconds": 56,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic explains the Raptors rotation strategy, noting that the defensive unit of Jakob Poeltl, Jamal Shead, and CMB is being used to recreate the success they found last season.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jakob Poeltl",
+          "Jamal Shead"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darko Rajakovic explains the effectiveness of the bench rotation involving Jakob Poeltl and Jamal Shead.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:43",
+      "summary_phrase": "Darko Rajakovic on roster depth and player role adjustments",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Kawhi Leonard"
+      ],
+      "excerpt": "When you miss one player and a lot of things change in the roles",
+      "quote": "That's big part of the success in NBA, when you miss one player and a lot of things change in the roles. Especially when you build a team around Scottie and with addition of Kawhi, everybody else falls in their line and now RJ can play off of those guys. Now Quickley has much more outlets, there is less attention there. The way we build the roster is supposed to give us certain looks and certain spacing and really help us on offensive end.",
+      "verbatim_original_language": "",
+      "start_seconds": 103,
+      "end_seconds": 135,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on the Raptors roster construction: With Scottie Barnes and Kawhi Leonard as the core, RJ Barrett and Immanuel Quickley are finding more space and better opportunities to operate.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "RJ Barrett",
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses how roster construction and player roles impact the team's offensive spacing and success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:32",
+      "summary_phrase": "Darko Rajakovic on Scottie Barnes' defensive assignment on Tyler Herro",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Tyler Herro"
+      ],
+      "excerpt": "Scottie comes to us and he takes a lot of pride and he says I'm going to guard that guy",
+      "quote": "There are cases that Scottie comes to us and he takes a lot of pride and he says I'm going to guard that guy this time. Tyler Herro is just a gifted basketball player and he did a great job again tonight but I think Scottie made it really, really hard on him.",
+      "verbatim_original_language": "",
+      "start_seconds": 152,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Scottie Barnes is taking more initiative on defense. Darko Rajakovic says Barnes often asks to take on tough assignments like Tyler Herro, and he made it really hard on him tonight.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Tyler Herro"
+        ],
+        "teams": [
+          "TOR",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic praises Scottie Barnes for his defensive effort against Tyler Herro during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "03:15",
+      "summary_phrase": "Darko Rajakovic on Scottie Barnes' continued development and playmaking",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "He continues to be all about team, all about winning, all about right things",
+      "quote": "Just a continued growth and understanding of the game and the pace and poise that he's playing with. He continues to be all about team, all about winning, all about right things there and so he's trying, like tonight with 11 assists, he was trying to make the right play every single time down the floor.",
+      "verbatim_original_language": "",
+      "start_seconds": 195,
+      "end_seconds": 217,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic praises the continued growth of Scottie Barnes, noting his poise and commitment to making the right play every time down the floor after his 11-assist performance.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic comments on the continued development and playmaking growth of Scottie Barnes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "Rzoijw9yEsk",
+  "url": "https://www.youtube.com/watch?v=Rzoijw9yEsk",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-11T05:14:27Z",
+  "duration_seconds": 314,
+  "processed_at": "2026-12-11T07:09:09Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

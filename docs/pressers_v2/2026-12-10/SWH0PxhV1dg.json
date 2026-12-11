@@ -1,0 +1,180 @@
+{
+  "video_title": "Jusuf Nurkić talks with the media after win vs. Lakers",
+  "speakers_seen": [
+    "Jusuf Nurkić"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jusuf Nurkić",
+      "timestamp": "00:09",
+      "summary_phrase": "Jusuf Nurkić on his late-game inbound pass to Keyonte George",
+      "names_mentioned": [
+        "Keyonte George"
+      ],
+      "excerpt": "Kega did a good job playing like a vet and he was open for a second",
+      "quote": "I was trying to fake it, my mind, and look at it the other way so they not know who the play was for. And obviously Kega did a good job playing like a vet and he was open for a second, so I was able to give him the ball and he did his thing, made the shot.",
+      "start_seconds": 9,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jusuf Nurkic breaks down his late game inbound pass to Keyonte George, noting he tried to fake out the defense to get his teammate open for the game winning shot.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Keyonte George"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jusuf Nurkić explains his late-game inbound pass to Keyonte George during his postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jusuf Nurkić",
+      "timestamp": "00:40",
+      "summary_phrase": "Jusuf Nurkić on his poor performance and team resilience",
+      "names_mentioned": [],
+      "excerpt": "Basketball is never over until that clock is expired",
+      "quote": "Not my best night, had like seven turnovers, sloppy. I got to be better, but at the end of the day, we made some good plays the end of the stretch. It's huge. I keep telling guys, basketball is never over until that clock is expired. A lot of things can happen, and I was proving tonight that no matter how much lead you have, you can always win the game.",
+      "start_seconds": 40,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jusuf Nurkic admits he had a sloppy night with seven turnovers but credits the team for staying resilient, saying basketball is never over until the clock expires.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Jusuf Nurkić reflects on his own turnover-heavy performance and the team's ability to win despite trailing late in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jusuf Nurkić",
+      "timestamp": "01:10",
+      "summary_phrase": "Jusuf Nurkić on Kyle Lowry's impact and return to the court",
+      "names_mentioned": [
+        "Kyle Lowry",
+        "Stephen Curry"
+      ],
+      "excerpt": "He's like 7-1, Steph Curry though basically",
+      "quote": "I miss him so much. He is with me in the administration now, but we're waiting on him though for real, too. He's big for what we're trying to do. Having Kyle Lowry there, it's amazing. He's like 7-1, Steph Curry though basically, but he's going to get there though.",
+      "start_seconds": 70,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Jusuf Nurkic on Kyle Lowry joining the front office: He is with me in the administration now, but we are waiting on him for real. He is like 7-1, Steph Curry though basically.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kyle Lowry"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Jusuf Nurkić discusses the positive impact of Kyle Lowry's presence on the team while he is currently sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jusuf Nurkić",
+      "timestamp": "01:40",
+      "summary_phrase": "Jusuf Nurkić on his defensive strategy during the final possession",
+      "names_mentioned": [
+        "Cam Reddish"
+      ],
+      "excerpt": "I was really trying to not give them advance the court",
+      "quote": "I forgot that we have, in the moment you're trying to get seven, eight seconds, we try to get a run. But realistically I should call timeout. We had a timeout, and because I knew they're trying to foul. If I could take that back, I call timeout, but it worked out well for us. I felt like I was really trying to not give them advance the court, like they usually like that to run for the Reeves to go to the other half. So I was kind of trying to protect that part so he can throw that way, and tonight it worked out.",
+      "start_seconds": 100,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jusuf Nurkic reflects on the final defensive possession, admitting he should have called a timeout to avoid the foul but is happy it worked out.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Austin Reaves"
+        ],
+        "teams": [
+          "UTA",
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jusuf Nurkić analyzes his defensive decision-making during the final possession of the game against the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jusuf Nurkić",
+      "timestamp": "02:26",
+      "summary_phrase": "Jusuf Nurkić on Keyonte George's playmaking development",
+      "names_mentioned": [
+        "Keyonte George"
+      ],
+      "excerpt": "We keep telling him you got to be responsible, it's not just scoring",
+      "quote": "Big time, keep growing. We know he can score the ball. He's been in the league for a lot of reason, for the scoring particularly, but we keep telling him you got to be responsible, it's not just scoring. You want to be the best player you can be, you have to make everybody involved, and tonight he did a great job.",
+      "start_seconds": 146,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jusuf Nurkic is pushing Keyonte George to expand his game beyond scoring, telling him that to be the best player he can be, he has to make everybody involved.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Keyonte George"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jusuf Nurkić praises Keyonte George for his development as a playmaker beyond his scoring ability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "SWH0PxhV1dg",
+  "url": "https://www.youtube.com/watch?v=SWH0PxhV1dg",
+  "channel_team": "Utah Jazz",
+  "published": "2026-12-11T06:52:43Z",
+  "duration_seconds": 185,
+  "processed_at": "2026-12-11T07:08:00Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

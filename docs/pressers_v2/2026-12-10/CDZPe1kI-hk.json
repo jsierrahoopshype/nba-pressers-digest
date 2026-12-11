@@ -1,0 +1,150 @@
+{
+  "video_title": "Keep building 🤝 Hart checks in with Nick Gallo postgame 🎤 #okcthunder #nba",
+  "speakers_seen": [
+    "Nick Gallo",
+    "Isaiah Hartenstein"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Isaiah Hartenstein",
+      "speakers": [
+        "Unidentified reporter",
+        "Isaiah Hartenstein"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Isaiah Hartenstein on Oklahoma City's rebounding and aggressive play",
+      "names_mentioned": [
+        "Isaiah Hartenstein"
+      ],
+      "excerpt": "We are just trying to find any ways to win right now and do whatever it takes.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "This game seemed to flow based on which team was controlling the glass and you guys really did that the entire second half. What was the key between you and Isaiah Hartenstein making sure that the rebounding was yours?"
+        },
+        {
+          "speaker": "Isaiah Hartenstein",
+          "text": "We are just trying to find any ways to win right now and do whatever it takes. Be a little bit more aggressive on both sides and just controlling what we can control. We haven't been playing the way we want to play and so we just want to keep building on that."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Isaiah Hartenstein on the Thunder focus after a win: We are just trying to find any ways to win right now and do whatever it takes. Be a little bit more aggressive on both sides and just controlling what we can control.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Isaiah Hartenstein discusses the team's focus on rebounding and aggressive play following a victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Isaiah Hartenstein",
+      "speakers": [
+        "Unidentified reporter",
+        "Isaiah Hartenstein"
+      ],
+      "timestamp": "00:26",
+      "summary_phrase": "Isaiah Hartenstein on the team's ability to extend leads",
+      "names_mentioned": [],
+      "excerpt": "I think we just controlled the game. I think we've had games in the past we could have won.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "One of those small skills within the game is being able to take a seven-point lead, turn it into a 15-point lead. You guys did that in the second half. What did you see inside that stretch?"
+        },
+        {
+          "speaker": "Isaiah Hartenstein",
+          "text": "I think we just controlled the game. I think we've had games in the past we could have won and we kind of let it slide. Today, like, we got to win, so that's all I got to say."
+        }
+      ],
+      "start_seconds": 26,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Isaiah Hartenstein on closing out games: I think we have had games in the past we could have won and we kind of let it slide. Today we got to win, so that is all I got to say.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Isaiah Hartenstein reflects on the team's ability to maintain and extend leads during the second half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Isaiah Hartenstein",
+      "speakers": [
+        "Unidentified reporter",
+        "Isaiah Hartenstein"
+      ],
+      "timestamp": "00:49",
+      "summary_phrase": "Isaiah Hartenstein on team chemistry and integrating new players",
+      "names_mentioned": [
+        "Jaylin Williams"
+      ],
+      "excerpt": "We got a lot of new guys. We don't got the luxury like the years in the past.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You guys had 22 games in about six weeks. How big has this week been for you all to grow, gel, and kind of chip away to be able to play your brand of basketball tonight?"
+        },
+        {
+          "speaker": "Isaiah Hartenstein",
+          "text": "It's been big. Again, just getting some guys back, getting healthier, and just keep building. We got a lot of new guys. We don't got the luxury like the years in the past just to go out there and hoop sometimes. So I think just being able to learn, build, and yeah, when Jaylin Williams makes shots, we're good."
+        }
+      ],
+      "start_seconds": 49,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Isaiah Hartenstein on the Thunder integrating new pieces: We do not have the luxury like the years in the past just to go out there and hoop sometimes. We have to keep building.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaylin Williams"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Isaiah Hartenstein explains the importance of recent practice time for team chemistry and integrating players like Jaylin Williams.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "CDZPe1kI-hk",
+  "url": "https://www.youtube.com/watch?v=CDZPe1kI-hk",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-11T05:08:19Z",
+  "duration_seconds": 81,
+  "processed_at": "2026-12-11T07:09:07Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

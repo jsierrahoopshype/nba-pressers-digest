@@ -1,0 +1,142 @@
+{
+  "video_title": "Taylor Jenkins Postgame Press Conference | 12.10.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:07",
+      "summary_phrase": "Taylor Jenkins on the team's defensive struggles and lack of consistency",
+      "names_mentioned": [],
+      "excerpt": "we're not playing any defense. We're giving up 136 and 130 points, hard to win in the NBA",
+      "quote": "I'm going to just focus on these last two games if that's okay. We're not playing any defense. We're giving up 136 and 130 points, hard to win in the NBA when you give up that much. It puts a lot of pressure on our offense. It's been a minute since we've had some games and stuff, got to find a rhythm, got to continue to trust the work, get back to it. But we're way better defensively in my opinion than these last two games. We're not by any stretch of the imagination a really good defensive team. We can be an average defensive team when we're committed to it.",
+      "verbatim_original_language": "",
+      "start_seconds": 7,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says the team is not playing any defense right now after giving up 136 and 130 points in back to back games. He says they are not by any stretch of the imagination a really good defensive team.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the team's defensive struggles and high point totals allowed in recent games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:55",
+      "summary_phrase": "Taylor Jenkins identifies specific defensive failures causing high point totals",
+      "names_mentioned": [],
+      "excerpt": "inability to guard the ball, poor rotations, not rebounding the ball, and then starting to foul",
+      "quote": "Inability to guard the ball, poor rotations, not rebounding the ball, and then starting to foul a little bit more.",
+      "verbatim_original_language": "",
+      "start_seconds": 55,
+      "end_seconds": 63,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 1,
+      "social_post": "Taylor Jenkins identifies the main culprits for the recent defensive struggles as inability to guard the ball, poor rotations, lack of rebounding, and fouling.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins lists the specific defensive failures that contributed to the team's recent poor performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:33",
+      "summary_phrase": "Taylor Jenkins emphasizes the need for a defensive identity",
+      "names_mentioned": [
+        "Battle"
+      ],
+      "excerpt": "if we are building an identity, it's got to start on the defensive side.",
+      "quote": "Deficits come in different shapes and forms. We have to understand that if we are building an identity, it's got to start on the defensive side. We say it, but then when we're not doing it, then we dig ourselves a hole. Battle was the one guy that we said can't get threes off tonight and we were late in rotations, poor execution, and he makes us pay in the first half. Luckily, he didn't make another one in the second half. But our inability to guard one-on-one, poor rotations, poor multiple rotations, and then 50-50 balls, all the and-ones, they just keep stockpiling. You just got to understand we got to rescue ourselves.",
+      "verbatim_original_language": "",
+      "start_seconds": 93,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says the team has to understand that if they are building an identity it has to start on the defensive side. He noted that poor execution on rotations allowed their opponent to get open looks early.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Battle"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins explains the need for a defensive identity and critiques the team's failure to execute the game plan against Battle.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "02:38",
+      "summary_phrase": "Taylor Jenkins on the player development and recent performance of Nate",
+      "names_mentioned": [
+        "Nate"
+      ],
+      "excerpt": "he played with a level of physicality that you need to have against a Raptors team",
+      "quote": "The key is the work. Prior to the Utah game, him with his development sessions, practice sessions, he was just trusting his work. But he had pop tonight. He played with a level of physicality that you need to have against a Raptors team that is one of the most physical teams in the league. He was doing a variety of forms when we actually moved the ball to the second side and weren't stagnant. He was ripping away and he was driving, he was trying to go dunk on someone, he was coming in and trying to offensive rebound. Did some decent things I thought on the defensive side, but offensively he was just playing with force.",
+      "verbatim_original_language": "",
+      "start_seconds": 158,
+      "end_seconds": 203,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins praised Nate for playing with force and physicality against a tough Raptors team. He noted that Nate was ripping away and driving to the rim rather than being stagnant.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nate"
+        ],
+        "teams": [
+          "MIL",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins evaluates the physical performance and development of Nate during the game against the Toronto Raptors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "ocrsYQ6VFgI",
+  "url": "https://www.youtube.com/watch?v=ocrsYQ6VFgI",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-11T04:05:33Z",
+  "duration_seconds": 324,
+  "processed_at": "2026-12-11T07:09:50Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

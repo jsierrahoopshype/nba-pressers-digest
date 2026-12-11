@@ -1,0 +1,350 @@
+{
+  "video_title": "Media Availability: Coach Caporn, Kyshawn George, and Trae Young | 12.10.26",
+  "speakers_seen": [
+    "Adam Caporn",
+    "Kyshawn George",
+    "Trae Young"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:00",
+      "summary_phrase": "Adam Caporn on the team's defensive effort and transition play",
+      "names_mentioned": [
+        "Adam Caporn"
+      ],
+      "excerpt": "I think we were really consistent when we had a dip, made a mistake, we rallied.",
+      "quote": "Sustained defensive effort and execution on that end. Not perfect, but I think we were really consistent when we had a dip, made a mistake, we rallied, came together, fixed it, threw a couple of different things at them. Guys were really invested on that end. We defended, rebounded well. I like the shots that we took. And then I think the difference that helped us get over the line was that we found some transition in a timely manner, rebounding and got out and got a few easy baskets in transition.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Adam Caporn credits the Wizards win to sustained defensive effort and timely transition play after the team rallied from early mistakes.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Coach Adam Caporn discusses the team's defensive effort and transition play following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Adam Caporn",
+      "timestamp": "01:33",
+      "summary_phrase": "Adam Caporn on Kyshawn George's two-way development and defensive impact",
+      "names_mentioned": [
+        "Kyshawn George"
+      ],
+      "excerpt": "He is a two-way player, and he has been sustaining a solid, really good effort at both ends.",
+      "quote": "He is a two-way player, and he has been sustaining a solid, really good effort at both ends recently. I think that the development he put in over the summer physically, you can see it, you can feel it. He is standing guys up with his chest, doing it legally. He was getting called for fouls early in the year. He is a smart player and a professional player, so he is learning how to not foul, what fouls are okay. And yeah, the six blocks is pretty special, obviously.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 93,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Adam Caporn praises Kyshawn George for his physical development and defensive growth, noting that his six block performance was pretty special.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kyshawn George"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Coach Adam Caporn praises Kyshawn George for his physical development and improved defensive discipline.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Adam Caporn",
+      "timestamp": "02:33",
+      "summary_phrase": "Adam Caporn on rim protection and defensive rotation",
+      "names_mentioned": [
+        "Alex Sarr",
+        "Anthony Davis",
+        "AJ Johnson",
+        "Kyshawn George"
+      ],
+      "excerpt": "It is our north star that we are going to protect the rim and we are going to rotate.",
+      "quote": "It is a big factor in the game and it is our north star that we are going to protect the rim and we are going to rotate. Alex Sarr and Anthony Davis and our wings, AJ Johnson and Kyshawn George, are elite. Alex is a fantastic shot blocker but also deters shots and has one of the best in the NBA, was leading, might still be, rim defensive field goal percentage. I felt it early, I noticed that, and then Alex and AD would save us. That is one of the things that we have changed slightly in our defense, trying to keep them near the rim more.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 153,
+      "end_seconds": 195,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Adam Caporn says rim protection is the north star for the Wizards defense, highlighting the impact of Alex Sarr and Anthony Davis in the paint.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alex Sarr",
+          "Anthony Davis",
+          "AJ Johnson",
+          "Kyshawn George"
+        ],
+        "teams": [
+          "WAS",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Coach Adam Caporn explains the team's defensive strategy regarding rim protection and player rotations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Adam Caporn",
+      "timestamp": "03:39",
+      "summary_phrase": "Adam Caporn on Trae Young's leadership and coachability",
+      "names_mentioned": [
+        "Trae Young"
+      ],
+      "excerpt": "He is really invested in this team winning. He has been totally coachable.",
+      "quote": "He is really invested in this team winning. He has been totally coachable. He led us, he picked his spots, and then when it was winning time, he went and won the game. He has done that throughout the course of his career. We have great trust in him. He gets that look in his eye and, you know, lifts his teammates. He played a fantastic game. I think he has been playing really well, facilitating, leading the team, picking his spots. Love the threes he is generating.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 219,
+      "end_seconds": 253,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Adam Caporn on Trae Young: He is really invested in this team winning and has been totally coachable.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Trae Young"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Coach Adam Caporn discusses Trae Young's leadership and his performance in the recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kyshawn George",
+      "timestamp": "09:05",
+      "summary_phrase": "Kyshawn George on team effort and defensive execution",
+      "names_mentioned": [],
+      "excerpt": "I think we did a good job of making the extra effort.",
+      "quote": "As a team, we held a high-paced offense to 106 points. I think we did a good job of making the extra effort. It wasn't perfect the whole game, but we were able to have each other's backs, make sure we run to the shooters, making take one more, making take one more pass, and just chip in like that. Yes, I got six blocks, but it was more of a team effort to be able to keep a team like that to those scoring.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 545,
+      "end_seconds": 578,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kyshawn George says holding a high-paced offense to 106 points was a total team effort despite his six blocks.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Kyshawn George reflects on the team's collective defensive effort in holding their opponent to 106 points.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kyshawn George",
+      "timestamp": "10:06",
+      "summary_phrase": "Kyshawn George on the technical aspects of playing defense without fouling",
+      "names_mentioned": [],
+      "excerpt": "There is a lot of effort that goes into it. There is a lot of technicalities.",
+      "quote": "There is a lot of effort that goes into it. There is a lot of technicalities, being able to have a stick hand early, make sure to deter shots early, and then if I guard a shorter guard, I might get a piece of it. Most of it is just being in the right spots at the right time, so kind of anticipate where the ball is going and be able to be there on time.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 606,
+      "end_seconds": 635,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kyshawn George breaks down the technical side of his defense, focusing on being in the right spots at the right time to deter shots.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Kyshawn George explains the technical defensive skills required to avoid fouling while guarding opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kyshawn George",
+      "timestamp": "12:17",
+      "summary_phrase": "Kyshawn George on the collaborative relationship between players and coaches",
+      "names_mentioned": [
+        "Adam Caporn"
+      ],
+      "excerpt": "It is kind of like a dialogue we have between players and coaches.",
+      "quote": "It is little adjustments that we feel comfortable with, and then they are holding us accountable to what we suggested. It is kind of like a dialogue we have between players and coaches to be able to come up with the best game plan regardless of the team we are playing. I feel like that way, it is clear in our heads the game plan we have when we go on the court and then we just have to execute it.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 737,
+      "end_seconds": 768,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kyshawn George describes the collaborative relationship between players and coaches in building game plans.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kyshawn George describes the collaborative relationship between players and coaches in developing game plans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Trae Young",
+      "timestamp": "16:01",
+      "summary_phrase": "Trae Young on his personal focus and team-first mindset",
+      "names_mentioned": [],
+      "excerpt": "I am good. I am here. I am trying to win games.",
+      "quote": "I don't know. I am not necessarily looking for things for me personally, man. I am good. I am here. I am trying to win games, and anything personal is like out of my head right now. So, I know winning will take care of everything, and just playing the right way, that is all I am trying to do.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 961,
+      "end_seconds": 984,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Trae Young says he is not focused on personal stats right now: I am trying to win games and anything personal is out of my head.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Trae Young discusses his personal mindset and focus on winning games over individual statistics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Trae Young",
+      "timestamp": "18:02",
+      "summary_phrase": "Trae Young on team accountability and the impact of practice",
+      "names_mentioned": [
+        "Adam Caporn"
+      ],
+      "excerpt": "It is more just details. It is more practice stopping and if somebody makes a mistake.",
+      "quote": "It is more just details. It is more practice stopping and if somebody makes a mistake, it is not just letting it go. It is calling them out and making sure that he knows what he is supposed to do. And when the game happens, if he doesn't do it, he is probably going to get taken out. I think that is a good thing and I think that is very Adam Caporn, and I love it.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 1082,
+      "end_seconds": 1112,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Trae Young on the new accountability culture: If somebody makes a mistake and does not do what they are supposed to do, they are probably going to get taken out. That is very Adam Caporn and I love it.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Adam Caporn"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Trae Young praises the high level of accountability and attention to detail implemented by coach Adam Caporn.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Trae Young",
+      "timestamp": "19:57",
+      "summary_phrase": "Trae Young on the shift in defensive detail under Adam Caporn",
+      "names_mentioned": [
+        "Adam Caporn"
+      ],
+      "excerpt": "I think this is more just details. I think it is more practice stopping.",
+      "quote": "I think this is more just details. I think it is more practice stopping and if somebody makes a mistake, it is not just letting it go. It is calling them out and making sure that he knows what he is supposed to do. And when the game happens, if he doesn't do it, he is probably going to get taken out. I think that is a good thing and I think that is very Adam Caporn, and I love it.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 1197,
+      "end_seconds": 1228,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Trae Young praises the shift in defensive detail under Adam Caporn, noting that the team is now holding each other accountable for mistakes in practice.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Adam Caporn"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Trae Young reiterates his appreciation for the accountability standards set by coach Adam Caporn during practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "b_D5ywBNzUs",
+  "url": "https://www.youtube.com/watch?v=b_D5ywBNzUs",
+  "channel_team": "Washington Wizards",
+  "published": "2026-12-11T06:04:36Z",
+  "duration_seconds": 1232,
+  "processed_at": "2026-12-11T07:08:33Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

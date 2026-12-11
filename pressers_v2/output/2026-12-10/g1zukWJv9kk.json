@@ -1,0 +1,217 @@
+{
+  "video_title": "“This Was On Me, I Should’ve Stuck With What Worked.” | Chris Finch Postgame Sound | 12.10.26",
+  "speakers_seen": [
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "timestamp": "00:01",
+      "summary_phrase": "Chris Finch takes responsibility for poor rotation decisions",
+      "names_mentioned": [],
+      "excerpt": "Ultimately that loss is on me because I should have stuck with the guys who were playing well",
+      "quote": "Ultimately that loss is on me because I should have stuck with the guys who were playing well and helping us win the game. I went back to our main guys and they couldn't get the job done tonight, so I should have stuck with some of the guys who were playing really well that helped build that 13-point lead.",
+      "text_blocks": [],
+      "start_seconds": 1,
+      "end_seconds": 24,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Chris Finch takes the blame for tonight's loss, admitting he should have stuck with the bench unit that built a 13 point lead instead of going back to the starters who could not close it out.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Chris Finch takes responsibility for his rotation decisions during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "00:45",
+      "summary_phrase": "Chris Finch critiques the team's poor shot selection and spacing",
+      "names_mentioned": [],
+      "excerpt": "In the first half we were driving into traffic and spinning into their help",
+      "quote": "In the first half we were driving into traffic and spinning into their help, and they were aggressive, chasing the ball down the floor into the paint. We were not leaving ourselves really good passing angles and played in a crowd. Once we discussed it at halftime, we were better in the second half.",
+      "text_blocks": [],
+      "start_seconds": 45,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch says the team struggled with spacing and shot selection in the first half, noting they were driving into traffic and failing to create good passing angles.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch explains the team's offensive struggles and poor shot selection during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "01:10",
+      "summary_phrase": "Chris Finch on defensive struggles against Jalen Brunson",
+      "names_mentioned": [
+        "Jalen Brunson"
+      ],
+      "excerpt": "We were too far down the floor in the pick and roll coverage",
+      "quote": "We were too far down the floor in the pick and roll coverage and he was able to get easily to his spot. For the most part we did a good job on him, but we didn't do a good job on him when it mattered.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch on the defensive struggles against Jalen Brunson: We were too far down the floor in pick and roll coverage and failed to execute when it mattered most.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "MIN",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the defensive coverage against Jalen Brunson during the postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "02:02",
+      "summary_phrase": "Chris Finch laments missed shots and poor execution",
+      "names_mentioned": [
+        "Jaden McDaniels",
+        "Joe Ingles",
+        "Jalen Duren"
+      ],
+      "quote": "I thought we took some tough contested shots in the mid-range that hurt us when we really needed to, and I thought we missed some layups. I thought we missed some open threes. Jaden was one for five, Joe was one for seven, those hurt. Jalen was zero for two, had some good looks, but we just couldn't finish any of those plays.",
+      "text_blocks": [],
+      "start_seconds": 122,
+      "end_seconds": 146,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch points to poor execution and missed shots as a key factor in the loss, specifically citing the struggles of Jaden, Joe, and Jalen from the field.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaden McDaniels",
+          "Joe Ingles",
+          "Jalen Clark"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch critiques the team's poor shooting performance and missed opportunities in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "02:35",
+      "summary_phrase": "Chris Finch praises Jalen Duren and Zion Williamson's performance",
+      "names_mentioned": [
+        "Jalen Duren",
+        "Zion Williamson"
+      ],
+      "excerpt": "Jalen did exactly what we needed him to do",
+      "quote": "Jalen did exactly what we needed him to do. We needed him to play 12 minutes and he was a plus two when it was all said and done with five rebounds, three of them offensive. And Zion was great. I probably should have rode him a little bit longer than I did, but he was really good, both passing and creating.",
+      "text_blocks": [],
+      "start_seconds": 155,
+      "end_seconds": 179,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch praises the impact of Jalen Duren and Zion Williamson, admitting he probably should have played Zion longer given how well he was creating for the team.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Duren",
+          "Zion Williamson"
+        ],
+        "teams": [
+          "MIN",
+          "DET",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Chris Finch evaluates the individual performances of Jalen Duren and Zion Williamson after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "03:13",
+      "summary_phrase": "Chris Finch provides update on Jaden McDaniels' hand injury",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "He has been battling that for quite a while now",
+      "quote": "He has been battling that for quite a while now. I think he took a shot on it.",
+      "text_blocks": [],
+      "start_seconds": 193,
+      "end_seconds": 200,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Chris Finch provides a brief update on Jaden McDaniels, noting he has been battling a hand injury for quite a while.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch provides an update on Jaden McDaniels' ongoing hand injury during the postgame press conference.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "g1zukWJv9kk",
+  "url": "https://www.youtube.com/watch?v=g1zukWJv9kk",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-11T06:00:36Z",
+  "duration_seconds": 211,
+  "processed_at": "2026-12-11T07:08:34Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

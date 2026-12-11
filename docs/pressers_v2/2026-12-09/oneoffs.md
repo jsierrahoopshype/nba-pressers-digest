@@ -4,7 +4,17 @@
 
 # Best of the best
 
-**1. Sam Amick — "They will continue to try to find a deal to get off of his money, just like they are with Sabonis and LaVine." — Malik Monk's status and future with the Sacramento Kings** [12:43](https://www.youtube.com/watch?v=SYsvMD_dFak&t=763s)
+**1. Sam Vecenie — "Jordan Dumars' social involvement with some of the Pelicans' youngest athletes became enough of an issue." — Jordan Dumars' social involvement with young Pelicans players** [25:05](https://www.youtube.com/watch?v=wknCkktPs9Y&t=1505s)
+
+Sam Vecenie: "**Jordan Dumars**' social involvement with some of the Pelicans' youngest athletes became enough of an issue, team sources said, that a player's parent began asking team staff members why a man in his mid-30s was spending so much time with her son outside of work. It is wild that this dude is going out with these players to the point where one of the parents had to be like, hey, what is this dude going out with my son for?"
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=1505s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=1505s)
+
+From: [Anthony Davis Trade Market (Hawks, Warriors?) + NBA Cup Semis](https://www.youtube.com/watch?v=wknCkktPs9Y) · *Game Theory Podcast w/ Sam Vecenie*
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=1505&q=7) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=1505&q=7&slack=1)</small>
+
+**2. Sam Amick — "They will continue to try to find a deal to get off of his money, just like they are with Sabonis and LaVine." — Malik Monk's status and future with the Sacramento Kings** [12:43](https://www.youtube.com/watch?v=SYsvMD_dFak&t=763s)
 
 Sam Amick: "I don't think it's changed transactionally. They will continue to try to find a deal to get off of his money, just like they are with Sabonis and LaVine. And to be clear and listening on everybody else, you know, like he and Murray has gotten a tiny bit of interest. It's a big contract, but other guys are also in play. It really is like an anybody but Darius type of thing."
 
@@ -14,7 +24,7 @@ From: [Sam Amick on the Sacramento Kings’ Coaching Search, Malik Monk drama & 
 
 <small>[Clip it](presserclips://clip?v=SYsvMD_dFak&t=763&q=4) · [Send to Slack](presserclips://clip?v=SYsvMD_dFak&t=763&q=4&slack=1)</small>
 
-**2. Sam Quinn — "I think the Pelicans rumors are going to last, I think that's going to drag into February." — New Orleans Pelicans trade rumors for Anthony Davis will likely continue** [00:52](https://www.youtube.com/watch?v=WKltq4cffNY&t=52s)
+**3. Sam Quinn — "I think the Pelicans rumors are going to last, I think that's going to drag into February." — New Orleans Pelicans trade rumors for Anthony Davis will likely continue** [00:52](https://www.youtube.com/watch?v=WKltq4cffNY&t=52s)
 
 Sam Quinn: "I think the Pelicans rumors are going to last, I think that's going to drag into February. I think the fact that we're having these conversations about **Anthony Davis** now suggests that the Wizards probably want to move faster rather than slowly. I don't think they want to drag this out to the deadline. The risk of doing so substantially outweighs the reward to me. We're talking about the injury risk versus, oh, maybe we could milk a tiny bit of a better pick or one more second or whatever. If I'm the Wizards, I'm having something lined up on December 15th, and I'm getting out of the **Anthony Davis** business before the risk blows up in my face."
 
@@ -24,7 +34,7 @@ From: [Anthony Davis Trade Rumors: Top Destinations, Potential Returns, & Extens
 
 <small>[Clip it](presserclips://clip?v=WKltq4cffNY&t=52&q=1) · [Send to Slack](presserclips://clip?v=WKltq4cffNY&t=52&q=1&slack=1)</small>
 
-**3. Amon-Ra St. Brown — Amon-Ra and Equanimeous share a story about seeing Usher at a game** [1:04:23](https://www.youtube.com/watch?v=mG4InOKTnjc&t=3863s)
+**4. Amon-Ra St. Brown — Amon-Ra and Equanimeous share a story about seeing Usher at a game** [1:04:23](https://www.youtube.com/watch?v=mG4InOKTnjc&t=3863s)
 
 **Amon-Ra St. Brown:** "Another funny story is pregame. We're warming up and, you know, you do your warm up pregame, you do seven-on-seven, stuff like that. And there's, we're by the back of the end zone, there's fans in the stands behind us and Jamyr's like, hey bro, I swear I just seen a dude that look like **Usher**. I'm like, where? He goes, right here. I look back, it's **Usher**. I'm like, nigga, that's **Usher**. He goes, oh shit."
 
@@ -36,7 +46,17 @@ From: ["He Could Play Any Sport": Cade Cunningham on Lebron's NFL Chances & Bein
 
 <small>[Clip it](presserclips://clip?v=mG4InOKTnjc&t=3863&q=25) · [Send to Slack](presserclips://clip?v=mG4InOKTnjc&t=3863&q=25&slack=1)</small>
 
-**4. Ron Wyden — "if the Blazers aren't going to play ball, if the new ownership isn't going to play ball" — Ron Wyden criticizes Blazers' ownership for not playing ball with the city** [1:00:08](https://www.youtube.com/watch?v=6JvTGUOVeTg&t=3608s)
+**5. Michael Scotto — "The Sacramento Kings have interest in Brooklyn Nets forward Julius Randle" — Sacramento Kings have interest in New York Knicks forward Julius Randle** [03:04](https://www.youtube.com/watch?v=nSekjTInZ1E&t=184s)
+
+Michael Scotto: "The Sacramento Kings have interest in Brooklyn Nets forward **Julius Randle**, as noted on our Deals and Dunks show on SiriusXM earlier today."
+
+[https://www.youtube.com/watch?v=nSekjTInZ1E&t=184s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=184s)
+
+From: [Should the Sacramento Kings trade Domantas Sabonis for Julius Randle?](https://www.youtube.com/watch?v=nSekjTInZ1E) · *Sactown Sports 1140*
+
+<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=184&q=1) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=184&q=1&slack=1)</small>
+
+**6. Ron Wyden — "if the Blazers aren't going to play ball, if the new ownership isn't going to play ball" — Ron Wyden criticizes Blazers' ownership for not playing ball with the city** [1:00:08](https://www.youtube.com/watch?v=6JvTGUOVeTg&t=3608s)
 
 **Ron Wyden:** "Shout out to **Ron Wyden** who has been saying if the Blazers aren't going to play ball, if the new ownership isn't going to play ball, if Rip City Rising isn't going to play ball with the city, then we need to find someone who will."
 
@@ -48,7 +68,7 @@ From: [Trail Blazers in CRISIS after Damian Lillard-Deni Avdija fight](https://w
 
 <small>[Clip it](presserclips://clip?v=6JvTGUOVeTg&t=3608&q=11) · [Send to Slack](presserclips://clip?v=6JvTGUOVeTg&t=3608&q=11&slack=1)</small>
 
-**5. James Ham — "He's a big piece to the puzzle. I mean, ain't no doubt about that." — Mike Woodson discusses Malik Monk's status in the rotation** [06:18](https://www.youtube.com/watch?v=BTWxYZfhAKU&t=378s)
+**7. James Ham — "He's a big piece to the puzzle. I mean, ain't no doubt about that." — Mike Woodson discusses Malik Monk's status in the rotation** [06:18](https://www.youtube.com/watch?v=BTWxYZfhAKU&t=378s)
 
 **James Ham:** "Mike, where are we at with **Malik Monk**? I know we had the situation last week, he didn't play last Wednesday, but then again this weekend he didn't play for you. Is he out of the rotation or is this going to be one of those things that eventually things will change again?"
 
@@ -60,7 +80,7 @@ From: [Mike Woodson is the NEW SHERIFF IN TOWN, what does that mean for the Sacr
 
 <small>[Clip it](presserclips://clip?v=BTWxYZfhAKU&t=378&q=3) · [Send to Slack](presserclips://clip?v=BTWxYZfhAKU&t=378&q=3&slack=1)</small>
 
-**6. Jalen Brunson — "When you're able to play free and you're not really worried about compensation like that." — Jalen Brunson on the benefits of signing his contract extension early** [12:32](https://www.youtube.com/watch?v=Bg4ZMx30LVc&t=752s)
+**8. Jalen Brunson — "When you're able to play free and you're not really worried about compensation like that." — Jalen Brunson on the benefits of signing his contract extension early** [12:32](https://www.youtube.com/watch?v=Bg4ZMx30LVc&t=752s)
 
 Jalen Brunson: "When you're able to play free and you're not really worried about compensation like that. Yes, is there a lot of money if I would have waited a year? Absolutely. But I'm seeing the benefits of waiting now. So I think whenever people ask me that now, I guess I can say, well, I guess you're seeing the result of it. So I'm thankful for what I did and I don't regret it one bit."
 
@@ -70,7 +90,7 @@ From: [Jalen Brunson is TIME's 2026 Athlete of the Year](https://www.youtube.com
 
 <small>[Clip it](presserclips://clip?v=Bg4ZMx30LVc&t=752&q=5) · [Send to Slack](presserclips://clip?v=Bg4ZMx30LVc&t=752&q=5&slack=1)</small>
 
-**7. Caroline — "If that is his lifeline, if that is how he's built his entire reputation, he has to keep Rich Paul happy." — Caroline on the symbiotic relationship between Rich Paul and Shams Charania** [04:07](https://www.youtube.com/watch?v=L6Z5uV_zit0&t=247s)
+**9. Caroline — "If that is his lifeline, if that is how he's built his entire reputation, he has to keep Rich Paul happy." — Caroline on the symbiotic relationship between Rich Paul and Shams Charania** [04:07](https://www.youtube.com/watch?v=L6Z5uV_zit0&t=247s)
 
 Caroline: "If that is his lifeline, if that is how he's built his entire reputation, he has to keep **Rich Paul** happy. And **Rich Paul** also has a bottom line. So if **Rich Paul** can use Shams to get to his bottom line, he's going to do it. And Shams also has to keep him happy. So he's going to report what **Rich Paul** tells him to report. So everybody here is protecting their bottom line."
 
@@ -80,7 +100,7 @@ From: [Are sports insiders really reporting or just creating content?](https://w
 
 <small>[Clip it](presserclips://clip?v=L6Z5uV_zit0&t=247&q=4) · [Send to Slack](presserclips://clip?v=L6Z5uV_zit0&t=247&q=4&slack=1)</small>
 
-**8. Fenton — "So now if you're Rich Paul and you want to make sure that you get it out into the ethos." — Fenton on how agents use Shams to pressure organizations** [08:55](https://www.youtube.com/watch?v=L6Z5uV_zit0&t=535s)
+**10. Fenton — "So now if you're Rich Paul and you want to make sure that you get it out into the ethos." — Fenton on how agents use Shams to pressure organizations** [08:55](https://www.youtube.com/watch?v=L6Z5uV_zit0&t=535s)
 
 Fenton: "So now if you're **Rich Paul** and you want to make sure that you get it out into the ethos, **Anthony Davis** doesn't want to be here, we want to get a trade worked out. Or, Anthony really wants to play with LeBron, we want to get that worked out. Hey, we want to start to put pressure on the organization. How do you do that? You don't necessarily do that, like the easiest way to do that is to call Shams and say, hey, this is what AD wants, this is what we want, get it out there. And it's that simple."
 
@@ -90,7 +110,17 @@ From: [Are sports insiders really reporting or just creating content?](https://w
 
 <small>[Clip it](presserclips://clip?v=L6Z5uV_zit0&t=535&q=6) · [Send to Slack](presserclips://clip?v=L6Z5uV_zit0&t=535&q=6&slack=1)</small>
 
-**9. Yossi Gozlan — "That contract is so potentially detrimental and you're so stuck with it." — The potential detriment of Joel Embiid's contract** [1:00:00](https://www.youtube.com/watch?v=WKltq4cffNY&t=3600s)
+**11. Jamal Crawford — "It became organic and I started, there was no lines for me, which is trash talk" — The organic nature of the banter in the Gatorade commercial** [06:32](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=392s)
+
+Jamal Crawford: "It became organic and I started, there was no lines for me, which is trash talk, just banter going back and forth. I got that. You got, we got what? You got reach I teach. Like his famous line. So now I get lost in just playing and that's what it was. If you go down and slow down certain parts of that commercial, you can literally see my head. You can literally see my little arm right there and obviously they put his face on everything. It's probably one of his most memorable or greatest commercials ever."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=392s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=392s)
+
+From: [Jamal Crawford on Michael Jordan, Derrick Rose, NBA Career, Broadcasting & More \| By The Horns](https://www.youtube.com/watch?v=NmXbrwZS8QY) · *Chicago Sports Network*
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=392&q=6) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=392&q=6&slack=1)</small>
+
+**12. Yossi Gozlan — "That contract is so potentially detrimental and you're so stuck with it." — The potential detriment of Joel Embiid's contract** [1:00:00](https://www.youtube.com/watch?v=WKltq4cffNY&t=3600s)
 
 Yossi Gozlan: "Draft capital to get you to take the **Joel Embiid** contract, right? That contract is so potentially detrimental and you're so stuck with it. If you don't like the fit with **Alex Sarr** or whoever, you're probably not moving it for at least 18 more months. So, you have to talk about the value of getting Anthony Davis on top of the value of taking on **Joel Embiid**, and I think combined that might be right at the limit of what Philly can do."
 
@@ -100,7 +130,7 @@ From: [Anthony Davis Trade Rumors: Top Destinations, Potential Returns, & Extens
 
 <small>[Clip it](presserclips://clip?v=WKltq4cffNY&t=3600&q=11) · [Send to Slack](presserclips://clip?v=WKltq4cffNY&t=3600&q=11&slack=1)</small>
 
-**10. Harrison Sanford — "you know who I would go all-in on? Kyrie Irving" — Kyrie Irving as a potential trade target for the Raptors** [23:53](https://www.youtube.com/watch?v=d3NmpL1P0is&t=1433s)
+**13. Harrison Sanford — "you know who I would go all-in on? Kyrie Irving" — Kyrie Irving as a potential trade target for the Raptors** [23:53](https://www.youtube.com/watch?v=d3NmpL1P0is&t=1433s)
 
 Harrison Sanford: "You know who I would go all-in on? **Kyrie Irving**. Yeah. That is who I would go all-in on. Get me like, get me like one more big. That is it."
 
@@ -110,7 +140,7 @@ From: [Anthony Davis to Boston?! Danny Green’s Top 5 AD Trade Destinations!](h
 
 <small>[Clip it](presserclips://clip?v=d3NmpL1P0is&t=1433&q=12) · [Send to Slack](presserclips://clip?v=d3NmpL1P0is&t=1433&q=12&slack=1)</small>
 
-**11. Aday Mara — "It is funny because the first game of the season is against Wembanyama." — Aday Mara on his first game against Victor Wembanyama** [18:19](https://www.youtube.com/watch?v=iAOTEeQQRZk&t=1099s)
+**14. Aday Mara — "It is funny because the first game of the season is against Wembanyama." — Aday Mara on his first game against Victor Wembanyama** [18:19](https://www.youtube.com/watch?v=iAOTEeQQRZk&t=1099s)
 
 Aday Mara: "It is funny because the first game of the season is against Wembanyama. I was talking with my family, with my parents, and it is funny because the first game of the season is against Wembanyama."
 
@@ -120,7 +150,7 @@ From: [🇪🇸❤️ Prime Timeout - Cocinando con ADAY MARA](https://www.youtu
 
 <small>[Clip it](presserclips://clip?v=iAOTEeQQRZk&t=1099&q=5) · [Send to Slack](presserclips://clip?v=iAOTEeQQRZk&t=1099&q=5&slack=1)</small>
 
-**12. Cade Cunningham — "LeBron, first couple times I played him, bro, unbelievable, bro." — Cade Cunningham on playing against LeBron James** [31:22](https://www.youtube.com/watch?v=mG4InOKTnjc&t=1882s)
+**15. Cade Cunningham — "LeBron, first couple times I played him, bro, unbelievable, bro." — Cade Cunningham on playing against LeBron James** [31:22](https://www.youtube.com/watch?v=mG4InOKTnjc&t=1882s)
 
 Cade Cunningham: "LeBron, first couple times I played him, bro, unbelievable, bro. He was already about 40 years old, bro. It's crazy, and he had a play where we're playing them in LA, bro, and somebody got a steal, I think all three of us got a steal, kicked it over to LeBron, and LeBron's got the lane, right? And he about to go through his signature little tomahawk joint, and fam, when he took them gather steps, bro, the floor like bent a little bit with him."
 
@@ -130,37 +160,7 @@ From: ["He Could Play Any Sport": Cade Cunningham on Lebron's NFL Chances & Bein
 
 <small>[Clip it](presserclips://clip?v=mG4InOKTnjc&t=1882&q=17) · [Send to Slack](presserclips://clip?v=mG4InOKTnjc&t=1882&q=17&slack=1)</small>
 
-**13. Rudy Gobert — "for me it is just impact my teammates and make sure that I help my team" — Rudy Gobert on his personal goal to impact his teammates** [05:20](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s)
-
-Rudy Gobert: "Of course, I think about winning before, but of course, as I always say, for me it is just impact my teammates and make sure that I help my team be the best team overall. My role is to have the team be the best defensive team in the league. I wake up every day thinking that I am the best in the world in what I do. That is just who I am."
-
-[https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s)
-
-From: [‘Everyone is aligned on our goal’ - Rudy Gobert on the Timberwolves' success this season \| NBA Today](https://www.youtube.com/watch?v=0gAl_--8ZV4) · *Malika Andrews - ESPN*
-
-<small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=320&q=6) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=320&q=6&slack=1)</small>
-
-**14. Danny Green — "Oklahoma City is really in dire need of help" — Oklahoma City Thunder as a potential destination for Anthony Davis** [05:41](https://www.youtube.com/watch?v=d3NmpL1P0is&t=341s)
-
-Danny Green: "I am going to put your Oklahoma City idea at number five. That is because Oklahoma City is really in dire need of help. **Chet Holmgren** will be back soon, but he is a different dynamic than Chet. We know that Chet does not have a good rapport when it comes to matchups with **Victor Wembanyama**. So, I think **Anthony Davis** with the combination of **Isaiah Hartenstein** and then maybe **Ousmane Dieng**, who is pretty good, can help them make them more competitive right now. And if you get a **Cason Wallace** back, one of those guys, **Jalen Williams**, which I don't think you will get **Jalen Williams** back, maybe **Cason Wallace** can put you right back in the contention talk as soon as March and April happen."
-
-[https://www.youtube.com/watch?v=d3NmpL1P0is&t=341s](https://www.youtube.com/watch?v=d3NmpL1P0is&t=341s)
-
-From: [Anthony Davis to Boston?! Danny Green’s Top 5 AD Trade Destinations!](https://www.youtube.com/watch?v=d3NmpL1P0is) · *Danny Green x Inside the Green Room*
-
-<small>[Clip it](presserclips://clip?v=d3NmpL1P0is&t=341&q=4) · [Send to Slack](presserclips://clip?v=d3NmpL1P0is&t=341&q=4&slack=1)</small>
-
-**15. Keegan Murray — "My base just kept getting a little wider, so I was looking back on film." — Keegan Murray details his shooting form tweak** [17:26](https://www.youtube.com/watch?v=BTWxYZfhAKU&t=1046s)
-
-Cade Cunningham: "LeBron, first couple times I played him, bro, unbelievable, bro. He was already about 40 years old, bro. It's crazy, and he had a play where we're playing them in LA, bro, and somebody got a steal, I think all three of us got a steal, kicked it over to LeBron, and LeBron's got the lane, right? And he about to go through his signature little tomahawk joint, and fam, when he took them gather steps, bro, the floor like bent a little bit with him."
-
-[https://www.youtube.com/watch?v=mG4InOKTnjc&t=1882s](https://www.youtube.com/watch?v=mG4InOKTnjc&t=1882s)
-
-From: ["He Could Play Any Sport": Cade Cunningham on Lebron's NFL Chances & Being a Cowboys Fan in Detroit](https://www.youtube.com/watch?v=mG4InOKTnjc) · *St. Brown Podcast*
-
-<small>[Clip it](presserclips://clip?v=mG4InOKTnjc&t=1882&q=17) · [Send to Slack](presserclips://clip?v=mG4InOKTnjc&t=1882&q=17&slack=1)</small>
-
-**15. Azar — "Basketball players specifically have been coddled from a very young age because people knew they were going." — NBA players are coddled from a young age** [05:16](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=316s)
+**16. Azar — "Basketball players specifically have been coddled from a very young age because people knew they were going." — NBA players are coddled from a young age** [05:16](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=316s)
 
 Azar: "Basketball players specifically have been coddled from a very young age because people knew they were going to be athletes, so they have a personality of like the world revolves around them and they're difficult to be in a relationship with because they have more of a like, it's me and what my life is type of ego."
 
@@ -170,7 +170,7 @@ From: [Paul Pierce Tells The Truth About Dating A NBA Player. \| PrizePicks](htt
 
 <small>[Clip it](presserclips://clip?v=vwYpc-IzcKw&t=316&q=5) · [Send to Slack](presserclips://clip?v=vwYpc-IzcKw&t=316&q=5&slack=1)</small>
 
-**16. Rudy Gobert — "for me it is just impact my teammates and make sure that I help my team" — Rudy Gobert on his personal goal to impact his teammates** [05:20](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s)
+**17. Rudy Gobert — "for me it is just impact my teammates and make sure that I help my team" — Rudy Gobert on his personal goal to impact his teammates** [05:20](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s)
 
 Rudy Gobert: "Of course, I think about winning before, but of course, as I always say, for me it is just impact my teammates and make sure that I help my team be the best team overall. My role is to have the team be the best defensive team in the league. I wake up every day thinking that I am the best in the world in what I do. That is just who I am."
 
@@ -180,61 +180,39 @@ From: [‘Everyone is aligned on our goal’ - Rudy Gobert on the Timberwolves' 
 
 <small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=320&q=6) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=320&q=6&slack=1)</small>
 
----
+**18. Danny Green — "Oklahoma City is really in dire need of help" — Oklahoma City Thunder as a potential destination for Anthony Davis** [05:41](https://www.youtube.com/watch?v=d3NmpL1P0is&t=341s)
 
-## ‘Everyone is aligned on our goal’ - Rudy Gobert on the Timberwolves' success this season | NBA Today — *Malika Andrews - ESPN*
+Danny Green: "I am going to put your Oklahoma City idea at number five. That is because Oklahoma City is really in dire need of help. **Chet Holmgren** will be back soon, but he is a different dynamic than Chet. We know that Chet does not have a good rapport when it comes to matchups with **Victor Wembanyama**. So, I think **Anthony Davis** with the combination of **Isaiah Hartenstein** and then maybe **Ousmane Dieng**, who is pretty good, can help them make them more competitive right now. And if you get a **Cason Wallace** back, one of those guys, **Jalen Williams**, which I don't think you will get **Jalen Williams** back, maybe **Cason Wallace** can put you right back in the contention talk as soon as March and April happen."
 
-Source: [https://www.youtube.com/watch?v=0gAl_--8ZV4](https://www.youtube.com/watch?v=0gAl_--8ZV4)
+[https://www.youtube.com/watch?v=d3NmpL1P0is&t=341s](https://www.youtube.com/watch?v=d3NmpL1P0is&t=341s)
 
-_Speakers identified: Malika Andrews, Rudy Gobert_
+From: [Anthony Davis to Boston?! Danny Green’s Top 5 AD Trade Destinations!](https://www.youtube.com/watch?v=d3NmpL1P0is) · *Danny Green x Inside the Green Room*
 
-**1. Rudy Gobert — "we set very high standards for ourselves as a team" — Rudy Gobert on the Timberwolves' high expectations and defensive identity** [00:43](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=43s)
+<small>[Clip it](presserclips://clip?v=d3NmpL1P0is&t=341&q=4) · [Send to Slack](presserclips://clip?v=d3NmpL1P0is&t=341&q=4&slack=1)</small>
 
-Rudy Gobert: "I would say it starts with defense. We have obviously very high expectations this year, very high goal, which is winning a championship, and we set very high standards for ourselves as a team. We had obviously a lot of injuries, which are never easy, but are part of the NBA, part of the game. Lots of adversity, but it has been fun to have some guys been able to step up."
+**19. Allen Stiles — "The Kings would still need a center, but maybe their thought is we get Julius Randle for now" — Kings need a center and could target Julius Randle** [05:25](https://www.youtube.com/watch?v=nSekjTInZ1E&t=325s)
 
-[https://www.youtube.com/watch?v=0gAl_--8ZV4&t=43s](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=43s)
+**Allen Stiles:** "They are both floor-raisers, but they just don't fit, right? Or **Domantas Sabonis** doesn't fit out here. Now, the Kings would still need a center, but maybe their thought is we get **Julius Randle** for now, we will figure out the center thing. There is a good bit of centers in the draft, and in the meantime, we give **Maxime** and **Dylan Cardwell**. We still have precious a bunch of run."
 
-<small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=43&q=1) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=43&q=1&slack=1)</small>
+**Kevin Gleason:** "And I know a lot of Kings fans probably wouldn't like that. I'm just saying that this is more of the world and you're looking at this, Whitey."
 
-**2. Rudy Gobert — "we love each other, we want to see each other succeed" — Rudy Gobert on the team chemistry with Anthony Edwards and LaMelo Ball** [01:32](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=92s)
+[https://www.youtube.com/watch?v=nSekjTInZ1E&t=325s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=325s)
 
-Rudy Gobert: "Those guys are both very genuine competitors, obviously very good at basketball, but very good humans before anything. That is the story about our team, is that we love each other, we want to see each other succeed. We are not scared to tell each other the truth and we push each other to be the best that we can be, and that translates into winning."
+From: [Should the Sacramento Kings trade Domantas Sabonis for Julius Randle?](https://www.youtube.com/watch?v=nSekjTInZ1E) · *Sactown Sports 1140*
 
-[https://www.youtube.com/watch?v=0gAl_--8ZV4&t=92s](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=92s)
+<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=325&q=2) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=325&q=2&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=92&q=2) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=92&q=2&slack=1)</small>
+**20. Keegan Murray — "My base just kept getting a little wider, so I was looking back on film." — Keegan Murray details his shooting form tweak** [17:26](https://www.youtube.com/watch?v=BTWxYZfhAKU&t=1046s)
 
-**3. Rudy Gobert — "until you get to meet someone, spend time with him, you can never really know who they are" — Rudy Gobert on his evolving relationship with teammate LaMelo Ball** [02:25](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=145s)
+**James Ham:** "What was the tweak you made?"
 
-Rudy Gobert: "These are always narratives about anybody, but I like to make my own opinion on people. Until you get to meet someone, spend time with him, you can never really know who they are. I have loved being around him, especially. I did not know him as a person. We played one All-Star game together a few years ago, but it was very quick. Just getting to know him, see his energy, see how he carries himself every day, how he cares about his teammates, it has been very cool and really fun to have him part of the family."
+**Keegan Murray:** "I mean my base just kept getting a little wider, so I was looking back on film of me in college and earlier in my career and there's a lot of games this season where I was just catching it and my feet were way outside my shoulders. So that's I just narrowed my feet a little bit and I found a little some success in that and more stability in my jump shot."
 
-[https://www.youtube.com/watch?v=0gAl_--8ZV4&t=145s](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=145s)
+[https://www.youtube.com/watch?v=BTWxYZfhAKU&t=1046s](https://www.youtube.com/watch?v=BTWxYZfhAKU&t=1046s)
 
-<small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=145&q=3) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=145&q=3&slack=1)</small>
+From: [Mike Woodson is the NEW SHERIFF IN TOWN, what does that mean for the Sacramento Kings?](https://www.youtube.com/watch?v=BTWxYZfhAKU) · *Locked On Kings (Sacramento)*
 
-**4. Rudy Gobert — "it is a good feeling when you can sense that everyone is aligned on our goal" — Rudy Gobert on the team's shared commitment to winning** [03:22](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=202s)
-
-Rudy Gobert: "I do not know if I would compare, but it is definitely up there. It is a good feeling when you can sense that everyone is aligned on our goal. And when you add that joy on top of that, I think it is the perfect recipe. We are going to keep working and keep trying to do our best to achieve our goal."
-
-[https://www.youtube.com/watch?v=0gAl_--8ZV4&t=202s](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=202s)
-
-<small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=202&q=4) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=202&q=4&slack=1)</small>
-
-**5. Rudy Gobert — "I am just more pleased by the fact that we just made the right play" — Rudy Gobert on the importance of making the right play** [04:11](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=251s)
-
-Rudy Gobert: "I am just making the right play. Those plays in the pocket happen every game. It just happened to be the game winner of the night. I was more pleased by the fact that we just made the right play. I think that is really the identity of our team, just doing what the team needs and trusting one another. That way, we still have a lot of room to grow, but having that trust for one another, I think is what is going to take us a long way."
-
-[https://www.youtube.com/watch?v=0gAl_--8ZV4&t=251s](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=251s)
-
-<small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=251&q=5) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=251&q=5&slack=1)</small>
-
-**6. Rudy Gobert — "for me it is just impact my teammates and make sure that I help my team" — Rudy Gobert on his personal goal to impact his teammates** [05:20](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s)
-
-Rudy Gobert: "Of course, I think about winning before, but of course, as I always say, for me it is just impact my teammates and make sure that I help my team be the best team overall. My role is to have the team be the best defensive team in the league. I wake up every day thinking that I am the best in the world in what I do. That is just who I am."
-
-[https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s](https://www.youtube.com/watch?v=0gAl_--8ZV4&t=320s)
-
-<small>[Clip it](presserclips://clip?v=0gAl_--8ZV4&t=320&q=6) · [Send to Slack](presserclips://clip?v=0gAl_--8ZV4&t=320&q=6&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=BTWxYZfhAKU&t=1046&q=7) · [Send to Slack](presserclips://clip?v=BTWxYZfhAKU&t=1046&q=7&slack=1)</small>
 
 ---
 
@@ -807,6 +785,134 @@ Fenton: "So now if you're **Rich Paul** and you want to make sure that you get i
 [https://www.youtube.com/watch?v=L6Z5uV_zit0&t=535s](https://www.youtube.com/watch?v=L6Z5uV_zit0&t=535s)
 
 <small>[Clip it](presserclips://clip?v=L6Z5uV_zit0&t=535&q=6) · [Send to Slack](presserclips://clip?v=L6Z5uV_zit0&t=535&q=6&slack=1)</small>
+
+---
+
+## Jamal Crawford on Michael Jordan, Derrick Rose, NBA Career, Broadcasting & More | By The Horns — *Chicago Sports Network*
+
+Source: [https://www.youtube.com/watch?v=NmXbrwZS8QY](https://www.youtube.com/watch?v=NmXbrwZS8QY)
+
+_Speakers identified: K.C. Johnson, Jamal Crawford, Cam Smith_
+
+**1. Jamal Crawford — "It was a dream to actually put on a Bulls uniform. Michael Jordan is my favorite player ever." — Jamal Crawford on his experience returning to the United Center** [01:47](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=107s)
+
+Jamal Crawford: "It was so cool because I was thinking about it. I had been back to Chicago, actually was in Chicago two years ago now, and I got a message from the Mamba and Mambacita Foundation. So I actually came and opened a Kobe court in Chicago. They actually chose me to do it, which was really cool. But I hadn't been in the United Center in a while. So it was so cool seeing even some of the same security and some of the faces like yours, and **Sam Smith** was there, one of your mentors, and all the really cool people that I hadn't seen in decade, decade plus. So it's always good for me. Like it was a dream to actually put on a Bulls uniform. **Michael Jordan** is my favorite player ever. So to get that opportunity, to see the city, to play in the IAT, to be in the Ickies, to like be all the taste of Chicago, to be all over the city and go through so many highs and lows and just figure it out, it's weird because even now, like you'll see a lot of highlights of mine, you very rarely see Chicago highlights. So I'll go back and watch Chicago highlights and I'm like, man, I remember I was just trying to win that stretch of minutes, just to get the trust of being an NBA player. So those moments are so cool for me."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=107s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=107s)
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=107&q=1) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=107&q=1&slack=1)</small>
+
+**2. Jamal Crawford — "NBC was like the soundtrack. It hyped up every game." — Jamal Crawford on the nostalgia of the NBC NBA theme** [03:22](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=202s)
+
+Jamal Crawford: "It was so weird from that standpoint because NBC was like the soundtrack. It hyped up every game. You remember **Jordan** looking in the camera smiling, slow motion. Remember **Magic** coming on, you remember like all those moments, **Bob Costas** or **Marv Albert** or **Marv Rashad** or all those different voices that kind of shaped our childhood and shaped our basketball memory. Being back in the house that **Jordan** helped build, on NBC, I had to wear **Jordan**s. Like there's no other way around it. I had to put on some Air **Jordan**s and come back to Chicago and it was just like all this stuff is so surreal, fellas. Like I didn't think I'd be doing this. I thought I'd be a GM the second half of my career. Like I want to be in the front office and then when that came and I started coaching, you know, my son and kids, I was like, I'm good doing this and I'll dibble and dabble in TV, but I didn't know it would come to this point and be one of the lead voices for a brand as iconic as NBC."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=202s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=202s)
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=202&q=2) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=202&q=2&slack=1)</small>
+
+**3. Jamal Crawford — "When the greatest ever says you got game and he's picking you on his team, that's a whole different level." — Jamal Crawford on his development under Michael Jordan** [05:21](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=321s)
+
+Jamal Crawford: "I went from a rookie who was just trying to figure it out. I had a few good games at the end of that season, and then I went and started working out with him. And when I was with him, he was like, no, shoot the ball. I'm like, okay, I start shooting. I felt like I didn't miss the whole summer. I'm sure I did miss, but I'm sure I made a lot more than I missed and it was because of him. It's different when like an All-Star caliber player is like, hey, you got game. That you're going to feel good. When the greatest ever says you got game and he's picking you on his team and he's waiting for you to get to the gym so you guys can be on the same, that's a whole different level. And to me, personally, I had two big jumps in my in my basketball career. One was high school and when I start figuring it out and I made a huge leap. The second leap in my NBA leap was to me because of him, Jay, because he told me I had game. I'm with him and when that happened, from that point on, I was like, it doesn't matter what anybody else says to me, good, bad, indifferent, this guy, the greatest said I got game and that was enough for me."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=321s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=321s)
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=321&q=3) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=321&q=3&slack=1)</small>
+
+**4. Jamal Crawford — "I remember my agent called me, Aaron Goodwin, and he was like, hey, MJ wants you" — Jamal Crawford recalls filming the iconic Gatorade commercial with Michael Jordan** [06:32](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=392s)
+
+Jamal Crawford: "I didn't know that that commercial would be like this. I remember my agent called me, **Aaron Goodwin**, and he was like, hey, MJ wants you in this Gatorade commercial and I'm like, what? He's like, yeah. I'm like, all right. They filmed it at the United Center actually and I remember going, I wasn't even really nervous to go. I thought it was really cool, but I wasn't nervous. When I got on the set, I got nervous. I'm like, oh man, all these big cameras and lights and he's sitting there, there's some Air Jordan ones out there waiting for me, his uniform."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=392s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=392s)
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=392&q=4) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=392&q=4&slack=1)</small>
+
+**5. Jamal Crawford — "MJ was like, no, no, no, no, get someone else to do all that dunking stuff" — Michael Jordan's direction during the filming of the Gatorade commercial** [06:32](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=392s)
+
+Jamal Crawford: "I don't want to pronounce the guy's last name. I know his first name is Joe. He directed Space Jam. I didn't know this at the time, but it's maybe like **Joe Pytka**. He was like, hey, do this and go dunk, do these dunks and MJ was like, and I'm like, oh man, I dunk, but I don't dunk like him. And so MJ was like, no, no, no, no, get someone else to do all that dunking stuff and Jamal's just going to play me. So I'm on the court with him and I'm like, where are my lines? He said, just play."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=392s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=392s)
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=392&q=5) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=392&q=5&slack=1)</small>
+
+**6. Jamal Crawford — "It became organic and I started, there was no lines for me, which is trash talk" — The organic nature of the banter in the Gatorade commercial** [06:32](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=392s)
+
+Jamal Crawford: "It became organic and I started, there was no lines for me, which is trash talk, just banter going back and forth. I got that. You got, we got what? You got reach I teach. Like his famous line. So now I get lost in just playing and that's what it was. If you go down and slow down certain parts of that commercial, you can literally see my head. You can literally see my little arm right there and obviously they put his face on everything. It's probably one of his most memorable or greatest commercials ever."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=392s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=392s)
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=392&q=6) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=392&q=6&slack=1)</small>
+
+**7. Jamal Crawford — "I remember how he made me feel watching him. And I think that's where I connect with people." — Jamal Crawford on his approach to the game and connecting with fans** [10:29](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=629s)
+
+Jamal Crawford: "I just always love the game. I never took it for granted. I was always humbled to I was a kid like, I'll pay the NBA to let me play in the NBA. It's not about the money, it's not about the fame, it's not anything. I just love the game. I'm obsessed with the game now. I still play two or three times a week. Um, so for me, to have any effect on the game, now it may not show up in win shares or, you know, um, uh, stats in that way. I remember watching **Michael** and there's certain games now I'm into the TV side of it so I can tell you certain stats. Oh, he had 14 in a row when he did the right to left hand. I can tell you certain things, but more than anything, I remember how he made me feel watching him. And I think that's where I connect with people. I mean, I may not have the best stats. I may not take the best shots at times. I'm I'm going to make mistakes. I'm a flawed player for sure. But I may do something you never seen before and you'll remember where you were, you'll remember how you felt in that moment. You'll remember, uh, going home or the drive or you throw your hands, I can't believe he took that shot. I can't believe he made it. Like it'll be those type of moments and that's really cool."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=629s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=629s)
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=629&q=7) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=629&q=7&slack=1)</small>
+
+**8. Jamal Crawford — "My son went up to Giannis and Giannis like, can you do your dad's move?" — Jamal Crawford on his interaction with Giannis Antetokounmpo** [13:32](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=812s)
+
+Jamal Crawford: "I remember seeing **Giannis**, I took my son to All-Star game in Utah and we saw a bunch of players. We saw **Giannis**, and **Giannis**, my son went up to **Giannis** and **Giannis** like, can you do your dad's move? And he did my move in front of a crowd of people. Like there was a room full of people. So you see like the greats that you've had an effect on, whether it be, you know, LeBron wearing your jersey or MJ picking you for a commercial, Isaiah Thomas and Magic Johnson trying to sign you, Kobe, you know, texting you or coming to watch you play in the summer. Like all those different things, you see, uh, how the greats of the game kind of viewed you and they knew you were a little bit, you brought a little something to the game, whether it was recognized or not. And that's really, really cool to me."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=812s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=812s)
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=812&q=8) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=812&q=8&slack=1)</small>
+
+**9. Jamal Crawford — "I dropped my bags at the hotel, I go play outside for three hours a day." — Jamal Crawford on his commitment to the game and work ethic** [14:43](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=883s)
+
+Jamal Crawford: "I'm in the contract year. I'm in a contract year. I dropped my bags at the hotel, I go play outside for three hours a day before we played the Sonics. I had 31 my last year in Seattle when I was with the Bulls. We lost the game, but I threw off the backboards in a contract year. Like I just I've loved it like I owe the game everything. So I could never disrespect the game, ever, ever."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=883s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=883s)
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=883&q=9) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=883&q=9&slack=1)</small>
+
+**10. Jamal Crawford — "Dirk Nowitzki from a distance, Kirk Hinrich was the first person he's like, man, he's different." — Jamal Crawford on his respect for Dirk Nowitzki** [21:53](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1313s)
+
+Jamal Crawford: "**Dirk Nowitzki** from a distance, **Kirk Hinrich** was the first person he's like, man, he's different. I'm like, how good is he? Cuz you know, we talked about young players coming. How good is he? I said, this player, and I'm saying star guards at the time. I want to say names. I'm saying star point guards. He's better than him, man. Who about this guy? Man, he's better than him, too. I said, he can't be better than this guy. Man, he's better than him, too. I'm telling you, I'm telling you. Yeah, I said, all right. So I see **Dirk Nowitzki** play. I'm like, oh my gosh. I never seen anything like it. To me, to this day, he's the most athletic point guard I've ever seen. And he was like control chaos, because it's like he was he was so quiet with it and he could he was like a world-class track athlete and a playing basketball. But he had the brains and he figured out the game and he started slowing down. You couldn't guard him pick and roll and he had these funny floaters and and to top all that, he's one of the greatest people I've ever met."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1313s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1313s)
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=1313&q=10) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=1313&q=10&slack=1)</small>
+
+**11. Jamal Crawford — "It was one of the best Western Conference Finals I've seen in recent memory." — Jamal Crawford on his experience calling the Western Conference Finals** [24:16](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1456s)
+
+Jamal Crawford: "I remember **Grant Hill** told me that. He's like, studio's great. He was like, but you still have to stand up for the anthem. You still have to be in the arena. You get that energy. So to your point, Case, we're doing the series last and you guys tell me we're all basketball junkies. It was one of the best Western Conference Finals I've seen in recent memory. And we had that whole series and to see, you know, the chess match that was going on between coaches, to see how **Victor** was figuring out what works, what doesn't, how **Shai** had to navigate through it is. Are we playing a game of chicken with **Shai** where he goes off and then let everybody else be kind of stuck down? Do we take away **Shai** and let everybody else go off? So just seeing the chess match of the game that was going on and the excitement and not knowing, these are the defending champs, not knowing how it was going to go was like incredible to be a part of and I was so excited."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1456s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1456s)
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=1456&q=11) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=1456&q=11&slack=1)</small>
+
+**12. Jamal Crawford — "I have to say, and you guys can check out my IG, where I just kind of..." — Jamal Crawford on his relationship with DeMar DeRozan** [26:12](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1572s)
+
+Jamal Crawford: "I have to say, and you guys can check out my IG, or Case, I'll send it to you, where I just kind of at times I'll just like hit random people and just give them their flowers. And I did it with him probably a year ago. **DeMar DeRozan** from a distance, **Kirk Hinrich** was the first person he's like, man, he's different. I'm like, how good is he? Cuz you know, we talked about young players coming. How good is he? I said, this player, and I'm saying star guards at the time. I want to say names. I'm saying star point guards. He's better than him, man. Who about this guy? Man, he's better than him, too. I said, he can't be better than this guy. Man, he's better than him, too. I'm telling you, I'm telling you. Yeah, I said, all right. So I see **DeMar DeRozan** play. I'm like, oh my gosh. I never seen anything like it. To me, to this day, he's the most athletic point guard I've ever seen. And he was like control chaos, because it's like he was he was so quiet with it and he could he was like a world-class track athlete and a playing basketball. But he had the brains and he figured out the game and he started slowing down. You couldn't guard him pick and roll and he had these funny floaters and and to top all that, he's one of the greatest people I've ever met."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1572s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1572s)
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=1572&q=12) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=1572&q=12&slack=1)</small>
+
+**13. Jamal Crawford — "the Sonics made it feel like that because they were in the community." — The deep community impact of the Seattle SuperSonics** [28:13](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1693s)
+
+Jamal Crawford: "I remember my high school games and **Gary Payton** and **Shawn Kemp** were there. **Vin Baker** was coming to games after Shawn left and just like my high school games were like an event and the Sonics made it feel like that because they were in the community. They weren't just like, oh you see them on TV. Like I was actually working out with the Sonics and they were coming around, they were having camps and they really were embracing themselves to the community and just entrenching themselves there."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1693s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1693s)
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=1693&q=13) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=1693&q=13&slack=1)</small>
+
+**14. Jamal Crawford — "Seattle basketball culture must really be strong if they're producing these kind of players" — Seattle's resilient basketball culture despite lacking an NBA team** [28:13](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1693s)
+
+Jamal Crawford: "You look at the Seattle basketball culture, the **Isaiah Thomas**es and the **Brandon Roy**s and the **Nate Robinson**s and just like everybody, like Paolo, Dejounte, **Zach LaVine**, we have so many I'm going to forget people. **Doug Christie** who started it all, **Jason Terry**, **Mike Dickerson**, I can go on and on. You look at all those guys and a lot of them came either towards when the Sonics were about to leave or after the Sonics left. So you think about, man, that Seattle basketball culture must really be strong if they're producing these kind of players with no NBA team to pull from."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1693s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1693s)
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=1693&q=14) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=1693&q=14&slack=1)</small>
+
+**15. Jamal Crawford — "I'm going to bring it right here in the city for free, whoever you want to see." — Using the Seattle Pro-Am to inspire the next generation** [28:13](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1693s)
+
+Jamal Crawford: "That's where the pro am became so important for me. I used to get in the community and ask the kids, who do you guys want to see? I see **Kevin Durant**, I want to see Kyrie, I want to see Kobe, I want to see LeBron. So then I wouldn't got those guys for free. Doesn't cost anything. I know we don't have a team here and you have to drive three hours to Portland just to get an NBA fix. No, I'm going to bring it right here in the city for free, whoever you want to see. We want **Blake Griffin**, like **Chris Paul**, we brought all these guys here, **LaMarcus Aldridge**, and it was like, you think about the effect it had with no team here."
+
+[https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1693s](https://www.youtube.com/watch?v=NmXbrwZS8QY&t=1693s)
+
+<small>[Clip it](presserclips://clip?v=NmXbrwZS8QY&t=1693&q=15) · [Send to Slack](presserclips://clip?v=NmXbrwZS8QY&t=1693&q=15&slack=1)</small>
 
 ---
 
@@ -1583,3 +1689,291 @@ Cade Cunningham: "I had a left-hand dunk at home on, I think I jumped off my lef
 [https://www.youtube.com/watch?v=mG4InOKTnjc&t=4230s](https://www.youtube.com/watch?v=mG4InOKTnjc&t=4230s)
 
 <small>[Clip it](presserclips://clip?v=mG4InOKTnjc&t=4230&q=30) · [Send to Slack](presserclips://clip?v=mG4InOKTnjc&t=4230&q=30&slack=1)</small>
+
+---
+
+## Should the Sacramento Kings trade Domantas Sabonis for Julius Randle? — *Sactown Sports 1140*
+
+Source: [https://www.youtube.com/watch?v=nSekjTInZ1E](https://www.youtube.com/watch?v=nSekjTInZ1E)
+
+_Speakers identified: Kevin Gleason, Allen Stiles, Michael Scotto_
+
+**1. Michael Scotto — "The Sacramento Kings have interest in Brooklyn Nets forward Julius Randle" — Sacramento Kings have interest in New York Knicks forward Julius Randle** [03:04](https://www.youtube.com/watch?v=nSekjTInZ1E&t=184s)
+
+Michael Scotto: "The Sacramento Kings have interest in Brooklyn Nets forward **Julius Randle**, as noted on our Deals and Dunks show on SiriusXM earlier today."
+
+[https://www.youtube.com/watch?v=nSekjTInZ1E&t=184s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=184s)
+
+<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=184&q=1) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=184&q=1&slack=1)</small>
+
+**2. Allen Stiles — "The Kings would still need a center, but maybe their thought is we get Julius Randle for now" — Kings need a center and could target Julius Randle** [05:25](https://www.youtube.com/watch?v=nSekjTInZ1E&t=325s)
+
+**Allen Stiles:** "They are both floor-raisers, but they just don't fit, right? Or **Domantas Sabonis** doesn't fit out here. Now, the Kings would still need a center, but maybe their thought is we get **Julius Randle** for now, we will figure out the center thing. There is a good bit of centers in the draft, and in the meantime, we give **Maxime** and **Dylan Cardwell**. We still have precious a bunch of run."
+
+**Kevin Gleason:** "And I know a lot of Kings fans probably wouldn't like that. I'm just saying that this is more of the world and you're looking at this, Whitey."
+
+[https://www.youtube.com/watch?v=nSekjTInZ1E&t=325s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=325s)
+
+<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=325&q=2) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=325&q=2&slack=1)</small>
+
+**3. Allen Stiles — "If the Kings get Julius Randle, they'll just be counting down the days till they can get rid of him" — Kings trading for Julius Randle would be a temporary fix** [08:38](https://www.youtube.com/watch?v=nSekjTInZ1E&t=518s)
+
+**Allen Stiles:** "If the Kings get **Julius Randle**, they'll just be counting down the days till they can get rid of him, but getting rid of **Domantas Sabonis** would be a plus."
+
+**Kevin Gleason:** "Yeah, that's from Rob M. So is that a yes or no, Rob?"
+
+[https://www.youtube.com/watch?v=nSekjTInZ1E&t=518s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=518s)
+
+<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=518&q=3) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=518&q=3&slack=1)</small>
+
+**4. Michael Scotto — "The Sacramento Kings have interest in Brooklyn Nets forward Julius Randle, and he hinted at a potential swap" — Michael Scotto reports Kings interest in Julius Randle and potential Sabonis swap** [10:03](https://www.youtube.com/watch?v=nSekjTInZ1E&t=603s)
+
+Michael Scotto: "The Sacramento Kings have interest in Brooklyn Nets forward **Julius Randle**, and he hinted at a potential swap for **Domantas Sabonis**. This is according to heavy.com. Quote, the Sacramento Kings have interest in Brooklyn Nets forward **Julius Randle**. League sources have told me so. Some context here, Kings GM Scott Perry and Randle were both together as part of the New York Knicks previously. And I do think that it's also worth noting that Kings big man **Domantas Sabonis** also played for Brooklyn Nets head coach **Jordi Fernandez**. The two were together in Sacramento during the **Mike Brown** era."
+
+[https://www.youtube.com/watch?v=nSekjTInZ1E&t=603s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=603s)
+
+<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=603&q=4) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=603&q=4&slack=1)</small>
+
+**5. Allen Stiles — "The Kings ultimately traded Tyrese Haliburton for Julius Randle and Terance Mann" — Speculation on a hypothetical Kings trade for Randle and Mann** [11:47](https://www.youtube.com/watch?v=nSekjTInZ1E&t=707s)
+
+**Allen Stiles:** "The Kings ultimately traded **Tyrese Haliburton** for **Julius Randle** and **Terance Mann**. Now, obviously that's a stretch and a half, but somebody will, so we might as well get ahead of it."
+
+**Kevin Gleason:** "I'm sorry, because I know you mentioned this before, where are you getting **Terance Mann**?"
+
+[https://www.youtube.com/watch?v=nSekjTInZ1E&t=707s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=707s)
+
+<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=707&q=5) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=707&q=5&slack=1)</small>
+
+**6. Allen Stiles — "Terance Mann doesn't fit their timeline. There's nobody else. Daron Sharp, who's another center, he's restricted for another week" — Terance Mann's fit and contract status with the Kings** [12:08](https://www.youtube.com/watch?v=nSekjTInZ1E&t=728s)
+
+**Allen Stiles:** "It's just the money. It's just the money. Yeah, it's just the money. I don't know who else. There's and he just doesn't fit their timeline. There's nobody else. **Daron Sharp**, who's another center, he's restricted for another week until December 15th. They do have **Mo Wagner**, so if they liked **Mo Wagner** more than **Daron Sharp**, who's 25 years old, **Mo Wagner**'s 29, maybe it's **Mo Wagner**, but I just don't think the Kings would want another center."
+
+**Kevin Gleason:** "If you're moving Domantas Sabonis, it's kind of perfect because you get an opportunity to bring in a center that you want if you don't think that center is already on the roster."
+
+[https://www.youtube.com/watch?v=nSekjTInZ1E&t=728s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=728s)
+
+<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=728&q=6) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=728&q=6&slack=1)</small>
+
+**7. Allen Stiles — "I don't know about Julius Randle and Jonathan Kuminga. I don't know about that one" — Doubts regarding a potential Julius Randle and Jonathan Kuminga pairing** [15:06](https://www.youtube.com/watch?v=nSekjTInZ1E&t=906s)
+
+**Allen Stiles:** "I don't know about **Julius Randle** and **Jonathan Kuminga**. I don't know about that one. Not to put the cart before the horse, but both like the ball too much. And then you still have **A-Cuff**. I don't know. I don't know. I just don't I think **A-Cuff** distributes the basketball, but to you're promising Kuminga something, you know, **Julius Randle** would still be making, what is it, 35 mil, something like that."
+
+**Kevin Gleason:** "Yeah, he'd be at that. Well, if he opts in, 35.8 next year."
+
+[https://www.youtube.com/watch?v=nSekjTInZ1E&t=906s](https://www.youtube.com/watch?v=nSekjTInZ1E&t=906s)
+
+<small>[Clip it](presserclips://clip?v=nSekjTInZ1E&t=906&q=7) · [Send to Slack](presserclips://clip?v=nSekjTInZ1E&t=906&q=7&slack=1)</small>
+
+---
+
+## Paul Pierce Tells The Truth About Dating A NBA Player. | PrizePicks — *The Truth After Dark*
+
+Source: [https://www.youtube.com/watch?v=vwYpc-IzcKw](https://www.youtube.com/watch?v=vwYpc-IzcKw)
+
+_Speakers identified: Azar, Paul Pierce_
+
+**1. Paul Pierce — "It's bigger than just us NBA players. Yeah, we're in the limelight, we're on TV, we're young." — Paul Pierce on the challenges of dating NBA players** [00:59](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=59s)
+
+Paul Pierce: "This has been a question that's been around forever. But why don't we throw this question of how about let's not make it be an NBA player? Because let's say how about a young guy doing well in entertainment? It's bigger than just us NBA players. Yeah, we're in the limelight, we're on TV, we're young, we're making a lot of money. But what about young actors who aren't NBA players? Young singers? The statistics go across any young person that's making a lot of money."
+
+[https://www.youtube.com/watch?v=vwYpc-IzcKw&t=59s](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=59s)
+
+<small>[Clip it](presserclips://clip?v=vwYpc-IzcKw&t=59&q=1) · [Send to Slack](presserclips://clip?v=vwYpc-IzcKw&t=59&q=1&slack=1)</small>
+
+**2. Paul Pierce — "The difference is with NBA players, we're one of the more recognizable people on the planet." — NBA players are more recognizable and scrutinized than other entertainers** [01:44](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=104s)
+
+Paul Pierce: "The difference is with NBA players, we're one of the more recognizable people on the planet. Our salaries are put on the internet. It's like, damn, but the same things go on in, oh, he just made this movie over here, now he with her, he divorced her, baby by her. But that don't hit the limelight or the tabloids as much as NBA players. And the reason it is, we tear down each other because when shit be happening, it hits the fan with black athletes, it's front page news."
+
+[https://www.youtube.com/watch?v=vwYpc-IzcKw&t=104s](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=104s)
+
+<small>[Clip it](presserclips://clip?v=vwYpc-IzcKw&t=104&q=2) · [Send to Slack](presserclips://clip?v=vwYpc-IzcKw&t=104&q=2&slack=1)</small>
+
+**3. Paul Pierce — "We can't just be the poster boys of infidelity. We can't be the poster boys of mistresses." — NBA players shouldn't be the poster boys for infidelity** [02:41](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=161s)
+
+Paul Pierce: "We can't just be the poster boys of infidelity. We can't be the poster boys of mistresses and cheating on our wives. It can't be that. You get a motherfucker who got a normal job, they faithful. Then why ain't more women geared toward that lifestyle then? Don't give me that because if the statistics say that half of America is divorced and if you making this amount of money per year, which is not only NBA players, it's people in entertainment who make millions, the statistics show 80% of them get divorced. 80% of them go through infidelity issues."
+
+[https://www.youtube.com/watch?v=vwYpc-IzcKw&t=161s](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=161s)
+
+<small>[Clip it](presserclips://clip?v=vwYpc-IzcKw&t=161&q=3) · [Send to Slack](presserclips://clip?v=vwYpc-IzcKw&t=161&q=3&slack=1)</small>
+
+**4. Azar — "I do think that other relationships do get spread on the media too." — Azar and Paul Pierce discuss media coverage of athlete relationships** [03:56](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=236s)
+
+**Azar:** "I do think that other relationships do get spread on the media too. Maybe not to the degree, but I do think that they do. Because I think that like rappers, they're very much in the media all the time. There's white people, I think it just depends on what you're watching. Because there's still show like **Brad Pitt** and **Angelina Jolie** and all the stuff that happens with that or **Leonardo DiCaprio**. Like they show certain stuff."
+
+**Paul Pierce:** "Who are you talking about? Black people still. Black entertainment. I think that they're the most in the media, but there's white people. I think it just depends on what you're watching."
+
+[https://www.youtube.com/watch?v=vwYpc-IzcKw&t=236s](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=236s)
+
+<small>[Clip it](presserclips://clip?v=vwYpc-IzcKw&t=236&q=4) · [Send to Slack](presserclips://clip?v=vwYpc-IzcKw&t=236&q=4&slack=1)</small>
+
+**5. Azar — "Basketball players specifically have been coddled from a very young age because people knew they were going." — NBA players are coddled from a young age** [05:16](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=316s)
+
+Azar: "Basketball players specifically have been coddled from a very young age because people knew they were going to be athletes, so they have a personality of like the world revolves around them and they're difficult to be in a relationship with because they have more of a like, it's me and what my life is type of ego."
+
+[https://www.youtube.com/watch?v=vwYpc-IzcKw&t=316s](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=316s)
+
+<small>[Clip it](presserclips://clip?v=vwYpc-IzcKw&t=316&q=5) · [Send to Slack](presserclips://clip?v=vwYpc-IzcKw&t=316&q=5&slack=1)</small>
+
+**6. Azar — "Maintaining your own identity while being part of that lifestyle that's largely dictated by someone else's career." — Maintaining identity while dating someone with a big career** [06:55](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=415s)
+
+Azar: "Maintaining your own identity while being part of that lifestyle that's largely dictated by someone else's career. That's hard for anyone. It's like we talked about **Ayesha Curry**. When you're behind someone who has this larger than life personality and career and things of that nature, trying to create and have your own identity is hard, whether that's **Stephen Curry** or whether that's **Morris Chestnut**. It is what it is. So I think that you just have to understand the responsibility that comes with dating a person in that lane."
+
+[https://www.youtube.com/watch?v=vwYpc-IzcKw&t=415s](https://www.youtube.com/watch?v=vwYpc-IzcKw&t=415s)
+
+<small>[Clip it](presserclips://clip?v=vwYpc-IzcKw&t=415&q=6) · [Send to Slack](presserclips://clip?v=vwYpc-IzcKw&t=415&q=6&slack=1)</small>
+
+---
+
+## Anthony Davis Trade Market (Hawks, Warriors?) + NBA Cup Semis — *Game Theory Podcast w/ Sam Vecenie*
+
+Source: [https://www.youtube.com/watch?v=wknCkktPs9Y](https://www.youtube.com/watch?v=wknCkktPs9Y)
+
+_Speakers identified: Sam Vecenie_
+
+**1. Sam Vecenie — "Anthony Davis and the Washington Wizards did not have discussions about an extension" — Anthony Davis and Wizards did not discuss a contract extension** [01:13](https://www.youtube.com/watch?v=wknCkktPs9Y&t=73s)
+
+Sam Vecenie: "In the offseason, **Anthony Davis** and the Washington Wizards did not have discussions about an extension, even as the franchise inked **Trey Young** to a four-year, $212 million deal. The Wizards and **Anthony Davis**'s agent, Klutch Sports CEO **Rich Paul**, decided in August that both sides would wait for the 25-to-30-game mark of the season to reopen talks about the future. Davis is in the last guaranteed year of his deal at $58.4 million before he has a $62.8 million player option in the summer."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=73s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=73s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=73&q=1) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=73&q=1&slack=1)</small>
+
+**2. Sam Vecenie — "If they are not going to extend Anthony Davis, it feels like he would probably rather be somewhere else." — Anthony Davis would likely prefer to be traded elsewhere** [02:13](https://www.youtube.com/watch?v=wknCkktPs9Y&t=133s)
+
+Sam Vecenie: "Every time that I release something like that, I start to get some phone calls. The impression I have gotten is that if they are not going to extend **Anthony Davis**, it feels like he would probably rather be somewhere else. And that is just the reality of the situation. If they are not going to extend him, he has a player option for $62 million. He is probably not going to get $62 million on the open market next season, I would guess. It would be a little bit difficult to turn that down given his past injury history."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=133s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=133s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=133&q=2) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=133&q=2&slack=1)</small>
+
+**3. Sam Vecenie — "Atlanta is the team of the three that Shams mentioned where it probably makes the most sense." — Atlanta Hawks are a logical trade partner for Anthony Davis** [07:07](https://www.youtube.com/watch?v=wknCkktPs9Y&t=427s)
+
+Sam Vecenie: "Atlanta is the team of the three that Shams mentioned where it probably makes the most sense to do an **Anthony Davis** deal. They have a need at the big position. You could potentially play him in two big alignments with **Anthony Davis**. You could bring him off the bench; he is literally the best bench big in the NBA if you wanted to do that. I would imagine that Atlanta is going to want to keep **Zubi Edjiofor** because he has been awesome for them off the bench this season. And he is kind of an amazing insurance policy in case **Anthony Davis** gets hurt."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=427s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=427s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=427&q=3) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=427&q=3&slack=1)</small>
+
+**4. Sam Vecenie — "I don't really have interest in pairing Anthony Davis and Kawhi Leonard." — Toronto Raptors are not an ideal trade partner for Anthony Davis** [14:21](https://www.youtube.com/watch?v=wknCkktPs9Y&t=861s)
+
+Sam Vecenie: "If I am Toronto, I don't really have interest in doing that. I don't really have interest in pairing **Anthony Davis** and **Kawhi Leonard**. That is just a really bad recipe to me for guys that miss 50 games in a season, and your regular season ends up tanked and your path in the playoffs ends up drastically more difficult than what it needs to be. So I don't really love the Toronto thing at all. That doesn't make a whole lot of sense to me."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=861s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=861s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=861&q=4) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=861&q=4&slack=1)</small>
+
+**5. Sam Vecenie — "I struggle with the Warriors trading Draymond Green, and it is one of those things that I will believe it when I see it." — Golden State Warriors trading Draymond Green is unlikely** [16:01](https://www.youtube.com/watch?v=wknCkktPs9Y&t=961s)
+
+Sam Vecenie: "There are two pathways here for Golden State. One is just involving Jimmy Butler and flipping Jimmy Butler for **Anthony Davis** and putting in whatever other stuff you need. The other pathway is **Draymond Green**, **Kristaps Porzingis**, **Moses Moody**, and that gets you the money there. I included **Will Richard** and **Tristan Vukcevic** for just adding that other slight extra piece. I struggle with the Warriors trading **Draymond Green**, and it is one of those things that I will believe it when I see it. It feels like he and Steph are so integral to that entire ecosystem."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=961s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=961s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=961&q=5) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=961&q=5&slack=1)</small>
+
+**6. Sam Vecenie — "Victor Wembanyama got four offensive rebounds on one possession, just tipping the ball back to himself." — Victor Wembanyama's performance against the Memphis Grizzlies** [24:46](https://www.youtube.com/watch?v=wknCkktPs9Y&t=1486s)
+
+Sam Vecenie: "**Victor Wembanyama** got four offensive rebounds on one possession, just tipping the ball back to himself and then eventually went in and threw down this dunk and it was just like, what in the world is happening right now? 35, 14, three blocks for **Victor Wembanyama** on 11-for-24 from the field."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=1486s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=1486s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=1486&q=6) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=1486&q=6&slack=1)</small>
+
+**7. Sam Vecenie — "Jordan Dumars' social involvement with some of the Pelicans' youngest athletes became enough of an issue." — Jordan Dumars' social involvement with young Pelicans players** [25:05](https://www.youtube.com/watch?v=wknCkktPs9Y&t=1505s)
+
+Sam Vecenie: "**Jordan Dumars**' social involvement with some of the Pelicans' youngest athletes became enough of an issue, team sources said, that a player's parent began asking team staff members why a man in his mid-30s was spending so much time with her son outside of work. It is wild that this dude is going out with these players to the point where one of the parents had to be like, hey, what is this dude going out with my son for?"
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=1505s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=1505s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=1505&q=7) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=1505&q=7&slack=1)</small>
+
+**8. Sam Vecenie — "People around the league would tell you that this organization legitimately had one of the best front offices." — Pistons front office performance and Joe Dumars' son** [1:00:00](https://www.youtube.com/watch?v=wknCkktPs9Y&t=3600s)
+
+Sam Vecenie: "People around the league would tell you that this organization legitimately had one of the best front offices in the league. And that is held true. You look at the guys who have been hired, right? **David Griffin** helped lead Cleveland to a title as the lead executive. **Bryson Graham** has gone on to be the head executive of the Chicago Bulls. **Trajan Langdon** has gone on to be the head executive of the Detroit Pistons. People around the league would tell you that this organization legitimately had one of the best front offices in the league. And now we are sitting here because **Gail Benson**, the team's owner, decided to bring one of their own home in **Joe Dumars**, where we have the losingest executive ever is the second in charge in **Troy Weaver**, if he's not the losingest executive ever, he's up there with his years with the Pistons. And **Joe Dumars**' nepo baby fail son, who by the way, according to Christian Clark's article here, early in **Jordan Dumars**' time in New Orleans, staff members nicknamed him Tommy Boy, a reference to the 1995 Chris Farley movie about an unprepared son brought in to help the family business."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=3600s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=3600s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=3600&q=8) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=3600&q=8&slack=1)</small>
+
+**9. Sam Vecenie — "I am just imagining Jordan Dumars walking up to Saddiq Bey's agent and being like, yeah, well, you can get a good look at a butcher's ass." — Jordan Dumars' role and lack of front office experience** [1:01:24](https://www.youtube.com/watch?v=wknCkktPs9Y&t=3684s)
+
+Sam Vecenie: "I just imagined, and there's another story about **Jordan Dumars** saying to **Saddiq Bey**'s agent, giving **Saddiq Bey**'s agent the wrong idea in terms of what the extension offer was going to be. I am just imagining **Jordan Dumars** walking up to **Saddiq Bey**'s agent and being like, yeah, well, you can get a good look at a butcher's ass by sticking your head up there, but wouldn't you rather take his word for it? Or like him trying to make trade calls and his dad going like, hey, did you make those trade calls? What phone number did you call? And he goes, 249er67. And Joe's like, did you catch a 9er in there? This is where we're at with **Jordan Dumars**, where people in the organization are referring to this guy as Tommy Boy. Staff members are referring to him as Tommy Boy. It is unbelievable how incompetent you have to be as an organization to get over 20 sources to talk to a reporter about you being the Tommy Boy of the NBA."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=3684s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=3684s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=3684&q=9) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=3684&q=9&slack=1)</small>
+
+**10. Sam Vecenie — "Jordan Dumars' resume appears discordant when compared to the lieutenants who populated the Pelicans front office when Griffin was in charge." — Jordan Dumars' resume compared to previous Pelicans staff** [1:03:47](https://www.youtube.com/watch?v=wknCkktPs9Y&t=3827s)
+
+Sam Vecenie: "We've got questions about his resume raised in here by the way, according to Christian, **Jordan Dumars**' resume appears discordant when compared to the lieutenants who populated the Pelicans front office when Griffin was in charge. Absolutely insane. Absolutely insane. And we've got this one guy undermining everything Joe says he's about within the front office, Joe Dumars, according to Christian Clark and the person that he quoted. It is a hilarious story and if I was a Pelicans fan, I would be fucking furious. I would be apoplectic with how insane this is. You cannot, you absolutely cannot have the 35-year-old nepo baby kid as the third in charge going out with the players and getting referenced as Tommy Boy."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=3827s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=3827s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=3827&q=10) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=3827&q=10&slack=1)</small>
+
+**11. Sam Vecenie — "Executives hire people that they know, they hire people that they trust. That's not a secret. It is the reality of working in the league." — Nepotism and cronyism in NBA front offices** [1:05:00](https://www.youtube.com/watch?v=wknCkktPs9Y&t=3900s)
+
+Sam Vecenie: "Someone tweeted at me like, oh yeah, but like **Austin Ainge** when he was, you know, he was with the Utah Jazz for two years and then got hired by Danny his dad. Yeah, if you ever talk to anybody in the NBA about **Austin Ainge**, I can guarantee you that there aren't 20 sources willing to go on the record or not on the record but 20 sources willing to talk to you about **Austin Ainge** being incompetent. **Austin Ainge** is a guy that has been good enough at his job to, a, help his team win a title in Boston, but b, then rise up and get the lead executive job in Utah. And you can say, oh yeah, his dad's there too. **Austin Ainge** would have gotten a head job at some point. He's really well respected league-wide. Certainly there are not 20 players or 20 sources across the NBA who would be like, oh yeah, I need to get this off my chest about **Austin Ainge** or any of the other, look, like executives hire people that they know, they hire people that they trust. That's not a secret. It is the reality of working in the league."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=3900s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=3900s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=3900&q=11) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=3900&q=11&slack=1)</small>
+
+**12. Listener — "Will second round picks continue to have value league wide or is it better for teams?" — Value of second round picks versus retaining veteran culture players** [01:08](https://www.youtube.com/watch?v=wknCkktPs9Y&t=68s)
+
+Listener: "Hey, Sam. I just listened to your show with **Mike Scotto**. Just one quick question I had from y'all's trade talks. You mentioned that some of the guys like on the Clippers or **Trey Jones** on the Bulls, but probably has the value of about a second round pick league wide. With the draft seemingly getting thinner and thinner passed around pick 20 or so and more guys staying in college. Will second round picks continue to have value league wide or is it better for teams to hold on to these really strong veterans who establish a culture?"
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=68s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=68s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=68&q=12) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=68&q=12&slack=1)</small>
+
+**13. Sam Vecenie — "We're in this dead zone of the second round where the 5-by-5 rule has made it so." — NCAA eligibility rules impacting the depth of future NBA drafts** [01:08](https://www.youtube.com/watch?v=wknCkktPs9Y&t=68s)
+
+Sam Vecenie: "What I think is happening right now for the 2027 draft and a little bit for the 2028 draft as well is that we're in this dead zone of the second round where the 5-by-5 rule that the NCAA is seemingly implementing has made it so that basically nobody's eligibility is expiring this year. So I think that the 2026 last year and then the 2027 draft class this year as well is likely going to be not as deep with second round picks. But here's the thing, eventually all of these guys are going to graduate and no longer be able to make millions upon millions of dollars in NIL dollars. Maybe **Trey Kaufman-Renn** will be suing the NCAA until he's 30 to continue to play college basketball. My guess is that at some point, these guys are going to run out of eligibility. Probably starting in 2028, especially in 2029, it feels like is when things are going to go. If you're a team, I think that you're probably looking to acquire 2028 and especially 2029 second round picks in order to take advantage of when that expires. I think this year's second round is going to be really bad. I think next year's second round will probably be a bit better and I think 2029 second round will probably be even better than that."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=68s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=68s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=68&q=13) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=68&q=13&slack=1)</small>
+
+**14. Sam Vecenie — "Absolutely, unequivocally, yes, I think that these two could have worked together." — Could Tyrese Haliburton and De'Aaron Fox have co-existed in Sacramento?** [1:11:58](https://www.youtube.com/watch?v=wknCkktPs9Y&t=4318s)
+
+**Listener:** "Could **Tyrese Haliburton** and **De'Aaron Fox** have ever co-existed together and had success?"
+
+**Sam Vecenie:** "Yes, absolutely. **Tyrese Haliburton** plays with another point guard right now in **Andrew Nembhard**. I think there could have been some ego shifting that might have had to occur where **De'Aaron Fox** would have eventually had to take a step aside for **Tyrese Haliburton**. Absolutely, unequivocally, yes, I think that these two could have worked together."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=4318s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=4318s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=4318&q=14) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=4318&q=14&slack=1)</small>
+
+**15. Sam Vecenie — "Sabonis just gives you a capped ceiling, whereas Haliburton has proven there is no ceiling." — Evaluating the trade of Tyrese Haliburton for Domantas Sabonis** [1:11:58](https://www.youtube.com/watch?v=wknCkktPs9Y&t=4318s)
+
+Sam Vecenie: "They end up trading Haliburton for Sabonis. Look, Sabonis made an all-NBA team there and did really help them get to the point where they made the playoffs again. Obviously, he finished top eight in MVP voting in 2023 and 2024. Obviously though a guy like Sabonis just gives you a capped ceiling, whereas Haliburton has proven there is no ceiling whenever he's on the team. I do think that that is an important distinction here and why that deal ended up being quite poor for the Sacramento Kings. I would bet you Vivek probably regrets that one, even though they did make the playoffs given what Haliburton has gone on to."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=4318s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=4318s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=4318&q=15) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=4318&q=15&slack=1)</small>
+
+**16. Sam Vecenie — "Rick Carlisle is the perfect coach for Tyrese Haliburton." — The importance of coaching for Tyrese Haliburton's development** [1:11:58](https://www.youtube.com/watch?v=wknCkktPs9Y&t=4318s)
+
+Sam Vecenie: "We've literally seen Haliburton thrive with other point guards like **Andrew Nembhard**, like **TJ McConnell**. They would have had to find the right coach. **Rick Carlisle** is the perfect coach for **Tyrese Haliburton**. If Tyrese didn't find that coach, I think he probably would have been a borderline all-NBA player as opposed to when he's at his peak and really rolling, he's one of the 10 best players in the league. I do think that they would have had to have found the right coach, but I think that absolutely that pairing could have and frankly should have worked together if they had decided to let that play out for a little bit longer."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=4318s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=4318s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=4318&q=16) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=4318&q=16&slack=1)</small>
+
+**17. Sam Vecenie — "the defensive version of Victor where he's Rudy Gobert on offense is absolutely still a max player" — Is Wembanyama a max player with Gobert offense and elite defense?** [1:14:58](https://www.youtube.com/watch?v=wknCkktPs9Y&t=4498s)
+
+**Listener:** "**Victor Wembanyama** on defense but then he has **Rudy Gobert** skills on offense. Is that still a max contract player?"
+
+**Sam Vecenie:** "I think that my answer for this is that the defensive version of Victor where he's **Rudy Gobert** on offense is absolutely still a max player. I do think that this version of Wemby is probably slightly more impactful than what Rudy was even at his prime defensively. It's close. Like Rudy was better positionally than Wemby is, but the three extra inches of height and the wingspan gives Wemby such a significantly larger margin for error. He's so much bigger than Rudy. So yes, I think unequivocally, **Rudy Gobert** offense, **Victor Wembanyama** defense, that player is still worth a max contract."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=4498s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=4498s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=4498&q=17) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=4498&q=17&slack=1)</small>
+
+**18. Sam Vecenie — "he would still be worth a max contract, even with Boban level defense" — Wembanyama's value as a max player with Boban level defense** [1:14:58](https://www.youtube.com/watch?v=wknCkktPs9Y&t=4498s)
+
+Sam Vecenie: "If we're saying this in a vacuum of, okay, he's literally just still Wemby on offense averaging 32 points a game and he's about to be 23 years old, yes, I think that that player is still worth a max contract. Even with Boban level defense. He would not be as effective as **Nikola Jokic** is at that point. I think he would no longer be the best player in the league because Jokic's ability to pass and foster an offense would be greater at that point. But he would still be worth a max contract, even with Boban level defense."
+
+[https://www.youtube.com/watch?v=wknCkktPs9Y&t=4498s](https://www.youtube.com/watch?v=wknCkktPs9Y&t=4498s)
+
+<small>[Clip it](presserclips://clip?v=wknCkktPs9Y&t=4498&q=18) · [Send to Slack](presserclips://clip?v=wknCkktPs9Y&t=4498&q=18&slack=1)</small>

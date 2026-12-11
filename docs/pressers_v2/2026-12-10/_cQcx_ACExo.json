@@ -1,0 +1,333 @@
+{
+  "video_title": "Will Hardy talks with the media after 120 - 119 win vs. Lakers",
+  "speakers_seen": [
+    "Will Hardy"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Will Hardy",
+      "timestamp": "00:06",
+      "summary_phrase": "Will Hardy on the team's sloppy play and late-game execution",
+      "names_mentioned": [],
+      "excerpt": "It felt like two separate games, the first and the third quarter being one game.",
+      "quote": "It felt like two separate games, the first and the third quarter being one game, and the second and the fourth quarter being another game. Turnovers in the first and the third were really sloppy. It's a variety pack of turnovers. Again, being loose with the ball, not fighting for our space, back-taps, gathers, sloppy catches. But the team showed a ton of resolve down the stretch. So many big plays by a lot of people. Some really, really great execution on some things that we've been working on.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Will Hardy on the Jazz win over the Lakers: It felt like two separate games. We were really sloppy with turnovers in the first and third quarters, but the team showed a ton of resolve down the stretch to execute when it mattered.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Utah Jazz head coach Will Hardy discusses the team's inconsistent performance and turnover issues during their win against the Los Angeles Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Will Hardy",
+      "timestamp": "00:53",
+      "summary_phrase": "Will Hardy praises Keyonte George's late-game shot clock three",
+      "names_mentioned": [
+        "Keyonte George"
+      ],
+      "excerpt": "We get a late shot clock three by Keyonte George underneath, which was a huge play.",
+      "quote": "We get a late shot clock three by Keyonte George underneath, which was a huge play. I thought Nurk getting the steal on the inbounds, we pushed, Lowry gets fouled, makes the free throws. You're obviously in that moment you have to get fortunate, and the missed free throw by them obviously put us in a position where we had an opportunity to win the game.",
+      "text_blocks": [],
+      "start_seconds": 53,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Will Hardy on the final sequence against the Lakers: You have to get fortunate in those moments. Keyonte George hit a huge late shot clock three and we were able to capitalize on the opportunity to win the game.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keyonte George",
+          "Jusuf Nurkic",
+          "Kyle Lowry"
+        ],
+        "teams": [
+          "UTA",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Will Hardy breaks down the critical late-game plays involving Keyonte George, Jusuf Nurkic, and Kyle Lowry that led to the team's victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Will Hardy",
+      "timestamp": "01:36",
+      "summary_phrase": "Will Hardy on Keyonte George's career-high assist performance",
+      "names_mentioned": [
+        "Keyonte George"
+      ],
+      "excerpt": "I was just told it's his career high in assists with 13.",
+      "quote": "I was just told it's his career high in assists with 13. I thought his tempo, early offense was terrific, pushing the ball up the floor. The story right now for us offensively is turnovers. We are two different teams when we're sloppy with the ball. We put our defense in a really bad position. When we take care of the ball, we're generating some good looks and our defense is able to shine through.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 125,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Will Hardy praised Keyonte George after his career-high 13-assist night: I thought his tempo and early offense were terrific. The story for us right now is turnovers, but when we take care of the ball, our offense generates good looks.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keyonte George"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy comments on Keyonte George setting a career high in assists and emphasizes the team's need to reduce turnovers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Will Hardy",
+      "timestamp": "02:32",
+      "summary_phrase": "Will Hardy on the team's late-game communication and execution",
+      "names_mentioned": [],
+      "excerpt": "The team did a really good job of communicating amongst themselves in those moments.",
+      "quote": "There's a lot of communication. Again, you only have so many timeouts and so there's not a ton of opportunities to gather the group together. Sometimes you're giving a message to one person and they have to go tell everybody else. But the team did a really good job of communicating amongst themselves in those moments what we were trying to execute. Down the stretch of close games, you're trying to make decisions and execute in a way that gives you the best chance to win.",
+      "text_blocks": [],
+      "start_seconds": 152,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Will Hardy on late-game communication: You only have so many timeouts, so the team did a really good job of communicating amongst themselves in those moments to execute what we were trying to do.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Will Hardy explains how the team handles communication and execution during high-pressure moments when timeouts are limited.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Will Hardy",
+      "timestamp": "03:14",
+      "summary_phrase": "Will Hardy on the final play design for Keyonte George",
+      "names_mentioned": [
+        "Keyonte George",
+        "Nurk"
+      ],
+      "excerpt": "It's a moment where you have a couple of options. Usually option one is taken away.",
+      "quote": "It's a moment where you have a couple of options. Usually option one is taken away. Defense at the end is physical and everybody does a good job of scouting, but I think we just tried to give multiple looks to Nurk who was inbounding. We had talked in the timeout about understanding how much time we had left, probably about a dribble and a half with four seconds left. Keyonte George came up and made a great play using his athleticism to create a little bit of separation and then a little bit of a kind of mini fadeaway to create a little bit more separation.",
+      "text_blocks": [],
+      "start_seconds": 194,
+      "end_seconds": 235,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Will Hardy on the final play for Keyonte George: He made a great play using his athleticism to create separation and hit a mini fadeaway. We just tried to give multiple looks to the inbounder to make it difficult for the defense.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keyonte George",
+          "Jusuf Nurkic"
+        ],
+        "teams": [
+          "UTA",
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Will Hardy details the tactical design behind the final play executed by Keyonte George against Jusuf Nurkic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Will Hardy",
+      "timestamp": "04:32",
+      "summary_phrase": "Will Hardy on Kyle Lowry's conditioning and return to play",
+      "names_mentioned": [
+        "Lowry"
+      ],
+      "excerpt": "I was actually very impressed with his conditioning. I thought he was moving pretty well.",
+      "quote": "I was actually very impressed with his conditioning. I thought he was moving pretty well. I think there are 80% of the plays or 75% of the plays he looks familiar and looks like Lowry, and there's 25 to 20 where he looks a little bit rusty, but that was to be expected.",
+      "text_blocks": [],
+      "start_seconds": 272,
+      "end_seconds": 292,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Will Hardy on Kyle Lowry's return: I was very impressed with his conditioning. He looks familiar on about 75 percent of plays, and the other 20 to 25 percent he looks a little bit rusty, but that was to be expected.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kyle Lowry"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy provides an assessment of Kyle Lowry's conditioning and performance level during his return to play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Will Hardy",
+      "timestamp": "05:05",
+      "summary_phrase": "Will Hardy on Ochai Agbaji's impact in the fourth quarter",
+      "names_mentioned": [
+        "Agbaji",
+        "Darren"
+      ],
+      "excerpt": "Agbaji made big plays to keep us alive.",
+      "quote": "Agbaji made big plays to keep us alive. And then we went to he and Darren there for a stretch towards the end of the fourth quarter. Some things that have been worked on and I thought Agbaji generated a pretty good look with his pull-up. But Agbaji is somebody who has shown throughout the season that he has the ability to make plays and impact winning even when you're not calling everything for him.",
+      "text_blocks": [],
+      "start_seconds": 305,
+      "end_seconds": 334,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Will Hardy on Ochai Agbaji: He made big plays to keep us alive in the fourth quarter. He has shown throughout the season that he has the ability to impact winning even when you are not calling everything for him.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ochai Agbaji"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy praises Ochai Agbaji for his impactful play and ability to contribute to winning during the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Will Hardy",
+      "timestamp": "06:03",
+      "summary_phrase": "Will Hardy on the importance of the team's process and belief",
+      "names_mentioned": [],
+      "excerpt": "We've endured some tough moments here early in the season as a group.",
+      "quote": "We've endured some tough moments here early in the season as a group and the team has stayed together. I think that being on the other side of a game like this is going to create a little bit more belief in the guys. We are learning how to win, and you don't win pretty in this league all the time. You don't just show up and blow people out. There's games you have to dig out when you're not your best in certain areas.",
+      "text_blocks": [],
+      "start_seconds": 363,
+      "end_seconds": 396,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Will Hardy on the Jazz learning to win: We have endured some tough moments early in the season, but the team has stayed together. We are learning how to win, and you do not win pretty in this league all the time.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy reflects on the team's growth and the importance of learning how to win close games early in the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Will Hardy",
+      "timestamp": "07:42",
+      "summary_phrase": "Will Hardy on the team's collective spirit and resilience",
+      "names_mentioned": [],
+      "excerpt": "They've got a collective spirit about them. They encourage each other. They're incredibly energetic every day.",
+      "quote": "They've got a collective spirit about them. They encourage each other. They're incredibly energetic every day. And so for them to be on the road, against a good team, pull out a late-game win, it's an opportunity for them to feel good about the work that they have done. And then when we see them tomorrow, it's back to work to improve on everything. But there are moments where you do want the team to feel good about the work that's been done.",
+      "text_blocks": [],
+      "start_seconds": 462,
+      "end_seconds": 494,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Will Hardy on the team's spirit: They have a collective spirit and are incredibly energetic every day. Pulling out a late-game win on the road is an opportunity for them to feel good about the work they have done.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy discusses the team's collective spirit and resilience after securing a road win against a quality opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Will Hardy",
+      "timestamp": "08:05",
+      "summary_phrase": "Will Hardy on the team's open communication and character",
+      "names_mentioned": [],
+      "excerpt": "It's not my team, it's theirs. It's ours.",
+      "quote": "It's not my team, it's theirs. It's ours. We communicate very openly and honestly as a group every day. And they're the ones that are staying poised in the moment. I'm doing my part and our staff is doing its part in trying to guide them through the season and guide them through those moments, but they're the ones front and center on the court. It's a mixture of things. One, we have some individual personalities who are pretty steady just in general, and then we have a really good group at pulling each other in.",
+      "text_blocks": [],
+      "start_seconds": 485,
+      "end_seconds": 522,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Will Hardy on the team culture: It is not my team, it is theirs. We communicate openly and honestly every day. They are the ones staying poised in the moment and pulling each other in.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy describes the collaborative relationship between the coaching staff and the players regarding team leadership and communication.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "_cQcx_ACExo",
+  "url": "https://www.youtube.com/watch?v=_cQcx_ACExo",
+  "channel_team": "Utah Jazz",
+  "published": "2026-12-11T06:45:41Z",
+  "duration_seconds": 676,
+  "processed_at": "2026-12-11T07:08:15Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

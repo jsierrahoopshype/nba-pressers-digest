@@ -1,0 +1,260 @@
+{
+  "video_title": "Head Coach Jordan Ott Postgame Media Availability | 12-10-26",
+  "speakers_seen": [
+    "Jordan Ott"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:16",
+      "summary_phrase": "Defensive pressure in the paint caused significant issues for Phoenix",
+      "names_mentioned": [],
+      "excerpt": "physically just kept the pressure on us so much that we weren't able to contain the basketball",
+      "quote": "Their consistent pressure in our paint, whether it was with the ball off the bounce or on the glass, just physically kept the pressure on us so much that we weren't able to contain the basketball. They're an elite driving team, and we weren't able to keep it in front. We had been doing much better at that lately, and then of course, it's the glass.",
+      "text_blocks": [],
+      "start_seconds": 16,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jordan Ott says the Suns struggled to contain the basketball against an elite driving team tonight. He noted that consistent pressure in the paint and on the glass were the primary issues for Phoenix.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Head coach Jordan Ott discusses the defensive struggles and rebounding issues the Phoenix Suns faced during their recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Ott",
+      "timestamp": "01:04",
+      "summary_phrase": "Phoenix's small lineup struggles with rebounding and rotation depth",
+      "names_mentioned": [
+        "Rasheed",
+        "Koa"
+      ],
+      "excerpt": "we had nine guys, we played nine guys trying to get more minutes for some of those guys",
+      "quote": "We brought it up a couple days ago, it's the balance. We had nine guys, we played nine guys trying to get more minutes for some of those guys, and we're overall small. It's a consistent theme. That's a team that doesn't even crash in the middle of the pack offensive rebounding, and then just by sending guys, they're in the bottom ten. So, continue to take a look, continue to stress. At some point, your centers, we got to rebound for sure, and it's got to be all five guys.",
+      "text_blocks": [],
+      "start_seconds": 64,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Jordan Ott admits the Suns are overall small and struggling with rebounding. He says it is a consistent theme and stressed that all five guys need to commit to the glass to find a solution.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jordan Ott explains the challenges of managing a small rotation and the team's ongoing struggle with defensive rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Ott",
+      "timestamp": "02:23",
+      "summary_phrase": "Evaluating Murray's debut performance and his potential impact",
+      "names_mentioned": [
+        "Murray"
+      ],
+      "excerpt": "he thinks he wants to play call, he's able to organize us",
+      "quote": "For the first time out, I think it's going to help. He thinks he wants to play call, he's able to organize us. He's able to break the defense down, the crossover to get to the lane, and then just start spacing behind it. And then just defensively, you can even feel, you can see how big and long he is. And then we'll continue to try to get him to help on the glass because we need everyone.",
+      "text_blocks": [],
+      "start_seconds": 143,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jordan Ott liked what he saw from Murray in his debut. He praised his ability to organize the offense and break down the defense, noting that his size and length were noticeable on the defensive end.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Murray"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott evaluates the debut performance of Murray and his potential impact on the team's organization and defense.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:10",
+      "summary_phrase": "Over-extending the defense leads to breakdown and easy baskets",
+      "names_mentioned": [
+        "Shai"
+      ],
+      "excerpt": "they do a great job of finding those guys that can crack the paint",
+      "quote": "When they go on a run like that, then we can feel it kind of against us, and then our pick-up point extends, and then our gap help is just over-extended. And they again, they do a great job of finding those guys that can crack the paint, and it just felt over and over again. It didn't even feel like it's Shai at some points, it was those other guys. And some of that is Shai's gravity. It's harder to help off of Shai than to get downhill against your five, and then they're playing it off the board and on the glass.",
+      "text_blocks": [],
+      "start_seconds": 190,
+      "end_seconds": 230,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott explains how Shai Gilgeous-Alexander's gravity makes it difficult for the Suns to help on defense, leading to over-extended gaps and easy baskets for the opposition.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "PHX",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jordan Ott analyzes how the defensive gravity of Shai Gilgeous-Alexander and the opponent's penetration caused breakdowns in the Suns' defensive scheme.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:52",
+      "summary_phrase": "Generating offense through defensive stops and high-quality shots",
+      "names_mentioned": [],
+      "excerpt": "we're going to have to generate some offense by our defense",
+      "quote": "At times, we're going to have to generate some offense by our defense. That's where we're at right now. Again, this team gives up threes, we got 50 of them in Oklahoma City, some of that was their zone. They give up a ton of threes, and if we only shoot 31, it's probably not good math. So, again, we got to find high-quality shots at the rim or behind the line, and we will continue to get better. Some of that is from our defense, can we turn some defense to offense?",
+      "text_blocks": [],
+      "start_seconds": 232,
+      "end_seconds": 268,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott says the Suns need to do a better job generating offense through their defense. He noted that the team needs to find higher quality shots at the rim or behind the line to improve their math.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses the need for the team to generate more offense through defensive stops and improve their shot selection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jordan Ott",
+      "timestamp": "04:28",
+      "summary_phrase": "Improving decision-making and rebounding to address defensive lapses",
+      "names_mentioned": [],
+      "excerpt": "ideally, we get downhill and then if they do collapse and we happen to miss",
+      "quote": "It's hard, and there's just a handful of possessions where it stick out, and they're seven foot at the rim. Ideally, we get downhill and then if they do collapse and we happen to miss, we could get an offensive rebound. But I think overall, our intent is in the right place. It's just now kind of the moving pieces of finding exactly how it looks and how it feels, and we'll continue to get better in it.",
+      "text_blocks": [],
+      "start_seconds": 268,
+      "end_seconds": 298,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott says the Suns' intent is in the right place despite defensive lapses. He believes the team is still working through the moving pieces of their rotation and finding their identity.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott reflects on the team's offensive execution and the difficulty of scoring against teams with significant rim protection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jordan Ott",
+      "timestamp": "05:03",
+      "summary_phrase": "Adapting to the league's increased physicality and rebounding emphasis",
+      "names_mentioned": [],
+      "excerpt": "until we find a way to all five rebound, they're going to continue to do it",
+      "quote": "I think some of it is it's a new concept for some of our guys, that the way the league is now crashing, I think that's some of it. I think some of it's in the scouting report. And until we find a way to all five rebound, they're going to continue to do it. You can see what it was a point of emphasis here tonight. They play two bigs at some point, that's part of it, but until we fix it, until we find a solution, other teams are going to keep doing it.",
+      "text_blocks": [],
+      "start_seconds": 303,
+      "end_seconds": 340,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jordan Ott says the Suns will continue to be targeted on the glass until they find a solution. He noted that the way teams are crashing the boards is a new concept for some of his players.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott addresses the team's failure to commit to rebounding as a collective unit and the need to adjust to league-wide physicality.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jordan Ott",
+      "timestamp": "05:32",
+      "summary_phrase": "Addressing poor touch shots by prioritizing aggressive rim attacks",
+      "names_mentioned": [],
+      "excerpt": "if your touch shot is not going, you got to somehow find a way to get",
+      "quote": "If your touch shot is not going, you got to somehow find a way to get the ball in the hoop. Some of them, there's a gap there, there's a space there to go be aggressive. We'll continue to push them to be more aggressive.",
+      "text_blocks": [],
+      "start_seconds": 332,
+      "end_seconds": 349,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott says he will continue to push his players to be more aggressive when their touch shots are not falling. He wants to see them find ways to get the ball in the hoop when gaps are available.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott encourages his players to be more aggressive in attacking the rim when their perimeter shots are not falling.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "tF6kTaGjdcY",
+  "url": "https://www.youtube.com/watch?v=tF6kTaGjdcY",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-11T06:00:48Z",
+  "duration_seconds": 358,
+  "processed_at": "2026-12-11T07:08:32Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

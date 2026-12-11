@@ -1,0 +1,217 @@
+{
+  "video_title": "Hornets vs Knicks: Grayson Allen Postgame Media Availability | 12/10/2026",
+  "speakers_seen": [
+    "Grayson Allen"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Grayson Allen",
+      "timestamp": "00:08",
+      "summary_phrase": "Grayson Allen on Hornets' fourth quarter struggles and execution",
+      "names_mentioned": [],
+      "excerpt": "I think that's what it was tonight. We have to be perfect to finish games.",
+      "quote": "I don't know if it's the same thing every time, but it falls under the broad term of not being perfect in the execution down the stretch. Getting in the spots we weren't spacing, we weren't letting the right play we wanted, and in the late in the fourth, we had three in a row, but myself, Naz, and Brandon, all turnovers. So, you have to be perfect to finish games. And in possession, we don't even get a shot up, live ball turnover, and they come down and they have an advantage of playing in transitions. It's going to be tough to win like that. So, I think that's what it was tonight. We have to be perfect to finish games.",
+      "verbatim_original_language": "",
+      "start_seconds": 8,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Grayson Allen on the Hornets late game struggles: We have to be perfect to finish games. He pointed to turnovers from himself, Naz, and Brandon as the reason they could not close out the Knicks tonight.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Naz Reid",
+          "Brandon Miller"
+        ],
+        "teams": [
+          "CHA",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Grayson Allen discusses the Hornets' late-game execution and turnovers during a postgame media availability following a loss to the Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Grayson Allen",
+      "timestamp": "01:16",
+      "summary_phrase": "Grayson Allen on correcting fourth quarter execution issues",
+      "names_mentioned": [],
+      "excerpt": "I think the coaches are doing a good job of showing us and instilling execution.",
+      "quote": "I think we've shown flashes in different areas. I think we've had games where our defensive execution was good down the stretch and offensively we couldn't get anything going. We've had games where offensively it was good, we got good shots and just didn't make them. So, I think the coaches are doing a good job of showing us and instilling execution. I think some of it's just tough, 20 something games in with different lineups that we've had. But now that we've had the same lineup together for a little bit and similar closing lineups, I think it's going to get better. There's been some improvement over the last few close games and there's going to be some games here where we put it all together at the same time.",
+      "verbatim_original_language": "",
+      "start_seconds": 76,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Grayson Allen believes the Hornets closing execution will improve now that the team has had the same lineup together for a stretch of games.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Grayson Allen explains how the team is working with coaches to improve offensive and defensive execution during close games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Grayson Allen",
+      "timestamp": "02:22",
+      "summary_phrase": "Grayson Allen on maintaining team chemistry despite recent losses",
+      "names_mentioned": [
+        "Brandon",
+        "Naz",
+        "Kobe"
+      ],
+      "excerpt": "There's no splintering. There's frustration because we're not winning and so we're trying to figure it out together.",
+      "quote": "I mean I think people are frustrated, but they're not frustrated in going off in their own little individual places and getting quiet. We're talking about what we need to do and talking about our togetherness and communicating with each other. And there were some plays at the end of the game that he, Brandon, and Naz, and Kobe have already talked about. So, there's no splintering. There's frustration because we're not winning and so we're trying to figure it out together.",
+      "verbatim_original_language": "",
+      "start_seconds": 142,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Despite the recent losses, Grayson Allen says there is no splintering in the Hornets locker room. He noted that the players are communicating and talking through their mistakes together.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brandon Miller",
+          "Naz Reid",
+          "Kobe Bufkin"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Grayson Allen addresses the team's chemistry and communication following a series of losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Grayson Allen",
+      "timestamp": "03:08",
+      "summary_phrase": "Grayson Allen on simulating high-pressure game situations",
+      "names_mentioned": [],
+      "excerpt": "These games are it. You have to be in close games and execute perfectly offensively and defensively.",
+      "quote": "These games are it. You have to be in close games and execute perfectly offensively and defensively. Execute your coverage perfectly and play good individual defense, finish possessions with free rebounds. So, it's good that we are being a competitive team and putting ourselves in positions to be in more than two, three, four possession games late in the fourth. So, that process is good, but now we've had some film of a few games now of what we're doing right and what we're doing wrong. So, it's just keep reviewing the film, keep listening to the coaches, they've been a good job of tightening stuff up.",
+      "verbatim_original_language": "",
+      "start_seconds": 188,
+      "end_seconds": 229,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Grayson Allen says the Hornets are focused on reviewing film to tighten up their late game execution after a string of close losses.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Grayson Allen discusses the value of playing in high-pressure, close games and reviewing film to improve execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Grayson Allen",
+      "timestamp": "04:08",
+      "summary_phrase": "Grayson Allen on his defensive intensity and disruptive play",
+      "names_mentioned": [],
+      "excerpt": "Points of contact, just try to be disruptive. So, anytime there's they turn away from the basket.",
+      "quote": "Points of contact, just try to be disruptive. So, anytime there's they turn away from the basket, turn towards the basket, a DHO pick and roll, just try to be disruptive at the point, get deflections. And some of our switching tonight, it was starting five, so trying to be active down there and not let them just seal and try to get some deflections. So, I think just focusing on activity and disruption are the main things and looking throughout the game, the points that I can, even if that's not getting a steal, can I knock the ball out and make them reset or pushes this guy's catch out, tie six feet up to a three point line or make the big guy catch out and hit the three point line. Like all that little stuff disrupts offenses, drains their clock and makes it tougher for them.",
+      "verbatim_original_language": "",
+      "start_seconds": 248,
+      "end_seconds": 305,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Grayson Allen on his defensive approach: I am just trying to be disruptive at the point, get deflections, and make them reset their offense to drain the clock.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Grayson Allen describes his approach to defensive intensity and disrupting the opponent's offensive flow.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Grayson Allen",
+      "timestamp": "05:34",
+      "summary_phrase": "Grayson Allen on team communication and leadership",
+      "names_mentioned": [
+        "Grant",
+        "Naz",
+        "Kobe",
+        "Royce"
+      ],
+      "excerpt": "It's a mixture of guys. Tonight, Naz was speaking up, Kobe's spoke up in the past, Royce's spoke up.",
+      "quote": "Not necessarily. Grant's very vocal, but it's a mixture of guys. Like tonight, Naz was speaking up, Kobe's spoke up in the past, Royce's spoke up. So it's not it's not just one guy that we're relying on. I think it's good that it's an open dialogue and you know, this everyone is this free to share their mind and we haven't had bad attitudes and responses to you know, what guys are saying.",
+      "verbatim_original_language": "",
+      "start_seconds": 334,
+      "end_seconds": 362,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Grayson Allen says Hornets leadership is a group effort. It is not just one guy, it is an open dialogue where everyone is free to share their mind.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Grant Williams",
+          "Naz Reid",
+          "Kobe Bufkin",
+          "Royce O'Neale"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Grayson Allen explains that team leadership and communication are shared responsibilities among several players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "lvquEhtl4SM",
+  "url": "https://www.youtube.com/watch?v=lvquEhtl4SM",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-11T03:37:09Z",
+  "duration_seconds": 390,
+  "processed_at": "2026-12-11T07:10:44Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

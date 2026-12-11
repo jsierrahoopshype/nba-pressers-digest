@@ -1,0 +1,285 @@
+{
+  "video_title": "Brandin Podziemski Recaps Perfect From Field Night | December 10, 2026",
+  "speakers_seen": [
+    "Brandin Podziemski"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "01:18",
+      "summary_phrase": "Brandin Podziemski and Trayce Jackson-Davis building chemistry to help the team",
+      "names_mentioned": [
+        "Trayce Jackson-Davis"
+      ],
+      "excerpt": "two young guys trying to help a veteran team win a championship",
+      "quote": "It is important, two young guys trying to help a veteran team win a championship. The last couple of days, me and Trayce Jackson-Davis have spent some time building that chemistry, talking about basketball, seeing things that we see out there, talking about that, and I think it helped us tonight.",
+      "text_blocks": [],
+      "start_seconds": 78,
+      "end_seconds": 98,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Brandin Podziemski says he and Trayce Jackson-Davis have been spending extra time building their chemistry to help the Warriors veteran core win a championship.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Trayce Jackson-Davis"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandin Podziemski discusses his efforts to build chemistry with teammate Trayce Jackson-Davis to help the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "01:45",
+      "summary_phrase": "Brandin Podziemski on the importance of plus-minus as a performance metric",
+      "names_mentioned": [
+        "Steve Kerr"
+      ],
+      "excerpt": "it signifies the team is better when you are on the floor",
+      "quote": "I try to look at that stat more so over the course of a long time, not just a couple of games. There are going to be goods and bads in both. For me, you always want to be a positive because it signifies the team is better when you are on the floor. Having a plus-38 feels pretty good, but I will look at it when we get 25, 30 games in and see where I am at.",
+      "text_blocks": [],
+      "start_seconds": 105,
+      "end_seconds": 135,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Brandin Podziemski on his plus-minus: Having a plus 38 feels pretty good, but I will look at it when we get 25 or 30 games in and see where I am at.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski explains his perspective on using plus-minus as a performance metric over a long period.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "02:44",
+      "summary_phrase": "Brandin Podziemski on the team's adaptability with shifting starting lineups",
+      "names_mentioned": [
+        "Draymond Green"
+      ],
+      "excerpt": "regardless who is out there, everybody knows what they are supposed to do",
+      "quote": "Regardless who is out there, everybody knows what they are supposed to do. It did not really matter if Draymond Green was in or he was out. If Moses Moody was in or Moses Moody was out, everybody knows what they are good at and what they are supposed to do when we are out there. They were decisive, confident with what they were doing, and it worked.",
+      "text_blocks": [],
+      "start_seconds": 164,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Brandin Podziemski on the Warriors rotation: It did not really matter if Draymond Green was in or out. Everybody knows what they are good at and what they are supposed to do when we are out there.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Draymond Green",
+          "Moses Moody"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Brandin Podziemski comments on the team's ability to remain decisive and confident despite shifting starting lineups.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "03:46",
+      "summary_phrase": "Joe Chuli's role in developing chemistry between Podziemski and Jackson-Davis",
+      "names_mentioned": [
+        "Joe Chuli",
+        "Trayce Jackson-Davis"
+      ],
+      "excerpt": "he is a big positive influence in both of our lives for sure",
+      "quote": "Credit to Joe Chuli, one of our player development guys. He is my coach and Trayce Jackson-Davis's coach, so we spend quite a lot of time watching film with him. He is a big positive influence in both of our lives for sure. He told us it is going to help the team immensely the better our relationship can get on the floor. It is going to help us win games, it is going to take a lot of pressure off Steph Curry, and so we took that initiative and have started to build something.",
+      "text_blocks": [],
+      "start_seconds": 226,
+      "end_seconds": 263,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Brandin Podziemski credits player development coach Joe Chuli for pushing him and Trayce Jackson-Davis to build a stronger on-court relationship to take pressure off Steph Curry.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Chuli",
+          "Trayce Jackson-Davis",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandin Podziemski credits player development coach Joe Chuli for helping him and Trayce Jackson-Davis improve their chemistry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "04:57",
+      "summary_phrase": "Brandin Podziemski on Charles Bassey's unique touch around the rim",
+      "names_mentioned": [
+        "Charles Bassey"
+      ],
+      "excerpt": "there is only a handful of bigs in our league that can do that",
+      "quote": "It is a unique skill for sure. There is only a handful of bigs in our league that can do that. I am super proud of Charles Bassey. His story is pretty unique and if you can get to know it, it is pretty special. He is just trying to find a home and I think he has found something here. He works endlessly on the touch shots around the rim and to see it go in, it is not really a surprise to us because we see him work on it.",
+      "text_blocks": [],
+      "start_seconds": 297,
+      "end_seconds": 332,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Brandin Podziemski on Charles Bassey: His story is pretty unique and if you can get to know it, it is pretty special. He is just trying to find a home and I think he has found something here.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Charles Bassey"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski praises Charles Bassey for his unique touch around the rim and his work ethic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "05:46",
+      "summary_phrase": "Brandin Podziemski on his reaction to being called for a flop",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "I think that is the first time I have ever got called for a flop in my career",
+      "quote": "I was just not sure why it was a flop because we obviously made contact with each other, so there is going to be some reaction either by me or him. I think that is the first time I have ever got called for a flop in my career maybe. It is what it is. I will get a lot more of those than I won't, and it is just how it shakes out sometimes. I got a flop, I got a charge, so it kind of balances out.",
+      "text_blocks": [],
+      "start_seconds": 346,
+      "end_seconds": 380,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Brandin Podziemski on his first career flop call: I was just not sure why it was a flop because we obviously made contact with each other. I got a flop, I got a charge, so it kind of balances out.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski reacts to being called for a flop during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "06:53",
+      "summary_phrase": "Brandin Podziemski on the difference between home and road performance",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "the easy answer would be we do not have Steph a lot of the games on the road",
+      "quote": "The easy answer would be we do not have Steph Curry a lot of the games on the road, at least so far. I think just the energy, the spirit, being ready to play. You look at a lot of our road losses, we come out, we are down 15, 20 points early, and then we make a run, like we kind of wake up and play, which I think at home we are just, we are ready to play. We do the things we are supposed to do, play half-court defense, transition offense, it normally works out in our favor.",
+      "text_blocks": [],
+      "start_seconds": 413,
+      "end_seconds": 452,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Brandin Podziemski on the Warriors road struggles: The easy answer would be we do not have Steph Curry a lot of the games on the road. We come out down 15 or 20 points early and then we make a run.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski discusses the differences in performance between home and road games for the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Brandin Podziemski",
+      "timestamp": "07:50",
+      "summary_phrase": "Brandin Podziemski on team defensive effort against Denver",
+      "names_mentioned": [
+        "Nikola Jokic",
+        "Jamal Murray"
+      ],
+      "excerpt": "to make the pictures kind of look crowded for them and make other guys have to make tough shots",
+      "quote": "It is a collective effort. Those are obviously their two best players, so to make the pictures kind of look crowded for them and make other guys have to make tough shots, it is something that you live with against great players. For the most part I think we did that. There was not many pocket passes to Nikola Jokic where he just floated it up there and made it. We try to take that away for the most part and make him skip it to other guys and win our closeouts with those guys, and we did a really good job of that.",
+      "text_blocks": [],
+      "start_seconds": 470,
+      "end_seconds": 505,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Brandin Podziemski on the defensive game plan against Denver: We tried to make the pictures look crowded for their best players and make other guys have to make tough shots.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "GSW",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Brandin Podziemski explains the defensive strategy the Warriors used to limit Nikola Jokic and the Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "M6DaP3ZTSCE",
+  "url": "https://www.youtube.com/watch?v=M6DaP3ZTSCE",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-11T06:58:40Z",
+  "duration_seconds": 505,
+  "processed_at": "2026-12-11T07:07:55Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

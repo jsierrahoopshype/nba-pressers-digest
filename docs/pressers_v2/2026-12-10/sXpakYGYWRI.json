@@ -1,0 +1,267 @@
+{
+  "video_title": "Jared McCain on Playing a Complete Game | Postgame Media | December 10, 2026",
+  "speakers_seen": [
+    "Jared McCain"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jared McCain",
+      "timestamp": "00:18",
+      "summary_phrase": "Jared McCain on the importance of playing a complete 48-minute game",
+      "names_mentioned": [],
+      "excerpt": "playing a full complete 48-minute game is what we have been trying to do",
+      "quote": "A lot of it is just being competitive, going out there, being the aggressor. They are a physical team so I think we matched their physicality very well. We played a complete game and that is what we have been striving for. We have played 40-minute games, we have played 34-minute games, but playing a full complete 48-minute game is what we have been trying to do and I think we did that tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 18,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jared McCain on the Thunder playing a complete 48-minute game: We have played 40-minute games and 34-minute games, but playing a full complete 48-minute game is what we have been trying to do and I think we did that tonight.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain discusses the team's effort to play a complete 48-minute game following a recent victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jared McCain",
+      "timestamp": "00:57",
+      "summary_phrase": "Jared McCain on the team's rebounding and transition success",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander",
+        "Jalen Williams"
+      ],
+      "excerpt": "capitalizing off the transition was huge for us",
+      "quote": "They crash very hard, so just being able to box out and finish those plays. They like to pick at the ball too when we get the rebound, so capitalizing off the transition was huge for us. When they had a run it was because of the rebounding and when we went up it was because of the rebounding too. Understanding that and seeing that, noticing that, it helped us and having two seven-footers in there definitely helps.",
+      "verbatim_original_language": "",
+      "start_seconds": 57,
+      "end_seconds": 87,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jared McCain on the importance of rebounding: When they had a run it was because of the rebounding and when we went up it was because of the rebounding too. Having two seven-footers in there definitely helps.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain explains how the team utilized rebounding and transition play to counter the opponent's physicality.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jared McCain",
+      "timestamp": "01:30",
+      "summary_phrase": "Jared McCain on executing offensively against high-pressure defense",
+      "names_mentioned": [
+        "AJ",
+        "Jared McCain"
+      ],
+      "excerpt": "sometimes you just have to go by them",
+      "quote": "A lot of it is just reading it. Sometimes you just have to go by them and AJ did that a few times. Trying to get to our spots, we have to execute it. We did a good job of getting to the spot, being able to fight off the physicality, but blowing by the pressure when we needed to.",
+      "verbatim_original_language": "",
+      "start_seconds": 90,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jared McCain on handling high-pressure defense: We did a good job of getting to the spot, being able to fight off the physicality, but blowing by the pressure when we needed to.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "AJ"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain describes how the team executed their offense against high-pressure defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jared McCain",
+      "timestamp": "01:56",
+      "summary_phrase": "Jared McCain on Bennett's aggressive offensive performance",
+      "names_mentioned": [
+        "Bennett"
+      ],
+      "excerpt": "I love it when he is aggressive",
+      "quote": "I love it when he is aggressive. He is such a great complete player and when he is out there just playing free and having fun. I need him to get a little celebration or something, but that is not even him too, so he might just keep it simple. It is awesome when he plays aggressive and he is out there just confident and playing free.",
+      "verbatim_original_language": "",
+      "start_seconds": 116,
+      "end_seconds": 142,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Jared McCain on Bennett's aggressive play: I love it when he is aggressive. He is such a great complete player and when he is out there just playing free and having fun. I need him to get a little celebration or something.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bennett"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jared McCain praises his teammate Bennett for his aggressive and confident offensive performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jared McCain",
+      "timestamp": "02:31",
+      "summary_phrase": "Jared McCain on the importance of competitiveness for the team's growth",
+      "names_mentioned": [],
+      "excerpt": "when the rookies and the younger guys can see that, the competitiveness translates to winning",
+      "quote": "Every game is obviously trying to get the same amount of win as each night we go out there. I never want to say it is a must-win game, so I think we went out there, we competed, and that is the biggest thing. When the rookies and the younger guys can see that, the competitiveness translates to winning. That is the main thing for us, being able to see that it is hard to win in this league.",
+      "verbatim_original_language": "",
+      "start_seconds": 151,
+      "end_seconds": 181,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jared McCain on the team's growth: When the rookies and the younger guys can see that, the competitiveness translates to winning. That is the main thing for us, being able to see that it is hard to win in this league.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain reflects on the importance of competitiveness for the development of younger players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jared McCain",
+      "timestamp": "03:31",
+      "summary_phrase": "Jared McCain on the team's transition opportunities from long rebounds",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander",
+        "Jalen Williams"
+      ],
+      "excerpt": "usually the long shots equal long rebounds and we are able to get out in transition",
+      "quote": "Usually the long shots equal long rebounds and we are able to get out in transition. When they are missing shots we can obviously capitalize off of it with Shai and Jalen in those transition opportunities. It definitely helped us out a lot.",
+      "verbatim_original_language": "",
+      "start_seconds": 211,
+      "end_seconds": 228,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jared McCain on transition opportunities: Usually the long shots equal long rebounds and we are able to get out in transition. When they are missing shots we can obviously capitalize off of it with Shai and Jalen.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander",
+          "Jalen Williams"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain discusses how the team capitalized on long rebounds to create transition opportunities for his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jared McCain",
+      "timestamp": "03:57",
+      "summary_phrase": "Jared McCain on the impact of the team's big men",
+      "names_mentioned": [],
+      "excerpt": "being able to funnel the guards that we were guarding to the basket to these seven-footers",
+      "quote": "They are awesome. Playing with them is amazing and being able to, I have talked about it before, being able to funnel the guards that we were guarding to the basket to these seven-footers, it makes life a lot easier for us. They are doing an amazing job and a lot of credit goes to them. Even if it does not show it, they do a lot for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 237,
+      "end_seconds": 264,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jared McCain on the impact of the Thunder bigs: Being able to funnel the guards that we were guarding to the basket to these seven-footers, it makes life a lot easier for us. They are doing an amazing job.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain credits the team's big men for their defensive impact and rim protection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jared McCain",
+      "timestamp": "04:27",
+      "summary_phrase": "Jared McCain on the spacing and chemistry of the current lineup",
+      "names_mentioned": [
+        "Jared McCain"
+      ],
+      "excerpt": "they are really good at spacing, which is hard sometimes especially for younger bigs",
+      "quote": "Offensively, they are really good at spacing, which is hard sometimes especially for younger bigs because they can get clogged. But they are really good at spacing out or obviously playing with heart. They can pass the ball really well, both of them can pass really well. I think we are all getting used to it, we are all getting better at it, and that is just going to keep getting better.",
+      "verbatim_original_language": "",
+      "start_seconds": 267,
+      "end_seconds": 293,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jared McCain on offensive spacing: Offensively, they are really good at spacing, which is hard sometimes especially for younger bigs because they can get clogged. But they are really good at spacing out.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain analyzes the offensive spacing and passing ability of the team's big men.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "sXpakYGYWRI",
+  "url": "https://www.youtube.com/watch?v=sXpakYGYWRI",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-11T05:47:54Z",
+  "duration_seconds": 293,
+  "processed_at": "2026-12-11T07:08:45Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

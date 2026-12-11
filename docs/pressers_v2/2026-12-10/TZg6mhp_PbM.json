@@ -1,0 +1,107 @@
+{
+  "video_title": "Darius Acuff Jr. analyzes Kings' fourth quarter spark in win | NBC Sports California",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Darius Acuff Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darius Acuff Jr.",
+      "speakers": [
+        "Unidentified reporter",
+        "Darius Acuff Jr."
+      ],
+      "timestamp": "00:15",
+      "summary_phrase": "Darius Acuff Jr. on maintaining focus after a slow start",
+      "names_mentioned": [
+        "Darius Acuff Jr."
+      ],
+      "excerpt": "I don't let no shot dwell on my whole performance because you never know what can happen.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You started three of 17 in this game, and then you erupt in the fourth quarter. What's your mentality when you're off to a slow start like you were, taking on a tough defense like Minnesota? How were you able to do that?"
+        },
+        {
+          "speaker": "Darius Acuff Jr.",
+          "text": "Just keep going. Just stay in mode, staying in kill the whole game. I don't let no shot dwell on my whole performance because you never know what can happen. I stayed with it, stayed in the game, and I pulled through for my teammates and they pulled through for me, so we came out with the win."
+        }
+      ],
+      "start_seconds": 15,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Darius Acuff Jr on his fourth quarter turnaround after a slow start: I do not let any shot dwell on my performance. I just stay in mode and stay in kill the whole game.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Darius Acuff Jr. explains his mentality after a slow shooting start in a game against Minnesota.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darius Acuff Jr.",
+      "speakers": [
+        "Unidentified reporter",
+        "Darius Acuff Jr."
+      ],
+      "timestamp": "01:02",
+      "summary_phrase": "Darius Acuff Jr. credits defensive focus for Kings' late-game success",
+      "names_mentioned": [],
+      "excerpt": "I would say focusing on the scout, knowing what they going to do and coming out here.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "I think the other big thing with you guys tonight was the team's defense. What were you guys able to do defensively in this game?"
+        },
+        {
+          "speaker": "Darius Acuff Jr.",
+          "text": "I would say focusing on the scout, knowing what they going to do and coming out here and executing it a little bit. We messed up some schemes, of course you going to do that in 48 minutes, but I think we had a lot more great stuff on the defensive end that translated to our offense in the late game. Like I said, just paying attention to the scout, listening to the coaches, and we had a great game plan and we came out with the win."
+        }
+      ],
+      "start_seconds": 62,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darius Acuff Jr credits the Kings defensive success to focusing on the scout and executing the game plan: We had a lot more great stuff on the defensive end that translated to our offense in the late game.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Darius Acuff Jr. discusses how the team executed their defensive game plan to secure a win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "TZg6mhp_PbM",
+  "url": "https://www.youtube.com/watch?v=TZg6mhp_PbM",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-11T06:35:19Z",
+  "duration_seconds": 96,
+  "processed_at": "2026-12-11T07:08:17Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

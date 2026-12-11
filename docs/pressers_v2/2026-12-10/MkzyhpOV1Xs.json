@@ -1,0 +1,173 @@
+{
+  "video_title": "Hornets vs Knicks: Coach Charles Lee Postgame Media Availability | 12/10/2026",
+  "speakers_seen": [
+    "Charles Lee"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Charles Lee",
+      "timestamp": "00:16",
+      "summary_phrase": "Charles Lee on Hornets' fourth-quarter execution and defensive lapses",
+      "names_mentioned": [],
+      "excerpt": "just not enough plays made on both ends of the court, defensively, can your execution of your switching be a little bit tighter",
+      "quote": "Just not enough plays made on both ends of the court, defensively, can your execution of your switching be a little bit tighter. A couple transition, obviously that Shamet three in front of our bench is a transition play. And then obviously, how do you just keep yourself out of giving the other team points, technical fouls, flagrant one, those are things that you just got to be a little bit tighter. And then offensively, our execution, people not in the right spots, that's on me. That's on us not drilling it maybe enough, and then just making sure that we have purpose. Transition play, we get Towns on Grayson, be a great opportunity to maybe play into an after-action and not get sped up. So again, that's on us to help these guys be better.",
+      "verbatim_original_language": "",
+      "start_seconds": 16,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Charles Lee takes responsibility for the Hornets late game execution against the Knicks saying people not being in the right spots is on him and that they need to drill their offensive sets with more purpose",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Landry Shamet",
+          "Karl-Anthony Towns",
+          "Grayson Allen"
+        ],
+        "teams": [
+          "CHO",
+          "NYK"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Head coach Charles Lee discusses the Hornets' poor execution and defensive lapses during the fourth quarter against the Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Charles Lee",
+      "timestamp": "01:10",
+      "summary_phrase": "Charles Lee on the technical foul call against Karl-Anthony Towns",
+      "names_mentioned": [
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "I didn't get an explanation, they just said delay game is all I got",
+      "quote": "I didn't get an explanation, they just said delay game is all I got. And I said somebody was going to call a technical on, that was the end of it. No, it was just a delay game.",
+      "verbatim_original_language": "",
+      "start_seconds": 70,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Charles Lee says he did not receive an explanation from officials regarding the technical foul situation during the game only noting that he was told it was a delay of game",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "CHO",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Charles Lee explains that he did not receive a clear explanation from officials regarding a technical foul called on Karl-Anthony Towns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Charles Lee",
+      "timestamp": "01:42",
+      "summary_phrase": "Charles Lee on improving transition play and identifying matchups",
+      "names_mentioned": [],
+      "excerpt": "maybe having a little bit more purpose as we came down in transition would have been good",
+      "quote": "Maybe having a little bit more purpose as we came down in transition would have been good. Just identifying some matchups and stuff like that. So we'll watch the film and see where we can get better there.",
+      "verbatim_original_language": "",
+      "start_seconds": 102,
+      "end_seconds": 117,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Charles Lee says the Hornets need to improve their transition play by better identifying matchups and playing with more purpose as they head into film study",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHO"
+        ],
+        "topics": [],
+        "context": "Charles Lee reflects on the need for better transition play and matchup identification following the loss to the Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Charles Lee",
+      "timestamp": "02:09",
+      "summary_phrase": "Charles Lee on fixing recurring execution issues and officiating",
+      "names_mentioned": [],
+      "excerpt": "the way they get diagnosed is talking about it, watching the film, practicing it",
+      "quote": "The way they get diagnosed is talking about it, watching the film, practicing it, and now just being able to get to the game and know that officials aren't going to give you calls when you're not physical enough to play through some of the contact that comes in a fourth-quarter game versus a really good team. Not the time to try to sell fouls and stuff like that. But anyway, it's all things that we can control and I fully believe as we keep watching it, feeling it, it'll get to a point where we clean it up.",
+      "verbatim_original_language": "",
+      "start_seconds": 129,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Charles Lee says the Hornets need to stop trying to sell fouls and instead play through contact in the fourth quarter against good teams noting that officials will not give you calls if you are not physical enough",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHO"
+        ],
+        "topics": [],
+        "context": "Charles Lee discusses how the team plans to address execution issues and officiating through film study and practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Charles Lee",
+      "timestamp": "02:55",
+      "summary_phrase": "Charles Lee on the need for urgency in closing games",
+      "names_mentioned": [],
+      "excerpt": "just got to be a little bit more urgent",
+      "quote": "Just got to be a little bit more urgent. There's a couple plays where we get some stops, balls sitting in the middle of the paint and you don't come up with it or you come up with it and you're not strong enough with the ball. So just things that I think when we have a little bit more urgency to us to finish those games, it'll be great.",
+      "verbatim_original_language": "",
+      "start_seconds": 175,
+      "end_seconds": 195,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Charles Lee says the Hornets need more urgency to finish games pointing to loose balls in the paint and a lack of strength with the ball as key areas for improvement",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHO"
+        ],
+        "topics": [],
+        "context": "Charles Lee emphasizes the need for greater urgency and strength when securing loose balls during the closing stages of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "MkzyhpOV1Xs",
+  "url": "https://www.youtube.com/watch?v=MkzyhpOV1Xs",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-11T03:41:31Z",
+  "duration_seconds": 195,
+  "processed_at": "2026-12-11T07:10:11Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

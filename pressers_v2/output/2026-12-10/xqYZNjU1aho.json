@@ -1,0 +1,105 @@
+{
+  "video_title": "“Energy, Execution, Togetherness Just Wasn't There Today.” | Bones Hyland Postgame Sound | 12.10.26",
+  "speakers_seen": [
+    "Bones Hyland"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bones Hyland",
+      "timestamp": "00:06",
+      "summary_phrase": "Bones Hyland on the Timberwolves' fourth quarter defensive collapse",
+      "names_mentioned": [],
+      "excerpt": "we just wasn't there, bro. We was all over the place for like the last five minutes.",
+      "quote": "That ain't us, man. It's unacceptable. The game was pretty much over in our favor. We wasn't locked in, man. It was more of a defensive thing in the fourth quarter, or is it just shots weren't falling? Both things. Energy, execution, togetherness just wasn't there, bro. We was all over the place for like the last five minutes. We just blowing coverages, blowing execution. We didn't play our basketball down the stretch. That's not what we do.",
+      "verbatim_original_language": "",
+      "start_seconds": 6,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Bones Hyland did not mince words after the Timberwolves fourth quarter collapse, saying the lack of energy and execution was simply unacceptable. He added that the team was all over the place and blowing coverages down the stretch.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland discusses the Timberwolves' defensive struggles and lack of execution during the fourth quarter of their recent loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bones Hyland",
+      "timestamp": "00:37",
+      "summary_phrase": "Bones Hyland on the Timberwolves needing to bounce back on the road",
+      "names_mentioned": [],
+      "excerpt": "We know we going to need these next two on the road. A team like this you",
+      "quote": "We know we going to need these next two on the road. A team like this you ain't supposed to drop this game. We know we got to make it up somewhere down the line. Yeah, we got to make it up, we got to make up for it.",
+      "verbatim_original_language": "",
+      "start_seconds": 37,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bones Hyland says the Timberwolves know they have to make up for this loss on the road. He admitted that a team like theirs is not supposed to drop a game like this.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland addresses the importance of the team bouncing back during their upcoming two-game road trip.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bones Hyland",
+      "timestamp": "01:01",
+      "summary_phrase": "Bones Hyland on team accountability after a tough loss",
+      "names_mentioned": [],
+      "excerpt": "We all know it's unacceptable. This ain't us.",
+      "quote": "I'm disappointed in the loss. We get on each other about it, you know. We all know it's unacceptable. This ain't us. It's unacceptable, man.",
+      "verbatim_original_language": "",
+      "start_seconds": 61,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Bones Hyland says the Timberwolves are holding each other accountable after the loss. He reiterated that the performance was unacceptable and not representative of who they are as a team.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland expresses his disappointment regarding the loss and emphasizes the importance of team accountability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "xqYZNjU1aho",
+  "url": "https://www.youtube.com/watch?v=xqYZNjU1aho",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-11T06:28:10Z",
+  "duration_seconds": 86,
+  "processed_at": "2026-12-11T07:08:21Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

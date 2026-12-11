@@ -1,0 +1,208 @@
+{
+  "video_title": "Daniel Gafford Postgame Interview | Dallas Mavericks vs. Portland Trail Blazers",
+  "speakers_seen": [
+    "Daniel Gafford"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Daniel Gafford",
+      "timestamp": "00:33",
+      "summary_phrase": "Daniel Gafford on his growth and confidence with the Mavericks",
+      "names_mentioned": [],
+      "excerpt": "It helped me just take the step that I wanted to take, building confidence in myself.",
+      "quote": "It changed my perspective a little bit, just with me in general and what I'm capable of. It helped me just take the step that I wanted to take, building confidence in myself. My team has confidence in me, my coaches does, and there's a lot of people in this world that does too. So, it would be an insult to really not to just take that step for myself too. I'm just trying to stack bricks on the foundation that I've built.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Daniel Gafford on his growth with the Mavericks: It would be an insult to not take that step for myself. I am just trying to stack bricks on the foundation that I have built.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Daniel Gafford discusses his personal growth and confidence since joining the Dallas Mavericks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Daniel Gafford",
+      "timestamp": "01:04",
+      "summary_phrase": "Daniel Gafford on developing his jump shot",
+      "names_mentioned": [
+        "Dusty May"
+      ],
+      "excerpt": "Dusty May told me right before the season ended last year he wanted me to start shooting more.",
+      "quote": "We can start with Dusty May. That kid told me right before the season ended last year he wanted me to start shooting more. And then just coaches down the line, and of course the people that I've worked out with throughout offseasons. They not necessarily force me to work on them, but I tell them I just want to add that to my arsenal, and I want to rep it out to a point to where it's like I get comfortable to where I can just take them night in and night out.",
+      "text_blocks": [],
+      "start_seconds": 64,
+      "end_seconds": 100,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Daniel Gafford says he is working to add a jump shot to his arsenal so he can get comfortable taking them night in and night out.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dusty May"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Daniel Gafford explains how Dusty May and his coaching staff encouraged him to expand his offensive game by shooting more.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Daniel Gafford",
+      "timestamp": "02:54",
+      "summary_phrase": "Daniel Gafford on the impact of his three-point shooting",
+      "names_mentioned": [],
+      "excerpt": "I feel like it takes a lot of pressure off of the guys.",
+      "quote": "I feel like it takes a lot of pressure off of the guys. For me to just be out there instead of just putting pressure on the rim, I can put a little bit of pressure on the two-point line now too. So it's like if they pass it to me up top, they got a little bit more confidence like, 'Oh, Gaff's going to take this and make this.' I'm just trying to be in that right spot at the right time.",
+      "text_blocks": [],
+      "start_seconds": 174,
+      "end_seconds": 206,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Daniel Gafford on expanding his game: It takes a lot of pressure off the guys. Instead of just putting pressure on the rim, I can put a little bit of pressure on the two-point line now too.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Daniel Gafford describes how his improved jump shot helps space the floor and relieve pressure on his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Daniel Gafford",
+      "timestamp": "04:05",
+      "summary_phrase": "Daniel Gafford on his defensive improvement and communication",
+      "names_mentioned": [],
+      "excerpt": "I want to be somewhat the head of the snake defensively, because we got a lot of head of the snakes.",
+      "quote": "I feel like that I'm being a lot earlier on a lot of stuff, talking about plays and talking about what's going to happen before it happens. And just really just being the anchor on the backside, being kind of the vocal captain. Making sure your guys know what's coming, making sure your guys know what coverage we're in. And sometimes the guys they go into me too. Sometimes they remind me what my job is, so it's like we're piggyback off of each other. I want to be somewhat the head of the snake defensively, because we got a lot of head of the snakes when it comes to the offensive side.",
+      "text_blocks": [],
+      "start_seconds": 245,
+      "end_seconds": 288,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Daniel Gafford on his defensive role: I want to be somewhat the head of the snake defensively because we have a lot of heads of the snakes when it comes to the offensive side.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Daniel Gafford reflects on his role as a vocal leader and defensive anchor for the Mavericks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Daniel Gafford",
+      "timestamp": "04:42",
+      "summary_phrase": "Daniel Gafford on his chemistry with Dereck Lively II",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "As long as we can keep him from jumping on some of these passes, other than that, it's like our bread and butter.",
+      "quote": "As long as we can keep him from jumping on some of these passes, other than that, it's like our bread and butter. We work on it day in and day out. And it's something that me and him talk about all the time. It's like when he has a lob, and he misses, and we talk about that. Or if it's something to where I can get him a little bit more open, to get him downhill, bring attention to him when he was gravity to get out to the mid-bucket or get somebody on the perimeter bucket. It's just a little bit more of course just a different form of communication we have, and it's at the end of the day holding each other accountable.",
+      "text_blocks": [],
+      "start_seconds": 282,
+      "end_seconds": 331,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Daniel Gafford on his chemistry with Dereck Lively II: As long as we can keep him from jumping on some of these passes, it is our bread and butter. We work on it day in and day out.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Daniel Gafford discusses the communication and chemistry he shares with teammate Dereck Lively II.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Daniel Gafford",
+      "timestamp": "05:54",
+      "summary_phrase": "Daniel Gafford on playing with Dereck Lively II",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "I can't wait to have my other twin tower out here.",
+      "quote": "I can't wait to have my other twin tower out here. It's going to be great because he's an energy guy. He's going to come in and pick up where he left off for sure. He's been working on this three, he's been working on his game, and just we're just working on his health to really just get back and be able to make an impact. I know he's itching to get back out here to play, so I really can't wait for when he make his debut.",
+      "text_blocks": [],
+      "start_seconds": 354,
+      "end_seconds": 388,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Daniel Gafford is ready for the return of his twin tower: I cannot wait to have my other twin tower out here. He is an energy guy and I know he is itching to get back out here to play.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Daniel Gafford expresses his excitement for Dereck Lively II to return to the court following his recovery.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "OoXep4d75gU",
+  "url": "https://www.youtube.com/watch?v=OoXep4d75gU",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-11T04:57:26Z",
+  "duration_seconds": 416,
+  "processed_at": "2026-12-11T07:09:20Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

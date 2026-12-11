@@ -1,0 +1,222 @@
+{
+  "video_title": "Jamahl Mosley | Pelicans vs. Nets Postgame Interview 12/10/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:13",
+      "summary_phrase": "Jamahl Mosley on the Pelicans' rebounding and turnover struggles",
+      "names_mentioned": [],
+      "excerpt": "We did a great job of turning them over 23 times for 25 points, so we gave ourselves a chance.",
+      "quote": "They had more possessions. We did a great job of turning them over 23 times for 25 points, so we gave ourselves a chance there. 15 offensive rebounds, one too many, quite a few too many in general. Being able to get our guards in there flying in there to help rebound because it was a battle down there for our bigs. Us being able to come up with that last 50-50 ball was big. I thought jump ball, I call in timeout, they don't get it, they hit a big-time three. That was a big play in the game.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley breaks down the Pelicans loss to the Nets, noting the team struggled to control the glass despite forcing 23 turnovers. He emphasized that rebounding is a collective effort for both guards and bigs.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the Pelicans' rebounding and turnover performance in the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:41",
+      "summary_phrase": "Jamahl Mosley on the missed timeout call during the final play",
+      "names_mentioned": [
+        "Herb"
+      ],
+      "excerpt": "I'm standing next to him screaming timeout, timeout, timeout with no possessions and the ball.",
+      "quote": "I'm standing next to him screaming timeout, timeout, timeout with no possessions and the ball and I think Herb was actually calling timeout as well. I guess they didn't see it and so now that's a big-time three that they hit. Worst-case scenario it is a jump ball, but they come out with a big three that gives them that opportunity.",
+      "text_blocks": [],
+      "start_seconds": 41,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Jamahl Mosley was frustrated with the officiating late in the game, saying he was screaming for a timeout that went unheard before the Nets hit a crucial three pointer.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Herbert Jones"
+        ],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains his frustration regarding a missed timeout call during the final moments of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:07",
+      "summary_phrase": "Jamahl Mosley on the team's physical play and officiating",
+      "names_mentioned": [
+        "Z",
+        "Jay Green"
+      ],
+      "excerpt": "I don't mind physicality. I don't. I really, really don't.",
+      "quote": "I don't mind physicality. I don't. I really, really don't. We've shot 28 free throws, so it's hard to say a lot of those things, but again, Z getting downhill, him getting knocked off his path is still a foul regardless of his size, regardless of his physical stature. He's getting knocked off his path. I thought there was a few plays down the stretch that Jay Green goes downhill, gets knocked into the stanchions, he's out of bounds. Again, this is the pathway and he's not creating the contact, they're coming into him, so that's why he's getting knocked off his path.",
+      "text_blocks": [],
+      "start_seconds": 67,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jamahl Mosley defended his players after the loss, arguing that Z and Jay Green are being knocked off their paths on drives to the basket and that the physicality is not being called correctly.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson",
+          "Jalen Green"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley addresses the physicality of the game and his disagreement with officiating regarding Zion Williamson and Jalen Green.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:04",
+      "summary_phrase": "Jamahl Mosley on Z's career-high performance and confidence",
+      "names_mentioned": [
+        "Z",
+        "Sham",
+        "Randy"
+      ],
+      "excerpt": "I think he's playing with a level of confidence, a belief in what he's been the work he's put in.",
+      "quote": "I think he's playing with a level of confidence, a belief in what he's been the work he's put in with Sham and Randy and his teammates trusting him and believing what he's capable of doing. I think he's showing that. He's stepping in, the ball is in his hands, making the right decision, making the right play. We knock a few more shots down off of the way they're loading up to him and those sprays, this game is in a different direction.",
+      "text_blocks": [],
+      "start_seconds": 124,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley credits Z for his recent surge in confidence, noting that the work he has put in with the coaching staff is paying off in his decision making and overall play.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamahl Mosley praises Zion Williamson for his confidence and decision-making during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:43",
+      "summary_phrase": "Jamahl Mosley on Z's clutch free-throw shooting",
+      "names_mentioned": [
+        "Z"
+      ],
+      "excerpt": "He's putting in a tremendous amount of work every single day after practice.",
+      "quote": "That's the work he has put in. I can't say it enough. He's putting in a tremendous amount of work every single day after practice, just making sure that he's getting his mind and his body right so in moments like these he's able to step in and make those free throws to give us a chance within this game.",
+      "text_blocks": [],
+      "start_seconds": 163,
+      "end_seconds": 186,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley praises Z for his clutch free throw shooting, highlighting the extra work the player puts in after practice to prepare for high pressure moments.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley credits Zion Williamson's work ethic for his performance at the free-throw line.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:09",
+      "summary_phrase": "Jamahl Mosley on improving team rebounding and attention to detail",
+      "names_mentioned": [
+        "MPJ",
+        "Daron Sharp",
+        "Danny Wolf"
+      ],
+      "excerpt": "You focus on the margins. What are the small things and the small details that we can continue to get better at?",
+      "quote": "You focus on the margins. What are the small things and the small details that we can continue to get better at? Tonight it happened to be the rebounding battle. We got to have somebody with more than six rebounds. I think that's just big. They had MPJ gets 13 rebounds, Daron Sharp gets 12, 13 rebounds, Danny Wolf gets 12 rebounds. We've got to have guys be able to step in there and get big rebounds and that's not just on the bigs, that's on our guards to fly in there to help.",
+      "text_blocks": [],
+      "start_seconds": 189,
+      "end_seconds": 225,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the Pelicans need to focus on the margins after losing the rebounding battle, stating that the team needs more than six rebounds from individual players to compete.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Michael Porter Jr.",
+          "Day'Ron Sharpe",
+          "Danny Wolf"
+        ],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley emphasizes the need for better rebounding efforts from the entire team after the loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "sMoE6EcE_gA",
+  "url": "https://www.youtube.com/watch?v=sMoE6EcE_gA",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-11T03:53:49Z",
+  "duration_seconds": 240,
+  "processed_at": "2026-12-11T07:10:09Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

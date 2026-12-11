@@ -1,0 +1,472 @@
+{
+  "video_title": "POSTGAME SOUND: CHICAGO BULLS VS. ORLANDO MAGIC | COACH SWEENEY, KEVIN PORTER JR., WENDELL CARTER JR",
+  "speakers_seen": [
+    "Coach Sweeney",
+    "Kevin Porter Jr.",
+    "Wendell Carter Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:09",
+      "summary_phrase": "Coach Sweeney on team's turnover and defensive foul issues",
+      "names_mentioned": [
+        "Norman Powell"
+      ],
+      "excerpt": "defending without fouling too many free throws for those guys",
+      "quote": "Two areas on offense, too many turnovers, taking care of the basketball, making good decisions, especially in the crowd. We had some tough possessions there, passes deflected. So turnovers on offense and then defensively, I thought we did a pretty good job of contesting them, pretty good job of making them miss, but defending without fouling, too many free throws for those guys. So got to clean those two areas up certainly.",
+      "text_blocks": [],
+      "start_seconds": 9,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on the Bulls struggles at home: We have to look at the tape and address the issues. We have to do better.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney discusses the team's issues with turnovers and defensive fouling following a loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:10",
+      "summary_phrase": "Coach Sweeney on defensive technique and drawing fouls",
+      "names_mentioned": [
+        "Norman Powell"
+      ],
+      "excerpt": "when your hips turn and you put your hands out, often times guys like Norman Powell are excellent",
+      "quote": "When your hips turn and you put your hands out, often times guys like Norman Powell are excellent at drawing that foul. So we've got to make sure we do a little bit better job of cleaning that up. And then at the end of the day, just making sure we understand who we're guarding and where we're at on the floor.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on Kevin Porter Jr. getting back into game shape: Anytime you have not played in a while you are probably going to have to build that up a little bit.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Norman Powell"
+        ],
+        "teams": [
+          "ORL",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney explains defensive challenges when guarding players like Norman Powell who are skilled at drawing fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Sweeney",
+      "timestamp": "02:09",
+      "summary_phrase": "Coach Sweeney on team's road success and home struggles",
+      "names_mentioned": [],
+      "excerpt": "you became the first team in NBA history to earn 10 road wins before notching your second win",
+      "quote": "You became the first team in NBA history to earn 10 road wins before notching your second win at home. In a place where momentum is supposed to be on your side, what has made winning here so difficult as you are now one and seven? Well, I think it's probably a case-by-case basis in some ways, but we got to do better. Got to look at the tape, got to make sure we address issues that we have, and then we got to do better.",
+      "text_blocks": [],
+      "start_seconds": 129,
+      "end_seconds": 162,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kevin Porter Jr. on the Bulls needing to clean up their play: We just have to make the simple read. We try to make the spectacular pass but we just have to make the simple reads.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney addresses the team's poor home record compared to their road success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Coach Sweeney",
+      "timestamp": "02:35",
+      "summary_phrase": "Coach Sweeney on defending Franz Wagner",
+      "names_mentioned": [
+        "Franz Wagner",
+        "Desmond Bane",
+        "Scoot Henderson"
+      ],
+      "excerpt": "I thought he did a good job actually driving in there",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Franz is one of the top drivers in the league, but it really seemed like the Bulls had a solid game plan for them, getting two or three defenders on them, forcing them out to do stuff outside of the paint."
+        },
+        {
+          "speaker": "Coach Sweeney",
+          "text": "How did you think that your group responded to that? And what do you think the pivot is when Franz is not able to drive into the paint as frequently as he usually does? Well, I thought he did a good job actually driving in there. In some instances, when that crowd presented itself, making sure that we're in the right spots and we make good decisions. But I thought guys like Desmond did a great job of responding there. Scoot did a good job of attacking. So we've got to make sure that when the ball or the game dictates that it goes somewhere, we're ready for it and then we make a good decision from there."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Coach Sweeney"
+      ],
+      "reporter_split": true,
+      "start_seconds": 155,
+      "end_seconds": 216,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kevin Porter Jr. on his integration with the team: If I came in here and felt like I was stepping on anybody's toes it would be difficult but they welcomed me and told me to be me.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Franz Wagner",
+          "Desmond Bane",
+          "Kevin Porter Jr."
+        ],
+        "teams": [
+          "ORL",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney discusses the defensive strategy used against Franz Wagner and the team's response.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Coach Sweeney",
+      "timestamp": "03:48",
+      "summary_phrase": "Coach Sweeney on Kevin Porter Jr.'s performance and conditioning",
+      "names_mentioned": [
+        "Kevin Porter Jr."
+      ],
+      "excerpt": "I think he did a great job on both ends",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Kevin Porter Jr. playing his first home game. How is he settling into this team and how are you learning how he can help this team continue to grow?"
+        },
+        {
+          "speaker": "Coach Sweeney",
+          "text": "I think he did a great job on both ends, attacking on offense, making good decisions, gave us some force to the rim. And then defensively, I thought he competed on and off the ball, was aware, and I thought his spirit and his energy was great. And just in terms of how he's settling in, settling in well, doing a good job. Is he still kind of rebuilding? Obviously, he went through training camp and then had the couple month off before he rejoined you guys. Is he still kind of building up that game conditioning? Yeah, I'm sure he is. He'd drive a better feel for that. I thought he looked pretty good, but anytime you haven't played in a while, you're always looking to, you're probably going to have to build that up a little bit."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Coach Sweeney"
+      ],
+      "reporter_split": true,
+      "start_seconds": 228,
+      "end_seconds": 293,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Wendell Carter Jr. on Kevin Porter Jr.: His swagger and his creativity in the game is second to none. Adding someone like that to your team just unlocks a whole another level for us.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kevin Porter Jr."
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney evaluates Kevin Porter Jr.'s performance and conditioning in his first home game with the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "04:36",
+      "summary_phrase": "Kevin Porter Jr. on team energy and transition defense",
+      "names_mentioned": [],
+      "excerpt": "they had a couple leak outs, about five possessions where they were leaking out",
+      "quote": "I think overall we played a good game with our energy. Started off kind of slow. I think we just had to start faster and they had a couple leak outs, about five possessions where they were leaking out and getting a lot of them transition looks. So I think we just got to share up the transition defense and our turnovers, of course.",
+      "text_blocks": [],
+      "start_seconds": 276,
+      "end_seconds": 301,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Wendell Carter Jr. on the team's turnover issues: It is hard to win in this league when you turn the ball over that many times. We just have to do a better job of taking care of the ball.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Kevin Porter Jr. reflects on the team's energy and transition defense during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "05:05",
+      "summary_phrase": "Kevin Porter Jr. on simple reads and avoiding spectacular passes",
+      "names_mentioned": [],
+      "excerpt": "we just got to make the simple read",
+      "quote": "We just got to make the simple read. We're all talented here. We can make a lot of passes and I think sometimes we try to make the spectacular pass. But at the end of the day, we just got to make the simple reads. I think once we calm down a little bit and make, you know, just the wide open pass, it will be fine.",
+      "text_blocks": [],
+      "start_seconds": 305,
+      "end_seconds": 331,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Wendell Carter Jr. on the NBA schedule: We enjoy the rest but once you get used to it you do not want to take too many days off. We are ready to get back into the main fold of the season.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Kevin Porter Jr. emphasizes the importance of making simple plays rather than forcing difficult passes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "05:24",
+      "summary_phrase": "Kevin Porter Jr. on his scoring rhythm and home game adjustment",
+      "names_mentioned": [],
+      "excerpt": "I wanted the win for sure",
+      "quote": "Seeing and having a game like this and getting back a rhythm is also good, but I'm sorry, I wanted the win for sure. We, I think we're one and seven in home games right now, so we definitely want to change this trajectory and protect home. So I think, of course, I'm getting, you know, getting comfortable, getting a rhythm. My guys always, you know, tell me to be me and I'm that's helped transitioning, but yeah, we, we wanted tonight for sure.",
+      "text_blocks": [],
+      "start_seconds": 324,
+      "end_seconds": 356,
+      "speaker_confidence": "named",
+      "news_score": null,
+      "social_score": null,
+      "social_post": "",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Kevin Porter Jr. discusses his personal rhythm and the team's desire to improve their home record.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "06:27",
+      "summary_phrase": "Kevin Porter Jr. on sense of urgency at home",
+      "names_mentioned": [],
+      "excerpt": "we just have a have to have a sense of urgency",
+      "quote": "I think today, you know, we just have a have to have a sense of urgency. Like you said, like we got our fans here, you know, we lay our bed here, so we got to come out with with a lot of spirit, come out with a lot of energy. And once we start to win, like our fans is going to pour into us too, um, as we pour into them, so it'll it'll be better for sure.",
+      "text_blocks": [],
+      "start_seconds": 387,
+      "end_seconds": 418,
+      "speaker_confidence": "named",
+      "news_score": null,
+      "social_score": null,
+      "social_post": "",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Kevin Porter Jr. highlights the need for a greater sense of urgency when playing at home.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Kevin Porter Jr.",
+      "timestamp": "07:04",
+      "summary_phrase": "Kevin Porter Jr. on integrating into the team mid-season",
+      "names_mentioned": [],
+      "excerpt": "they welcomed me and they told me to be me",
+      "quote": "It's kudos to the guys really. You know, if I came in here and, you know, I felt like I was stepping on anybody's toes, it'll probably be difficult. But I came here, um, and they welcomed me and they told me to be me. I think that was the easiest thing, um, that they could have possibly said and I just been slowly becoming myself and, you know, I'm a proven player in the league and I just want to impact winning for this team and we got guys, so I just want to be an impact.",
+      "text_blocks": [],
+      "start_seconds": 424,
+      "end_seconds": 462,
+      "speaker_confidence": "named",
+      "news_score": null,
+      "social_score": null,
+      "social_post": "",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Porter Jr. describes how his new teammates have helped him integrate into the roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Wendell Carter Jr.",
+      "timestamp": "07:51",
+      "summary_phrase": "Wendell Carter Jr. on turnovers and scoring struggles",
+      "names_mentioned": [],
+      "excerpt": "it's hard to win in this league when you turn the ball all over that many times",
+      "quote": "Turnovers. Um, I think we had what 17, 18. Yeah, it was something like that. 18. Yeah, it's hard to win in this league when you turn the ball all over that many times. Um, we held them to 104, 103, which is not not bad. Um, it's hard, hard to win in this league with only scoring 99 points. So, um, we cut down those turnovers, we win our possession battle, which I don't know if we did or not with how many turnovers we had, I would assume we didn't. Um, give ourselves a better shot, but we just got to do a better job of taking care of the ball.",
+      "text_blocks": [],
+      "start_seconds": 471,
+      "end_seconds": 514,
+      "speaker_confidence": "named",
+      "news_score": null,
+      "social_score": null,
+      "social_post": "",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Wendell Carter Jr. identifies turnovers as the primary reason for the team's offensive struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Wendell Carter Jr.",
+      "timestamp": "08:44",
+      "summary_phrase": "Wendell Carter Jr. on live-ball turnovers and team process",
+      "names_mentioned": [],
+      "excerpt": "we kind of try to stay away from that as a as a unit",
+      "quote": "I think the the the live ball turnovers, you know, when we're um, you know, trying to trying to go at a matchup and things like that, we kind of try to stay away from that as a as a unit. We understand that, you know, we got some really, really talented guys on this team. Um, the turnovers we live with is when we're trying to do the right things, you know, when the process is right, we just don't get the the the the results that we want. Um, those are the the turnovers we want to live with, but when you mix those two up, that's when you jump from 10, 11 turnovers to 18, 20 turnovers.",
+      "text_blocks": [],
+      "start_seconds": 524,
+      "end_seconds": 570,
+      "speaker_confidence": "named",
+      "news_score": null,
+      "social_score": null,
+      "social_post": "",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Wendell Carter Jr. explains the difference between acceptable process-driven turnovers and careless mistakes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Wendell Carter Jr.",
+      "timestamp": "09:53",
+      "summary_phrase": "Wendell Carter Jr. on Kevin Porter Jr.'s impact",
+      "names_mentioned": [
+        "Kevin Porter Jr."
+      ],
+      "excerpt": "adding someone like that to your team just unlocks a whole another level for us",
+      "quote": "I've I've I've been a fan of Scoop, you know, for a while, you know, I've always watched him from afar. Um, his his his swagger, his his uh, creativity, um, in the game is is second to none. I think uh, adding someone like that to your team just unlocks a whole another level for us. You know, like you said, it's only his third game, so he's still getting comfortable. Um, but you know, he he plays really really well. Um, and like you said, when he was up here, you know, we told him to play, play his game, be himself, um, within our system. And I think uh, he's going to flourish really well here.",
+      "text_blocks": [],
+      "start_seconds": 593,
+      "end_seconds": 639,
+      "speaker_confidence": "named",
+      "news_score": null,
+      "social_score": null,
+      "social_post": "",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevin Porter Jr."
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Wendell Carter Jr. praises Kevin Porter Jr.'s impact and creativity on the court.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Wendell Carter Jr.",
+      "timestamp": "10:45",
+      "summary_phrase": "Wendell Carter Jr. on the NBA Cup schedule and rest",
+      "names_mentioned": [],
+      "excerpt": "once you get used to it, it's it's it's like you don't want to take too many days off",
+      "quote": "It's it's a two-part fold to that. You know, um, you know, we definitely enjoy the rest, you know, we enjoy, you know, getting two or three uh days in between games. Um, but once you get used to it, it's it's it's like you don't want to take too many days off, you know what I'm saying? Um, you know, we was we was kind of looking forward to, you know, playing tonight, kind of getting back into that groove of, you know, every other day, you know, the back-to-backs, things like that. I know, you know, it can be taxing on the body, but you will eventually get used to it. And uh, so I'm saying all that to say, uh, we we we're ready to get back into the the main fold of the season for sure.",
+      "text_blocks": [],
+      "start_seconds": 645,
+      "end_seconds": 685,
+      "speaker_confidence": "named",
+      "news_score": null,
+      "social_score": null,
+      "social_post": "",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Wendell Carter Jr. discusses the team's adjustment to the NBA Cup schedule and returning to a regular rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "7T__EV6OSl8",
+  "url": "https://www.youtube.com/watch?v=7T__EV6OSl8",
+  "channel_team": "Orlando Magic",
+  "published": "2026-12-11T03:37:51Z",
+  "duration_seconds": 685,
+  "processed_at": "2026-12-11T07:10:32Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

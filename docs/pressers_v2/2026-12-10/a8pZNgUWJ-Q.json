@@ -1,0 +1,291 @@
+{
+  "video_title": "Giannis Antetokounmpo Talks Miami Heat Blowout vs Cavs, Toe Injury, Dru Smith & Bam Adebayo Passing",
+  "speakers_seen": [
+    "Giannis Antetokounmpo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "00:12",
+      "summary_phrase": "Giannis Antetokounmpo on the team's mindset after a loss",
+      "names_mentioned": [],
+      "excerpt": "the message within the team is get back on track",
+      "quote": "You just try to build good habits. Whenever you lose a game, the message within the team is get back on track. I think the practice was really, really good. Defensively, we felt like we had to take a step, take a step up. I think we talked about it yesterday a little bit. Today was good, right?",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Giannis Antetokounmpo on the team mindset after a loss: You just try to build good habits. Whenever you lose a game, the message within the team is get back on track.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo discusses the team's mindset following a recent loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "00:51",
+      "summary_phrase": "Giannis Antetokounmpo on the importance of winning regardless of margin",
+      "names_mentioned": [],
+      "excerpt": "a win is a win. It doesn't matter if you win by two or by 15",
+      "quote": "A win is a win. It doesn't matter if you win by two or by 15. Probably the analytics group had to feel the day-to-day, but for me and I think for the team, the message is the same: stay humble, keep on improving, keep on imposing our will every single game. There's going to be games that are going to look like that, and there's going to be games that are going to be close, but at the end of the day, we got to keep on figuring out ways to win games.",
+      "text_blocks": [],
+      "start_seconds": 51,
+      "end_seconds": 87,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "A win is a win. It does not matter if you win by two or by 15. Giannis Antetokounmpo says the team message remains the same: stay humble and keep improving.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo explains that the team's focus remains on winning and improvement regardless of the margin of victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "01:36",
+      "summary_phrase": "Giannis Antetokounmpo on the team's competitive spirit",
+      "names_mentioned": [],
+      "excerpt": "the most important thing that we take from today was our competitive spirit",
+      "quote": "The most important thing that we take from today was our competitive spirit. I think it was extremely high. Usually, we have a quarter that's good, or two quarters that are good, but I think today we had the half. We had the second half. For 48 minutes, we were locked in defensively. So, we have the example where we want to be. We know the formula. The formula is tie your shoes hard and get your butt down and defend. The more we can do that, the better we're going to be.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Giannis Antetokounmpo on the defensive formula: The formula is tie your shoes hard and get your butt down and defend. The more we can do that, the better we are going to be.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo highlights the team's high defensive intensity and competitive spirit during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "02:24",
+      "summary_phrase": "Giannis Antetokounmpo on the team's defensive effort",
+      "names_mentioned": [],
+      "excerpt": "guys were locked in. We did not give an inch",
+      "quote": "From the start, guys were locked in. We did not give an inch. We were able to get rebounds, we were able to get deflections. Whenever we got the ball, we ran down on them. We felt like we had the opportunity to create open threes, create good looks for the team. But even though when we were making shots or missing shots, we came back and we were in the same mindset.",
+      "text_blocks": [],
+      "start_seconds": 144,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Giannis Antetokounmpo on the defensive effort: From the start, guys were locked in. We did not give an inch. We were able to get rebounds, we were able to get deflections.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo describes the team's consistent defensive mindset throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "03:00",
+      "summary_phrase": "Giannis Antetokounmpo on the value of losing games",
+      "names_mentioned": [],
+      "excerpt": "sometimes it's good when you lose... because it reminds you that you're human",
+      "quote": "Sometimes it's good when you lose. Not always, but sometimes it's good because it reminds you that you're human. It reminds you if you don't, you're not locked in and you don't show up and do your job, you can get beat. Today we were locked in, we did our job. Hopefully we can string along more games like this.",
+      "text_blocks": [],
+      "start_seconds": 180,
+      "end_seconds": 203,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Sometimes it is good when you lose. Not always, but sometimes it is good because it reminds you that you are human, says Giannis Antetokounmpo.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo reflects on how losing games can serve as a reminder for the team to stay focused.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "04:27",
+      "summary_phrase": "Giannis Antetokounmpo on Evan Mobley's return to the Cavaliers",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "Evan was able to come back and play after I think a month",
+      "quote": "Obviously, Evan was able to come back and play after I think a month. We've been in that position. We know how it feels to come back and try to get your rhythm. We knew that he's going to be thinking about making their own plays for himself, try to be aggressive, but we wanted to be physical. We wanted to set the tone early. I think Bam did a great job setting the tone, and myself. I think they're both great players, and the more comfortable they feel, the more confident they get.",
+      "text_blocks": [],
+      "start_seconds": 267,
+      "end_seconds": 303,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Giannis Antetokounmpo on facing Evan Mobley after his return: We knew that he is going to be thinking about making plays for himself, so we wanted to be physical and set the tone early.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Evan Mobley",
+          "Bam Adebayo"
+        ],
+        "teams": [
+          "MIA",
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Giannis Antetokounmpo discusses the defensive approach taken against Evan Mobley in his return game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "05:28",
+      "summary_phrase": "Giannis Antetokounmpo on playmaking and team energy",
+      "names_mentioned": [],
+      "excerpt": "we have to playmake. Guys are making shots. It feels good, the energy feels good",
+      "quote": "We have to playmake. Guys are making shots. It feels good, the energy feels good. When the ball is moving, everybody kind of eats. There's going to be days that we are going to impose our will offensively, but I don't think today was the day. The flow of our offense was really, really good. The ball was moving, we were playing fast, we were getting in the paint, we were able to create a lot of shots. We were playing good basketball.",
+      "text_blocks": [],
+      "start_seconds": 328,
+      "end_seconds": 360,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "When the ball is moving, everybody kind of eats, says Giannis Antetokounmpo on the team's offensive flow.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo comments on the team's offensive ball movement and flow.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "06:32",
+      "summary_phrase": "Giannis Antetokounmpo on Dru Smith's professional approach",
+      "names_mentioned": [
+        "Dru Smith"
+      ],
+      "excerpt": "about Dru, the way he works every single day in practice, the way he stays ready",
+      "quote": "About Dru, the way he works every single day in practice, the way he stays ready, how professional he is, how vocal he is in our locker room, that's a guy that you want to be teammate with. Every time he steps on the court, he's ready. Today he had four or five steals, many deflections, great passes, facilitated the game, set the game up for everybody. For me, he was one of the best players, him and Ryan also.",
+      "text_blocks": [],
+      "start_seconds": 392,
+      "end_seconds": 423,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Giannis Antetokounmpo praises Dru Smith: The way he works every single day, how professional he is, how vocal he is in our locker room, that is a guy that you want to be a teammate with.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dru Smith"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Giannis Antetokounmpo praises the professionalism and performance of teammate Dru Smith.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "08:03",
+      "summary_phrase": "Giannis Antetokounmpo on team chemistry and passing",
+      "names_mentioned": [],
+      "excerpt": "my teammates make it easier for me when I get stuck. They do a great job relocating",
+      "quote": "My teammates make it easier for me when I get stuck. They do a great job relocating and finding space, and then for me it's easy for me to make that pass. They make my pass look good, man. It's the shooter, it's not the pass.",
+      "text_blocks": [],
+      "start_seconds": 483,
+      "end_seconds": 501,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Giannis Antetokounmpo on his passing: My teammates make it easier for me when I get stuck. They make my pass look good, man. It is the shooter, it is not the pass.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Giannis Antetokounmpo credits his teammates for their movement, which makes his passing easier.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "a8pZNgUWJ-Q",
+  "url": "https://www.youtube.com/watch?v=a8pZNgUWJ-Q",
+  "channel_team": "Miami Heat",
+  "published": "2026-12-11T04:29:42Z",
+  "duration_seconds": 503,
+  "processed_at": "2026-12-11T07:10:00Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

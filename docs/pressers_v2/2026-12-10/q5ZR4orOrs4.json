@@ -1,0 +1,543 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability| Post Game vs Milwaukee Bucks | December 10, 2026",
+  "speakers_seen": [
+    "Darko Rajaković",
+    "Scottie Barnes",
+    "Darko Rajakovic",
+    "RJ Barrett"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:04",
+      "summary_phrase": "Darko Rajakovic on team ball movement and Scottie Barnes' leadership",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "Scottie and Quick did they were really leading the way and making the right plays",
+      "quote": "Definitely satisfied with the number of assists, the way we were moving with the ball. Scottie and Quick did they were really leading the way and making the right plays throughout the whole game. It was great to see RJ coming back, that was that was great for sure, and Jameson Battle did outstanding job in that first first half. He got a chain tonight and players they were saying that's a first half chain because he didn't score a point in the second half.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic praised the Raptors ball movement and Scottie Barnes leadership in tonight win saying it was great to see the team making the right plays throughout the game",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Immanuel Quickley",
+          "RJ Barrett",
+          "Jameson Battle"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajaković discusses the team's ball movement and individual performances following a game against the Milwaukee Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Rzoijw9yEsk",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:42",
+      "summary_phrase": "Darko Rajakovic on the need for better discipline and fewer free throws",
+      "names_mentioned": [],
+      "excerpt": "34 free throws is way too much. We got to be smarter, we got to be more disciplined",
+      "quote": "At the same time a lot of stuff for us that we need to work on and improve on. We continue to foul a lot and 34 free throws is way too much. We got to be smarter, we got to be more disciplined and we got to do better job with that.",
+      "verbatim_original_language": "",
+      "start_seconds": 42,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic is not happy with the Raptors discipline after giving up 34 free throws tonight saying we got to be smarter and we got to do better job with that",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajaković addresses the team's need for improved discipline regarding defensive fouls.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Rzoijw9yEsk",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:56",
+      "summary_phrase": "Darko Rajakovic on the defensive impact of the bench unit",
+      "names_mentioned": [
+        "Jamal Shead",
+        "Jamal Shead",
+        "Jamal Shead"
+      ],
+      "excerpt": "Jamal Shead does a great job when he comes off the bench and gives us a spark",
+      "quote": "Jamal Shead does a great job when he comes off the bench and gives us a spark when he's together in in the lineups with Jamal and usually it's Jamal, Jamal and CMB coming in together and those three guys defensively, that was something that those guys did really really good job last season and we need to recreate that that that same feeling there.",
+      "verbatim_original_language": "",
+      "start_seconds": 56,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic highlights the defensive spark provided by the bench unit of Jamal Shead and CMB noting the need to recreate the defensive identity they established last season",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamal Shead"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajaković highlights the defensive impact and energy provided by the bench unit led by Jamal Shead.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Rzoijw9yEsk",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:43",
+      "summary_phrase": "Darko Rajakovic on roster depth and player role adjustments",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Kawhi Leonard"
+      ],
+      "excerpt": "when you build a team around Scottie and with addition of Kawhi, everybody else falls in their line",
+      "quote": "That's big part of the success in in in NBA. When you miss one player and a lot of things change in the in the roles. Especially when you build a team around Scottie and with addition of Kawhi, everybody else falls in their line and now RJ can play off of those guys. Now Quickley has much more outlets, there is less attention there. All the way we build the the roster is supposed to give us this certain looks and certain spacing and to really help us on offensive end.",
+      "verbatim_original_language": "",
+      "start_seconds": 103,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on the Raptors roster construction noting that with Scottie Barnes and Kawhi Leonard as the core everyone else falls in line to provide the spacing and looks they need",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "RJ Barrett",
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajaković explains how roster construction and player roles have evolved to improve spacing and offensive efficiency.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Rzoijw9yEsk",
+        "rank": 4
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:32",
+      "summary_phrase": "Darko Rajakovic on Scottie Barnes' defensive intensity against Tyler Herro",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Tyler Herro"
+      ],
+      "excerpt": "Scottie comes to us and he takes a lot of pride and he says I'm going to guard that guy",
+      "quote": "There are cases that Scottie comes to us and he takes a lot of pride and he says I'm going to guard that guy this time. Last time when we played them, Tyler Herro scored three points in the first half and Scottie starting on him set a really good good tone on him and Tyler Herro is just like gifted basketball player and he did great job again tonight but I think Scottie made it really really hard on him.",
+      "verbatim_original_language": "",
+      "start_seconds": 152,
+      "end_seconds": 183,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic says Scottie Barnes takes pride in his defensive assignments noting that Scottie made it really hard on Tyler Herro tonight",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Tyler Herro"
+        ],
+        "teams": [
+          "TOR",
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajaković praises Scottie Barnes for his defensive effort and intensity while guarding Tyler Herro.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Rzoijw9yEsk",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 6,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "03:15",
+      "summary_phrase": "Darko Rajakovic on Scottie Barnes' continued growth and playmaking",
+      "names_mentioned": [],
+      "excerpt": "he continues to be all about team, all about winning, all about right things",
+      "quote": "Just the continued growth and understanding of the game and the pace and poise that he's playing with. He continues to be all about team, all about winning, all about right things there and so he's trying like tonight with 11 assists, he was trying to to make the right play every single time down down the floor. I wish that he was on certain situations even more aggressive attacking and taking it all the way to the rim.",
+      "verbatim_original_language": "",
+      "start_seconds": 195,
+      "end_seconds": 225,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on Scottie Barnes continued growth noting his poise and playmaking but adding I wish that he was on certain situations even more aggressive attacking and taking it all the way to the rim",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajaković discusses the continued growth of Scottie Barnes in his playmaking and understanding of the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "Rzoijw9yEsk",
+        "rank": 6
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 7,
+      "speaker": "Darko Rajaković",
+      "timestamp": "03:56",
+      "summary_phrase": "Darko Rajaković on Jameson Battle's offensive development",
+      "names_mentioned": [],
+      "excerpt": "he's able to put it on the floor and to use one or two dribbles",
+      "quote": "He is able to put it on the floor and to use one or two dribbles and to get to his floaters. He's finding ways when he's setting screens and to roll and and find opportunities there and then he's a great shooter. He has a great feel, great touch when when to be in the window so he can receive the pass. I think he's moving with a lot of pace offensively.",
+      "verbatim_original_language": "",
+      "start_seconds": 236,
+      "end_seconds": 264,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic praises Jameson Battle for his offensive development and feel for the game saying he is moving with a lot of pace offensively",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jameson Battle"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajaković breaks down the offensive skill set and development of Jameson Battle.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speakers": [
+        "Unidentified reporter",
+        "Scottie Barnes"
+      ],
+      "timestamp": "05:15",
+      "summary_phrase": "Scottie Barnes on the importance of team depth",
+      "names_mentioned": [],
+      "excerpt": "This is why we have a whole team. Yeah, that's why we got a team, man.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Did you just state to Jameson in the half time to worry? I got the second half for you. What was the setup of that work?"
+        },
+        {
+          "speaker": "Scottie Barnes",
+          "text": "This is why we have a whole team. Yeah, that's why we got a team, man."
+        }
+      ],
+      "start_seconds": 315,
+      "end_seconds": 331,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on the Raptors team depth after Jameson Battle big first half performance That is why we have a whole team man",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jameson Battle"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Scottie Barnes responds to a question about the team's depth and the contribution of Jameson Battle.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "RJ Barrett",
+      "timestamp": "05:34",
+      "summary_phrase": "RJ Barrett on Jameson Battle's personality and recent performance",
+      "names_mentioned": [
+        "Jameson Battle"
+      ],
+      "excerpt": "He's starting to let his personality show a little bit more. He really is a funny guy",
+      "quote": "He's starting to let his personality show a little bit more. He really is a funny guy. So yeah, no, it was good to see him have that type of game. He played really well last game too and he's just, you know, he's always like just solid and consistent out there. So yeah, no, just happy happy for him and man, we needed that.",
+      "verbatim_original_language": "",
+      "start_seconds": 334,
+      "end_seconds": 359,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Scottie Barnes says Jameson Battle is starting to let his personality show more and that he is a really funny guy",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jameson Battle"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Scottie Barnes comments on the personality and consistent performance of teammate Jameson Battle.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "H3Yo7cY4o_I",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 10,
+      "speaker": "RJ Barrett",
+      "timestamp": "06:00",
+      "summary_phrase": "RJ Barrett on finding rhythm after time missed",
+      "names_mentioned": [],
+      "excerpt": "Hopefully it doesn't take me a whole half again, but yeah, first couple minutes was like",
+      "quote": "Hopefully it doesn't take me a whole half again, but yeah, first couple minutes was like I was kind of like what's going on out there. But no, I mean, you know, like I said, we have a whole team so just Jameson being able to get going and and honestly, everybody really everybody really played well to be honest. So it was just a complete team effort and it's just it's easy to to come back in when, you know, the team's just flowing like that, playing so well.",
+      "verbatim_original_language": "",
+      "start_seconds": 360,
+      "end_seconds": 395,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on finding his rhythm after missing time saying it was a complete team effort and it is easy to come back in when the team is flowing like that",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jameson Battle"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Scottie Barnes reflects on finding his rhythm after missing time and the importance of a total team effort.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "H3Yo7cY4o_I",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 11,
+      "speaker": "RJ Barrett",
+      "timestamp": "06:52",
+      "summary_phrase": "RJ Barrett on his physical play in the second half",
+      "names_mentioned": [],
+      "excerpt": "Quick hit me and I drove, I spun and got an and one",
+      "quote": "Quick hit me and I drove, I spun and got an and one. And then yeah, then I got another and one. Quick quick found me again. So shout out shout out to my point guard, man.",
+      "verbatim_original_language": "",
+      "start_seconds": 412,
+      "end_seconds": 426,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Scottie Barnes credits Immanuel Quickley for his second half surge saying shout out to my point guard man",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Scottie Barnes describes his physical play in the second half and credits Immanuel Quickley for his assists.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "H3Yo7cY4o_I",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 12,
+      "speaker": "Scottie Barnes",
+      "timestamp": "07:16",
+      "summary_phrase": "Scottie Barnes on contributing to the team's needs",
+      "names_mentioned": [],
+      "excerpt": "whatever the the game demands, I feel like I I'm able to to put forth",
+      "quote": "Whatever the the game demands, I feel like I I'm able to to put forth. So just try to to come back, not step on anybody's toes, just try to to help and contribute and I feel like I I did a solid job of that tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 436,
+      "end_seconds": 454,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on his role returning to the lineup saying whatever the game demands I feel like I am able to put forth",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes discusses his ability to adapt to what the game demands and contribute to the team's success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "RJ Barrett",
+      "timestamp": "07:33",
+      "summary_phrase": "RJ Barrett on his passing ability",
+      "names_mentioned": [],
+      "excerpt": "I think it's just the one that doesn't get talked about",
+      "quote": "I think it's just the one that doesn't get talked about. So yeah, he probably are correct. Yeah. But I mean he's I don't know, he's been averaging like seven assists for like past how many years, you know, so he's been always been able to do it and now he's just adding the the scoring piece every night like that and scoring, I mean a lot of points every night, so yeah, he's I mean he's a beast.",
+      "verbatim_original_language": "",
+      "start_seconds": 453,
+      "end_seconds": 483,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on his passing ability and the team growth saying he is a beast",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Scottie Barnes comments on a teammate's passing ability and scoring growth.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "H3Yo7cY4o_I",
+        "rank": 4
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 14,
+      "speaker": "Scottie Barnes",
+      "timestamp": "08:04",
+      "summary_phrase": "Scottie Barnes on building momentum and winning games",
+      "names_mentioned": [],
+      "excerpt": "Got to win some games. Long season, you know, we had a little little tough stretch there",
+      "quote": "Got to win some games. Long season, you know, we had a little little tough stretch there and you know, now we're having a little better of a stretch, you know, the ebbs and flows of the season. Um just stay together, keep keep working, keep fighting every day and tonight's done, but got to go get another one.",
+      "verbatim_original_language": "",
+      "start_seconds": 484,
+      "end_seconds": 507,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on the Raptors current momentum saying we had a little tough stretch there and now we are having a little better of a stretch just stay together keep working and keep fighting every day",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes talks about the need to maintain focus and work hard throughout the long NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "q5ZR4orOrs4",
+  "url": "https://www.youtube.com/watch?v=q5ZR4orOrs4",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-11T05:20:30Z",
+  "duration_seconds": 518,
+  "processed_at": "2026-12-11T07:08:56Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false
+}

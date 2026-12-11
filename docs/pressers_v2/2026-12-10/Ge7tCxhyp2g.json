@@ -1,0 +1,206 @@
+{
+  "video_title": "Cooper Flagg Postgame Interview | Dallas Mavericks vs. Portland Trail Blazers",
+  "speakers_seen": [
+    "Cooper Flagg"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cooper Flagg",
+      "timestamp": "00:15",
+      "summary_phrase": "Cooper Flagg on the team's offensive spacing and coaching",
+      "names_mentioned": [],
+      "excerpt": "he's not forcing anything. He's been playing with an elite level of energy, athleticism, IQ.",
+      "quote": "I think it was great. I was just listening to coach, and what he said is spot on. He's not forcing anything. He's been playing with an elite level of energy, athleticism, IQ. So I think he's unlocking something right now, and like coach said, he's going to take the right ones. He's not going to force anything, and we're giving him the green light to shoot it when he's confident.",
+      "verbatim_original_language": "",
+      "start_seconds": 15,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Cooper Flagg says the team is giving their shooters the green light to take the right shots and not force anything on offense.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Cooper Flagg discusses the team's offensive spacing and following his coach's instructions during the postgame interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cooper Flagg",
+      "timestamp": "00:48",
+      "summary_phrase": "Cooper Flagg on the versatility of the team's big men",
+      "names_mentioned": [],
+      "excerpt": "the versatility to be able to pop, roll, be an athlete, I think is another option.",
+      "quote": "I think it's just another great option. Obviously, it's one thing if you got a big that can shoot and you can play in that deep drop, and you're not really worried about the big man if he pops. But the versatility to be able to pop, roll, be an athlete, I think is another option, and yeah, it's great.",
+      "verbatim_original_language": "",
+      "start_seconds": 48,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on the team's big men having the versatility to pop or roll to the rim as a great option for the offense.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg explains the tactical advantage of having versatile big men who can both pop and roll.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cooper Flagg",
+      "timestamp": "01:18",
+      "summary_phrase": "Cooper Flagg on attacking the Portland Trail Blazers' drop defense",
+      "names_mentioned": [],
+      "excerpt": "the Blazers have the deepest drop in the league, I think. So I think just getting down there.",
+      "quote": "The Blazers have the deepest drop in the league, I think. So I think just getting down there, showing the ball to the bigs, it's tough to play two-on-one situations. So our bigs were getting good hits up top. I was getting downhill and kind of just showing the ball and getting them in here, and I was able to, instead of just challenging the big every time, able to find the big man a lot.",
+      "verbatim_original_language": "",
+      "start_seconds": 78,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Cooper Flagg explains how the team attacked the Portland drop defense by getting downhill and finding the big man instead of challenging the rim protector.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg describes the team's strategy for attacking the Portland Trail Blazers' drop defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cooper Flagg",
+      "timestamp": "01:56",
+      "summary_phrase": "Cooper Flagg on the team's defensive execution and pressure",
+      "names_mentioned": [],
+      "excerpt": "I thought we just bought in. Bought in to the game plan and what we wanted to do.",
+      "quote": "I thought we just bought in. Bought in to the game plan and what we wanted to do, and yeah, I think that speaks to a lot of it. Just doing what we talked about before, making the right rotations, leaving short closing to the right guys, and how close up to the guys that were hot, and I think it showed.",
+      "verbatim_original_language": "",
+      "start_seconds": 116,
+      "end_seconds": 140,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Cooper Flagg credits the team's defensive success to buying into the game plan and making the right rotations.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg reflects on the team's defensive execution and adherence to the game plan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cooper Flagg",
+      "timestamp": "02:31",
+      "summary_phrase": "Cooper Flagg on Caleb Martin's impact and defensive intensity",
+      "names_mentioned": [
+        "Caleb Martin"
+      ],
+      "excerpt": "Caleb is just a veteran guy who comes in, he's been knocking down shots.",
+      "quote": "Caleb is just a veteran guy who comes in, he's been knocking down shots, but just his motor and high level of intensity defensively has been a big thing for us, you know, setting the tone early with his pickup points and really just getting everybody else going. So I mean, he's just another veteran guy that comes in with a good head on his shoulders.",
+      "verbatim_original_language": "",
+      "start_seconds": 151,
+      "end_seconds": 176,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Cooper Flagg praises Caleb Martin for his veteran presence and the high level of defensive intensity he brings to the team.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Caleb Martin"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cooper Flagg praises Caleb Martin for his veteran leadership and defensive intensity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Cooper Flagg",
+      "timestamp": "03:24",
+      "summary_phrase": "Cooper Flagg on Daniel Gafford's efficiency as a finisher",
+      "names_mentioned": [
+        "Daniel Gafford"
+      ],
+      "excerpt": "Daniel Gafford's had elite efficiency as a finisher this season.",
+      "quote": "Like I said, just an elite level of energy and athleticism, more as of late, and I think his aggressiveness as well, as risen to a whole other level lately. If I'm not mistaken, I think Gafford on his career is one of the highest percentage guys in the league. So, you know, that's not really anything new for him, but I think just the assertiveness and aggressiveness early on some of these games where he's just getting to the rim, and he's making teams pay.",
+      "verbatim_original_language": "",
+      "start_seconds": 204,
+      "end_seconds": 233,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Cooper Flagg says Daniel Gafford has taken his aggressiveness to another level lately and is making teams pay at the rim.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Daniel Gafford"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cooper Flagg discusses Daniel Gafford's increased aggressiveness and efficiency as a finisher at the rim.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "Ge7tCxhyp2g",
+  "url": "https://www.youtube.com/watch?v=Ge7tCxhyp2g",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-11T04:05:01Z",
+  "duration_seconds": 233,
+  "processed_at": "2026-12-11T07:10:18Z",
+  "run_id": "2026-12-11T0706Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
