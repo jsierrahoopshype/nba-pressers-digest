@@ -2,7 +2,17 @@
 
 # Best of the best
 
-**1. Nikola Jokic — "I think I'm not a loser. I think we need to find a way to be better." — Nikola Jokic on team frustration and personal responsibility** [11:48](https://www.youtube.com/watch?v=a3QL9lUh7Pc&t=708s)
+**1. Kevin Durant — "What I realized as I got older, it's a hate relationship, though." — Kevin Durant on his evolving relationship with the game** [06:11](https://www.youtube.com/watch?v=3S6pok-R0bA&t=371s)
+
+Kevin Durant: "What I realized as I got older, it's a hate relationship, though. A lot of times I don't want to go to the gym. I don't want to see anybody in the NBA. Sometimes I just want to be at home and just be to myself. But it's always, I'm never going to say, 'All right, then I'm not going to the gym the next day.' I just love having that relationship with the game."
+
+[https://www.youtube.com/watch?v=3S6pok-R0bA&t=371s](https://www.youtube.com/watch?v=3S6pok-R0bA&t=371s)
+
+From: [Kevin Durant Postgame Interview vs Clippers \| 12/10/2026](https://www.youtube.com/watch?v=3S6pok-R0bA) · *HoopsHype*
+
+<small>[Clip it](presserclips://clip?v=3S6pok-R0bA&t=371&q=5) · [Send to Slack](presserclips://clip?v=3S6pok-R0bA&t=371&q=5&slack=1)</small>
+
+**2. Nikola Jokic — "I think I'm not a loser. I think we need to find a way to be better." — Nikola Jokic on team frustration and personal responsibility** [11:48](https://www.youtube.com/watch?v=a3QL9lUh7Pc&t=708s)
 
 Nikola Jokic: "I think it's not just me, I think it's everybody. I think I'm not a loser. I think we need to find a way to be better. I don't know how or when because we are talking since the beginning of the season, we need to find a way and we still don't find a way. But it starts with me, obviously. I always say that, it starts with me. I need to be much better than I was today in the beginning of the season."
 
@@ -12,7 +22,7 @@ From: [Full Denver Nuggets Postgame Media Availability vs. GSW 🎙](https://www
 
 <small>[Clip it](presserclips://clip?v=a3QL9lUh7Pc&t=708&q=9) · [Send to Slack](presserclips://clip?v=a3QL9lUh7Pc&t=708&q=9&slack=1)</small>
 
-**2. Mike Woodson — "I did not come here to be the head coach, I came here to support Doug and Scott." — Mike Woodson reflects on taking over the coaching role** [06:28](https://www.youtube.com/watch?v=_iHypAqbRL8&t=388s)
+**3. Mike Woodson — "I did not come here to be the head coach, I came here to support Doug and Scott." — Mike Woodson reflects on taking over the coaching role** [06:28](https://www.youtube.com/watch?v=_iHypAqbRL8&t=388s)
 
 Mike Woodson: "This is new for me. I did not come here to be the head coach, I came here to support **Doug** and **Scott** and try to do my job. But this is the ugly part of this business when coaches get fired and somebody has got to take over. This is the first time I have experienced it because in New York, **Dan Tony** stepped away himself and they asked me if I would take the job and I did. But this has been tough, you know, because **Doug** and I have become very close. I did not know **Doug** prior to coming here, man, and he treated me and my wife and my family beautifully. I just hate to see what happened, but I am here now and I got to try to fix it. That is my job."
 
@@ -20,7 +30,7 @@ Mike Woodson: "This is new for me. I did not come here to be the head coach, I c
 
 From: [Mike Woodson acclimating to new coaching role with Kings \| NBC Sports California](https://www.youtube.com/watch?v=_iHypAqbRL8) · *Sacramento Kings*
 
-**3. Jake Laravia — "it just all comes down to not being complacent when you're up." — Jake Laravia on avoiding complacency when holding a double-digit lead** [12:00](https://www.youtube.com/watch?v=i0E7HE5xs1w&t=720s)
+**4. Jake Laravia — "it just all comes down to not being complacent when you're up." — Jake Laravia on avoiding complacency when holding a double-digit lead** [12:00](https://www.youtube.com/watch?v=i0E7HE5xs1w&t=720s)
 
 Jake Laravia: "It just all comes down to not being complacent when you're up. You go up 16 in the third and 18 or whatever it was and you sit back and you kind of relax a little bit. We've been in the situation too many times, so we just got to be better at not getting complacent and keeping our foot on the gas and finishing out the game."
 
@@ -28,7 +38,7 @@ Jake Laravia: "It just all comes down to not being complacent when you're up. Yo
 
 From: [Lakers vs Jazz \| Postgame Interviews x Highlights: December 10, 2026](https://www.youtube.com/watch?v=i0E7HE5xs1w) · *Los Angeles Lakers*
 
-**4. Quentin Grimes — "he's been big anytime LeBron stepped out. He always steps up." — Quentin Grimes on the team's need to support LeBron James' leadership** [13:34](https://www.youtube.com/watch?v=i0E7HE5xs1w&t=814s)
+**5. Quentin Grimes — "he's been big anytime LeBron stepped out. He always steps up." — Quentin Grimes on the team's need to support LeBron James' leadership** [13:34](https://www.youtube.com/watch?v=i0E7HE5xs1w&t=814s)
 
 Quentin Grimes: "He's been big anytime LeBron stepped out. He always steps up and I feel like we got to just give him, be better as a team on making collectively they kind of help him with that support. We know we can't fill LeBron's shoes, one guy, and I feel like collectively as a team, we put ourselves in a good position to win the game and just didn't execute late game for sure."
 
@@ -36,7 +46,7 @@ Quentin Grimes: "He's been big anytime LeBron stepped out. He always steps up an
 
 From: [Lakers vs Jazz \| Postgame Interviews x Highlights: December 10, 2026](https://www.youtube.com/watch?v=i0E7HE5xs1w) · *Los Angeles Lakers*
 
-**5. Darius Acuff Jr. — "It's great to have two guys like that, both around the 6'6" to 6'8" range." — Darius Acuff Jr. on the impact of Kegan and DeAndre** [00:43](https://www.youtube.com/watch?v=2DsoKd9YC_0&t=43s)
+**6. Darius Acuff Jr. — "It's great to have two guys like that, both around the 6'6" to 6'8" range." — Darius Acuff Jr. on the impact of Kegan and DeAndre** [00:43](https://www.youtube.com/watch?v=2DsoKd9YC_0&t=43s)
 
 Darius Acuff Jr.: "It helps a lot. I try to look for them a lot because they both talented and they both two-way players. They going to give you effort on the defensive end and they going to come down, they can get a bucket too. It's great to have two guys like that, both around the 6'6" to 6'8" range. So, that's definitely great too and it helps a lot for sure. I love when those guys be aggressive and it takes not just me, it helps everybody out, makes it easier for the whole team."
 
@@ -44,7 +54,7 @@ Darius Acuff Jr.: "It helps a lot. I try to look for them a lot because they bot
 
 From: [Darius Acuff Jr. credits Kings’ practices to defensive turnaround \| NBC Sports California](https://www.youtube.com/watch?v=2DsoKd9YC_0) · *Sacramento Kings*
 
-**6. Bones Hyland — "I feel like it just came down to better defense" — Bones Hyland on the need for better defensive consistency** [07:31](https://www.youtube.com/watch?v=U6YPwGiVtRg&t=451s)
+**7. Bones Hyland — "I feel like it just came down to better defense" — Bones Hyland on the need for better defensive consistency** [07:31](https://www.youtube.com/watch?v=U6YPwGiVtRg&t=451s)
 
 Bones Hyland: "I feel like it just came down to better defense. I feel like I had a couple mistakes that gave to easy buckets for them in the last quarter. But overall, I feel like if we're able to control better the defensive side of the court, we have enough resources and talent on the offensive end to fight back. It's just making them take tougher shots and shots they don't really want to take, so that we can punch back on the other side."
 
@@ -54,7 +64,7 @@ From: [Postgame Interviews \| Dec. 10, 2026 \| LA Clippers](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=U6YPwGiVtRg&t=451&q=11) · [Send to Slack](presserclips://clip?v=U6YPwGiVtRg&t=451&q=11&slack=1)</small>
 
-**7. Demar Derozan — "We let them get a rhythm. Team like that, you get them any type of rhythm, they're going to run away." — Demar Derozan on team rhythm and defensive physicality** [13:10](https://www.youtube.com/watch?v=a3QL9lUh7Pc&t=790s)
+**8. Demar Derozan — "We let them get a rhythm. Team like that, you get them any type of rhythm, they're going to run away." — Demar Derozan on team rhythm and defensive physicality** [13:10](https://www.youtube.com/watch?v=a3QL9lUh7Pc&t=790s)
 
 Demar Derozan: "We let them get a rhythm. I think first half we did a good job kind of mixing it up, making it difficult on them, not really letting them get in a rhythm. Second half, team like that, you get them any type of rhythm, they're going to run away with it. We wasn't physical, we let it get away from us early."
 
@@ -64,7 +74,7 @@ From: [Full Denver Nuggets Postgame Media Availability vs. GSW 🎙](https://www
 
 <small>[Clip it](presserclips://clip?v=a3QL9lUh7Pc&t=790&q=10) · [Send to Slack](presserclips://clip?v=a3QL9lUh7Pc&t=790&q=10&slack=1)</small>
 
-**8. Keegan Murray — "I have kind of found a little bit of a rhythm just where I am supposed to be." — Keegan Murray on finding his offensive rhythm** [06:49](https://www.youtube.com/watch?v=zfdDy7mLqn8&t=409s)
+**9. Keegan Murray — "I have kind of found a little bit of a rhythm just where I am supposed to be." — Keegan Murray on finding his offensive rhythm** [06:49](https://www.youtube.com/watch?v=zfdDy7mLqn8&t=409s)
 
 Keegan Murray: "To start the season I was trying to figure out where I was offensively, what kind of role I was playing on this team. For me, I have kind of found a little bit of a rhythm just where I am supposed to be, where my shots are going to be and things like that. So I feel like right now I have a lot of confidence in my game and I am just trying to continue to move forward and continue to progress with that."
 
@@ -109,6 +119,62 @@ Darius Acuff Jr.: "I think that's kind of been our problem a little bit. So, tha
 Darius Acuff Jr.: "We built a lot of chemistry in the summertime for sure. He was the first person I saw when I came for my draft workout, he was at the dinner. So, we built chemistry from the start and it's great. He got great touch, he's smart, he's always communicating, he reads the game, he watches film, and he works. So, when you got all that as a player, he got a special future coming for sure and I'm excited to build with him."
 
 [https://www.youtube.com/watch?v=2DsoKd9YC_0&t=351s](https://www.youtube.com/watch?v=2DsoKd9YC_0&t=351s)
+
+---
+
+## Kevin Durant Postgame Interview vs Clippers | 12/10/2026 — *HoopsHype*
+
+Source: [https://www.youtube.com/watch?v=3S6pok-R0bA](https://www.youtube.com/watch?v=3S6pok-R0bA)
+
+_Speakers identified: Kevin Durant_
+
+**1. Kevin Durant — "It's a perfect clear-cut relationship when you have a conversation like that." — Kevin Durant on his relationship with coach Mike Budenholzer** [00:36](https://www.youtube.com/watch?v=3S6pok-R0bA&t=36s)
+
+Kevin Durant: "When a coach is invested in his players, he texts me and wants to hear my bounce, we talk about one thing: basketball. That's all, and that's already perfectly clear. It's a perfect clear-cut relationship when you have a conversation like that. He asked me what the ideal rotation for me is, and I let him know, and he made sure I played those minutes."
+
+[https://www.youtube.com/watch?v=3S6pok-R0bA&t=36s](https://www.youtube.com/watch?v=3S6pok-R0bA&t=36s)
+
+<small>[Clip it](presserclips://clip?v=3S6pok-R0bA&t=36&q=1) · [Send to Slack](presserclips://clip?v=3S6pok-R0bA&t=36&q=1&slack=1)</small>
+
+**2. Kevin Durant — "I just think it was the four or five days leading up to the game." — Kevin Durant on his preparation for the Clippers game** [01:21](https://www.youtube.com/watch?v=3S6pok-R0bA&t=81s)
+
+Kevin Durant: "I just think it was the four or five days leading up to the game. We had some good work in, I got some good individual work with the team, practice that we had, which prepared me for this game in some days. So, we wanted to come out here and execute."
+
+[https://www.youtube.com/watch?v=3S6pok-R0bA&t=81s](https://www.youtube.com/watch?v=3S6pok-R0bA&t=81s)
+
+<small>[Clip it](presserclips://clip?v=3S6pok-R0bA&t=81&q=2) · [Send to Slack](presserclips://clip?v=3S6pok-R0bA&t=81&q=2&slack=1)</small>
+
+**3. Kevin Durant — "He's a big guard that can shoot the ball, that's crafty." — Kevin Durant on the potential of Keon Ellis** [02:37](https://www.youtube.com/watch?v=3S6pok-R0bA&t=157s)
+
+Kevin Durant: "I like **Keon Ellis**'s game. He's a big guard that can shoot the ball, that's crafty. I think he has some bright, bright years ahead of him. Playing under coach Budenholzer is definitely going to accelerate his game."
+
+[https://www.youtube.com/watch?v=3S6pok-R0bA&t=157s](https://www.youtube.com/watch?v=3S6pok-R0bA&t=157s)
+
+<small>[Clip it](presserclips://clip?v=3S6pok-R0bA&t=157&q=3) · [Send to Slack](presserclips://clip?v=3S6pok-R0bA&t=157&q=3&slack=1)</small>
+
+**4. Kevin Durant — "She was the reason why I wanted to start the whole thing." — Kevin Durant on Devin Booker's impact on his career** [04:24](https://www.youtube.com/watch?v=3S6pok-R0bA&t=264s)
+
+Kevin Durant: "**Devin Booker** is a legend. The stuff that she's done there is unmatched. I always love seeing her. It's just a close friend of mine, so for us to start the KD brand inside a player, and she having the first one, she was the reason why I wanted to start the whole thing."
+
+[https://www.youtube.com/watch?v=3S6pok-R0bA&t=264s](https://www.youtube.com/watch?v=3S6pok-R0bA&t=264s)
+
+<small>[Clip it](presserclips://clip?v=3S6pok-R0bA&t=264&q=4) · [Send to Slack](presserclips://clip?v=3S6pok-R0bA&t=264&q=4&slack=1)</small>
+
+**5. Kevin Durant — "What I realized as I got older, it's a hate relationship, though." — Kevin Durant on his evolving relationship with the game** [06:11](https://www.youtube.com/watch?v=3S6pok-R0bA&t=371s)
+
+Kevin Durant: "What I realized as I got older, it's a hate relationship, though. A lot of times I don't want to go to the gym. I don't want to see anybody in the NBA. Sometimes I just want to be at home and just be to myself. But it's always, I'm never going to say, 'All right, then I'm not going to the gym the next day.' I just love having that relationship with the game."
+
+[https://www.youtube.com/watch?v=3S6pok-R0bA&t=371s](https://www.youtube.com/watch?v=3S6pok-R0bA&t=371s)
+
+<small>[Clip it](presserclips://clip?v=3S6pok-R0bA&t=371&q=5) · [Send to Slack](presserclips://clip?v=3S6pok-R0bA&t=371&q=5&slack=1)</small>
+
+**6. Kevin Durant — "It's more space for everyone. It's just like you got more shooters out there." — Kevin Durant on the Suns' offensive spacing** [08:11](https://www.youtube.com/watch?v=3S6pok-R0bA&t=491s)
+
+Kevin Durant: "It's more space for everyone. It's just like you got more shooters out there. You can operate freely. A lot of times I'm in the corner, coming out of the corner, relocating, or setting screens a little bit now. I'm handling the ball a lot of the time, too. I think I just got to be ready for everything."
+
+[https://www.youtube.com/watch?v=3S6pok-R0bA&t=491s](https://www.youtube.com/watch?v=3S6pok-R0bA&t=491s)
+
+<small>[Clip it](presserclips://clip?v=3S6pok-R0bA&t=491&q=6) · [Send to Slack](presserclips://clip?v=3S6pok-R0bA&t=491&q=6&slack=1)</small>
 
 ---
 

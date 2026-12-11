@@ -1,0 +1,210 @@
+{
+  "video_title": "Kevin Durant Postgame Interview vs Clippers | 12/10/2026",
+  "speakers_seen": [
+    "Kevin Durant"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kevin Durant",
+      "timestamp": "00:36",
+      "summary_phrase": "Kevin Durant on his relationship with coach Mike Budenholzer",
+      "names_mentioned": [
+        "Mike Budenholzer"
+      ],
+      "excerpt": "It's a perfect clear-cut relationship when you have a conversation like that.",
+      "quote": "When a coach is invested in his players, he texts me and wants to hear my bounce, we talk about one thing: basketball. That's all, and that's already perfectly clear. It's a perfect clear-cut relationship when you have a conversation like that. He asked me what the ideal rotation for me is, and I let him know, and he made sure I played those minutes.",
+      "text_blocks": [],
+      "start_seconds": 36,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Kevin Durant on his relationship with Mike Budenholzer: He asked me what the ideal rotation for me is, and I let him know, and he made sure I played those minutes.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike Budenholzer"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kevin Durant discusses his professional relationship and communication with head coach Mike Budenholzer regarding rotations.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kevin Durant",
+      "timestamp": "01:21",
+      "summary_phrase": "Kevin Durant on his preparation for the Clippers game",
+      "names_mentioned": [],
+      "excerpt": "I just think it was the four or five days leading up to the game.",
+      "quote": "I just think it was the four or five days leading up to the game. We had some good work in, I got some good individual work with the team, practice that we had, which prepared me for this game in some days. So, we wanted to come out here and execute.",
+      "text_blocks": [],
+      "start_seconds": 81,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Kevin Durant on the preparation leading into the Clippers game: We had some good work in, I got some good individual work with the team, practice that we had, which prepared me for this game.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Kevin Durant explains how recent practice sessions helped him prepare for the game against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kevin Durant",
+      "timestamp": "02:37",
+      "summary_phrase": "Kevin Durant on the potential of Keon Ellis",
+      "names_mentioned": [
+        "Keon Ellis"
+      ],
+      "excerpt": "He's a big guard that can shoot the ball, that's crafty.",
+      "quote": "I like Keon Ellis's game. He's a big guard that can shoot the ball, that's crafty. I think he has some bright, bright years ahead of him. Playing under coach Budenholzer is definitely going to accelerate his game.",
+      "text_blocks": [],
+      "start_seconds": 157,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Kevin Durant is a fan of Keon Ellis: I think he has some bright, bright years ahead of him. Playing under coach Budenholzer is definitely going to accelerate his game.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Keon Ellis",
+          "Mike Budenholzer"
+        ],
+        "teams": [
+          "PHX",
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Durant shares his positive assessment of Keon Ellis and his potential development under coach Budenholzer.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kevin Durant",
+      "timestamp": "04:24",
+      "summary_phrase": "Kevin Durant on Devin Booker's impact on his career",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "She was the reason why I wanted to start the whole thing.",
+      "quote": "Devin Booker is a legend. The stuff that she's done there is unmatched. I always love seeing her. It's just a close friend of mine, so for us to start the KD brand inside a player, and she having the first one, she was the reason why I wanted to start the whole thing.",
+      "text_blocks": [],
+      "start_seconds": 264,
+      "end_seconds": 285,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Kevin Durant calls Devin Booker a legend and credits her as the reason he started the KD brand: The stuff that she has done there is unmatched. She was the reason why I wanted to start the whole thing.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Durant reflects on his friendship with Devin Booker and their collaboration on the KD brand.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kevin Durant",
+      "timestamp": "06:11",
+      "summary_phrase": "Kevin Durant on his evolving relationship with the game",
+      "names_mentioned": [],
+      "excerpt": "What I realized as I got older, it's a hate relationship, though.",
+      "quote": "What I realized as I got older, it's a hate relationship, though. A lot of times I don't want to go to the gym. I don't want to see anybody in the NBA. Sometimes I just want to be at home and just be to myself. But it's always, I'm never going to say, 'All right, then I'm not going to the gym the next day.' I just love having that relationship with the game.",
+      "text_blocks": [],
+      "start_seconds": 371,
+      "end_seconds": 400,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 9,
+      "social_post": "Kevin Durant on his evolving relationship with basketball: A lot of times I do not want to go to the gym. I do not want to see anybody in the NBA. Sometimes I just want to be at home and just be to myself.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Kevin Durant describes his evolving personal feelings toward the daily grind of basketball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kevin Durant",
+      "timestamp": "08:11",
+      "summary_phrase": "Kevin Durant on the Suns' offensive spacing",
+      "names_mentioned": [],
+      "excerpt": "It's more space for everyone. It's just like you got more shooters out there.",
+      "quote": "It's more space for everyone. It's just like you got more shooters out there. You can operate freely. A lot of times I'm in the corner, coming out of the corner, relocating, or setting screens a little bit now. I'm handling the ball a lot of the time, too. I think I just got to be ready for everything.",
+      "text_blocks": [],
+      "start_seconds": 491,
+      "end_seconds": 514,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kevin Durant on the Suns offensive spacing: It is more space for everyone. You can operate freely. A lot of times I am in the corner, coming out of the corner, relocating, or setting screens a little bit now.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Kevin Durant explains how the team's offensive spacing allows him to operate in different roles on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "3S6pok-R0bA",
+  "url": "https://www.youtube.com/watch?v=3S6pok-R0bA",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-11T09:47:40Z",
+  "duration_seconds": 631,
+  "processed_at": "2026-12-11T09:48:34Z",
+  "run_id": "2026-12-11-overnight",
+  "is_one_off": false
+}
