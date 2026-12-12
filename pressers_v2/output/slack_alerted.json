@@ -3156,5 +3156,38 @@
    "slot_date": "2026-12-01"
   }
  },
- "pending": {}
+ "pending": {
+  "SWf1_ccJabQ": {
+   "channel": "Boston Celtics",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-12",
+   "is_one_off": false,
+   "queued_at": "2026-12-12T07:56:04Z",
+   "run_id": "2026-12-12-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-12",
+   "speaker": "Jayson Tatum",
+   "title": "Jayson Tatum We Only Hang Championship Banners in Boston | Celtics NBA Cup Postgame Interview",
+   "top_quote": "I remember we traveled here on Christmas last year, and that morning when the team was at shootaround, me and three or four other coaches, Brad Stevens, came over here. I went through my rehab in the weight room and worked out on the court. I remember it was one of my first days going up and down, and I remember after how tired I was. I remember going back to my room and feeling a little defeated. I felt so far away. It was one of those tough days of rehab. Fast forward 12 months later, in this environment, this atmosphere, back playing, playing for a Cup championship, winning the MVP, it's really a full circle moment.",
+   "video_id": "SWf1_ccJabQ"
+  },
+  "oKIhh04JZnI": {
+   "channel": "Boston Celtics",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-12",
+   "is_one_off": false,
+   "queued_at": "2026-12-12T07:56:04Z",
+   "run_id": "2026-12-12-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-12",
+   "speaker": "Joe Mazzulla",
+   "title": "Joe Mazzulla on If He Cares About Winning the NBA Cup | Celtics Postgame Interview",
+   "top_quote": "The most important thing is the margins. We played really good disciplined basketball. At the end of the day, regardless of what type of game it is, there's a ton of talent on the floor, playing against other great coaches, other great players, a great team, the best teams in the league. You got to bring it regardless of what type of game it is. The guys brought it on the margins, kept them off the free throw line better than we did last time, didn't turn the ball over, and got more offensive rebounds and a ton more shots. When you have the type of talent on the floor, you got to rise to the occasion and bring the best out of you.",
+   "video_id": "oKIhh04JZnI"
+  }
+ }
 }
