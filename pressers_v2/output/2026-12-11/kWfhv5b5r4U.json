@@ -1,0 +1,64 @@
+{
+  "video_title": "Kevin Durant on his love-hate relationship with the daily grind of basketball",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Kevin Durant"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kevin Durant",
+      "speakers": [
+        "Unidentified speaker",
+        "Kevin Durant"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Kevin Durant on maintaining his love for the game of basketball",
+      "names_mentioned": [
+        "Kevin Durant"
+      ],
+      "excerpt": "What I realized as I got older is a hate relationship though. Sometimes I don't want to go",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Kevin, as you get older, talk about when you think about retirement, still having that love for the game, coming to practice every day. Do you still have that same level of joy that you did at day one? How are you still keeping that level of joy?"
+        },
+        {
+          "speaker": "Kevin Durant",
+          "text": "Yeah, of course I got that love. What I realized as I got older is a hate relationship though. Sometimes I don't want to go to the gym. Sometimes I don't want to see anybody in the NBA. Sometimes I just want to be at home and just be to myself. But it's always, I'm never going to say, 'All right, then I'm not going to the gym the next day.' I just love having a relationship with the game. Those days when I do show up and don't feel good about myself are usually the best days. When I complete my workout, complete my day, I just feel better about myself. What we're doing is just good for the soul, just good for you as a human being to get up and do what you love. I think that'll keep you going regardless. I just try to do what I love as much as I can."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 8,
+      "social_post": "Kevin Durant admits he has a love hate relationship with the daily grind of basketball saying sometimes I do not want to see anybody in the NBA but showing up on the days he does not feel like it is what keeps him going",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Kevin Durant discusses his evolving relationship with the daily grind of basketball and maintaining his love for the game as he gets older.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "kWfhv5b5r4U",
+  "url": "https://www.youtube.com/watch?v=kWfhv5b5r4U",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-11T18:48:25Z",
+  "duration_seconds": 64,
+  "processed_at": "2026-12-12T07:04:32Z",
+  "run_id": "2026-12-12T0703Z-14utc",
+  "is_one_off": false
+}

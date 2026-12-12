@@ -1,0 +1,228 @@
+{
+  "video_title": "Neemias Queta Postgame Interview  Celtics Win NBA Cup Championship",
+  "speakers_seen": [
+    "Neemias Queta",
+    "Unidentified reporter"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Neemias Queta",
+      "speakers": [
+        "Unidentified reporter",
+        "Neemias Queta"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Neemias Queta on team chemistry and shared championship goals",
+      "names_mentioned": [],
+      "excerpt": "I think that just made us more connected and more focused on the same goal.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "I think that just made us more connected and more focused on the same goal."
+        },
+        {
+          "speaker": "Neemias Queta",
+          "text": "Yeah, I think that just made us more connected and more focused on the same goal."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 12,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Neemias Queta says the NBA Cup run helped the Celtics become more connected and focused on their shared goals.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Neemias Queta discusses how the team became more connected and focused during the NBA Cup tournament.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Neemias Queta",
+      "speakers": [
+        "Unidentified reporter",
+        "Neemias Queta"
+      ],
+      "timestamp": "00:06",
+      "summary_phrase": "Neemias Queta on financial planning after winning the NBA Cup",
+      "names_mentioned": [],
+      "excerpt": "We are definitely investing, maybe a car. My family going to enjoy it too.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You guys did that. What are your plans for the prize money?"
+        },
+        {
+          "speaker": "Neemias Queta",
+          "text": "A lot of things. A lot of things. We are definitely investing, maybe a car. My family going to enjoy it too, but definitely going to get a new car."
+        }
+      ],
+      "start_seconds": 6,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Neemias Queta has his eyes on a new car after winning the NBA Cup prize money. He says he is definitely investing and making sure his family enjoys it too.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Neemias Queta answers a reporter's question about his plans for the prize money earned from winning the NBA Cup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Neemias Queta",
+      "speakers": [
+        "Unidentified reporter",
+        "Neemias Queta"
+      ],
+      "timestamp": "00:50",
+      "summary_phrase": "Neemias Queta on the atmosphere of the NBA Cup tournament",
+      "names_mentioned": [],
+      "excerpt": "It kind of reminded me of the college days, very nice atmosphere.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What was it like just playing the game in this arena? How do you feel about the atmosphere?"
+        },
+        {
+          "speaker": "Neemias Queta",
+          "text": "I think it was really cool. It kind of reminded me of the college days, very nice atmosphere. Somewhat of a Europe atmosphere as well, where you play early and like European competition as well. Fans were really dialed in from the beginning, and I think that translated for us players on the court. I think we played with more energy, and that helped us, that energized us."
+        }
+      ],
+      "start_seconds": 50,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Neemias Queta says the NBA Cup atmosphere reminded him of his college days and European competition, noting that the energy from the fans helped the team on the court.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Neemias Queta describes the atmosphere of the NBA Cup championship game and how it energized the players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Neemias Queta",
+      "speakers": [
+        "Unidentified reporter",
+        "Neemias Queta"
+      ],
+      "timestamp": "01:23",
+      "summary_phrase": "Neemias Queta on the responsibility of playing for the Celtics",
+      "names_mentioned": [],
+      "excerpt": "Having this much responsibility and expectation is a blessing.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "This franchise just knows how to get things done. So how do you feel about just being part of it and winning another championship?"
+        },
+        {
+          "speaker": "Neemias Queta",
+          "text": "I think it's just demanding, but in a good way. Having this much responsibility and expectation is a blessing, and not everybody can live with this type of expectations or standards, or whatever you want to call it. But this is what the Boston Celtics do, and we really embody it, and we're just trying to win every time we step on the court."
+        }
+      ],
+      "start_seconds": 83,
+      "end_seconds": 117,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Neemias Queta on the pressure of playing for the Celtics: Having this much responsibility and expectation is a blessing and not everybody can live with this type of standards.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Neemias Queta reflects on the high standards and expectations of playing for the Boston Celtics organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Neemias Queta",
+      "speakers": [
+        "Unidentified reporter",
+        "Neemias Queta"
+      ],
+      "timestamp": "02:00",
+      "summary_phrase": "Neemias Queta on Brad Stevens winning a championship",
+      "names_mentioned": [
+        "Brad Stevens"
+      ],
+      "excerpt": "I don't think anybody's happier than him right now.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How happy do you feel for Brad? I mean, he finally got a champion in here."
+        },
+        {
+          "speaker": "Neemias Queta",
+          "text": "I'm excited for him, especially at his alma mater in Indiana at home too. So, I don't think anybody's happier than him right now, and definitely happy that we can provide this for him."
+        }
+      ],
+      "start_seconds": 120,
+      "end_seconds": 139,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Neemias Queta is happy the Celtics could deliver a championship for Brad Stevens, especially with the game being played at his alma mater in Indiana.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brad Stevens"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Neemias Queta expresses his happiness for Brad Stevens winning a championship in his home state of Indiana.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "DP9hNtpZuvw",
+  "url": "https://www.youtube.com/watch?v=DP9hNtpZuvw",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-12T05:28:02Z",
+  "duration_seconds": 164,
+  "processed_at": "2026-12-12T07:04:17Z",
+  "run_id": "2026-12-12T0703Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

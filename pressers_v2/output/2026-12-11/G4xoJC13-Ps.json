@@ -1,0 +1,158 @@
+{
+  "video_title": "Keyonte George talks about his mindset, win vs. Lakers last night",
+  "speakers_seen": [
+    "Keyonte George"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Keyonte George",
+      "timestamp": "00:11",
+      "summary_phrase": "Keyonte George on his preparation for clutch game moments",
+      "names_mentioned": [
+        "Craig"
+      ],
+      "excerpt": "I'm just being prepared for the moment before the moment even comes.",
+      "quote": "I just try to breathe through it all. Talk to Craig, we do a lot of work, and I'm just being prepared for the moment before the moment even comes. I've said it last night, it's just about Will has prepared me for so many different moments, whether we were down 20 with five minutes to go or the same situation we were in last night. There's been plenty of times where I think it was my second year where we was in Chicago or something like that, and I kind of got the same type of play and kind of played towards the sideline and I got the same opportunity again two seasons later and was able to play to space. So, testament to Will, just continue to use different moments to teach, not just me but for everybody, and it felt good for the shot to go down.",
+      "verbatim_original_language": "",
+      "start_seconds": 11,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Keyonte George credits Will Hardy for his clutch preparation, noting how past teaching moments helped him execute against the Lakers: I am just being prepared for the moment before the moment even comes.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Will Hardy"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Keyonte George discusses how head coach Will Hardy prepares him for high-pressure game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Keyonte George",
+      "timestamp": "01:19",
+      "summary_phrase": "Keyonte George on balancing scoring and playmaking duties",
+      "names_mentioned": [
+        "Will"
+      ],
+      "excerpt": "Will is basically talking me through almost every read possible.",
+      "quote": "Just taking what's in front of me. Maybe there's two guys in front of me, understanding I got to get off the ball. And then as far as making the reads, Will is basically talking me through almost every read possible, coming off pick and roll or iso situations or if it's fast break. There's just been so many situations that Will has talked to me about to where now I could just go out there and trust it. It just felt like I was playing in a flow, just finding the open man, not trying to make the home run pass, and just letting the ball have energy.",
+      "verbatim_original_language": "",
+      "start_seconds": 79,
+      "end_seconds": 121,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Keyonte George on his playmaking evolution: Will Hardy is talking me through almost every read possible, so now I can just go out there and trust it.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Will Hardy"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Keyonte George explains how Will Hardy helps him make reads and balance scoring with playmaking.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Keyonte George",
+      "timestamp": "02:00",
+      "summary_phrase": "Keyonte George on the impact of Lauri Markkanen's return",
+      "names_mentioned": [
+        "Lauri"
+      ],
+      "excerpt": "He's just another powerhouse on our team that can raise the floor for our group.",
+      "quote": "It was phenomenal. Just the gravity that he has, obviously the shooting ability, and I feel like everybody in our league respects Lauri. So, it's just another powerhouse on our team that can raise the floor for our group. We've been watching Lauri work his way back into playing shape for the last couple of weeks now, and we're just excited that he's back out there and competing with us.",
+      "verbatim_original_language": "",
+      "start_seconds": 120,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Keyonte George on the return of Lauri Markkanen: It was phenomenal. Just the gravity that he has, obviously the shooting ability, and I feel like everybody in our league respects Lauri.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Lauri Markkanen"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Keyonte George comments on the impact of Lauri Markkanen returning to the lineup after his injury absence.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Keyonte George",
+      "timestamp": "02:31",
+      "summary_phrase": "Keyonte George on his close relationship with Lauri Markkanen",
+      "names_mentioned": [
+        "Lauri",
+        "Bug"
+      ],
+      "excerpt": "I don't know anybody else in the world that would have the utmost confidence in themselves.",
+      "quote": "Over time, you kind of start to learn somebody and it's just human nature that you'll naturally get close to a person. I've been with Lauri since I've been drafted, going to Finland twice now, going to his house, being in the sauna. We have a great relationship outside the four lines. So, when we were in that timeout and Bug had it going, Lauri had it going, I had it going somewhat, and for him to kind of look me in my eyes and kind of tell me like, when this ball finds you, you're going to make the shot. I obviously I have belief in myself, but when you have your peers and your teammates that you're around every day, and Lauri, he's a snake and he's saying that, I don't know anybody else in the world that would have the utmost confidence in themselves when they get to that moment. So, walking out on the floor, I was relaxed just because of the fact Lauri took the time to get outside himself almost and make sure that everybody was prepared for the moment.",
+      "verbatim_original_language": "",
+      "start_seconds": 151,
+      "end_seconds": 223,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 8,
+      "social_post": "Keyonte George shares how his bond with Lauri Markkanen goes beyond the court: I have been with Lauri since I have been drafted, going to Finland twice now, going to his house, being in the sauna.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Lauri Markkanen"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Keyonte George describes his personal relationship with Lauri Markkanen and the encouragement he received during a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "G4xoJC13-Ps",
+  "url": "https://www.youtube.com/watch?v=G4xoJC13-Ps",
+  "channel_team": "Utah Jazz",
+  "published": "2026-12-11T22:21:23Z",
+  "duration_seconds": 243,
+  "processed_at": "2026-12-12T07:04:35Z",
+  "run_id": "2026-12-12T0703Z-14utc",
+  "is_one_off": false
+}

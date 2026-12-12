@@ -1,0 +1,134 @@
+{
+  "video_title": "2 BIG Things To Know About NBA Expansion In Las Vegas & Seattle | Hoop Collective",
+  "speakers_seen": [
+    "Brian Windhorst",
+    "Tim McMahon"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Brian Windhorst",
+      "timestamp": "00:03",
+      "summary_phrase": "Nancy Walton Laurie and Bill Laurie to acquire Las Vegas expansion team",
+      "names_mentioned": [
+        "Nancy Walton Laurie",
+        "Bill Laurie"
+      ],
+      "excerpt": "The NBA expansion committee is recommending to owners the bid for the Las Vegas franchise",
+      "quote": "The NBA expansion committee is recommending to owners the bid for the Las Vegas franchise from Walmart heiress Nancy Walton Laurie and her husband Bill Laurie at $13 billion for the team and new arena, and it's expected to be approved soon. Shams is reporting $10.3 billion as the price. The expansion committee recommended them to the overall board, which means it'll be passed.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 10,
+      "social_score": 7,
+      "social_post": "Brian Windhorst reports the NBA expansion committee is recommending the Las Vegas bid from Nancy and Bill Laurie at a 13 billion dollar valuation for the team and arena. Approval is expected soon.",
+      "team": "NBA on ESPN"
+    },
+    {
+      "rank": 2,
+      "speaker": "Brian Windhorst",
+      "timestamp": "01:57",
+      "summary_phrase": "New Las Vegas expansion team likely to start in 2029-30 season",
+      "names_mentioned": [],
+      "excerpt": "This team will not start in 28. It's probably going to start in 29-30.",
+      "quote": "This team will not start in 28. It's probably going to start in 29-30. The league has taken a while to get this done and to build up a team for two years from now is probably too tight. So 28-29, that means there is not as much stress on some of the teams when it comes to the expansion draft. I think the teams can push off worrying about the expansion draft to what eight players they would take.",
+      "text_blocks": [],
+      "start_seconds": 117,
+      "end_seconds": 148,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "Brian Windhorst says the new Las Vegas expansion team is likely to start in the 2029-30 season rather than 2028-29, giving existing teams more time before the expansion draft.",
+      "team": "NBA on ESPN"
+    },
+    {
+      "rank": 3,
+      "speaker": "Brian Windhorst",
+      "timestamp": "03:34",
+      "summary_phrase": "Seattle expansion bid requires $7 billion valuation for approval",
+      "names_mentioned": [
+        "Samantha Holloway",
+        "Melinda French Gates",
+        "Bill Gates"
+      ],
+      "excerpt": "I had heard that the number that was needed in Seattle was 7 billion.",
+      "quote": "I had heard that the number that was needed in Seattle was 7 billion. Samantha Holloway, she is the daughter of the late Kraken owner Bonderman who passed away within the last couple of years, and she inherited the Seattle Kraken. She has led this ownership group that has included Melinda French Gates, Bill Gates's ex-wife. 7 billion is the number that they need to get to. I have heard that their bid has been below 7 billion and that if the NBA basically said, if you get to 7 billion, you'll get the recommendation for the team.",
+      "text_blocks": [],
+      "start_seconds": 214,
+      "end_seconds": 252,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "Brian Windhorst reports that the Seattle expansion bid led by Samantha Holloway is currently below the 7 billion dollar valuation the NBA is looking for to grant a recommendation.",
+      "team": "NBA on ESPN"
+    },
+    {
+      "rank": 4,
+      "speaker": "Brian Windhorst",
+      "timestamp": "04:59",
+      "summary_phrase": "Samantha Holloway's control of Climate Pledge Arena provides leverage",
+      "names_mentioned": [
+        "Samantha Holloway"
+      ],
+      "excerpt": "Samantha Holloway did something about a year ago that was very, very shrewd.",
+      "quote": "Samantha Holloway did something about a year ago that was very, very shrewd. She got the controlling rights, the majority control, majority ownership of Climate Pledge Arena there in Seattle. It was owned by several different entities. It was a decades-long saga getting that arena. Because she controls the arena, I was told that that gives her incredible leverage because she has no incentive to make a deal with a team that comes in that would be a non-her-owned Supersonics team and that you'd have to go do another arena.",
+      "text_blocks": [],
+      "start_seconds": 299,
+      "end_seconds": 334,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 6,
+      "social_post": "Brian Windhorst explains that Samantha Holloway has significant leverage in the Seattle expansion process because she secured majority ownership of Climate Pledge Arena.",
+      "team": "NBA on ESPN"
+    },
+    {
+      "rank": 5,
+      "speaker": "Brian Windhorst",
+      "timestamp": "06:14",
+      "summary_phrase": "Steve Ballmer's previous efforts to bring an NBA team to Seattle",
+      "names_mentioned": [
+        "Steve Ballmer"
+      ],
+      "excerpt": "Steve Ballmer, before he bought the Clippers, he was part of the group that was trying to get a team in Seattle.",
+      "quote": "Steve Ballmer, before he bought the Clippers, he was part of the group that was trying to get a team in Seattle and one of their big things was just getting real estate together. They spent years and years and years assembling real estate to try to figure out how to put an arena in downtown Seattle. They actually were going to get an arena, but David Stern didn't want them to move and Vivek Ranadive.",
+      "text_blocks": [],
+      "start_seconds": 374,
+      "end_seconds": 403,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Brian Windhorst recalls that Steve Ballmer spent years trying to assemble real estate for a Seattle arena before he eventually purchased the Clippers.",
+      "team": "NBA on ESPN"
+    },
+    {
+      "rank": 6,
+      "speaker": "Tim McMahon",
+      "timestamp": "06:40",
+      "summary_phrase": "Tim McMahon suggests naming Seattle team the LA Clippers of Inglewood",
+      "names_mentioned": [],
+      "excerpt": "I think that they should be called the LA Clippers of Inglewood.",
+      "quote": "I think that they should be called the LA Clippers of Inglewood.",
+      "text_blocks": [],
+      "start_seconds": 400,
+      "end_seconds": 405,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "Tim McMahon has a suggestion for the potential new Seattle team name: the LA Clippers of Inglewood.",
+      "team": "NBA on ESPN"
+    }
+  ],
+  "content_type": "podcast",
+  "content_type_source": "yt-quotes rotation",
+  "source": "hoopshype-yt-quotes",
+  "format": "ytq-1",
+  "video_id": "Q7UPYo41Dvg",
+  "url": "https://www.youtube.com/watch?v=Q7UPYo41Dvg",
+  "channel_team": "NBA on ESPN",
+  "published": "2026-12-11T17:00:38Z",
+  "duration_seconds": 524,
+  "processed_at": "2026-12-12T07:03:44Z",
+  "run_id": "2026-12-12T0703Z-14utc",
+  "is_one_off": false
+}

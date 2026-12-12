@@ -1,0 +1,179 @@
+{
+  "video_title": "Why Wemby Could BREAK Boston’s Three-Point Game",
+  "speakers_seen": [
+    "Allie Clifton",
+    "Kendrick Perkins",
+    "Channing Frye"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kendrick Perkins",
+      "speakers": [],
+      "timestamp": "00:12",
+      "summary_phrase": "Boston Celtics' championship experience makes them a legitimate title contender",
+      "names_mentioned": [],
+      "excerpt": "the Celtics are legitimate title contenders. Let's make that clear.",
+      "quote": "This is a huge moment to the non-believers of the Boston Celtics. I can admit I was wrong. I did not expect or overlook the Celtics and what they have in their locker room when it comes to championship experience. People say, oh, they shoot too many threes, I don't know if this is going to work. No, the Celtics are legitimate title contenders. Let's make that clear.",
+      "verbatim_original_language": "",
+      "start_seconds": 12,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Kendrick Perkins admits he was wrong about the Celtics. He says they are legitimate title contenders and people need to stop doubting their championship experience.",
+      "team": "Road Trippin"
+    },
+    {
+      "rank": 2,
+      "speaker": "Kendrick Perkins",
+      "speakers": [],
+      "timestamp": "01:23",
+      "summary_phrase": "Jayson Tatum's dominance in the paint changes the Celtics' offensive identity",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "When Jayson Tatum plays like he's 6'9\" and 6'10\", like dominant, attacking the paint, they're a completely different ball club.",
+      "quote": "When Jayson Tatum plays like he's 6'9\" and 6'10\", like dominant, attacking the paint, rather than playing like sometimes he's 6'3\", they're a completely different ball club.",
+      "verbatim_original_language": "",
+      "start_seconds": 83,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Kendrick Perkins says the Celtics are a completely different ball club when Jayson Tatum plays like a dominant force in the paint instead of settling for perimeter play.",
+      "team": "Road Trippin"
+    },
+    {
+      "rank": 3,
+      "speaker": "Channing Frye",
+      "speakers": [],
+      "timestamp": "03:42",
+      "summary_phrase": "San Antonio Spurs jump to title favorites with a win over Boston",
+      "names_mentioned": [],
+      "excerpt": "San Antonio wins this, and they, in my opinion, jump to the favorites.",
+      "quote": "Boston gets to prove that they're in the mix, that they're one of the teams. San Antonio wins this, and they, in my opinion, jump to the favorites. It doesn't matter, they jump to the favorites as far as we've looked at the history, we've looked at where San Antonio is trending.",
+      "verbatim_original_language": "",
+      "start_seconds": 222,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Channing Frye believes that if the Spurs beat the Celtics, San Antonio should immediately jump to title favorites based on their current trajectory.",
+      "team": "Road Trippin"
+    },
+    {
+      "rank": 4,
+      "speaker": "Channing Frye",
+      "speakers": [],
+      "timestamp": "05:20",
+      "summary_phrase": "Victor Wembanyama's unique defensive impact forces opponents to change their game plan",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "You can overdo your play in guarding the three-point line because you're sending people to that monster of Wemby.",
+      "quote": "This is where Wemby is special. You can overdo your play in guarding the three-point line because you're sending people to that monster of Wemby. So instead of me having to guard you a little bit and maybe get up a three, I can refuse a three-point shot for you and now you have to go drive to Wemby. So I think San Antonio is perfectly catered or perfectly built to offset what Boston can do because of Wemby, because of the defensive guards that San Antonio has.",
+      "verbatim_original_language": "",
+      "start_seconds": 320,
+      "end_seconds": 354,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Channing Frye argues the Spurs are built to stop the Celtics because Victor Wembanyama forces opponents to drive into a defensive monster rather than settling for threes.",
+      "team": "Road Trippin"
+    },
+    {
+      "rank": 5,
+      "speaker": "Kendrick Perkins",
+      "speakers": [
+        "Kendrick Perkins",
+        "Channing Frye"
+      ],
+      "timestamp": "07:05",
+      "summary_phrase": "Kendrick Perkins argues Victor Wembanyama needs to be physically challenged in the paint",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I'm talking about it's too many times that I'm watching him and he's running freely around the court.",
+      "text_blocks": [
+        {
+          "speaker": "Kendrick Perkins",
+          "text": "When we talk about touching somebody up, I ain't talking about flagrant fouls, I ain't talking about hard fouls. I'm talking about it's too many times that I'm watching him and he's running freely around the court. Whether they want to pin downs, whether it's pick and pops, the rolls, the bumps are not hard enough. Even when he cross half court, Wemby by now has earned the respect of the league that when he crosses half court, he needs to be touched up."
+        },
+        {
+          "speaker": "Channing Frye",
+          "text": "But you got to understand, the defenders, they're looking at Wemby like this."
+        },
+        {
+          "speaker": "Kendrick Perkins",
+          "text": "It don't matter. Nobody is doing that to Wemby."
+        }
+      ],
+      "start_seconds": 425,
+      "end_seconds": 466,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Kendrick Perkins says Victor Wembanyama needs to be touched up more by defenders. He argues that teams are letting him run too freely and need to be more physical with him.",
+      "team": "Road Trippin"
+    },
+    {
+      "rank": 6,
+      "speaker": "Channing Frye",
+      "speakers": [],
+      "timestamp": "09:45",
+      "summary_phrase": "Victor Wembanyama's skill set makes him comparable to Kevin Durant",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "Kevin Durant",
+        "Shaquille O'Neal",
+        "Dwight Howard",
+        "Stephen Curry"
+      ],
+      "excerpt": "the more we see his game, we're looking at him as a 7'4\" Kevin Durant.",
+      "quote": "I would look at him and I think the more we see his game, we're looking at him as a 7'4\" Kevin Durant versus a Shaq, versus one a traditional Dwight Howard. I agree with what you're saying. It's like even Steph when he's running around, touch him up. That's what we hit him, not to hurt him, but just to throw him off his track to not let him run freely. So I get it. But if you look at Wemby and his physical build and his skill set all around the floor, the handle, when he was playing like Tappy away from the Memphis Grizzlies and got that ball and went back and dunked it, when you look at him, yes, you're going to be physical with Kevin Durant. Yes, you're going to be physical with Kevin Garnett. The guys that are slender builds. Now, to touch him up, yes, but they have so much skill, they have so much stuff. So you can't look at it like he's Dwight or Shaq because he's closer to Kevin Durant.",
+      "verbatim_original_language": "",
+      "start_seconds": 585,
+      "end_seconds": 654,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Channing Frye compares Victor Wembanyama to Kevin Durant rather than Shaq or Dwight Howard, noting that his slender build and skill set require a different defensive approach.",
+      "team": "Road Trippin"
+    },
+    {
+      "rank": 7,
+      "speaker": "Kendrick Perkins",
+      "speakers": [],
+      "timestamp": "11:15",
+      "summary_phrase": "New York Knicks' physicality was key to beating Victor Wembanyama last season",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "Jalen Brunson",
+        "Mitchell Robinson"
+      ],
+      "excerpt": "the Knicks won and beat Wemby in the Spurs last year because of their physicality.",
+      "quote": "The Knicks won and beat Wemby in the Spurs last year because of their physicality. We could pull up multiple clips of when Wemby was rolling out of the pick and roll, when Jalen Brunson, they were fucking nailing his ass out of the roll. That's why he got mad in that game. Mitchell Robinson, he was touching them up. Like Wemby shot 44% against Mitchell Robinson in the NBA Finals because he was just weighing on him.",
+      "verbatim_original_language": "",
+      "start_seconds": 675,
+      "end_seconds": 705,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "Kendrick Perkins points to the Knicks as the blueprint for stopping Wembanyama, citing their extreme physicality against him last season as the key to success.",
+      "team": "Road Trippin"
+    }
+  ],
+  "content_type": "podcast",
+  "content_type_source": "yt-quotes rotation",
+  "source": "hoopshype-yt-quotes",
+  "format": "ytq-1",
+  "video_id": "vovc8BU1Gak",
+  "url": "https://www.youtube.com/watch?v=vovc8BU1Gak",
+  "channel_team": "Road Trippin",
+  "published": "2026-12-11T17:00:15Z",
+  "duration_seconds": 760,
+  "processed_at": "2026-12-12T07:03:55Z",
+  "run_id": "2026-12-12T0703Z-14utc",
+  "is_one_off": false
+}

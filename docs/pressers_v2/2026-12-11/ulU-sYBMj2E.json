@@ -1,0 +1,137 @@
+{
+  "video_title": "Sam Hauser Postgame Interview  Celtics Win NBA Cup Championship",
+  "speakers_seen": [
+    "Sam Hauser"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Sam Hauser",
+      "timestamp": "00:16",
+      "summary_phrase": "Sam Hauser on the Celtics' recent turnaround and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "the losing portion of our season here kind of brought us closer together",
+      "quote": "I think the losing portion of our season here brought us closer together, and I think we have gotten better from it. I think it showed the last week or so, and we are just trying to keep building off that.",
+      "text_blocks": [],
+      "start_seconds": 16,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Sam Hauser says the Celtics recent losing stretch actually helped the team get closer and improve their chemistry on the floor.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Sam Hauser discusses how the team's recent losing streak helped improve their chemistry and performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Sam Hauser",
+      "timestamp": "00:43",
+      "summary_phrase": "Sam Hauser explains the importance of accountability within the Celtics",
+      "names_mentioned": [],
+      "excerpt": "It was just accountability across the board, everybody. Players holding each other accountable, coaches holding us accountable",
+      "quote": "It was just accountability across the board, everybody. Players holding each other accountable, coaches holding us accountable, us holding coaches accountable, understanding how good we can be and believing that.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Sam Hauser credits the Celtics recent success to accountability across the board, noting that players and coaches are holding each other to a higher standard.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Sam Hauser explains the importance of mutual accountability between players and coaches for the team's success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Sam Hauser",
+      "timestamp": "01:10",
+      "summary_phrase": "Sam Hauser on the team's belief in their championship potential",
+      "names_mentioned": [],
+      "excerpt": "we believe that we deserve to be here. We know that we are really good",
+      "quote": "We believe that we deserve to be here. We know that we are really good, and why not go win it?",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Sam Hauser on the Celtics mindset after winning the NBA Cup: We believe that we deserve to be here. We know that we are really good, and why not go win it?",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Sam Hauser expresses the team's confidence in their ability to win the championship.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Sam Hauser",
+      "timestamp": "02:32",
+      "summary_phrase": "Sam Hauser on the team's growth and learning process this season",
+      "names_mentioned": [],
+      "excerpt": "we went through that rough patch of learning what our weaknesses were and where we need to get better",
+      "quote": "Whenever you come into a new season with new players and a new team, you are just trying to figure out what is going to work, how it is going to work. The first 10 games or so of the season, we knew how good we can be, and then we went through that rough patch of learning what our weaknesses were and where we need to get better. I think we fixed that and played a lot of really good basketball this last week.",
+      "text_blocks": [],
+      "start_seconds": 152,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Sam Hauser reflects on the Celtics early season struggles, saying the team used that rough patch to identify weaknesses and learn how to play better basketball.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Sam Hauser reflects on the team's growth and learning process throughout the early part of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "ulU-sYBMj2E",
+  "url": "https://www.youtube.com/watch?v=ulU-sYBMj2E",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-12T05:23:16Z",
+  "duration_seconds": 186,
+  "processed_at": "2026-12-12T07:04:14Z",
+  "run_id": "2026-12-12T0703Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

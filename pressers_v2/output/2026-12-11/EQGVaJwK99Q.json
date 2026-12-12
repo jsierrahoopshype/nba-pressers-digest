@@ -1,0 +1,225 @@
+{
+  "video_title": "Dylan Harper on Spurs Performance in NBA Cup Championship Game",
+  "speakers_seen": [
+    "Dylan Harper",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dylan Harper",
+      "speakers": [
+        "Unidentified reporter",
+        "Dylan Harper"
+      ],
+      "timestamp": "00:01",
+      "summary_phrase": "Dylan Harper on playing through ankle injury in championship game",
+      "names_mentioned": [],
+      "excerpt": "I decided to play I kind of knew what the pain was going to be.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How much did the ankle hamper you?"
+        },
+        {
+          "speaker": "Dylan Harper",
+          "text": "Obviously it hurt but I decided to play I kind of knew what the pain was going to be. It was serviceable for what it did. I got through the game so it was good for the most part."
+        }
+      ],
+      "start_seconds": 1,
+      "end_seconds": 19,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 5,
+      "social_post": "Dylan Harper says he decided to play through his ankle injury during the NBA Cup Championship game. He noted the pain was serviceable enough to get through the game.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dylan Harper explains his decision to play through an ankle injury during the NBA Cup Championship game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dylan Harper",
+      "speakers": [
+        "Unidentified reporter",
+        "Dylan Harper"
+      ],
+      "timestamp": "00:23",
+      "summary_phrase": "Dylan Harper on lessons learned from NBA Cup Championship loss",
+      "names_mentioned": [],
+      "excerpt": "We didn't come out with the right intensity we were supposed to.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What was the most valuable lesson you guys learned tonight?"
+        },
+        {
+          "speaker": "Dylan Harper",
+          "text": "There is not taking that for granted. Obviously we didn't come out with the right intensity we were supposed to. They did and they kept it throughout the game. Obviously big on offensive rebounds. We got to clean up things on the offensive side when people throw different things at us but we will be better in December."
+        }
+      ],
+      "start_seconds": 23,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dylan Harper on the NBA Cup loss: We did not come out with the right intensity. We have to clean up things on the offensive side when teams throw different looks at us.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper reflects on the team's lack of intensity and areas for improvement following their loss in the NBA Cup Championship.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dylan Harper",
+      "speakers": [
+        "Unidentified reporter",
+        "Dylan Harper"
+      ],
+      "timestamp": "00:49",
+      "summary_phrase": "Dylan Harper on Celtics' aggressive ball screen defense",
+      "names_mentioned": [],
+      "excerpt": "Just going over rather than going under making us go to the paint.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "It seemed like the Celtics were super aggressive on those ball screens. Is there anything you saw differently in terms of how they approached defending those?"
+        },
+        {
+          "speaker": "Dylan Harper",
+          "text": "Yeah, just going over rather than going under, making us go to the paint, playing multiple shifts, making us play in crowds. That was probably the biggest difference from the last game."
+        }
+      ],
+      "start_seconds": 49,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dylan Harper breaks down the Celtics defense: They were going over screens rather than under, making us play in crowds and forcing us into the paint.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper discusses the defensive adjustments the Celtics made against the Spurs during ball screen situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dylan Harper",
+      "speakers": [
+        "Unidentified reporter",
+        "Dylan Harper"
+      ],
+      "timestamp": "01:08",
+      "summary_phrase": "Dylan Harper on dealing with injuries and next man up mentality",
+      "names_mentioned": [],
+      "excerpt": "Next man up, biggest thing. Obviously we have a pretty good stretch coming up.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How do you go forward dealing with losing two of your key rotation guys?"
+        },
+        {
+          "speaker": "Dylan Harper",
+          "text": "Next man up, biggest thing. Obviously we have a pretty good stretch coming up and the biggest thing for us is just next man up and just being together and connect as a group."
+        }
+      ],
+      "start_seconds": 68,
+      "end_seconds": 86,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "With two key rotation players out, Dylan Harper says the team is sticking to a next man up mentality to get through the upcoming stretch of games.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper addresses how the team plans to cope with the loss of two key rotation players due to injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dylan Harper",
+      "speakers": [
+        "Unidentified reporter",
+        "Dylan Harper"
+      ],
+      "timestamp": "01:32",
+      "summary_phrase": "Dylan Harper on handling the Spurs' road-heavy schedule",
+      "names_mentioned": [],
+      "excerpt": "When you are a team who made the finals last year, obviously you are going to get pretty good games.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "The schedule is going to be a bear, it is pretty road heavy. How do you deal with that?"
+        },
+        {
+          "speaker": "Dylan Harper",
+          "text": "It is the NBA. When you are a team who made the finals last year, obviously you are going to get pretty good games. I don't think it is anything that we can't handle. We just got to play one game at a time."
+        }
+      ],
+      "start_seconds": 92,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Dylan Harper on the Spurs road heavy schedule: It is the NBA. When you are a team that made the finals last year you are going to get good games. We just have to play one game at a time.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper comments on the team's ability to handle a difficult road-heavy schedule after their recent NBA Finals appearance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "EQGVaJwK99Q",
+  "url": "https://www.youtube.com/watch?v=EQGVaJwK99Q",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-12T04:46:38Z",
+  "duration_seconds": 113,
+  "processed_at": "2026-12-12T07:04:33Z",
+  "run_id": "2026-12-12T0703Z-14utc",
+  "is_one_off": false
+}

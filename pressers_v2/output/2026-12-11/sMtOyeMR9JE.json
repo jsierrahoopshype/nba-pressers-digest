@@ -1,0 +1,348 @@
+{
+  "video_title": "Mitchell Robinson Postgame Interview | Celtics Win NBA Cup Championship",
+  "speakers_seen": [
+    "Mitchell Robinson",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitchell Robinson",
+      "speakers": [
+        "Unidentified reporter",
+        "Mitchell Robinson"
+      ],
+      "timestamp": "00:52",
+      "summary_phrase": "Mitchell Robinson on the atmosphere in the NBA Cup final",
+      "names_mentioned": [],
+      "excerpt": "It felt like a lot more people. I think at T-Mobile, it was so like, base, like nobody",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How different was this experience?"
+        },
+        {
+          "speaker": "Mitchell Robinson",
+          "text": "It felt like a lot more people. I think at T-Mobile, it was so like, base, like nobody, nobody there. And like, you know, a lot of people can't just like, take a last-minute flight. This one, I felt like this was a lot better than how it was in Vegas, honestly, in my opinion."
+        }
+      ],
+      "start_seconds": 52,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Mitchell Robinson says the NBA Cup final atmosphere felt much better than last year in Vegas: It felt like a lot more people and it was louder",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mitchell Robinson discusses the atmosphere of the NBA Cup final compared to the previous year in Las Vegas.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitchell Robinson",
+      "speakers": [
+        "Unidentified reporter",
+        "Mitchell Robinson"
+      ],
+      "timestamp": "01:08",
+      "summary_phrase": "Mitchell Robinson on the team's focus for the next season",
+      "names_mentioned": [],
+      "excerpt": "I'm still working on conditioning, still getting better and just playing hard.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You already done it once, you can do it again. What are you focused on right now, man?"
+        },
+        {
+          "speaker": "Mitchell Robinson",
+          "text": "I'm still working on conditioning, still getting better and just playing hard."
+        }
+      ],
+      "start_seconds": 68,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mitchell Robinson on his current focus after the NBA Cup win: I am still working on conditioning, still getting better and just playing hard",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mitchell Robinson explains his current focus on conditioning and playing hard.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitchell Robinson",
+      "speakers": [
+        "Unidentified reporter",
+        "Mitchell Robinson"
+      ],
+      "timestamp": "01:52",
+      "summary_phrase": "Mitchell Robinson on being the first NBA Cup champion",
+      "names_mentioned": [],
+      "excerpt": "Being the first player in the whole NBA to do it, I don't know if you can beat that",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What's the resume like, just winning back-to-back, being the NBA Cup champion?"
+        },
+        {
+          "speaker": "Mitchell Robinson",
+          "text": "It's crazy. Being the first player in the whole NBA to do it, I don't know if you can beat that right now. But you know, to be able to do it and, you know, of course, we want a five-game winning streak right now, or something like that, and this just feels amazing."
+        }
+      ],
+      "start_seconds": 112,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Mitchell Robinson on being the first player to win back to back NBA Cups: It is crazy. I do not know if you can beat that right now",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mitchell Robinson reflects on the significance of winning the NBA Cup and the team's recent winning streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitchell Robinson",
+      "speakers": [
+        "Unidentified reporter",
+        "Mitchell Robinson"
+      ],
+      "timestamp": "02:30",
+      "summary_phrase": "Mitchell Robinson on the atmosphere in the arena",
+      "names_mentioned": [],
+      "excerpt": "The atmosphere was so awesome. I mean, you know, they had Spurs fans on one side, Celtics fans on one side.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What's it like just playing in this arena, just with like 18,000, 19,000 people, the best in the arena, but the best, you know, loud and the crowd, very intense?"
+        },
+        {
+          "speaker": "Mitchell Robinson",
+          "text": "It was cool. The atmosphere was so awesome. I mean, you know, they had Spurs fans on one side, Celtics fans on one side. That was cool, just to see that. And you know, being here versus Vegas last year, it felt like there was more energy, more, it was louder, and you know, it's always good."
+        }
+      ],
+      "start_seconds": 150,
+      "end_seconds": 183,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Mitchell Robinson on the atmosphere in the arena: It was cool. The atmosphere was so awesome. It felt like there was more energy and it was louder than Vegas",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitchell Robinson describes the intense atmosphere in the arena during the game against the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitchell Robinson",
+      "speakers": [
+        "Unidentified reporter",
+        "Mitchell Robinson"
+      ],
+      "timestamp": "03:04",
+      "summary_phrase": "Mitchell Robinson on the goal of winning three in a row",
+      "names_mentioned": [],
+      "excerpt": "That's a goal, to keep trying to win them and, you know, take them seriously.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Do you think you're going to maybe do three in a row?"
+        },
+        {
+          "speaker": "Mitchell Robinson",
+          "text": "That's a goal, to keep trying to win them and, you know, take them seriously. It felt just like a playoff game. Everybody wants to win these things, and you know, I just feel like that's something that, you know, people want to try to go for for next year."
+        }
+      ],
+      "start_seconds": 184,
+      "end_seconds": 208,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Mitchell Robinson says the goal is to win three NBA Cups in a row: It felt just like a playoff game. Everybody wants to win these things",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mitchell Robinson discusses the team's goal to continue taking the NBA Cup seriously in future seasons.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitchell Robinson",
+      "speakers": [
+        "Unidentified speaker",
+        "Mitchell Robinson"
+      ],
+      "timestamp": "03:32",
+      "summary_phrase": "Mitchell Robinson on the opponent's motivation",
+      "names_mentioned": [],
+      "excerpt": "He probably watched film, trying to learn, and stuff like that. That's what all players do.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Do you think the next time we win this year, he's probably going to have some like a real scare?"
+        },
+        {
+          "speaker": "Mitchell Robinson",
+          "text": "No, I wouldn't say that. He probably watched film, trying to learn, and stuff like that. That's what all players do. I mean, he is a great player, and you know, I just feel like he's, you know, he's going to try to up his game a little bit, so I got to do the same."
+        }
+      ],
+      "start_seconds": 212,
+      "end_seconds": 241,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Mitchell Robinson on facing opponents who want revenge: He is a great player and I just feel like he is going to try to up his game a little bit, so I got to do the same",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mitchell Robinson comments on how opponents study film and adjust their game after losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mitchell Robinson",
+      "speakers": [
+        "Unidentified reporter",
+        "Mitchell Robinson"
+      ],
+      "timestamp": "04:04",
+      "summary_phrase": "Mitchell Robinson on the importance of the last two weeks",
+      "names_mentioned": [],
+      "excerpt": "Dealing with COVID, and then, you know, coming back in and winning five straight, and this was huge for us.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How important was this experience for you the last two weeks here, getting yourself going, getting back in the mix and just feeling part of this?"
+        },
+        {
+          "speaker": "Mitchell Robinson",
+          "text": "I mean, dealing with COVID, and then, you know, coming back in and winning five straight, and this was, you know, this is huge for us. To bring one back to Boston, and stuff like that, so I mean, it just builds off this."
+        }
+      ],
+      "start_seconds": 244,
+      "end_seconds": 271,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitchell Robinson on returning from COVID to win five straight: This was huge for us. To bring one back to Boston, it just builds off this",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitchell Robinson reflects on returning to the team after dealing with COVID and the importance of the recent winning streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Mitchell Robinson",
+      "speakers": [
+        "Unidentified reporter",
+        "Mitchell Robinson"
+      ],
+      "timestamp": "04:26",
+      "summary_phrase": "Mitchell Robinson on the impact of winning with the team",
+      "names_mentioned": [],
+      "excerpt": "They motivated us. You know, everybody wants to win these things.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Winning with the Knicks, what did that do for you guys last year to carry you forward for the rest of the year?"
+        },
+        {
+          "speaker": "Mitchell Robinson",
+          "text": "They motivated us. You know, everybody wants to win these things. Some teams might act like they don't, or whatever when they lose or whatever, but everybody wants to win these. And stuff like that, so we, you know, build off that and we just kind of just, you know, stay focused with it."
+        }
+      ],
+      "start_seconds": 266,
+      "end_seconds": 289,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Mitchell Robinson on the motivation of the NBA Cup: Everybody wants to win these. Some teams might act like they do not, but we build off that and we just stay focused",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Mitchell Robinson discusses how winning the NBA Cup motivates the team for the remainder of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "sMtOyeMR9JE",
+  "url": "https://www.youtube.com/watch?v=sMtOyeMR9JE",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-12T05:29:34Z",
+  "duration_seconds": 289,
+  "processed_at": "2026-12-12T07:04:11Z",
+  "run_id": "2026-12-12T0703Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

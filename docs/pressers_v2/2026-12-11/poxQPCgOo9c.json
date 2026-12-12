@@ -1,0 +1,188 @@
+{
+  "video_title": "Mike Conley Postgame Interview | Celtics Win NBA Cup Championship",
+  "speakers_seen": [
+    "Mike Conley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Conley",
+      "timestamp": "00:13",
+      "summary_phrase": "Jayson Tatum's rebounding impact on the Celtics' championship win",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "When he's rebounding like that, I know he wants to win.",
+      "quote": "I thought Jayson Tatum, I talked about his rebounding today, he had 17 of them. When he's rebounding like that, I know he wants to win. Whether he's making shots or not, that's a sign that he's doing all the little things, and I'm just proud of the way that we came out and performed.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mike Conley on Jayson Tatum after his 17 rebound performance in the championship win: When he is rebounding like that I know he wants to win. Whether he is making shots or not that is a sign he is doing all the little things.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mike Conley discusses Jayson Tatum's rebounding performance during the Celtics' NBA Cup championship win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Conley",
+      "timestamp": "00:33",
+      "summary_phrase": "Al Horford's significant contribution to the Celtics' victory",
+      "names_mentioned": [
+        "Al Horford"
+      ],
+      "excerpt": "Obviously Al Horford was huge. We expect that from him in a way though.",
+      "quote": "Obviously Al Horford was huge. We expect that from him in a way though. Not every game will he have that many points, but his activity on the glass, getting offensive rebounds, creating extra possessions defensively, that's what we want him to be. And him making shots and doing all the other stuff is just awesome too, so just proud of the way he came out to play.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Conley on Al Horford after the Celtics win: His activity on the glass getting offensive rebounds and creating extra possessions defensively is what we want him to be.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Al Horford"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mike Conley praises Al Horford's contributions on the glass and overall impact during the championship game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Conley",
+      "timestamp": "01:21",
+      "summary_phrase": "Celtics' resilience and consistency during their recent losing streak",
+      "names_mentioned": [],
+      "excerpt": "During the losing streak we never got disconnected. It wasn't a situation where we don't go out.",
+      "quote": "Honestly it was the fact that during the losing streak we never got disconnected. It wasn't a situation where we don't go out to eat, or we don't come in and have fun during practice. It was still the same thing every day. Guys were still working hard, our defense stayed the same, we played hard defensively, we did our thing. The fact that our offense was just struggling was the problem, so I think that we knew that would come back around, and once I saw our mentality, I thought we were going to be fine.",
+      "text_blocks": [],
+      "start_seconds": 81,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Mike Conley on how the Celtics handled their recent losing streak: We never got disconnected. It was not a situation where we do not go out to eat or we do not have fun. Guys were still working hard and our defense stayed the same.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mike Conley reflects on how the team maintained their chemistry and work ethic during a recent losing streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Conley",
+      "timestamp": "01:56",
+      "summary_phrase": "Mike Conley on maintaining team identity during tough stretches",
+      "names_mentioned": [
+        "Payton Pritchard",
+        "Jayson Tatum",
+        "Kristaps Porzingis"
+      ],
+      "excerpt": "Payton Pritchard you're one of the best guards in the league, Jayson Tatum you're one of the best.",
+      "quote": "After those games we were just like, 'Man, guys just get out of your head, take a breath.' Payton Pritchard you're one of the best guards in the league, Jayson Tatum you're one of the best players in the league, Kristaps Porzingis we know who you are. Just remind yourself of who you are and just go out there and play.",
+      "text_blocks": [],
+      "start_seconds": 116,
+      "end_seconds": 139,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Mike Conley on his message to teammates during tough stretches: Guys just get out of your head take a breath. Payton Pritchard you are one of the best guards in the league Jayson Tatum you are one of the best players in the league.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Payton Pritchard",
+          "Jayson Tatum",
+          "Kristaps Porzingis"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mike Conley describes how he encouraged his teammates to stay confident and play their game during difficult stretches.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Conley",
+      "timestamp": "02:34",
+      "summary_phrase": "Mental toughness as a key characteristic of successful NBA teams",
+      "names_mentioned": [],
+      "excerpt": "I think the mental toughness side of it. I think in Memphis, Minnesota, Utah have had teams.",
+      "quote": "I think the mental toughness side of it. I think in Memphis, Minnesota, Utah have had teams that all were super mentally tough, and that kept us right there at the door. It kept us right there having opportunities every year, and this team exhibits that too, that we don't seem to let too many things bother us. We just continue to be at the door.",
+      "text_blocks": [],
+      "start_seconds": 154,
+      "end_seconds": 176,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Conley on what makes a successful team: The mental toughness side of it. This team exhibits that we do not seem to let too many things bother us. We just continue to be at the door.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "MEM",
+          "MIN",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Mike Conley compares the mental toughness of his current Celtics team to his previous teams in Memphis, Minnesota, and Utah.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "poxQPCgOo9c",
+  "url": "https://www.youtube.com/watch?v=poxQPCgOo9c",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-12T05:29:51Z",
+  "duration_seconds": 176,
+  "processed_at": "2026-12-12T07:04:04Z",
+  "run_id": "2026-12-12T0703Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

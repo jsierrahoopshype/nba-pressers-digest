@@ -1,0 +1,152 @@
+{
+  "video_title": "Paul George: I've Never Won ANYTHING | Celtics NBA Cup Postgame",
+  "speakers_seen": [
+    "Paul George"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Paul George",
+      "timestamp": "01:52",
+      "summary_phrase": "Paul George on the significance of winning the NBA Cup",
+      "names_mentioned": [],
+      "excerpt": "Quite frankly, I haven't really won anything, so this means a lot.",
+      "quote": "It means a lot. Quite frankly, I haven't really won anything, so this means a lot to have a goal and set forward and put everything I have, put everything into the pot, and see it pay off. I've been through a lot, the journey hasn't been easy, but I can only continue to be me, work as hard as I can. Just happy with this group, man. This is an amazing group to be a part of, and regardless of what the outcome was tonight, I've enjoyed every day playing with these guys, and that's honestly the honest truth.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 150,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Paul George on winning the NBA Cup: Quite frankly I have not really won anything so this means a lot to have a goal and put everything into the pot and see it pay off",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Paul George reflects on the personal significance of winning the NBA Cup after his team's victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Paul George",
+      "timestamp": "03:06",
+      "summary_phrase": "Paul George on the atmosphere of playing in Indiana",
+      "names_mentioned": [
+        "Brandon Rush",
+        "Roy Hibbert",
+        "Butler",
+        "Adam Silver"
+      ],
+      "excerpt": "Indiana is obviously one of the best places to play the game of basketball.",
+      "quote": "This was a lot of fun. It's funny, I was joking with the guys when we first got here, it was like, man, I miss college. The band playing on the rival and the student section atmosphere and feeling. So yeah, I thought this was a phenomenal venue. Indiana is obviously one of the best places to play the game of basketball. There is so much passion and love for the game here. This was great. Appreciate Butler for allowing this to happen, phenomenal job by Adam Silver for putting this on. This was fun, definitely was fun.",
+      "text_blocks": [],
+      "start_seconds": 186,
+      "end_seconds": 224,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Paul George says playing in Indiana for the NBA Cup felt like a college atmosphere and praised the passion for basketball in the state",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Paul George discusses the atmosphere of playing in Indiana and praises the venue and event organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Paul George",
+      "timestamp": "04:02",
+      "summary_phrase": "Paul George explains his guitar celebration gesture",
+      "names_mentioned": [
+        "Lance Stephenson"
+      ],
+      "excerpt": "That was a shout out to my indie running mate, Lance Stephenson.",
+      "quote": "That was a shout out to my indie running mate, Lance Stephenson. That was me stringing that guitar. That was an intentional nod to Lance. Shout out Born Ready.",
+      "text_blocks": [],
+      "start_seconds": 242,
+      "end_seconds": 253,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 8,
+      "social_post": "Paul George confirms his guitar celebration was an intentional nod to his former teammate Lance Stephenson: That was me stringing that guitar",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Lance Stephenson"
+        ],
+        "teams": [
+          "PHI",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Paul George explains that his guitar celebration gesture was a tribute to his former teammate Lance Stephenson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Paul George",
+      "timestamp": "04:35",
+      "summary_phrase": "Paul George on the special feeling of returning to Indiana",
+      "names_mentioned": [
+        "Brandon Rush",
+        "Roy Hibbert"
+      ],
+      "excerpt": "It was great to see a lot of guys I played with, big brothers of mine.",
+      "quote": "It was for sure different. I think really it was seeing a lot of the familiar faces. Like Brandon Rush was in the building, Roy Hibbert was in the building. So it was great to see a lot of guys I played with, big brothers of mine, and where it started for me. So it was definitely special to come here and win the NBA Cup where it all started. It had an extra edge to it for me.",
+      "text_blocks": [],
+      "start_seconds": 275,
+      "end_seconds": 305,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Paul George says winning the NBA Cup in Indiana where his career started had an extra edge to it especially with former teammates like Roy Hibbert and Brandon Rush in the building",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brandon Rush",
+          "Roy Hibbert"
+        ],
+        "teams": [
+          "PHI",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Paul George describes the special feeling of returning to Indiana and seeing former teammates in the building.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "_bChFBfA13Q",
+  "url": "https://www.youtube.com/watch?v=_bChFBfA13Q",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-12T05:29:31Z",
+  "duration_seconds": 326,
+  "processed_at": "2026-12-12T07:04:04Z",
+  "run_id": "2026-12-12T0703Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

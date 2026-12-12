@@ -1,0 +1,139 @@
+{
+  "video_title": "Mitch Johnson on Building Off of Spurs NBA Cup Tournament Run",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:28",
+      "summary_phrase": "Mitch Johnson on managing player health and team depth",
+      "names_mentioned": [],
+      "excerpt": "the only way some of these younger guys can continue to improve is to play",
+      "quote": "The season is a grind. There are certain parts of the schedule that always are more congested than others, so we will be mindful of everybody's health, whether that's how they're feeling in the moment or obviously long-term. We've talked for a while about our depth and wanting to continue to play guys, and the only way some of these younger guys can continue to improve is to play. I think we'll take it all into account when those decisions are made, but obviously we have a very congested schedule and we want to keep getting better and building out our depth.",
+      "text_blocks": [],
+      "start_seconds": 28,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says the Spurs will be mindful of player health during their congested schedule and will continue to prioritize playing younger guys to build depth.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson discusses how the team plans to manage player health and utilize their depth during a congested part of the schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:03",
+      "summary_phrase": "Mitch Johnson on the value of high-stakes competitive games",
+      "names_mentioned": [],
+      "excerpt": "there's a handful of games each year that, whether you play well or not, as a coach",
+      "quote": "There's a handful of games each year that, whether you play well or not, as a coach, you don't have to worry about motivating your guys or are they going to bring the intensity that night. I think obviously this game and these circumstances are very valid in being one of those games. When you're able to do that, you're also playing a team that's playing high-level basketball, or they wouldn't be here. It's a great opportunity to have a really competitive game, build on maybe what you think you've been doing well, and then also maybe expose some things that you know you have to continue to get better at.",
+      "text_blocks": [],
+      "start_seconds": 63,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on high stakes games like the NBA Cup: It is a great opportunity to have a competitive game and expose some things that you know you have to continue to get better at.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains the value of playing high-intensity games and using them to evaluate team performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:32",
+      "summary_phrase": "Mitch Johnson on the mental and physical toll of long seasons",
+      "names_mentioned": [],
+      "excerpt": "there's a mental and emotional component as well as the physical",
+      "quote": "It's a lot. I think we felt it at the start of camp, and I think we felt it at the very start of the season. There's a mental and emotional component as well as the physical. With that being said, there's no excuses or feeling sorry for ourselves. We want to play games and you want to play a lot of games. That means you're playing past April, and a lot of us who have been here have been in both spots. We're not complaining, and we remember when we were playing 82. It's just part of the deal being a professional, your habits and what goes into it before and after the game.",
+      "text_blocks": [],
+      "start_seconds": 152,
+      "end_seconds": 196,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the grind of the NBA season: There is a mental and emotional component as well as the physical but we are not complaining and we remember when we were playing 82 games.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on the mental and physical demands of the NBA season and the importance of professional habits.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:41",
+      "summary_phrase": "Mitch Johnson on Victor Wembanyama's internal standards and goals",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "he has his own goals, standards and vision of himself",
+      "quote": "I don't think I would use the word impressed. Again, I can say this, and if he says it, someone would say he'd be arrogant or maybe full of himself. But he has his own goals, standards and vision of himself, and those preceded all of our opinions because that was before he got to this league. In his journey throughout this league and throughout his time in this league, people want to put their opinions or context on his journey and his feelings about himself. Sometimes that's just him being honest and being authentic.",
+      "text_blocks": [],
+      "start_seconds": 221,
+      "end_seconds": 258,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Mitch Johnson on Victor Wembanyama: I would not use the word impressed. He has his own goals and standards and vision of himself that preceded all of our opinions.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses Victor Wembanyama's internal standards and how he maintains his own vision for his career.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "QpPXVvblGXc",
+  "url": "https://www.youtube.com/watch?v=QpPXVvblGXc",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-12T04:58:55Z",
+  "duration_seconds": 296,
+  "processed_at": "2026-12-12T07:04:24Z",
+  "run_id": "2026-12-12T0703Z-14utc",
+  "is_one_off": false
+}
