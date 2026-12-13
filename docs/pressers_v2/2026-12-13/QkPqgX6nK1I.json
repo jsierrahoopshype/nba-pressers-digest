@@ -1,0 +1,354 @@
+{
+  "video_title": "Full Denver Nuggets Postgame Media Availability vs. UTA 🎙",
+  "speakers_seen": [
+    "Coach Adelman",
+    "Cam Johnson",
+    "Julian Strawther",
+    "Marvin Bagley III"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Adelman",
+      "timestamp": "00:02",
+      "summary_phrase": "Coach Adelman on the team's consistency and defensive intensity",
+      "names_mentioned": [],
+      "excerpt": "I just thought we were very consistent as opposed to the other night, where it felt like we were very up and down emotionally.",
+      "quote": "Just the consistency of all the four quarters. I thought we had a really good start, and then I thought our reaction to Sensei ball when going crazy was good. Coming out of halftime, I just thought we were very consistent as opposed to the other night, where it felt like we were very up and down emotionally. Obviously when you make shots, that helps. It was good to see guys make shots, but I just thought the defensive intensity was really good, forcing 20 turnovers, guys being aggressive for each other. It was a good night for our team, just the togetherness, collectiveness.",
+      "text_blocks": [],
+      "start_seconds": 2,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Adelman praised the Nuggets defensive intensity after forcing 20 turnovers against Utah, noting the team's improved consistency and collective effort throughout the game.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Coach Adelman discusses the team's performance and defensive intensity in their win against Utah.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Adelman",
+      "timestamp": "00:43",
+      "summary_phrase": "Coach Adelman explains the technical fouls in the second quarter",
+      "names_mentioned": [
+        "Demar",
+        "Aaron"
+      ],
+      "excerpt": "I thought Demar's tech is an auto-tech, he threw the ball off the standard.",
+      "quote": "I thought Demar's tech is an auto-tech, he threw the ball off the standard. Once Aaron got one, I literally was trying to get them out of there. I think they took it as I was coming down to also join whatever they saw. I was disappointed in the first one, the second one I definitely deserved.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 8,
+      "social_post": "Coach Adelman on his ejection tonight: I was disappointed in the first technical, but the second one I definitely deserved.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Demar DeRozan",
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Adelman explains the technical fouls received by his players and his own ejection during the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Adelman",
+      "timestamp": "01:19",
+      "summary_phrase": "Coach Adelman on the team's need to stop being up and down",
+      "names_mentioned": [],
+      "excerpt": "Now the challenge for us is can we build off this and stop this kind of up and down thing we have going.",
+      "quote": "I said it before the game, we've always bounced back this year. But now the challenge for us is can we build off this and stop this kind of up and down thing we have going. Having the day off tomorrow is going to be nice, everybody get home. Portland is playing really well, so that's going to be a high-level game and an opportunity for us. I keep telling the guys in there, you're one, two game winning streak away from being right where you want to be, because that's where the West is right now with the up and down play with everybody.",
+      "text_blocks": [],
+      "start_seconds": 79,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Coach Adelman says the challenge for the Nuggets is to stop the up and down play: You are one or two wins away from being right where you want to be because of how the West is right now.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Coach Adelman discusses the team's need for consistency and looks ahead to their upcoming game against Portland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cam Johnson",
+      "timestamp": "03:22",
+      "summary_phrase": "Cam Johnson on the starters setting the tone",
+      "names_mentioned": [],
+      "excerpt": "Just setting the tone and being aggressive and playing the way we know how.",
+      "quote": "Just setting the tone and being aggressive and playing the way we know how.",
+      "text_blocks": [],
+      "start_seconds": 202,
+      "end_seconds": 207,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cam Johnson on the Nuggets starters setting the tone: Just setting the tone and being aggressive and playing the way we know how.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Cam Johnson describes the starters' approach to setting the tone in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cam Johnson",
+      "timestamp": "03:54",
+      "summary_phrase": "Cam Johnson on his career-high eight assists",
+      "names_mentioned": [],
+      "excerpt": "Just kind of attacking the drop that they were in and making plays off of that.",
+      "quote": "Just kind of attacking the drop that they were in and making plays off of that, but I want to 10.",
+      "text_blocks": [],
+      "start_seconds": 234,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Cam Johnson recorded a career high eight assists tonight but is already looking for more: I want 10.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Cam Johnson reflects on his performance and his career-high eight assists against the opponent's defensive scheme.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Cam Johnson",
+      "timestamp": "04:17",
+      "summary_phrase": "Cam Johnson on the bench's contribution",
+      "names_mentioned": [],
+      "excerpt": "They came in, played with so much energy, and really lifted us.",
+      "quote": "They came in, played with so much energy, and really lifted us.",
+      "text_blocks": [],
+      "start_seconds": 257,
+      "end_seconds": 262,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cam Johnson credited the Nuggets bench for their impact tonight: They came in, played with so much energy, and really lifted us.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cam Johnson praises the energy provided by the bench unit during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Julian Strawther",
+      "timestamp": "06:26",
+      "summary_phrase": "Julian Strawther on the team's energy and growth",
+      "names_mentioned": [],
+      "excerpt": "Coming in, bringing energy and you know, try to push the lead out.",
+      "quote": "I mean it was just that, you know, coming in, bringing energy and you know, try to push the lead out. I mean that's our job every single night, it's you know, try to grow leads and bring energy to the game. So tonight we did our job and you know, we got to do it again next year.",
+      "text_blocks": [],
+      "start_seconds": 386,
+      "end_seconds": 409,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Julian Strawther on the bench unit's role: It is our job every single night to try to grow leads and bring energy to the game.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Julian Strawther discusses the bench's role in maintaining energy and extending leads.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Julian Strawther",
+      "timestamp": "07:03",
+      "summary_phrase": "Julian Strawther on his defensive focus",
+      "names_mentioned": [],
+      "excerpt": "Just give all my effort on that side, that's where a lot of my focus is.",
+      "quote": "Just that I'm, you know, like you said, just give all my effort on that side. That's where a lot of my focus is, just improving on that side of the ball, giving us something there. So whatever I could do, rebound, just play hard, anything.",
+      "text_blocks": [],
+      "start_seconds": 423,
+      "end_seconds": 441,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Julian Strawther says his focus is on the defensive end: That is where a lot of my focus is, just improving on that side of the ball, giving us something there.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Julian Strawther talks about his personal focus on improving his defensive effort and rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Marvin Bagley III",
+      "timestamp": "08:05",
+      "summary_phrase": "Marvin Bagley III on team unity after the loss",
+      "names_mentioned": [],
+      "excerpt": "We stayed together this game. A lot was going on, all the techs and coach getting thrown out.",
+      "quote": "I think we stayed together this game. A lot was going on, all the techs and coach getting thrown out, and just we just came together. It just showed us what, you know, we're capable of doing when we lock in and come together and just no matter what's going on, just stay the course, good, bad, whatever's going on, just continue to do what we do and we did that tonight and showed tonight.",
+      "text_blocks": [],
+      "start_seconds": 485,
+      "end_seconds": 514,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Marvin Bagley III on the team staying together despite the chaos: A lot was going on, all the techs and coach getting thrown out, and we just came together.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Coach Adelman"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Marvin Bagley III comments on the team staying united despite the coach being ejected.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Marvin Bagley III",
+      "timestamp": "09:18",
+      "summary_phrase": "Marvin Bagley III on Nikola Jokic's foul trouble",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "Nothing really changes for me. I go out there and try to do the same thing.",
+      "quote": "Nothing really changes for me. I go out there and try to do the same thing that I've been doing all year and affect the game and trying to just stick with what I've been doing and bringing the energy whenever I can. And yeah, nothing really changes for me. It's just opportunity came sooner tonight and, you know, like I said, I'm ready for whatever.",
+      "text_blocks": [],
+      "start_seconds": 558,
+      "end_seconds": 583,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Marvin Bagley III on stepping up during Nikola Jokic's foul trouble: Nothing really changes for me. I go out there and try to do the same thing that I have been doing all year.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Marvin Bagley III discusses his mindset when stepping up while Nikola Jokic is in foul trouble.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Marvin Bagley III",
+      "timestamp": "09:50",
+      "summary_phrase": "Marvin Bagley III on the bench's consistency",
+      "names_mentioned": [],
+      "excerpt": "Just consistency. I've been saying it all year, it's just every day, just putting in that work.",
+      "quote": "Just consistency. I've been saying it all year, it's just every day, just putting in that work with each other, talking to each other, figuring out, you know, the best spots for us to be, where each other likes to get the ball, where where everybody's going to be out there. It takes time and I think we're figuring it out.",
+      "text_blocks": [],
+      "start_seconds": 590,
+      "end_seconds": 613,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Marvin Bagley III on the bench unit finding their rhythm: It takes time and I think we are figuring it out.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Marvin Bagley III explains the importance of consistency and chemistry among the bench players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "QkPqgX6nK1I",
+  "url": "https://www.youtube.com/watch?v=QkPqgX6nK1I",
+  "channel_team": "Denver Nuggets",
+  "published": "2026-12-13T06:47:20Z",
+  "duration_seconds": 639,
+  "processed_at": "2026-12-13T07:23:20Z",
+  "run_id": "2026-12-13-overnight",
+  "is_one_off": false
+}
