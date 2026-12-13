@@ -1,0 +1,254 @@
+{
+  "video_title": "Miles Bridges Shootaround Media Availability | 12-12-26",
+  "speakers_seen": [
+    "Miles Bridges"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Miles Bridges",
+      "timestamp": "00:27",
+      "summary_phrase": "Miles Bridges on the need for increased physical play",
+      "names_mentioned": [],
+      "excerpt": "just being more physical. I mean at this point what, how many games we in? 23 games?",
+      "quote": "just being more physical. I mean at this point what, how many games we in? 23 games? After 23 games, you know, teams know we're last place in rebounding and so, you know, they're sending everybody. So it's up to us to make a point that, you know, you're not just going to come in here and get all these offensive rebounds, and set a level of physicality from the start of the game.",
+      "verbatim_original_language": "",
+      "start_seconds": 27,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Miles Bridges says the Suns need to set a higher level of physicality to address their rebounding struggles: It is up to us to make a point that you are not just going to come in here and get all these offensive rebounds.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Miles Bridges discusses the need for the team to increase their physical play to address rebounding struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Miles Bridges",
+      "timestamp": "01:05",
+      "summary_phrase": "Miles Bridges taking personal responsibility for rebounding struggles",
+      "names_mentioned": [],
+      "excerpt": "I only had like three rebounds last game so I got to do a way better job",
+      "quote": "I only had like three rebounds last game so I got to do a way better job if I'm, you know, going to be the one that's most consistent rebounding. And you know, that's what they want from me here. They want me to rebound. So yeah, I'm taking it personally for sure.",
+      "verbatim_original_language": "",
+      "start_seconds": 65,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Miles Bridges is taking his rebounding struggles personally after a three rebound performance: That is what they want from me here. They want me to rebound. So yeah, I am taking it personally for sure.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Miles Bridges reflects on his own rebounding performance and his responsibility to improve.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Miles Bridges",
+      "timestamp": "01:18",
+      "summary_phrase": "Miles Bridges on the impact of Luka Doncic's return",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "he's a dynamic shooter, defenses have to pay attention to him, and he spaces the floor",
+      "quote": "Yeah, it'll be good. He's a dynamic shooter, defenses have to pay attention to him, and he spaces the floor for us all. So we definitely need one him back.",
+      "verbatim_original_language": "",
+      "start_seconds": 78,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Miles Bridges on the return of Luka Doncic: He is a dynamic shooter, defenses have to pay attention to him, and he spaces the floor for us all. So we definitely need him back.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "PHX",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Miles Bridges comments on the positive impact of Luka Doncic returning to the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Miles Bridges",
+      "timestamp": "01:43",
+      "summary_phrase": "Miles Bridges on his role in pick-and-roll situations",
+      "names_mentioned": [],
+      "excerpt": "I'm a player when I come off pick-and-rolls, I like to hit the roll",
+      "quote": "I'm a player when I come off pick-and-rolls, I like to hit the roll and see what offense comes out of that. So, he's been doing a great job of, you know, getting in the pocket, passing out, or scoring when he gets it down there. So it's fun playing with him in the pick-and-roll.",
+      "verbatim_original_language": "",
+      "start_seconds": 103,
+      "end_seconds": 124,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Miles Bridges discusses his approach to the pick and roll: I am a player when I come off pick and rolls, I like to hit the roll and see what offense comes out of that.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Miles Bridges describes his experience playing in pick-and-roll situations with a teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Miles Bridges",
+      "timestamp": "02:08",
+      "summary_phrase": "Miles Bridges on maintaining team morale despite losses",
+      "names_mentioned": [],
+      "excerpt": "we don't want to be too down on ourselves for losing games that we knew",
+      "quote": "We don't want to be too down on ourselves for losing games that we knew we were supposed to win. But at the same time, we got to chip on our shoulder to, you know, start getting wins and, you know, playing like we know we could play. You know, we've been playing below our level, especially me. I got to play better for sure. So we for sure want to get some wins.",
+      "verbatim_original_language": "",
+      "start_seconds": 128,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Miles Bridges on the team morale: We do not want to be too down on ourselves for losing games that we knew we were supposed to win. But at the same time, we got to chip on our shoulder to start getting wins.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Miles Bridges discusses maintaining team morale and personal accountability during a losing streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Miles Bridges",
+      "timestamp": "02:40",
+      "summary_phrase": "Miles Bridges on his efficiency and perimeter shooting",
+      "names_mentioned": [],
+      "excerpt": "I could be more efficient with that, but you know, it's a good move for me",
+      "quote": "I could be more efficient with that, but you know, it's a good move for me because teams they play me for the drive already. So for me to step back into three, that opens up my whole game. But I for sure want to be a driver first though.",
+      "verbatim_original_language": "",
+      "start_seconds": 160,
+      "end_seconds": 179,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Miles Bridges on his offensive game: Teams they play me for the drive already. So for me to step back into three, that opens up my whole game. But I for sure want to be a driver first though.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Miles Bridges explains his offensive approach regarding his perimeter shooting and driving ability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Miles Bridges",
+      "timestamp": "03:01",
+      "summary_phrase": "Miles Bridges on the professionalism of his teammates",
+      "names_mentioned": [],
+      "excerpt": "he's just a true professional, a vet. He's been around the league a long time",
+      "quote": "He's just a true professional, a vet. He's been around the league a long time, been a part of playoff teams and you can see it in the way, you know, he shows up to work every day. He voices his opinions in film. You know, he's just a great vet to have around and I'm excited for him to be on our team.",
+      "verbatim_original_language": "",
+      "start_seconds": 181,
+      "end_seconds": 206,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Miles Bridges praises a veteran teammate: He is just a true professional, a vet. He has been around the league a long time, been a part of playoff teams and you can see it in the way he shows up to work every day.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Miles Bridges praises the professionalism and veteran leadership of a teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Miles Bridges",
+      "timestamp": "03:28",
+      "summary_phrase": "Miles Bridges on the team's defensive standards",
+      "names_mentioned": [],
+      "excerpt": "when we're holding teams under 100 and we're firing on all cylinders, you know, defense, offense",
+      "quote": "When we're holding teams under 100 and we're firing on all cylinders, you know, defense, offense, rebounding. You know, you can see on TV or in person when we're playing at our best, and it feels the same way with us.",
+      "verbatim_original_language": "",
+      "start_seconds": 208,
+      "end_seconds": 224,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Miles Bridges on the team defensive standards: When we are holding teams under 100 and we are firing on all cylinders, you can see on TV or in person when we are playing at our best.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Miles Bridges describes the team's performance standards when they are playing at their best.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "JVn57YJMT38",
+  "url": "https://www.youtube.com/watch?v=JVn57YJMT38",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-12T18:42:28Z",
+  "duration_seconds": 227,
+  "processed_at": "2026-12-13T06:31:08Z",
+  "run_id": "2026-12-13-overnight",
+  "is_one_off": false
+}

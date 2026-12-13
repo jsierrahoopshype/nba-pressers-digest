@@ -1,0 +1,158 @@
+{
+  "video_title": "Stephen Curry Recaps Road Win in Cleveland | December 12, 2026",
+  "speakers_seen": [
+    "Stephen Curry"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Stephen Curry",
+      "timestamp": "02:11",
+      "summary_phrase": "Stephen Curry on the growth of Trayce Jackson-Davis as a pick-and-roll handler",
+      "names_mentioned": [
+        "Trayce Jackson-Davis"
+      ],
+      "excerpt": "He's going to have the decision most of the time and we're going to live with it.",
+      "quote": "His pace and decision making and the decisiveness on when to be aggressive to score if he has a mismatch or a matchup advantage. He's going to have the decision most of the time and we're going to live with it, but we love when he's aggressive. Doesn't mean he has to rush, doesn't mean he has to get sped up. It's just when you get into the decision making mode of this guy can't stay in front of me and I can get to the basket, that's usually a good option for us.",
+      "text_blocks": [],
+      "start_seconds": 131,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Stephen Curry on the growth of Trayce Jackson-Davis: We love when he is aggressive. When he gets into decision making mode and realizes he can get to the basket, that is usually a good option for us.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Trayce Jackson-Davis"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephen Curry discusses the development of Trayce Jackson-Davis as a playmaker in the pick-and-roll.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Stephen Curry",
+      "timestamp": "03:22",
+      "summary_phrase": "Stephen Curry on the impact of Kevon Looney's presence and performance",
+      "names_mentioned": [
+        "Kevon Looney",
+        "Draymond Green"
+      ],
+      "excerpt": "He's just a presence, blocking shots, offensive rebounds.",
+      "quote": "It's everything. Even to the point where he didn't know he's starting until 30 seconds before the game last game when Draymond was out. He's just a presence, blocking shots, offensive rebounds. You saw him finish a couple lobs and that sky hook he had. He's playing with confidence, looking to score and when he's in the pocket and for however many minutes he's going to be out there, he's playing hard and giving us everything he's got.",
+      "text_blocks": [],
+      "start_seconds": 202,
+      "end_seconds": 232,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Stephen Curry on Kevon Looney: He is just a presence. He is playing with confidence, looking to score and when he is in the pocket for however many minutes he is going to be out there, he is playing hard and giving us everything he has.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevon Looney",
+          "Draymond Green"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephen Curry praises Kevon Looney for his performance and reliability as a starter following Draymond Green's absence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Stephen Curry",
+      "timestamp": "04:11",
+      "summary_phrase": "Stephen Curry on Alperen Sengun's defensive impact and consistency",
+      "names_mentioned": [
+        "Alperen Sengun",
+        "Draymond Green"
+      ],
+      "excerpt": "You'll never see Al lose confidence in himself.",
+      "quote": "You'll never see Al lose confidence in himself. He's been in this league too long. He knows exactly who he is and what he provides out there. It's just a matter of can he physically be the player that he can be out there for 21 minutes, just making plays. He's blocking shots again. Him as a floor spacer is totally different than Kevon at the five, so teams have to adjust depending on who's there. And obviously when Draymond is in there, he's a totally different beast on both ends.",
+      "text_blocks": [],
+      "start_seconds": 251,
+      "end_seconds": 286,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Stephen Curry on the versatility of the Warriors frontcourt: When Looney is at the five versus when Draymond is in there, it is a totally different beast on both ends. Teams have to adjust depending on who is out there.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevon Looney",
+          "Draymond Green"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephen Curry explains how the team adjusts their play style based on whether Kevon Looney or Draymond Green is on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Stephen Curry",
+      "timestamp": "08:13",
+      "summary_phrase": "Stephen Curry reflects on passing Ray Allen's three-point record",
+      "names_mentioned": [
+        "Ray Allen",
+        "Reggie Miller"
+      ],
+      "excerpt": "I still get goosebumps when I think about it just because it was an amazing experience.",
+      "quote": "I still get goosebumps when I think about it just because it was an amazing experience. I've had a lot of amazing experiences in this league, but to have that timing where if it wasn't going to be at home in front of our fans, it's in Madison Square Garden and my parents there. My dad who taught me how to shoot the ball and I got to go give him the ball in that moment, having Reggie and Ray in the building was incredible.",
+      "text_blocks": [],
+      "start_seconds": 493,
+      "end_seconds": 526,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 8,
+      "social_post": "Stephen Curry on passing the three point record: I still get goosebumps when I think about it. To have that timing in Madison Square Garden with my parents there and Reggie and Ray in the building was incredible.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Stephen Curry reflects on the experience of breaking Ray Allen's three-point record at Madison Square Garden.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "jSXiaA1_sVU",
+  "url": "https://www.youtube.com/watch?v=jSXiaA1_sVU",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-13T05:54:23Z",
+  "duration_seconds": 605,
+  "processed_at": "2026-12-13T06:30:48Z",
+  "run_id": "2026-12-13-overnight",
+  "is_one_off": false
+}

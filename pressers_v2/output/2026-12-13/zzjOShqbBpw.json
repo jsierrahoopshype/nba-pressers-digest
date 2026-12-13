@@ -1,0 +1,219 @@
+{
+  "video_title": "Nikola Jović Talks Miami Heat Win vs Knicks, Energy Role, Bobby Portis and Improved Defense",
+  "speakers_seen": [
+    "Nikola Jovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Nikola Jovic",
+      "timestamp": "00:11",
+      "summary_phrase": "Nikola Jovic on his versatile contribution to the Heat's victory",
+      "names_mentioned": [],
+      "excerpt": "It felt great to be out there with these guys and do everything that's needed to win.",
+      "quote": "It felt great to be out there with these guys and do everything that's needed to win. It's pretty simple as that. I didn't think much, I got in and I just wanted to help our guys win, do a little bit of everything because I feel like I can do a little bit of everything.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Nikola Jovic on his role in the Heat win: I just wanted to help our guys win and do a little bit of everything because I feel like I can do a little bit of everything.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Nikola Jovic discusses his mindset and contribution to the team's victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Nikola Jovic",
+      "timestamp": "00:43",
+      "summary_phrase": "Nikola Jovic on the depth and versatility of the Heat roster",
+      "names_mentioned": [
+        "Bobby Portis",
+        "Ryan Arcidiacono",
+        "Caleb Martin",
+        "Jaime Jaquez Jr.",
+        "Tim Hardaway Jr."
+      ],
+      "excerpt": "We have good players around the team. A lot of guys can play.",
+      "quote": "We have good players around the team. It's just what it is and a lot of guys can play. It just depends, one night it's Bobby Portis, one night it's Ryan Arcidiacono, and Caleb Martin, Jaime Jaquez Jr., Tim Hardaway Jr., me—there are so many guys that can go off any night. We're grateful we're winning right now and we're playing the way we are and we just want to keep it going. I don't think anybody is really forcing anything right now and we should keep it that way.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Nikola Jovic on the depth of the Heat roster: There are so many guys that can go off any night. I do not think anybody is really forcing anything right now and we should keep it that way.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bobby Portis",
+          "Ryan Arcidiacono",
+          "Caleb Martin",
+          "Jaime Jaquez Jr.",
+          "Tim Hardaway Jr."
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nikola Jovic highlights the depth and versatility of the Heat roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Nikola Jovic",
+      "timestamp": "01:14",
+      "summary_phrase": "Nikola Jovic on the Heat's focus on energy and defensive intensity",
+      "names_mentioned": [
+        "Erik Spoelstra"
+      ],
+      "excerpt": "We've got to be the energy effort group and that's what we're trying to do.",
+      "quote": "That's what Erik Spoelstra talks about the most. We've got to be the energy effort group and that's what we're trying to do.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Nikola Jovic says Erik Spoelstra is emphasizing energy and effort above all else: We have got to be the energy effort group and that is what we are trying to do.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Erik Spoelstra"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Nikola Jovic explains the team's focus on energy and effort as emphasized by head coach Erik Spoelstra.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Nikola Jovic",
+      "timestamp": "01:33",
+      "summary_phrase": "Nikola Jovic on Bobby Portis's impactful performance for the team",
+      "names_mentioned": [
+        "Bobby Portis"
+      ],
+      "excerpt": "That was a big part of the win. We all expected him to go off one night.",
+      "quote": "That was a big part of the win. We all expected him to go off one night like this and I guess this was the night where he just felt pretty good and made all his shots. We're happy for him, we know he can do it and let's hope he keeps doing that on a daily basis.",
+      "text_blocks": [],
+      "start_seconds": 93,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Nikola Jovic on Bobby Portis stepping up: We all expected him to go off one night like this and I guess this was the night where he just felt pretty good and made all his shots.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bobby Portis"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nikola Jovic reacts to Bobby Portis's strong offensive performance in the win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Nikola Jovic",
+      "timestamp": "02:04",
+      "summary_phrase": "Nikola Jovic on the team's defensive improvement and championship aspirations",
+      "names_mentioned": [
+        "Erik Spoelstra"
+      ],
+      "excerpt": "If we want to go to the top, we have to be one of the top defenses.",
+      "quote": "If we want to go to the top, we have to be one of the top defenses, which I don't think we have been so far this season. But lately we're getting better and if we want to be up top, we have to have a better defense. That's what we're really emphasizing every day.",
+      "text_blocks": [],
+      "start_seconds": 124,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Nikola Jovic admits the Heat defense has not been good enough: If we want to go to the top, we have to be one of the top defenses, which I do not think we have been so far this season.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Nikola Jovic discusses the team's need to improve their defense to reach championship contention.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Nikola Jovic",
+      "timestamp": "02:39",
+      "summary_phrase": "Nikola Jovic on his personal growth and defensive development this season",
+      "names_mentioned": [],
+      "excerpt": "I feel like I improved in a lot of things and hopefully this season I'll be able to show it.",
+      "quote": "I just want to be fighting for minutes as many as I can get and I feel like I improved in a lot of things and I'm really trying to show it. It's hard when you don't have really the consistent minutes every night, but I think I improved a lot of things and hopefully this season I'll be able to show it.",
+      "text_blocks": [],
+      "start_seconds": 159,
+      "end_seconds": 183,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Nikola Jovic on fighting for rotation minutes: It is hard when you do not have consistent minutes every night, but I think I improved a lot of things and hopefully this season I will be able to show it.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Nikola Jovic reflects on his personal development and his desire to earn consistent playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "zzjOShqbBpw",
+  "url": "https://www.youtube.com/watch?v=zzjOShqbBpw",
+  "channel_team": "Miami Heat",
+  "published": "2026-12-13T05:42:29Z",
+  "duration_seconds": 185,
+  "processed_at": "2026-12-13T06:31:07Z",
+  "run_id": "2026-12-13-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

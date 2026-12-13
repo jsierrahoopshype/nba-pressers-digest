@@ -1,0 +1,333 @@
+{
+  "video_title": "Ryan Conwell and Bam Adebayo Talks Miami Heat win vs Knicks, Defense Coming Together, Giannis' Three",
+  "speakers_seen": [
+    "Ryan Conwell",
+    "Bam Adebayo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ryan Conwell",
+      "timestamp": "00:19",
+      "summary_phrase": "Ryan Conwell on building trust and playing in the fourth quarter",
+      "names_mentioned": [],
+      "excerpt": "it just shows the trust that the coaches and my team have in me",
+      "quote": "It just shows the trust that the coaches and my team have in me and what I am able to do out there on the floor. I am thankful for any of the minutes that I am able to get and just being out there in the fourth quarter, I just know that I have to buckle down and just pay attention to the details, make sure I am locked in on my matchup and just do all the little things. I know I am out there with great players and it is not too much pressure on me, so I just got to make sure I do the little things and do whatever it takes to help the team win.",
+      "verbatim_original_language": "",
+      "start_seconds": 19,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ryan Conwell on earning trust in the fourth quarter: I just know that I have to buckle down and pay attention to the details, make sure I am locked in on my matchup and just do all the little things.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Ryan Conwell discusses the trust his coaches and teammates place in him during fourth quarter minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ryan Conwell",
+      "timestamp": "01:13",
+      "summary_phrase": "Ryan Conwell on his background and developing toughness",
+      "names_mentioned": [],
+      "excerpt": "nothing was ever handed to me and I take a lot of pride in being a dog",
+      "quote": "It is partially just how I was raised and just how I have even made it to this point. Throughout my whole journey, my whole basketball journey, I have always just had to show that toughness. Nothing was ever handed to me and I take a lot of pride in being a dog out there on the floor and not taking any opportunity for granted. Every time I step out there on the floor, I just try to make the most of it, however I can and just be confident in myself just because I work so much.",
+      "verbatim_original_language": "",
+      "start_seconds": 73,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Nothing was ever handed to me and I take a lot of pride in being a dog out there on the floor and not taking any opportunity for granted, says Ryan Conwell.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Ryan Conwell reflects on his personal journey and the toughness required to succeed in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ryan Conwell",
+      "timestamp": "03:47",
+      "summary_phrase": "Ryan Conwell on the team's defensive improvement and accountability",
+      "names_mentioned": [
+        "Spo"
+      ],
+      "excerpt": "Spo talked a lot about just our defense and us just trying to reach our goals",
+      "quote": "One thing that was good was just that team practice that we had after the Pacers game. Spo talked a lot about just our defense and us just trying to reach our goals and win that championship, we just have to be a better defensive team. We watched a lot of film after that Pacers game and just had to lock in more on the details and had some good practices and just when we are in the game, we just have to hold each other more accountable, just especially on the defensive end and then just be there for one another. Defense is a lot of energy and effort and so we have to be willing to make those multiple efforts for one another.",
+      "verbatim_original_language": "",
+      "start_seconds": 227,
+      "end_seconds": 275,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Ryan Conwell says the Heat held a team practice specifically to address defensive intensity after the Pacers game: Spo talked a lot about just our defense and us just trying to reach our goals and win that championship.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Erik Spoelstra"
+        ],
+        "teams": [
+          "MIA",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Ryan Conwell explains how the team improved their defense following a loss to the Pacers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ryan Conwell",
+      "timestamp": "04:48",
+      "summary_phrase": "Ryan Conwell on staying ready for rotation minutes",
+      "names_mentioned": [
+        "Spo"
+      ],
+      "excerpt": "my biggest thing even when I wasn't playing was just staying ready",
+      "quote": "In my position, I really just never know when I am going to get in the game. I think just as a rookie, my biggest thing even when I wasn't playing was just staying ready, because Spo was always big on that. You never know when he can throw you in the game and now that I am confident that I am earning those minutes, just kind of knowing when I am going to go in towards the end of that first quarter, I start to get like heating packs like the vets now and stretch during the timeouts and then just mentally prepare.",
+      "verbatim_original_language": "",
+      "start_seconds": 288,
+      "end_seconds": 328,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ryan Conwell on his rookie adjustment: I start to get like heating packs like the vets now and stretch during the timeouts and then just mentally prepare.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Erik Spoelstra"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Ryan Conwell describes his routine as a rookie to stay ready for rotation minutes under Erik Spoelstra.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ryan Conwell",
+      "timestamp": "05:56",
+      "summary_phrase": "Ryan Conwell on Giannis Antetokounmpo's confidence in taking big shots",
+      "names_mentioned": [
+        "Giannis"
+      ],
+      "excerpt": "everybody believes in Giannis whatever play he makes, whatever shot he takes",
+      "quote": "Everybody believes in Giannis whatever play he makes, whatever shot he takes. We are going to rock with it for sure. I remember being a corner and I said shoot it, so I don't know if he heard me, he probably was going to shoot it anyway, but we all believe in him on every play and trust when the ball is in his hands, something good is going to happen.",
+      "verbatim_original_language": "",
+      "start_seconds": 356,
+      "end_seconds": 383,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ryan Conwell on Giannis Antetokounmpo: Everybody believes in Giannis whatever play he makes, whatever shot he takes. We are going to rock with it for sure.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MIA",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Conwell discusses the team's confidence in Giannis Antetokounmpo's decision-making during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Bam Adebayo",
+      "timestamp": "06:34",
+      "summary_phrase": "Bam Adebayo on the team's defensive effort against the Knicks",
+      "names_mentioned": [
+        "Bobby"
+      ],
+      "excerpt": "that first quarter was big for us, first and third, holding them to 17 and 24",
+      "quote": "That first quarter was big for us, first and third, holding them to 17 and 24. That kind of gave us cushion that we needed. Obviously Bobby gave us that unbelievable run and it was a collective effort all around. We had six dudes in double figures and that is part of the game, man. We all impacting the game, sharing the basketball and got stops down the stretch.",
+      "verbatim_original_language": "",
+      "start_seconds": 394,
+      "end_seconds": 421,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bam Adebayo on the win over the Knicks: That first quarter was big for us, first and third, holding them to 17 and 24. That kind of gave us cushion that we needed.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Bam Adebayo breaks down the defensive effort that led to a victory over the New York Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Bam Adebayo",
+      "timestamp": "07:33",
+      "summary_phrase": "Bam Adebayo on Ryan Conwell's coachability and growth",
+      "names_mentioned": [],
+      "excerpt": "he is coachable and that is the biggest thing why we trust him",
+      "quote": "He is coachable and that is the biggest thing why we trust him. And then obviously he can knock down a big shot every once in a while. He missed three free throws though, he was scared to get 20 today. But it just shows we give guys a chance and he has been ready through his process and obviously he is getting his minutes and looking forward to see how he keeps growing in this league.",
+      "verbatim_original_language": "",
+      "start_seconds": 453,
+      "end_seconds": 483,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 9,
+      "social_post": "Bam Adebayo on Ryan Conwell: He is coachable and that is the biggest thing why we trust him. And then obviously he can knock down a big shot every once in a while. He missed three free throws though, he was scared to get 20 today.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ryan Conwell"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bam Adebayo praises Ryan Conwell's coachability and growth as a player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Bam Adebayo",
+      "timestamp": "08:26",
+      "summary_phrase": "Bam Adebayo on the importance of defensive stops for winning",
+      "names_mentioned": [],
+      "excerpt": "you can win ugly if you get stops",
+      "quote": "You can win ugly if you get stops. Obviously we want to score 130, 140, but we scored 104, so for us it is understanding that if our defense travels, we can be a hell of a team.",
+      "verbatim_original_language": "",
+      "start_seconds": 506,
+      "end_seconds": 521,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Bam Adebayo on the Heat defensive identity: You can win ugly if you get stops. Obviously we want to score 130, 140, but we scored 104, so for us it is understanding that if our defense travels, we can be a hell of a team.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Bam Adebayo emphasizes the importance of defensive stops in winning games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Bam Adebayo",
+      "timestamp": "09:13",
+      "summary_phrase": "Bam Adebayo on the team's approach to clutch offense",
+      "names_mentioned": [],
+      "excerpt": "I feel like it is going to change game to game, but we are going to run with what works",
+      "quote": "I feel like it is going to change game to game, but we are going to run with what works. Every once in a while it is a break off play, but a lot of times we know exactly what plays to call and as we go further along in this league and people keep scouting us, we will learn how to adjust.",
+      "verbatim_original_language": "",
+      "start_seconds": 553,
+      "end_seconds": 577,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bam Adebayo on clutch time execution: I feel like it is going to change game to game, but we are going to run with what works. We know exactly what plays to call and as we go further along we will learn how to adjust.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Bam Adebayo discusses the team's offensive approach and adaptability in clutch situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Bam Adebayo",
+      "timestamp": "10:29",
+      "summary_phrase": "Bam Adebayo on the team's focus and front office adjustments",
+      "names_mentioned": [
+        "Pat",
+        "Andy",
+        "Spo"
+      ],
+      "excerpt": "Pat, Andy, Spo, everybody in the front office made adjustments to our team this year",
+      "quote": "It is too early to think about something in June, but right now we just need to keep chipping away, keep collecting these wins and then obviously being in all these clutch games are going to help us at that point in time. Pat, Andy, Spo, everybody in the front office made adjustments to our team this year because they knew this year was going to be different and obviously we are looking to be at the top of the East and figuring out how we can obviously get out of the East and raise one of those trophies.",
+      "verbatim_original_language": "",
+      "start_seconds": 629,
+      "end_seconds": 667,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Bam Adebayo on the Heat goals: Pat, Andy, Spo, everybody in the front office made adjustments to our team this year because they knew this year was going to be different and obviously we are looking to be at the top of the East.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Pat Riley",
+          "Andy Elisburg",
+          "Erik Spoelstra"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Bam Adebayo discusses the team's focus on winning and the adjustments made by the front office.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "MhLiGQqqgoY",
+  "url": "https://www.youtube.com/watch?v=MhLiGQqqgoY",
+  "channel_team": "Miami Heat",
+  "published": "2026-12-13T05:43:21Z",
+  "duration_seconds": 725,
+  "processed_at": "2026-12-13T06:31:08Z",
+  "run_id": "2026-12-13-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

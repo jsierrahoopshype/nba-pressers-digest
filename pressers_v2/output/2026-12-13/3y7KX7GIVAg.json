@@ -1,0 +1,371 @@
+{
+  "video_title": "Micah Nori Postgame | Interview Portland Trail Blazers 114, Atlanta Hawks 121 | Dec. 12, 2026",
+  "speakers_seen": [
+    "Micah Nori"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Nori",
+      "timestamp": "00:09",
+      "summary_phrase": "Micah Nori on the Trail Blazers' pace and defensive struggles",
+      "names_mentioned": [
+        "Johnson"
+      ],
+      "excerpt": "They started playing faster. Those guys just came in and really pushed the pace.",
+      "quote": "They started playing faster. They really did. They just started playing faster. I thought that Johnson got hurt and then when they went to their bench, those guys just came in and really pushed the pace, which we were not able to set our defense or we didn't get back to set our defense. And then we compounded it with some turnovers, obviously.",
+      "verbatim_original_language": "",
+      "start_seconds": 9,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori on the Blazers defensive struggles tonight: They started playing faster and we were not able to set our defense. We compounded it with some turnovers.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses the Trail Blazers' defensive struggles and pace issues following their loss to the Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Nori",
+      "timestamp": "00:55",
+      "summary_phrase": "Micah Nori on the impact of free throw disparity",
+      "names_mentioned": [],
+      "excerpt": "We just can't foul that much. We just cannot give 26 free throws to a team.",
+      "quote": "18 turnovers is way too many. But tonight, the difference in the game was they shoot 26 free throws and we shoot 13. And I'm not saying that we got fouled more. I'm not saying anything about the refereeing. We just can't foul that much. We just cannot give 26 free throws to a team and then you give them 12 offensive rebounds on top of that, and you just can't overcome it right now.",
+      "verbatim_original_language": "",
+      "start_seconds": 55,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Micah Nori on the loss: The difference in the game was they shoot 26 free throws and we shoot 13. We just cannot give 26 free throws to a team and then you give them 12 offensive rebounds on top of that.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Micah Nori addresses the high turnover count and free throw disparity in the game against the Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Nori",
+      "timestamp": "01:25",
+      "summary_phrase": "Micah Nori on maintaining consistency in pick-and-roll defense",
+      "names_mentioned": [],
+      "excerpt": "We know that all we have to do is throw it to the big and we have a three-on-two.",
+      "quote": "We know that they're playing up at the level and we know that all we have to do is throw it to the big and we have a three-on-two. And I think sometimes what happens is they speed us up a little bit. That's what they do. They do forced turnovers. But just seeing what you see in front of us is the most important thing. So when something is working, make them have to make an adjustment. They never did. We kind of just went away from what was working.",
+      "verbatim_original_language": "",
+      "start_seconds": 85,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori on the offense: When something is working, make them have to make an adjustment. They never did. We kind of just went away from what was working.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Micah Nori explains the team's failure to maintain consistency in their pick-and-roll execution against the Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Micah Nori",
+      "timestamp": "02:02",
+      "summary_phrase": "Micah Nori on Landale's performance and defensive lapses",
+      "names_mentioned": [
+        "Landale"
+      ],
+      "excerpt": "Landale goes five for five from three, but only one was a pick-and-pop three.",
+      "quote": "Landale goes five for five from three, but only one was a pick-and-pop three. The rest of them are because we either over-help when we weren't supposed to, or when we do help, we don't crack down and X-out. So that's how they get those. And then again, 18 turnovers is too many, but we shoot almost 50% and we shoot 41% from three.",
+      "verbatim_original_language": "",
+      "start_seconds": 122,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Micah Nori on defensive lapses: Landale goes five for five from three, but only one was a pick and pop three. The rest of them are because we either over help when we were not supposed to, or when we do help, we do not crack down.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jock Landale"
+        ],
+        "teams": [
+          "POR",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Micah Nori breaks down defensive lapses that allowed Jock Landale to shoot effectively from three-point range.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Micah Nori",
+      "timestamp": "02:40",
+      "summary_phrase": "Micah Nori on the decision to start Jason over City",
+      "names_mentioned": [
+        "Jason",
+        "City",
+        "J Kent"
+      ],
+      "excerpt": "I just felt that his energy and the impact that he brings gets lost in that starting group.",
+      "quote": "I think the thing was just to give us something off the bench. What I like about City is he's another defensive presence. And another thing that City does is he brings energy. And I just felt that his energy and the impact that he brings gets lost in that starting group. So it was nothing that City was doing wrong at all. It was just a matter of just wanted to switch it up to see if we could, and it worked. J Kent was very good to start the game and City comes in and does what he does at the defensive end.",
+      "verbatim_original_language": "",
+      "start_seconds": 160,
+      "end_seconds": 200,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Micah Nori on the decision to move City to the bench: I just felt that his energy and the impact that he brings gets lost in that starting group. It was nothing that City was doing wrong at all.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jason",
+          "City"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Micah Nori explains the rotation change involving Jason and City to improve bench energy and defensive presence.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Micah Nori",
+      "timestamp": "03:38",
+      "summary_phrase": "Micah Nori on team communication and pick-and-roll defense",
+      "names_mentioned": [],
+      "excerpt": "I think our staff and these guys do a really good job of understanding personnel.",
+      "quote": "I think that they have a really good job of understanding personnel and quite simply, we keep things very simple. I think our pick-and-roll defense, I could be wrong, but I think we're number one in the NBA in pick-and-roll defense because we keep things very simple. So they get caught up. Some of that might just be because, quite honestly, they might have been tired too, because I ran that group and I was trying to find five all night after the first quarter that could sustain something.",
+      "verbatim_original_language": "",
+      "start_seconds": 218,
+      "end_seconds": 252,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Micah Nori on the defensive scheme: I think our pick and roll defense, I could be wrong, but I think we are number one in the NBA in pick and roll defense because we keep things very simple.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses the team's defensive philosophy and the difficulty of finding a sustainable lineup during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Micah Nori",
+      "timestamp": "04:18",
+      "summary_phrase": "Micah Nori on defensive lapses against Alexander-Walker",
+      "names_mentioned": [
+        "Alexander Walker"
+      ],
+      "excerpt": "When Alexander Walker, he's a chase guy and we shoot a gap and he makes us pay for it.",
+      "quote": "I think really the only one I can think of is when Alexander Walker, he's a chase guy and we shoot a gap and he makes us pay for it. But I have no problem with I think we have to communicate a little bit more, but they know what they're doing and sometimes they just get caught up. But again, I think our pick-and-roll defense, I could be wrong, I don't think I am, I think we're number one or number two in the NBA.",
+      "verbatim_original_language": "",
+      "start_seconds": 258,
+      "end_seconds": 291,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori on defensive communication: I think we have to communicate a little bit more, but they know what they are doing and sometimes they just get caught up.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nickeil Alexander-Walker"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori addresses specific defensive breakdowns against Nickeil Alexander-Walker and defends the team's overall pick-and-roll scheme.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Micah Nori",
+      "timestamp": "04:38",
+      "summary_phrase": "Micah Nori on the technical foul substitution error",
+      "names_mentioned": [
+        "Scoot",
+        "Mike"
+      ],
+      "excerpt": "That was my fault because I had Scoot in and then we had Mike in the game.",
+      "quote": "That was my fault because I had Scoot in and then we had Mike in the game, and he was sitting there and I was looking at the board and I had Scoot on my board. So I told Mike that he was out and that was all me for 100% sure. But the basketball guys were miffed because I think they missed a technical foul, so I got away with it. So I don't have to be too hard on myself, but that was 100% my fault.",
+      "verbatim_original_language": "",
+      "start_seconds": 278,
+      "end_seconds": 312,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 9,
+      "social_post": "Micah Nori admits to a substitution error: That was my fault because I had Scoot in and then we had Mike in the game, and he was sitting there and I was looking at the board. That was 100 percent my fault.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scoot Henderson",
+          "Mike"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Micah Nori takes responsibility for a substitution error involving Scoot Henderson and Mike during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Micah Nori",
+      "timestamp": "05:21",
+      "summary_phrase": "Micah Nori on managing player emotions during games",
+      "names_mentioned": [],
+      "excerpt": "Playing with emotion, but don't play emotional. It is a game that goes up and down.",
+      "quote": "I think a couple ways to do it. I think we've talked about it before, like just playing with emotion, but don't play emotional. It is a game that goes up and down. Sometimes we think we get hit and a lot of times, you know, we do. We drive the basketball and sometimes we feel as if we're getting hit and you go several times and you don't get calls, then you get a little bit frustrated. But the other way that I believe that we can take care of that and help that is by timeouts.",
+      "verbatim_original_language": "",
+      "start_seconds": 321,
+      "end_seconds": 359,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori on managing player frustration: Just playing with emotion, but do not play emotional. It is a game that goes up and down.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses strategies for managing player emotions and frustration with officiating during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Micah Nori",
+      "timestamp": "06:41",
+      "summary_phrase": "Micah Nori on the impact of spacing on turnovers",
+      "names_mentioned": [
+        "Dame",
+        "Drew"
+      ],
+      "excerpt": "When you have Dame, when you have Drew, those guys both shoot, there's just more space.",
+      "quote": "I think the one thing that's led to it, I think if you look at who's on the floor, and when you have Dame, when you have Drew, those guys both shoot, I know Dame is at 34, 35%, but they don't leave Dame, so there's just more space. So to that point, there's more of a crowd, which means when you see the crowd, get off of it a little bit earlier and we just get a little bit careless at times.",
+      "verbatim_original_language": "",
+      "start_seconds": 401,
+      "end_seconds": 433,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori on turnovers: When you have Dame, when you have Drew, those guys both shoot, so there is just more space. So to that point, there is more of a crowd, which means when you see the crowd, get off of it a little bit earlier.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Damian Lillard",
+          "Drew Eubanks"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori explains how floor spacing and the presence of Damian Lillard and Drew Eubanks impact the team's turnover rate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Micah Nori",
+      "timestamp": "07:43",
+      "summary_phrase": "Micah Nori on Kamara's fourth-quarter shooting",
+      "names_mentioned": [
+        "Kamara"
+      ],
+      "excerpt": "Kamara, he had those big three-pointers in the fourth quarter. Is there any consideration to hunt for him?",
+      "quote": "Yeah, for sure. I think that what we started doing later was especially when we went small was just to put him in the corner and then making sure we get a switch that we wanted and then attacking the paint and then finding him. So those were a lot there instead of trying to generate, especially late when you're down 14-15 like we were with five-six minutes to go, it's hard to set stuff up as opposed to just hey, get in the corner, attack down there.",
+      "verbatim_original_language": "",
+      "start_seconds": 463,
+      "end_seconds": 497,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori on Kamara: When you are down 14 to 15 like we were with five to six minutes to go, it is hard to set stuff up as opposed to just hey, get in the corner, attack down there.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Toumani Camara"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori explains the late-game strategy to get Toumani Camara involved offensively while playing small.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "3y7KX7GIVAg",
+  "url": "https://www.youtube.com/watch?v=3y7KX7GIVAg",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-13T06:11:54Z",
+  "duration_seconds": 528,
+  "processed_at": "2026-12-13T06:30:52Z",
+  "run_id": "2026-12-13-overnight",
+  "is_one_off": false
+}

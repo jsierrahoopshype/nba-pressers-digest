@@ -1,0 +1,237 @@
+{
+  "video_title": "Cavs Shootaround | Jarrett Allen & Sam Merrill Media Availability | 12.12.2026",
+  "speakers_seen": [
+    "Jarrett Allen",
+    "Sam Merrill"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jarrett Allen",
+      "timestamp": "00:29",
+      "summary_phrase": "Jarrett Allen on the Cavs' shift from rebuilding to contending",
+      "names_mentioned": [],
+      "excerpt": "there's no expectations for us to win anything. There's no expectations for us to go out and shock the world.",
+      "quote": "For the rebuild part, we're all young, we're all trying to figure ourselves out. We're all trying to make a stamp in the NBA, trying to push ourselves and the team forward. There's no expectations for us to win anything. There's no expectations for us to go out and shock the world. But now, it's like we have the expectation, made it to the conference finals, we keep getting these accolades under our names, and now we're players that are more stamped in position in the NBA than we were. So now we just have to put things together and try to live up to the name that is on the back of our jerseys.",
+      "verbatim_original_language": "",
+      "start_seconds": 29,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jarrett Allen on the Cavs shift from rebuilding to contending: We have the expectation now, we have the accolades, and we just have to put things together and live up to the name on the back of our jerseys.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen discusses the team's transition from an underdog rebuilding phase to a team with higher expectations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jarrett Allen",
+      "timestamp": "01:45",
+      "summary_phrase": "Jarrett Allen on the team's need for better results",
+      "names_mentioned": [],
+      "excerpt": "what's missing is the results. We feel like we should have a lot better results right now.",
+      "quote": "What's missing is the results. We feel like we should have a lot better results right now. We feel like things should be clicking a lot better than they should be right now, but the reality of it is that it's not. We're going to keep finding a way to make sure that things do, that certain things fall in line so that we can be successful and just keep pushing.",
+      "verbatim_original_language": "",
+      "start_seconds": 105,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Jarrett Allen admits the Cavs are not where they want to be: We feel like we should have a lot better results right now. We feel like things should be clicking a lot better than they should be, but the reality is that it is not.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen reflects on the team's current performance and the need for better results.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jarrett Allen",
+      "timestamp": "03:14",
+      "summary_phrase": "Jarrett Allen on the unique skill set of Stephen Curry",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "his ability to do it all. He's able to shoot, available to go to the basket.",
+      "quote": "His ability to do it all. He's able to shoot, available to go to the basket, he's able to, he's just moving at all times. You think a shooter like that is a catch-and-shoot shooter, but he's not. He's so much more than just what your average shooter would be.",
+      "verbatim_original_language": "",
+      "start_seconds": 194,
+      "end_seconds": 213,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jarrett Allen on the challenge of guarding Stephen Curry: You think a shooter like that is a catch and shoot shooter, but he is not. He is so much more than just what your average shooter would be.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "CLE",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Jarrett Allen describes the unique offensive skill set of Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jarrett Allen",
+      "timestamp": "04:07",
+      "summary_phrase": "Jarrett Allen on Donovan Mitchell's leadership during tough times",
+      "names_mentioned": [
+        "Donovan Mitchell"
+      ],
+      "excerpt": "he's showing us that he has the ability to still be himself, still be somebody that people want",
+      "quote": "He's showing us that he has the ability to still be himself, still be somebody that people want to follow in the toughest times. At this point, he could easily just say, you know what, I've tried everything, I can sit back and just watch whatever happens, happen. But he's honestly talking in film, he's talking to us on the sideline, he's talking to the young guys trying to make sure that they know things are going to get better, they know things are going to shift in the right direction. So he's just showing that through tough times, he's going to still be himself and be the leader that he is.",
+      "verbatim_original_language": "",
+      "start_seconds": 247,
+      "end_seconds": 290,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jarrett Allen praises Donovan Mitchell for his leadership during the Cavs current struggles: He is still somebody that people want to follow in the toughest times. He is talking in film and making sure the young guys know things will shift.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Donovan Mitchell"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jarrett Allen praises Donovan Mitchell for his leadership and communication during a difficult stretch for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Sam Merrill",
+      "timestamp": "07:40",
+      "summary_phrase": "Sam Merrill on the need to improve transition defense",
+      "names_mentioned": [],
+      "excerpt": "being better in transition is where it starts, and then everything kind of flows from there.",
+      "quote": "I think with starts the transition, we're generally when we're able to get teams into the half court, we're a pretty good defense. So I think being better in transition is where it starts, and then everything kind of flows from there.",
+      "verbatim_original_language": "",
+      "start_seconds": 460,
+      "end_seconds": 476,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Sam Merrill identifies the key to the Cavs defense: When we are able to get teams into the half court, we are a pretty good defense. Being better in transition is where it starts, and then everything flows from there.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Sam Merrill explains that the team needs to improve its transition defense to be more effective.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Sam Merrill",
+      "timestamp": "08:21",
+      "summary_phrase": "Sam Merrill on his defensive approach against elite players",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "I've always felt like I'm a pretty good defensive player and there's so much more to defense",
+      "quote": "I've always felt like I'm a pretty good defensive player and there's so much more to defense than just can you stand in front of your guy, which I can. But everyone's, these are the best players in the world, everyone's going to get scored on occasionally. But I feel like just being able to communicate things and not just be in the right spots to do the right things, that's something I've always felt like I've been good at. But as I've been in the league longer and had more opportunities to guard some of the better players, I've grown more and more confident. I think with me, like when I'm guarding Stephen Curry or the worst offensive player on the team, I take a ton of pride in that. I try to play as hard as I can on the defensive end.",
+      "verbatim_original_language": "",
+      "start_seconds": 501,
+      "end_seconds": 556,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Sam Merrill on his defensive mindset: Whether I am guarding Stephen Curry or the worst offensive player on the team, I take a ton of pride in that. I try to play as hard as I can on the defensive end.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "CLE",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Sam Merrill discusses his defensive approach and confidence when guarding elite players like Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Sam Merrill",
+      "timestamp": "10:30",
+      "summary_phrase": "Sam Merrill on the conditioning required for his off-ball movement",
+      "names_mentioned": [],
+      "excerpt": "the conditioning obviously is what really stands out. I don't think people realize how hard it is",
+      "quote": "The conditioning obviously is what really stands out. I don't think people realize how hard it is to run around the way that he does and still find a way to get your legs in your shot. And like he's a lot of times he's the one that teams are going at defensively, so to be able to do all that is, but also like he shows up and competes with a great team and he's willing to get off the ball and set screens and do all the dirty work. So that's kind of why I have so much respect for him.",
+      "verbatim_original_language": "",
+      "start_seconds": 630,
+      "end_seconds": 670,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Sam Merrill on the difficulty of playing like Stephen Curry: I do not think people realize how hard it is to run around the way that he does and still find a way to get your legs in your shot.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "CLE",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Sam Merrill explains why he respects Stephen Curry's conditioning and willingness to do dirty work on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "smQdNRN9szM",
+  "url": "https://www.youtube.com/watch?v=smQdNRN9szM",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-12T17:16:14Z",
+  "duration_seconds": 737,
+  "processed_at": "2026-12-13T06:31:28Z",
+  "run_id": "2026-12-13-overnight",
+  "is_one_off": false
+}
