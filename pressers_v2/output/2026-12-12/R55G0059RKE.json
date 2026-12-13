@@ -1,0 +1,269 @@
+{
+  "video_title": "Media Availability: Interim Head Coach Caporn, Alex Sarr, and Will Riley | 12.12.26",
+  "speakers_seen": [
+    "Adam Caporn",
+    "Alex Sarr",
+    "Will Riley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:01",
+      "summary_phrase": "Adam Caporn on Wizards' offensive struggles and disjointed second-half start",
+      "names_mentioned": [],
+      "excerpt": "I just didn't do a great job getting us into offense.",
+      "quote": "In the second half, I just didn't do a great job getting us into offense. We had been getting stops, running, and playing pretty free, and then as the game slowed and the momentum shifted, we had a disjointed start. They pressed us, I didn't love our approach to that, and I need to get us into offense just to settle in, move the basketball. I think when we did that, we were still threatening, but we just had too many possessions that turned into turnovers and we weren't on the same page.",
+      "text_blocks": [],
+      "start_seconds": 1,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Adam Caporn takes accountability for the Wizards offensive struggles in the second half saying he did not do a great job getting the team into their sets as momentum shifted",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Interim head coach Adam Caporn discusses the team's offensive struggles and disjointed performance during the second half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Adam Caporn",
+      "timestamp": "01:34",
+      "summary_phrase": "Adam Caporn on Hornets' third-quarter run and defensive rebounding issues",
+      "names_mentioned": [
+        "Diabate",
+        "Cokburn"
+      ],
+      "excerpt": "We weren't organized enough offensively, and I played a role in that for sure.",
+      "quote": "We had a stretch there in the third quarter, it was disappointing for sure. We weren't organized enough offensively, and I played a role in that for sure. I played a role in everything, but we didn't do the things we've been doing on the defensive end. They had eight or nine offensive rebounds in that quarter, and just individual defense, we weren't quite back, we weren't quite set, we were chasing them. We were imposing our will in the first half, we just need to lean into that. We saw a drop in that, called that early timeout, we addressed it, but we weren't quite able to turn it.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 136,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Adam Caporn points to a lack of organization and defensive rebounding issues as the primary reasons for the Wizards third quarter collapse against the Hornets",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS",
+          "CHO"
+        ],
+        "topics": [],
+        "context": "Adam Caporn reflects on the team's defensive rebounding issues and lack of organization during the third quarter against the Hornets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Adam Caporn",
+      "timestamp": "04:13",
+      "summary_phrase": "Adam Caporn on decision to limit Alex Sarr's minutes",
+      "names_mentioned": [
+        "Alex Sarr",
+        "Chris"
+      ],
+      "excerpt": "I thought Chris was really doing a good job fighting on the glass.",
+      "quote": "Alex played well, certainly discussed it. I thought Chris was really doing a good job fighting on the glass, giving us a steadying presence on the offensive end. The way they were disrupting, I thought Chris's decision-making—we needed another person that could make a play—and Chris made a few good plays. That's what it was.",
+      "text_blocks": [],
+      "start_seconds": 253,
+      "end_seconds": 274,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Adam Caporn explains the decision to limit Alex Sarrs minutes in favor of Chris noting the need for a steadying presence and better decision making on the offensive end",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alex Sarr"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Adam Caporn explains the decision to limit Alex Sarr's minutes in favor of Chris during the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Alex Sarr",
+      "timestamp": "05:43",
+      "summary_phrase": "Alex Sarr on Wizards' mistakes and need for better execution",
+      "names_mentioned": [],
+      "excerpt": "We obviously made mistakes down the stretch that we want to be better at.",
+      "quote": "We obviously made mistakes down the stretch that we want to be better at, just keeping a lead, growing a lead. There's a lot we can learn from this game going back and watching the film.",
+      "text_blocks": [],
+      "start_seconds": 343,
+      "end_seconds": 357,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Alex Sarr says the Wizards need to learn from their mistakes down the stretch after failing to maintain their lead against the Hornets",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Alex Sarr discusses the team's mistakes down the stretch and the need to improve execution when holding a lead.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Alex Sarr",
+      "timestamp": "06:24",
+      "summary_phrase": "Alex Sarr on Moussa Diabate's second-half rebounding impact",
+      "names_mentioned": [
+        "Moussa Diabate"
+      ],
+      "excerpt": "We switched more in the second half, so he was able to get a lot of second-chance points.",
+      "quote": "Moussa Diabate had one rebound in the first half and then nine in the second. We switched more in the second half, so he was able to get a lot of second-chance points. That definitely hurt us.",
+      "text_blocks": [],
+      "start_seconds": 384,
+      "end_seconds": 398,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Alex Sarr identifies the defensive switch as the key factor that allowed Moussa Diabate to dominate the glass in the second half",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Moussa Diabate"
+        ],
+        "teams": [
+          "WAS",
+          "CHO"
+        ],
+        "topics": [],
+        "context": "Alex Sarr comments on the impact Moussa Diabate had on the game through rebounding in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Will Riley",
+      "timestamp": "09:35",
+      "summary_phrase": "Will Riley on Wizards' offensive slowdown in the second half",
+      "names_mentioned": [],
+      "excerpt": "First half we were playing really fast, we were moving it, getting good shots up.",
+      "quote": "First half we were playing really fast, we were moving it, getting good shots up. Second half we slowed down a little bit and we weren't able to make shots at the end of the day, so they were hitting shots. That's just how the game went.",
+      "text_blocks": [],
+      "start_seconds": 575,
+      "end_seconds": 593,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Will Riley says the Wizards lost their offensive pace in the second half and simply could not make shots when it mattered most",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Will Riley describes the team's offensive slowdown in the second half compared to their fast-paced performance in the first half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Will Riley",
+      "timestamp": "10:44",
+      "summary_phrase": "Will Riley on maintaining consistency across changing roles",
+      "names_mentioned": [],
+      "excerpt": "I feel like that was a good way to get used to staying consistent in my routine.",
+      "quote": "It was up and down for me, I was playing, I wasn't playing, then I was playing. I feel like that was a good way to get used to staying consistent in my routine and staying consistent in my mindset. Now I'm able to show that no matter what position or what role I have, I'm able to stay consistent, so I've been trying to do that.",
+      "text_blocks": [],
+      "start_seconds": 644,
+      "end_seconds": 670,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Will Riley discusses the challenge of staying consistent in his routine despite an up and down role in the rotation",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Will Riley discusses his efforts to maintain a consistent routine and mindset despite fluctuating playing time and roles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Will Riley",
+      "timestamp": "14:01",
+      "summary_phrase": "Will Riley on his development as a defender and coach's advice",
+      "names_mentioned": [
+        "Adam Caporn"
+      ],
+      "excerpt": "Like Adam Caporn always says to me, he says if you're going to make a mistake, make it an aggressive mistake.",
+      "quote": "I feel like I've grown a lot as a defender this year, knowing where I'm supposed to be, definitely instills confidence in me. Being able to be assertive, and like Adam Caporn always says to me, he says if you're going to make a mistake, make it an aggressive mistake. I feel like that's been a good thing for me.",
+      "text_blocks": [],
+      "start_seconds": 841,
+      "end_seconds": 864,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Will Riley says Adam Caporn encourages him to play with confidence on defense noting the coach tells him if you are going to make a mistake make it an aggressive mistake",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Adam Caporn"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Will Riley reflects on his development as a defender and shares advice he received from coach Adam Caporn.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "R55G0059RKE",
+  "url": "https://www.youtube.com/watch?v=R55G0059RKE",
+  "channel_team": "Washington Wizards",
+  "published": "2026-12-13T04:42:29Z",
+  "duration_seconds": 881,
+  "processed_at": "2026-12-13T05:38:14Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

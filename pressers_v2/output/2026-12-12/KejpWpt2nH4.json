@@ -1,0 +1,77 @@
+{
+  "video_title": "“I'm Finding My Footing With The Team.” | Zyon Pullin Postgame Sound | 12.12.26",
+  "speakers_seen": [
+    "Zyon Pullin"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Zyon Pullin",
+      "timestamp": "00:04",
+      "summary_phrase": "Zyon Pullin on adjusting to his first NBA minutes",
+      "names_mentioned": [],
+      "excerpt": "playing meaningful minutes has been definitely an adjustment for me",
+      "quote": "It is opportunity. It is my first time getting a feel for the NBA game and playing meaningful minutes has been definitely an adjustment for me. I am just trying to figure out where I fit in and fitting in with the guys. I think the more you play, the more comfortable you get, so just trying to get my rhythm there.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Zyon Pullin on his transition to the NBA rotation: It is my first time getting a feel for the NBA game and playing meaningful minutes has been definitely an adjustment for me. I am just trying to figure out where I fit in.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Zyon Pullin discusses his transition to playing meaningful minutes in the NBA during a postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Zyon Pullin",
+      "timestamp": "00:32",
+      "summary_phrase": "Zyon Pullin on the difference between G League and NBA",
+      "names_mentioned": [],
+      "excerpt": "there is nothing that replicates being in the game and having to just the flow",
+      "quote": "The G League and practice, there is nothing that replicates being in the game and having to just the flow and everything. It is completely different. I have been trying to figure it out and there are the ups and downs, but I am just trying to find where I fit in with this team and whatever the team needs me to do, I try to do that to the best of my ability.",
+      "verbatim_original_language": "",
+      "start_seconds": 32,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Zyon Pullin on the jump from the G League to the NBA: There is nothing that replicates being in the game and having to just the flow and everything. It is completely different.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Zyon Pullin explains the differences between G League play and the NBA game after his recent performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "KejpWpt2nH4",
+  "url": "https://www.youtube.com/watch?v=KejpWpt2nH4",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-13T05:17:51Z",
+  "duration_seconds": 101,
+  "processed_at": "2026-12-13T05:37:29Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

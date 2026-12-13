@@ -1,0 +1,188 @@
+{
+  "video_title": "“Really Proud Of The Way Everyone Contributed.” | Chris Finch Postgame Sound | 12.12.26",
+  "speakers_seen": [
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "timestamp": "00:06",
+      "summary_phrase": "Chris Finch on the Timberwolves' aggressive start to the game",
+      "names_mentioned": [
+        "JK"
+      ],
+      "excerpt": "we knew we had to be aggressive there, kept it alive",
+      "quote": "I thought the way we all started the game, even JK on the very first play, he went and got an offensive rebound. We knew we had to be aggressive there, kept it alive, and I think it actually resulted in a foul. Bones has just been dialed in for a long time. We had 21 assists at halftime, but we were really smart offense tonight. Whatever the play was, we took it. Of course, we shot the lights out to start the game, and that always helps build a big cushion.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch praised the Timberwolves for their aggressive start and smart offensive play tonight, noting that the team was dialed in and moved the ball well with 21 assists by halftime.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Head coach Chris Finch discusses the team's aggressive offensive start and ball movement during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "00:46",
+      "summary_phrase": "Chris Finch on Rudy Gobert's decision-making and team chemistry",
+      "names_mentioned": [
+        "Rudy",
+        "Rudy Gobert"
+      ],
+      "excerpt": "when they put Smalls on Rudy, we threw it to Rudy and Rudy was in the pocket",
+      "quote": "I was really pleased the way we kept feeling ourselves and feeling our way through the game, rather, and that when they put Smalls on Rudy, we threw it to Rudy and Rudy was in the pocket, he made really good decisions. I'm really proud of this win, just with the way everybody contributed and being down so many guys.",
+      "text_blocks": [],
+      "start_seconds": 46,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch was pleased with the team chemistry and Rudy Gobert's decision making against the Suns, saying he is really proud of the win given how many players the team is currently missing.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch praises Rudy Gobert's decision-making in the pocket and the team's collective effort despite missing several players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "01:12",
+      "summary_phrase": "Chris Finch on Zion Williamson's aggressive play and mental toughness",
+      "names_mentioned": [
+        "Zion"
+      ],
+      "excerpt": "it's all about his aggressiveness, as long as he maintains aggressive we've seen him do this",
+      "quote": "It's all about his aggressiveness. As long as he maintains aggressive, we've seen him do this in the summer, in the G League, of course, and summer league and all the situations. It's about opportunity. We have a very deep team and he's put the work in, he stays patient, and now he's making the most of it. That's what it's all about. Not always getting your opportunity is a hard thing for young guys, but being ready when it comes and making the most of it is a sign of mental toughness too.",
+      "text_blocks": [],
+      "start_seconds": 72,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Chris Finch praised Zion Williamson for his mental toughness and patience, noting that he has stayed ready for his opportunity and is now making the most of his minutes.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses Zion Williamson's patience and mental toughness while waiting for his opportunity to contribute.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "02:00",
+      "summary_phrase": "Chris Finch on responding to the Suns' second-half run",
+      "names_mentioned": [
+        "Zion"
+      ],
+      "excerpt": "we responded real well, found our defense again, and that was important",
+      "quote": "I know like our start to the second half, we were sleepwalking out there, so didn't want them to come and cut into it right away. They did, but we responded real well, found our defense again, and that was important. And then just made enough plays offensively, and of course Zion was huge in that second half.",
+      "text_blocks": [],
+      "start_seconds": 120,
+      "end_seconds": 142,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "After a slow start to the second half, Chris Finch says the Timberwolves were able to find their defense again and make enough plays to hold off the Suns.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "MIN",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Chris Finch explains how the team responded to a second-half run by the Phoenix Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "02:23",
+      "summary_phrase": "Chris Finch on managing an eight-man rotation due to injuries",
+      "names_mentioned": [
+        "Isaiah",
+        "Cody",
+        "Jaden"
+      ],
+      "excerpt": "I came into the game thinking I would play one of Isaiah or Cody",
+      "quote": "I kind of came into the game thinking I would play one of Isaiah or Cody, but those guys that were playing were playing well and we had a good rhythm with guys coming in and out. We had a bit of foul trouble with Jaden we had to kind of navigate around, so I just kind of went with the guys that were out there and in a groove. Everybody's minutes were up, but not out of hand.",
+      "text_blocks": [],
+      "start_seconds": 143,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch explains his rotation management tonight, saying he stuck with the guys who were in a groove rather than forcing substitutions while navigating foul trouble.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Isaiah",
+          "Cody",
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions",
+          "injuries"
+        ],
+        "context": "Chris Finch explains his rotation management and decision to stick with players in a rhythm while navigating foul trouble.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "CpeDINfu1gY",
+  "url": "https://www.youtube.com/watch?v=CpeDINfu1gY",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-13T05:13:46Z",
+  "duration_seconds": 185,
+  "processed_at": "2026-12-13T05:37:38Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

@@ -1,0 +1,251 @@
+{
+  "video_title": "Cavs vs Warriors | Evan Mobley Post Game | 12.12.2026",
+  "speakers_seen": [
+    "Evan Mobley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Evan Mobley",
+      "timestamp": "00:04",
+      "summary_phrase": "Evan Mobley on closing out games and maintaining momentum",
+      "names_mentioned": [],
+      "excerpt": "we got to close it out a little better. We let them back into it",
+      "quote": "The end of the second, we got to close it out a little better. We let them back into it, gave them a little momentum going into the third and then the start of the third as well. They got some momentum going and I think if we cover those two, it might have been a different game. Down the stretch, it might be a different story, but I think we got to do better controlling momentum going into certain quarters.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Evan Mobley says the Cavs need to do a better job controlling momentum going into the end of quarters after letting the Warriors back into the game.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Evan Mobley discusses the team's inability to maintain momentum against the Warriors during the second and third quarters.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Evan Mobley",
+      "timestamp": "00:40",
+      "summary_phrase": "Evan Mobley on team effort and drawing fouls",
+      "names_mentioned": [],
+      "excerpt": "some guys who are getting fouls from giving effort, which is a plus",
+      "quote": "He was putting in the guys that were trying to give that most effort and some guys who are getting fouls from giving effort, which is a plus. I think we definitely came out there with a lot of energy and a lot of fight and I think if we continue to play like this for longer periods of time and throughout the whole entire game and stack days and stack games, I think things will start to turn over how we want them to.",
+      "verbatim_original_language": "",
+      "start_seconds": 40,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Evan Mobley on the team effort against Golden State: If we continue to play like this and stack days and stack games I think things will start to turn over how we want them to.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley reflects on the team's effort and energy levels during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Evan Mobley",
+      "timestamp": "01:28",
+      "summary_phrase": "Evan Mobley on his physical recovery and game impact",
+      "names_mentioned": [],
+      "excerpt": "I feel like I did a pretty good job of that. I feel like I'm still not all the way there",
+      "quote": "I was trying to just go out there and create energy as much as possible, rebound, run, get down the floor and get to my spots and knock them down. I feel like I did a pretty good job of that. I feel like I'm still not all the way there, still got to get my legs all the way under me, but I think I did a good job personally tonight of trying to come out there and impose my will on the game.",
+      "verbatim_original_language": "",
+      "start_seconds": 88,
+      "end_seconds": 121,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Evan Mobley says he is still working to get his legs back under him but felt he did a good job tonight of trying to impose his will on the game.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley discusses his personal performance and his ongoing physical recovery.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Evan Mobley",
+      "timestamp": "02:03",
+      "summary_phrase": "Evan Mobley on defensive scheme adjustments and rim protection",
+      "names_mentioned": [],
+      "excerpt": "I think that helps our defensive principles when I'm at the rim and J is at the rim",
+      "quote": "They were trying to keep me at the rim as much as possible and not have me switch on guards too much. So yeah, we switched a little bit less and I think that helps our defensive principles when I'm at the rim and J is at the rim, so we can protect the paint even better and I think that worked pretty well tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 123,
+      "end_seconds": 148,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Evan Mobley says the Cavs adjusted their defensive scheme to keep him and Jarrett Allen at the rim more often instead of switching onto guards.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jarrett Allen"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Evan Mobley explains the defensive strategy of keeping him and Jarrett Allen near the rim to protect the paint.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Evan Mobley",
+      "timestamp": "02:32",
+      "summary_phrase": "Evan Mobley on team resilience despite recent losses",
+      "names_mentioned": [],
+      "excerpt": "it's a great group. I think even through all this adversity, guys' heads are still high",
+      "quote": "It's a great group. I think even through all this adversity, guys' heads are still high and we're still fighting and we still have fight in us and I think we're going to keep fighting until it does turn around and eventually it will.",
+      "verbatim_original_language": "",
+      "start_seconds": 152,
+      "end_seconds": 169,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Evan Mobley on the current state of the Cavs: Even through all this adversity guys heads are still high and we are still fighting.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley comments on the team's resilience and morale despite recent losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Evan Mobley",
+      "timestamp": "02:53",
+      "summary_phrase": "Evan Mobley on moving past mistakes and maintaining focus",
+      "names_mentioned": [],
+      "excerpt": "can't really sit in it and dwell in it for a long period of time",
+      "quote": "You got to kind of wash it, but at the same time still learn from your mistakes. Just not let it dwell for too long. There's a lot of games, so you can't really sit in it and dwell in it for a long period of time and move on to the next and have a clean slate for when we are playing the next game and can't be thinking about the last one. So I think guys do a pretty good job of that and we're getting better at that every single game and we're going to get there.",
+      "verbatim_original_language": "",
+      "start_seconds": 173,
+      "end_seconds": 211,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Evan Mobley on the long NBA season: You have to wash it but at the same time still learn from your mistakes. You cannot really sit in it and dwell in it for a long period of time.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley discusses the importance of learning from mistakes and moving on to the next game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Evan Mobley",
+      "timestamp": "03:40",
+      "summary_phrase": "Evan Mobley on personal growth through adversity",
+      "names_mentioned": [],
+      "excerpt": "it definitely makes you grow and you got to come out of your shell",
+      "quote": "It definitely makes you grow and you got to come out of your shell, you got to do as much as possible to win and that's what I was trying to do tonight and come out with energy and just make plays as much as possible and I think that's going to help us in the long run, this all this adversity and digging deep and clawing and scratching just to get out of the hole. Once we do, I think it's going to benefit us.",
+      "verbatim_original_language": "",
+      "start_seconds": 220,
+      "end_seconds": 253,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Evan Mobley believes the current adversity the team is facing will help them grow in the long run: We are digging deep and clawing and scratching just to get out of the hole.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley talks about how facing adversity is helping him and the team grow.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Evan Mobley",
+      "timestamp": "04:30",
+      "summary_phrase": "Evan Mobley on the need to stop opponent momentum",
+      "names_mentioned": [],
+      "excerpt": "we got to stop the momentum earlier and not even let them get it",
+      "quote": "I think it's just the momentum. We got to stop the momentum earlier and not even let them get it, keep controlling the game. I think like I said, the end of the second they got a little push there and I think they were feeling good coming into the third and start of the third they got a little push and that gave them confidence. We got to cut that out early so they don't even have that and it's a different story from there.",
+      "verbatim_original_language": "",
+      "start_seconds": 270,
+      "end_seconds": 302,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Evan Mobley says the Cavs must cut off opponent momentum earlier to prevent teams from gaining confidence.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Evan Mobley reiterates the need to prevent opponents from gaining momentum during key stretches of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "liVKnOh16Fk",
+  "url": "https://www.youtube.com/watch?v=liVKnOh16Fk",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-13T04:50:35Z",
+  "duration_seconds": 302,
+  "processed_at": "2026-12-13T05:37:57Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

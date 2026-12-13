@@ -1,0 +1,205 @@
+{
+  "video_title": "Cavs vs Warriors | Kenny Atkinson Post Game | 12.12.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:04",
+      "summary_phrase": "Kenny Atkinson on the decision to change the starting lineup",
+      "names_mentioned": [],
+      "excerpt": "we got to look at everything. We got to try different stuff.",
+      "quote": "Like I said, after the Miami game, we got to look at everything. We got to try different stuff. So, that was one of the things we did.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 15,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavs are looking at everything and trying different things with the starting lineup after the recent loss to Miami.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson explains his decision to adjust the starting lineup following the team's recent performance against Miami.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:23",
+      "summary_phrase": "Kenny Atkinson on rotating the lineup to find winning combinations",
+      "names_mentioned": [
+        "Mario",
+        "Thomas",
+        "Jaylen",
+        "Craig"
+      ],
+      "excerpt": "Just trying to give other guys opportunities, try some other, you know, spin the wheel a little here",
+      "quote": "Just trying to give other guys opportunities, try some other, you know, spin the wheel a little here, trying to find combinations that work.",
+      "verbatim_original_language": "",
+      "start_seconds": 23,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says he is trying to spin the wheel a little bit with his rotations to find combinations that work for the Cavaliers.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson discusses his strategy of rotating players to identify effective lineup combinations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:36",
+      "summary_phrase": "Kenny Atkinson on the team's current slump and need for improvement",
+      "names_mentioned": [],
+      "excerpt": "I've seen so many twists and turns in the NBA, seen teams start off like this or worse",
+      "quote": "It's such a long season. I've seen so many twists and turns in the NBA, seen teams start off like this or worse than this and turn it around. We got to figure it out, obviously. We got to keep searching. We'll keep pounding the rock. We got a great, great leadership in there. That's always the saving grace for me.",
+      "verbatim_original_language": "",
+      "start_seconds": 96,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson remains confident in the Cavaliers despite their current slump saying they have great leadership and just need to keep pounding the rock.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson addresses the team's current losing streak and emphasizes the importance of team leadership.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:14",
+      "summary_phrase": "Kenny Atkinson on maintaining team morale during a difficult stretch",
+      "names_mentioned": [],
+      "excerpt": "sometimes you got to get get worse before it gets better, you know, that old saying",
+      "quote": "We got professionals. This is, you know, everybody goes through slumps. We're going through a slump right now. Like I said, we got great leadership. Keep your spirit right. Our vets will keep the group right. But, you know, this is part of it. And sometimes you got to get get worse before it gets better, you know, that old saying. So we just got to keep, um, keep searching.",
+      "verbatim_original_language": "",
+      "start_seconds": 134,
+      "end_seconds": 161,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson on the Cavaliers current slump: sometimes you have to get worse before it gets better.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson speaks about maintaining team morale and relying on veteran leadership during a difficult stretch.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:49",
+      "summary_phrase": "Kenny Atkinson on defensive effort and second-chance points",
+      "names_mentioned": [
+        "Steph"
+      ],
+      "excerpt": "I thought it was good for the most part. Obviously Steph got loose there a little bit",
+      "quote": "I thought it was good for the most part. Obviously Steph got loose there a little bit, but I thought in the second half, they started offensive rebounding on us. They got some some second shots early. That's the one that bothered me, but overall, I thought the effort was better defensively.",
+      "verbatim_original_language": "",
+      "start_seconds": 169,
+      "end_seconds": 189,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says he was pleased with the defensive effort against the Warriors but noted that giving up second chance points in the second half was a major issue.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "CLE",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson evaluates the team's defensive effort against the Warriors and notes concerns regarding second-chance points.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:20",
+      "summary_phrase": "Kenny Atkinson on defensive coverage and rim protection",
+      "names_mentioned": [],
+      "excerpt": "try to keep our guy bigs in coverage a little more, get them closer to the rim",
+      "quote": "Try to keep our guy bigs in coverage a little more, get them closer to the rim. Kind of kind of like that. I think something we got to look at going forward, staying in coverage more.",
+      "verbatim_original_language": "",
+      "start_seconds": 200,
+      "end_seconds": 214,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavaliers are looking at keeping their bigs in coverage closer to the rim moving forward.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson discusses potential adjustments to defensive coverage and rim protection strategies for future games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "Fr-_s8r7F5Y",
+  "url": "https://www.youtube.com/watch?v=Fr-_s8r7F5Y",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-13T03:43:13Z",
+  "duration_seconds": 217,
+  "processed_at": "2026-12-13T05:38:25Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

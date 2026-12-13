@@ -1,0 +1,187 @@
+{
+  "video_title": "Hornets at Wizards: Coach Charles Lee Postgame Media Availability | 12/12/2026",
+  "speakers_seen": [
+    "Charles Lee",
+    "Unidentified reporter"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Charles Lee",
+      "timestamp": "00:07",
+      "summary_phrase": "Charles Lee on the team's resilience after falling behind",
+      "names_mentioned": [],
+      "excerpt": "The guys should be really proud of the way they responded to going down.",
+      "quote": "The emotions were high, as they should be. The guys should be really proud of the way they responded to going down. Even as we were down, I thought there were some things that obviously we could tighten up, that we could be better, but we did get some pretty good looks out there and we missed them and they hit some tough ones. But we stuck with it, we committed to each other at a really high level, defensively and offensively, and it paid dividends. I thought as the game kept going on, we kept tightening the screws defensively to limit their paint points as the game kept going on.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Charles Lee on the Hornets comeback win against Washington: We stuck with it and committed to each other at a high level defensively and offensively and it paid dividends.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHA",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Head coach Charles Lee discusses the team's resilience and defensive effort during the postgame press conference following a game against the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Charles Lee",
+      "timestamp": "01:16",
+      "summary_phrase": "Charles Lee praises Brandon Miller's mental toughness and effort",
+      "names_mentioned": [
+        "Brandon Miller"
+      ],
+      "excerpt": "I think outside of the shots going down, the mental toughness that he showed to pick up two early fouls.",
+      "quote": "I'm happy for him. I know as much as he cares about the game, he cares about our team, he cares about his ability to help impact the game. It's good to see some shots go down knowing how hard he works every day. But I think outside of the shots going down, the mental toughness that he showed to pick up two early fouls, it'd be easy to quit, sulk. He didn't do that. He was engaged with his teammates, he came back out, still didn't make a couple shots, but he's offensive rebounding, he's defending at a high level, helping us rebound, and I thought that's what really got him going.",
+      "text_blocks": [],
+      "start_seconds": 76,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Charles Lee praised Brandon Miller for his mental toughness after early foul trouble: It would be easy to quit or sulk but he did not do that. He was engaged with his teammates.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Brandon Miller"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Charles Lee praises Brandon Miller for his mental toughness and ability to stay engaged despite early foul trouble.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Charles Lee",
+      "timestamp": "02:11",
+      "summary_phrase": "Charles Lee credits team leadership for rallying during adversity",
+      "names_mentioned": [
+        "Royse O'Neale",
+        "Kobe"
+      ],
+      "excerpt": "The leadership that we got from a bunch of guys vocally, from Royse O'Neale to Khan to Kobe.",
+      "quote": "The guys just really rallied around each other. I think they stayed committed to each other, they stayed committed to the game plan. The leadership that we got from a bunch of guys vocally, from Royse O'Neale to Khan to Kobe, down the line. I think that early on, as Washington was going on some runs, some calls didn't go our way, there definitely was a little bit of disappointment from our guys, which is natural, but we have to be able to move on to the next play and I thought that some of the guys stood up in a major way to help people be able to get through that moment of adversity and we responded.",
+      "text_blocks": [],
+      "start_seconds": 131,
+      "end_seconds": 176,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Charles Lee credits the leadership of Royce O Neale and others for helping the Hornets rally through adversity during the game against the Wizards.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Royce O'Neale"
+        ],
+        "teams": [
+          "CHA",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Charles Lee highlights the leadership shown by team members during a game against the Washington Wizards when facing adversity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Charles Lee",
+      "timestamp": "03:25",
+      "summary_phrase": "Charles Lee calls Moussa Diabate the engine of the team",
+      "names_mentioned": [
+        "Moussa Diabate",
+        "Kobe",
+        "Brandon Miller",
+        "Naz"
+      ],
+      "excerpt": "He's like an engine. He's the engine of our team, especially when it comes to the offensive rebounding.",
+      "quote": "He's like an engine. He's the engine of our team, especially when it comes to the offensive rebounding. It becomes contagious with everybody. So for him to get six and Brandon to come in and get three, Naz involved on the glass too, I think it's something that we take pride in. And you know, it's a way for us obviously to create more possessions for one another and we end up getting some really high quality looks at that point as the defense is collapsed in the paint. But it also, I think, is one of those things that kind of breaks the spirit of the other team as well.",
+      "text_blocks": [],
+      "start_seconds": 205,
+      "end_seconds": 248,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Charles Lee calls Moussa Diabate the engine of the Hornets team: He is the engine of our team especially when it comes to the offensive rebounding. It becomes contagious with everybody.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Moussa Diabate",
+          "Brandon Miller",
+          "Naz Reid"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Charles Lee describes Moussa Diabate as the engine of the team due to his impact on offensive rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Charles Lee",
+      "timestamp": "04:05",
+      "summary_phrase": "Charles Lee on team ball movement and bench contributions",
+      "names_mentioned": [
+        "Dennis",
+        "Christian"
+      ],
+      "excerpt": "I love the balance of our scoring. I thought Dennis came off the bench and gave us great minutes.",
+      "quote": "I thought we did a great job of sharing the ball with purpose, I think driving it. This is a team that has a couple really good individual defenders, but if you're able to get past that primary guy, they're in a scramble situation. For the most part, our guys made good decisions. I love the balance of our scoring. I thought Dennis came off the bench and gave us great minutes and Christian as well. The way that they keep working together and helping each other through their backup roles has been really impressive to watch.",
+      "text_blocks": [],
+      "start_seconds": 245,
+      "end_seconds": 282,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Charles Lee on the Hornets bench production: I love the balance of our scoring. I thought Dennis and Christian came off the bench and gave us great minutes.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dennis Smith Jr."
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Charles Lee discusses the team's ball movement and the contributions provided by bench players like Dennis Smith Jr. and Christian Wood.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "WF_Jz7UQhms",
+  "url": "https://www.youtube.com/watch?v=WF_Jz7UQhms",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-13T05:26:01Z",
+  "duration_seconds": 282,
+  "processed_at": "2026-12-13T05:37:22Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

@@ -1,0 +1,151 @@
+{
+  "video_title": "Zyon Pullin Postgame Interview After Win Against Phoenix Suns | 12.12.26",
+  "speakers_seen": [
+    "Zyon Pullin",
+    "Meghan McPeak"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Zyon Pullin",
+      "speakers": [
+        "Unidentified reporter",
+        "Zyon Pullin"
+      ],
+      "timestamp": "00:02",
+      "summary_phrase": "Zyon Pullin on his aggressive mindset and career-high performance",
+      "names_mentioned": [
+        "Zyon Pullin"
+      ],
+      "excerpt": "just coming out being aggressive. You know, just trying to be myself.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Zyon, you guys were down bodies. I'm going to start with your game tonight, a career night for you. You're also the first two-way player this season to have a 20-plus point game. Just what was your mindset coming into this that allowed you to play so free?"
+        },
+        {
+          "speaker": "Zyon Pullin",
+          "text": "I think just coming out being aggressive. You know, just trying to be myself. Honestly, whatever the game gave me, I was able to get some buckets early on. But I think just coming out being aggressive, trying to be myself."
+        }
+      ],
+      "start_seconds": 2,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Zyon Pullin on his career high performance and aggressive mindset: I think just coming out being aggressive, trying to be myself. Whatever the game gave me, I was able to get some buckets early on.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Zyon Pullin discusses his aggressive mindset and career-high performance following the Timberwolves win against the Phoenix Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Zyon Pullin",
+      "speakers": [
+        "Meghan McPeak",
+        "Zyon Pullin"
+      ],
+      "timestamp": "00:28",
+      "summary_phrase": "Zyon Pullin on coach's challenge to be more aggressive",
+      "names_mentioned": [
+        "Zyon Pullin"
+      ],
+      "excerpt": "just knowing what the expectation is, and it's just my job to go out there and do that.",
+      "text_blocks": [
+        {
+          "speaker": "Meghan McPeak",
+          "text": "You talked to me about a week ago just about how coach was very honest with you and told you to be more aggressive. The last couple of games, going back to that Sacramento game, you have been more assertive in the way that you have made your decision-making. How much does that honesty allow you to play the way you have been?"
+        },
+        {
+          "speaker": "Zyon Pullin",
+          "text": "I think it's great, just knowing what the expectation is, and it's just my job to go out there and do that. So whatever the team needs, just try to do that to the best of my ability."
+        }
+      ],
+      "start_seconds": 28,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Zyon Pullin on the impact of his coaches honesty regarding his role: I think it is great, just knowing what the expectation is, and it is just my job to go out there and do that.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Zyon Pullin explains how his coach's challenge to be more aggressive has helped his recent decision-making on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Zyon Pullin",
+      "speakers": [
+        "Unidentified reporter",
+        "Zyon Pullin"
+      ],
+      "timestamp": "00:53",
+      "summary_phrase": "Zyon Pullin on team's bounce-back mentality after Sacramento loss",
+      "names_mentioned": [
+        "Zyon Pullin"
+      ],
+      "excerpt": "we knew we needed to respond, you know, clearly left a bad taste in our mouth.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You guys had four players with 23 or more tonight, and the three-ball was falling very early in tonight's game. How much is that bounce-back mentality after a loss fuel you guys knowing that you didn't play to the standard against Sacramento and you wanted to prove it again tonight?"
+        },
+        {
+          "speaker": "Zyon Pullin",
+          "text": "It was super big. Just trying to set the tone early, you know, we knew we needed to respond, you know, clearly left a bad taste in our mouth. So just trying to come out, set the tone early, which I think we did a good job of that. And I think we got a bunch of guys that can do a bunch of different things, so it could be anyone's night."
+        }
+      ],
+      "start_seconds": 53,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Zyon Pullin on the Timberwolves bounce back win: We knew we needed to respond, clearly left a bad taste in our mouth. So just trying to come out, set the tone early, which I think we did a good job of that.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Zyon Pullin reflects on the team's bounce-back mentality following their previous loss to Sacramento.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "vaX8CA_JQZI",
+  "url": "https://www.youtube.com/watch?v=vaX8CA_JQZI",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-13T04:43:08Z",
+  "duration_seconds": 88,
+  "processed_at": "2026-12-13T05:38:05Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

@@ -1,0 +1,187 @@
+{
+  "video_title": "Jaime Jaquez Jr. Postgame Media Availability | 12.12.26",
+  "speakers_seen": [
+    "Jaime Jaquez Jr.",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jaime Jaquez Jr.",
+      "speakers": [
+        "Unidentified reporter",
+        "Jaime Jaquez Jr."
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Jaime Jaquez Jr. on his offensive approach and ball-handling role",
+      "names_mentioned": [],
+      "excerpt": "I'm just trying to keep it simple, really just focusing on getting to the paint",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Back-to-back 20-point games for you. What are you seeing offensively right now?"
+        },
+        {
+          "speaker": "Jaime Jaquez Jr.",
+          "text": "I'm just trying to keep it simple, really just focusing on getting to the paint, making the right read. And on my three-pointers, just when I'm open, just let them fly. Just try to keep it real simple."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 19,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jaime Jaquez Jr. on his recent offensive rhythm: I am just trying to keep it simple, really just focusing on getting to the paint, making the right read. And on my three-pointers, just when I am open, just let them fly.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Jaime Jaquez Jr. discusses his offensive mindset and approach to scoring after recording back-to-back 20-point games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jaime Jaquez Jr.",
+      "speakers": [
+        "Unidentified speaker",
+        "Jaime Jaquez Jr."
+      ],
+      "timestamp": "00:19",
+      "summary_phrase": "Jaime Jaquez Jr. on his experience as an initiator",
+      "names_mentioned": [],
+      "excerpt": "My role there is being an initiator.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Off of that, pregame Taylor said having you initiate a little bit was something he's thinking about or wants to see a little bit. So I guess from that ball-handling perspective, are you maybe looking for different things?"
+        },
+        {
+          "speaker": "Jaime Jaquez Jr.",
+          "text": "Yeah, something that I was used to. I did it a lot in Miami, that was kind of my role there is being an initiator. I think in the first 20 games we've been playing a lot more off-ball, trying to shoot my threes when I'm open and get my opportunity when I can. Whatever changes, I'm ready for whatever comes."
+        }
+      ],
+      "start_seconds": 19,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jaime Jaquez Jr. says he is comfortable taking on more of an initiator role if needed, noting that it was a role he was used to during his time in Miami.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Taylor Jenkins"
+        ],
+        "teams": [
+          "MIL",
+          "MIA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jaime Jaquez Jr. discusses his role as an initiator and his transition from playing off-ball to handling the ball more under coach Taylor Jenkins.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jaime Jaquez Jr.",
+      "speakers": [
+        "Unidentified speaker",
+        "Jaime Jaquez Jr."
+      ],
+      "timestamp": "01:06",
+      "summary_phrase": "Jaime Jaquez Jr. on the team's defensive identity and competitiveness",
+      "names_mentioned": [],
+      "excerpt": "We just got to find a different level of competitiveness that we just don't have right now.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "The coaches said that defense kind of needs to be this team's identity. So in your mind, what's the quick fix defensively for this group?"
+        },
+        {
+          "speaker": "Jaime Jaquez Jr.",
+          "text": "I think it's just having more individual pride. All of us, we just got to be better, myself included. I think we just got to find a different level of competitiveness that we just don't have right now. How we get there, it's a great question, but we're going to have to find a way to get there."
+        }
+      ],
+      "start_seconds": 66,
+      "end_seconds": 98,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Jaime Jaquez Jr. on the Bucks defensive struggles: I think it is just having more individual pride. I think we just have to find a different level of competitiveness that we just do not have right now.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Jaime Jaquez Jr. addresses the need for the team to improve their defensive identity and individual competitiveness.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jaime Jaquez Jr.",
+      "speakers": [
+        "Unidentified speaker",
+        "Jaime Jaquez Jr."
+      ],
+      "timestamp": "01:38",
+      "summary_phrase": "Jaime Jaquez Jr. on the team's struggle to punch back",
+      "names_mentioned": [],
+      "excerpt": "We haven't figured out a way to punch back yet.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "I know you've said many times you're tired of being sick and tired. I'm sure energy and effort you're kind of sick of that having to say that. But if you could easily turn it on, it'd be done. So any thoughts or any experience in your time in the league of how to bottle that up on a more regular basis?"
+        },
+        {
+          "speaker": "Jaime Jaquez Jr.",
+          "text": "I think it's just how much a team can withstand. We're all individuals, but we come together as a collective unit. Our collective unit, we're just taking the punches and we haven't figured out a way to punch back yet. It's something that we're going to have to learn collectively. Eventually something's going to change, eventually we're going to get sick and tired of it, but for now it's just not clicking."
+        }
+      ],
+      "start_seconds": 98,
+      "end_seconds": 150,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Jaime Jaquez Jr. on the team's current state: Our collective unit, we are just taking the punches and we have not figured out a way to punch back yet. It is something that we are going to have to learn collectively.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Jaime Jaquez Jr. reflects on the team's collective struggle to respond to adversity during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "uohGhl4jMN8",
+  "url": "https://www.youtube.com/watch?v=uohGhl4jMN8",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-13T01:16:24Z",
+  "duration_seconds": 162,
+  "processed_at": "2026-12-13T05:38:36Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

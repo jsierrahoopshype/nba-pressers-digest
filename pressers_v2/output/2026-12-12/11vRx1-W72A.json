@@ -1,0 +1,542 @@
+{
+  "video_title": "POSTGAME SOUND: ORLANDO MAGIC VS. PHILADELPHIA 76ERS | COACH SWEENEY,  BANE & SUGGS",
+  "speakers_seen": [
+    "Coach Sweeney",
+    "Jalen Suggs",
+    "Cole Anthony"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:06",
+      "summary_phrase": "Jalen Suggs' energy and impact on the team",
+      "names_mentioned": [
+        "Jalen Suggs"
+      ],
+      "excerpt": "Jalen right from the jump, great on both sides, his energy really uplifted us.",
+      "quote": "I thought the approach was exactly what we were looking for. Jalen right from the jump, great on both sides, his energy really uplifted us. We've seen from him when he brings that type of spirit, what it does to the team. I thought across the board, the guys did a great job of sustaining it throughout the night regardless of the situation.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney praised Jalen Suggs for his energy and impact on both ends of the floor in tonight's win, noting how his spirit consistently uplifts the entire team.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Suggs"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Coach Sweeney discusses Jalen Suggs' energy and impact on the team during a postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:35",
+      "summary_phrase": "Team response to Franz Wagner's injury",
+      "names_mentioned": [
+        "Franz Wagner",
+        "Jalen Suggs",
+        "Paolo Banchero",
+        "Wendell Carter Jr."
+      ],
+      "excerpt": "I loved how the team played after that. Scoot gave us a huge boost.",
+      "quote": "Really tough. But I loved how the team played after that. Scoot gave us a huge boost and the guys did a great job guarding and competing on both ends. I thought it was really exceptional. AB did a great job in the second half, both the big guys, Goga and Wendell were excellent. Anytime a guy goes down it's really tough, but those guys did a good job of responding.",
+      "text_blocks": [],
+      "start_seconds": 35,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Coach Sweeney on the team's response to the Franz Wagner injury: I loved how the team played after that. The guys did a great job of responding.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Franz Wagner"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Coach Sweeney comments on how the team responded after Franz Wagner left the game due to an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:00",
+      "summary_phrase": "Franz Wagner's injury status update",
+      "names_mentioned": [
+        "Franz Wagner"
+      ],
+      "excerpt": "He's doing good and he'll be re-evaluated.",
+      "quote": "Anytime you go down like that, it's tough, but he's doing good and he'll be re-evaluated.",
+      "text_blocks": [],
+      "start_seconds": 60,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "Coach Sweeney provides a brief update on Franz Wagner after his injury: He is doing good and will be re-evaluated.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Franz Wagner"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Coach Sweeney provides a status update on Franz Wagner after he left the game with an injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:12",
+      "summary_phrase": "Jalen Suggs' defensive impact and playmaking",
+      "names_mentioned": [
+        "Jalen Suggs"
+      ],
+      "excerpt": "He does such a good job guarding the basketball, point of attack defense.",
+      "quote": "He does such a good job guarding the basketball, point of attack defense. I thought he really tried to make the right play with conviction tonight on the offensive end and then did a great job of playing the play he was on regardless of the circumstances. Really did a good job of moving on when needed to and sticking to being in the moment.",
+      "text_blocks": [],
+      "start_seconds": 72,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Coach Sweeney highlights Jalen Suggs' defensive growth, specifically his point of attack defense and his ability to stay in the moment throughout the game.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Suggs"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney evaluates Jalen Suggs' defensive performance and decision-making during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:38",
+      "summary_phrase": "Cole Anthony's leadership and high-caliber play",
+      "names_mentioned": [
+        "Cole Anthony",
+        "LeBron James"
+      ],
+      "excerpt": "He's been playing high-caliber basketball here for a while now.",
+      "quote": "He's been playing high-caliber basketball here for a while now, and defensively taking on the challenge of guarding LeBron on the offensive end, taking on more of a playmaking responsibility and then just the leadership throughout the game was great.",
+      "text_blocks": [],
+      "start_seconds": 98,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Coach Sweeney on Cole Anthony: He has been playing high-caliber basketball, taking on the challenge of guarding LeBron and stepping up with leadership and playmaking.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cole Anthony",
+          "LeBron James"
+        ],
+        "teams": [
+          "ORL",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney praises Cole Anthony's leadership and his defensive assignment against LeBron James.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Coach Sweeney",
+      "timestamp": "02:13",
+      "summary_phrase": "Areas for improvement after road win",
+      "names_mentioned": [],
+      "excerpt": "As well as we played tonight, I think we need to do a better job.",
+      "quote": "As well as we played tonight, I think we need to do a better job of taking care of the basketball still. That's something that we have to do a better job of and then with these guys, we know defending without fouling is going to be really important and then being ready for them to bring their best and we're going to have to be ready to match and exceed it.",
+      "text_blocks": [],
+      "start_seconds": 133,
+      "end_seconds": 161,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Despite the win, Coach Sweeney says the Magic still need to improve at taking care of the basketball and defending without fouling.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney identifies areas for team improvement despite the road victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jalen Suggs",
+      "timestamp": "02:35",
+      "summary_phrase": "Importance of setting the tone on the road",
+      "names_mentioned": [],
+      "excerpt": "On the road, against good teams, you got to set the tone.",
+      "quote": "On the road, against good teams, you got to set the tone, let them know that we're here to play and thought we did a good job of that early and really sustaining it throughout. They had a couple runs, but we were able to weather the storm and get it done.",
+      "text_blocks": [],
+      "start_seconds": 155,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jalen Suggs on winning on the road: You have to set the tone, let them know that we are here to play. We were able to weather the storm and get it done.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs explains the importance of setting the tone early when playing on the road.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jalen Suggs",
+      "timestamp": "03:00",
+      "summary_phrase": "Cole Anthony's impact as a shot creator",
+      "names_mentioned": [
+        "Cole Anthony"
+      ],
+      "excerpt": "He's another shot creator, a guy that can get in the paint and make plays for us.",
+      "quote": "I've been playing against him for years and the talent speaks for itself. He's another shot creator, a guy that can get in the paint and make plays for us and we desperately need that and he's been exactly what we needed.",
+      "text_blocks": [],
+      "start_seconds": 180,
+      "end_seconds": 196,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jalen Suggs on Cole Anthony: He is another shot creator, a guy that can get in the paint and make plays for us and we desperately need that.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cole Anthony"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Suggs discusses the value Cole Anthony brings to the team as a shot creator.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jalen Suggs",
+      "timestamp": "03:30",
+      "summary_phrase": "Team resilience after Franz Wagner's injury",
+      "names_mentioned": [
+        "Franz Wagner"
+      ],
+      "excerpt": "Anytime a guy goes down, it sucks.",
+      "quote": "Anytime a guy goes down, it sucks and Franz has obviously been playing great basketball, leading the charge for us, but I like the way that our group stayed together, weathered the storm and stayed the course.",
+      "text_blocks": [],
+      "start_seconds": 210,
+      "end_seconds": 224,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jalen Suggs on the team staying together after Franz Wagner went down: It sucks, but I like the way that our group stayed together, weathered the storm and stayed the course.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Franz Wagner"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jalen Suggs reflects on the team's resilience following Franz Wagner's injury during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jalen Suggs",
+      "timestamp": "03:55",
+      "summary_phrase": "Cole Anthony's competitive spirit on both ends",
+      "names_mentioned": [
+        "Cole Anthony"
+      ],
+      "excerpt": "That's the Cole Anthony I know, competing on the defensive end, aggressive, looking for his shot.",
+      "quote": "That's the Cole Anthony I know, competing on the defensive end, aggressive, looking for his shot, looking to playmake for others, pushing the pace. With Boogie going down, we're going to need more of that and I know he's ready for it.",
+      "text_blocks": [],
+      "start_seconds": 235,
+      "end_seconds": 251,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jalen Suggs on Cole Anthony: That is the Cole Anthony I know, competing on the defensive end, aggressive, looking for his shot and looking to playmake for others.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cole Anthony"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Suggs praises Cole Anthony's competitive spirit and his ability to step up.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Jalen Suggs",
+      "timestamp": "04:34",
+      "summary_phrase": "Versatility of the offense with deep shooting",
+      "names_mentioned": [
+        "Coach Sweeney"
+      ],
+      "excerpt": "Coach Sweeney's done a good job in empowering us and it's really added versatility to our attack.",
+      "quote": "I think Coach Sweeney's done a good job in empowering us and it's really added versatility to our attack. It's given us a lot of opportunities to fire them off and it's paying off.",
+      "text_blocks": [],
+      "start_seconds": 274,
+      "end_seconds": 287,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jalen Suggs credits Coach Sweeney for empowering the team, saying it has added versatility to their attack and is paying off.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jalen Suggs credits Coach Sweeney for empowering the team and adding versatility to their offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Jalen Suggs",
+      "timestamp": "05:06",
+      "summary_phrase": "Expectations for the upcoming game against Philadelphia",
+      "names_mentioned": [],
+      "excerpt": "Obviously they're going to come out hungry after losing two in a row.",
+      "quote": "Obviously they're going to come out hungry after losing two in a row. We're going to have to get off to a good start and feed off the crowd.",
+      "text_blocks": [],
+      "start_seconds": 306,
+      "end_seconds": 317,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jalen Suggs on the upcoming game against Philadelphia: They are going to come out hungry after losing two in a row. We have to get off to a good start.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs shares his expectations for the upcoming game against the Philadelphia 76ers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Cole Anthony",
+      "timestamp": "05:25",
+      "summary_phrase": "Team preparation and mental focus",
+      "names_mentioned": [],
+      "excerpt": "We talked about it in the locker room beforehand, we talked about it yesterday.",
+      "quote": "We talked about it in the locker room beforehand, we talked about it yesterday. So it's something we knew we had to do coming into the game and I think everybody's ability to be locked in, dialed in, not only mentally but physically, throwing the first punch, being handsy, knock them off their spot and impose our will on the game from the jump went a long way and we were able to sustain it tonight which I think is the growth.",
+      "text_blocks": [],
+      "start_seconds": 325,
+      "end_seconds": 357,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cole Anthony on the team's focus: We talked about throwing the first punch, being handsy, knocking them off their spot and imposing our will on the game from the jump.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Cole Anthony discusses the team's mental preparation and focus leading into the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Cole Anthony",
+      "timestamp": "05:50",
+      "summary_phrase": "Team response to Franz Wagner's injury",
+      "names_mentioned": [
+        "Franz Wagner"
+      ],
+      "excerpt": "You never want to see one of your guys walk off the court.",
+      "quote": "You never want to see one of your guys walk off the court and you know how much work he's put in to be out here for us and to help us win games. So all we can do is pray for him, trust he'll be okay, but everybody else stayed locked in, we didn't skip a beat, game plan stayed the same and aggressiveness stayed the same.",
+      "text_blocks": [],
+      "start_seconds": 350,
+      "end_seconds": 376,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Cole Anthony on the team's reaction to Franz Wagner's injury: You never want to see one of your guys walk off the court. We pray for him, but everybody else stayed locked in and we did not skip a beat.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Franz Wagner"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Cole Anthony reacts to Franz Wagner's injury and how the team maintained their focus.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Cole Anthony",
+      "timestamp": "06:28",
+      "summary_phrase": "Jalen Suggs' integration into the Magic system",
+      "names_mentioned": [
+        "Jalen Suggs"
+      ],
+      "excerpt": "He's a free spirit, man. He's a really dope human to be around.",
+      "quote": "He's a free spirit, man. He's a really dope human to be around, conversations off the court, getting to spend time in practices and shootarounds. He's got a really dope mind, so whenever he gets out on the court he loves to compete and then you guys see the skill that he has. So it's been a joy to add to our backcourt group and he's helping us win games at a high level.",
+      "text_blocks": [],
+      "start_seconds": 388,
+      "end_seconds": 416,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Cole Anthony on Jalen Suggs: He is a free spirit, man. He is a really dope human to be around. It has been a joy to add him to our backcourt group.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Suggs"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cole Anthony describes his relationship with Jalen Suggs and his integration into the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Cole Anthony",
+      "timestamp": "07:13",
+      "summary_phrase": "Cole Anthony's mindset and performance",
+      "names_mentioned": [
+        "Jalen Suggs"
+      ],
+      "excerpt": "I was just trying to be. Me and Suggs had a great conversation last night.",
+      "quote": "I was just trying to be. Me and Suggs had a great conversation last night and it just felt really free tonight. I really just wanted to come out, impose my will, chase the feeling, and came out early, shot with confidence, played with confidence, trusted getting to my spots and had faith in all I've been doing and a great result.",
+      "text_blocks": [],
+      "start_seconds": 433,
+      "end_seconds": 457,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Cole Anthony on his performance: Me and Suggs had a great conversation last night and it just felt really free tonight. I really just wanted to come out, impose my will and chase the feeling.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Suggs"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Cole Anthony explains his mindset and performance following a conversation with Jalen Suggs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "11vRx1-W72A",
+  "url": "https://www.youtube.com/watch?v=11vRx1-W72A",
+  "channel_team": "Orlando Magic",
+  "published": "2026-12-13T04:00:02Z",
+  "duration_seconds": 474,
+  "processed_at": "2026-12-13T05:38:29Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

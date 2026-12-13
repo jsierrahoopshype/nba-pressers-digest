@@ -1,0 +1,198 @@
+{
+  "video_title": "Nets Trade Michael Porter Jr., Terance Mann To Pelicans For Trey Murphy III, Jordan Poole",
+  "speakers_seen": [],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "",
+      "timestamp": "00:09",
+      "summary_phrase": "New Orleans Pelicans' questionable trade of Trey Murphy III",
+      "names_mentioned": [
+        "Trey Murphy III",
+        "Michael Porter Jr.",
+        "Terance Mann"
+      ],
+      "excerpt": "the Pelicans traded the player with the best trajectory and contract in this deal",
+      "quote": "The Pelicans traded the player with the best trajectory and contract in this deal for a less inspiring, older replacement that will probably pay more on his next contract, took on another bad contract, and compromised on draft pick quality in the process.",
+      "text_blocks": [],
+      "start_seconds": 9,
+      "end_seconds": 26,
+      "speaker_confidence": "inferred",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "The Pelicans traded away the player with the best trajectory and contract in this deal for a less inspiring replacement, took on a bad contract, and compromised on draft pick quality in the process.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Trey Murphy III"
+        ],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [
+          "trades",
+          "contracts"
+        ],
+        "context": "The speaker analyzes the trade between the Nets and Pelicans involving Trey Murphy III.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "",
+      "timestamp": "00:37",
+      "summary_phrase": "Brooklyn Nets' potential to flip Trey Murphy III",
+      "names_mentioned": [
+        "Trey Murphy III"
+      ],
+      "excerpt": "you would have to think that Trey plays really well, he's somebody that could end up being retraded",
+      "quote": "You would have to think that Trey plays really well, he's somebody that could end up being retraded to a team that's even more desperate.",
+      "text_blocks": [],
+      "start_seconds": 37,
+      "end_seconds": 47,
+      "speaker_confidence": "inferred",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "If Trey Murphy III plays well in Brooklyn, he could end up being retraded to a team that is even more desperate.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Trey Murphy III"
+        ],
+        "teams": [
+          "BKN",
+          "NOP"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "The speaker discusses the possibility of the Nets trading Trey Murphy III again.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "",
+      "timestamp": "01:08",
+      "summary_phrase": "Jordan Poole's likely return to the Golden State Warriors",
+      "names_mentioned": [
+        "Jordan Poole"
+      ],
+      "excerpt": "Jordan Poole also is someone that I think is probably gonna get bought out and head back",
+      "quote": "Jordan Poole also is someone that I think is probably gonna get bought out and head back to Golden State at some point this season.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 78,
+      "speaker_confidence": "inferred",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "Jordan Poole is someone that I think is probably going to get bought out and head back to Golden State at some point this season.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Jordan Poole"
+        ],
+        "teams": [
+          "GSW",
+          "BKN"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "The speaker speculates that Jordan Poole will be bought out and return to the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "",
+      "timestamp": "01:36",
+      "summary_phrase": "New Orleans Pelicans' gamble on Michael Porter Jr.",
+      "names_mentioned": [
+        "Michael Porter Jr."
+      ],
+      "excerpt": "you have to be confident that you could flip him",
+      "quote": "You have to be confident that you could flip him, that there's going to be a team out there that's going to be like, we should trade for Michael Porter Jr.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 108,
+      "speaker_confidence": "inferred",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "The Pelicans have to be confident that there is going to be a team out there that will want to trade for Michael Porter Jr.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Michael Porter Jr."
+        ],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "The speaker discusses the Pelicans' strategy regarding Michael Porter Jr. after the trade.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "",
+      "timestamp": "01:45",
+      "summary_phrase": "New Orleans Pelicans' roster fit issues after trades",
+      "names_mentioned": [
+        "Zion Williamson",
+        "Michael Porter Jr.",
+        "Jalen Green",
+        "Jeremiah Fears",
+        "Derik Queen"
+      ],
+      "excerpt": "you have a lot of ball-dominant guys, they're just non-complimenting players",
+      "quote": "You have a lot of ball-dominant guys, they're just non-complimenting players.",
+      "text_blocks": [],
+      "start_seconds": 105,
+      "end_seconds": 110,
+      "speaker_confidence": "inferred",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "The Pelicans roster has a lot of ball dominant guys who are just non complimenting players.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "The speaker evaluates the roster fit of the Pelicans following the recent trade.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "BXXgl799s4o",
+  "url": "https://www.youtube.com/watch?v=BXXgl799s4o",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-13T02:10:19Z",
+  "duration_seconds": 113,
+  "processed_at": "2026-12-13T05:38:26Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

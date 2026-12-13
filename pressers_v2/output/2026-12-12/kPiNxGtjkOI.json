@@ -1,0 +1,148 @@
+{
+  "video_title": "Taylor Jenkins Postgame Press Conference | 12.12.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:22",
+      "summary_phrase": "Taylor Jenkins addresses the Grizzlies' recent defensive performance struggles",
+      "names_mentioned": [],
+      "excerpt": "our defensive commitment slipped, we're playing really bad basketball right now.",
+      "quote": "Our defensive commitment slipped, we're playing really bad basketball right now.",
+      "text_blocks": [],
+      "start_seconds": 22,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins is blunt about the Grizzlies current state saying they are playing really bad basketball right now and their defensive commitment has slipped.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the team's recent defensive struggles following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:41",
+      "summary_phrase": "Taylor Jenkins on the need to compartmentalize offensive and defensive struggles",
+      "names_mentioned": [],
+      "excerpt": "you got to be able to compartmentalize and say offensive possessions done.",
+      "quote": "That was our early struggles early in the season. I hope it's not the case. You got to be able to compartmentalize and say offensive possessions done. We're not crashing the boards like we need to. We're not playing with the level of physicality we need to on the offensive side. Give teams credit, they're pressuring us. We know how we got to beat the pressure. It's definitely a struggle for certain guys to make some shots when they're putting a lot of resources into them. We're fully capable. We got to play a little faster, play a little freer earlier with our passes.",
+      "text_blocks": [],
+      "start_seconds": 41,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says the Grizzlies are struggling to handle defensive pressure and need to play faster and freer with their passing to overcome their current offensive slump.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins explains the need for the team to improve their offensive physicality and ball movement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:31",
+      "summary_phrase": "Taylor Jenkins discusses offensive execution in pick-and-roll situations",
+      "names_mentioned": [
+        "Kel"
+      ],
+      "excerpt": "we got to do a better job screen setting, obviously it's timing with the handler.",
+      "quote": "We got to do a better job screen setting, obviously it's timing with the handler, screening from Kel to create that two-on-one advantage. They stay home with him, hopefully we can go finish. We're missing tons of layups right now too. It's not always just be a lob in a pick-and-roll situation. Our movement off the ball, we're sticking a little bit too much. We'll have pockets of the game where we get off it pretty quick and yeah, we may miss a shot, but trusting that if that lob's not there, layup's not there, just get off of it behind you in the fill behind or the space away.",
+      "text_blocks": [],
+      "start_seconds": 91,
+      "end_seconds": 133,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Taylor Jenkins points to poor screen setting and missing tons of layups as primary reasons for the Grizzlies offensive struggles in pick and roll situations.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Taylor Jenkins analyzes the team's execution and spacing in pick-and-roll situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "02:42",
+      "summary_phrase": "Taylor Jenkins on Pete's role and performance in the starting lineup",
+      "names_mentioned": [
+        "Pete",
+        "Kuz"
+      ],
+      "excerpt": "he's a great connector on the offensive side for us.",
+      "quote": "He's a great connector on the offensive side for us. Obviously the foul trouble threw some things off, but I told him we're putting him in some interesting spots. You're playing the four, you're undersized five right now, but you play hard as heck out there, which I love. He's having to expel a lot on the defensive side, especially with all these crashers out there. I love his commitment, I love his resilience, I love his ability to just shoot it with confidence. We got to get back to him just running the four a little bit more. I think we're not getting to our second, third actions as quick, but he's one of the best guys at doing that.",
+      "text_blocks": [],
+      "start_seconds": 162,
+      "end_seconds": 209,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins praises Pete for his resilience while playing out of position at the four and five spots but admits the team needs to get him back to his natural role to improve their offensive flow.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Pete"
+        ],
+        "teams": [
+          "MEM",
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Taylor Jenkins discusses Pete's performance and his role in the team's rotation.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "kPiNxGtjkOI",
+  "url": "https://www.youtube.com/watch?v=kPiNxGtjkOI",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-13T01:01:03Z",
+  "duration_seconds": 240,
+  "processed_at": "2026-12-13T05:38:47Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

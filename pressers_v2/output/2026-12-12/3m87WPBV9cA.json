@@ -1,0 +1,226 @@
+{
+  "video_title": "Cedric Coward Walk-Off Interview | Grizzlies vs. Bucks",
+  "speakers_seen": [
+    "Rob Fischer",
+    "Cedric Coward"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cedric Coward",
+      "speakers": [
+        "Unidentified reporter",
+        "Cedric Coward"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Cedric Coward on the Grizzlies' offensive execution and ball movement",
+      "names_mentioned": [],
+      "excerpt": "we just executed the game plan, shared the ball, listened to coach and did what we had to do",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "The offense was amazing. 136 points you guys put up, the percentages were great. What stood out to you on that end?"
+        },
+        {
+          "speaker": "Cedric Coward",
+          "text": "We just executed the game plan, shared the ball, listened to coach and did what we had to do. Took advantage of their weaknesses defensively."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 18,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cedric Coward on the Grizzlies offensive performance tonight: We just executed the game plan, shared the ball, listened to coach and did what we had to do.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cedric Coward discusses the team's offensive performance and execution in a win against the Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cedric Coward",
+      "speakers": [
+        "Unidentified reporter",
+        "Cedric Coward"
+      ],
+      "timestamp": "00:13",
+      "summary_phrase": "Cedric Coward on the importance of ball movement and spacing",
+      "names_mentioned": [],
+      "excerpt": "everybody was getting to the right spots, we had great spacing throughout most of the game",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "First time that the assist numbers have been where you guys want them. What was working so well as far as sharing the ball tonight?"
+        },
+        {
+          "speaker": "Cedric Coward",
+          "text": "Just the movement. I think everybody was getting to the right spots, we had great spacing throughout most of the game. Sharing the ball, that's who we are, and then make shots with it."
+        }
+      ],
+      "start_seconds": 13,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cedric Coward on the Grizzlies ball movement: I think everybody was getting to the right spots, we had great spacing throughout most of the game. Sharing the ball, that is who we are.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cedric Coward explains the importance of ball movement and spacing in the Grizzlies' offensive success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cedric Coward",
+      "speakers": [
+        "Unidentified reporter",
+        "Cedric Coward"
+      ],
+      "timestamp": "00:29",
+      "summary_phrase": "Cedric Coward on maintaining a next-man-up mentality without Ja Morant",
+      "names_mentioned": [
+        "Ja Morant"
+      ],
+      "excerpt": "it's just a next man up mentality. Ja is a special player, you can't replace what he does",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Ja is obviously playing at a high spot, but with him out of the lineup, does everybody feel like they got to pick it up a little bit more, put a little more on your shoulders?"
+        },
+        {
+          "speaker": "Cedric Coward",
+          "text": "Not really. I think it's just a next man up mentality. Ja is a special player, you can't replace what he does, but all we expect is for the next man to be him, me to be me. We got JG back, you expect him to be him. It's just the same thing for everybody else going down the line."
+        }
+      ],
+      "start_seconds": 29,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cedric Coward on playing without Ja Morant: It is just a next man up mentality. Ja is a special player, you cannot replace what he does, but all we expect is for the next man to be him, me to be me.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ja Morant"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cedric Coward discusses the team's next-man-up mentality while Ja Morant is out of the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cedric Coward",
+      "speakers": [
+        "Unidentified reporter",
+        "Cedric Coward"
+      ],
+      "timestamp": "00:52",
+      "summary_phrase": "Cedric Coward on hitting his first career end-of-game half-court shot",
+      "names_mentioned": [],
+      "excerpt": "that was the first time ever in game, so hopefully I can get that",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Half-court shot goes in for you. When's the last time that happened for you?"
+        },
+        {
+          "speaker": "Cedric Coward",
+          "text": "Never. That was the first time ever in game, so hopefully I can get that, but you just got to throw it up and it goes in."
+        }
+      ],
+      "start_seconds": 52,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 7,
+      "social_post": "Cedric Coward on hitting his first career half court shot: That was the first time ever in game, so hopefully I can get that, but you just have to throw it up and it goes in.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cedric Coward reflects on hitting his first career half-court shot during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cedric Coward",
+      "speakers": [
+        "Unidentified reporter",
+        "Cedric Coward"
+      ],
+      "timestamp": "01:06",
+      "summary_phrase": "Cedric Coward on the importance of no let-up during home stand",
+      "names_mentioned": [],
+      "excerpt": "no let-up, I think that's the biggest thing. Understanding that we have advantage of not only our home crowd",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Being home all week until next Sunday, you guys are here with five games. What's important here on and off the court at home?"
+        },
+        {
+          "speaker": "Cedric Coward",
+          "text": "No let-up, I think that's the biggest thing. Understanding that we have advantage of not only our home crowd but like, I get to sleep in my own bed, so that's an advantage. But obviously, just making sure that we take it game by game and understand what we have to do in those 48 minutes."
+        }
+      ],
+      "start_seconds": 66,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cedric Coward on the Grizzlies upcoming home stand: No let up, I think that is the biggest thing. Understanding that we have advantage of not only our home crowd but I get to sleep in my own bed.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cedric Coward discusses the importance of maintaining focus during the team's upcoming home stand.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "3m87WPBV9cA",
+  "url": "https://www.youtube.com/watch?v=3m87WPBV9cA",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-13T00:29:21Z",
+  "duration_seconds": 92,
+  "processed_at": "2026-12-13T05:38:58Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

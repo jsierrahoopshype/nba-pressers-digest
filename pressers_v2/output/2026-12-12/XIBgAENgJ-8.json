@@ -1,0 +1,183 @@
+{
+  "video_title": "Hornets at Wizards: Brandon Miller Postgame Media Availability | 12/12/2026",
+  "speakers_seen": [
+    "Brandon Miller"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Brandon Miller",
+      "timestamp": "00:04",
+      "summary_phrase": "Brandon Miller on the Hornets' second-half turnaround against the Wizards",
+      "names_mentioned": [],
+      "excerpt": "obviously we knew that the effort wasn't there for the first half, so just picking it back off",
+      "quote": "I think just consistent talk. Going into halftime, obviously we knew that the effort wasn't there for the first half, so just picking it back off our effort, playing with the pass. I think the pass gave us the energy. I think it put life into the ball. So just having that motivation, that confidence, it can go a long way in an 82-game season.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Brandon Miller says the Hornets turnaround against the Wizards came down to better communication and effort after halftime. He noted that moving the ball better helped put life into the offense.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Brandon Miller discusses the Hornets' second-half turnaround and improved effort against the Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Brandon Miller",
+      "timestamp": "00:35",
+      "summary_phrase": "Brandon Miller on the importance of defensive communication and team leadership",
+      "names_mentioned": [],
+      "excerpt": "I think just locking in on everybody's tendencies, knowing the coverages",
+      "quote": "I think just locking in on everybody's tendencies, knowing the coverages. Like I said earlier, just good communication going into halftime, knowing what we're in. Things like that. I think we have great leaders around here just to get everybody on the same page, and that goes to the success for tonight's game.",
+      "verbatim_original_language": "",
+      "start_seconds": 35,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Brandon Miller credits the Hornets defensive success against Washington to locking in on opponent tendencies and better communication across the board.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Brandon Miller explains the importance of defensive communication and team leadership in the win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Brandon Miller",
+      "timestamp": "01:00",
+      "summary_phrase": "Brandon Miller on the team's late-game execution and intensity",
+      "names_mentioned": [],
+      "excerpt": "playing with the confidence that we played with for the second half, majority of the second half",
+      "quote": "I think just in the game execution, playing with the confidence that we played with for the second half, majority of the second half, and just kind of picking up our intensity. I think just building off the end of the quarter going into the fourth quarter gave us light. So just keep building like that and I think we'll be in a good spot.",
+      "verbatim_original_language": "",
+      "start_seconds": 60,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Brandon Miller on the Hornets late game intensity: We just need to keep building off the momentum we found in the second half to stay in a good spot.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Brandon Miller reflects on the team's late-game execution and the need to maintain intensity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Brandon Miller",
+      "timestamp": "01:33",
+      "summary_phrase": "Brandon Miller on building confidence through team support",
+      "names_mentioned": [],
+      "excerpt": "having guys around the locker room building my confidence up to be the guy who I am",
+      "quote": "I would like to do that every night, but every game's not going to be perfect. I think just having guys around the locker room building my confidence up to be the guy who I am, I think it goes a long way in tonight's win. Obviously I haven't been playing to the best standard, but I think the guys have been building up the confidence, motivating me to go out there and just do what I do.",
+      "verbatim_original_language": "",
+      "start_seconds": 93,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Brandon Miller admits he has not been playing to his best standard lately but says his teammates have been crucial in building his confidence back up.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Brandon Miller discusses how his teammates have helped build his confidence during a challenging stretch.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Brandon Miller",
+      "timestamp": "02:13",
+      "summary_phrase": "Brandon Miller praises Moussa Diabate's impact on second-chance points",
+      "names_mentioned": [
+        "Moussa Diabate"
+      ],
+      "excerpt": "What can you say about him and what he's been able to bring to you guys and giving you second-chance points on offense?",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Definitely. Moussa Diabate doing the dirty work on offensive glass to get you that rebound and that kickout."
+        },
+        {
+          "speaker": "Brandon Miller",
+          "text": "What can you say about him and what he's been able to bring to you guys and giving you second-chance points on offense?"
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Brandon Miller"
+      ],
+      "reporter_split": true,
+      "start_seconds": 133,
+      "end_seconds": 136,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Brandon Miller praises Moussa Diabate for doing the dirty work on the offensive glass and providing the Hornets with vital second chance points.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Moussa Diabate"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandon Miller praises Moussa Diabate for his contributions on the offensive glass and creating second-chance opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "XIBgAENgJ-8",
+  "url": "https://www.youtube.com/watch?v=XIBgAENgJ-8",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-13T05:03:58Z",
+  "duration_seconds": 136,
+  "processed_at": "2026-12-13T05:37:44Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

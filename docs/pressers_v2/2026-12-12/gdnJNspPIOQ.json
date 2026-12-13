@@ -1,0 +1,246 @@
+{
+  "video_title": "Ryan Conwell Postgame Interview | Heat Beat Knicks 104–98",
+  "speakers_seen": [
+    "Ryan Conwell"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ryan Conwell",
+      "timestamp": "00:15",
+      "summary_phrase": "Ryan Conwell on the trust Miami Heat coaches have in him",
+      "names_mentioned": [],
+      "excerpt": "it just shows the trust that the coaches and my team have in me",
+      "quote": "First of all, I have to give all the credit to God, blessed to be in this position. It just shows the trust that the coaches and my team have in me and what I am able to do out there on the floor. I am thankful for any of the minutes that I am able to get. Being out there in the fourth quarter, I just know that I have to buckle down and pay attention to the details, make sure I am locked in on my matchup and do all the little things.",
+      "verbatim_original_language": "",
+      "start_seconds": 15,
+      "end_seconds": 52,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ryan Conwell on earning trust from the Heat coaching staff: It just shows the trust that the coaches and my team have in me and what I am able to do out there on the floor.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA",
+          "NYK"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ryan Conwell discusses the trust his coaches and teammates have in him during his fourth quarter minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ryan Conwell",
+      "timestamp": "01:09",
+      "summary_phrase": "Ryan Conwell on his upbringing and developing his tough mentality",
+      "names_mentioned": [],
+      "excerpt": "nothing was ever handed to me and I take a lot of pride in being a dog",
+      "quote": "This is just how I was raised and how I have even made it to this point. Throughout my whole basketball journey, I have always had to show that toughness. Great things, nothing was ever handed to me and I take a lot of pride in being a dog out there on the floor and not taking any opportunity for granted. Every time I step out there on the floor, I just try to make the most of it however I can and be confident in myself just because I work so much.",
+      "verbatim_original_language": "",
+      "start_seconds": 69,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Ryan Conwell on his mentality: Nothing was ever handed to me and I take a lot of pride in being a dog out there on the floor and not taking any opportunity for granted.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Ryan Conwell reflects on his upbringing and the tough mentality he developed throughout his basketball journey.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ryan Conwell",
+      "timestamp": "01:54",
+      "summary_phrase": "Ryan Conwell on the blessing of playing against defending champions",
+      "names_mentioned": [],
+      "excerpt": "it's a blessing, you can't really even put it into words",
+      "quote": "It's a blessing. You can't really even put it into words. People dream of just even getting to this point, and me just being able to play against the defending champions in the fourth quarter and one of the best teams in the NBA, it contributes. It's just to me, I really can't put it into words and I try to just stay humble and not take any opportunity for granted. So just continue to work and just come in every day with the right mindset.",
+      "verbatim_original_language": "",
+      "start_seconds": 114,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Ryan Conwell on playing against the defending champions: People dream of just even getting to this point and me just being able to play against the defending champions in the fourth quarter is a blessing.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Ryan Conwell shares his feelings about playing against the defending champions in a competitive game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ryan Conwell",
+      "timestamp": "02:40",
+      "summary_phrase": "Ryan Conwell on how opposing teams defend him",
+      "names_mentioned": [
+        "Giannis Antetokounmpo",
+        "Bam Adebayo",
+        "Davion Mitchell",
+        "Klay Thompson"
+      ],
+      "excerpt": "every time I crash, it's like they press me like they a DB",
+      "quote": "One thing teams have noticed is that I crash the glass. The past games, every time I crash, it's like they press me like they a DB. You can tell teams are keen on trying to run me off the line a little bit more now, but it's kind of hard just because Giannis draws so much attention, Bam draws so much attention, Davion draws so much attention, Klay, so it's only five on five and unless they have multiple players, it kind of releases some pressure on me.",
+      "verbatim_original_language": "",
+      "start_seconds": 160,
+      "end_seconds": 194,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ryan Conwell says opposing teams are starting to adjust to his game: You can tell teams are keen on trying to run me off the line a little bit more now but it is hard because Giannis and Bam draw so much attention.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Bam Adebayo",
+          "Davion Mitchell",
+          "Klay Thompson"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Ryan Conwell explains how opposing defenses are adjusting to his playstyle while noting the attention his teammates draw.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ryan Conwell",
+      "timestamp": "03:43",
+      "summary_phrase": "Ryan Conwell on the team's defensive improvement",
+      "names_mentioned": [],
+      "excerpt": "us just trying to reach our goals and win a championship, we just have to be better",
+      "quote": "One thing that was good was just the team practice that we had after the Pacers game. Spo talking a lot about our defense and us just trying to reach our goals and win a championship, we just have to be a better defensive team. We watched a lot of film after that Pacers game and just had to lock in more on the details and have some good practices. We have to hold each other more accountable, this is especially on the defensive end and then just be there for one another.",
+      "verbatim_original_language": "",
+      "start_seconds": 223,
+      "end_seconds": 259,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ryan Conwell on the Heat defensive focus: We watched a lot of film after that Pacers game and just had to lock in more on the details. We have to hold each other more accountable on the defensive end.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Erik Spoelstra"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ryan Conwell discusses the team's defensive improvements following a practice session led by Erik Spoelstra.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ryan Conwell",
+      "timestamp": "04:45",
+      "summary_phrase": "Ryan Conwell on his preparation as a rotational player",
+      "names_mentioned": [
+        "Spo"
+      ],
+      "excerpt": "I really just never know when I will get in the game",
+      "quote": "In my position, I really just never know when I will get in the game and I think just as a rookie, my biggest thing, even when I wasn't playing, was just staying ready because Spo is always big on that. You never know when he can throw you in the game. Now that I am confident that I am earning those minutes, just kind of knowing when I am going to go in towards the end of that first quarter, I try to start to get like heating packs like the vets now and different things like that, stretch during the timeouts and then just mentally prepare.",
+      "verbatim_original_language": "",
+      "start_seconds": 285,
+      "end_seconds": 327,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ryan Conwell on his rookie preparation: I try to start to get heating packs like the vets now and different things like that, stretch during the timeouts and then just mentally prepare.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Erik Spoelstra"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ryan Conwell describes his preparation routine as a rookie rotational player under Erik Spoelstra.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Ryan Conwell",
+      "timestamp": "05:45",
+      "summary_phrase": "Ryan Conwell on Giannis Antetokounmpo's confidence in his shooting",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "everybody believes in Giannis whatever play he makes, whatever shot he takes",
+      "quote": "Everybody believes in Giannis whatever play he makes, whatever shot he takes. We are going to rock with it for sure. I remember being a corner set shooter, so I don't know if he heard me, he probably was going to shoot it anyway, but we all believe in him and every play and trust when the ball is in his hands, something good is going to happen.",
+      "verbatim_original_language": "",
+      "start_seconds": 345,
+      "end_seconds": 371,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ryan Conwell on the team's trust in Giannis Antetokounmpo: Everybody believes in Giannis whatever play he makes, whatever shot he takes. We are going to rock with it for sure.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ryan Conwell expresses the team's collective confidence in Giannis Antetokounmpo's decision-making and shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "gdnJNspPIOQ",
+  "url": "https://www.youtube.com/watch?v=gdnJNspPIOQ",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-13T05:07:17Z",
+  "duration_seconds": 382,
+  "processed_at": "2026-12-13T05:37:47Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

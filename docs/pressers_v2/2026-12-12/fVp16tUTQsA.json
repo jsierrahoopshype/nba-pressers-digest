@@ -1,0 +1,203 @@
+{
+  "video_title": "Bam Adebayo Postgame Interview | Heat Beat Knicks 104–98",
+  "speakers_seen": [
+    "Bam Adebayo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bam Adebayo",
+      "timestamp": "00:16",
+      "summary_phrase": "Bam Adebayo on the importance of Miami's strong first quarter",
+      "names_mentioned": [
+        "Bobby"
+      ],
+      "excerpt": "That first quarter was big for us. First and third, holding them to 17 and 24.",
+      "quote": "That first quarter was big for us. First and third, holding them to 17 and 24, it kind of gave us the cushion that we needed. Obviously Bobby gave us that unbelievable run, and it was a collective effort all around.",
+      "verbatim_original_language": "",
+      "start_seconds": 16,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bam Adebayo credits Miami's strong first and third quarters for the win against the Knicks, noting that holding them to low scoring outputs provided the cushion the team needed to secure the victory.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Bam Adebayo discusses the importance of the team's defensive performance in the first and third quarters during the postgame interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bam Adebayo",
+      "timestamp": "01:10",
+      "summary_phrase": "Bam Adebayo on the trust earned by coachable players",
+      "names_mentioned": [],
+      "excerpt": "He's coachable. That's the biggest thing why we trust him, he's coachable.",
+      "quote": "He's coachable. That's the biggest thing why we trust him, he's coachable. And then obviously he can knock down a big shot every once in a while. Missed three free throws though, he was scared to get 20 today. But it just shows we give guys a chance. He's been ready through his process, he's getting his minutes, and looking forward to see how he keeps growing in this league.",
+      "verbatim_original_language": "",
+      "start_seconds": 70,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Bam Adebayo praised his teammate for being coachable but couldn't resist a jab about his free throw shooting, saying he was scared to get 20 points today.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bam Adebayo praises a teammate for being coachable and ready to contribute when given minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bam Adebayo",
+      "timestamp": "02:02",
+      "summary_phrase": "Bam Adebayo on winning ugly through defensive stops",
+      "names_mentioned": [],
+      "excerpt": "You can win ugly if you get stops.",
+      "quote": "You can win ugly if you get stops. Obviously we want to score 130, 140, but we scored 104. So for us, it's understanding that if we get stops, we've been in these moments, these clutch moments a lot this year. If we get stops, we can chip away and start extending the lead a little bit. So for us, it's understanding that our defense travels, and we can help the team.",
+      "verbatim_original_language": "",
+      "start_seconds": 122,
+      "end_seconds": 150,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Bam Adebayo says the Heat are comfortable winning ugly as long as they get defensive stops, emphasizing that their defense travels and helps the team in clutch moments.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Bam Adebayo explains the team's philosophy of winning games through defensive stops when the offense is not scoring at a high volume.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Bam Adebayo",
+      "timestamp": "02:34",
+      "summary_phrase": "Bam Adebayo on the team's process for closing out games",
+      "names_mentioned": [],
+      "excerpt": "We want to run what works.",
+      "quote": "We want to run what works. Every once in a while, that's a breakout play, but a lot of times we know exactly what plays to call. As we go further along in this league and people keep scouting us, looking at the schedule, people keep scouting us, we'll know how to adjust.",
+      "verbatim_original_language": "",
+      "start_seconds": 154,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Bam Adebayo on the Heat closing out games, saying the team focuses on running what works and adjusting as opponents continue to scout them throughout the season.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Bam Adebayo discusses the team's approach to executing plays and making adjustments as opponents scout them throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Bam Adebayo",
+      "timestamp": "03:12",
+      "summary_phrase": "Bam Adebayo on the versatility of the Heat's offense",
+      "names_mentioned": [
+        "Giannis",
+        "Clay"
+      ],
+      "excerpt": "I'm just happy I'm on the right basketball.",
+      "quote": "I'm just happy I'm on the right basketball. But that's what it is, you know, everybody's got to have a night. And tonight down the stretch, we played together and made some real big plays at the end, which mattered the most.",
+      "verbatim_original_language": "",
+      "start_seconds": 192,
+      "end_seconds": 208,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Bam Adebayo says he is happy to be on the right side of the basketball and credits the team for playing together and making big plays down the stretch to secure the win.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Bam Adebayo reflects on the team's collective effort and ability to make big plays down the stretch to secure the win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Bam Adebayo",
+      "timestamp": "04:56",
+      "summary_phrase": "Bam Adebayo on front office adjustments and team expectations",
+      "names_mentioned": [
+        "Pat",
+        "Andy"
+      ],
+      "excerpt": "Pat and Andy, everybody in the front office made adjustments for our team this year.",
+      "quote": "Pat and Andy, everybody in the front office made adjustments for our team this year. They knew this year was going to be different, and obviously we're looking to be at the top of the East and figuring out how we can obviously get out of the East and bring home a trophy.",
+      "verbatim_original_language": "",
+      "start_seconds": 296,
+      "end_seconds": 316,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Bam Adebayo says the Heat front office made the necessary adjustments this year and the team is focused on finishing at the top of the East to bring home a trophy.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Pat Riley",
+          "Andy Elisburg"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Bam Adebayo credits the front office for making roster adjustments and states the team's goal of winning the Eastern Conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "fVp16tUTQsA",
+  "url": "https://www.youtube.com/watch?v=fVp16tUTQsA",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-13T05:00:51Z",
+  "duration_seconds": 326,
+  "processed_at": "2026-12-13T05:37:51Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

@@ -1,0 +1,163 @@
+{
+  "video_title": "Philadelphia 76ers Postgame Media Availability 🎙️ | Joel Embiid | 12.12.26",
+  "speakers_seen": [
+    "Joel Embiid"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Joel Embiid",
+      "timestamp": "00:08",
+      "summary_phrase": "Joel Embiid on the team's defensive struggles and lack of physicality",
+      "names_mentioned": [],
+      "excerpt": "the whole game was really defense, physicality was a big part of it",
+      "quote": "The whole game was really defense, physicality was a big part of it. That felt too comfortable, especially they came out and shot a lot of threes, but that was a result of us not just being physical enough.",
+      "verbatim_original_language": "",
+      "start_seconds": 8,
+      "end_seconds": 23,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Joel Embiid says the Sixers defensive struggles come down to a lack of physicality. He notes the team allowed opponents to get too comfortable and failed to make them uncomfortable on the perimeter.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Joel Embiid discusses the team's defensive performance and lack of physicality during a postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Joel Embiid",
+      "timestamp": "00:41",
+      "summary_phrase": "Joel Embiid on the frustration of losing three games in a row",
+      "names_mentioned": [],
+      "excerpt": "no one is going to be happy when you lose, especially three in a row",
+      "quote": "No one is going to be happy when you lose, especially three in a row, especially with the ambitions that we have. We just got to be better. Every team goes through this, and so it's all about staying together and trying to find a way to fix it.",
+      "verbatim_original_language": "",
+      "start_seconds": 41,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Joel Embiid on the Sixers losing three straight games. He says no one is happy given the team's ambitions and they have to find a way to fix it while staying together.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Joel Embiid addresses the team's frustration following a three-game losing streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Joel Embiid",
+      "timestamp": "01:44",
+      "summary_phrase": "Joel Embiid on his struggles with mid-range shooting this season",
+      "names_mentioned": [],
+      "excerpt": "it is extremely frustrating especially when you've been so good from that area your whole career",
+      "quote": "It is extremely frustrating especially when you've been so good from that area your whole career. This year it just hasn't been there. I know I've got to take them, everybody's telling me keep taking them. It's all about just I've got to make it, it's on me.",
+      "verbatim_original_language": "",
+      "start_seconds": 104,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Joel Embiid admits his mid-range shooting struggles this season have been extremely frustrating. He says he knows he has to keep taking the shots but acknowledges it is on him to start making them.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Joel Embiid reflects on his personal struggles with mid-range shooting efficiency this season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Joel Embiid",
+      "timestamp": "03:16",
+      "summary_phrase": "Joel Embiid emphasizes defensive intensity as the key to fixing team performance",
+      "names_mentioned": [],
+      "excerpt": "we can talk about offense all we want, but it's really been the defense",
+      "quote": "We can talk about offense all we want, but it's really been the defense, starting from the fourth quarter in Atlanta, Detroit game. I think guys are just way too comfortable. They're getting to their spots, so I think it starts, yeah, physicality. Just got to get into the ball, trying to make those guys uncomfortable.",
+      "verbatim_original_language": "",
+      "start_seconds": 196,
+      "end_seconds": 218,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Joel Embiid says the Sixers defensive issues are not about offense. He believes players are getting to their spots too easily and the team needs to get into the ball to force discomfort.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Joel Embiid explains that the team's recent defensive issues are due to a lack of physicality and intensity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Joel Embiid",
+      "timestamp": "05:28",
+      "summary_phrase": "Joel Embiid on the team's need to perform despite injuries",
+      "names_mentioned": [],
+      "excerpt": "we can't wait for injured guys to come back and come save us",
+      "quote": "We can't wait for injured guys to come back and come save us. I think we have enough, no matter who's out there. It doesn't take injured guys to come back and fix the physicality. Us, not that our playing, you still have to do the job.",
+      "verbatim_original_language": "",
+      "start_seconds": 328,
+      "end_seconds": 346,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Joel Embiid says the Sixers cannot wait for injured players to return to save them. He insists the current roster has enough to fix their physicality issues and get the job done.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Joel Embiid states that the active roster must improve their performance regardless of current injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "yFCWBRZxrB0",
+  "url": "https://www.youtube.com/watch?v=yFCWBRZxrB0",
+  "channel_team": "Philadelphia 76ers",
+  "published": "2026-12-13T05:18:36Z",
+  "duration_seconds": 436,
+  "processed_at": "2026-12-13T05:37:33Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

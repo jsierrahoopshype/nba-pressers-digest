@@ -1,0 +1,190 @@
+{
+  "video_title": "Cam Spencer Walk Off Interview | Grizzlies vs. Bucks",
+  "speakers_seen": [
+    "Jessica Benson",
+    "Cam Spencer"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cam Spencer",
+      "speakers": [
+        "Unidentified reporter",
+        "Cam Spencer"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Cam Spencer on the Grizzlies' offensive and defensive balance",
+      "names_mentioned": [],
+      "excerpt": "I thought we did a great job. At least for three quarters, we were really solid.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Cam, great bounce back win for this group. Coach has talked a lot about trying to strike the balance both offensively and defensively. How was tonight's performance a step closer to that?"
+        },
+        {
+          "speaker": "Cam Spencer",
+          "text": "I thought we did a great job. At least for three quarters, we were really solid. The third quarter we were a little disappointed in, let down on the defensive end, but other than that, three quarters of really solid defense, and that led to our early offense where we didn't have to play in the half court. So, full team effort tonight and credit to the guys for getting it done."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cam Spencer on the Grizzlies win tonight: We were really solid for three quarters of defense and that led to our early offense where we did not have to play in the half court.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cam Spencer discusses the team's defensive and offensive performance following a win against the Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cam Spencer",
+      "speakers": [
+        "Unidentified reporter",
+        "Cam Spencer"
+      ],
+      "timestamp": "00:25",
+      "summary_phrase": "Cam Spencer on the impact of ball movement on offense",
+      "names_mentioned": [],
+      "excerpt": "It's fun to play that way. When the ball is moving and everybody is eating, it's fun.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "38 assists for this team tonight. How does that ball movement help the offense take off?"
+        },
+        {
+          "speaker": "Cam Spencer",
+          "text": "A ton. It's fun to play that way. When the ball is moving and everybody is eating, as we say, it's fun to play that way and I think it turns into a lot of wins, so we got to keep it rolling."
+        }
+      ],
+      "start_seconds": 25,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Cam Spencer on the Grizzlies recording 38 assists: When the ball is moving and everybody is eating as we say it is fun to play that way and I think it turns into a lot of wins.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cam Spencer explains how the team's high assist total and ball movement contribute to their offensive success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cam Spencer",
+      "speakers": [
+        "Jessica Benson",
+        "Cam Spencer"
+      ],
+      "timestamp": "00:39",
+      "summary_phrase": "Cam Spencer on the return of Scotty Pippen Jr. and Jeremy Parnell",
+      "names_mentioned": [
+        "Scotty Pippen Jr.",
+        "Jeremy Parnell"
+      ],
+      "excerpt": "Scotty obviously causes havoc on the defensive end, that allows us to get out in transition.",
+      "text_blocks": [
+        {
+          "speaker": "Jessica Benson",
+          "text": "Still down a couple guys, but how big has it been to get Scotty and Jeremy back in these last couple games?"
+        },
+        {
+          "speaker": "Cam Spencer",
+          "text": "It's been huge. Obviously you see their impact both on both sides of the ball. Scotty obviously causes havoc on the defensive end, that allows us to get out in transition, and then Jeremy is just so versatile in so many ways on both ends of the floor, so it's great to have them back and we're ready to keep going."
+        }
+      ],
+      "start_seconds": 39,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Cam Spencer says getting Scotty Pippen Jr and Jeremy Parnell back has been huge for the Grizzlies noting that Pippen causes havoc on the defensive end.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scotty Pippen Jr.",
+          "Jeremy Parnell"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cam Spencer comments on the impact of having Scotty Pippen Jr. and Jeremy Parnell back in the lineup.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cam Spencer",
+      "speakers": [
+        "Unidentified reporter",
+        "Cam Spencer"
+      ],
+      "timestamp": "00:58",
+      "summary_phrase": "Cam Spencer on the team's mentality after the cup run",
+      "names_mentioned": [],
+      "excerpt": "We want to keep that same energy on a nightly basis, being in those atmospheres and stack wins.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What's this group's mentality coming off the cup run, now settling back into the regular season with a big home stand ahead this week?"
+        },
+        {
+          "speaker": "Cam Spencer",
+          "text": "The cup, obviously we didn't get it done, but I thought we had some very valuable games for the future, hopefully for the playoffs, to be in those kinds of environments. We want to keep that same energy on a nightly basis, being in those atmospheres and stack wins."
+        }
+      ],
+      "start_seconds": 58,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Cam Spencer on the Grizzlies mentality after the cup run: We want to keep that same energy on a nightly basis being in those atmospheres and stack wins.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cam Spencer reflects on the team's mentality as they transition from the In-Season Tournament back to the regular season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "oIwC5dpq7Cw",
+  "url": "https://www.youtube.com/watch?v=oIwC5dpq7Cw",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-13T00:33:59Z",
+  "duration_seconds": 83,
+  "processed_at": "2026-12-13T05:38:56Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

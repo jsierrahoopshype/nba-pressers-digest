@@ -1,0 +1,242 @@
+{
+  "video_title": "Bones Hyland Postgame Interview With Alan Horton | 12.12.26",
+  "speakers_seen": [
+    "Bones Hyland",
+    "Alan Horton"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:08",
+      "summary_phrase": "Bones Hyland on the Timberwolves' bounce-back win after Sacramento loss",
+      "names_mentioned": [
+        "Bones Hyland"
+      ],
+      "excerpt": "That Sacramento game stung a little bit. We know we had to come in and play Timberwolves basketball.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Bones, congratulations on the win. You guys started the game as if you had something to prove. Is that what it was? What led to the fast start, especially after the loss to Sacramento?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "For sure, man. That Sacramento game stung a little bit. We know we had to come in and play Timberwolves basketball. That loss hurt a little bit, I ain't going to lie."
+        }
+      ],
+      "start_seconds": 8,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bones Hyland says the recent loss to Sacramento really stung and the team knew they had to come out and play Timberwolves basketball tonight.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Bones Hyland discusses the team's motivation to win following a recent loss to the Sacramento Kings.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Alan Horton",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:47",
+      "summary_phrase": "Bones Hyland on the team's contagious three-point shooting performance",
+      "names_mentioned": [
+        "Bones Hyland",
+        "Zion Williamson",
+        "Jonathan"
+      ],
+      "excerpt": "We all had it rolling tonight. I want to give a special shout out to Zion Williamson for stepping up.",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "Is three-point shooting contagious? When you hit a couple, Zion hits some, Jonathan hits some, it just felt like it was contagious."
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "For sure, man. We all had it rolling tonight. I want to give a special shout out to Zion Williamson for stepping up. He had a great game tonight. Like we keep dropping by, the guys are stepping up, so it was great team effort."
+        }
+      ],
+      "start_seconds": 47,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Bones Hyland credits the team effort for the hot shooting night and gives a shout out to Zion Williamson for stepping up.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson",
+          "Jonathan"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bones Hyland reflects on the team's three-point shooting performance and praises Zion Williamson for his contribution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Alan Horton",
+        "Bones Hyland"
+      ],
+      "timestamp": "01:05",
+      "summary_phrase": "Bones Hyland on Zion Williamson's career-high performance",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "Proud of Zion for stepping up like that tonight. We needed it to contribute to this win.",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "A career high for Zion Williamson, 25 points, four assists. He shot the ball well. He's made the most of his opportunity, has he not?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "For sure, like I said, bodies are going down, guys are stepping up. That's what you put the work in for. You wait your turn, you put the work in. So, proud of Zion for stepping up like that tonight. We needed it to contribute to this win."
+        }
+      ],
+      "start_seconds": 65,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Bones Hyland on Zion Williamson after his career high performance tonight: You wait your turn and you put the work in. Proud of Zion for stepping up like that.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bones Hyland praises Zion Williamson for his career-high performance and stepping up while other teammates are injured.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "01:25",
+      "summary_phrase": "Bones Hyland on his current flow state and work ethic",
+      "names_mentioned": [],
+      "excerpt": "I work my tail off to exhaustion every single day. I put the work in and the results show.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How would you describe the zone you're in, the flow state you're in, not only tonight but this has been going on for about seven straight games?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "The work is always showing. I work my tail off to exhaustion every single day. I put the work in and the results show for me. My teammates find me, they do it throughout the flow of the offense. The work is just showing for me, that's all."
+        }
+      ],
+      "start_seconds": 85,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bones Hyland on his recent hot streak: I work my tail off to exhaustion every single day. I put the work in and the results show for me.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland explains his recent consistent performance by highlighting his intense work ethic and trust in his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "01:48",
+      "summary_phrase": "Bones Hyland on playing the best basketball of his career",
+      "names_mentioned": [],
+      "excerpt": "Coaches got instilled confidence into me. I'm already a confident player, but when you got a coach that believes.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Do you think you're playing the best basketball of your career, and maybe in the best situation you've been in in your career?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "Most definitely. Coaches got instilled confidence into me. I'm already a confident player, but when you got a coach that believes in you and lets you go out there and just be you, that speaks a lot. It speaks volume. Like I said, I worked to exhaustion this summer and I'm just showing it."
+        }
+      ],
+      "start_seconds": 108,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Bones Hyland says he is playing the best basketball of his career because the coaching staff believes in him and lets him go out there and just be himself.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Bones Hyland reflects on playing the best basketball of his career and credits the coaching staff for their confidence in him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "R6jPU2COVY0",
+  "url": "https://www.youtube.com/watch?v=R6jPU2COVY0",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-13T04:49:43Z",
+  "duration_seconds": 170,
+  "processed_at": "2026-12-13T05:37:57Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

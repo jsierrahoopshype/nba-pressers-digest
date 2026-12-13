@@ -1,0 +1,220 @@
+{
+  "video_title": "Erik Spoelstra Postgame Interview | Heat Beat Knicks 104–98",
+  "speakers_seen": [
+    "Erik Spoelstra"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "00:05",
+      "summary_phrase": "Erik Spoelstra on the importance of closing out close games",
+      "names_mentioned": [],
+      "excerpt": "These games are so important for us to be able to go through all the emotions",
+      "quote": "These games are so important for us to be able to go through all the emotions of a close game. We had several times where we were able to push the game to double digits. As you can expect with a Heat-Knicks game, it's still going to end up in a possession game. It felt a lot like our game in New York. We were up double digits a few times and they came storming back, but we were able to compose ourselves.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Erik Spoelstra on the Heat closing out tight games against the Knicks: These games are important to go through all the emotions of a close game. It felt a lot like our game in New York, but we were able to compose ourselves.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses the importance of maintaining composure during close games against the New York Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "01:37",
+      "summary_phrase": "Erik Spoelstra on the Heat's collective grit and defensive effort",
+      "names_mentioned": [],
+      "excerpt": "You definitely felt that from the get-go the last two games and then we were able to sustain it and",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You can explain it or you can see it, you can feel it. That's what I always tell our guys. Do you want to turn this into a math equation or do you feel the activity?"
+        },
+        {
+          "speaker": "Erik Spoelstra",
+          "text": "You definitely felt that from the get-go the last two games and then we were able to sustain it and have a consistency throughout the majority of the rotation. The extra efforts, the activity level, it just looks like a lot of fun for the guys."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Erik Spoelstra"
+      ],
+      "reporter_split": true,
+      "start_seconds": 97,
+      "end_seconds": 129,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Spoelstra on the Heat defensive effort: Do you want to turn this into a math equation or do you feel the activity? You definitely felt that from the get-go the last two games and we were able to sustain it.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra reflects on the team's defensive activity and collective effort during recent games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "02:40",
+      "summary_phrase": "Erik Spoelstra on the impact of Bam Adebayo and Giannis Antetokounmpo",
+      "names_mentioned": [
+        "Bam Adebayo",
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "When you get those micro-bursts from a guy that you may not be expecting, just how valuable.",
+      "quote": "When you get those micro-bursts from a guy that you may not be expecting, just how valuable. Those are the X-factor contributions. They've had that collaboration for years. Bam was the player of the game and that's who we talked about in the locker room. It was a swing moment in the game and the Knicks were starting to chip away at the lead that we had built in the first half. That connection, three straight threes against that separation again, I just really respect what Bam is about.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 194,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Spoelstra praises Bam Adebayo after the win over the Knicks: Bam was the player of the game and that is who we talked about in the locker room. I just really respect what Bam is about.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bam Adebayo"
+        ],
+        "teams": [
+          "MIA",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra praises Bam Adebayo for his impactful performance and leadership during the game against the Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "04:36",
+      "summary_phrase": "Erik Spoelstra on setting the tone with the starting lineup",
+      "names_mentioned": [],
+      "excerpt": "You want to set the tone for the game. We talk about it all the time.",
+      "quote": "You want to set the tone for the game. We talk about it all the time. That's what we challenged our starting lineup with a few weeks ago when we weren't setting the tone for the game. There's an expectation of a Miami Heat team and how we're going to compete. The starters have to uphold that. They've been doing a very good job with that recently.",
+      "text_blocks": [],
+      "start_seconds": 276,
+      "end_seconds": 302,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Spoelstra on the Heat starting lineup: We challenged our starters a few weeks ago when we were not setting the tone. There is an expectation of a Miami Heat team and how we are going to compete. They have been doing a very good job with that.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Erik Spoelstra discusses the challenge he issued to the starting lineup regarding their intensity and tone-setting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "05:05",
+      "summary_phrase": "Erik Spoelstra on the role of the second unit",
+      "names_mentioned": [],
+      "excerpt": "When they come in, you want them to build on an energy that was created and started.",
+      "quote": "When they come in, you want them to build on an energy that was created and started by the starting unit or change the energy of the game. That's an important thing that the second unit is really rallying around. Change the energy of the game and you have to feel that as well. And then when you get both units really taking pride in that, now you're starting to build something special.",
+      "text_blocks": [],
+      "start_seconds": 305,
+      "end_seconds": 333,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Spoelstra on the second unit: You want them to build on an energy that was created by the starting unit or change the energy of the game. When you get both units taking pride in that, you are starting to build something special.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra explains the expectations for the second unit to maintain or shift the energy of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "08:35",
+      "summary_phrase": "Erik Spoelstra on the defensive activity of young players",
+      "names_mentioned": [
+        "Ryan Arcidiacono",
+        "Nikola Jovic",
+        "Caleb Martin"
+      ],
+      "excerpt": "I'm glad you brought up those three guys. I mean, Caleb just brings that unbridled energy no matter what.",
+      "quote": "I'm glad you brought up those three guys. I mean, Caleb just brings that unbridled energy no matter what. And you're going to get everything with him, all the different emotions. He had that great sequence at the end. The roof would have come off if he would have hit that three. Ryan has just been continuing to get better on the ball, defensively. Compared to where he was the first three weeks of the season, now he's just so much more disciplined defensively. And then Nikola's minutes were really good. He just gives us that versatility, the playmaking on the boards. I thought he was good, he was physical, and we can build on that as well.",
+      "text_blocks": [],
+      "start_seconds": 515,
+      "end_seconds": 560,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Spoelstra on his young players: Caleb brings unbridled energy. Ryan has been continuing to get better on the ball, defensively. Nikola gives us that versatility and playmaking on the boards. I thought he was good and we can build on that.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb Martin",
+          "Ryan Arcidiacono",
+          "Nikola Jovic"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra evaluates the defensive progress and contributions of Caleb Martin, Ryan Arcidiacono, and Nikola Jovic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "UX-ZgqEdD2g",
+  "url": "https://www.youtube.com/watch?v=UX-ZgqEdD2g",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-13T04:45:39Z",
+  "duration_seconds": 665,
+  "processed_at": "2026-12-13T05:38:08Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

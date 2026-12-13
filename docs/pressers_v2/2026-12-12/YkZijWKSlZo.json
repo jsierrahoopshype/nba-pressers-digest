@@ -1,0 +1,572 @@
+{
+  "video_title": "PRESS CONFERENCE: Tiago Splitter & Josh Giddey on Trust, Health & Bulls Chemistry",
+  "speakers_seen": [
+    "Tiago Splitter",
+    "Josh Giddey"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tiago Splitter",
+      "timestamp": "00:12",
+      "summary_phrase": "Tiago Splitter on defensive improvements and team rotation",
+      "names_mentioned": [
+        "Coby White"
+      ],
+      "excerpt": "our low man was there, our big man was there protecting the rim, the rotations were better",
+      "quote": "We had a lot of possession where we forced screens. We were connected on defense. Even though sometimes we were getting beat by a driver, our low man was there, our big man was there protecting the rim, the rotations were better in general. We still got to get better rebounding, but I think overall it was one of our best games in terms of little details of the stuff that we want to do on defense.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Tiago Splitter says the Bulls defensive rotations are improving after recent games. He notes the team is focusing on better rim protection and overall defensive connectivity.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter discusses the team defensive performance and rebounding areas for improvement following a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tiago Splitter",
+      "timestamp": "00:46",
+      "summary_phrase": "Tiago Splitter on defensive strategy against Franz Wagner",
+      "names_mentioned": [
+        "Franz Wagner"
+      ],
+      "excerpt": "we forced him on some tough non-rim shots",
+      "quote": "We did a good job on Franz Wagner, not getting all the way to the rim. Yes, he got to the paint, but we forced him on some tough non-rim shots, so I think that was good.",
+      "text_blocks": [],
+      "start_seconds": 46,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Tiago Splitter on the defensive plan against Franz Wagner: We focused on forcing him into tough non-rim shots to keep him out of the paint.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Franz Wagner"
+        ],
+        "teams": [
+          "CHI",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter explains the defensive strategy used to limit Franz Wagner's effectiveness at the rim.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tiago Splitter",
+      "timestamp": "01:02",
+      "summary_phrase": "Tiago Splitter on Josh Giddey's confidence after returning from injury",
+      "names_mentioned": [
+        "Josh Giddey"
+      ],
+      "excerpt": "he has some fresh legs, shot the ball well, was aggressive from the get-go",
+      "quote": "He has some fresh legs, shot the ball well, was aggressive from the get-go. They went under the first screen, he let it go and made a shot. I think that gave him confidence to be aggressive the whole game. Good game by Josh.",
+      "text_blocks": [],
+      "start_seconds": 62,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tiago Splitter credits Josh Giddey's early aggression for his strong performance after returning from injury: It gave him the confidence to be aggressive the whole game.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Josh Giddey"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tiago Splitter comments on Josh Giddey's aggressive play and confidence after returning from an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tiago Splitter",
+      "timestamp": "01:40",
+      "summary_phrase": "Tiago Splitter on trusting Josh Giddey to close games",
+      "names_mentioned": [
+        "Josh Giddey"
+      ],
+      "excerpt": "for the most part, Josh is going to finish games for us",
+      "quote": "I trust Josh always. There are some games that he is off, and I think that there are guys that are playing better at the moment, but that is it. This is very rare that happens and happened a couple of times, but for the most part, Josh is going to finish games for us.",
+      "text_blocks": [],
+      "start_seconds": 100,
+      "end_seconds": 121,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tiago Splitter on closing lineups: I trust Josh always. It is very rare that he is off, but for the most part, Josh is going to finish games for us.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Josh Giddey"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter reaffirms his trust in Josh Giddey to close out games despite occasional off nights.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tiago Splitter",
+      "timestamp": "02:27",
+      "summary_phrase": "Tiago Splitter on Josh Giddey's role as a team connector",
+      "names_mentioned": [
+        "Josh Giddey"
+      ],
+      "excerpt": "he is the guy that is going to find open guys",
+      "quote": "I think I used the word connector before for him and that is who he is. He is the guy that is going to find open guys. He is trying to find the best shot in every possession. He is very smart, he understands every coverage, he understands the spacing, he tries to find teammates and then nice that he is aggressive and shooting the ball well, it is really hard to stop him.",
+      "text_blocks": [],
+      "start_seconds": 147,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Tiago Splitter describes Josh Giddey as a connector: He is the guy that is going to find open guys. He is very smart and understands spacing.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Josh Giddey"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter describes Josh Giddey's role as a connector who prioritizes finding open teammates and making smart reads.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tiago Splitter",
+      "timestamp": "03:05",
+      "summary_phrase": "Tiago Splitter on defining aggression for Josh Giddey",
+      "names_mentioned": [
+        "Josh Giddey"
+      ],
+      "excerpt": "it is just reading the game and being aggressive on those reads",
+      "quote": "I don't think it is a number. I think it is like you see what the game is. For example, if they go under a screen, you shoot the pull-up three. If you see a gap and you attack that gap, you are being aggressive. If you see the coverage they doing, you go all the way and try to attract two guys and you find someone open. For me, that is being aggressive. It is not a number or a number of shots or a number of passes. It is just reading the game and being aggressive on those reads.",
+      "text_blocks": [],
+      "start_seconds": 185,
+      "end_seconds": 224,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Tiago Splitter on what being aggressive means for Josh Giddey: It is not a number of shots. It is just reading the game and being aggressive on those reads.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Josh Giddey"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter defines what being aggressive means for Josh Giddey in the context of reading defensive coverages.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Tiago Splitter",
+      "timestamp": "04:42",
+      "summary_phrase": "Tiago Splitter on managing health for Josh Giddey and Patrick Williams",
+      "names_mentioned": [
+        "Josh Giddey",
+        "Patrick Williams"
+      ],
+      "excerpt": "Patrick Williams is a little bit more delicate than Josh Giddey",
+      "quote": "There is some thing that we got to be careful about. There is different situations regarding their injuries. Patrick Williams is a little bit more delicate than Josh Giddey because of the time that he was out, so we got to be mindful of that with minutes and all that.",
+      "text_blocks": [],
+      "start_seconds": 282,
+      "end_seconds": 301,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "Tiago Splitter says Patrick Williams is more delicate than Josh Giddey regarding injury recovery, so the team is being mindful of his minutes.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Josh Giddey",
+          "Patrick Williams"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tiago Splitter explains the need to manage the minutes of Josh Giddey and Patrick Williams carefully due to their respective injury histories.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Tiago Splitter",
+      "timestamp": "06:34",
+      "summary_phrase": "Tiago Splitter on his evolving understanding of Josh Giddey",
+      "names_mentioned": [
+        "Josh Giddey"
+      ],
+      "excerpt": "I think I have a better sense now than I had in the beginning",
+      "quote": "I think I have a better sense now than I had in the beginning for sure. But I also think that there is a different roster. I think he is trying to share the ball more. I think we are trying to pass the ball around more. He still has the ball for a long time in his hands, but he is really trying to find his teammates, make everybody involved, and maybe scoring a little bit less, but the team overall is touching the ball more and everybody is looking having good shots.",
+      "text_blocks": [],
+      "start_seconds": 394,
+      "end_seconds": 430,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Tiago Splitter on the Bulls offense: We are trying to pass the ball around more. Josh is trying to find his teammates and make everybody involved.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Josh Giddey"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter reflects on how Josh Giddey's playstyle has evolved within the current roster dynamic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Tiago Splitter",
+      "timestamp": "08:58",
+      "summary_phrase": "Tiago Splitter on his relationship with coach Eme",
+      "names_mentioned": [
+        "Eme",
+        "Shane",
+        "Kevin Durant",
+        "Fred VanVleet"
+      ],
+      "excerpt": "Eme is being a big part of my coaching development",
+      "quote": "Eme is being a big part of my coaching development. Eme is a guy that brings a lot of aggressiveness out of the players. He also likes to put the ball with their most talented players like Shane, Kevin Durant, you know, Fred VanVleet is a great mastermind of this game, a very smart player. I probably know Eme better than Eme knows me coaching basketball, but that is normal. He never see me as a head coach before, and I have been in a lot of practice games around Eme and I know him well.",
+      "text_blocks": [],
+      "start_seconds": 538,
+      "end_seconds": 575,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tiago Splitter on his coaching development under Eme: I probably know Eme better than Eme knows me coaching basketball, but that is normal. He never saw me as a head coach before.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tiago Splitter discusses his professional development and his working relationship with head coach Eme.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Josh Giddey",
+      "timestamp": "10:42",
+      "summary_phrase": "Josh Giddey on feeling fresh after the break",
+      "names_mentioned": [],
+      "excerpt": "I think we have had a bit of a break, especially with the cup games",
+      "quote": "I feel good. I think we have had a bit of a break, especially with the cup games and the makeup games. We have had a bit of a break these last probably 10 days, so I think we are all feeling fresh, ready to go. Obviously, it is a tough schedule against good teams, but we are ready to go.",
+      "text_blocks": [],
+      "start_seconds": 642,
+      "end_seconds": 665,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 1,
+      "social_post": "Josh Giddey says the team feels fresh after a 10-day break and is ready to tackle the tough schedule ahead.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Josh Giddey shares how the team feels physically refreshed following a break in the schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Josh Giddey",
+      "timestamp": "11:13",
+      "summary_phrase": "Josh Giddey on shifting his mindset to be more aggressive",
+      "names_mentioned": [],
+      "excerpt": "probably like a shift in mindset, coming out the gate, you know, aggressive",
+      "quote": "I try to make a little more of a point of emphasis. Honestly, missing the game helped me to do it. I just think probably like a shift in mindset, coming out the gate, you know, aggressive. And that doesn't mean every game I am going to have to shoot six shots in the first quarter, like I just read what the game gives me and then we are going on the ball screens, trying to make them pay early with threes behind the screen.",
+      "text_blocks": [],
+      "start_seconds": 673,
+      "end_seconds": 706,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Josh Giddey on his shift in mindset: Missing the game helped me. I am just reading what the game gives me and trying to make them pay early with threes behind the screen.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Josh Giddey explains his shift in mindset to prioritize aggression and reading the game from the start.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Josh Giddey",
+      "timestamp": "11:46",
+      "summary_phrase": "Josh Giddey on Patrick Williams' impact on the team",
+      "names_mentioned": [
+        "Patrick Williams"
+      ],
+      "excerpt": "obviously his gravity and all what he does offensively for us",
+      "quote": "Obviously his gravity and all what he does offensively for us. He draws a lot of attention, so it frees up other guys as well. And yeah, I think it is just having that kind of level-headedness that veteran has been around for a long time, that calmness in the starting group, and yeah, obviously it is good to have him back.",
+      "text_blocks": [],
+      "start_seconds": 706,
+      "end_seconds": 730,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Josh Giddey on Patrick Williams returning: It is good to have him back. He brings a level-headedness and calmness to the starting group.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Patrick Williams"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Josh Giddey highlights the offensive impact and veteran presence Patrick Williams brings to the starting lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Josh Giddey",
+      "timestamp": "12:14",
+      "summary_phrase": "Josh Giddey on not shying away after missing shots",
+      "names_mentioned": [],
+      "excerpt": "the next step for me is not shying away, you know, when when I miss shots",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "It is easy to come out and you make some shots you get confident early. But like, how do you respond if you miss those shots?"
+        },
+        {
+          "speaker": "Josh Giddey",
+          "text": "And if I went zero for six in that first quarter, I think that is probably the next step for me is not shying away, you know, when when I miss shots. And yeah, I think there is just going to be a shift in mindset for me like I have shown, you know, when I am aggressive, it can be effective."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Josh Giddey"
+      ],
+      "reporter_split": true,
+      "start_seconds": 734,
+      "end_seconds": 768,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Josh Giddey on his next step: If I go zero for six in the first quarter, I think that is probably the next step for me is not shying away when I miss shots.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Josh Giddey discusses the importance of maintaining confidence and staying aggressive even after missing shots.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Josh Giddey",
+      "timestamp": "13:01",
+      "summary_phrase": "Josh Giddey on the importance of being forceful",
+      "names_mentioned": [],
+      "excerpt": "probably one thing I just haven't done this year a lot, you know, probably last game",
+      "quote": "That is probably one thing I just haven't done this year a lot, you know, probably last game was the first time I have done it, just be forceful and and be confident with what I am doing, whether that is getting downhill, shooting the ball. It is probably the first time where I felt like that and even I didn't shoot a great percentage from the field, like I was confident with everything I did.",
+      "text_blocks": [],
+      "start_seconds": 781,
+      "end_seconds": 810,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Josh Giddey on his recent performance: I was confident with everything I did. It is probably the first time where I felt like that.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Josh Giddey reflects on his recent performance and the feeling of being forceful on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Josh Giddey",
+      "timestamp": "14:36",
+      "summary_phrase": "Josh Giddey on maturity and handling tough stretches",
+      "names_mentioned": [],
+      "excerpt": "it is good and bad because I am more mature than I was when I first came",
+      "quote": "It is different. Obviously, it is good and bad because I am more mature than I was when I first came into the league, but it is also different in the sense that, you know, I am 60 games in and I have never really, you know, probably had a 20-game stretch like I did. So, that is tough. You go through ups and downs in anyone's career, but I think when you are in your 60s, you learn how to handle a little bit better.",
+      "text_blocks": [],
+      "start_seconds": 876,
+      "end_seconds": 909,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Josh Giddey on navigating his first major slump: You go through ups and downs in anyone's career, but I think when you are in your 60s, you learn how to handle it a little bit better.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Josh Giddey speaks about his personal growth and learning to handle the ups and downs of an NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Josh Giddey",
+      "timestamp": "15:28",
+      "summary_phrase": "Josh Giddey on the Bulls' offensive system",
+      "names_mentioned": [
+        "Tiago"
+      ],
+      "excerpt": "we run a pretty similar offense that we have last season and the one before that",
+      "quote": "It is similar to how I have been used probably the last couple years. You know, we run a pretty similar offense that we have last season and the one before that. You know, we want to play with pace and kind of a lot of guard-guard actions, get up the floor quick, take good shots. So, I am not being I wouldn't say I am being used in a different way. I would say the personnel that we have is different, like the players that we have on the court.",
+      "text_blocks": [],
+      "start_seconds": 928,
+      "end_seconds": 963,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 1,
+      "social_post": "Josh Giddey says the Bulls offensive system is similar to what he has run in the past, noting that the difference is the personnel on the court.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Josh Giddey notes that the team's offensive system remains consistent despite changes in the personnel.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Josh Giddey",
+      "timestamp": "15:56",
+      "summary_phrase": "Josh Giddey on Tiago Splitter's coaching instructions",
+      "names_mentioned": [
+        "Tiago"
+      ],
+      "excerpt": "Tiago tells me before every game right before I get on the court to be aggressive",
+      "quote": "Tiago tells me before every game right before I get on the court to be aggressive until the last thing he says to me every game. So, I probably haven't been listening to him the first 20 games, but I think I did in Orlando the other night and I think it is something that the switch is starting to flip for me.",
+      "text_blocks": [],
+      "start_seconds": 956,
+      "end_seconds": 971,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Josh Giddey admits he has been slow to take coaching advice: Tiago tells me before every game to be aggressive. I probably haven't been listening to him the first 20 games, but the switch is starting to flip.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tiago Splitter"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Josh Giddey reveals that Tiago Splitter consistently instructs him to be aggressive before every game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "YkZijWKSlZo",
+  "url": "https://www.youtube.com/watch?v=YkZijWKSlZo",
+  "channel_team": "Chicago Bulls",
+  "published": "2026-12-12T18:53:53Z",
+  "duration_seconds": 971,
+  "processed_at": "2026-12-13T05:39:24Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,223 @@
+{
+  "video_title": "Tuomas Iisalo Press Conference | Grizzlies vs. Bucks",
+  "speakers_seen": [
+    "Tuomas Iisalo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "00:05",
+      "summary_phrase": "Tuomas Iisalo on the development and potential of Zach Edey",
+      "names_mentioned": [
+        "Zach Edey"
+      ],
+      "excerpt": "feels like he's on the verge of also kind of breaking through",
+      "quote": "Loved it. I thought we had good matchups for him the whole night and Zach reported feeling really good and feels like he's on the verge of also kind of breaking through. It's been he's been working extremely hard and just just loved to see him get rewarded for that and also I thought our other guys did a great job of also finding him and feeding him inside. Some of the mechanisms we can clean up some of the angles, but but overall the willingness, the recognition is definitely there and we're also getting better at the just the technical execution of getting the ball there.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo says Zach Edey is on the verge of breaking through after working extremely hard. He praised the team for finding him inside and noted the technical execution is improving.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach Edey"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Tuomas Iisalo discusses the development and recent performance of Zach Edey following the game against the Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "01:15",
+      "summary_phrase": "Tuomas Iisalo praises the team's defensive improvement over the last two weeks",
+      "names_mentioned": [],
+      "excerpt": "we've been the best defensive team in the league the last two weeks",
+      "quote": "The shooting percentage, you know, that will come and go. That's just the nature of the game and the the one thing that I'm extremely, you know, satisfied with is we've been the best defensive team in the league the last two weeks. So in our last six games, I think we're holding opponents to around 103, 104 defensive rating, which is really impressive when you think about that we've had a lot of guys also sidelined and we played against some really good teams during that stretch.",
+      "text_blocks": [],
+      "start_seconds": 75,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo says the Grizzlies have been the best defensive team in the league over the last two weeks. He noted the team is holding opponents to a 103 to 104 defensive rating despite having players sidelined.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo reflects on the team's defensive improvements over the last two weeks despite having several players sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "02:54",
+      "summary_phrase": "Tuomas Iisalo on the growth and versatility of Cedric Coward",
+      "names_mentioned": [
+        "Cedric Coward"
+      ],
+      "excerpt": "he has such a good feel for the ball that utilizing those",
+      "quote": "Today again the defensive rebounding and I thought today he had a really good mix of when when he has a bigger guy inside, he's going to hit him first, then go get the rebound and or then noticing that his guy is leaving and now the other guys are boxing out and he's going in there. He has such a good feel for the ball that utilizing those but then we've seen in other games overall our team when everybody goes and gets it, then it's also some of those loose balls for example against San Antonio come from those situations. So I thought he had a great balance there.",
+      "text_blocks": [],
+      "start_seconds": 174,
+      "end_seconds": 217,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo highlights Cedric Coward for his defensive rebounding and high basketball IQ, noting his ability to balance hitting bigger players and pursuing the ball.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cedric Coward"
+        ],
+        "teams": [
+          "MEM",
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tuomas Iisalo evaluates the defensive rebounding performance and growth of Cedric Coward.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "04:42",
+      "summary_phrase": "Tuomas Iisalo on the chemistry and development of Cam Spencer and Cedric Coward",
+      "names_mentioned": [
+        "Cedric Coward",
+        "Cam Spencer"
+      ],
+      "excerpt": "those two guys are in the two creator spots in the backcourt",
+      "quote": "Yes they are and you know I think it's it's like those two guys are in the two creator spots in the backcourt and we have very high expectations and high standards for them in what to do in those because you can't you can't abuse. Those are privileges, you know, that you get to be with the ball but a lot of a lot of responsibility also comes with that and I think they today was a great example of them handling that responsibility with with you know, great efficiency.",
+      "text_blocks": [],
+      "start_seconds": 282,
+      "end_seconds": 317,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo says Cam Spencer and Cedric Coward are handling the responsibility of being primary creators with great efficiency, noting that having the ball is a privilege that comes with high standards.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cam Spencer",
+          "Cedric Coward"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tuomas Iisalo discusses the responsibilities and development of Cam Spencer and Cedric Coward in their roles as creators.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "06:14",
+      "summary_phrase": "Tuomas Iisalo commends Jevon Small's playmaking and decision-making",
+      "names_mentioned": [
+        "Jevon Small"
+      ],
+      "excerpt": "Jevon Small also did great job distributing the basketball getting into the paint making simple plays",
+      "quote": "I thought on top of that Jevon Small also did great job distributing the basketball getting into the paint making simple plays. I thought his reads were great, took the shots that he needed, found the assist then needed and then our wings did a great job with the closeouts and attacking them and and the you know, defensively we have the same type of role definition and our point of attack defenders today another incredibly stellar job there in taking away the first options from from the Bucks.",
+      "text_blocks": [],
+      "start_seconds": 374,
+      "end_seconds": 408,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo praises Jevon Small for his playmaking and decision making, noting his ability to get into the paint and make simple reads to help the offense.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jevon Small"
+        ],
+        "teams": [
+          "MEM",
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tuomas Iisalo praises the playmaking and decision-making of Jevon Small during the game against the Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "07:18",
+      "summary_phrase": "Tuomas Iisalo on the impact of Boozer's return to the team",
+      "names_mentioned": [
+        "Boozer"
+      ],
+      "excerpt": "we've run basically a skeleton version of the offense because he's the guy who gives it so much",
+      "quote": "With with Boozer, one of the things we have really missed is we've run basically a skeleton version of the offense because he's the guy who gives it so much of that like extra extra options. Whether you're talking our second sides where he's a matchup nightmare against the switches, he's probably our best roller from anybody playing between one to four. So he does a great job sealing and his passing ability also out of those roles or out of the drives, we use him as what we call a runner, which is not typical for a player of that size.",
+      "text_blocks": [],
+      "start_seconds": 438,
+      "end_seconds": 477,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo explains how Boozer's return changes the offense, calling him a matchup nightmare against switches and the team's best roller from the one to four spots.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Boozer"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tuomas Iisalo explains the offensive impact of having Boozer back in the lineup.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "NdX2zi_xHgM",
+  "url": "https://www.youtube.com/watch?v=NdX2zi_xHgM",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-13T01:00:37Z",
+  "duration_seconds": 555,
+  "processed_at": "2026-12-13T05:38:52Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

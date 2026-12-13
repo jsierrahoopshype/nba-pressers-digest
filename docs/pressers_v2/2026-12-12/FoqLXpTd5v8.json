@@ -1,0 +1,285 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Practice | December 12, 2026",
+  "speakers_seen": [
+    "Jakob Poeltl",
+    "Scottie Barnes",
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "01:14",
+      "summary_phrase": "Jakob Poeltl on Scottie Barnes' increased confidence and aggressive scoring",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "He seems like he knows the kind of spots he's trying to get to",
+      "quote": "Scottie Barnes seems really confident. He seems like he knows the kind of spots he's trying to get to and then he's really confident in taking those shots. He's always been an aggressive player and a really good player, but at times he was turning shots down, looking for passes more than really trying to be an aggressive scorer. The biggest difference right now is that he's doing both. He's really attacking the defense and then when they commit a lot of defenders to him, he still finds those passes like he's always been good at.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jakob Poeltl sees a major shift in Scottie Barnes. He says the biggest difference is that Scottie is now balancing being an aggressive scorer while still finding teammates when the defense commits to him.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jakob Poeltl discusses the evolution of Scottie Barnes' offensive game and his increased aggressiveness.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "02:04",
+      "summary_phrase": "Jakob Poeltl on his natural chemistry with Scottie Barnes",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "It's a good natural connection and we're really trying to take advantage of that.",
+      "quote": "For me, it's just about finding open spaces on the court. It doesn't really matter if it's zone or man defense, especially when they're showing bodies to Scottie Barnes. I know there's going to be some space out there in the paint somewhere where I can get the ball, and he's really good at finding me for quick passes. I'm good at having those quick finishes, so it's a good natural connection and we're really trying to take advantage of that.",
+      "text_blocks": [],
+      "start_seconds": 124,
+      "end_seconds": 155,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jakob Poeltl on his chemistry with Scottie Barnes. He says he knows exactly where to find space in the paint when defenders focus on Scottie, leading to a natural connection for quick finishes.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jakob Poeltl explains his on-court chemistry with Scottie Barnes and how they exploit defensive attention.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Scottie Barnes",
+      "timestamp": "04:10",
+      "summary_phrase": "Scottie Barnes on his slow start and second-half adjustment",
+      "names_mentioned": [],
+      "excerpt": "I was lost in the first half. Everything was moving at a certain speed.",
+      "quote": "I was lost in the first half. Everything was moving at a certain speed, but I was pretty confident. I didn't score in the first half, but I was still doing other things. I don't think I did anything necessarily too bad, so I was pretty confident and then in the second half, things just came together.",
+      "text_blocks": [],
+      "start_seconds": 250,
+      "end_seconds": 272,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Scottie Barnes admits he was lost in the first half of his recent performance but stayed confident. He says he kept doing the little things even without scoring until things finally came together in the second half.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes reflects on his scoreless first half and his adjustment during the second half of a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Scottie Barnes",
+      "timestamp": "07:37",
+      "summary_phrase": "Scottie Barnes on the team's need to support him",
+      "names_mentioned": [
+        "Kawhi Leonard"
+      ],
+      "quote": "Kawhi Leonard is going to need some help. He's going to need some help, and myself, and this team we have, making the defense have to play honest against him. There will be times like you saw, he might not be involved as much or scoring as much, and then there might be a point in the game they just try to guard him a certain way, then somebody else will step up. That's why we have a team, man. We have everybody to help each other and yeah, we'll definitely be there to support him.",
+      "text_blocks": [],
+      "start_seconds": 457,
+      "end_seconds": 494,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Scottie Barnes says the Raptors are ready to support Kawhi Leonard. He notes that when defenses focus on Kawhi, the rest of the team is prepared to step up and make the defense pay for playing honest.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kawhi Leonard"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Scottie Barnes discusses the importance of supporting Kawhi Leonard and the team's collective offensive approach.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "09:28",
+      "summary_phrase": "Darko Rajakovic on Kawhi Leonard's individual workout plan",
+      "names_mentioned": [
+        "Kawhi Leonard"
+      ],
+      "excerpt": "He continues his individual workouts according to the plan, but nothing with the team today.",
+      "quote": "Kawhi Leonard continues his individual workouts according to the plan, but nothing with the team today.",
+      "text_blocks": [],
+      "start_seconds": 568,
+      "end_seconds": 574,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic provides an update on Kawhi Leonard. He confirms that Kawhi is continuing his individual workout plan but is not yet participating in team practice sessions.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kawhi Leonard"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Head coach Darko Rajakovic provides an update on Kawhi Leonard's recovery status and current workout routine.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "11:41",
+      "summary_phrase": "Darko Rajakovic on the importance of Kawhi Leonard's shooting development",
+      "names_mentioned": [
+        "Kawhi Leonard"
+      ],
+      "excerpt": "He's a really good shooter and teams are really paying a lot of attention.",
+      "quote": "It's very important because Kawhi Leonard is a really good shooter and teams are really paying a lot of attention when he's at the three-point line. When you're a young player and they see your shooting numbers and what not and they give you room and you have all the time in the world to line up and shoot the ball, that's one type of preparation. Now all the teams are preparing for him and they know that he can shoot the ball, so close-outs will be different. They're going to be much more aggressive guarding him and he needs to be able to have a counter move to that, which is driving the ball and playmaking and finishing from there.",
+      "text_blocks": [],
+      "start_seconds": 701,
+      "end_seconds": 748,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says Kawhi Leonard is facing tougher defensive closeouts now that teams respect his shooting. He emphasizes that Kawhi must develop counter moves like driving and playmaking to handle the increased pressure.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kawhi Leonard"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic explains the need for Kawhi Leonard to develop counter-moves as opponents adjust to his shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "12:25",
+      "summary_phrase": "Darko Rajakovic on the team's need for better foul discipline",
+      "names_mentioned": [
+        "Kawhi Leonard"
+      ],
+      "excerpt": "If he would have three fouls less, we would be in the middle of the pack.",
+      "quote": "If Kawhi Leonard would have three fouls less, we would be in the middle of the pack. We're not talking about some huge changes. It's several possessions and it really comes down to discipline, understanding the personnel, understanding what we're trying to do, not being overly aggressive when we don't have to do that, and just understanding the rules—what a foul is, what a foul is not.",
+      "text_blocks": [],
+      "start_seconds": 745,
+      "end_seconds": 771,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic points to foul discipline as a major area for improvement. He says if Kawhi Leonard could cut down on his fouls, the team would be in a much better position in the standings.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kawhi Leonard"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic addresses the team's foul discipline issues and the impact of Kawhi Leonard's foul trouble.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "13:17",
+      "summary_phrase": "Darko Rajakovic on Jakob Poeltl's role as a team-first player",
+      "names_mentioned": [
+        "Jakob Poeltl"
+      ],
+      "excerpt": "Jakob Poeltl is ultimate team guy. He's going to do everything whatever it takes to help the team.",
+      "quote": "Jakob Poeltl is ultimate team guy. He's going to do everything whatever it takes to help the team and he does a really good job for us. He's covering a lot of defensive mistakes and that's one of the reasons why he's getting in the foul trouble because he's the last line of defense and rotating and changing shots and helping at the rim. He's great for us. He's doing a great job playing off of Scottie. He knows where to be, where to be on which part of the floor. He's ultimate team guy. If he needs to start, he's going to start. If he needs to come off the bench, he does not make any problems there. He understands whatever is best for the team to win the basketball games, he's going to do that.",
+      "text_blocks": [],
+      "start_seconds": 797,
+      "end_seconds": 850,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic calls Jakob Poeltl the ultimate team guy. He explains that Poeltl often gets into foul trouble because he is the last line of defense, constantly rotating and covering for teammates at the rim.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jakob Poeltl",
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic praises Jakob Poeltl's selfless attitude and his defensive role on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "FoqLXpTd5v8",
+  "url": "https://www.youtube.com/watch?v=FoqLXpTd5v8",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-12T20:09:10Z",
+  "duration_seconds": 1006,
+  "processed_at": "2026-12-13T05:39:15Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

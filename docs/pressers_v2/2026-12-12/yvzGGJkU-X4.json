@@ -1,0 +1,423 @@
+{
+  "video_title": "Practice Media Availability with SGA and Coach Daigneault | December 12, 2026 | OKC Thunder",
+  "speakers_seen": [
+    "Shai Gilgeous-Alexander",
+    "Mark Daigneault"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "00:20",
+      "summary_phrase": "Shai Gilgeous-Alexander on the Thunder's recent offensive rhythm and continuity",
+      "names_mentioned": [],
+      "excerpt": "It's continuity. Obviously it's a different group playing together, different lineups, figuring that out and getting more comfortable.",
+      "quote": "It's continuity. Obviously it's a different group playing together, different lineups, figuring that out and getting more comfortable.",
+      "text_blocks": [],
+      "start_seconds": 20,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on the Thunder finding their rhythm: It is all about continuity. It is a different group playing together and different lineups, so we are just figuring that out and getting more comfortable.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander discusses the importance of team continuity and adjusting to different lineups.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "00:43",
+      "summary_phrase": "Shai Gilgeous-Alexander on the importance of winning possession battles",
+      "names_mentioned": [],
+      "excerpt": "Try to get possessions, try to win the little margins, and in that way, the things that fluctuate.",
+      "quote": "It's always critical. If you're a good team, it's critical. When we had the best record in the league, it was something we focused on, and in the record we have now, it's something we focus on. Try to get possessions, try to win the little margins, and in that way, the things that fluctuate in a basketball game don't matter as much.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on winning possession battles: It is always critical. If you are a good team, it is critical. We try to win the little margins so the things that fluctuate in a basketball game do not matter as much.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander explains the team's focus on winning possession battles to maintain consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "01:19",
+      "summary_phrase": "Shai Gilgeous-Alexander on controlling effort and energy despite inconsistent results",
+      "names_mentioned": [],
+      "excerpt": "You can never really control the outcomes as much as you think. All you can do is control.",
+      "quote": "It is what it is. You can never really control the outcomes as much as you think. All you can do is control your effort, your energy, and what you put into it, and that's what I continue to focus on.",
+      "text_blocks": [],
+      "start_seconds": 79,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on handling inconsistent results: You can never really control the outcomes as much as you think. All you can do is control your effort, your energy, and what you put into it.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander reflects on controlling personal effort and energy regardless of game outcomes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "03:07",
+      "summary_phrase": "Shai Gilgeous-Alexander on Scotty Barnes' development as a mid-range scorer",
+      "names_mentioned": [
+        "Scotty Barnes"
+      ],
+      "excerpt": "I've noticed that he's gotten a lot better, just in his skills. He's always had the intangibles.",
+      "quote": "I've noticed that he's gotten a lot better, just in his skills. He's always had the intangibles, but he's checked the boxes in terms of an athlete and the size and his versatility out there, and he's growing as his career continues and it's impressive to see, impressive to watch.",
+      "text_blocks": [],
+      "start_seconds": 187,
+      "end_seconds": 206,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Shai Gilgeous-Alexander on Scottie Barnes: I have noticed he has gotten a lot better. He has always had the intangibles, but he is checking the boxes as an athlete and his versatility is impressive to watch.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "OKC",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander praises the development of Scottie Barnes as a versatile scorer.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "03:44",
+      "summary_phrase": "Shai Gilgeous-Alexander on AJ Mitchell's growth and increased defensive responsibility",
+      "names_mentioned": [
+        "AJ Mitchell"
+      ],
+      "excerpt": "AJ's gone from the fifth on the scouting report to the second every night.",
+      "quote": "I think just getting more reps. AJ's gone from the fifth on the scouting report to the second every night, and that changes things in how you're guarded and coverages you see and the type of defenders you see, and he's getting more comfortable with that and figuring that out.",
+      "text_blocks": [],
+      "start_seconds": 224,
+      "end_seconds": 243,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Shai Gilgeous-Alexander on AJ Mitchell: He has gone from the fifth on the scouting report to the second every night, and that changes how you are guarded. He is getting more comfortable figuring that out.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "AJ Mitchell"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander discusses AJ Mitchell's growth and the challenges of increased defensive attention.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mark Daigneault",
+      "timestamp": "05:03",
+      "summary_phrase": "Mark Daigneault on Toronto's physical style and offensive rebounding",
+      "names_mentioned": [],
+      "excerpt": "They're a physical team, you know, the ball pressure, offensive rebounding, crashing, and just the way they play.",
+      "quote": "They're a physical team, you know, the ball pressure, offensive rebounding, crashing, and just the way they play on offense is kind of like brute force in a lot of ways. And so you got to be ready for the fight against them on both ends of the floor. We've had some experience against this version of their team in past seasons and they try to take the fight to you, so you got to be ready to go.",
+      "text_blocks": [],
+      "start_seconds": 303,
+      "end_seconds": 333,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on facing Toronto: They are a physical team. The ball pressure, offensive rebounding, and the way they play on offense is kind of like brute force. You have to be ready for the fight against them.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault describes the physical style of play expected from the Toronto Raptors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mark Daigneault",
+      "timestamp": "05:36",
+      "summary_phrase": "Mark Daigneault on Scotty Barnes' mid-range shooting volume",
+      "names_mentioned": [
+        "Scotty Barnes"
+      ],
+      "excerpt": "He's really shooting a lot of mid-range jump shots right now. I mean, it's almost half his shots.",
+      "quote": "He's really shooting a lot of mid-range jump shots right now. I mean, it's almost half his shots and he's shooting among the highest share in the league. And the night that he had 50 there a night was really a lot of damage in the mid-range. So yes, he's capable of that, but he's pretty dynamic and shoots the ball pretty well in terms of like 15, 18 feet.",
+      "text_blocks": [],
+      "start_seconds": 336,
+      "end_seconds": 363,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on Scottie Barnes: He is shooting a lot of mid-range jump shots right now. It is almost half his shots and he is shooting among the highest share in the league. He is pretty dynamic.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "OKC",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault analyzes the high volume of mid-range jump shots taken by Scottie Barnes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Mark Daigneault",
+      "timestamp": "06:13",
+      "summary_phrase": "Mark Daigneault on why mid-range shots are difficult to defend",
+      "names_mentioned": [
+        "Scotty Barnes"
+      ],
+      "excerpt": "Most defenses in the three and rim era are built to allow that shot or accept that shot.",
+      "quote": "Most defenses in the three and rim era are built to allow that shot or accept that shot. So I think it's more available in a lot of ways, especially with like drop coverage. Scotty Barnes sets a lot of screens, if you play drop, they kind of throw to him in the pocket, that's there. So some of it is schematic and some of it's a downstream of the trends.",
+      "text_blocks": [],
+      "start_seconds": 373,
+      "end_seconds": 400,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on why mid-range shots are open: Most defenses in the three and rim era are built to allow that shot. It is more available in a lot of ways, especially with drop coverage.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "OKC",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault explains why modern defensive schemes often concede mid-range shots to players like Scottie Barnes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Mark Daigneault",
+      "timestamp": "07:32",
+      "summary_phrase": "Mark Daigneault on Shai Gilgeous-Alexander's consistent leadership",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "He continues to just be like a drumbeat for us in terms of his approach and leadership.",
+      "quote": "The thing that's impressed me about him in this particular circumstance is really not what he's done differently, but what he's done the same. He continues to just be like a drumbeat for us in terms of his approach and leadership, in terms of his play. He really doesn't waver very much in a lot of situations, and this is a new situation since our team has been really good.",
+      "text_blocks": [],
+      "start_seconds": 452,
+      "end_seconds": 479,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on Shai Gilgeous-Alexander: The thing that has impressed me is not what he has done differently, but what he has done the same. He continues to just be like a drumbeat for us in terms of his approach and leadership.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault praises the consistent leadership and approach of Shai Gilgeous-Alexander.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Mark Daigneault",
+      "timestamp": "08:25",
+      "summary_phrase": "Mark Daigneault on Shai Gilgeous-Alexander's aggressive shot selection",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "The thing with him that's impressive is just the aggression. His aggression doesn't waver based on the circumstances.",
+      "quote": "The thing with him that's impressive is just the aggression. His aggression doesn't waver based on the circumstances, which is really, really hard when you're a guy that can score and shoot. And when that's kind of like your fastball, it puts a lot of pressure on that skill. And when that's not really clicking, it can be very easy for guys to start to get timid or start to overthink.",
+      "text_blocks": [],
+      "start_seconds": 505,
+      "end_seconds": 532,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on SGA: His aggression does not waver based on the circumstances. When that is your fastball, it puts a lot of pressure on that skill, and it is easy for guys to start to get timid or overthink.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault discusses the impressive nature of Shai Gilgeous-Alexander's aggressive shot selection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Mark Daigneault",
+      "timestamp": "09:13",
+      "summary_phrase": "Mark Daigneault on the benefits of the recent three-day break",
+      "names_mentioned": [],
+      "excerpt": "We had the three-day break. I think physically that was really good for us.",
+      "quote": "We had the three-day break. I think physically that was really good for us. We were getting out of a really dense part of the schedule. It allowed us to get a little healthier, and there was some gas in the tank. I think there's an energy factor to that, and it allowed us to kind of reset in terms of taking a deep breath, evaluating our performance, looking at the tangible things we needed to do better.",
+      "text_blocks": [],
+      "start_seconds": 553,
+      "end_seconds": 583,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on the three-day break: Physically that was really good for us. It allowed us to get a little healthier, and there was some gas in the tank. It allowed us to take a deep breath and evaluate our performance.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mark Daigneault explains how the recent three-day break helped the team recover physically and reset.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Mark Daigneault",
+      "timestamp": "10:07",
+      "summary_phrase": "Mark Daigneault on the team's improved defensive aggression",
+      "names_mentioned": [],
+      "excerpt": "Defensively we've done a better job the last couple games of being more aggressive.",
+      "quote": "Defensively we've done a better job the last couple games of being more aggressive and getting back to taking the fight to the opponent. You have to know how to do that. You can't just like recklessly do that, and I think that like I said, this little reset has helped us kind of re-center on that and also get our legs to a place where we could play like that.",
+      "text_blocks": [],
+      "start_seconds": 607,
+      "end_seconds": 634,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on defensive intensity: We have done a better job the last couple games of being more aggressive and getting back to taking the fight to the opponent. You have to know how to do that.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault notes the team's improved defensive aggression following their recent break.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Mark Daigneault",
+      "timestamp": "11:10",
+      "summary_phrase": "Mark Daigneault on the team's evolving roster and player roles",
+      "names_mentioned": [
+        "Luka Doncic",
+        "Shai Gilgeous-Alexander",
+        "McCain"
+      ],
+      "quote": "I think it's all interconnected. Certainly, teams are going into the game, it's like any of the great players, you go in the game against Doncic or him as an opponent, you don't want to put those guys on the line 15 times. It's really efficient for them. I'm sure the league is aware of that. I think some of it's structural with our team, we've been kind of a moving target with who's been available, how we've been playing. We've had to figure that out and so it's changed everybody's spots. I don't think it's a coincidence that his free throws are down, McCain was shooting a little bit poorly, that I think some of that's downstream and somewhat structural.",
+      "text_blocks": [],
+      "start_seconds": 670,
+      "end_seconds": 717,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on roster changes: We have been a moving target with who has been available. It has changed everybody's spots. I do not think it is a coincidence that his free throws are down, some of that is structural.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic",
+          "Jared McCain"
+        ],
+        "teams": [
+          "OKC",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault discusses how structural changes and roster availability impact player roles and efficiency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "yvzGGJkU-X4",
+  "url": "https://www.youtube.com/watch?v=yvzGGJkU-X4",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-13T01:55:28Z",
+  "duration_seconds": 765,
+  "processed_at": "2026-12-13T05:38:50Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

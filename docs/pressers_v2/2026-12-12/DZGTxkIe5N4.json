@@ -1,0 +1,84 @@
+{
+  "video_title": "“Love How Guys Are Able To Step Up For The Win.” | Bones Hyland Postgame Sound | 12.12.26",
+  "speakers_seen": [
+    "Bones Hyland"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bones Hyland",
+      "timestamp": "00:04",
+      "summary_phrase": "Bones Hyland praises Zion Williamson's recent performance and work ethic",
+      "names_mentioned": [
+        "Zion"
+      ],
+      "excerpt": "way he just turned opportunity presented itself for him, showed up tonight",
+      "quote": "Like I said in the radio interview, way he just turned opportunity presented itself for him, showed up tonight. Great effort on both ends, getting late steals, getting to his shots, but watching him work on his game every day, so it is what he do for sure.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Bones Hyland on Zion Williamson: Watching him work on his game every day, so it is what he do for sure. Great effort on both ends tonight.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "MIN",
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bones Hyland discusses Zion Williamson's performance and work ethic following a game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bones Hyland",
+      "timestamp": "00:36",
+      "summary_phrase": "Bones Hyland on maintaining focus despite the team's 13-man rotation",
+      "names_mentioned": [],
+      "excerpt": "we know we have a 13-man rotation, guys went down, guys step up, that is what we do",
+      "quote": "We know it is NBA, it is a game of runs. We were up like 23 or 22. We knew they were going to make a run, but we had to keep our foot on the gas. At the end of the day, you can be up 20 and you can be down 10 points literally in about seven minutes. So we kept our foot on the gas. It was great to see tonight for us. We know we have a 13-man rotation, guys went down, guys step up, that is what we do. Like I said, we all workhorses, we all go to work, so it is no surprise guys stepping in and coming to play.",
+      "text_blocks": [],
+      "start_seconds": 36,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Bones Hyland on the Timberwolves 13 man rotation: We know we have a 13 man rotation, guys went down, guys step up, that is what we do. We all workhorses, we all go to work.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland explains how the team maintained focus during a game despite their deep rotation and the opponent's comeback attempt.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "DZGTxkIe5N4",
+  "url": "https://www.youtube.com/watch?v=DZGTxkIe5N4",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-13T05:22:24Z",
+  "duration_seconds": 109,
+  "processed_at": "2026-12-13T05:37:18Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

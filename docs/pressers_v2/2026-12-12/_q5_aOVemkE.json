@@ -1,0 +1,201 @@
+{
+  "video_title": "Philadelphia 76ers Postgame Media Availability 🎙️ | Coach Nurse | 12.12.26",
+  "speakers_seen": [
+    "Nick Nurse"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Nick Nurse",
+      "timestamp": "00:08",
+      "summary_phrase": "Nick Nurse provides update on Dom's non-contact injury",
+      "names_mentioned": [
+        "Dom"
+      ],
+      "excerpt": "it was a non-contact injury",
+      "quote": "He is a little sore. It was a non-contact injury. They did test him and he was moving pretty good and then he started limping again when they brought him back. I just thought it would be wise to not put him back in and they kind of had to take him back and test him again and so just for me that was enough right there. So now they will look at him a lot more here obviously tonight, do some imaging and see what is going on.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Nick Nurse says Dom is undergoing imaging tonight after suffering a non-contact injury. Nurse pulled him from the game after he started limping again during testing.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dom"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Nick Nurse provides an update on Dom after he left the game with a non-contact injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Nick Nurse",
+      "timestamp": "01:08",
+      "summary_phrase": "Nick Nurse on Tyrese Maxey's shooting struggles and aggressive driving",
+      "names_mentioned": [
+        "Tyrese Maxey"
+      ],
+      "excerpt": "he made the effort to try to get downhill and get in the paint",
+      "quote": "I feel like we need to get him involved again, stay aggressive. I think obviously he did not feel very good from three, so I think he made the effort to try to get downhill and get in the paint a little bit more as well. We know how good a shooter he is and we know how good a career shooter he is and all that stuff and he will work his way out of that.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 98,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Nick Nurse on Tyrese Maxey's shooting slump: We need to keep him aggressive and getting downhill. We know how good a career shooter he is and he will work his way out of that.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyrese Maxey"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nick Nurse discusses Tyrese Maxey's shooting struggles and his effort to drive to the basket.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Nick Nurse",
+      "timestamp": "02:09",
+      "summary_phrase": "Nick Nurse on the team's search for a spark during the game",
+      "names_mentioned": [],
+      "excerpt": "you are doing a little bit of searching for some spark or some shot maker",
+      "quote": "This is a night again where you are doing a little bit of searching for some spark or some shot maker or some rebounder or something to give a spark in there and then the other guys cannot play the whole game and it was trying to make a run with those guys and had to take a couple of them out at the same time and went from there. Those guys did okay actually. I thought they did bring some spark to the game.",
+      "text_blocks": [],
+      "start_seconds": 129,
+      "end_seconds": 162,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nick Nurse admits he was searching for a spark tonight, noting that he had to rotate players to find energy during the game.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Nick Nurse explains his process of searching for a spark from his bench players during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Nick Nurse",
+      "timestamp": "03:02",
+      "summary_phrase": "Nick Nurse on the team's need for urgency and accountability",
+      "names_mentioned": [],
+      "excerpt": "the only way to do it is look in the mirror",
+      "quote": "You talk about this in training camp, preseason, that you are going to go through some rough patches and you are going to get challenged of sticking together and looking in the mirror and what can each individual person do to help us fight our way out of it. And then it happens. I told them I am really disappointed we would come out and go down 10 right off the bat coming off of the last performance, and not only that, we give up 21 second-chance points in the first half.",
+      "text_blocks": [],
+      "start_seconds": 182,
+      "end_seconds": 217,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Nick Nurse says he is really disappointed in the team's lack of urgency after falling down 10 early and giving up 21 second-chance points in the first half.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Nick Nurse expresses disappointment in the team's slow start and lack of defensive rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Nick Nurse",
+      "timestamp": "05:27",
+      "summary_phrase": "Nick Nurse on the team's lack of energy and movement",
+      "names_mentioned": [],
+      "excerpt": "this is another symptom of the lack of energy, movement and just overall attentiveness",
+      "quote": "This is another symptom of the lack of energy, movement and just overall attentiveness to what we are supposed to be doing. It is non-physicality on D, it is non-rebounding on D, and it is standing around a lot on O and I think they all lead to each other. Those are not designed, they are not supposed to happen, but we are supposed to move into next-action basketball and we have done a great job of that except for here recently.",
+      "text_blocks": [],
+      "start_seconds": 327,
+      "end_seconds": 359,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Nick Nurse on the team's recent struggles: It is non-physicality on defense and standing around on offense. We are supposed to move into next-action basketball and we have not been doing that.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Nick Nurse addresses the team's recent lack of energy, movement, and attentiveness on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Nick Nurse",
+      "timestamp": "06:35",
+      "summary_phrase": "Nick Nurse on the team's shooting struggles and defensive effort",
+      "names_mentioned": [],
+      "excerpt": "when I was not making shots I was playing twice as hard on D",
+      "quote": "We are not making shots either and I think that is piling on to our woeful other things. When I was not making shots I was playing twice as hard on D. It should not be the other way around. You need to compete and help the team even if you cannot make shots. I always say that you can go two for 12 and play great and we cannot let our two for 12 turn us into stagnation.",
+      "text_blocks": [],
+      "start_seconds": 395,
+      "end_seconds": 425,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Nick Nurse on the team's shooting woes: When I was not making shots I was playing twice as hard on defense. We cannot let our shooting struggles turn us into stagnation.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Nick Nurse emphasizes that the team must continue to compete defensively even when they are struggling to make shots.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "_q5_aOVemkE",
+  "url": "https://www.youtube.com/watch?v=_q5_aOVemkE",
+  "channel_team": "Philadelphia 76ers",
+  "published": "2026-12-13T05:19:17Z",
+  "duration_seconds": 512,
+  "processed_at": "2026-12-13T05:37:35Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

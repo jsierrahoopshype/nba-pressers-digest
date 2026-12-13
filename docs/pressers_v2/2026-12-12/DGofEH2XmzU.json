@@ -1,0 +1,174 @@
+{
+  "video_title": "Hornets at Wizards: Moussa Diabate Postgame Media Availability | 12/12/2026",
+  "speakers_seen": [
+    "Moussa Diabate"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Moussa Diabate",
+      "timestamp": "00:11",
+      "summary_phrase": "Moussa Diabate on maintaining his hustle and habits",
+      "names_mentioned": [],
+      "excerpt": "when things is not going well just trying to ramp it up but also stick our habits",
+      "quote": "I am just trying to give everything I have. I think that is what it comes down to. We had a slow start and I was part of it as well, but it is just being able to stay true to our habits. I think that is the most important part. When things is not going well just trying to ramp it up but also stick our habits. That is what I do every time, every game.",
+      "verbatim_original_language": "",
+      "start_seconds": 11,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Moussa Diabate on the Hornets slow start against the Wizards: I am just trying to give everything I have. We had a slow start and I was part of it as well, but it is just being able to stay true to our habits.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Moussa Diabate discusses the importance of maintaining consistent habits and effort following the team's slow start against the Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Moussa Diabate",
+      "timestamp": "00:52",
+      "summary_phrase": "Moussa Diabate on film study and high expectations",
+      "names_mentioned": [],
+      "excerpt": "I am at a certain point where now there is a certain expectations that I hold myself to",
+      "quote": "Watching film is a big part. Just understanding little things that I can help with. My motor helps me and allows me to do those extra plays. I am at a certain point where now there is a certain expectations that I hold myself to, especially with those extra plays, whether it is me diving on the floor, whatever it is going to be. I definitely try to hold myself to a high standard.",
+      "verbatim_original_language": "",
+      "start_seconds": 52,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Moussa Diabate on his high motor: I am at a certain point where now there is a certain expectations that I hold myself to, especially with those extra plays, whether it is me diving on the floor, whatever it is going to be.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Moussa Diabate explains how film study and his personal motor contribute to his performance and high self-imposed standards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Moussa Diabate",
+      "timestamp": "01:37",
+      "summary_phrase": "Moussa Diabate on his trust in Brandon Miller",
+      "names_mentioned": [
+        "Brandon Miller"
+      ],
+      "excerpt": "I am all behind Brandon. I trust him. I see the work that he has been putting in.",
+      "quote": "I was telling him we are going to live and die with whatever decision he takes. At the end of the day, I am all behind Brandon. I trust him. I see the work that he has been putting in. We have talks with him and he understands what it is. He is a basketball player, he has been working his whole life for it. I am not surprised with what he is doing and I know that he is going to keep on going.",
+      "verbatim_original_language": "",
+      "start_seconds": 97,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "Moussa Diabate on his trust in Brandon Miller: I was telling him we are going to live and die with whatever decision he takes. At the end of the day, I am all behind Brandon. I trust him.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brandon Miller"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Moussa Diabate expresses his full support and trust in Brandon Miller's decision-making during the final moments of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Moussa Diabate",
+      "timestamp": "02:10",
+      "summary_phrase": "Moussa Diabate on the team's offensive rhythm",
+      "names_mentioned": [],
+      "excerpt": "we haven't been the best at making our shots right now. I think that our shots is still",
+      "quote": "At the end of the day, we haven't been the best at making our shots right now. I think that our shots is still something that we are still trying to find our rhythm. But we get the open shots. We are able to create the shots. It is not the issue, it is just right now figure out how to stay consistent and they are going to fall.",
+      "verbatim_original_language": "",
+      "start_seconds": 130,
+      "end_seconds": 157,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Moussa Diabate on the Hornets offensive struggles: We haven't been the best at making our shots right now. We get the open shots. We are able to create the shots. It is just right now figure out how to stay consistent.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Moussa Diabate addresses the team's current offensive struggles and their efforts to find consistency in shot-making.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Moussa Diabate",
+      "timestamp": "02:39",
+      "summary_phrase": "Moussa Diabate on the final sequence leading to the three-pointer",
+      "names_mentioned": [
+        "Davis",
+        "AJ",
+        "Brandon Miller"
+      ],
+      "excerpt": "I passed it to somebody and when Brandon shot that shot I was just praying please make that shot",
+      "quote": "It was just at that point, it is do or die. Whatever happens, happens. We crashed the board. I tried to get the rebound, I did not get it. It was Davis and AJ in the play maybe. Somebody was in there, tipped it. Then I got it back and I just threw it to whoever. I passed it to somebody and when Brandon shot that shot I was just praying please make that shot. I was just praying and he made it. He came back after the game and he was like it felt good, I already knew that was going in.",
+      "verbatim_original_language": "",
+      "start_seconds": 159,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Moussa Diabate on Brandon Millers game winner: When Brandon shot that shot I was just praying please make that shot. I was just praying and he made it. He came back after the game and he was like it felt good, I already knew that was going in.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brandon Miller"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Moussa Diabate recounts the final sequence of the game and his reaction to Brandon Miller hitting the decisive three-pointer.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "DGofEH2XmzU",
+  "url": "https://www.youtube.com/watch?v=DGofEH2XmzU",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-13T04:13:51Z",
+  "duration_seconds": 202,
+  "processed_at": "2026-12-13T05:38:17Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

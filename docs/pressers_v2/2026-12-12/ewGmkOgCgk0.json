@@ -1,0 +1,113 @@
+{
+  "video_title": "Pete Nance Postgame Media Availability | 12.12.26",
+  "speakers_seen": [
+    "Pete Nance",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Pete Nance",
+      "speakers": [],
+      "timestamp": "00:06",
+      "summary_phrase": "Pete Nance on maximizing his offensive opportunities with the Bucks",
+      "names_mentioned": [],
+      "excerpt": "I'm getting opportunities, so just trying to make the most of it and trying to make an impact",
+      "quote": "I'm just trying to help in any way I can. Like you said, I'm getting opportunities, so just trying to make the most of it and trying to make an impact on the game offensively, defensively, just anyway I can. Credit to my teammates finding me for some open looks.",
+      "verbatim_original_language": "",
+      "start_seconds": 6,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Pete Nance on his role with the Bucks: I am just trying to make the most of my opportunities and make an impact on the game in any way I can.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Pete Nance discusses his approach to contributing offensively and defensively for the Milwaukee Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Pete Nance",
+      "speakers": [],
+      "timestamp": "00:31",
+      "summary_phrase": "Pete Nance on the need for defensive focus and intensity",
+      "names_mentioned": [],
+      "excerpt": "I think it's just focus and intensity and effort. We've told on ourselves and we've shown",
+      "quote": "I think it's just focus and intensity and effort. We've told on ourselves and we've shown that we can be a lot better than that. We just have to continue to grow, continue to get better, watch the film, see where we messed up. But I think it's turning up our focus and effort on that end and knowing that our offense, we're going to be fine on offense, but we got to get stops and that's the biggest thing for us right now for sure.",
+      "verbatim_original_language": "",
+      "start_seconds": 31,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Pete Nance says the Bucks need to improve their defensive focus and intensity: We have shown that we can be a lot better than that. We have to get stops and that is the biggest thing for us right now.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Pete Nance explains the need for increased defensive focus and effort from the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Pete Nance",
+      "speakers": [],
+      "timestamp": "01:22",
+      "summary_phrase": "Pete Nance on the Bucks' need to initiate with more energy",
+      "names_mentioned": [
+        "Taylor"
+      ],
+      "excerpt": "How can we initiate the first punch in that with that effort right away?",
+      "quote": "Getting back to who we've been. Enough is enough at a certain point. Like Coach Taylor said, we can't be a team that it's good to be able to respond like that, but how can we initiate the first punch in that with that effort right away? Because I think that's all it was, was just energy and effort. So if we can start games like that, then I think we'll be in much better shape.",
+      "verbatim_original_language": "",
+      "start_seconds": 82,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Pete Nance on the Bucks needing to start games with more energy: Enough is enough at a certain point. How can we initiate the first punch with that effort right away?",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Doc Rivers"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Pete Nance reflects on comments made by head coach Doc Rivers regarding the team's need to start games with more energy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "ewGmkOgCgk0",
+  "url": "https://www.youtube.com/watch?v=ewGmkOgCgk0",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-13T01:12:12Z",
+  "duration_seconds": 117,
+  "processed_at": "2026-12-13T05:38:37Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}

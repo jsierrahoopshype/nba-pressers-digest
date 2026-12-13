@@ -1,0 +1,176 @@
+{
+  "video_title": "Moses Moody on His Injury Recover, Timeline. | Dec.12, 2026",
+  "speakers_seen": [
+    "Moses Moody"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Moses Moody",
+      "timestamp": "00:07",
+      "summary_phrase": "Moses Moody on the importance of his injury recovery milestone",
+      "names_mentioned": [],
+      "excerpt": "it's good to slow down and some of them and say like this is a big one",
+      "quote": "It was cool. There are so many steps in the journey. It's good to slow down and some of them and say like this is a big one, so that was one of those. I'm excited to be back a part of the team like that.",
+      "verbatim_original_language": "",
+      "start_seconds": 7,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Moses Moody says he is excited to be back with the team after hitting a major milestone in his injury recovery journey.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Moses Moody discusses reaching a recovery milestone in his return from injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Moses Moody",
+      "timestamp": "00:46",
+      "summary_phrase": "Moses Moody on working with the training staff for recovery",
+      "names_mentioned": [
+        "Phil"
+      ],
+      "excerpt": "they have milestones that they want me to reach strength wise and different testing and measurements",
+      "quote": "I'm working together with the training staff. They have milestones that they want me to reach strength wise and different testing and measurements and all of that scientific stuff. So working with them, also with Phil, being a factor, so being able to communicate both, but just working together and meeting those milestones as they come.",
+      "verbatim_original_language": "",
+      "start_seconds": 46,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Moses Moody on his rehab process: I am working with the training staff to hit specific strength milestones and measurements.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Moses Moody describes the process of working with the training staff to meet strength and testing milestones during his rehabilitation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Moses Moody",
+      "timestamp": "01:54",
+      "summary_phrase": "Moses Moody on his physical improvement following his injury",
+      "names_mentioned": [],
+      "excerpt": "I feel better than I did when I left",
+      "quote": "I feel better than I did when I left. That was a big thing that I talked about with the training staff that I wanted to make this be a good thing. For one, being able to get rid of the knee pain that I had beforehand, but being able to emphasize being able to be lower, dial in some movement stuff that I wouldn't have had the time to slow down and put details to. So I've taken that and I feel the difference on the court. I'm in a really good spot.",
+      "verbatim_original_language": "",
+      "start_seconds": 114,
+      "end_seconds": 150,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Moses Moody says he feels better than before his injury. He used the time off to address knee pain and refine his movement: I feel the difference on the court. I am in a really good spot.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Moses Moody explains that he feels physically better and has addressed his previous knee pain while working through his injury recovery.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Moses Moody",
+      "timestamp": "03:06",
+      "summary_phrase": "Moses Moody on staying connected to the team during rehab",
+      "names_mentioned": [
+        "AV"
+      ],
+      "excerpt": "rehab can be an independent sport in a way",
+      "quote": "I talked to one of our coaches, AV, early on in the year just about making the effort to stay locked in, stay engaged with the team because rehab can be an independent sport in a way. So just being able to really be back around the guys, the small stuff on the bus, on the plane, in shootaround and film. When you're not in it, you really don't know, you don't got a pulse what's going on with the team. So now you come around and you can really feel the energy, so it's good to be fully engaged back.",
+      "verbatim_original_language": "",
+      "start_seconds": 186,
+      "end_seconds": 225,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Moses Moody on the difficulty of being sidelined: Rehab can be an independent sport in a way. It is good to be back around the guys and feel the energy again.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Moses Moody discusses the importance of staying engaged with his teammates and coaching staff while recovering from his injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Moses Moody",
+      "timestamp": "04:43",
+      "summary_phrase": "Moses Moody on the team's potential when fully healthy",
+      "names_mentioned": [
+        "Jimmy",
+        "Steph"
+      ],
+      "excerpt": "it showed that especially last year before Jimmy was out",
+      "quote": "I think it showed that especially last year before Jimmy was out, but then it definitely the year before that when Jimmy got here. Being able to really ride with that group, we all got a taste of it. So now it's exciting to come back and see what that can really be.",
+      "verbatim_original_language": "",
+      "start_seconds": 283,
+      "end_seconds": 303,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Moses Moody on the Warriors potential: We all got a taste of what this group can do when healthy. It is exciting to come back and see what that can really be.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Moses Moody reflects on the team's potential and his excitement to rejoin the group.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "TP9OUKYi2KY",
+  "url": "https://www.youtube.com/watch?v=TP9OUKYi2KY",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-12T20:16:09Z",
+  "duration_seconds": 364,
+  "processed_at": "2026-12-13T05:39:02Z",
+  "run_id": "2026-12-13T0536Z-14utc",
+  "is_one_off": false
+}
