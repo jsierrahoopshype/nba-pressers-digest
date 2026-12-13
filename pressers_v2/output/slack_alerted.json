@@ -241,6 +241,12 @@
    "run_id": "2026-12-07-overnight",
    "slot_date": "2026-12-07"
   },
+  "3y7KX7GIVAg": {
+   "at": "2026-12-13T09:05:30Z",
+   "quote": "they started playing faster they really did they just started playing faster i thought that johnson got hurt and then when they went to their bench those guys just came in and really pushed the pace w",
+   "run_id": "2026-12-13-overnight",
+   "slot_date": "2026-12-13"
+  },
   "40Hi2NJGU8M": {
    "at": "2026-11-30T01:56:58Z",
    "quote": "thinking about the way that you guys closed out portland you led in those last three quarters what is it going to take to be able to come in here and start from opening tip like that just a special in",
@@ -330,6 +336,13 @@
    "quote": "going back to last year i think stephen curry and dylan windler both but stephen curry just because you asked i think he s done a phenomenal job of putting the work in first and foremost in season out",
    "run_id": "2026-12-05-overnight",
    "slot_date": "2026-12-05"
+  },
+  "6CAujNTorvo": {
+   "at": "2026-12-13T09:05:30Z",
+   "dup_of": "UX-ZgqEdD2g",
+   "quote": "these games are so important for us to be able to go through all the emotions of a close game we had several times where we were able to push the game to double digits as you can expect with a heat kn",
+   "run_id": "2026-12-13-overnight",
+   "slot_date": "2026-12-13"
   },
   "6JvTGUOVeTg": {
    "at": "2026-12-10T05:04:02Z",
@@ -932,6 +945,12 @@
    "run_id": "2026-12-02T1225Z-14utc",
    "slot_date": "2026-12-01"
   },
+  "JVn57YJMT38": {
+   "at": "2026-12-13T09:05:30Z",
+   "quote": "just being more physical i mean at this point what how many games we in 23 games after 23 games you know teams know we re last place in rebounding and so you know they re sending everybody so it s up ",
+   "run_id": "2026-12-13-overnight",
+   "slot_date": "2026-12-13"
+  },
   "JgzZS49GPMU": {
    "at": "2026-11-30T09:39:21Z",
    "quote": "second chance opportunities lot of offensive rebounds yeah",
@@ -1069,6 +1088,12 @@
    "quote": "it started yesterday the approach of the guys nobody felt good about that game in indiana we felt like those are the type of games that we take pride in having somebody out you defend at a great level",
    "run_id": "2026-12-11T0706Z-14utc",
    "slot_date": "2026-12-10"
+  },
+  "MhLiGQqqgoY": {
+   "at": "2026-12-13T09:05:30Z",
+   "quote": "it just shows the trust that the coaches and my team have in me and what i am able to do out there on the floor i am thankful for any of the minutes that i am able to get and just being out there in t",
+   "run_id": "2026-12-13-overnight",
+   "slot_date": "2026-12-13"
   },
   "MkdvgAtaFS4": {
    "at": "2026-12-03T20:35:17Z",
@@ -1267,6 +1292,12 @@
    "quote": "we didn t put enough stops together i don t feel like it translated to our offense a little bit we just got to come together a little bit more on that end so we can get some more easy ones i feel like",
    "run_id": "2026-11-30-overnight",
    "slot_date": "2026-11-30"
+  },
+  "QkPqgX6nK1I": {
+   "at": "2026-12-13T09:05:30Z",
+   "quote": "just the consistency of all the four quarters i thought we had a really good start and then i thought our reaction to sensei ball when going crazy was good coming out of halftime i just thought we wer",
+   "run_id": "2026-12-13-overnight",
+   "slot_date": "2026-12-13"
   },
   "Qnm4CzVg1BU": {
    "at": "2026-12-09T00:43:28Z",
@@ -2279,6 +2310,12 @@
    "run_id": "2026-12-04T2159Z-14utc",
    "slot_date": "2026-12-04"
   },
+  "jSXiaA1_sVU": {
+   "at": "2026-12-13T09:05:30Z",
+   "quote": "his pace and decision making and the decisiveness on when to be aggressive to score if he has a mismatch or a matchup advantage he s going to have the decision most of the time and we re going to live",
+   "run_id": "2026-12-13-overnight",
+   "slot_date": "2026-12-13"
+  },
   "jT-PhzeP_fo": {
    "at": "2026-12-02T16:07:08Z",
    "quote": "we have ultimate confidence in josh okogie obviously i just told him going into the jazz game just play hard and go be yourself i don t worry about him obviously i have a ton of confidence in him i ju",
@@ -2739,6 +2776,12 @@
    "run_id": "2026-12-11T0706Z-14utc",
    "slot_date": "2026-12-10"
   },
+  "smQdNRN9szM": {
+   "at": "2026-12-13T09:05:30Z",
+   "quote": "for the rebuild part we re all young we re all trying to figure ourselves out we re all trying to make a stamp in the nba trying to push ourselves and the team forward there s no expectations for us t",
+   "run_id": "2026-12-13-overnight",
+   "slot_date": "2026-12-13"
+  },
   "t28I9818YBw": {
    "at": "2026-12-02T12:30:35Z",
    "quote": "that s definitely unacceptable nine assists to the other team that ain t good i got to be for sure better stronger on drives more decisive stay on the ground on passes can t have that and that s why w",
@@ -3040,136 +3083,13 @@
    "quote": "coach it wasn t going to be easy tonight sacramento really battled but so did you guys i know it s got to make you happy when you talk about something communication defensively and you ve seen that im",
    "run_id": "2026-12-01-overnight",
    "slot_date": "2026-12-01"
-  }
- },
- "pending": {
-  "3y7KX7GIVAg": {
-   "channel": "Portland Trail Blazers",
-   "clip_count": 11,
-   "content_type": "presser",
-   "date": "2026-12-13",
-   "is_one_off": false,
-   "queued_at": "2026-12-13T06:31:33Z",
-   "run_id": "2026-12-13-overnight",
-   "run_slot": "overnight",
-   "single_speaker": true,
-   "slot_date": "2026-12-13",
-   "speaker": "Micah Nori",
-   "title": "Micah Nori Postgame | Interview Portland Trail Blazers 114, Atlanta Hawks 121 | Dec. 12, 2026",
-   "top_quote": "They started playing faster. They really did. They just started playing faster. I thought that Johnson got hurt and then when they went to their bench, those guys just came in and really pushed the pace, which we were not able to set our defense or we didn't get back to set our defense. And then we compounded it with some turnovers, obviously.",
-   "video_id": "3y7KX7GIVAg"
-  },
-  "6CAujNTorvo": {
-   "channel": "Miami Heat",
-   "clip_count": 8,
-   "content_type": "presser",
-   "date": "2026-12-13",
-   "is_one_off": false,
-   "queued_at": "2026-12-13T06:31:33Z",
-   "run_id": "2026-12-13-overnight",
-   "run_slot": "overnight",
-   "single_speaker": true,
-   "slot_date": "2026-12-13",
-   "speaker": "Erik Spoelstra",
-   "title": "Erik Spoelstra Talks Miami Heat Win vs Knicks, Improved Defense, Bobby Portis and Bam Adebayo",
-   "top_quote": "these games are so important for us to be able to go through all the emotions of a close game. We had several times where we were able to push the game to double digits. As you can expect with a Heat-Knicks game, it's still going to end up in a possession game. It felt a lot like our game in New York. We had the same thing, we were up double digits a few times and then they came storming back, but we were able to compose ourselves.",
-   "video_id": "6CAujNTorvo"
-  },
-  "JVn57YJMT38": {
-   "channel": "Phoenix Suns",
-   "clip_count": 8,
-   "content_type": "presser",
-   "date": "2026-12-12",
-   "is_one_off": false,
-   "queued_at": "2026-12-13T06:31:33Z",
-   "run_id": "2026-12-13-overnight",
-   "run_slot": "overnight",
-   "single_speaker": true,
-   "slot_date": "2026-12-13",
-   "speaker": "Miles Bridges",
-   "title": "Miles Bridges Shootaround Media Availability | 12-12-26",
-   "top_quote": "just being more physical. I mean at this point what, how many games we in? 23 games? After 23 games, you know, teams know we're last place in rebounding and so, you know, they're sending everybody. So it's up to us to make a point that, you know, you're not just going to come in here and get all these offensive rebounds, and set a level of physicality from the start of the game.",
-   "video_id": "JVn57YJMT38"
-  },
-  "MhLiGQqqgoY": {
-   "channel": "Miami Heat",
-   "clip_count": 10,
-   "content_type": "presser",
-   "date": "2026-12-13",
-   "is_one_off": false,
-   "queued_at": "2026-12-13T06:31:33Z",
-   "run_id": "2026-12-13-overnight",
-   "run_slot": "overnight",
-   "single_speaker": false,
-   "slot_date": "2026-12-13",
-   "speaker": "Ryan Conwell",
-   "title": "Ryan Conwell and Bam Adebayo Talks Miami Heat win vs Knicks, Defense Coming Together, Giannis' Three",
-   "top_quote": "It just shows the trust that the coaches and my team have in me and what I am able to do out there on the floor. I am thankful for any of the minutes that I am able to get and just being out there in the fourth quarter, I just know that I have to buckle down and just pay attention to the details, make sure I am locked in on my matchup and just do all the little things. I know I am out there with great players and it is not too much pressure on me, so I just got to make sure I do the little things and do whatever it takes to help the team win.",
-   "video_id": "MhLiGQqqgoY"
-  },
-  "QkPqgX6nK1I": {
-   "channel": "Denver Nuggets",
-   "clip_count": 11,
-   "content_type": "presser",
-   "date": "2026-12-13",
-   "is_one_off": false,
-   "queued_at": "2026-12-13T07:23:21Z",
-   "run_id": "2026-12-13-overnight",
-   "run_slot": "overnight",
-   "single_speaker": false,
-   "slot_date": "2026-12-13",
-   "speaker": "Coach Adelman",
-   "title": "Full Denver Nuggets Postgame Media Availability vs. UTA 🎙",
-   "top_quote": "Just the consistency of all the four quarters. I thought we had a really good start, and then I thought our reaction to Sensei ball when going crazy was good. Coming out of halftime, I just thought we were very consistent as opposed to the other night, where it felt like we were very up and down emotionally. Obviously when you make shots, that helps. It was good to see guys make shots, but I just thought the defensive intensity was really good, forcing 20 turnovers, guys being aggressive for each other. It was a good night for our team, just the togetherness, collectiveness.",
-   "video_id": "QkPqgX6nK1I"
-  },
-  "jSXiaA1_sVU": {
-   "channel": "Golden State Warriors",
-   "clip_count": 4,
-   "content_type": "presser",
-   "date": "2026-12-13",
-   "is_one_off": false,
-   "queued_at": "2026-12-13T06:31:33Z",
-   "run_id": "2026-12-13-overnight",
-   "run_slot": "overnight",
-   "single_speaker": true,
-   "slot_date": "2026-12-13",
-   "speaker": "Stephen Curry",
-   "title": "Stephen Curry Recaps Road Win in Cleveland | December 12, 2026",
-   "top_quote": "His pace and decision making and the decisiveness on when to be aggressive to score if he has a mismatch or a matchup advantage. He's going to have the decision most of the time and we're going to live with it, but we love when he's aggressive. Doesn't mean he has to rush, doesn't mean he has to get sped up. It's just when you get into the decision making mode of this guy can't stay in front of me and I can get to the basket, that's usually a good option for us.",
-   "video_id": "jSXiaA1_sVU"
-  },
-  "smQdNRN9szM": {
-   "channel": "Cleveland Cavaliers",
-   "clip_count": 7,
-   "content_type": "presser",
-   "date": "2026-12-12",
-   "is_one_off": false,
-   "queued_at": "2026-12-13T06:31:33Z",
-   "run_id": "2026-12-13-overnight",
-   "run_slot": "overnight",
-   "single_speaker": false,
-   "slot_date": "2026-12-13",
-   "speaker": "Jarrett Allen",
-   "title": "Cavs Shootaround | Jarrett Allen & Sam Merrill Media Availability | 12.12.2026",
-   "top_quote": "For the rebuild part, we're all young, we're all trying to figure ourselves out. We're all trying to make a stamp in the NBA, trying to push ourselves and the team forward. There's no expectations for us to win anything. There's no expectations for us to go out and shock the world. But now, it's like we have the expectation, made it to the conference finals, we keep getting these accolades under our names, and now we're players that are more stamped in position in the NBA than we were. So now we just have to put things together and try to live up to the name that is on the back of our jerseys.",
-   "video_id": "smQdNRN9szM"
   },
   "zzjOShqbBpw": {
-   "channel": "Miami Heat",
-   "clip_count": 6,
-   "content_type": "presser",
-   "date": "2026-12-13",
-   "is_one_off": false,
-   "queued_at": "2026-12-13T06:31:33Z",
+   "at": "2026-12-13T09:05:30Z",
+   "quote": "it felt great to be out there with these guys and do everything that s needed to win it s pretty simple as that i didn t think much i got in and i just wanted to help our guys win do a little bit of e",
    "run_id": "2026-12-13-overnight",
-   "run_slot": "overnight",
-   "single_speaker": true,
-   "slot_date": "2026-12-13",
-   "speaker": "Nikola Jovic",
-   "title": "Nikola Jović Talks Miami Heat Win vs Knicks, Energy Role, Bobby Portis and Improved Defense",
-   "top_quote": "It felt great to be out there with these guys and do everything that's needed to win. It's pretty simple as that. I didn't think much, I got in and I just wanted to help our guys win, do a little bit of everything because I feel like I can do a little bit of everything.",
-   "video_id": "zzjOShqbBpw"
+   "slot_date": "2026-12-13"
   }
- }
+ },
+ "pending": {}
 }
