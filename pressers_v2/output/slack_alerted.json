@@ -3001,5 +3001,51 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "NY5oDAY1qKM": {
+   "channel": "UnitedWeCast",
+   "clip_count": 18,
+   "content_type": "oneoff",
+   "date": "2026-12-13",
+   "is_one_off": true,
+   "queued_at": "2026-12-13T14:31:20Z",
+   "run_id": "2026-12-13-overnight",
+   "run_slot": "overnight",
+   "slot_date": "2026-12-13",
+   "speaker": "Rick Bucher",
+   "title": "Can Anthony Davis Save Steph Curry's Championship Dreams? Or Are the Warriors Out of Moves?",
+   "top_quote": "I think it accomplishes nothing in the short term because neither one of these teams is close to winning, and neither one of these moves help the team win. If I had to say who the winner of this trade is, I would probably say the Pelicans, because they got two first-round picks. When you are discussing Trey and what he brings to the table, I think he is a great piece for a winning team.",
+   "video_id": "NY5oDAY1qKM"
+  },
+  "S4kjsj9GdsA": {
+   "channel": "LetsGoWarriors",
+   "clip_count": 10,
+   "content_type": "oneoff",
+   "date": "2026-12-13",
+   "is_one_off": true,
+   "queued_at": "2026-12-13T14:31:20Z",
+   "run_id": "2026-12-13-overnight",
+   "run_slot": "overnight",
+   "slot_date": "2026-12-13",
+   "speaker": "Charles Bassey",
+   "title": "Brandin Podziemski on his leap, studying Steph Curry & Harden + Charles Bassey 🎙️ Warriors postgame",
+   "top_quote": "We just watched film during the halftime and see what we could do better. Obviously, we knew we cut down the turnovers, we win the game, so it's just coming out, being aggressive and just taking care of the ball. First half they were aggressive trying to get us to turn the ball over, but I think what we did better was the second half. We were more aggressive, driving the ball to the paint. They were trying to overly guard us and Steve was telling us, 'Just go by them.' And when you go by them, you kick the ball out, someone's going to be wide open. So I think second half we did that better and just drive the ball to the paint.",
+   "video_id": "S4kjsj9GdsA"
+  },
+  "nsGbU4g9Ufg": {
+   "channel": "LetsGoWarriors",
+   "clip_count": 14,
+   "content_type": "oneoff",
+   "date": "2026-12-13",
+   "is_one_off": true,
+   "queued_at": "2026-12-13T14:31:20Z",
+   "run_id": "2026-12-13-overnight",
+   "run_slot": "overnight",
+   "slot_date": "2026-12-13",
+   "speaker": "Brandin Podziemski",
+   "title": "Yaxel explains his evolution alongside Steph Curry; Steve Kerr on unlocking his versatility 🎙️",
+   "top_quote": "I feel like it's definitely brought me more easier buckets or just better spacing and better reads for me to make. All the stuff we are doing with me handling, it was here or there, give or take, but I feel like I'm living at the low post right now, especially with getting the mismatch. They bring doubles. I try to make the first read off of that and we play. I feel like it's given us great spacing and the offense has been flowing like that.",
+   "video_id": "nsGbU4g9Ufg"
+  }
+ }
 }
