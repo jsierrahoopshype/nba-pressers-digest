@@ -151,6 +151,12 @@
    "run_id": "2026-11-30-overnight",
    "slot_date": "2026-11-30"
   },
+  "1gsr9uKzMfQ": {
+   "at": "2026-12-14T15:48:15Z",
+   "quote": "it was us it was simple we didn t do the things necessary to play our best basketball and the things that impact winning at a high level that we have to do for 48 minutes we just didn t do enough of i",
+   "run_id": "2026-12-14-overnight",
+   "slot_date": "2026-12-14"
+  },
   "1h4O_zxy5lo": {
    "at": "2026-12-08T09:31:21Z",
    "quote": "when they went into their lineup they changed the lineup i think they went a little smaller they picked up the intensity we weren t able to match it at that point we were just behind just trying to ge",
@@ -1190,6 +1196,12 @@
    "quote": "i think we re just chugging away at it just taking it one day at a time taking the games for what they are seeing the challenges accepting the challenges and then attacking them whether that be person",
    "run_id": "2026-12-14T0500Z-14utc",
    "slot_date": "2026-12-13"
+  },
+  "QNtyyKJfrqw": {
+   "at": "2026-12-14T15:48:15Z",
+   "quote": "first game for mpj what did you see from him out there tonight he s different special talent of course his shot making ability is top notch and bringing that to the table he did an amazing job in his ",
+   "run_id": "2026-12-14-overnight",
+   "slot_date": "2026-12-14"
   },
   "QSZX37eCi3M": {
    "at": "2026-12-08T09:31:21Z",
@@ -2893,38 +2905,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "1gsr9uKzMfQ": {
-   "channel": "Detroit Pistons",
-   "clip_count": 6,
-   "content_type": "presser",
-   "date": "2026-12-14",
-   "is_one_off": false,
-   "queued_at": "2026-12-14T15:48:15Z",
-   "run_id": "2026-12-14-overnight",
-   "run_slot": "overnight",
-   "single_speaker": true,
-   "slot_date": "2026-12-14",
-   "speaker": "J.B. Bickerstaff",
-   "title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs  Pacers   12.13.26 #NBA",
-   "top_quote": "It was us. It was simple. We didn't do the things necessary to play our best basketball. And the things that impact winning at a high level that we have to do for 48 minutes, we just didn't do enough of it tonight. So we got no one but ourselves to blame for it. We just didn't play our best basketball tonight.",
-   "video_id": "1gsr9uKzMfQ"
-  },
-  "QNtyyKJfrqw": {
-   "channel": "New Orleans Pelicans",
-   "clip_count": 3,
-   "content_type": "presser",
-   "date": "2026-12-14",
-   "is_one_off": false,
-   "queued_at": "2026-12-14T15:48:15Z",
-   "run_id": "2026-12-14-overnight",
-   "run_slot": "overnight",
-   "single_speaker": true,
-   "slot_date": "2026-12-14",
-   "speaker": "Bryce McGowens",
-   "title": "Bryce McGowens | Pelicans vs. Kings Postgame Interview 12/13/2026",
-   "top_quote": "First game for MPJ, what did you see from him out there tonight? He's different, special talent of course. His shot making ability is top notch and bringing that to the table. He did an amazing job in his first game here and of course we have to get acclimated with him, he has to get acclimated with us, but for this being his first game, he's nice.",
-   "video_id": "QNtyyKJfrqw"
-  }
- }
+ "pending": {}
 }
