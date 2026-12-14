@@ -1,0 +1,317 @@
+{
+  "video_title": "Mike Woodson, Kings players recap loss to Pelicans | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson",
+    "Maxime Raynaud",
+    "Zach LaVine"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:20",
+      "summary_phrase": "Mike Woodson on the team's foul trouble and defensive struggles",
+      "names_mentioned": [
+        "Keegan",
+        "Dray",
+        "Precious",
+        "Zion",
+        "Porter"
+      ],
+      "excerpt": "we let Porter get away and he's capable of doing that",
+      "quote": "I am not going to complain about the officiating. We had a lot of guys that were in foul trouble. We missed Keegan a little bit too based on the matchups with Porter. I am asking Dray and Precious, Dray happening to guard Zion and then Precious, we let Porter get away and he is capable of doing that. The next time we play we just have to do a better job in that regard.",
+      "text_blocks": [],
+      "start_seconds": 80,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson on the loss to the Pelicans: We had a lot of guys in foul trouble and we missed Keegan Murray on the defensive end against Porter. We just have to do a better job next time.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keegan Murray",
+          "Draymond Green",
+          "Precious Achiuwa",
+          "Zion Williamson",
+          "Otto Porter Jr."
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson explains the defensive challenges and foul trouble his team faced against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qMpo0LIrS9Q",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:02",
+      "summary_phrase": "Mike Woodson discusses Domantas Sabonis's foul trouble and defensive impact",
+      "names_mentioned": [
+        "Domantas",
+        "Zion",
+        "Max"
+      ],
+      "excerpt": "Zion puts so much pressure on you from an offensive standpoint by taking the ball to the rim",
+      "quote": "All of our bigs, Zion puts so much pressure on you from an offensive standpoint by taking the ball to the rim and if you are not in good legal defensive position you do not get the call. He gets it and we had Dray in foul trouble, Domantas, Max. We had a lot of guys in foul trouble, but that is a part of it.",
+      "text_blocks": [],
+      "start_seconds": 122,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mike Woodson on defending Zion Williamson: He puts so much pressure on you at the rim. If you are not in good legal defensive position you do not get the call. We had a lot of guys in foul trouble but that is a part of it.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson",
+          "Draymond Green",
+          "Domantas Sabonis",
+          "Maxime Raynaud"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses how Zion Williamson's offensive pressure led to foul trouble for his frontcourt players.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qMpo0LIrS9Q",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "03:45",
+      "summary_phrase": "Mike Woodson on the importance of player development and defensive growth",
+      "names_mentioned": [
+        "Darius"
+      ],
+      "excerpt": "he has to get better defensively, I think he knows that, and he has to become a better playmaker",
+      "quote": "Regardless of what is going on around you, you have to keep working, you have to lead. That position that he plays is a major position in this league. It has always been that way over the years that I have been around this league and he has to get better defensively, I think he knows that, and he has to become a better playmaker for his teammates around him. That is just a part of his growth.",
+      "text_blocks": [],
+      "start_seconds": 225,
+      "end_seconds": 255,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson on player development: That position he plays is a major position in this league. He has to get better defensively and he has to become a better playmaker for his teammates. That is just a part of his growth.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson emphasizes the need for a specific player to improve his defensive playmaking and overall growth.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qMpo0LIrS9Q",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Maxime Raynaud",
+      "timestamp": "07:27",
+      "summary_phrase": "Maxime Raynaud on building on-court chemistry with his point guard",
+      "names_mentioned": [
+        "Darius"
+      ],
+      "excerpt": "often time before the game I will just go up to him and tell him, hey, they're probably going to blitz you",
+      "quote": "He is very passionate about basketball and he is a very hard worker. So in that sense we can connect. Often time before the game I will just go up to him and tell him, hey, they are probably going to blitz you, hey, they are probably going to play in a drop, what do you want to do, how do you want your ball screens, this is how I am going to roll. We played together a little bit during the summer still, also during summer league, so he kind of knows what I like to do, my floats.",
+      "text_blocks": [],
+      "start_seconds": 447,
+      "end_seconds": 485,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Maxime Raynaud on building chemistry with his point guard: Often before the game I go up to him and ask how he wants his ball screens and how I should roll. We played together in the summer so he knows what I like to do.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zach LaVine"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Maxime Raynaud describes his communication and chemistry with his point guard regarding ball screen coverages.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Maxime Raynaud",
+      "timestamp": "08:13",
+      "summary_phrase": "Maxime Raynaud on the team's second-quarter struggles and offensive stagnation",
+      "names_mentioned": [
+        "Zach"
+      ],
+      "excerpt": "I think we fouled quite a lot and offensively we got really stagnant",
+      "quote": "I think we fouled quite a lot and offensively we got really stagnant. I think we are the best when we are on the open court, getting a quick rebound, pushing. Zach did that really well at the end of the game. That is what lacked, pushing the ball and defending without fouling.",
+      "text_blocks": [],
+      "start_seconds": 493,
+      "end_seconds": 513,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Maxime Raynaud on the offensive struggles: We fouled quite a lot and offensively we got really stagnant. We are best when we are in the open court pushing the ball. That is what we lacked today.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zach LaVine"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Maxime Raynaud analyzes the team's offensive stagnation and defensive fouling issues during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Maxime Raynaud",
+      "timestamp": "11:16",
+      "summary_phrase": "Maxime Raynaud on the importance of spacing and rolling hard",
+      "names_mentioned": [
+        "Precious",
+        "Dunker",
+        "Mike Woodson"
+      ],
+      "excerpt": "spacing is going to be pretty important so Coach Woodson really wants me to roll hard",
+      "quote": "The way we play, especially in that second unit where Precious and I are together on the floor, spacing is going to be pretty important so Coach Woodson really wants me to roll hard, especially because I have that ability to hit those floaters and make those read out of the pocket, whether it is for Precious in Dunker or any kind of wing on the in the corner.",
+      "text_blocks": [],
+      "start_seconds": 676,
+      "end_seconds": 703,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Maxime Raynaud on his role: Coach Woodson really wants me to roll hard because I have the ability to hit floaters and make reads out of the pocket for our guys in the corner or the dunker spot.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Precious Achiuwa",
+          "Mike Woodson"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Maxime Raynaud explains the tactical role Coach Woodson has assigned him regarding spacing and rolling to the rim.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Zach LaVine",
+      "timestamp": "13:20",
+      "summary_phrase": "Zach LaVine on Mike Woodson's coaching style and team discipline",
+      "names_mentioned": [
+        "Woody"
+      ],
+      "excerpt": "Woody has a whole different coaching style, he reminds me of my old school coaches I had",
+      "quote": "Woody has a whole different coaching style, he reminds me of my old school coaches I had back my first two, three years in the NBA and I am used to that. He is very detailed and guys are locking in and you have to be with with the coach like that and I think it is good for us.",
+      "text_blocks": [],
+      "start_seconds": 800,
+      "end_seconds": 823,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Zach LaVine on playing for Mike Woodson: Woody has a whole different coaching style. He reminds me of my old school coaches from my first few years in the NBA. He is very detailed and guys are locking in.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike Woodson"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Zach LaVine shares his thoughts on playing for Mike Woodson and how his coaching style compares to previous experiences.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Zach LaVine",
+      "timestamp": "16:29",
+      "summary_phrase": "Zach LaVine on DeAndre Hunter's scoring ability and versatility",
+      "names_mentioned": [
+        "DeAndre"
+      ],
+      "excerpt": "he can post up, he can get to the line, he can do a lot of things",
+      "quote": "I played against DeAndre beginning of his career all the way till now in the East when he was in Atlanta. Always been able to score, shoot the ball, shoot the peel, especially when he was in Atlanta he was playing off the ball with Trae but in the second unit he can post up, he can get to the line, he can do a lot of things.",
+      "text_blocks": [],
+      "start_seconds": 989,
+      "end_seconds": 1015,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Zach LaVine on DeAndre Hunter: I have played against him since the start of his career. He has always been able to score and shoot the ball. In the second unit he can post up and get to the line, he can do a lot of things.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "DeAndre Hunter",
+          "Trae Young"
+        ],
+        "teams": [
+          "SAC",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Zach LaVine evaluates the scoring versatility and offensive skill set of opponent DeAndre Hunter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "S5W40JOVI5s",
+  "url": "https://www.youtube.com/watch?v=S5W40JOVI5s",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-14T05:55:54Z",
+  "duration_seconds": 1042,
+  "processed_at": "2026-12-14T06:45:00Z",
+  "run_id": "2026-12-14-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -2,7 +2,27 @@
 
 # Best of the best
 
-**1. Deuce Mason — "We are talking about four of the last five games where he scores under 10 points." — Domantas Sabonis's recent scoring struggles hurt the Kings' offense** [01:52](https://www.youtube.com/watch?v=XA8b2alUMu4&t=112s)
+**1. Victor Wembanyama — "I think I'd choose the day where I saw the aurora borealis in Alaska." — Victor Wembanyama on the highlights of his year** [09:59](https://www.youtube.com/watch?v=ercHEyhfah4&t=599s)
+
+Victor Wembanyama: "It was a year full of trials, full of emotions, as much sure that in the field. If I had to choose a moment, I think I'd choose the day where I saw the aurora borealis in Alaska."
+
+[https://www.youtube.com/watch?v=ercHEyhfah4&t=599s](https://www.youtube.com/watch?v=ercHEyhfah4&t=599s)
+
+From: [Victor Wembanyama on Finding Joy Through the Success of His Teammates](https://www.youtube.com/watch?v=ercHEyhfah4) · *San Antonio Spurs*
+
+<small>[Clip it](presserclips://clip?v=ercHEyhfah4&t=599&q=13) · [Send to Slack](presserclips://clip?v=ercHEyhfah4&t=599&q=13&slack=1)</small>
+
+**2. Tobias Harris — "He's a mismatch for whoever is guarding him." — Tobias Harris on Victor Wembanyama's mid-range game and development** [06:58](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=418s)
+
+Tobias Harris: "He's been doing a really good job as of recently of getting to his spots. Obviously we've put in a few of those plays for him to get those ISO post touches. And just understanding for him that he's stronger than I think he realizes. And with his height and with guys who guard him and a lot of them are pushing and using two hands to really start to give him a little shoulder here and there and just see what their temperament is and be able to make strong moves outside of that. But you saw tonight just how effective he was down there. And for everyone else, it's really realizing how do we play off of that and be ready for either catch and shoot threes, back door cuts, spacing when he has the ball down there and let him work. I thought he's done a great job of it and will continue to grow at that level. And I just think with his skill set and ability to shoot the basketball at his size, he's a mismatch for whoever is guarding him."
+
+[https://www.youtube.com/watch?v=CR5vHRQRgqg&t=418s](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=418s)
+
+From: [Tobias Harris on Making His Season Debut With the Spurs](https://www.youtube.com/watch?v=CR5vHRQRgqg) · *San Antonio Spurs*
+
+<small>[Clip it](presserclips://clip?v=CR5vHRQRgqg&t=418&q=7) · [Send to Slack](presserclips://clip?v=CR5vHRQRgqg&t=418&q=7&slack=1)</small>
+
+**3. Deuce Mason — "We are talking about four of the last five games where he scores under 10 points." — Domantas Sabonis's recent scoring struggles hurt the Kings' offense** [01:52](https://www.youtube.com/watch?v=XA8b2alUMu4&t=112s)
 
 Deuce Mason: "I think the other thing tonight is **Domantas Sabonis**. We are talking about four of the last five games where he scores under 10 points. This team is not good enough to survive that if Sabonis is being a non-factor. This is the second game against the Pelicans in the last two matchups where he is playing like 15 to 16 minutes. He was in foul trouble again tonight, and that is just a killer, especially on a night where you are without Keegan Murray, Hunter also in foul trouble, and you do not have a lot of size against a team that has some size."
 
@@ -10,7 +30,7 @@ Deuce Mason: "I think the other thing tonight is **Domantas Sabonis**. We are ta
 
 From: [Darius Acuff Jr.‘s 36 points not enough in Kings’ loss to Pels \| NBC Sports California](https://www.youtube.com/watch?v=XA8b2alUMu4) · *Sacramento Kings*
 
-**2. Morgan Ragan — "You rely on Domantas Sabonis for so many different things. So then when you take him out." — Kings rely too heavily on Domantas Sabonis for team identity** [02:22](https://www.youtube.com/watch?v=XA8b2alUMu4&t=142s)
+**4. Morgan Ragan — "You rely on Domantas Sabonis for so many different things. So then when you take him out." — Kings rely too heavily on Domantas Sabonis for team identity** [02:22](https://www.youtube.com/watch?v=XA8b2alUMu4&t=142s)
 
 Morgan Ragan: "We talk about a team in the Sacramento Kings that are searching for some sort of identity, some sort of flow. And when he is in that starting lineup, he is going to be playing a lot of minutes night in and night out. You rely on **Domantas Sabonis** for so many different things. So then when you take him out of the picture sometimes, especially going up with a matchup against some other bigs that you need him out there, that you would need to rely on him for, and he is not available, yeah, it is really tough."
 
@@ -18,7 +38,7 @@ Morgan Ragan: "We talk about a team in the Sacramento Kings that are searching f
 
 From: [Darius Acuff Jr.‘s 36 points not enough in Kings’ loss to Pels \| NBC Sports California](https://www.youtube.com/watch?v=XA8b2alUMu4) · *Sacramento Kings*
 
-**3. Michael Porter Jr. — "He is so, you got to load up to him. And you also got to load up to me." — Michael Porter Jr. on playing alongside a star teammate** [00:38](https://www.youtube.com/watch?v=ly-VHlOhNV0&t=38s)
+**5. Michael Porter Jr. — "He is so, you got to load up to him. And you also got to load up to me." — Michael Porter Jr. on playing alongside a star teammate** [00:38](https://www.youtube.com/watch?v=ly-VHlOhNV0&t=38s)
 
 Michael Porter Jr.: "He is so, you got to load up to him. And you also got to load up to me. You can't really leave me on the perimeter, so I think our games complement each other. He also passes very well, so I am looking forward to playing with him."
 
@@ -27,6 +47,190 @@ Michael Porter Jr.: "He is so, you got to load up to him. And you also got to lo
 From: [Michael Porter Jr.'s on-court interview after Pelicans' win vs. Sacramento Kings](https://www.youtube.com/watch?v=ly-VHlOhNV0) · *New Orleans Pelicans*
 
 <small>[Clip it](presserclips://clip?v=ly-VHlOhNV0&t=38&q=2) · [Send to Slack](presserclips://clip?v=ly-VHlOhNV0&t=38&q=2&slack=1)</small>
+
+**6. Ja'Kobi Gillespie — "getting big fella the ball and daring them to help, honestly I think that's what the plan was" — Ja'Kobi Gillespie on his role in the team's defensive and offensive success** [01:22](https://www.youtube.com/watch?v=ENveqonsLlc&t=82s)
+
+Ja'Kobi Gillespie: "Getting big fella the ball and daring them to help, honestly I think that's what the plan was and they weren't helping once I hit some. So, sticking with that for sure. And then they were trying to get me in every action defensively, so just trying to hold my own and be able to interrupt when I can."
+
+[https://www.youtube.com/watch?v=ENveqonsLlc&t=82s](https://www.youtube.com/watch?v=ENveqonsLlc&t=82s)
+
+From: [Ja'Kobi Gillespie on His Season-High 17 PTS in Comeback Win vs. Clippers](https://www.youtube.com/watch?v=ENveqonsLlc) · *San Antonio Spurs*
+
+<small>[Clip it](presserclips://clip?v=ENveqonsLlc&t=82&q=3) · [Send to Slack](presserclips://clip?v=ENveqonsLlc&t=82&q=3&slack=1)</small>
+
+---
+
+## Tobias Harris on Making His Season Debut With the Spurs — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=CR5vHRQRgqg](https://www.youtube.com/watch?v=CR5vHRQRgqg)
+
+_Speakers identified: Tobias Harris_
+
+**1. Tobias Harris — "It was awesome. Obviously this entire time has been a tough experience, first in my career being out." — Tobias Harris on returning to the court after a long injury** [00:05](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=5s)
+
+Tobias Harris: "It was awesome. Obviously this entire time has been a tough experience, first in my career being out for this duration of time. But just to get out there and be with the guys, playing in front of our fans and be a part of that atmosphere and that type of game as well, was good for just my overall spirit and my head space. At the same time, I was just excited to get out there all day and it was a lot of fun."
+
+[https://www.youtube.com/watch?v=CR5vHRQRgqg&t=5s](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=5s)
+
+<small>[Clip it](presserclips://clip?v=CR5vHRQRgqg&t=5&q=1) · [Send to Slack](presserclips://clip?v=CR5vHRQRgqg&t=5&q=1&slack=1)</small>
+
+**2. Tobias Harris — "I just wanted to go out there and make it through the game. That's how I looked at it." — Tobias Harris on managing his physical recovery and conditioning** [00:44](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=44s)
+
+Tobias Harris: "I just wanted to go out there and make it through the game. That's how I looked at it. We make it through the game, that's a positive. Continue to just bring what I bring to the table in any type of way to help the team and have fun out there. It's been a long journey from the start of this season and off-season to now, so very thankful to be able to be healthy and to be able to play."
+
+[https://www.youtube.com/watch?v=CR5vHRQRgqg&t=44s](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=44s)
+
+<small>[Clip it](presserclips://clip?v=CR5vHRQRgqg&t=44&q=2) · [Send to Slack](presserclips://clip?v=CR5vHRQRgqg&t=44&q=2&slack=1)</small>
+
+**3. Tobias Harris — "You get a good perspective of being on the sideline and seeing, being more of a student." — Tobias Harris on the value of observing the game from the sidelines** [01:31](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=91s)
+
+Tobias Harris: "You get a good perspective of being on the sideline and seeing, being more of a student of the game and seeing what kind of from time to time is missing and where you can make some adjustments. And so, as I continue to play and get my rhythm and feel, there will be more and more of that time to time. But at the same time, just to be out there with these guys, such a great group of players, coaching staff, and then phenomenal fans to play in front of is always exciting."
+
+[https://www.youtube.com/watch?v=CR5vHRQRgqg&t=91s](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=91s)
+
+<small>[Clip it](presserclips://clip?v=CR5vHRQRgqg&t=91&q=3) · [Send to Slack](presserclips://clip?v=CR5vHRQRgqg&t=91&q=3&slack=1)</small>
+
+**4. Tobias Harris — "It was just going through the process and realizing that it has to completely heal." — Tobias Harris on the recovery process and patience with his injury** [02:15](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=135s)
+
+Tobias Harris: "When it first happened, they had told me it was going to take two to three months. But I think just human nature of who I am and injuries I've dealt with in the past, I didn't really think that was what it was going to be. The calf is tough because earlier on they said you'll get out there and you'll feel good, and if it's not 100% healed, you can really set yourself back. It was just going through the process and realizing that it has to completely heal and I think all of us took the time. I wouldn't say there was really any setbacks, but we were just basing a lot of the data on what the imaging looked like instead of being able to throw me out there."
+
+[https://www.youtube.com/watch?v=CR5vHRQRgqg&t=135s](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=135s)
+
+<small>[Clip it](presserclips://clip?v=CR5vHRQRgqg&t=135&q=4) · [Send to Slack](presserclips://clip?v=CR5vHRQRgqg&t=135&q=4&slack=1)</small>
+
+**5. Tobias Harris — "Just versatility on the floor, leadership, and picking my spots out there from time to time." — Tobias Harris on his role and versatility for the Spurs** [04:21](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=261s)
+
+Tobias Harris: "Just versatility on the floor, leadership, and picking my spots out there from time to time of being able to playmake, score, anything that's needed for the group. Another dynamic piece. I think we have a lot of great talent on this team and a lot of it always just comes down to how you manage and plug and play all the pieces. For me, it's just making sure everybody understands what the big picture is here and not getting caught up into personal success, but at the end of the day understanding that the team success ranks higher than all that we think about."
+
+[https://www.youtube.com/watch?v=CR5vHRQRgqg&t=261s](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=261s)
+
+<small>[Clip it](presserclips://clip?v=CR5vHRQRgqg&t=261&q=5) · [Send to Slack](presserclips://clip?v=CR5vHRQRgqg&t=261&q=5&slack=1)</small>
+
+**6. Tobias Harris — "Our execution level on the floor and then just how dynamic we are as a team." — Tobias Harris on what he learned about the team's identity** [05:53](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=353s)
+
+Tobias Harris: "Our execution level on the floor and then just how dynamic we are as a team. Seeing other teams go against us, how they adjust some of their game plan for what we have on the floor. And being a student of the game is also just realizing how you can impact the game, understanding our playbook, understanding different reads when somebody's got it going, when someone doesn't, how we can involve them. And just making sure that as a group, we understand that when we step on a basketball floor, we have a duty to go out there and be at our best night in and night out."
+
+[https://www.youtube.com/watch?v=CR5vHRQRgqg&t=353s](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=353s)
+
+<small>[Clip it](presserclips://clip?v=CR5vHRQRgqg&t=353&q=6) · [Send to Slack](presserclips://clip?v=CR5vHRQRgqg&t=353&q=6&slack=1)</small>
+
+**7. Tobias Harris — "He's a mismatch for whoever is guarding him." — Tobias Harris on Victor Wembanyama's mid-range game and development** [06:58](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=418s)
+
+Tobias Harris: "He's been doing a really good job as of recently of getting to his spots. Obviously we've put in a few of those plays for him to get those ISO post touches. And just understanding for him that he's stronger than I think he realizes. And with his height and with guys who guard him and a lot of them are pushing and using two hands to really start to give him a little shoulder here and there and just see what their temperament is and be able to make strong moves outside of that. But you saw tonight just how effective he was down there. And for everyone else, it's really realizing how do we play off of that and be ready for either catch and shoot threes, back door cuts, spacing when he has the ball down there and let him work. I thought he's done a great job of it and will continue to grow at that level. And I just think with his skill set and ability to shoot the basketball at his size, he's a mismatch for whoever is guarding him."
+
+[https://www.youtube.com/watch?v=CR5vHRQRgqg&t=418s](https://www.youtube.com/watch?v=CR5vHRQRgqg&t=418s)
+
+<small>[Clip it](presserclips://clip?v=CR5vHRQRgqg&t=418&q=7) · [Send to Slack](presserclips://clip?v=CR5vHRQRgqg&t=418&q=7&slack=1)</small>
+
+---
+
+## Ja'Kobi Gillespie on His Season-High 17 PTS in Comeback Win vs. Clippers — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=ENveqonsLlc](https://www.youtube.com/watch?v=ENveqonsLlc)
+
+_Speakers identified: Ja'Kobi Gillespie_
+
+**1. Ja'Kobi Gillespie — "being in Austin helps keep your rhythm, also helps you with confidence" — Ja'Kobi Gillespie on how his time in Austin helped his confidence** [00:23](https://www.youtube.com/watch?v=ENveqonsLlc&t=23s)
+
+Ja'Kobi Gillespie: "Being in Austin helps keep your rhythm, also helps you with confidence. So, being able to bring that confidence with me here is helping."
+
+[https://www.youtube.com/watch?v=ENveqonsLlc&t=23s](https://www.youtube.com/watch?v=ENveqonsLlc&t=23s)
+
+<small>[Clip it](presserclips://clip?v=ENveqonsLlc&t=23&q=1) · [Send to Slack](presserclips://clip?v=ENveqonsLlc&t=23&q=1&slack=1)</small>
+
+**2. Ja'Kobi Gillespie — "having him trust me and all my teammates and coaches just really helps with confidence" — Ja'Kobi Gillespie on the trust his teammates and coaches show him** [00:51](https://www.youtube.com/watch?v=ENveqonsLlc&t=51s)
+
+Ja'Kobi Gillespie: "I have always played with a lot of confidence, but also my teammates trusting me. Big, he knew I was going to shoot it when he passed it. So, just having him trust me and all my teammates and coaches just really helps with confidence."
+
+[https://www.youtube.com/watch?v=ENveqonsLlc&t=51s](https://www.youtube.com/watch?v=ENveqonsLlc&t=51s)
+
+<small>[Clip it](presserclips://clip?v=ENveqonsLlc&t=51&q=2) · [Send to Slack](presserclips://clip?v=ENveqonsLlc&t=51&q=2&slack=1)</small>
+
+**3. Ja'Kobi Gillespie — "getting big fella the ball and daring them to help, honestly I think that's what the plan was" — Ja'Kobi Gillespie on his role in the team's defensive and offensive success** [01:22](https://www.youtube.com/watch?v=ENveqonsLlc&t=82s)
+
+Ja'Kobi Gillespie: "Getting big fella the ball and daring them to help, honestly I think that's what the plan was and they weren't helping once I hit some. So, sticking with that for sure. And then they were trying to get me in every action defensively, so just trying to hold my own and be able to interrupt when I can."
+
+[https://www.youtube.com/watch?v=ENveqonsLlc&t=82s](https://www.youtube.com/watch?v=ENveqonsLlc&t=82s)
+
+<small>[Clip it](presserclips://clip?v=ENveqonsLlc&t=82&q=3) · [Send to Slack](presserclips://clip?v=ENveqonsLlc&t=82&q=3&slack=1)</small>
+
+**4. Ja'Kobi Gillespie — "I just wanted to take full advantage of my opportunity" — Ja'Kobi Gillespie on maximizing his opportunities as a two-way player** [02:51](https://www.youtube.com/watch?v=ENveqonsLlc&t=171s)
+
+Ja'Kobi Gillespie: "I just wanted to take full advantage of my opportunity. As a two-way, you don't really get that many opportunities, so just taking advantage when you can."
+
+[https://www.youtube.com/watch?v=ENveqonsLlc&t=171s](https://www.youtube.com/watch?v=ENveqonsLlc&t=171s)
+
+<small>[Clip it](presserclips://clip?v=ENveqonsLlc&t=171&q=4) · [Send to Slack](presserclips://clip?v=ENveqonsLlc&t=171&q=4&slack=1)</small>
+
+**5. Ja'Kobi Gillespie — "it means a lot for the head coach to want to keep you in the game" — Ja'Kobi Gillespie on the importance of the head coach's trust** [03:14](https://www.youtube.com/watch?v=ENveqonsLlc&t=194s)
+
+Ja'Kobi Gillespie: "It means a lot for the head coach to want to keep you in the game and have that trust in you, especially at the end and in overtime. That means a lot, helps definitely helps me with my confidence."
+
+[https://www.youtube.com/watch?v=ENveqonsLlc&t=194s](https://www.youtube.com/watch?v=ENveqonsLlc&t=194s)
+
+<small>[Clip it](presserclips://clip?v=ENveqonsLlc&t=194&q=5) · [Send to Slack](presserclips://clip?v=ENveqonsLlc&t=194&q=5&slack=1)</small>
+
+**6. Ja'Kobi Gillespie — "he wants me to play like myself and just be aggressive and confident" — Ja'Kobi Gillespie on the coaching staff's message to stay ready** [03:46](https://www.youtube.com/watch?v=ENveqonsLlc&t=226s)
+
+Ja'Kobi Gillespie: "Stay ready, you are going to be playing tonight. Obviously, he wants me to play like myself and just be aggressive and confident, and I feel like that's what can keep you on the floor."
+
+[https://www.youtube.com/watch?v=ENveqonsLlc&t=226s](https://www.youtube.com/watch?v=ENveqonsLlc&t=226s)
+
+<small>[Clip it](presserclips://clip?v=ENveqonsLlc&t=226&q=6) · [Send to Slack](presserclips://clip?v=ENveqonsLlc&t=226&q=6&slack=1)</small>
+
+**7. Ja'Kobi Gillespie — "no need to overthink, just go out there, play basketball" — Ja'Kobi Gillespie on playing basketball without overthinking** [04:19](https://www.youtube.com/watch?v=ENveqonsLlc&t=259s)
+
+Ja'Kobi Gillespie: "No need to overthink, just go out there, play basketball. That's what you have been doing your whole life, so just trying to play the right way."
+
+[https://www.youtube.com/watch?v=ENveqonsLlc&t=259s](https://www.youtube.com/watch?v=ENveqonsLlc&t=259s)
+
+<small>[Clip it](presserclips://clip?v=ENveqonsLlc&t=259&q=7) · [Send to Slack](presserclips://clip?v=ENveqonsLlc&t=259&q=7&slack=1)</small>
+
+**8. Ja'Kobi Gillespie — "I've been around them and been able to watch how they play and how they're talking" — Ja'Kobi Gillespie on learning from teammates like Fox and Steph** [04:32](https://www.youtube.com/watch?v=ENveqonsLlc&t=272s)
+
+Ja'Kobi Gillespie: "Since I got here and since we started training camp, I've been around them and been able to watch how they play and how they're talking and all that stuff. So, they've helped me a lot for sure."
+
+[https://www.youtube.com/watch?v=ENveqonsLlc&t=272s](https://www.youtube.com/watch?v=ENveqonsLlc&t=272s)
+
+<small>[Clip it](presserclips://clip?v=ENveqonsLlc&t=272&q=8) · [Send to Slack](presserclips://clip?v=ENveqonsLlc&t=272&q=8&slack=1)</small>
+
+---
+
+## Mike Woodson, Kings players recap loss to Pelicans | NBC Sports California — *Sacramento Kings*
+
+Source: [https://www.youtube.com/watch?v=S5W40JOVI5s](https://www.youtube.com/watch?v=S5W40JOVI5s)
+
+_Speakers identified: Mike Woodson, Maxime Raynaud, Zach LaVine_
+
+**4. Maxime Raynaud — "often time before the game I will just go up to him and tell him, hey, they're probably going to blitz you" — Maxime Raynaud on building on-court chemistry with his point guard** [07:27](https://www.youtube.com/watch?v=S5W40JOVI5s&t=447s)
+
+Maxime Raynaud: "He is very passionate about basketball and he is a very hard worker. So in that sense we can connect. Often time before the game I will just go up to him and tell him, hey, they are probably going to blitz you, hey, they are probably going to play in a drop, what do you want to do, how do you want your ball screens, this is how I am going to roll. We played together a little bit during the summer still, also during summer league, so he kind of knows what I like to do, my floats."
+
+[https://www.youtube.com/watch?v=S5W40JOVI5s&t=447s](https://www.youtube.com/watch?v=S5W40JOVI5s&t=447s)
+
+**5. Maxime Raynaud — "I think we fouled quite a lot and offensively we got really stagnant" — Maxime Raynaud on the team's second-quarter struggles and offensive stagnation** [08:13](https://www.youtube.com/watch?v=S5W40JOVI5s&t=493s)
+
+Maxime Raynaud: "I think we fouled quite a lot and offensively we got really stagnant. I think we are the best when we are on the open court, getting a quick rebound, pushing. **Zach** did that really well at the end of the game. That is what lacked, pushing the ball and defending without fouling."
+
+[https://www.youtube.com/watch?v=S5W40JOVI5s&t=493s](https://www.youtube.com/watch?v=S5W40JOVI5s&t=493s)
+
+**6. Maxime Raynaud — "spacing is going to be pretty important so Coach Woodson really wants me to roll hard" — Maxime Raynaud on the importance of spacing and rolling hard** [11:16](https://www.youtube.com/watch?v=S5W40JOVI5s&t=676s)
+
+Maxime Raynaud: "The way we play, especially in that second unit where **Precious** and I are together on the floor, spacing is going to be pretty important so Coach Woodson really wants me to roll hard, especially because I have that ability to hit those floaters and make those read out of the pocket, whether it is for **Precious** in **Dunker** or any kind of wing on the in the corner."
+
+[https://www.youtube.com/watch?v=S5W40JOVI5s&t=676s](https://www.youtube.com/watch?v=S5W40JOVI5s&t=676s)
+
+**7. Zach LaVine — "Woody has a whole different coaching style, he reminds me of my old school coaches I had" — Zach LaVine on Mike Woodson's coaching style and team discipline** [13:20](https://www.youtube.com/watch?v=S5W40JOVI5s&t=800s)
+
+Zach LaVine: "**Woody** has a whole different coaching style, he reminds me of my old school coaches I had back my first two, three years in the NBA and I am used to that. He is very detailed and guys are locking in and you have to be with with the coach like that and I think it is good for us."
+
+[https://www.youtube.com/watch?v=S5W40JOVI5s&t=800s](https://www.youtube.com/watch?v=S5W40JOVI5s&t=800s)
+
+**8. Zach LaVine — "he can post up, he can get to the line, he can do a lot of things" — Zach LaVine on DeAndre Hunter's scoring ability and versatility** [16:29](https://www.youtube.com/watch?v=S5W40JOVI5s&t=989s)
+
+Zach LaVine: "I played against **DeAndre** beginning of his career all the way till now in the East when he was in Atlanta. Always been able to score, shoot the ball, shoot the peel, especially when he was in Atlanta he was playing off the ball with Trae but in the second unit he can post up, he can get to the line, he can do a lot of things."
+
+[https://www.youtube.com/watch?v=S5W40JOVI5s&t=989s](https://www.youtube.com/watch?v=S5W40JOVI5s&t=989s)
 
 ---
 
@@ -94,6 +298,118 @@ Deuce Mason: "The one thing he has got to do a better job of, some of the decisi
 
 ---
 
+## Victor Wembanyama on Finding Joy Through the Success of His Teammates — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=ercHEyhfah4](https://www.youtube.com/watch?v=ercHEyhfah4)
+
+_Speakers identified: Victor Wembanyama_
+
+**1. Victor Wembanyama — "It made me sad to see how hurt we are, just feeling for my teammates, you know." — Victor Wembanyama on the team's challenging season and player injuries** [00:29](https://www.youtube.com/watch?v=ercHEyhfah4&t=29s)
+
+Victor Wembanyama: "The season is going to challenge us in many ways and it made me sad to see how hurt we are, just feeling for my teammates, you know. But it just felt like the first quarter we were suffering from all the elements, losing the cup, having a totally different starting five because of the injuries, health, team dynamics. But at the end of the day, there are some things who just make me remind me why I love doing this."
+
+[https://www.youtube.com/watch?v=ercHEyhfah4&t=29s](https://www.youtube.com/watch?v=ercHEyhfah4&t=29s)
+
+<small>[Clip it](presserclips://clip?v=ercHEyhfah4&t=29&q=1) · [Send to Slack](presserclips://clip?v=ercHEyhfah4&t=29&q=1&slack=1)</small>
+
+**2. Victor Wembanyama — "Seeing him get his first minutes and his first points and his first impactful plays." — Victor Wembanyama on the joy of seeing teammates succeed** [01:22](https://www.youtube.com/watch?v=ercHEyhfah4&t=82s)
+
+Victor Wembanyama: "When you see **Jacobe**, the game that he had, it brings me to fun back. It brings me to fun and the love of the game to see him do that. **Tobias**, seeing him get his first minutes and his first points and his first impactful plays, that brings so much joy to me through all the things that happen. So today was particularly fun, one of the most fun games of the season and on my career."
+
+[https://www.youtube.com/watch?v=ercHEyhfah4&t=82s](https://www.youtube.com/watch?v=ercHEyhfah4&t=82s)
+
+<small>[Clip it](presserclips://clip?v=ercHEyhfah4&t=82&q=2) · [Send to Slack](presserclips://clip?v=ercHEyhfah4&t=82&q=2&slack=1)</small>
+
+**3. Victor Wembanyama — "This was probably the play in a long time where I felt the most patient and in control." — Victor Wembanyama on the play that required patience and control** [02:30](https://www.youtube.com/watch?v=ercHEyhfah4&t=150s)
+
+Victor Wembanyama: "**Carter** one for one from three, this is a big one. That was fun. This was probably the play in a long time where I felt the most patient and in control."
+
+[https://www.youtube.com/watch?v=ercHEyhfah4&t=150s](https://www.youtube.com/watch?v=ercHEyhfah4&t=150s)
+
+<small>[Clip it](presserclips://clip?v=ercHEyhfah4&t=150&q=3) · [Send to Slack](presserclips://clip?v=ercHEyhfah4&t=150&q=3&slack=1)</small>
+
+**4. Victor Wembanyama — "When he's got the hot hand, I trust him. I've seen what he can do." — Victor Wembanyama on trusting teammates with the hot hand** [02:55](https://www.youtube.com/watch?v=ercHEyhfah4&t=175s)
+
+Victor Wembanyama: "When he's got the hot hand, I trust him. I've seen what he can do. Really, he's shown it to us day one in open gym in the summer. I'm glad he's doing this and for me that's called taking the opportunity and doing something with it."
+
+[https://www.youtube.com/watch?v=ercHEyhfah4&t=175s](https://www.youtube.com/watch?v=ercHEyhfah4&t=175s)
+
+<small>[Clip it](presserclips://clip?v=ercHEyhfah4&t=175&q=4) · [Send to Slack](presserclips://clip?v=ercHEyhfah4&t=175&q=4&slack=1)</small>
+
+**5. Victor Wembanyama — "I feel like I gained some strength. Getting stronger helps. And we know how to pass the ball." — Victor Wembanyama on the importance of strength and ball movement** [03:50](https://www.youtube.com/watch?v=ercHEyhfah4&t=230s)
+
+Victor Wembanyama: "I feel like I gained some strength. Getting stronger helps. And we know how to pass the ball. We're a good passing team, so it's hard for teams to try to do more aggressive plays or like to front or deny because we just know how to pass the ball and we can make some shots too. So it's a mix of things and I'm glad Jacobe got to have the ball this much because each one of them was important."
+
+[https://www.youtube.com/watch?v=ercHEyhfah4&t=230s](https://www.youtube.com/watch?v=ercHEyhfah4&t=230s)
+
+<small>[Clip it](presserclips://clip?v=ercHEyhfah4&t=230&q=5) · [Send to Slack](presserclips://clip?v=ercHEyhfah4&t=230&q=5&slack=1)</small>
+
+**6. Victor Wembanyama — "I had a fast break and I threw the ball against the backboard and missed." — Victor Wembanyama on the origin of his backboard pass** [04:43](https://www.youtube.com/watch?v=ercHEyhfah4&t=283s)
+
+Victor Wembanyama: "One day when I was 13 or 14, I was playing in the under 15 national league. I was playing with the older guys and I had a fast break and I threw the ball against the backboard and missed. And everybody who was in the gym laughed because it was a tight game too. We were up one or down one. And so that was the first time. The very first time. Now it's become spontaneous and I don't see no reason that I would slow down on it."
+
+[https://www.youtube.com/watch?v=ercHEyhfah4&t=283s](https://www.youtube.com/watch?v=ercHEyhfah4&t=283s)
+
+<small>[Clip it](presserclips://clip?v=ercHEyhfah4&t=283&q=6) · [Send to Slack](presserclips://clip?v=ercHEyhfah4&t=283&q=6&slack=1)</small>
+
+**7. Victor Wembanyama — "It is a great reminder. It's something we needed because it is a difficult time of the season." — Victor Wembanyama on the importance of this win** [05:56](https://www.youtube.com/watch?v=ercHEyhfah4&t=356s)
+
+Victor Wembanyama: "It is a great reminder. It's something we needed because it is a difficult time of the season and for us, we're obviously we're beat up and we're suffering from it. Pain is inevitable but suffering isn't. So as I was saying, this one is very inspiring."
+
+[https://www.youtube.com/watch?v=ercHEyhfah4&t=356s](https://www.youtube.com/watch?v=ercHEyhfah4&t=356s)
+
+<small>[Clip it](presserclips://clip?v=ercHEyhfah4&t=356&q=7) · [Send to Slack](presserclips://clip?v=ercHEyhfah4&t=356&q=7&slack=1)</small>
+
+**8. Victor Wembanyama — "Last game of my rookie season against Denver." — Victor Wembanyama on his most fun game of his rookie season** [06:30](https://www.youtube.com/watch?v=ercHEyhfah4&t=390s)
+
+Victor Wembanyama: "Just thinking top of mind, last game of my rookie season against Denver."
+
+[https://www.youtube.com/watch?v=ercHEyhfah4&t=390s](https://www.youtube.com/watch?v=ercHEyhfah4&t=390s)
+
+<small>[Clip it](presserclips://clip?v=ercHEyhfah4&t=390&q=8) · [Send to Slack](presserclips://clip?v=ercHEyhfah4&t=390&q=8&slack=1)</small>
+
+**9. Victor Wembanyama — "I am giving them much more clear signals of what I'm going to do." — Victor Wembanyama on the improved chemistry with his teammates** [07:11](https://www.youtube.com/watch?v=ercHEyhfah4&t=431s)
+
+Victor Wembanyama: "It's a mix of patience and decision making and experience with those teammates. I am giving them much more clear signals of what I'm going to do, what they should do and how they're going to react. So we really understand each other more now without even needing to talk necessarily."
+
+[https://www.youtube.com/watch?v=ercHEyhfah4&t=431s](https://www.youtube.com/watch?v=ercHEyhfah4&t=431s)
+
+<small>[Clip it](presserclips://clip?v=ercHEyhfah4&t=431&q=9) · [Send to Slack](presserclips://clip?v=ercHEyhfah4&t=431&q=9&slack=1)</small>
+
+**10. Victor Wembanyama — "Today was one of the days where we had the right mindset to not make any home run plays." — Victor Wembanyama on the team's mindset during the comeback** [07:49](https://www.youtube.com/watch?v=ercHEyhfah4&t=469s)
+
+Victor Wembanyama: "There was a point where it couldn't really get much worse. It felt weird. I hadn't been in this situation in a while. I think I was probably minus 15 when I subbed out. That's very unusual. So I would say today was one of the days where we had the right mindset to not make any home run plays, not pull up from the logo because we're down and we're trying to catch up. Do the little efforts, play after play after play, and then the highlights come by themselves."
+
+[https://www.youtube.com/watch?v=ercHEyhfah4&t=469s](https://www.youtube.com/watch?v=ercHEyhfah4&t=469s)
+
+<small>[Clip it](presserclips://clip?v=ercHEyhfah4&t=469&q=10) · [Send to Slack](presserclips://clip?v=ercHEyhfah4&t=469&q=10&slack=1)</small>
+
+**11. Victor Wembanyama — "He's a player who knows how to be complementary, who has a lot of experience." — Victor Wembanyama on the complementary skills of his teammates** [08:30](https://www.youtube.com/watch?v=ercHEyhfah4&t=510s)
+
+Victor Wembanyama: "It's obvious. He's a player who knows how to be complementary, who has a lot of experience. And despite it being the first time that we play together, I had the impression that we knew each other since super long. After we have also a super relationship on the field, so that facilitates the things, we discuss easily. First thing I want to say is the patience that he can bring us. Obviously we know he can put the tiers, we know he has good hands and he can make the passes, but the patience, the serenity, it's someone very precious."
+
+[https://www.youtube.com/watch?v=ercHEyhfah4&t=510s](https://www.youtube.com/watch?v=ercHEyhfah4&t=510s)
+
+<small>[Clip it](presserclips://clip?v=ercHEyhfah4&t=510&q=11) · [Send to Slack](presserclips://clip?v=ercHEyhfah4&t=510&q=11&slack=1)</small>
+
+**12. Victor Wembanyama — "Especially when we went to train with Aaron, he gave me a lot of advice." — Victor Wembanyama on the advice he received from his teammates** [09:27](https://www.youtube.com/watch?v=ercHEyhfah4&t=567s)
+
+Victor Wembanyama: "Yes, it's true. Yes, yes. Especially when we went to train with **Aaron**, he gave me a lot of advice and it was just the moment where I developed also certain things offensively. So yes, yes, he has been of very good advice."
+
+[https://www.youtube.com/watch?v=ercHEyhfah4&t=567s](https://www.youtube.com/watch?v=ercHEyhfah4&t=567s)
+
+<small>[Clip it](presserclips://clip?v=ercHEyhfah4&t=567&q=12) · [Send to Slack](presserclips://clip?v=ercHEyhfah4&t=567&q=12&slack=1)</small>
+
+**13. Victor Wembanyama — "I think I'd choose the day where I saw the aurora borealis in Alaska." — Victor Wembanyama on the highlights of his year** [09:59](https://www.youtube.com/watch?v=ercHEyhfah4&t=599s)
+
+Victor Wembanyama: "It was a year full of trials, full of emotions, as much sure that in the field. If I had to choose a moment, I think I'd choose the day where I saw the aurora borealis in Alaska."
+
+[https://www.youtube.com/watch?v=ercHEyhfah4&t=599s](https://www.youtube.com/watch?v=ercHEyhfah4&t=599s)
+
+<small>[Clip it](presserclips://clip?v=ercHEyhfah4&t=599&q=13) · [Send to Slack](presserclips://clip?v=ercHEyhfah4&t=599&q=13&slack=1)</small>
+
+---
+
 ## Michael Porter Jr.'s on-court interview after Pelicans' win vs. Sacramento Kings — *New Orleans Pelicans*
 
 Source: [https://www.youtube.com/watch?v=ly-VHlOhNV0](https://www.youtube.com/watch?v=ly-VHlOhNV0)
@@ -131,3 +447,109 @@ Michael Porter Jr.: "It is going to take a minute. Chemistry is not developed ov
 [https://www.youtube.com/watch?v=ly-VHlOhNV0&t=77s](https://www.youtube.com/watch?v=ly-VHlOhNV0&t=77s)
 
 <small>[Clip it](presserclips://clip?v=ly-VHlOhNV0&t=77&q=4) · [Send to Slack](presserclips://clip?v=ly-VHlOhNV0&t=77&q=4&slack=1)</small>
+
+---
+
+## Mike Woodson laments Kings’ finishing at rim in loss to Pelicans | NBC Sports California — *Sacramento Kings*
+
+Source: [https://www.youtube.com/watch?v=qMpo0LIrS9Q](https://www.youtube.com/watch?v=qMpo0LIrS9Q)
+
+_Speakers identified: Mike Woodson_
+
+**1. Mike Woodson — "We missed so many shots at the rim tonight. We probably shot less than 30-40% at the rim." — Mike Woodson criticizes team's poor finishing at the rim** [00:41](https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=41s)
+
+Mike Woodson: "Offensively, we missed so many shots at the rim tonight. We probably shot less than 30-40% at the rim where we had point-blank layups. Those are things that have to be corrected when you are in a game like this. We were able to cut the score a little bit, but when you give up 41 points in a quarter, that hurts."
+
+[https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=41s](https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=41s)
+
+**2. Mike Woodson — "We missed Keegan a little bit too based on the matchups with Porter." — Mike Woodson discusses foul trouble and defensive matchups** [01:21](https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=81s)
+
+Mike Woodson: "We had a lot of guys that were in foul trouble. We missed **Keegan** a little bit too based on the matchups with **Porter**. I am asking **Dray** and **Precious**. **Dray** happened to guard Zion and then **Precious**, we let **Porter** get away and he is capable of doing that. The next time we play, we just got to do a better job in that regard."
+
+[https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=81s](https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=81s)
+
+**3. Mike Woodson — "All of our bigs, Zion puts so much pressure on you from an offensive standpoint." — Mike Woodson on Domantas Sabonis's foul trouble and defensive pressure** [02:02](https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=122s)
+
+Mike Woodson: "All of our bigs, **Zion** puts so much pressure on you from an offensive standpoint by taking the ball to the rim and if you are not in good legal defensive position, you don't get the call, he gets it. We had **Dray** in foul trouble, **Domantas**, **Max**. We had a lot of guys in foul trouble, but that is a part of it."
+
+[https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=122s](https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=122s)
+
+**4. Mike Woodson — "When guys are in and out, it is tough because you are reaching over your shoulders again." — Mike Woodson on Zach's return and team consistency** [02:55](https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=175s)
+
+Mike Woodson: "When guys are in and out, it is tough because you are reaching over your shoulders again trying to figure your team out. I don't know how long **Keegan** will be back, but I always said next man up and our next man up tonight, we didn't perform and I got to do better too in helping them."
+
+[https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=175s](https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=175s)
+
+**5. Mike Woodson — "My message to him is you got to keep working, regardless of what is going on around you." — Mike Woodson's message to a young player** [03:27](https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=207s)
+
+Mike Woodson: "My message to him is you got to keep working, regardless of what is going on around you. You got to keep working, you got to lead. That position that he plays is a major position in this league. It has always been that way over the years that I have been around this league and he has got to get better defensively. I think he knows that and he has got to become a better playmaker for his teammates around him."
+
+[https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=207s](https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=207s)
+
+**6. Mike Woodson — "He still has got to hand the ball off and roll and that is no different than running a pick-and-roll." — Mike Woodson on Domantas Sabonis's role transition** [04:40](https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=280s)
+
+Mike Woodson: "At the end of the day when he is handling the basketball, he still has got to hand the ball off and roll and that is no different than running a pick-and-roll and roll. At the end of the day, I thought tonight, Precious, **Domantas**, every player that played had plays around the rim offensively that we just didn't make and you got to make those plays."
+
+[https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=280s](https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=280s)
+
+**7. Mike Woodson — "Not having Keegan in at a night kind of sent us in a tailspin a little bit." — Mike Woodson on rotation changes and player availability** [06:10](https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=370s)
+
+Mike Woodson: "Not having **Keegan** in at a night kind of sent us in a tailspin a little bit because when you take **Dray** out you can leave one of the two in and we just didn't have that tonight. So, I was somewhat reaching a little bit with **Leaky** and I even went as deep as **Plow**, who I thought gave us some positive minutes to the few minutes that he did play."
+
+[https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=370s](https://www.youtube.com/watch?v=qMpo0LIrS9Q&t=370s)
+
+---
+
+## Mitch Johnson on Spurs Showing Resilience in Comeback Win vs. LA Clippers — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=vk5m6osPMSg](https://www.youtube.com/watch?v=vk5m6osPMSg)
+
+_Speakers identified: Mitch Johnson_
+
+**1. Mitch Johnson — "Sometimes box scores can be misleading, sometimes there's impact that you can't necessarily tell on the surface level." — Mitch Johnson on the impact of Charles Bassey's performance** [00:12](https://www.youtube.com/watch?v=vk5m6osPMSg&t=12s)
+
+Mitch Johnson: "Sometimes box scores can be misleading, sometimes there's impact that you can't necessarily tell on the surface level. And then there's those rare times where in his 23 minutes you see with the 17 points on that efficiency, five steals, couple assists, a block shot. And I think his impact was actually even more than that, just in terms of the energy he played with, the toughness in terms of physical and mental where he just looked very poised in the moment and ready for it. Very, very impressive."
+
+[https://www.youtube.com/watch?v=vk5m6osPMSg&t=12s](https://www.youtube.com/watch?v=vk5m6osPMSg&t=12s)
+
+<small>[Clip it](presserclips://clip?v=vk5m6osPMSg&t=12&q=1) · [Send to Slack](presserclips://clip?v=vk5m6osPMSg&t=12&q=1&slack=1)</small>
+
+**2. Mitch Johnson — "You have to acknowledge and then accept that there's no 20-point play, there's no 20-point run." — Mitch Johnson on the team's resilience during the comeback** [01:04](https://www.youtube.com/watch?v=vk5m6osPMSg&t=64s)
+
+Mitch Johnson: "When you get into a spot like that, you have to acknowledge and then accept that there's no 20-point play, there's no 20-point run in the next two to three minutes. You just got to settle in and work the game. And you got to be really, really patient and understand how long these games are and you got to work it, and you got to fight, and you got to fight the urge to try to do the things that you shouldn't do, to try to get rich quick. And I thought they did a phenomenal job coming out of halftime of just settling in and just walking this thing down."
+
+[https://www.youtube.com/watch?v=vk5m6osPMSg&t=64s](https://www.youtube.com/watch?v=vk5m6osPMSg&t=64s)
+
+<small>[Clip it](presserclips://clip?v=vk5m6osPMSg&t=64&q=2) · [Send to Slack](presserclips://clip?v=vk5m6osPMSg&t=64&q=2&slack=1)</small>
+
+**3. Mitch Johnson — "Every single player and staff member in that locker room has confidence in Charles Bassey." — Mitch Johnson on the team's confidence in Charles Bassey** [02:03](https://www.youtube.com/watch?v=vk5m6osPMSg&t=123s)
+
+Mitch Johnson: "Every single player and staff member in that locker room has confidence in **Charles Bassey**. He's done nothing but play very consistent from the off-season into camp and to his short opportunities here in Austin. He shoots the heck out of the basketball, he's tough, he doesn't blink, he's got mental and physical toughness and he looks like he's ready for this league."
+
+[https://www.youtube.com/watch?v=vk5m6osPMSg&t=123s](https://www.youtube.com/watch?v=vk5m6osPMSg&t=123s)
+
+<small>[Clip it](presserclips://clip?v=vk5m6osPMSg&t=123&q=3) · [Send to Slack](presserclips://clip?v=vk5m6osPMSg&t=123&q=3&slack=1)</small>
+
+**4. Mitch Johnson — "I thought he found a pulse of the game early." — Mitch Johnson on Victor Wembanyama's impact on the game** [03:18](https://www.youtube.com/watch?v=vk5m6osPMSg&t=198s)
+
+Mitch Johnson: "I thought he found a pulse of the game early. Maybe at the start, I thought him and Steph pressed a little bit again, just trying to get us going through some of their individual talent at times and you need that, but again, we weren't quite ready as a group for that. And I thought he found the pulse of the game somewhere there. I can't quite remember, was it end of the first or maybe right into the second quarter there, and I thought we had a couple guys who just kind of keep it at bay."
+
+[https://www.youtube.com/watch?v=vk5m6osPMSg&t=198s](https://www.youtube.com/watch?v=vk5m6osPMSg&t=198s)
+
+<small>[Clip it](presserclips://clip?v=vk5m6osPMSg&t=198&q=4) · [Send to Slack](presserclips://clip?v=vk5m6osPMSg&t=198&q=4&slack=1)</small>
+
+**5. Mitch Johnson — "I thought he was super steady in the first half." — Mitch Johnson on Tobias Harris's debut with the Spurs** [04:31](https://www.youtube.com/watch?v=vk5m6osPMSg&t=271s)
+
+Mitch Johnson: "I thought he was great. Actually, I thought he was super steady in the first half. I thought he had a really good disposition. I thought he had a couple buckets that didn't fall for him that looked good. Obviously, it's been a while, but I thought he was a very nice calming presence for us and you see some of those ways where he can help us in different aspects of the game. And I screwed him at the end there not calling a timeout when he took it out, so I felt bad, but that's on me. So I thought he had a great first run with us."
+
+[https://www.youtube.com/watch?v=vk5m6osPMSg&t=271s](https://www.youtube.com/watch?v=vk5m6osPMSg&t=271s)
+
+<small>[Clip it](presserclips://clip?v=vk5m6osPMSg&t=271&q=5) · [Send to Slack](presserclips://clip?v=vk5m6osPMSg&t=271&q=5&slack=1)</small>
+
+**6. Mitch Johnson — "The biggest thing is when he has the basketball in his hands, it's a simple equation." — Mitch Johnson on Victor Wembanyama's decision-making and spacing** [05:15](https://www.youtube.com/watch?v=vk5m6osPMSg&t=315s)
+
+Mitch Johnson: "The biggest thing is when he has the basketball in his hands, it's a simple equation. In terms of if it's one-on-one, you be aggressive. As soon as you start seeing multiple bodies, we got to be spaced around him appropriately and then let him continue to see those pictures and make decisions. And his decision-making has continued to improve this season and it's improving dramatically and we're continuing to improve with the spacing around him, and then you just play basketball."
+
+[https://www.youtube.com/watch?v=vk5m6osPMSg&t=315s](https://www.youtube.com/watch?v=vk5m6osPMSg&t=315s)
+
+<small>[Clip it](presserclips://clip?v=vk5m6osPMSg&t=315&q=6) · [Send to Slack](presserclips://clip?v=vk5m6osPMSg&t=315&q=6&slack=1)</small>

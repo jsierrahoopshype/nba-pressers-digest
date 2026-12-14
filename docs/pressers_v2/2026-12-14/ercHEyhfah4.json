@@ -1,0 +1,426 @@
+{
+  "video_title": "Victor Wembanyama on Finding Joy Through the Success of His Teammates",
+  "speakers_seen": [
+    "Victor Wembanyama"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "00:29",
+      "summary_phrase": "Victor Wembanyama on the team's challenging season and player injuries",
+      "names_mentioned": [],
+      "excerpt": "It made me sad to see how hurt we are, just feeling for my teammates, you know.",
+      "quote": "The season is going to challenge us in many ways and it made me sad to see how hurt we are, just feeling for my teammates, you know. But it just felt like the first quarter we were suffering from all the elements, losing the cup, having a totally different starting five because of the injuries, health, team dynamics. But at the end of the day, there are some things who just make me remind me why I love doing this.",
+      "verbatim_original_language": "",
+      "start_seconds": 29,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama opens up on the Spurs dealing with injuries and a tough start to the season saying the team is suffering from the elements but finding reasons to keep loving the game",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Victor Wembanyama discusses the team's challenging season and the impact of multiple player injuries on their rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "01:22",
+      "summary_phrase": "Victor Wembanyama on the joy of seeing teammates succeed",
+      "names_mentioned": [
+        "Jacobe",
+        "Tobias"
+      ],
+      "excerpt": "Seeing him get his first minutes and his first points and his first impactful plays.",
+      "quote": "When you see Jacobe, the game that he had, it brings me to fun back. It brings me to fun and the love of the game to see him do that. Tobias, seeing him get his first minutes and his first points and his first impactful plays, that brings so much joy to me through all the things that happen. So today was particularly fun, one of the most fun games of the season and on my career.",
+      "verbatim_original_language": "",
+      "start_seconds": 82,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Victor Wembanyama says seeing his teammates succeed like Jacobe and Tobias brought him so much joy that he considers this one of the most fun games of his career",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jacobe Walter",
+          "Tobias"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama expresses joy while watching his teammates Jacobe Walter and Tobias contribute during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "02:30",
+      "summary_phrase": "Victor Wembanyama on the play that required patience and control",
+      "names_mentioned": [
+        "Carter"
+      ],
+      "excerpt": "This was probably the play in a long time where I felt the most patient and in control.",
+      "quote": "Carter one for one from three, this is a big one. That was fun. This was probably the play in a long time where I felt the most patient and in control.",
+      "verbatim_original_language": "",
+      "start_seconds": 150,
+      "end_seconds": 162,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama reflects on his recent play saying it was the moment where he felt the most patient and in control in a long time",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Carter"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama reflects on a specific play where he felt patient and in control while playing with Carter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "02:55",
+      "summary_phrase": "Victor Wembanyama on trusting teammates with the hot hand",
+      "names_mentioned": [
+        "Jacobe"
+      ],
+      "excerpt": "When he's got the hot hand, I trust him. I've seen what he can do.",
+      "quote": "When he's got the hot hand, I trust him. I've seen what he can do. Really, he's shown it to us day one in open gym in the summer. I'm glad he's doing this and for me that's called taking the opportunity and doing something with it.",
+      "verbatim_original_language": "",
+      "start_seconds": 175,
+      "end_seconds": 193,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on trusting his teammates with the hot hand saying he has seen what they can do since the first day of open gym in the summer",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama explains his trust in teammates who are playing well during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "03:50",
+      "summary_phrase": "Victor Wembanyama on the importance of strength and ball movement",
+      "names_mentioned": [],
+      "excerpt": "I feel like I gained some strength. Getting stronger helps. And we know how to pass the ball.",
+      "quote": "I feel like I gained some strength. Getting stronger helps. And we know how to pass the ball. We're a good passing team, so it's hard for teams to try to do more aggressive plays or like to front or deny because we just know how to pass the ball and we can make some shots too. So it's a mix of things and I'm glad Jacobe got to have the ball this much because each one of them was important.",
+      "verbatim_original_language": "",
+      "start_seconds": 230,
+      "end_seconds": 261,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama credits his improved strength and the team's passing ability for making it difficult for opponents to defend them aggressively",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jacobe Walter"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama discusses the team's passing ability and his satisfaction with Jacobe Walter's performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "04:43",
+      "summary_phrase": "Victor Wembanyama on the origin of his backboard pass",
+      "names_mentioned": [],
+      "excerpt": "I had a fast break and I threw the ball against the backboard and missed.",
+      "quote": "One day when I was 13 or 14, I was playing in the under 15 national league. I was playing with the older guys and I had a fast break and I threw the ball against the backboard and missed. And everybody who was in the gym laughed because it was a tight game too. We were up one or down one. And so that was the first time. The very first time. Now it's become spontaneous and I don't see no reason that I would slow down on it.",
+      "verbatim_original_language": "",
+      "start_seconds": 283,
+      "end_seconds": 318,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 8,
+      "social_post": "Victor Wembanyama shares the origin story of his backboard pass saying he first tried it at 14 and missed and now it has become spontaneous",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama recounts the origin story of his signature backboard pass from his youth.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "05:56",
+      "summary_phrase": "Victor Wembanyama on the importance of this win",
+      "names_mentioned": [],
+      "excerpt": "It is a great reminder. It's something we needed because it is a difficult time of the season.",
+      "quote": "It is a great reminder. It's something we needed because it is a difficult time of the season and for us, we're obviously we're beat up and we're suffering from it. Pain is inevitable but suffering isn't. So as I was saying, this one is very inspiring.",
+      "verbatim_original_language": "",
+      "start_seconds": 356,
+      "end_seconds": 374,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on the Spurs fighting through a difficult season saying pain is inevitable but suffering is not",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Victor Wembanyama reflects on the importance of a recent win while the team deals with injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "06:30",
+      "summary_phrase": "Victor Wembanyama on his most fun game of his rookie season",
+      "names_mentioned": [],
+      "excerpt": "Last game of my rookie season against Denver.",
+      "quote": "Just thinking top of mind, last game of my rookie season against Denver.",
+      "verbatim_original_language": "",
+      "start_seconds": 390,
+      "end_seconds": 395,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama identifies the final game of his rookie season against Denver as one of the most fun games he has played",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama identifies his final game of his rookie season against Denver as a highlight.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "07:11",
+      "summary_phrase": "Victor Wembanyama on the improved chemistry with his teammates",
+      "names_mentioned": [],
+      "excerpt": "I am giving them much more clear signals of what I'm going to do.",
+      "quote": "It's a mix of patience and decision making and experience with those teammates. I am giving them much more clear signals of what I'm going to do, what they should do and how they're going to react. So we really understand each other more now without even needing to talk necessarily.",
+      "verbatim_original_language": "",
+      "start_seconds": 431,
+      "end_seconds": 451,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama says the Spurs chemistry has improved to the point where they understand each other on the court without needing to talk",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama describes how his chemistry and non-verbal communication with teammates have improved.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "07:49",
+      "summary_phrase": "Victor Wembanyama on the team's mindset during the comeback",
+      "names_mentioned": [
+        "Clippers"
+      ],
+      "excerpt": "Today was one of the days where we had the right mindset to not make any home run plays.",
+      "quote": "There was a point where it couldn't really get much worse. It felt weird. I hadn't been in this situation in a while. I think I was probably minus 15 when I subbed out. That's very unusual. So I would say today was one of the days where we had the right mindset to not make any home run plays, not pull up from the logo because we're down and we're trying to catch up. Do the little efforts, play after play after play, and then the highlights come by themselves.",
+      "verbatim_original_language": "",
+      "start_seconds": 469,
+      "end_seconds": 504,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on the Spurs comeback mindset saying they focused on doing the little efforts play after play rather than trying to make home run plays",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama explains the team's mindset during a comeback effort to avoid forced plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "08:30",
+      "summary_phrase": "Victor Wembanyama on the complementary skills of his teammates",
+      "names_mentioned": [
+        "Tobias"
+      ],
+      "excerpt": "He's a player who knows how to be complementary, who has a lot of experience.",
+      "quote": "It's obvious. He's a player who knows how to be complementary, who has a lot of experience. And despite it being the first time that we play together, I had the impression that we knew each other since super long. After we have also a super relationship on the field, so that facilitates the things, we discuss easily. First thing I want to say is the patience that he can bring us. Obviously we know he can put the tiers, we know he has good hands and he can make the passes, but the patience, the serenity, it's someone very precious.",
+      "verbatim_original_language": "C'est ouais, c'est évident. C'est un joueur qui sait être complémentaire, qui a beaucoup d'expérience. Et malgré que ce soit la première fois qu'on joue ensemble, j'ai eu l'impression qu'on se connaissait depuis super longtemps. Après on a aussi une super relation en dehors du terrain, donc ça facilite les choses, on discute facilement. Première chose, j'ai envie de dire, c'est la patience qu'il peut nous apporter. Évidemment, on sait qu'il peut mettre des tirs, on sait qu'il a des bonnes mains et qu'il sait faire des passes, mais la patience, la sérénité, c'est quelqu'un de très précieux.",
+      "start_seconds": 510,
+      "end_seconds": 549,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama praises a teammate for the patience and serenity they bring to the floor saying it is something very precious",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama praises the complementary skills and experience of a teammate he played with for the first time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "09:27",
+      "summary_phrase": "Victor Wembanyama on the advice he received from his teammates",
+      "names_mentioned": [
+        "Aaron"
+      ],
+      "excerpt": "Especially when we went to train with Aaron, he gave me a lot of advice.",
+      "quote": "Yes, it's true. Yes, yes. Especially when we went to train with Aaron, he gave me a lot of advice and it was just the moment where I developed also certain things offensively. So yes, yes, he has been of very good advice.",
+      "verbatim_original_language": "Oui, oui, c'est vrai. Oui, oui. Surtout quand on est allé s'entraîner chez Aaron, il m'a donné pas mal de conseils et c'était pile le moment où je développais aussi certaines choses offensivement. Donc oui, oui, il a été de très bons conseils.",
+      "start_seconds": 567,
+      "end_seconds": 584,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama credits Aaron for providing him with valuable advice that helped him develop certain parts of his offensive game",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Aaron"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama credits Aaron for providing valuable offensive advice during their training sessions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "09:59",
+      "summary_phrase": "Victor Wembanyama on the highlights of his year",
+      "names_mentioned": [],
+      "excerpt": "I think I'd choose the day where I saw the aurora borealis in Alaska.",
+      "quote": "It was a year full of trials, full of emotions, as much sure that in the field. If I had to choose a moment, I think I'd choose the day where I saw the aurora borealis in Alaska.",
+      "verbatim_original_language": "C'est ouais, c'était une année pleine d'épreuves, pleine d'émotions, autant sur que en dehors du terrain. Si je devais choisir un moment, je pense que je choisirais le jour où j'ai vu les aurores boréales en Alaska.",
+      "start_seconds": 599,
+      "end_seconds": 614,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "Victor Wembanyama says the highlight of his year was not on the basketball court but seeing the aurora borealis in Alaska",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama reflects on his personal highlights from the past year.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "ercHEyhfah4",
+  "url": "https://www.youtube.com/watch?v=ercHEyhfah4",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-14T06:24:31Z",
+  "duration_seconds": 631,
+  "processed_at": "2026-12-14T06:44:49Z",
+  "run_id": "2026-12-14-overnight",
+  "is_one_off": false
+}

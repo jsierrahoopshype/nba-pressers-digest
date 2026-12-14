@@ -1,0 +1,270 @@
+{
+  "video_title": "Mike Woodson laments Kings’ finishing at rim in loss to Pelicans | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:41",
+      "summary_phrase": "Mike Woodson criticizes team's poor finishing at the rim",
+      "names_mentioned": [],
+      "excerpt": "We missed so many shots at the rim tonight. We probably shot less than 30-40% at the rim.",
+      "quote": "Offensively, we missed so many shots at the rim tonight. We probably shot less than 30-40% at the rim where we had point-blank layups. Those are things that have to be corrected when you are in a game like this. We were able to cut the score a little bit, but when you give up 41 points in a quarter, that hurts.",
+      "text_blocks": [],
+      "start_seconds": 41,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mike Woodson says the team missed too many point-blank layups against the Pelicans. He noted they shot less than 40 percent at the rim and that those mistakes have to be corrected.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the team's poor offensive performance and inability to convert layups during a loss to the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:21",
+      "summary_phrase": "Mike Woodson discusses foul trouble and defensive matchups",
+      "names_mentioned": [
+        "Keegan",
+        "Porter",
+        "Dray",
+        "Precious"
+      ],
+      "excerpt": "We missed Keegan a little bit too based on the matchups with Porter.",
+      "quote": "We had a lot of guys that were in foul trouble. We missed Keegan a little bit too based on the matchups with Porter. I am asking Dray and Precious. Dray happened to guard Zion and then Precious, we let Porter get away and he is capable of doing that. The next time we play, we just got to do a better job in that regard.",
+      "text_blocks": [],
+      "start_seconds": 81,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson on the defensive struggles against the Pelicans: We let Porter get away and we have to do a better job in that regard next time we play.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keegan Murray",
+          "Porter",
+          "Dray",
+          "Precious",
+          "Zion Williamson"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson explains how foul trouble and the absence of Keegan Murray affected defensive matchups against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:02",
+      "summary_phrase": "Mike Woodson on Domantas Sabonis's foul trouble and defensive pressure",
+      "names_mentioned": [
+        "Domantas",
+        "Zion",
+        "Dray",
+        "Max"
+      ],
+      "excerpt": "All of our bigs, Zion puts so much pressure on you from an offensive standpoint.",
+      "quote": "All of our bigs, Zion puts so much pressure on you from an offensive standpoint by taking the ball to the rim and if you are not in good legal defensive position, you don't get the call, he gets it. We had Dray in foul trouble, Domantas, Max. We had a lot of guys in foul trouble, but that is a part of it.",
+      "text_blocks": [],
+      "start_seconds": 122,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson on Zion Williamson: He puts so much pressure on you from an offensive standpoint. If you are not in good legal defensive position you do not get the call, he gets it.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson",
+          "Dray",
+          "Domantas Sabonis",
+          "Max"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the defensive challenges posed by Zion Williamson and the impact of foul trouble on his big men.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:55",
+      "summary_phrase": "Mike Woodson on Zach's return and team consistency",
+      "names_mentioned": [
+        "Zach",
+        "Keegan"
+      ],
+      "excerpt": "When guys are in and out, it is tough because you are reaching over your shoulders again.",
+      "quote": "When guys are in and out, it is tough because you are reaching over your shoulders again trying to figure your team out. I don't know how long Keegan will be back, but I always said next man up and our next man up tonight, we didn't perform and I got to do better too in helping them.",
+      "text_blocks": [],
+      "start_seconds": 175,
+      "end_seconds": 197,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Woodson on the team's inconsistency: When guys are in and out it is tough because you are reaching over your shoulders trying to figure your team out. I got to do better too in helping them.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keegan Murray"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson addresses the difficulty of maintaining team consistency while dealing with player absences and rotation changes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Woodson",
+      "timestamp": "03:27",
+      "summary_phrase": "Mike Woodson's message to a young player",
+      "names_mentioned": [
+        "Daris"
+      ],
+      "excerpt": "My message to him is you got to keep working, regardless of what is going on around you.",
+      "quote": "My message to him is you got to keep working, regardless of what is going on around you. You got to keep working, you got to lead. That position that he plays is a major position in this league. It has always been that way over the years that I have been around this league and he has got to get better defensively. I think he knows that and he has got to become a better playmaker for his teammates around him.",
+      "text_blocks": [],
+      "start_seconds": 207,
+      "end_seconds": 239,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Mike Woodson on his message to a young player: You have to keep working and you have to lead. That position is a major position in this league and he has to get better defensively and become a better playmaker for his teammates.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson shares his advice for a young player regarding the importance of defensive improvement and leadership.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mike Woodson",
+      "timestamp": "04:40",
+      "summary_phrase": "Mike Woodson on Domantas Sabonis's role transition",
+      "names_mentioned": [
+        "Domantas",
+        "A-Cuff"
+      ],
+      "excerpt": "He still has got to hand the ball off and roll and that is no different than running a pick-and-roll.",
+      "quote": "At the end of the day when he is handling the basketball, he still has got to hand the ball off and roll and that is no different than running a pick-and-roll and roll. At the end of the day, I thought tonight, Precious, Domantas, every player that played had plays around the rim offensively that we just didn't make and you got to make those plays.",
+      "text_blocks": [],
+      "start_seconds": 280,
+      "end_seconds": 306,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson on offensive execution: Every player that played had plays around the rim offensively that we just did not make and you have to make those plays.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Domantas Sabonis",
+          "Precious"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the offensive roles of his players and the need to execute better around the rim.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mike Woodson",
+      "timestamp": "06:10",
+      "summary_phrase": "Mike Woodson on rotation changes and player availability",
+      "names_mentioned": [
+        "Keegan",
+        "Dray",
+        "Leaky",
+        "Plow"
+      ],
+      "excerpt": "Not having Keegan in at a night kind of sent us in a tailspin a little bit.",
+      "quote": "Not having Keegan in at a night kind of sent us in a tailspin a little bit because when you take Dray out you can leave one of the two in and we just didn't have that tonight. So, I was somewhat reaching a little bit with Leaky and I even went as deep as Plow, who I thought gave us some positive minutes to the few minutes that he did play.",
+      "text_blocks": [],
+      "start_seconds": 370,
+      "end_seconds": 398,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson says not having Keegan available sent the team into a tailspin. He noted he had to reach deep into the rotation and was pleased with the minutes he got from Plow.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keegan Murray",
+          "Dray",
+          "Leaky",
+          "Plow"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson explains how the absence of Keegan Murray forced him to adjust his rotation and rely on deeper bench players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "qMpo0LIrS9Q",
+  "url": "https://www.youtube.com/watch?v=qMpo0LIrS9Q",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-14T05:53:27Z",
+  "duration_seconds": 419,
+  "processed_at": "2026-12-14T06:45:01Z",
+  "run_id": "2026-12-14-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

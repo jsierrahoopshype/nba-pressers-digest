@@ -3021,6 +3021,54 @@
   }
  },
  "pending": {
+  "CR5vHRQRgqg": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-14",
+   "is_one_off": false,
+   "queued_at": "2026-12-14T06:45:02Z",
+   "run_id": "2026-12-14-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-14",
+   "speaker": "Tobias Harris",
+   "title": "Tobias Harris on Making His Season Debut With the Spurs",
+   "top_quote": "It was awesome. Obviously this entire time has been a tough experience, first in my career being out for this duration of time. But just to get out there and be with the guys, playing in front of our fans and be a part of that atmosphere and that type of game as well, was good for just my overall spirit and my head space. At the same time, I was just excited to get out there all day and it was a lot of fun.",
+   "video_id": "CR5vHRQRgqg"
+  },
+  "ENveqonsLlc": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-14",
+   "is_one_off": false,
+   "queued_at": "2026-12-14T06:45:02Z",
+   "run_id": "2026-12-14-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-14",
+   "speaker": "Ja'Kobi Gillespie",
+   "title": "Ja'Kobi Gillespie on His Season-High 17 PTS in Comeback Win vs. Clippers",
+   "top_quote": "Being in Austin helps keep your rhythm, also helps you with confidence. So, being able to bring that confidence with me here is helping.",
+   "video_id": "ENveqonsLlc"
+  },
+  "S5W40JOVI5s": {
+   "channel": "Sacramento Kings",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-14",
+   "is_one_off": false,
+   "queued_at": "2026-12-14T06:45:02Z",
+   "run_id": "2026-12-14-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-14",
+   "speaker": "Mike Woodson",
+   "title": "Mike Woodson, Kings players recap loss to Pelicans | NBC Sports California",
+   "top_quote": "I am not going to complain about the officiating. We had a lot of guys that were in foul trouble. We missed Keegan a little bit too based on the matchups with Porter. I am asking Dray and Precious, Dray happening to guard Zion and then Precious, we let Porter get away and he is capable of doing that. The next time we play we just have to do a better job in that regard.",
+   "video_id": "S5W40JOVI5s"
+  },
   "XA8b2alUMu4": {
    "channel": "Sacramento Kings",
    "clip_count": 9,
@@ -3037,6 +3085,22 @@
    "top_quote": "This game was there for the taking. Even after you allowed a 41-point second quarter, you played them even in the first, even in the third, and you outscored them in the fourth. But the difference to me was the third quarter, because you played them even despite the fact that you had nine turnovers in that quarter. That is the quarter I look at and go, that is what shifted the game. If you take care of business in the third quarter, you have a good chance to win on the home floor. Taking care of business is taking care of the details. It is making sure that you are disciplined enough to make the right pass, to not force something. Every possession matters, and I think that is what we saw a little bit more of in that Minnesota game where it felt like every possession was big.",
    "video_id": "XA8b2alUMu4"
   },
+  "ercHEyhfah4": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 13,
+   "content_type": "presser",
+   "date": "2026-12-14",
+   "is_one_off": false,
+   "queued_at": "2026-12-14T06:45:02Z",
+   "run_id": "2026-12-14-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-14",
+   "speaker": "Victor Wembanyama",
+   "title": "Victor Wembanyama on Finding Joy Through the Success of His Teammates",
+   "top_quote": "The season is going to challenge us in many ways and it made me sad to see how hurt we are, just feeling for my teammates, you know. But it just felt like the first quarter we were suffering from all the elements, losing the cup, having a totally different starting five because of the injuries, health, team dynamics. But at the end of the day, there are some things who just make me remind me why I love doing this.",
+   "video_id": "ercHEyhfah4"
+  },
   "ly-VHlOhNV0": {
    "channel": "New Orleans Pelicans",
    "clip_count": 4,
@@ -3052,6 +3116,38 @@
    "title": "Michael Porter Jr.'s on-court interview after Pelicans' win vs. Sacramento Kings",
    "top_quote": "It was easy out there playing with these dudes. I pride myself on being a versatile player that can play in any system. I played alongside some great players like Nikola Jokic and Jamal Murray, and when I was with Brooklyn, it was a little different. Coming over here and playing with these guys, I think it will be fun, and I just wanted to play my game.",
    "video_id": "ly-VHlOhNV0"
+  },
+  "qMpo0LIrS9Q": {
+   "channel": "Sacramento Kings",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-14",
+   "is_one_off": false,
+   "queued_at": "2026-12-14T06:45:02Z",
+   "run_id": "2026-12-14-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-14",
+   "speaker": "Mike Woodson",
+   "title": "Mike Woodson laments Kings’ finishing at rim in loss to Pelicans | NBC Sports California",
+   "top_quote": "Offensively, we missed so many shots at the rim tonight. We probably shot less than 30-40% at the rim where we had point-blank layups. Those are things that have to be corrected when you are in a game like this. We were able to cut the score a little bit, but when you give up 41 points in a quarter, that hurts.",
+   "video_id": "qMpo0LIrS9Q"
+  },
+  "vk5m6osPMSg": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-14",
+   "is_one_off": false,
+   "queued_at": "2026-12-14T06:45:02Z",
+   "run_id": "2026-12-14-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-14",
+   "speaker": "Mitch Johnson",
+   "title": "Mitch Johnson on Spurs Showing Resilience in Comeback Win vs. LA Clippers",
+   "top_quote": "Sometimes box scores can be misleading, sometimes there's impact that you can't necessarily tell on the surface level. And then there's those rare times where in his 23 minutes you see with the 17 points on that efficiency, five steals, couple assists, a block shot. And I think his impact was actually even more than that, just in terms of the energy he played with, the toughness in terms of physical and mental where he just looked very poised in the moment and ready for it. Very, very impressive.",
+   "video_id": "vk5m6osPMSg"
   }
  }
 }

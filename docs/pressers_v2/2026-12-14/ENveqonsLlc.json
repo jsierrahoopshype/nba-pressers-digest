@@ -1,0 +1,263 @@
+{
+  "video_title": "Ja'Kobi Gillespie on His Season-High 17 PTS in Comeback Win vs. Clippers",
+  "speakers_seen": [
+    "Ja'Kobi Gillespie"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ja'Kobi Gillespie",
+      "timestamp": "00:23",
+      "summary_phrase": "Ja'Kobi Gillespie on how his time in Austin helped his confidence",
+      "names_mentioned": [],
+      "excerpt": "being in Austin helps keep your rhythm, also helps you with confidence",
+      "quote": "Being in Austin helps keep your rhythm, also helps you with confidence. So, being able to bring that confidence with me here is helping.",
+      "text_blocks": [],
+      "start_seconds": 23,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ja'Kobi Gillespie says his time in Austin was key to his development. Being in the G League helped him keep his rhythm and build the confidence he is now bringing to the Spurs.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Ja'Kobi Gillespie discusses how his time in the G League with Austin helped his confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ja'Kobi Gillespie",
+      "timestamp": "00:51",
+      "summary_phrase": "Ja'Kobi Gillespie on the trust his teammates and coaches show him",
+      "names_mentioned": [],
+      "excerpt": "having him trust me and all my teammates and coaches just really helps with confidence",
+      "quote": "I have always played with a lot of confidence, but also my teammates trusting me. Big, he knew I was going to shoot it when he passed it. So, just having him trust me and all my teammates and coaches just really helps with confidence.",
+      "text_blocks": [],
+      "start_seconds": 51,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ja'Kobi Gillespie credits his teammates for his big night. He says having the trust of his teammates and coaches to take the shot when it comes to him is a major confidence booster.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ja'Kobi Gillespie reflects on the trust his teammates and coaches show him on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ja'Kobi Gillespie",
+      "timestamp": "01:22",
+      "summary_phrase": "Ja'Kobi Gillespie on his role in the team's defensive and offensive success",
+      "names_mentioned": [
+        "Victor"
+      ],
+      "excerpt": "getting big fella the ball and daring them to help, honestly I think that's what the plan was",
+      "quote": "Getting big fella the ball and daring them to help, honestly I think that's what the plan was and they weren't helping once I hit some. So, sticking with that for sure. And then they were trying to get me in every action defensively, so just trying to hold my own and be able to interrupt when I can.",
+      "text_blocks": [],
+      "start_seconds": 82,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ja'Kobi Gillespie on the Spurs game plan against the Clippers. He says the focus was on getting the ball to the big man and daring the defense to help off shooters.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Ja'Kobi Gillespie explains his offensive approach and defensive effort during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ja'Kobi Gillespie",
+      "timestamp": "02:51",
+      "summary_phrase": "Ja'Kobi Gillespie on maximizing his opportunities as a two-way player",
+      "names_mentioned": [],
+      "excerpt": "I just wanted to take full advantage of my opportunity",
+      "quote": "I just wanted to take full advantage of my opportunity. As a two-way, you don't really get that many opportunities, so just taking advantage when you can.",
+      "text_blocks": [],
+      "start_seconds": 171,
+      "end_seconds": 181,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ja'Kobi Gillespie knows the reality of being a two-way player. He says he is focused on taking full advantage of every opportunity he gets because he knows they do not come around often.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Ja'Kobi Gillespie discusses the mindset of a two-way player trying to maximize limited opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ja'Kobi Gillespie",
+      "timestamp": "03:14",
+      "summary_phrase": "Ja'Kobi Gillespie on the importance of the head coach's trust",
+      "names_mentioned": [],
+      "excerpt": "it means a lot for the head coach to want to keep you in the game",
+      "quote": "It means a lot for the head coach to want to keep you in the game and have that trust in you, especially at the end and in overtime. That means a lot, helps definitely helps me with my confidence.",
+      "text_blocks": [],
+      "start_seconds": 194,
+      "end_seconds": 209,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ja'Kobi Gillespie says it means a lot to have the head coach trust him to stay on the floor during crunch time and overtime.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ja'Kobi Gillespie explains what it means to have the head coach trust him in high-leverage moments.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ja'Kobi Gillespie",
+      "timestamp": "03:46",
+      "summary_phrase": "Ja'Kobi Gillespie on the coaching staff's message to stay ready",
+      "names_mentioned": [],
+      "excerpt": "he wants me to play like myself and just be aggressive and confident",
+      "quote": "Stay ready, you are going to be playing tonight. Obviously, he wants me to play like myself and just be aggressive and confident, and I feel like that's what can keep you on the floor.",
+      "text_blocks": [],
+      "start_seconds": 226,
+      "end_seconds": 239,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ja'Kobi Gillespie says the coaching staff keeps it simple for him. The message is to stay ready, play like himself, and be aggressive and confident to stay on the floor.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ja'Kobi Gillespie shares the coaching staff's message to stay ready and play with confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Ja'Kobi Gillespie",
+      "timestamp": "04:19",
+      "summary_phrase": "Ja'Kobi Gillespie on playing basketball without overthinking",
+      "names_mentioned": [],
+      "excerpt": "no need to overthink, just go out there, play basketball",
+      "quote": "No need to overthink, just go out there, play basketball. That's what you have been doing your whole life, so just trying to play the right way.",
+      "text_blocks": [],
+      "start_seconds": 259,
+      "end_seconds": 269,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ja'Kobi Gillespie on his mindset during the game. He says there is no need to overthink things, just go out there and play basketball the right way.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Ja'Kobi Gillespie talks about the importance of playing naturally without overthinking.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Ja'Kobi Gillespie",
+      "timestamp": "04:32",
+      "summary_phrase": "Ja'Kobi Gillespie on learning from teammates like Fox and Steph",
+      "names_mentioned": [
+        "Fox",
+        "Steph"
+      ],
+      "excerpt": "I've been around them and been able to watch how they play and how they're talking",
+      "quote": "Since I got here and since we started training camp, I've been around them and been able to watch how they play and how they're talking and all that stuff. So, they've helped me a lot for sure.",
+      "text_blocks": [],
+      "start_seconds": 272,
+      "end_seconds": 287,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ja'Kobi Gillespie says he has been learning a lot by watching teammates like Fox and Steph since training camp started.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "De'Aaron Fox",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "SAS",
+          "SAC",
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ja'Kobi Gillespie discusses learning from observing veteran players like De'Aaron Fox and Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "ENveqonsLlc",
+  "url": "https://www.youtube.com/watch?v=ENveqonsLlc",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-14T06:10:49Z",
+  "duration_seconds": 328,
+  "processed_at": "2026-12-14T06:44:42Z",
+  "run_id": "2026-12-14-overnight",
+  "is_one_off": false
+}

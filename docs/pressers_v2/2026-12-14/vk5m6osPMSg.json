@@ -1,0 +1,210 @@
+{
+  "video_title": "Mitch Johnson on Spurs Showing Resilience in Comeback Win vs. LA Clippers",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:12",
+      "summary_phrase": "Mitch Johnson on the impact of Charles Bassey's performance",
+      "names_mentioned": [
+        "Charles Bassey"
+      ],
+      "excerpt": "Sometimes box scores can be misleading, sometimes there's impact that you can't necessarily tell on the surface level.",
+      "quote": "Sometimes box scores can be misleading, sometimes there's impact that you can't necessarily tell on the surface level. And then there's those rare times where in his 23 minutes you see with the 17 points on that efficiency, five steals, couple assists, a block shot. And I think his impact was actually even more than that, just in terms of the energy he played with, the toughness in terms of physical and mental where he just looked very poised in the moment and ready for it. Very, very impressive.",
+      "verbatim_original_language": "",
+      "start_seconds": 12,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mitch Johnson praised Charles Bassey after his 17 point performance against the Clippers, noting that his impact went beyond the box score, citing his energy, toughness, and poise in the moment.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Charles Bassey"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson praises Charles Bassey for his performance and energy during the comeback win against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:04",
+      "summary_phrase": "Mitch Johnson on the team's resilience during the comeback",
+      "names_mentioned": [],
+      "excerpt": "You have to acknowledge and then accept that there's no 20-point play, there's no 20-point run.",
+      "quote": "When you get into a spot like that, you have to acknowledge and then accept that there's no 20-point play, there's no 20-point run in the next two to three minutes. You just got to settle in and work the game. And you got to be really, really patient and understand how long these games are and you got to work it, and you got to fight, and you got to fight the urge to try to do the things that you shouldn't do, to try to get rich quick. And I thought they did a phenomenal job coming out of halftime of just settling in and just walking this thing down.",
+      "verbatim_original_language": "",
+      "start_seconds": 64,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the Spurs comeback win: You have to accept there is no 20 point play. You just have to settle in, work the game, and fight the urge to try to get rich quick.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains the team's mindset and patience during their comeback effort in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:03",
+      "summary_phrase": "Mitch Johnson on the team's confidence in Charles Bassey",
+      "names_mentioned": [
+        "Charles Bassey"
+      ],
+      "excerpt": "Every single player and staff member in that locker room has confidence in Charles Bassey.",
+      "quote": "Every single player and staff member in that locker room has confidence in Charles Bassey. He's done nothing but play very consistent from the off-season into camp and to his short opportunities here in Austin. He shoots the heck out of the basketball, he's tough, he doesn't blink, he's got mental and physical toughness and he looks like he's ready for this league.",
+      "verbatim_original_language": "",
+      "start_seconds": 123,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson says the entire Spurs locker room has full confidence in Charles Bassey, highlighting his consistency and mental toughness as reasons he looks ready for this league.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Charles Bassey"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the confidence the coaching staff and players have in Charles Bassey's readiness for the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:18",
+      "summary_phrase": "Mitch Johnson on Victor Wembanyama's impact on the game",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "Stephen Curry"
+      ],
+      "excerpt": "I thought he found a pulse of the game early.",
+      "quote": "I thought he found a pulse of the game early. Maybe at the start, I thought him and Steph pressed a little bit again, just trying to get us going through some of their individual talent at times and you need that, but again, we weren't quite ready as a group for that. And I thought he found the pulse of the game somewhere there. I can't quite remember, was it end of the first or maybe right into the second quarter there, and I thought we had a couple guys who just kind of keep it at bay.",
+      "verbatim_original_language": "",
+      "start_seconds": 198,
+      "end_seconds": 236,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on Victor Wembanyama early in the game: I thought him and Steph pressed a little bit trying to get us going through individual talent, but we were not quite ready as a group for that.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson evaluates Victor Wembanyama's performance and his ability to find the rhythm of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "04:31",
+      "summary_phrase": "Mitch Johnson on Tobias Harris's debut with the Spurs",
+      "names_mentioned": [
+        "Tobias Harris"
+      ],
+      "excerpt": "I thought he was super steady in the first half.",
+      "quote": "I thought he was great. Actually, I thought he was super steady in the first half. I thought he had a really good disposition. I thought he had a couple buckets that didn't fall for him that looked good. Obviously, it's been a while, but I thought he was a very nice calming presence for us and you see some of those ways where he can help us in different aspects of the game. And I screwed him at the end there not calling a timeout when he took it out, so I felt bad, but that's on me. So I thought he had a great first run with us.",
+      "verbatim_original_language": "",
+      "start_seconds": 271,
+      "end_seconds": 313,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Mitch Johnson on Tobias Harris debut: I thought he was super steady and a very nice calming presence for us. I screwed him at the end there not calling a timeout when he took it out, so that is on me.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tobias Harris"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson shares his thoughts on Tobias Harris's debut performance with the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "05:15",
+      "summary_phrase": "Mitch Johnson on Victor Wembanyama's decision-making and spacing",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "The biggest thing is when he has the basketball in his hands, it's a simple equation.",
+      "quote": "The biggest thing is when he has the basketball in his hands, it's a simple equation. In terms of if it's one-on-one, you be aggressive. As soon as you start seeing multiple bodies, we got to be spaced around him appropriately and then let him continue to see those pictures and make decisions. And his decision-making has continued to improve this season and it's improving dramatically and we're continuing to improve with the spacing around him, and then you just play basketball.",
+      "verbatim_original_language": "",
+      "start_seconds": 315,
+      "end_seconds": 347,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on Victor Wembanyama: When he has the basketball in his hands, it is a simple equation. If it is one on one, you be aggressive. As soon as you start seeing multiple bodies, we have to be spaced around him appropriately.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the team's offensive strategy and spacing when Victor Wembanyama has the ball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "vk5m6osPMSg",
+  "url": "https://www.youtube.com/watch?v=vk5m6osPMSg",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-14T06:04:52Z",
+  "duration_seconds": 357,
+  "processed_at": "2026-12-14T06:44:53Z",
+  "run_id": "2026-12-14-overnight",
+  "is_one_off": false
+}
