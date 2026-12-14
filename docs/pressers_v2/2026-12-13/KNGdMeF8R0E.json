@@ -1,0 +1,154 @@
+{
+  "video_title": "LIVE: Pelicans vs. Kings Postgame Interviews 12/13/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:59",
+      "summary_phrase": "Jamahl Mosley on Pelicans' resilience and bench contribution",
+      "names_mentioned": [
+        "Michael Porter Jr."
+      ],
+      "excerpt": "I like the way we responded to that first run. Didn't get rattled.",
+      "quote": "I like the way we responded to that first run. Didn't get rattled. We were able to string some stops together, see some easy ones going in transition, and then Michael Porter Jr. got himself going and I thought that was big for us. But the ability to sit down and guard, I just got to talk about how great our bench was. I thought they did an excellent job of coming in, setting the tone, got into the ball defensively, and they changed the game in so many ways. Each guy stepped up in a major way for us.",
+      "text_blocks": [],
+      "start_seconds": 119,
+      "end_seconds": 157,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley praised the Pelicans bench for their defensive intensity and ability to change the game after a tough start against the Kings. He noted their energy was the key factor in the win.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Michael Porter Jr."
+        ],
+        "teams": [
+          "NOP",
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Jamahl Mosley discusses the team's resilience and the impact of the bench during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:39",
+      "summary_phrase": "Mosley on team energy and defensive identity",
+      "names_mentioned": [],
+      "excerpt": "The more they can play with that energy and that spirit, pouring into one another.",
+      "quote": "That group together, we were practicing the other day, they had a great energy about them, a togetherness about them that I thought was really good. And I think the more they can play with that energy and that spirit, pouring into one another, I think that's what's going to be the key for us. And defensively, that's what set the tone again in so many ways for us there.",
+      "text_blocks": [],
+      "start_seconds": 159,
+      "end_seconds": 186,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the key for the Pelicans moving forward is maintaining the energy and spirit the team showed in practice and during their defensive stretches tonight.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley reflects on the team's defensive identity and the energy displayed by the players during practice and the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:15",
+      "summary_phrase": "Mosley on Michael Porter Jr. and Zion Williamson's chemistry",
+      "names_mentioned": [
+        "Michael Porter Jr.",
+        "Zion Williamson",
+        "Jeremiah",
+        "Eves"
+      ],
+      "excerpt": "Him and Zion had great conversations on the floor about what they saw.",
+      "quote": "What was great to see in those moments were him communicating with his teammates. Him and Zion had great conversations on the floor about what they saw, the way different guys were guarding him. I think as they continue to build the chemistry and communicate with one another, and Jeremiah being in there, being able to run the show in so many ways, I think that's going to be very key for us. And I can't say enough about Eves as well. He did a great job rebounding the basketball, limiting them to one shot, and then being able to be a rim protector in so many moments for us.",
+      "text_blocks": [],
+      "start_seconds": 195,
+      "end_seconds": 237,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley highlighted the growing chemistry between Zion Williamson and Michael Porter Jr. noting their constant communication on the floor during the game.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Michael Porter Jr.",
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamahl Mosley comments on the developing chemistry and communication between Michael Porter Jr. and Zion Williamson on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:44",
+      "summary_phrase": "Mosley on Michael Porter Jr.'s explosive scoring performance",
+      "names_mentioned": [
+        "Michael Porter Jr."
+      ],
+      "excerpt": "It was great to see it with us versus against us.",
+      "quote": "It was great to see it with us versus against us, because what he's capable of doing. He comes out of a timeout, play breaks down, he hits a big-time knockdown two just to keep that thing going, and then we run another ATO for him out of the timeout, knocks down a big three. So his ability to do that is really special to watch from this sideline.",
+      "text_blocks": [],
+      "start_seconds": 224,
+      "end_seconds": 251,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jamahl Mosley on Michael Porter Jr. after his explosive scoring performance tonight: His ability to hit big shots when plays break down is really special to watch from the sideline.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Michael Porter Jr."
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley praises Michael Porter Jr. for his scoring ability and execution during key moments of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "KNGdMeF8R0E",
+  "url": "https://www.youtube.com/watch?v=KNGdMeF8R0E",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-14T04:52:02Z",
+  "duration_seconds": 302,
+  "processed_at": "2026-12-14T05:00:39Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false
+}

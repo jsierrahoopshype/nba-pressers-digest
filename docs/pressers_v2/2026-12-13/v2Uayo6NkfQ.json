@@ -1,0 +1,409 @@
+{
+  "video_title": "Rick Carlisle, Aaron Nesmith & Ivica Zubac Talk Win Over Pistons | Postgame Media Availability",
+  "speakers_seen": [
+    "Rick Carlisle",
+    "Aaron Nesmith",
+    "Ivica Zubac"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:26",
+      "summary_phrase": "Rick Carlisle on Ivica Zubac's impactful performance against Detroit",
+      "names_mentioned": [
+        "Ivica Zubac"
+      ],
+      "excerpt": "Zubac decided to impose his will on this game and was a factor throughout.",
+      "quote": "Zubac had, obviously, a very impactful game. With the way that Detroit plays right now, so fast and smaller than normal, on paper it doesn't look like a game where he would thrive, but he decided to impose his will on this game and was a factor throughout.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Rick Carlisle on Ivica Zubac after the win over Detroit: He decided to impose his will on this game and was a factor throughout.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ivica Zubac"
+        ],
+        "teams": [
+          "IND",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle discusses Ivica Zubac's performance during the postgame media availability following a win against the Detroit Pistons.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "02:12",
+      "summary_phrase": "Rick Carlisle on the two-way effort needed to involve Ivica Zubac",
+      "names_mentioned": [
+        "Ivica Zubac"
+      ],
+      "excerpt": "We need to do things to make sure that he's involved and he needs to engage with us.",
+      "quote": "It's a two-way street. We need to do things to make sure that he's involved and he needs to engage with us so that he presents himself in a way where we cannot look away. We've got to get the ball to him.",
+      "text_blocks": [],
+      "start_seconds": 132,
+      "end_seconds": 149,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rick Carlisle on the center rotation: It is a two-way street. We need to do things to make sure that he is involved and he needs to engage with us so that he presents himself in a way where we cannot look away.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ivica Zubac"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle explains the need for better team coordination to involve Ivica Zubac in the offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rick Carlisle",
+      "timestamp": "02:41",
+      "summary_phrase": "Rick Carlisle on the difficulty of managing the center rotation",
+      "names_mentioned": [
+        "Ivica Zubac"
+      ],
+      "excerpt": "The center position is not easy for our three guys.",
+      "quote": "The center position is not easy for our three guys. Because of matchups and how the game was going, Zubac had short minutes and then Larry was in there. Those two guys never know exactly what's going to happen and I keep talking to them and letting them know that they've got to be a team to cover that position.",
+      "text_blocks": [],
+      "start_seconds": 161,
+      "end_seconds": 184,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rick Carlisle on the center rotation: The center position is not easy for our three guys. Those two guys never know exactly what is going to happen and I keep talking to them and letting them know that they have got to be a team.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ivica Zubac"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Rick Carlisle addresses the challenges of managing the center rotation between Ivica Zubac and another teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rick Carlisle",
+      "timestamp": "03:22",
+      "summary_phrase": "Rick Carlisle on Aaron Nesmith's ability to read the game",
+      "names_mentioned": [
+        "Aaron Nesmith"
+      ],
+      "excerpt": "He read the game very well and we played through him on a significant number of possessions.",
+      "quote": "He read the game very well and we played through him on a significant number of possessions throughout the game. He's a smart player. He knows who he is and the shot-making tonight was high level.",
+      "text_blocks": [],
+      "start_seconds": 202,
+      "end_seconds": 216,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Rick Carlisle on Aaron Nesmith: He read the game very well and we played through him on a significant number of possessions. He is a smart player. He knows who he is and the shot-making tonight was high level.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aaron Nesmith"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle praises Aaron Nesmith's basketball IQ and shot-making ability during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rick Carlisle",
+      "timestamp": "05:08",
+      "summary_phrase": "Rick Carlisle on Brad Stevens' belief in Aaron Nesmith",
+      "names_mentioned": [
+        "Brad Stevens",
+        "Aaron Nesmith"
+      ],
+      "excerpt": "I'll give Brad Stevens a lot of credit. He told me, this is a guy that I believe in.",
+      "quote": "I'll give Brad Stevens a lot of credit. I talked to Brad about Aaron when we did the trade and he told me, this is a guy that I believe in very, very much. There just wasn't the opportunity here because of Brown and Tatum and the way that their team was set up. But Aaron never got down about anything.",
+      "text_blocks": [],
+      "start_seconds": 308,
+      "end_seconds": 331,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Rick Carlisle reveals Brad Stevens always believed in Aaron Nesmith: I talked to Brad about Aaron when we did the trade and he told me, this is a guy that I believe in very, very much.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Brad Stevens",
+          "Aaron Nesmith",
+          "Jaylen Brown",
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "IND",
+          "BOS"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Rick Carlisle reflects on a conversation with Brad Stevens regarding Aaron Nesmith's potential following a trade.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Rick Carlisle",
+      "timestamp": "05:35",
+      "summary_phrase": "Rick Carlisle on Aaron Nesmith and Anthony Richardson as examples of patience",
+      "names_mentioned": [
+        "Aaron Nesmith",
+        "Anthony Richardson"
+      ],
+      "excerpt": "Young players that are having to sit, Aaron Nesmith is a really good study on staying with it.",
+      "quote": "Young players that are having to sit, Aaron Nesmith is a really good study on staying with it and keeping the work. If you need more examples, look at Anthony Richardson. The guy sat out for almost two years and he's done a lot of work to keep himself ready.",
+      "text_blocks": [],
+      "start_seconds": 335,
+      "end_seconds": 354,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Rick Carlisle on patience for young players: Aaron Nesmith is a really good study on staying with it and keeping the work. If you need more examples, look at Anthony Richardson.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aaron Nesmith",
+          "Anthony Richardson"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle uses Aaron Nesmith and Anthony Richardson as examples of young players maintaining patience and work ethic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Rick Carlisle",
+      "timestamp": "06:25",
+      "summary_phrase": "Rick Carlisle on the defensive challenge posed by the Pistons' shooters",
+      "names_mentioned": [],
+      "excerpt": "They're a great shooting team. If you let these guys run around and get rhythm, they're going to blow your head off.",
+      "quote": "They're a great shooting team. If you let these guys run around and get rhythm, they're going to blow your head off with threes. We gave up nine layups in the first half, second half we did a lot better with rim protection.",
+      "text_blocks": [],
+      "start_seconds": 385,
+      "end_seconds": 402,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Rick Carlisle on the defensive effort against Detroit: If you let these guys run around and get rhythm, they are going to blow your head off with threes.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle analyzes the defensive adjustments made against the Detroit Pistons' perimeter shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Rick Carlisle",
+      "timestamp": "07:35",
+      "summary_phrase": "Rick Carlisle on Pascal Siakam's elite defensive capabilities",
+      "names_mentioned": [
+        "Pascal Siakam"
+      ],
+      "excerpt": "Pascal Siakam is an elite defender in this league, as is his brother.",
+      "quote": "Pascal Siakam is an elite defender in this league, as is his brother. These guys are built for it. They are hard playing, they are built with tremendous strength and athleticism. You've got to prepare to play against somebody that has seemingly twice the strength of other guys that you play against.",
+      "text_blocks": [],
+      "start_seconds": 455,
+      "end_seconds": 475,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Rick Carlisle on Pascal Siakam: Pascal Siakam is an elite defender in this league. These guys are built for it. They are hard playing, they are built with tremendous strength and athleticism.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Pascal Siakam"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle comments on the defensive intensity and physical attributes of Pascal Siakam.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Rick Carlisle",
+      "timestamp": "08:18",
+      "summary_phrase": "Rick Carlisle on Pascal Siakam's leadership during difficult game periods",
+      "names_mentioned": [
+        "Pascal Siakam"
+      ],
+      "excerpt": "He leaned into team defense and leadership. He led our team tonight through some difficult periods.",
+      "quote": "He leaned into team defense and leadership. He led our team tonight through some difficult periods. Stuff going on with officials, stuff altercations with players, and this is where leadership of a guy like Pascal really comes to the fore.",
+      "text_blocks": [],
+      "start_seconds": 498,
+      "end_seconds": 513,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Rick Carlisle on Pascal Siakam: He leaned into team defense and leadership. He led our team tonight through some difficult periods. This is where leadership of a guy like Pascal really comes to the fore.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Pascal Siakam"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle highlights Pascal Siakam's leadership during high-tension moments in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Ivica Zubac",
+      "timestamp": "10:18",
+      "summary_phrase": "Ivica Zubac on the team's focus on positioning and deep catches",
+      "names_mentioned": [],
+      "excerpt": "It's not only up to my teammates, it's up to me to get good positioning, deep catches.",
+      "quote": "It's not only up to my teammates, it's up to me to get good positioning, deep catches and demand the ball. With them not having their two bigs tonight, we kind of emphasized it a little more before the game and we followed the game plan.",
+      "text_blocks": [],
+      "start_seconds": 618,
+      "end_seconds": 636,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ivica Zubac on his performance: It is not only up to my teammates, it is up to me to get good positioning, deep catches and demand the ball.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Ivica Zubac discusses the team's game plan to exploit the Detroit Pistons' lack of size in the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Aaron Nesmith",
+      "timestamp": "10:51",
+      "summary_phrase": "Aaron Nesmith on the impact of early rim pressure",
+      "names_mentioned": [],
+      "excerpt": "Just early rim pressure. When he plays like that, it makes our job a lot easier.",
+      "quote": "Just early rim pressure. When he plays like that, it makes our job a lot easier. They got to dive to the rim whenever he presents himself like that and it allows everybody else to get open shots.",
+      "text_blocks": [],
+      "start_seconds": 651,
+      "end_seconds": 666,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Aaron Nesmith on the team offense: Just early rim pressure. When he plays like that, it makes our job a lot easier. It allows everybody else to get open shots.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ivica Zubac"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Aaron Nesmith explains how Ivica Zubac's rim pressure creates offensive opportunities for the rest of the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Ivica Zubac",
+      "timestamp": "13:00",
+      "summary_phrase": "Ivica Zubac on the importance of ducking in to help the team",
+      "names_mentioned": [],
+      "excerpt": "I'm trying to duck in more and more, just establish that painted area.",
+      "quote": "I'm trying to duck in more and more, just establish that painted area. Sometimes I'm not going to get the ball, but they're going to pull in and guys are going to get open shots. I've got to put myself in a service of the team and do whatever is necessary to win.",
+      "text_blocks": [],
+      "start_seconds": 780,
+      "end_seconds": 800,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ivica Zubac on his role: I am trying to duck in more and more, just establish that painted area. I have got to put myself in a service of the team and do whatever is necessary to win.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Ivica Zubac describes his commitment to establishing deep post position to help the team win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "v2Uayo6NkfQ",
+  "url": "https://www.youtube.com/watch?v=v2Uayo6NkfQ",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-12-14T01:43:22Z",
+  "duration_seconds": 844,
+  "processed_at": "2026-12-14T05:00:48Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false
+}

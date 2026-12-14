@@ -1,0 +1,192 @@
+{
+  "video_title": "Terance Mann 1-on-1 interview w/ Andrew Lopez | New Orleans Pelicans",
+  "speakers_seen": [
+    "Andrew Lopez",
+    "Terance Mann"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Terance Mann",
+      "speakers": [
+        "Unidentified reporter",
+        "Terance Mann"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Terance Mann on adjusting to the Pelicans' system and terminology",
+      "names_mentioned": [],
+      "excerpt": "It's not that bad. A lot of these guys I've known for a long time.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What is this like for you, getting up to speed with a new team, trying to learn things on the fly?"
+        },
+        {
+          "speaker": "Terance Mann",
+          "text": "It's not that bad. A lot of these guys I've known for a long time, played against them for a long time, dating back to college, even some high school, so it's not that bad."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Terance Mann says adjusting to the Pelicans is not that bad because he has known many of his new teammates since college and high school.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Terance Mann discusses the process of adjusting to a new team and learning new terminology after being traded to the New Orleans Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Terance Mann",
+      "speakers": [
+        "Unidentified reporter",
+        "Terance Mann"
+      ],
+      "timestamp": "00:20",
+      "summary_phrase": "Terance Mann on learning new terminology and watching film",
+      "names_mentioned": [],
+      "excerpt": "Same concepts, new terminology for sure, so definitely got to watch some film.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How much of it is just new terminology and getting the little things down?"
+        },
+        {
+          "speaker": "Terance Mann",
+          "text": "Same concepts, new terminology for sure, so definitely got to watch some film, talk to the coaches about the terminology aspect of things, but other than that, it's smooth."
+        }
+      ],
+      "start_seconds": 20,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Terance Mann says the transition to the Pelicans involves learning new terminology for the same basketball concepts he already knows.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Terance Mann explains how he is handling the transition to new team terminology by watching film and communicating with the coaching staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Terance Mann",
+      "speakers": [
+        "Unidentified reporter",
+        "Terance Mann"
+      ],
+      "timestamp": "00:37",
+      "summary_phrase": "Terance Mann on the whirlwind experience of being traded",
+      "names_mentioned": [
+        "Mike"
+      ],
+      "excerpt": "It's been a whirlwind, especially being the only trade happening in the NBA is very weird.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What has this last 48 hours been like for you?"
+        },
+        {
+          "speaker": "Terance Mann",
+          "text": "It's been a lot, it's been a whirlwind, especially being the only trade happening in the NBA is very weird. Last two times I was traded was during times where it's the trade deadline with other trades going on, so not a lot of people were paying attention, but the only trade and it being right after we played, there's a lot of hoopla going on around it. A lot of people messaging me, but it's cool, me and Mike are definitely happy to be here."
+        }
+      ],
+      "start_seconds": 37,
+      "end_seconds": 74,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Terance Mann calls his recent trade a whirlwind and admits it feels weird being the only player traded in the NBA right now.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Terance Mann describes the experience of being traded to the Pelicans and expresses excitement about joining the team alongside Mike.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Terance Mann",
+      "speakers": [
+        "Unidentified reporter",
+        "Terance Mann"
+      ],
+      "timestamp": "01:15",
+      "summary_phrase": "Terance Mann on the opportunity to turn things around in New Orleans",
+      "names_mentioned": [
+        "Mike"
+      ],
+      "excerpt": "I think we have a great opportunity to do something here, turn things around.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What does it mean knowing that a team wants you and you're in a place you want to be?"
+        },
+        {
+          "speaker": "Terance Mann",
+          "text": "It means a lot. I think we have a great opportunity to do something here, turn things around, so just me and Mike being able to bring our energy to the team, bring what we bring on and off the court is going to be fun."
+        }
+      ],
+      "start_seconds": 75,
+      "end_seconds": 100,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Terance Mann says he and Mike are excited to bring their energy to New Orleans and help the team turn things around.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Terance Mann shares his thoughts on the opportunity to contribute to the Pelicans and help the team turn their season around.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "6w2SriOGEKw",
+  "url": "https://www.youtube.com/watch?v=6w2SriOGEKw",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-13T16:54:42Z",
+  "duration_seconds": 102,
+  "processed_at": "2026-12-14T05:01:46Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false
+}

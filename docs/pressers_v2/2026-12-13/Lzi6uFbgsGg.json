@@ -1,0 +1,247 @@
+{
+  "video_title": "Head Coach Jordan Ott Postgame Media Availability | 12-12-26",
+  "speakers_seen": [
+    "Jordan Ott"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:09",
+      "summary_phrase": "Mallowatch injury update following left ankle sprain",
+      "names_mentioned": [
+        "Mallowatch"
+      ],
+      "excerpt": "They just said left ankle sprain. Obviously take a look at it in the morning.",
+      "quote": "They just said left ankle sprain. Obviously take a look at it in the morning. I just saw him there real quick, so see more as it goes forward.",
+      "text_blocks": [],
+      "start_seconds": 9,
+      "end_seconds": 20,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Jordan Ott provides an update on Mallowatch following his left ankle sprain. The team will evaluate him further in the morning.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mallowatch"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Head coach Jordan Ott provides an injury update on Mallowatch after he suffered a left ankle sprain during the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:40",
+      "summary_phrase": "Defensive improvements needed to overcome early game deficits",
+      "names_mentioned": [],
+      "excerpt": "Defensively, we got to do a better job of trying to make them miss.",
+      "quote": "Defensively, we got to do a better job of trying to make them miss. They got it early, they got it in the middle of that first quarter, we weren't able to overcome it and then you're all of a sudden sitting there staring at 23 points down. That's a hard, hard thing to overcome.",
+      "text_blocks": [],
+      "start_seconds": 40,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the Suns early defensive struggles: We got to do a better job of trying to make them miss. We were not able to overcome that first quarter deficit.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses the team's defensive struggles and the difficulty of overcoming large early-game deficits.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Ott",
+      "timestamp": "01:23",
+      "summary_phrase": "Team must focus on daily improvement to overcome schedule",
+      "names_mentioned": [],
+      "excerpt": "This is about daily improvement. That long-term, whatever it is, it's daily, you got to get better.",
+      "quote": "It's 82 games. Everyone's been through it. Some of that's schedule-dictated and now we got to make our own luck. We got to go out there and start the games off a little bit better. It seems like it's a one-quarter thing, you got to put four quarters together. This is about daily improvement. That long-term, whatever it is, it's daily, you got to get better because the league just keeps moving.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the grind of an 82 game season: We got to make our own luck. We have to put four quarters together and focus on daily improvement because the league just keeps moving.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott emphasizes the importance of daily improvement and playing consistent four-quarter basketball throughout the long season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Ott",
+      "timestamp": "02:23",
+      "summary_phrase": "Adapting to small-ball lineups due to injuries",
+      "names_mentioned": [
+        "Koa",
+        "Rudy"
+      ],
+      "excerpt": "When you're small, you got to fight. You got to get in there, you got to scrap.",
+      "quote": "When you're small, you got to fight. You got to get in there, you got to scrap. Every possession matters. We understand it, we know where we're at. We're playing Koa against Rudy, that's probably not how you draw it up, and then more in the second half out of necessity because of Man-Man's injury. If that's what we got to do, we got to do it. There's no excuses, you got to go out and do it.",
+      "text_blocks": [],
+      "start_seconds": 143,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jordan Ott on the Suns playing small ball due to injuries: When you are small you have to fight. We are playing Koa against Rudy and that is not how you draw it up but there are no excuses.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Koa",
+          "Rudy",
+          "Man-Man"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "injuries",
+          "coaching decisions"
+        ],
+        "context": "Jordan Ott explains the necessity of using small-ball lineups due to injuries affecting the team's rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:28",
+      "summary_phrase": "Addressing defensive communication and coverage mistakes",
+      "names_mentioned": [],
+      "excerpt": "There's some things that we can clean up from a communication, coverage mistake type.",
+      "quote": "When you feel it coming against you, there's some things that we can clean up from a communication, coverage mistake type. That's what we talked about in the locker room. To overcome some of those tough, impacted shots that go in, you have to be as solid as you can on every possession. Can we shore up some areas where they were able to get their driving gaps? That's what we'll take a look at.",
+      "text_blocks": [],
+      "start_seconds": 208,
+      "end_seconds": 237,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott says the team needs to clean up communication and coverage mistakes to stay solid on every possession.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott addresses the need to improve defensive communication and coverage to prevent opponent scoring runs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jordan Ott",
+      "timestamp": "04:08",
+      "summary_phrase": "Evaluating shot selection and execution to improve game starts",
+      "names_mentioned": [],
+      "excerpt": "Could we get up something better offensively?",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What can we do better to start games? We'll take a look at those shots that they made. Was there a mistake before the shot even goes up?"
+        },
+        {
+          "speaker": "Jordan Ott",
+          "text": "Could we get up something better offensively? These guys have been through it. 82 games, long seasons. You got to keep your energy right, keep your emotional stability right to come in and go to work the next day."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Jordan Ott"
+      ],
+      "reporter_split": true,
+      "start_seconds": 248,
+      "end_seconds": 274,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the importance of emotional stability during a long season: You have to keep your energy right and keep your emotional stability right to come in and go to work the next day.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott reflects on the team's offensive execution and the need to maintain emotional stability during the 82-game season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jordan Ott",
+      "timestamp": "04:55",
+      "summary_phrase": "Maintaining emotional stability during shooting slumps",
+      "names_mentioned": [],
+      "excerpt": "Tonight, it was a team that has not shot well overall in the season that got hot.",
+      "quote": "Tonight, it was a team that has not shot well overall in the season that got hot. At some point, you hope it turns, but having the emotional stability to know that it's going to turn at some point. We can't get 15 points back all at once, and that's staying with it, possession after possession. Both sides, it's not just defense. Possession after possession, it'll creep back in. 20-point leads go away, they go away in this league pretty fast, but you got to do it possession after possession.",
+      "text_blocks": [],
+      "start_seconds": 295,
+      "end_seconds": 330,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jordan Ott on overcoming deficits: You cannot get 15 points back all at once. You have to stay with it possession after possession.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses the importance of staying composed and playing possession by possession when an opponent is shooting well.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "Lzi6uFbgsGg",
+  "url": "https://www.youtube.com/watch?v=Lzi6uFbgsGg",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-13T17:29:11Z",
+  "duration_seconds": 339,
+  "processed_at": "2026-12-14T05:01:40Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false
+}

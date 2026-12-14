@@ -1,0 +1,353 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Post Game at Thunder | December 13, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic",
+    "Ja'Kobe Walter"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:00",
+      "summary_phrase": "Darko Rajakovic on the team's missed opportunities and late-game execution",
+      "names_mentioned": [],
+      "excerpt": "in a game that you lose on two possession game like you just cannot allow those",
+      "quote": "I thought we were getting good shots. We ended the game with 29 assists and I also thought that there were at least another 10 that we created wide-open shots, good looks, that the ball did not go in today. I love the shots that were taking, I love the shots that the guys were creating for each other, but the ball did not go in today. In the fourth quarter, last four minutes, they get two offensive rebounds, we had a turnover, like those kind of things that in a game that you lose on two possession game like you just cannot allow those.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on the Raptors late game struggles against OKC: We had good looks and created wide open shots but the ball just did not go in today.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the team's missed shots and late-game execution following a loss to the Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "PiKumcT8q2E",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:58",
+      "summary_phrase": "Darko Rajakovic on Scottie Barnes's aggression and Alex Caruso's defense",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Alex Caruso"
+      ],
+      "excerpt": "Alex Caruso is elite elite defensive player",
+      "quote": "I thought that Scottie was aggressive. I think that he was getting to his spots on the floor. Alex Caruso is elite elite defensive player, and I thought that Scottie was balancing out pretty well when to attack, when to find out those kick-out passes, but there was nothing surprising there.",
+      "text_blocks": [],
+      "start_seconds": 58,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on Scottie Barnes matching up with Alex Caruso: I thought Scottie was aggressive and balanced his attack well but there was nothing surprising there.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Alex Caruso"
+        ],
+        "teams": [
+          "TOR",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic evaluates Scottie Barnes's offensive performance against the defense of Alex Caruso.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "PiKumcT8q2E",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:24",
+      "summary_phrase": "Darko Rajakovic on Shaedon Sharpe's efficiency and defensive challenges",
+      "names_mentioned": [
+        "Shaedon Sharpe",
+        "Jakob Poeltl"
+      ],
+      "excerpt": "Shaedon Sharpe is a unique player, very, very efficient",
+      "quote": "Shaedon Sharpe is a unique player, very, very efficient, 13 from 19 from the field. He was passing the ball and he had only four assists because our defense was such that it did not create those first open looks there. It created more rotations, but he did have a bunch of hockey assists. I thought that Jakob Poeltl did a really good job on him. That was the main reason why he started tonight because that is a good matchup for us and we also got to be very smart at how we are using Scottie defensively.",
+      "text_blocks": [],
+      "start_seconds": 84,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic explains why Jakob Poeltl started against Shaedon Sharpe: That was the main reason why he started tonight because that is a good matchup for us.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shaedon Sharpe",
+          "Jakob Poeltl",
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR",
+          "POR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darko Rajakovic explains the decision to start Jakob Poeltl to defend Shaedon Sharpe.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "PiKumcT8q2E",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:47",
+      "summary_phrase": "Darko Rajakovic on the team's fouling issues and defensive adjustments",
+      "names_mentioned": [
+        "Shaedon Sharpe"
+      ],
+      "excerpt": "we were fouling more because we were more scrambling",
+      "quote": "We had only nine free throws in the first half. Second half, we were fouling more because we were more scrambling, we changed the way we were guarding Shaedon Sharpe and that get us in more rotations there. That was a part of it, but it continues to be our problem and continues to be something that we got to do a better job at. After every game when we look at the film, we analyze those situations. I thought guys were more cautious of not fouling, but the narrative is going to change about our team. We just need to put two, three games of not fouling and then we are going to be back to normal.",
+      "text_blocks": [],
+      "start_seconds": 167,
+      "end_seconds": 212,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on the Raptors ongoing foul trouble: The narrative is going to change about our team. We just need to put two or three games of not fouling together and then we are going to be back to normal.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shaedon Sharpe"
+        ],
+        "teams": [
+          "TOR",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic addresses the team's ongoing issues with fouling while defending Shaedon Sharpe.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "PiKumcT8q2E",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "03:40",
+      "summary_phrase": "Ja'Kobe Walter on the team's defensive effort against high-scoring opponents",
+      "names_mentioned": [],
+      "excerpt": "you can't really stop them from doing what they do but you can make it tough",
+      "quote": "No, not really because he averages 30 and he got to his average, so I am not really happy about that. But I think we did a good job. You know, players like that, MVP caliber players like that, you can't really stop them from doing what they do but you can make it tough on them and I think we made it tough, but he was efficient and he did what he needed to do, but no, I am not satisfied.",
+      "text_blocks": [],
+      "start_seconds": 220,
+      "end_seconds": 252,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Scottie Barnes on defending elite scorers: You cannot really stop them from doing what they do but you can make it tough on them. I think we made it tough but he was efficient and did what he needed to do.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes reflects on the team's defensive effort against a high-scoring opponent.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "FV2wN6T4TeY",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 6,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "04:32",
+      "summary_phrase": "Ja'Kobe Walter on the importance of being ready as a shooter",
+      "names_mentioned": [
+        "Kawhi Leonard"
+      ],
+      "excerpt": "he's going to bring a lot of gravity on the court and as a shooter you got to be ready",
+      "quote": "Of course, you know, he is going to bring a lot of gravity on the court and as a shooter you got to be ready. You know, when they double off you, you got to be ready to spot up, pull over. And then when Kawhi Leonard come back it is going to be the same thing. Superstar players are going to create a lot of gravity so shooters got to be ready.",
+      "text_blocks": [],
+      "start_seconds": 272,
+      "end_seconds": 300,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on the gravity of superstar teammates: When Kawhi Leonard comes back it is going to be the same thing. Superstar players are going to create a lot of gravity so shooters have to be ready.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kawhi Leonard"
+        ],
+        "teams": [
+          "TOR",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes discusses the importance of shooters being ready when playing alongside superstar players like Kawhi Leonard.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "FV2wN6T4TeY",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 7,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "05:01",
+      "summary_phrase": "Ja'Kobe Walter on maintaining his mindset regardless of his role",
+      "names_mentioned": [],
+      "excerpt": "role doesn't change regardless, starting or coming off the bench",
+      "quote": "Role doesn't change regardless, starting or coming off the bench. I think keeping that mindset kind of helps me in the game, knowing that I am still going to be out there guarding the best player, trying to play at a high level and just kind of create chaos, shoot the shot when it is open, don't force anything. Just trying to make winning plays. I think I can do that starting or coming off the bench.",
+      "text_blocks": [],
+      "start_seconds": 301,
+      "end_seconds": 331,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on his role: Role does not change regardless of starting or coming off the bench. I think keeping that mindset helps me in the game knowing I am still going to be out there guarding the best player.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes explains his mindset regarding his role and maintaining consistency on the court.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "FV2wN6T4TeY",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 8,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "06:04",
+      "summary_phrase": "Ja'Kobe Walter on the importance of rebounding in clutch situations",
+      "names_mentioned": [
+        "Shaedon Sharpe"
+      ],
+      "excerpt": "rebounding was huge. They got a lot of tough rebounds",
+      "quote": "Rebounding. I think rebounding was huge. They got a lot of tough rebounds, the one on the free throw, we can't let that happen. I let Shaedon Sharpe reject a screen one time, that's just focus and game plan. I think just minimizing those little things, but I think second half, the adjustments we made were pretty good. It was harder for Shaedon Sharpe to get to what he wanted and I think with our rotations we were pretty good. They just started hitting shots and we were just a step late on some of them.",
+      "text_blocks": [],
+      "start_seconds": 364,
+      "end_seconds": 401,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on the loss to OKC: Rebounding was huge. They got a lot of tough rebounds and we cannot let that happen. We just need to minimize those little things.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shaedon Sharpe"
+        ],
+        "teams": [
+          "TOR",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes analyzes the team's defensive adjustments and rebounding struggles against Shaedon Sharpe.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "FV2wN6T4TeY",
+        "rank": 4
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 9,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "06:37",
+      "summary_phrase": "Ja'Kobe Walter on defending Shaedon Sharpe and his mid-range game",
+      "names_mentioned": [
+        "Shaedon Sharpe"
+      ],
+      "excerpt": "I just got to have antennas up knowing that that's what he wants to do",
+      "quote": "For sure, yeah, it definitely bothered me because I just know that scouting and watching the film, I know that he likes to do that. So I just got to have antennas up knowing that that's what he wants to do, get to his mid-range. You got to send it to the screen. You got to send it to the screen knowing that your teammate is coming from the other side. Yeah, just send it to him.",
+      "text_blocks": [],
+      "start_seconds": 397,
+      "end_seconds": 427,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on defending Shaedon Sharpe: I just have to have antennas up knowing that is what he wants to do. You have to send him to the screen knowing your teammate is coming from the other side.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shaedon Sharpe"
+        ],
+        "teams": [
+          "TOR",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes details the defensive game plan for containing Shaedon Sharpe's mid-range game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "FV2wN6T4TeY",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "jK6Zt7d_wLM",
+  "url": "https://www.youtube.com/watch?v=jK6Zt7d_wLM",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-14T00:50:49Z",
+  "duration_seconds": 429,
+  "processed_at": "2026-12-14T05:01:15Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false
+}

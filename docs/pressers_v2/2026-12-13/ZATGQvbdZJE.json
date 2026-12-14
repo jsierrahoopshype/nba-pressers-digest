@@ -1,0 +1,267 @@
+{
+  "video_title": "Coach Daigneault on Team's Competitiveness | Postgame Media | December 13, 2026",
+  "speakers_seen": [
+    "Mark Daigneault"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mark Daigneault",
+      "timestamp": "00:13",
+      "summary_phrase": "Mark Daigneault on the impact of the second unit",
+      "names_mentioned": [
+        "Quickley",
+        "Barnes",
+        "Toppin"
+      ],
+      "excerpt": "I thought the two end impact was really good. I thought we were really tight on both ends.",
+      "quote": "They typically stack those minutes with Quickley and Barnes, so they've got some of their best guys out there during that time. I just thought the two end impact was really good. I thought we were really tight on both ends with those groups. I thought we got great minutes out of Toppin tonight. That was huge with Hart going out as a late scratch. I thought he played really well, helped us get organized, competed, and fit into that group nicely. That was encouraging.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault praised the second unit for their impact tonight, specifically highlighting the minutes provided by Toppin after Hart was a late scratch.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Immanuel Quickley",
+          "Scottie Barnes",
+          "Obi Toppin",
+          "Josh Hart"
+        ],
+        "teams": [
+          "OKC",
+          "TOR",
+          "NYK"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mark Daigneault discusses the performance of the second unit and notes Obi Toppin's contribution following Josh Hart being a late scratch.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mark Daigneault",
+      "timestamp": "01:03",
+      "summary_phrase": "Mark Daigneault on the team's ability to reset and improve",
+      "names_mentioned": [],
+      "excerpt": "We had a nice reset before the Laker game, both physically, mentally, and then just practice-wise.",
+      "quote": "We weren't perfect in either of those areas, but we had a nice reset before the Laker game, both physically, mentally, and then just practice-wise. We were able to get some traction, played well in that game, and played well in those last two wins. That's encouraging. We just got to continue to build on that. It's still early in the season and so we have to be just focused on improving as we go.",
+      "text_blocks": [],
+      "start_seconds": 63,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Mark Daigneault on the Thunder finding their rhythm after a recent reset, noting the team is focused on continuing to build and improve early in the season.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault reflects on the team's recent practice and performance improvements leading up to the game against the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mark Daigneault",
+      "timestamp": "01:44",
+      "summary_phrase": "Mark Daigneault on Ousmane Dieng's development and mental toughness",
+      "names_mentioned": [
+        "Ousmane Dieng"
+      ],
+      "excerpt": "He's worked hard on it. It's something that we identified with him coming out of college.",
+      "quote": "He's worked hard on it. It's something that we identified with him coming out of college as a player development emphasis and to his credit, he's really put the work in lately on that. You never know when you're going to need to pull that tool from the toolbox and they put him under a lot of game pressure tonight and he responded really well. He's a badass.",
+      "text_blocks": [],
+      "start_seconds": 104,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 8,
+      "social_post": "Mark Daigneault on Ousmane Dieng responding to game pressure tonight: He is a badass.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ousmane Dieng"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault praises Ousmane Dieng for his hard work on player development and his response to game pressure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mark Daigneault",
+      "timestamp": "02:17",
+      "summary_phrase": "Mark Daigneault on the tactical use of the hack-a-shaq strategy",
+      "names_mentioned": [],
+      "excerpt": "If it's within the rules, then it's a thing you can deploy.",
+      "quote": "If it's within the rules, then it's a thing you can deploy. Stops the clock when you're at a deficit, puts game pressure on the other team. It can change the momentum or the vibe of the game, and so I do think there's room for it. I think he's going to be able to shoot himself out of that pretty quickly. He showed that tonight and he's only going to get better because he puts the work in and he's mentally tough.",
+      "text_blocks": [],
+      "start_seconds": 137,
+      "end_seconds": 169,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on the use of the hack a shaq strategy: If it is within the rules, then it is a thing you can deploy to stop the clock and put pressure on the other team.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mark Daigneault explains his tactical philosophy regarding the use of intentional fouling strategies late in games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mark Daigneault",
+      "timestamp": "03:02",
+      "summary_phrase": "Mark Daigneault on Ousmane Dieng's personality and team fit",
+      "names_mentioned": [
+        "Ousmane Dieng",
+        "Shai Gilgeous-Alexander",
+        "Jalen Williams",
+        "McCain",
+        "Dort",
+        "Cason Wallace"
+      ],
+      "excerpt": "I think he's a nice fit on the team. I think we've got a lot of guys.",
+      "quote": "I think he's a nice fit on the team. I think we've got a lot of guys that are like light personalities and great competitors. Shai is certainly like that, Jalen Williams is like that, McCain is like that, Dort is like that, Cason. We got a lot of guys that are, they enjoy having a good time, they have fun competing together, they don't take themselves too seriously, but then when the ball's up in the air, they're ready to go and he's a nice fit for that.",
+      "text_blocks": [],
+      "start_seconds": 182,
+      "end_seconds": 216,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Mark Daigneault describes the Thunder team culture: We have a lot of guys who enjoy having a good time and do not take themselves too seriously, but when the ball is up in the air, they are ready to go.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ousmane Dieng",
+          "Shai Gilgeous-Alexander",
+          "Jalen Williams",
+          "Jared McCain",
+          "Luguentz Dort",
+          "Cason Wallace"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mark Daigneault describes how Ousmane Dieng fits into the team culture alongside several other Thunder players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mark Daigneault",
+      "timestamp": "04:31",
+      "summary_phrase": "Mark Daigneault on the team's paint scoring and spacing",
+      "names_mentioned": [
+        "Bennett",
+        "Jalen Williams"
+      ],
+      "excerpt": "We were able to create some space tonight. Jalen Williams helps with that when he's at the five.",
+      "quote": "We were able to create some space tonight. Jalen Williams helps with that when he's at the five with the stretch play, and then Ousmane helps with that because of the roll gravity and the dunker gravity. If you step off him for one second, it's up and he can finish those plays. We actually had a couple that we didn't complete tonight that were like great process and the right play and we just weren't able to finish the plays.",
+      "text_blocks": [],
+      "start_seconds": 271,
+      "end_seconds": 302,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault breaks down the spacing benefits of Jalen Williams at the five and the roll gravity provided by Ousmane Dieng.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Williams",
+          "Ousmane Dieng"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault analyzes how Jalen Williams and Ousmane Dieng contribute to the team's spacing and paint scoring.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mark Daigneault",
+      "timestamp": "05:11",
+      "summary_phrase": "Mark Daigneault on the importance of bench engagement",
+      "names_mentioned": [
+        "Cason Wallace",
+        "Chet Holmgren"
+      ],
+      "excerpt": "The guys that aren't, there's probably like a physical reason not to be.",
+      "quote": "The guys that aren't, there's probably like a physical reason not to be. There's probably some sort of discomfort. It's great having them out there, but it's not a slight on the guys that aren't out there. If they're not out there, there's a physical reason for it. But yeah, those guys are highly engaged and really into the game, especially Chet. Cason doesn't change facial expression under any circumstance, but Chet's really into it and very engaged.",
+      "text_blocks": [],
+      "start_seconds": 311,
+      "end_seconds": 341,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Mark Daigneault on bench engagement: Chet is really into it and very engaged, while Cason does not change his facial expression under any circumstance.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Chet Holmgren",
+          "Cason Wallace"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mark Daigneault comments on the engagement levels of bench players, specifically highlighting Chet Holmgren and Cason Wallace.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "ZATGQvbdZJE",
+  "url": "https://www.youtube.com/watch?v=ZATGQvbdZJE",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-14T01:41:36Z",
+  "duration_seconds": 386,
+  "processed_at": "2026-12-14T05:00:47Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false
+}

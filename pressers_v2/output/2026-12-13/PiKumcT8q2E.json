@@ -1,0 +1,188 @@
+{
+  "video_title": "Darko Rajakovic | Post Game at Thunder | December 13, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:00",
+      "summary_phrase": "Darko Rajakovic on missed opportunities and offensive execution",
+      "names_mentioned": [],
+      "excerpt": "I thought we were getting good shots. We ended the game with 29 assists.",
+      "quote": "I thought we were getting good shots. We ended the game with 29 assists. I also thought that there were at least another 10 that we created wide-open shots, good looks, that the ball did not go in today. I love the shots that were taking, I love the shots that the guys were creating for each other. The ball did not go in tonight, and they made some tough shots as well, along with a couple of rebounds. There in the fourth quarter, last four minutes, they get two offensive rebounds, we had a turnover. Those kind of things, in a game that you lose on a two-possession game, you just cannot allow those.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says the Raptors generated plenty of good looks against OKC despite the loss, noting the team finished with 29 assists but simply could not get the ball to go in the hoop.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the team's offensive execution and missed shots following a loss to the Oklahoma City Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:58",
+      "summary_phrase": "Darko Rajakovic evaluates Scottie Barnes and Alex Caruso's defensive matchup",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Alex Caruso"
+      ],
+      "excerpt": "I thought that Scottie was aggressive. Alex Caruso is an elite, elite defensive player.",
+      "quote": "I thought that Scottie was aggressive. I think that he was getting to his spots on the floor. Alex Caruso is an elite, elite defensive player, and I thought that Scottie was balancing out pretty well when to attack, when to find out those kick-out passes, but there was nothing surprising there.",
+      "text_blocks": [],
+      "start_seconds": 58,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic praised Scottie Barnes for his aggression against Alex Caruso, calling the Thunder guard an elite defensive player.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Alex Caruso"
+        ],
+        "teams": [
+          "TOR",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic evaluates the offensive performance of Scottie Barnes against the defensive pressure of Alex Caruso.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:24",
+      "summary_phrase": "Darko Rajakovic on Shai Gilgeous-Alexander's unique efficiency",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander",
+        "Jakob Poeltl"
+      ],
+      "excerpt": "Shai is a unique player, very, very efficient.",
+      "quote": "Shai is a unique player, very, very efficient, 13 from 19 from the field. He was passing the ball and he had only four assists because our defense was such that it did not create those first open looks, there it created more rotations. But he did have a bunch of hockey assists. I thought that Jakob did a really good job on him. That was the main reason why he started tonight because that is a good matchup for us, and we also got to be very smart at how we are using Scottie defensively.",
+      "text_blocks": [],
+      "start_seconds": 84,
+      "end_seconds": 121,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Darko Rajakovic on Shai Gilgeous-Alexander: He is a unique player and very efficient. The Raptors coach noted they started Jakob Poeltl specifically to match up with the Thunder star.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander",
+          "Jakob Poeltl",
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic analyzes the defensive strategy used against Shai Gilgeous-Alexander and the role of Jakob Poeltl.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:15",
+      "summary_phrase": "Darko Rajakovic on the decision to foul Jakob Poeltl",
+      "names_mentioned": [
+        "Jakob Poeltl"
+      ],
+      "excerpt": "Knowing him from college days and that he was not a great free-throw shooter.",
+      "quote": "Knowing him from college days and that he was not a great free-throw shooter, we made a little gamble there to see how he is going to react.",
+      "text_blocks": [],
+      "start_seconds": 135,
+      "end_seconds": 146,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic admitted the team made a gamble by fouling to test a player at the free-throw line, citing knowledge of his shooting struggles dating back to his college days.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jakob Poeltl"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darko Rajakovic explains the tactical decision to foul Jakob Poeltl based on his history as a free-throw shooter.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:47",
+      "summary_phrase": "Darko Rajakovic on defensive fouling and team discipline",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "It continues to be our problem and continues to be something that we got to do better.",
+      "quote": "They had only nine free throws in the first half. Second half, we were fouling more because we were more scrambling, we changed the way we were guarding Shai and that get us in more rotations there. That was a part of it, but it continues to be our problem and continues to be something that we got to do better. After every game, when we look at the film, we analyze those situations. I thought guys were more cautious of not fouling, but the narrative is going to change about our team that we just need to put two, three games of not fouling and then we are going to be back to normal.",
+      "text_blocks": [],
+      "start_seconds": 167,
+      "end_seconds": 211,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says the Raptors need to clean up their fouling issues, noting that the team is working to change the narrative around their defensive discipline.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "TOR",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic addresses the team's ongoing issues with defensive fouling and the need for better discipline.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "PiKumcT8q2E",
+  "url": "https://www.youtube.com/watch?v=PiKumcT8q2E",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-14T00:50:29Z",
+  "duration_seconds": 215,
+  "processed_at": "2026-12-14T05:01:10Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false
+}

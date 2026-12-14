@@ -1,0 +1,147 @@
+{
+  "video_title": "SGA on Performance of Rookies | Postgame Media | December 13, 2026",
+  "speakers_seen": [
+    "Shai Gilgeous-Alexander"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "00:16",
+      "summary_phrase": "Shai Gilgeous-Alexander on the team's defensive improvement",
+      "names_mentioned": [],
+      "excerpt": "just taking it one day at a time, taking the games for what they are",
+      "quote": "I think we're just chugging away at it. Just taking it one day at a time, taking the games for what they are, seeing the challenges, accepting the challenges, and then attacking them. Whether that be personnel, whether it be scheming wise, I think this group is getting better at figuring out what each possession takes, and then it's snowballing.",
+      "verbatim_original_language": "",
+      "start_seconds": 16,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on the Thunder defensive growth: We are just chugging away at it, taking the games for what they are, seeing the challenges, accepting the challenges, and then attacking them.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander discusses the team's defensive progress and their approach to handling different game challenges.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "01:33",
+      "summary_phrase": "Shai Gilgeous-Alexander on balancing individual play and team needs",
+      "names_mentioned": [],
+      "excerpt": "every play now you can choose to fight it or accept it",
+      "quote": "The coverage usually tells you what to do. Now, every play now you can choose to fight it or accept it, and that's a balance you got to find individually as a player and what your team needs. But more often than not, you are on the side of accepting it and making the right basketball play and it usually comes back around.",
+      "verbatim_original_language": "",
+      "start_seconds": 93,
+      "end_seconds": 117,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on making the right play: The coverage usually tells you what to do. You have to find the balance individually as a player and what your team needs, but you are on the side of making the right basketball play.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander explains the process of reading defensive coverages and making the right basketball plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "02:43",
+      "summary_phrase": "Shai Gilgeous-Alexander on the mental toughness of rookie Adama Sanogo",
+      "names_mentioned": [
+        "Adama Sanogo"
+      ],
+      "excerpt": "Adama is not shy, not at all. He relishes the moments, believes in himself",
+      "quote": "Adama is not shy, not at all. He relishes the moments, believes in himself, he works hard, and he has success out there because of it. Obviously, his crazy upside, crazy feel for the game, and sky's the limit for the kid if he keeps working. I'm not surprised by his performance tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 163,
+      "end_seconds": 183,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Shai Gilgeous-Alexander on rookie Adama Sanogo: He is not shy, not at all. He relishes the moments, believes in himself, and he has success out there because of it. Sky is the limit for the kid if he keeps working.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Adama Sanogo"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Shai Gilgeous-Alexander praises the work ethic and confidence of rookie teammate Adama Sanogo following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "04:44",
+      "summary_phrase": "Shai Gilgeous-Alexander on the maturity of rookies Bennett and Adama Sanogo",
+      "names_mentioned": [
+        "Bennett",
+        "Adama Sanogo"
+      ],
+      "excerpt": "their maturity, their steadiness. They have a polished skill set both of them",
+      "quote": "Their maturity, their steadiness. They have a polished skill set both of them. You know what you're getting out there every time they're out there, and that's impressive for rookies on this stage. They know what they're doing in the basketball court and they do it well.",
+      "verbatim_original_language": "",
+      "start_seconds": 284,
+      "end_seconds": 302,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Shai Gilgeous-Alexander praises the maturity of rookies Bennett and Sanogo: They have a polished skill set. You know what you are getting out there every time they are out there, and that is impressive for rookies on this stage.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Adama Sanogo",
+          "Bennett"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Shai Gilgeous-Alexander comments on the impressive maturity and polished skill sets of rookies Adama Sanogo and Bennett.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "QKD9y69w4yY",
+  "url": "https://www.youtube.com/watch?v=QKD9y69w4yY",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-14T01:35:15Z",
+  "duration_seconds": 304,
+  "processed_at": "2026-12-14T05:00:58Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false
+}

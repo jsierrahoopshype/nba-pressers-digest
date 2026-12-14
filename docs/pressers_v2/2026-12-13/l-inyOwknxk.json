@@ -1,0 +1,474 @@
+{
+  "video_title": "Kevin Garnett Talks Wolves Championship Hopes, Bench Depth & Ant, Melo, Jaden | State of the Wolves",
+  "speakers_seen": [
+    "Kevin Garnett",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kevin Garnett",
+      "timestamp": "00:21",
+      "summary_phrase": "Kevin Garnett praises the Timberwolves coaching staff and team competitiveness",
+      "names_mentioned": [],
+      "excerpt": "First off, shout to the Wolves, man, coaching staff, whole thing from top to bottom.",
+      "quote": "First off, shout to the Wolves, man, coaching staff, whole thing from top to bottom. The guys out there playing both sides of the ball, heartish. Man, they don't even have the best players out here, man. Shout to Melo and shout to Ant, man, hope they get well soon, but the guys are just competing.",
+      "text_blocks": [],
+      "start_seconds": 21,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kevin Garnett is impressed by the Timberwolves depth and competitiveness while key players are out. Shout to the coaching staff and the guys stepping up to compete.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Anthony Edwards",
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "MIN",
+          "CHA"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Kevin Garnett discusses the Timberwolves performance and mentions the injuries to Anthony Edwards and LaMelo Ball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kevin Garnett",
+      "timestamp": "00:39",
+      "summary_phrase": "Garnett on the importance of bench depth and opportunity for reserve players",
+      "names_mentioned": [
+        "Trey Lyles",
+        "Bones Hyland"
+      ],
+      "excerpt": "Sometimes when you're not full throttle like this, it gives so much opportunity to the guys.",
+      "quote": "Sometimes when you're not full throttle like this, it gives so much opportunity to the guys that don't really get a chance to play. I love seeing Trey Lyles out here, I see Bones out here. They're getting valuable minutes that you couldn't get, other than practice. You can't get better reps, better situational basketball.",
+      "text_blocks": [],
+      "start_seconds": 39,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kevin Garnett on the silver lining of injury absences: It gives reserve players like Trey Lyles and Bones valuable minutes and situational reps you just cannot get in practice.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Trey Lyles",
+          "Bones Hyland"
+        ],
+        "teams": [
+          "MIN",
+          "SAC",
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Garnett comments on the opportunity for reserve players like Trey Lyles and Bones Hyland to gain experience while others are out.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kevin Garnett",
+      "timestamp": "01:36",
+      "summary_phrase": "Kevin Garnett on Jaden McDaniels' defensive intensity and growth",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "To be in the West, you got to have some crazy guard play.",
+      "quote": "To be in the West, you got to have some crazy guard play. I look at Jaden McDaniels' game, the same way he's attacking on offense and the rhythm that he's in, he turns around and guards the ball with that same passion. That's what I'm saying. Then when it gets switched off to Jaden McDaniels and all the guys that come in, man, it's, I love this, man, because guys are getting reps.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 124,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Kevin Garnett loves the defensive intensity Jaden McDaniels brings to the floor. He notes that Jaden guards the ball with the same passion he uses on the offensive end.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Garnett praises the defensive intensity and offensive rhythm of Jaden McDaniels.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kevin Garnett",
+      "timestamp": "02:48",
+      "summary_phrase": "Kevin Garnett on Jaden McDaniels' development and fit with the Timberwolves",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "He looks like one of them little alley kids that you, if you know Chicago basketball.",
+      "quote": "Jaden McDaniels, Illinois kid, man. He looks like one of them little alley kids that you, if you know Chicago basketball, if you know Illinois basketball, he looks like he's starting to, he's starting to feel that out. I watched him actually in the couple years with the Bulls and his journey, and just fitting here with the pieces that they got here, it's like activating them on another level. He looks stronger, he looks faster, his decision-making looks a little more, a little sharp.",
+      "text_blocks": [],
+      "start_seconds": 168,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kevin Garnett sees Jaden McDaniels evolving: He looks stronger, faster, and his decision making is sharper. He is really starting to feel his game out.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN",
+          "CHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Garnett reflects on the development and physical growth of Jaden McDaniels.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kevin Garnett",
+      "timestamp": "04:06",
+      "summary_phrase": "Kevin Garnett on the importance of team chemistry and trust in the playoffs",
+      "names_mentioned": [],
+      "excerpt": "Depth plays a big part in championships, man, especially when you're trying to build camaraderie.",
+      "quote": "Depth plays a big part in championships, man, especially when you're trying to build camaraderie and team building. You got to trust one another in the foxhole, and everybody got to have confidence while in the foxhole. When you get to play in these games, when they're four quarters where it's nail-biters, where you got to get a bucket, where you got to execute, where you got to come down and actually set a pick, where you actually got to get to your spot and be ready for the three in the corner.",
+      "text_blocks": [],
+      "start_seconds": 246,
+      "end_seconds": 282,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Depth plays a big part in championships. Kevin Garnett emphasizes the importance of camaraderie and trusting one another in the foxhole during those nail biter games.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Kevin Garnett speaks on the importance of team chemistry and trust during high-pressure playoff situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kevin Garnett",
+      "timestamp": "05:43",
+      "summary_phrase": "Kevin Garnett on Chris Finch's coaching style and team personality",
+      "names_mentioned": [
+        "Chris Finch",
+        "Jaden McDaniels",
+        "Anthony Edwards",
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "I really believe that the Timberwolves, the team that you see out on the floor, is the personality.",
+      "quote": "I really believe that the Timberwolves, the team that you see out on the floor, is the personality of the coach. Shout to Chris Finch, man, he's doing his one-two, man. He got a bit of a traditional old-school thing with him. I think guys like Bones, guys like Jaden McDaniels, guys like Ant, you can coach them hard. Karl-Anthony Towns, he comes from some real structure, and I think those are the guys you can be real with.",
+      "text_blocks": [],
+      "start_seconds": 343,
+      "end_seconds": 373,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Kevin Garnett believes the Timberwolves reflect Chris Finch: The team has a traditional old school feel and Finch is doing his thing. He notes that guys like Ant and KAT are players you can coach hard.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chris Finch",
+          "Bones Hyland",
+          "Jaden McDaniels",
+          "Anthony Edwards",
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions",
+          "teammates"
+        ],
+        "context": "Kevin Garnett discusses how the Timberwolves team personality reflects the coaching style of Chris Finch.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kevin Garnett",
+      "timestamp": "07:15",
+      "summary_phrase": "Kevin Garnett on Anthony Edwards' growth and leadership",
+      "names_mentioned": [
+        "Anthony Edwards"
+      ],
+      "excerpt": "I think what people don't expect from someone is growth.",
+      "quote": "I think what people don't expect from someone is growth. Shout to Anthony Edwards and his growth, man, because what you saw in Charlotte was an early version of him. He's been doing this, that kid and his family has been a rockstar for a very long time. He's been in the limelight, this ain't nothing new to him. He understands the moments, and I actually think that, you know, he has to post for it.",
+      "text_blocks": [],
+      "start_seconds": 435,
+      "end_seconds": 464,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Kevin Garnett on Anthony Edwards: What you saw in Charlotte was just an early version of him. He has been in the limelight for a long time and he understands the moments.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Anthony Edwards"
+        ],
+        "teams": [
+          "MIN",
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Garnett praises the growth and maturity of Anthony Edwards since his early days in Charlotte.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Kevin Garnett",
+      "timestamp": "08:36",
+      "summary_phrase": "Kevin Garnett on Anthony Edwards' maturity and leadership examples",
+      "names_mentioned": [
+        "Anthony Edwards"
+      ],
+      "excerpt": "We got to know that when a guy gets older, I mean within himself just being a young man.",
+      "quote": "We got to know that when a guy gets older, I mean within himself just being a young man, he's going to mature. So I'm not shocked at nothing, man. His fathering in his life, he has true structure in his life, so he has examples of leadership. When I saw a couple clips when he was getting on Rudy or talking to him in a certain energy, like man, it is what it is and you got to have that, especially if you're a big man.",
+      "text_blocks": [],
+      "start_seconds": 516,
+      "end_seconds": 549,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Kevin Garnett on Anthony Edwards leadership: I saw clips of him getting on Rudy. You have to have that energy, especially if you are a big man.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Anthony Edwards",
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Garnett discusses Anthony Edwards showing leadership and holding Rudy Gobert accountable.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Kevin Garnett",
+      "timestamp": "10:03",
+      "summary_phrase": "Kevin Garnett on the prestige of being an NBA All-Star",
+      "names_mentioned": [
+        "Anthony Edwards"
+      ],
+      "excerpt": "To be on the biggest stage of the NBA and then be one of the, the jewels.",
+      "quote": "To be on the biggest stage of the NBA and then be one of the, the jewels, the light, you know, that they get to see, the five starters on each conference, right? And you're one of them. That's prestigious, you know, in the biggest stage that they celebrate basketball, you know, you're part of that. So that says a lot. I would tell Anthony Edwards in private to always embrace everything that comes to him because he's earned it.",
+      "text_blocks": [],
+      "start_seconds": 603,
+      "end_seconds": 634,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Being an All Star is prestigious. Kevin Garnett says he would tell Anthony Edwards to always embrace everything that comes his way because he has earned it.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Anthony Edwards"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Kevin Garnett talks about the prestige of being an NBA All-Star and advises Anthony Edwards to embrace the recognition.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Kevin Garnett",
+      "timestamp": "11:13",
+      "summary_phrase": "Kevin Garnett on the Timberwolves' growth and team continuity",
+      "names_mentioned": [],
+      "excerpt": "I just look for that duo to continue to grow, man.",
+      "quote": "I just look for that duo to continue to grow, man. I think them being out, watching how the team works without them, is a great thing. Now they can see what they actually implement themselves. The continuity, and guys having the confidence to take shots, guys knowing their shot, knowing their game, knowing that they haven't been in here, like this is, this is like, I wouldn't want it like this, but if you could have written it to be this way, this is perfect.",
+      "text_blocks": [],
+      "start_seconds": 673,
+      "end_seconds": 706,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kevin Garnett thinks it is a great thing for the Timberwolves to see how the team works without their stars. It builds continuity and confidence for the rest of the roster.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Garnett discusses the benefits of team continuity and growth while key players are sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Kevin Garnett",
+      "timestamp": "13:35",
+      "summary_phrase": "Kevin Garnett on Jaden McDaniels' versatility and defensive impact",
+      "names_mentioned": [
+        "Jaden McDaniels",
+        "Scotty Pippen"
+      ],
+      "excerpt": "We need to come up with like a Scotty Pippen award, man.",
+      "quote": "We need to come up with like a Scotty Pippen award, man. We need the players that have the very rarity to do multiple things, to guard, to be able to hit threes, to be able to run an offense, playmake, yeah, turn around, guard a guard, going in pick and roll, switch, guard the big, throw it to the big, guard the big in the post, get the rebound, start the break, like come on, like, bro need, bro need his own award, man.",
+      "text_blocks": [],
+      "start_seconds": 815,
+      "end_seconds": 848,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "We need a Scottie Pippen award for players who can do everything: guard, hit threes, run an offense, and switch onto bigs. Jaden McDaniels needs his own award says Kevin Garnett.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Garnett suggests a new award for versatile players like Jaden McDaniels who contribute in multiple facets of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Kevin Garnett",
+      "timestamp": "14:43",
+      "summary_phrase": "Kevin Garnett compares Jaden McDaniels to Scottie Pippen",
+      "names_mentioned": [
+        "Jaden McDaniels",
+        "Scotty Pippen"
+      ],
+      "excerpt": "He always plays with a certain fire, you know what I'm saying? Like, man, reminds me of a lot.",
+      "quote": "He always plays with a certain fire, you know what I'm saying? Like, man, reminds me of a lot of Scotty Pippen, bro. If you go back and watch Scotty, and I think he's a better scorer than what he puts on. I think he takes, I think he takes a backseat to those other two in some of the stars, and I think he focuses on, like, his main thing. But he can score the ball. I went back and watched him in high school and watched some of the stuff that's out there on him and really studying him, like, yeah, bro was nice.",
+      "text_blocks": [],
+      "start_seconds": 883,
+      "end_seconds": 924,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Jaden McDaniels reminds Kevin Garnett of Scottie Pippen. He thinks Jaden is a better scorer than people realize and is just starting to show what he can do.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels",
+          "Scottie Pippen"
+        ],
+        "teams": [
+          "MIN",
+          "CHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Garnett compares the playing style and intensity of Jaden McDaniels to Scottie Pippen.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Kevin Garnett",
+      "timestamp": "16:48",
+      "summary_phrase": "Kevin Garnett on the Timberwolves' championship potential",
+      "names_mentioned": [],
+      "excerpt": "Timberwolves can actually win this, straight up.",
+      "quote": "Timberwolves can actually win this, straight up. And it's all about how you believe. And when I watched them play, they all believe. Not one, not two, not Bones, not Melo, not Ant, like all of them, all of them. That's why, man, I'm watching it. I'm watching it, bro. Straight up. This is like a volcano just about to explode.",
+      "text_blocks": [],
+      "start_seconds": 1008,
+      "end_seconds": 1031,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 7,
+      "social_post": "Timberwolves can actually win this. Kevin Garnett says the whole team believes and they are like a volcano just about to explode.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bones Hyland",
+          "LaMelo Ball",
+          "Anthony Edwards"
+        ],
+        "teams": [
+          "MIN",
+          "LAC",
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Garnett expresses his belief that the current Timberwolves roster has the potential to win a championship.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "l-inyOwknxk",
+  "url": "https://www.youtube.com/watch?v=l-inyOwknxk",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-13T23:00:10Z",
+  "duration_seconds": 1071,
+  "processed_at": "2026-12-14T05:01:37Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false
+}

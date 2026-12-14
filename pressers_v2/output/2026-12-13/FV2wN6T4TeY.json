@@ -1,0 +1,183 @@
+{
+  "video_title": "Ja'Kobe Walter | Post Game at Thunder | December 13, 2026",
+  "speakers_seen": [
+    "Ja'Kobe Walter"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "00:08",
+      "summary_phrase": "Ja'Kobe Walter on defending Shai Gilgeous-Alexander's high-scoring performance",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "He averages 30 and he got to his average, so I'm not really happy about that.",
+      "quote": "No, not really because he averages 30 and he got to his average, so I'm not really happy about that. But I think we did a good job. Players like that, NDP caliber players, you can't really stop them from doing what they do, but you can make it tough on them and I think we made it tough. But he was efficient and he did what he needed to do, but no, I'm not satisfied.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ja Kobe Walter on defending Shai Gilgeous Alexander: I am not really happy about that. You cannot really stop players like that but you can make it tough on them and I think we made it tough but no I am not satisfied.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "TOR",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ja'Kobe Walter discusses his defensive effort against Shai Gilgeous-Alexander following the Raptors' game against the Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "01:00",
+      "summary_phrase": "Ja'Kobe Walter on maintaining readiness as a shooter alongside superstars",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander",
+        "Kawhi Leonard"
+      ],
+      "excerpt": "When they double off you, you got to be ready to spot up, pull over.",
+      "quote": "Of course. He's going to bring a lot of gravity on the court and as a shooter you got to be ready. When they double off you, you got to be ready to spot up, pull over. And then when Kawhi Leonard come back, it's going to be the same thing. A superstar players are going to create a lot of gravity, so shooters got to be ready.",
+      "text_blocks": [],
+      "start_seconds": 60,
+      "end_seconds": 86,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ja Kobe Walter on playing alongside stars like Kawhi Leonard: Superstar players are going to create a lot of gravity so shooters have to be ready.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kawhi Leonard"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ja'Kobe Walter explains how he prepares to play alongside superstar teammates like Kawhi Leonard.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "01:29",
+      "summary_phrase": "Ja'Kobe Walter on maintaining his role regardless of starting status",
+      "names_mentioned": [],
+      "excerpt": "The role doesn't change regardless, starting or coming off the bench.",
+      "quote": "The role doesn't change regardless, starting or coming off the bench. I think keeping that mindset helps me in the game, knowing that I'm still going to be out there guarding the best player, trying to play at a high level and just trying to create chaos. Shoot the shot when it's open, don't force anything, just trying to make winning plays. I think I can do that starting or coming off the bench.",
+      "text_blocks": [],
+      "start_seconds": 89,
+      "end_seconds": 117,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ja Kobe Walter says his role does not change whether he is starting or coming off the bench: I am still going to be out there guarding the best player trying to play at a high level and just trying to create chaos.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ja'Kobe Walter discusses maintaining his mindset and role regardless of whether he is in the starting lineup or coming off the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "02:32",
+      "summary_phrase": "Ja'Kobe Walter on the importance of rebounding in clutch moments",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "Rebounding was huge. They got a lot of tough rebounds, the one off the free throw.",
+      "quote": "Rebounding. I think rebounding was huge. They got a lot of tough rebounds, the one off the free throw, we can't let that happen. I let Shai Gilgeous-Alexander reject a screen one time, that's just focus and game plan. I think just minimizing those little things, but I think second half, the adjustments we made were pretty good. It was harder for Shai to get to what he wanted and I think with our rotations we were pretty good. They just started hitting shots and we were just a step late on some of them.",
+      "text_blocks": [],
+      "start_seconds": 152,
+      "end_seconds": 189,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ja Kobe Walter on the Raptors defensive struggles against OKC: Rebounding was huge. They got a lot of tough rebounds and we cannot let that happen.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "TOR",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ja'Kobe Walter analyzes the team's defensive performance and rebounding struggles against the Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "03:10",
+      "summary_phrase": "Ja'Kobe Walter on defending against mid-range scoring threats",
+      "names_mentioned": [],
+      "excerpt": "I just know that's scouting and watching the film that I know that he likes to do.",
+      "quote": "For sure, yeah. It definitely bothered me because I just know that's scouting and watching the film that I know that he likes to do. So I just got to have antennas up knowing that that's what he wants to do, get to his mid-range. You got to send it to the screen. You got to send it to the screen knowing that your teammate is coming from the other side. Just send it to him.",
+      "text_blocks": [],
+      "start_seconds": 190,
+      "end_seconds": 216,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ja Kobe Walter on defending mid range threats: You have to have antennas up knowing that is what he wants to do. You have to send it to the screen knowing that your teammate is coming from the other side.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "TOR",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ja'Kobe Walter explains his defensive strategy for limiting Shai Gilgeous-Alexander's mid-range scoring opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "FV2wN6T4TeY",
+  "url": "https://www.youtube.com/watch?v=FV2wN6T4TeY",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-14T00:42:59Z",
+  "duration_seconds": 216,
+  "processed_at": "2026-12-14T05:01:12Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false
+}

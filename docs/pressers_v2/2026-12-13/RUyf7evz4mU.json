@@ -1,0 +1,494 @@
+{
+  "video_title": "🎙️ Trey Murphy III & Jordan Poole on Joining the Brooklyn Nets | Introductory Press Conferences",
+  "speakers_seen": [
+    "Trey Murphy III",
+    "Jordan Poole"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Trey Murphy III",
+      "speakers": [],
+      "timestamp": "00:13",
+      "summary_phrase": "Trey Murphy III on his excitement joining the Brooklyn Nets",
+      "names_mentioned": [
+        "Jordi"
+      ],
+      "excerpt": "I am super grateful to be here and I really believe in what Jordi is building.",
+      "quote": "Everything is moving at warp speed and it is a lot of information. But I am super grateful to be here and I really believe in what Jordi is building right here. I just want to help and I want to be myself, but also help win more games.",
+      "verbatim_original_language": "",
+      "start_seconds": 13,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Trey Murphy III on joining the Nets: Everything is moving at warp speed and it is a lot of information. But I am super grateful to be here and I really believe in what Jordi is building right here.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Trey Murphy III discusses his initial reaction to joining the Brooklyn Nets during his introductory press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Poole",
+      "speakers": [],
+      "timestamp": "00:30",
+      "summary_phrase": "Jordan Poole on the quick transition to the Brooklyn Nets",
+      "names_mentioned": [
+        "Trey"
+      ],
+      "excerpt": "Part of the league, part of the business, a quick transition, everybody made it a seamless transition.",
+      "quote": "Part of the league, part of the business, a quick transition, everybody made it a seamless transition for myself. I cannot speak for Trey, but I think also the same. Just excited to come over here and play some good basketball, similar to what Trey said about Jordi trying to build a really good culture over here.",
+      "verbatim_original_language": "",
+      "start_seconds": 30,
+      "end_seconds": 52,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jordan Poole on his trade to Brooklyn: Just excited to come over here and play some good basketball, similar to what Trey said about Jordi trying to build a really good culture over here.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordan Poole comments on the quick transition process after being traded to the Brooklyn Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Poole",
+      "speakers": [],
+      "timestamp": "01:12",
+      "summary_phrase": "Jordan Poole on being traded to a team he just played",
+      "names_mentioned": [],
+      "excerpt": "I have been on teams where I had teammates that got traded to the same team.",
+      "quote": "For me personally, it is just a part of the business. I have been on teams where I had teammates that got traded to the same team that we played the night before or night of. So, I think we know what we signed up for when we got to the league.",
+      "verbatim_original_language": "",
+      "start_seconds": 72,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jordan Poole on the reality of NBA trades: I have been on teams where I had teammates that got traded to the same team that we played the night before or night of. So I think we know what we signed up for when we got to the league.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Jordan Poole reflects on the nature of being traded in the NBA during his introductory press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Trey Murphy III",
+      "speakers": [],
+      "timestamp": "01:34",
+      "summary_phrase": "Trey Murphy III on the shock of being traded to Brooklyn",
+      "names_mentioned": [],
+      "excerpt": "You never know when things like this happen and you uproot your life.",
+      "quote": "This is my first one, so a little different for me. At the time it was shock to an extent because you never know when things like this happen and you uproot your life and now you are living in Brooklyn. All I have is my road trip clothes that I was preparing for LA and Sac, so I have to get a coat soon as well.",
+      "verbatim_original_language": "",
+      "start_seconds": 94,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 8,
+      "social_post": "Trey Murphy III on the sudden trade to Brooklyn: All I have is my road trip clothes that I was preparing for LA and Sac, so I have to get a coat soon as well.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN",
+          "LAL",
+          "SAC"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Trey Murphy III describes the shock of being traded to Brooklyn while he was preparing for a road trip to Los Angeles and Sacramento.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Trey Murphy III",
+      "speakers": [],
+      "timestamp": "02:22",
+      "summary_phrase": "Trey Murphy III on the Brooklyn Nets organization and culture",
+      "names_mentioned": [],
+      "excerpt": "I have always heard really good things about the organization, how things are run, how they treat people.",
+      "quote": "I have always heard really good things about the organization, how things are run, how they treat their people. The guys here, it is a good group of guys, young guys. Once again, being one of the older guys now, it is cool seeing how mature these guys are and how seriously they take their craft.",
+      "verbatim_original_language": "",
+      "start_seconds": 142,
+      "end_seconds": 164,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Trey Murphy III on the Nets locker room: Being one of the older guys now, it is cool seeing how mature these guys are and how seriously they take their craft.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trey Murphy III shares his positive impressions of the Brooklyn Nets organization and his new teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Trey Murphy III",
+      "speakers": [],
+      "timestamp": "03:08",
+      "summary_phrase": "Trey Murphy III on Jordi's coaching style and expectations",
+      "names_mentioned": [
+        "Jordi",
+        "Sean"
+      ],
+      "excerpt": "Biggest thing he told me was just be yourself and play hard, keep it simple.",
+      "quote": "You can see his intensity, basically from the way he looks and also just like the way he carries himself. The biggest thing he told me was just be yourself and play hard, keep it simple, and we will figure this out as we go. He is not trying to put too many expectations on me, just wants me to play really hard and do the simple things well.",
+      "verbatim_original_language": "",
+      "start_seconds": 188,
+      "end_seconds": 215,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Trey Murphy III on Jordi Fernandez: The biggest thing he told me was just be yourself and play hard, keep it simple, and we will figure this out as we go.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jordi Fernandez"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Trey Murphy III discusses the coaching style and expectations set by head coach Jordi Fernandez.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Trey Murphy III",
+      "speakers": [],
+      "timestamp": "03:57",
+      "summary_phrase": "Trey Murphy III on playing with Michael Brown Jr.",
+      "names_mentioned": [
+        "Michael Brown Jr."
+      ],
+      "excerpt": "I saw him earlier on in his college career when he played against UNC, he hit 10 threes.",
+      "quote": "I saw him earlier on in his college career when he played against UNC, he hit 10 threes. Obviously that is going to pique my interest when somebody can hit 10 threes in a college game. Watching him then, I was always just like, he has that ability to be really good. He seems like he is moving, it is a pretty seamless transition for him. He has a really bright future.",
+      "verbatim_original_language": "",
+      "start_seconds": 237,
+      "end_seconds": 265,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Trey Murphy III on Michael Brown Jr: I saw him earlier on in his college career when he played against UNC, he hit 10 threes. Obviously that is going to pique my interest when somebody can hit 10 threes in a college game.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Michael Brown Jr."
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trey Murphy III praises the potential and future of his new teammate Michael Brown Jr.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Trey Murphy III",
+      "speakers": [],
+      "timestamp": "06:11",
+      "summary_phrase": "Trey Murphy III on trade speculation and staying focused",
+      "names_mentioned": [],
+      "excerpt": "When you are in the moment of those trade talks, I really try not to pay too much.",
+      "quote": "When you are in the moment of those trade talks, I really try not to pay too much attention to it because at the end of the day, I am just trying to be where my feet are. Now, I am here where my feet are, and I am just trying to live in the moment, get better each day, and continue to do that.",
+      "verbatim_original_language": "",
+      "start_seconds": 371,
+      "end_seconds": 396,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Trey Murphy III on trade rumors: When you are in the moment of those trade talks, I really try not to pay too much attention to it because at the end of the day, I am just trying to be where my feet are.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Trey Murphy III explains his approach to ignoring trade rumors and focusing on his current situation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Trey Murphy III",
+      "speakers": [
+        "Unidentified reporter",
+        "Trey Murphy III"
+      ],
+      "timestamp": "06:47",
+      "summary_phrase": "Trey Murphy III on the moment he found out about the trade",
+      "names_mentioned": [
+        "Saddiq Bey",
+        "Joe Dumars"
+      ],
+      "excerpt": "He said there might be something happening, but just stay close to your phone.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "After the game was over, my agent told me call him when he can. When you get those texts, you know it is kind of like, alright, what is about to happen?"
+        },
+        {
+          "speaker": "Trey Murphy III",
+          "text": "He said there might be something happening, but just stay close to your phone. When I was driving back, it was me, Saddiq Bey, and then my camera guy. I was playing music and then the music stops and I get my ringtone and it is Joe Dumars' name popping up on the car play and I am like, I already know what time it is."
+        }
+      ],
+      "reporter_split": true,
+      "start_seconds": 407,
+      "end_seconds": 445,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 9,
+      "social_post": "Trey Murphy III on finding out he was traded: I get my ringtone and it is Joe Dumars' name popping up on the car play and I am like, I already know what time it is.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Saddiq Bey",
+          "Joe Dumars"
+        ],
+        "teams": [
+          "BKN",
+          "DET"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Trey Murphy III recounts the moment he received the phone call from executive Joe Dumars confirming his trade.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Trey Murphy III",
+      "speakers": [],
+      "timestamp": "08:14",
+      "summary_phrase": "Trey Murphy III on reuniting with Mo Wagner",
+      "names_mentioned": [
+        "Mo Wagner",
+        "Danny",
+        "Juwan"
+      ],
+      "excerpt": "It is cool to be back on the team with Mo, just kind of pick up right where we left off.",
+      "quote": "It is cool to be back on the team with Mo, just kind of pick up right where we left off in terms of just like our relationship and joking and stuff. So it is cool. We got Danny who was also at Michigan and then obviously being around the legend Juwan, it is a pretty good circle of Michigan guys out here, so it is cool.",
+      "verbatim_original_language": "",
+      "start_seconds": 494,
+      "end_seconds": 520,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Trey Murphy III on the Michigan reunion in Brooklyn: It is cool to be back on the team with Mo, just kind of pick up right where we left off in terms of just like our relationship and joking and stuff.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mo Wagner",
+          "Danny",
+          "Juwan Howard"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trey Murphy III expresses excitement about reuniting with former Michigan players on the Brooklyn Nets roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Trey Murphy III",
+      "speakers": [],
+      "timestamp": "09:00",
+      "summary_phrase": "Trey Murphy III on adjusting to life in New York City",
+      "names_mentioned": [],
+      "excerpt": "I need more rest around Rex. I need a lot more.",
+      "quote": "I need more rest around Rex. I need a lot more. Obviously I have a chef, but I want to get out more and get to some good dinners. So if any of y'all want to recommend something for me, please, please do that. That is really the biggest thing. And also sightseeing, probably not right now, it is a little too cold. I have never lived in a cold weather climate, so this is going to be a great introduction to that.",
+      "verbatim_original_language": "",
+      "start_seconds": 540,
+      "end_seconds": 572,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 5,
+      "social_post": "Trey Murphy III on moving to NYC: I have never lived in a cold weather climate, so this is going to be a great introduction to that.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Trey Murphy III discusses his personal adjustment to living in the cold climate of New York City.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Jordan Poole",
+      "speakers": [],
+      "timestamp": "09:26",
+      "summary_phrase": "Jordan Poole on his experience playing in New York City",
+      "names_mentioned": [],
+      "excerpt": "I was in DC for a little bit, so we would play in New York quite often.",
+      "quote": "I was in DC for a little bit, so we would play in New York quite often. Over the two years I was there, we came a nice amount and it kind of just started to grow on me. So it is cool to be in a big market, a ton of things to do, obviously depending on what your preferences are. It will be cool to kind of be engaged with the city, but it is also cool to be back in a big market as well.",
+      "verbatim_original_language": "",
+      "start_seconds": 566,
+      "end_seconds": 600,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 3,
+      "social_post": "Jordan Poole on playing in New York: It is cool to be in a big market, a ton of things to do, obviously depending on what your preferences are.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Jordan Poole reflects on his experience playing in big markets like New York during his time with the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Jordan Poole",
+      "speakers": [],
+      "timestamp": "10:11",
+      "summary_phrase": "Jordan Poole on his mindset for his first game with the Nets",
+      "names_mentioned": [],
+      "excerpt": "Do the simple things, play hard, defend. This is main focus right now.",
+      "quote": "Do the simple things, play hard, defend. This is main focus right now and play off of that. Just be myself as well, not try to fit in and not impose my personality, my game into this team. They brought me here for a reason and it is for me to play my game, and so I am going to do that as well.",
+      "verbatim_original_language": "",
+      "start_seconds": 611,
+      "end_seconds": 636,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Poole on his role with the Nets: Just be myself as well, not try to fit in and not impose my personality, my game into this team. They brought me here for a reason and it is for me to play my game.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordan Poole outlines his mindset and focus for his first game as a member of the Brooklyn Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Trey Murphy III",
+      "speakers": [],
+      "timestamp": "10:35",
+      "summary_phrase": "Trey Murphy III on his goal to play winning basketball",
+      "names_mentioned": [
+        "Jordi"
+      ],
+      "excerpt": "Just come over and try to play winning basketball.",
+      "quote": "Just come over and try to play winning basketball. Obviously it is a lot of younger guys on the team, trying to teach whenever I can, I have the opportunity. Make an impact on the floor, obviously play really hard both ends of the floor. But I think the biggest thing is just trying to play the right way. It is all about building the culture over here and I think starting with Jordi, obviously if anything, front office all the way down.",
+      "verbatim_original_language": "",
+      "start_seconds": 635,
+      "end_seconds": 667,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Trey Murphy III on his goals in Brooklyn: Just come over and try to play winning basketball. I think the biggest thing is just trying to play the right way.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jordi Fernandez"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trey Murphy III discusses his goals for playing winning basketball and building culture with the Nets organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: introductory",
+  "format": "ytq-1",
+  "video_id": "RUyf7evz4mU",
+  "url": "https://www.youtube.com/watch?v=RUyf7evz4mU",
+  "channel_team": "Brooklyn Nets",
+  "published": "2026-12-13T21:22:46Z",
+  "duration_seconds": 667,
+  "processed_at": "2026-12-14T05:01:37Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false,
+  "third_party": true
+}

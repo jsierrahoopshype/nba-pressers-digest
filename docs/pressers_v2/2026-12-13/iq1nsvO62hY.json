@@ -1,0 +1,344 @@
+{
+  "video_title": "Mitch Johnson on Tobias Harris Making His Season Debut vs. LA Clippers",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:08",
+      "summary_phrase": "Tobias Harris's return and medical team's role in his preparation",
+      "names_mentioned": [
+        "Tobias Harris"
+      ],
+      "excerpt": "He's done a heck of a job, they've done a heck of a job, everybody",
+      "quote": "He's done a heck of a job, they've done a heck of a job, everybody in terms of his operation and getting him prepared to get going this season and we're very excited to have him back.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says the team is excited to have Tobias Harris back for his season debut after he put in a heck of a job getting prepared.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tobias Harris"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses Tobias Harris returning to the team after his preparation period.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:39",
+      "summary_phrase": "Tobias Harris's veteran experience and role on the team",
+      "names_mentioned": [
+        "Tobias Harris"
+      ],
+      "excerpt": "He's going to be able to fulfill a few different components that we're looking for",
+      "quote": "You're adding a veteran in this league who was the second leading scorer on the number one seed in the East, who's played in a lot of playoff games, has good size and versatility. He's played with a lot of really good other players and been a part of playoff teams. There's a lot there in terms of corporate knowledge of this league and what goes into winning and how to play a role and start in a role. I think he's going to be able to fulfill a few different components that we're looking for at different times.",
+      "text_blocks": [],
+      "start_seconds": 39,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on what Tobias Harris brings to the Spurs: He is a veteran who knows what goes into winning and can fulfill a few different components we are looking for.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tobias Harris"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains the value Tobias Harris brings to the team as a veteran.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:20",
+      "summary_phrase": "Managing hamstring injuries and team rotation adjustments",
+      "names_mentioned": [
+        "Stephon Castle",
+        "Dylan Windler",
+        "Jaylen Wells",
+        "Jacob Wiley",
+        "David Jones Garcia"
+      ],
+      "excerpt": "Hamstring strains are not day-to-day. It's just going to be a heck of an opportunity",
+      "quote": "Hamstring strains are not day-to-day. It's just going to be a heck of an opportunity for other guys to play. Obviously, the two guys that already play a lot will have more on their plate in different times in terms of Stephon Castle and Dylan Windler. But Jaylen Wells has been awesome when we've thrown him in there and we've got young guys in terms of Jacob Wiley and David Jones Garcia who have been training for a while for an opportunity if it arises and there's an opportunity that is in front of them now and excited to see how all of them attack it.",
+      "text_blocks": [],
+      "start_seconds": 80,
+      "end_seconds": 121,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "Mitch Johnson confirms hamstring strains are not day to day. With the current injuries, he says it is a heck of an opportunity for guys like Stephon Castle and Dylan Windler to step up.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephon Castle",
+          "Dylan Windler",
+          "Jaylen Wells",
+          "Jacob Wiley",
+          "David Jones Garcia"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson discusses how the team will manage rotation adjustments due to hamstring injuries.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:24",
+      "summary_phrase": "Dealing with attrition and maintaining team foundation",
+      "names_mentioned": [],
+      "excerpt": "When you get into that December, January, part of the schedule, attrition is attrition",
+      "quote": "When you get into that December, January, part of the schedule, attrition is attrition. We're not the only team going through it, so you just hope that you can learn more about your team. You hope that the things that you have put in place as a foundation for your team can help you get through any stretch of the season. That doesn't mean you're going to win every game or it's always going to be pretty, but you hope that you can have some type of reflection of what's been invested and committed to back in October and prior to that, regardless of who's on the court.",
+      "text_blocks": [],
+      "start_seconds": 144,
+      "end_seconds": 186,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on managing team attrition: You just hope that the things you have put in place as a foundation for your team can help you get through any stretch of the season.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the challenges of dealing with player attrition during the middle of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:34",
+      "summary_phrase": "Managing Tobias Harris's minutes and return to play",
+      "names_mentioned": [
+        "Tobias Harris"
+      ],
+      "excerpt": "He hasn't played a game in six plus months, I believe. He's not going to play 38 minutes",
+      "quote": "He hasn't played a game in six plus months, I believe. I don't know if I'm right on that, but yeah, he's not going to play 38 minutes tonight. We'll be mindful of that as we're mindful of bringing him back into this again. Tobias Harris, it will get some fan fare that he if he plays tonight. He's not back for tonight. We want Tobias Harris to be able to play through the season, which is a long season ahead, so we just need to be mindful like all of our other guys.",
+      "text_blocks": [],
+      "start_seconds": 214,
+      "end_seconds": 250,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Tobias Harris will not play 38 minutes in his return tonight. Mitch Johnson says they are being mindful of his workload as he returns from a six month layoff.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tobias Harris"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson explains that Tobias Harris will have a minutes restriction upon his return.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "04:30",
+      "summary_phrase": "The importance of accountability and maintaining team standards",
+      "names_mentioned": [],
+      "excerpt": "This league will humble you very quickly. My obligation is to hold people accountable",
+      "quote": "This league will humble you very quickly. So we will continue to discuss and preach, because the players can answer this too in terms of how we need to approach and attack every day. I think probably my obligation is to hold people accountable and remind us when we feel like we're not playing to our standard. The good thing is when we haven't, or when we won't, the league will humble us and reassure us that if you don't, you will get your butt kicked in this league.",
+      "text_blocks": [],
+      "start_seconds": 270,
+      "end_seconds": 304,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Mitch Johnson on maintaining team standards: This league will humble you very quickly. If you do not play to your standard you will get your butt kicked in this league.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses his responsibility to hold players accountable to team standards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mitch Johnson",
+      "timestamp": "05:25",
+      "summary_phrase": "Injury updates on Vic and Dylan",
+      "names_mentioned": [
+        "Vic",
+        "Dylan"
+      ],
+      "excerpt": "No update. It's close for all of them",
+      "quote": "No update. It's close for all of them. Like again, there's some of this stuff can be how you wake up today, how you're feeling right now and some of the stuff is a culmination of what we're walking out of or what we're walking into. So there's a lot of moving parts. The players always have a huge voice, our medical team is as good as anybody else as I think they're the best, but I don't want to disrespect someone else.",
+      "text_blocks": [],
+      "start_seconds": 325,
+      "end_seconds": 357,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "No update on Vic or Dylan. Mitch Johnson says there are a lot of moving parts regarding injury returns and the players always have a huge voice in the process.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson provides an update on the status of injured players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Mitch Johnson",
+      "timestamp": "06:12",
+      "summary_phrase": "Vic's development in throwing the ball off the backboard",
+      "names_mentioned": [
+        "Vic"
+      ],
+      "excerpt": "Maybe a reflection in terms of how his processing has slowed down",
+      "quote": "I think that it's in a way, and this is my opinion, but maybe a reflection in terms of how his processing has slowed down. He typically does not do it inappropriately, which is a pretty hard play to execute. So if you're throwing the ball off the backboard to yourself and being pretty successful at it, means there is, whether it's pattern recognition, there's a trigger you're seeing in terms of in the moment, but there's something happening in that where he is starting to feel this is an opportunity at this time.",
+      "text_blocks": [],
+      "start_seconds": 372,
+      "end_seconds": 408,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Mitch Johnson on Vic throwing the ball off the backboard to himself: It is a reflection of how his processing has slowed down. It is a pretty hard play to execute.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson analyzes a specific play style and the processing speed of a player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Mitch Johnson",
+      "timestamp": "08:06",
+      "summary_phrase": "Tobias Harris's hunger and observation of team operations",
+      "names_mentioned": [
+        "Tobias Harris"
+      ],
+      "excerpt": "You see a guy who's just hungry to get on the court with his teammates",
+      "quote": "One, I think what's on the surface level you see a guy who's just hungry to get on the court with his teammates. Really, really passionate about trying to get into the bunker and start fighting with his guys because he's been around quite a bit and really excited to be here. You know, I do think hopefully the optimistic side of me is he's also been able to observe and evaluate our environment, our operation, our people, all of us, not just his teammates, the whole thing now for a few months.",
+      "text_blocks": [],
+      "start_seconds": 486,
+      "end_seconds": 522,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Mitch Johnson says Tobias Harris is hungry to get on the court and start fighting with his teammates after observing the team operation for a few months.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tobias Harris"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson describes Tobias Harris's eagerness to play and his observations of the team environment.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Mitch Johnson",
+      "timestamp": "09:17",
+      "summary_phrase": "The impact of team depth and player readiness",
+      "names_mentioned": [
+        "Jordan",
+        "Julian",
+        "Carter"
+      ],
+      "excerpt": "Sometimes as a coach you have to say things and you really don't know",
+      "quote": "Sometimes as a coach you have to say things and you really don't know if it's going to play out that way. There's some faithful direction you give at times and I do think it's good for the program when they get those opportunities. We've talked about this, some of us in this room who are around consistently just about guys are going to play in the next few weeks. Whether it goes well or not for them, it will serve them well, hopefully will serve us well.",
+      "text_blocks": [],
+      "start_seconds": 557,
+      "end_seconds": 591,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the upcoming stretch for the Spurs: It is good for the program when young guys get these opportunities. Whether it goes well or not it will serve them well.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on the importance of giving young players opportunities to play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "iq1nsvO62hY",
+  "url": "https://www.youtube.com/watch?v=iq1nsvO62hY",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-13T23:40:32Z",
+  "duration_seconds": 629,
+  "processed_at": "2026-12-14T05:01:28Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false
+}

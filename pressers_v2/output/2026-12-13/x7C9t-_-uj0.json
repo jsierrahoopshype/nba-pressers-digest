@@ -1,0 +1,207 @@
+{
+  "video_title": "Houston Rockets: Ime Udoka talks loss to Bulls",
+  "speakers_seen": [
+    "Ime Udoka"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:02",
+      "summary_phrase": "Ime Udoka on Houston's poor shooting and defensive lapses",
+      "names_mentioned": [
+        "Jones",
+        "Hawkins"
+      ],
+      "excerpt": "we're not going to shoot that poorly, but you still can guard",
+      "quote": "It's part of it. They make 15, we make five, getting a bunch of great looks. We only had one at halftime and I think our men hit two late, so it wasn't like we caught fire in the second half. Yeah, we're not going to shoot that poorly, but you still can guard and I think Jones and Hawkins and some guys that should not beat us consistently did.",
+      "text_blocks": [],
+      "start_seconds": 2,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Ime Udoka says the Rockets cannot rely solely on shooting to win games. He noted that even when shots are not falling, the team must be able to guard one on one and communicate better on switches.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Ime Udoka discusses the team's poor three-point shooting performance and defensive lapses during a loss to the Chicago Bulls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:30",
+      "summary_phrase": "Ime Udoka on relying on both ends when shots aren't falling",
+      "names_mentioned": [],
+      "excerpt": "you have to rely on both ends when the shots aren't falling",
+      "quote": "You have to rely on both ends when the shots aren't falling. We still had 32 assists, which is surprising, the amount of open threes we missed. Got more shots and more points in the paint, 27 points off their 20 turnovers, so a lot of good things as far as that, but just the one-on-one defense and the communication on switching wasn't on point.",
+      "text_blocks": [],
+      "start_seconds": 30,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Despite the loss, Ime Udoka pointed to the 32 assists and 27 points off turnovers as positives. He emphasized that the team still needs to improve their defensive communication and one on one coverage.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka explains that the team needs to maintain defensive intensity and communication when their shots are not falling.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:55",
+      "summary_phrase": "Ime Udoka on Boban Marjanovic's playing time",
+      "names_mentioned": [
+        "Boban Marjanovic"
+      ],
+      "excerpt": "we're holding him out for the back-to-back tomorrow",
+      "quote": "We're holding him out for the back-to-back tomorrow.",
+      "text_blocks": [],
+      "start_seconds": 55,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ime Udoka confirms Boban Marjanovic is being held out of tonight's game to prepare for the back to back tomorrow.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Boban Marjanovic"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka explains that Boban Marjanovic is being held out of the game to manage his workload for the upcoming back-to-back schedule.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ime Udoka",
+      "timestamp": "01:10",
+      "summary_phrase": "Ime Udoka on Houston's missed three-point attempts",
+      "names_mentioned": [
+        "Marcus",
+        "Kevin",
+        "Fred"
+      ],
+      "excerpt": "30-point discrepancy is hard to overcome from three specifically",
+      "quote": "A lot of wide open ones, a lot of in-and-outs. You kind of laugh at it in the first half when Marcus finally hits one and you're down two at halftime, knowing you shot that poorly. Kevin hit one and Fred hit one in the second half, but didn't get much better and they continued to make theirs. A 30-point discrepancy is hard to overcome from three specifically, so like I say, guard one-on-one better.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ime Udoka on the Rockets shooting struggles against the Bulls. He noted a 30 point discrepancy from three point range is difficult to overcome and reiterated the need for better individual defense.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Marcus Smart",
+          "Kevin Porter Jr.",
+          "Fred VanVleet"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka reflects on the team's inability to overcome a significant three-point shooting discrepancy against the Bulls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ime Udoka",
+      "timestamp": "01:47",
+      "summary_phrase": "Ime Udoka on Houston's defensive consistency",
+      "names_mentioned": [],
+      "excerpt": "we've had some ups and downs and gave up some big games",
+      "quote": "We've had some ups and downs and gave up some big games and we'll get it back to around five, six, seven and then have a slip up. But 115 is not terrible. If we gave up 130 plus a few times this year, it's just how they got it more so than anything and our lack of communication on the reads and the late switches.",
+      "text_blocks": [],
+      "start_seconds": 107,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ime Udoka says he is not concerned with the total points allowed but rather how they were given up. He cited a lack of communication on reads and late switches as the primary defensive issues.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka addresses the team's defensive inconsistency and communication issues throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ime Udoka",
+      "timestamp": "02:24",
+      "summary_phrase": "Ime Udoka on flushing the loss and preparing for the next game",
+      "names_mentioned": [],
+      "excerpt": "I'm never going to criticize open shots and good looks that we had",
+      "quote": "It's kind of flushed this one and another opportunity tomorrow. Didn't play our best tonight, didn't shoot our best. I'm never going to criticize open shots and good looks that we had. You want to take those. On an off night, you just have to defend at the level that we can. That's the part that is a little more concerning is our lack of one-on-one defense.",
+      "text_blocks": [],
+      "start_seconds": 144,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ime Udoka says the team is flushing the loss to the Bulls and focusing on the next opportunity. He added that he will never criticize players for taking open shots that they are capable of making.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka emphasizes the need to move on from the loss and focus on defensive execution for the next game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "x7C9t-_-uj0",
+  "url": "https://www.youtube.com/watch?v=x7C9t-_-uj0",
+  "channel_team": "Houston Rockets",
+  "published": "2026-12-14T01:37:43Z",
+  "duration_seconds": 177,
+  "processed_at": "2026-12-14T05:00:48Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,199 @@
+{
+  "video_title": "Michael Porter Jr. 1-on-1 interview w/ Andrew Lopez | New Orleans Pelicans",
+  "speakers_seen": [
+    "Andrew Lopez",
+    "Michael Porter Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Michael Porter Jr.",
+      "timestamp": "00:13",
+      "summary_phrase": "Michael Porter Jr. on the process of building team chemistry",
+      "names_mentioned": [],
+      "excerpt": "no team develops chemistry overnight. I've experienced that multiple times in my career.",
+      "quote": "It is definitely going to be a process, no team develops chemistry overnight. I've experienced that multiple times in my career. In Denver, it took a while to develop the chemistry that we needed to win a championship. In Brooklyn, we were at the point of the season where we were stringing some wins together and getting some chemistry before this trade happened. Here, it is going to take some time, but I think just absorbing as much as I can as quickly as I can, and being on the court with guys that know how to play basketball, is going to help.",
+      "verbatim_original_language": "",
+      "start_seconds": 13,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Michael Porter Jr says building chemistry with the Pelicans will be a process. He notes that it took time in Denver to build the chemistry needed to win a championship and expects the same here.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "DEN",
+          "BKN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Michael Porter Jr. discusses the process of building team chemistry after his recent trade to the New Orleans Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Michael Porter Jr.",
+      "timestamp": "00:41",
+      "summary_phrase": "Michael Porter Jr. on the Pelicans' roster and playing with Zion Williamson",
+      "names_mentioned": [
+        "Zion Williamson",
+        "Jeremiah Robinson-Earl",
+        "Jalen Wilson"
+      ],
+      "excerpt": "Zion, he's a force out there but he also can facilitate, he can draw a crowd.",
+      "quote": "Being on the court with guys that know how to play basketball, and a lot of these guys on this team do. Zion, he's a force out there but he also can facilitate, he can draw a crowd. Jeremiah, the point guard position is good. Jalen, great. And then obviously they got their really athletic big men. The group I was out there with today, it's exciting. There's a lot of pieces coming off the bench as well. For me, it's just throwing myself into it and being as positive as I can and trying to learn as much as I can.",
+      "verbatim_original_language": "",
+      "start_seconds": 41,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Michael Porter Jr is excited about his new teammates in New Orleans. He says playing with Zion Williamson and the rest of the group is exciting and he is focused on learning as much as he can.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson",
+          "Jeremiah Robinson-Earl",
+          "Jalen Crutcher"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Michael Porter Jr. shares his initial impressions of playing with his new teammates on the Pelicans roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Michael Porter Jr.",
+      "timestamp": "01:10",
+      "summary_phrase": "Michael Porter Jr. on the opportunity to play alongside Zion Williamson",
+      "names_mentioned": [
+        "Jalen Wilson",
+        "Zion Williamson",
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "it's kind of like Giannis. You got to load up to Zion so so aggressively.",
+      "quote": "I'm excited to see it day in day out, seeing what he can do. He is a one of a kind unique player in this league with the force he can put on the rim and get downhill. It will be exciting. It's kind of like Giannis. You got to load up to Zion so so aggressively. So for me out there with him, spacing the floor, if we can develop some of that chemistry, it can be beneficial for both of us.",
+      "verbatim_original_language": "",
+      "start_seconds": 70,
+      "end_seconds": 102,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Michael Porter Jr compares playing with Zion Williamson to playing with Giannis. He says you have to load up so aggressively on Zion that it should create great spacing opportunities for him on the floor.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson",
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "NOP",
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Michael Porter Jr. explains the benefits of playing alongside Zion Williamson and compares his gravity to Giannis Antetokounmpo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Michael Porter Jr.",
+      "timestamp": "01:46",
+      "summary_phrase": "Michael Porter Jr. on the versatility of teammate Terance Mann",
+      "names_mentioned": [
+        "Terance Mann"
+      ],
+      "excerpt": "Terance Mann is one of the best teammates I've ever had in my life.",
+      "quote": "Terance Mann is one of the best teammates I've ever had in my life. When I heard that I might be getting dealt, I was praying to play with a guy that Terance was in the package with me, because he's not only a winning player, but he's a great teammate, he's a great friend, a positive guy. On the basketball court, he's a Swiss Army knife. He can play one through four on the court. He can guard one through five. He didn't get the opportunity in Brooklyn that he probably deserved, and that's because obviously over there there's a lot of young guys that they were giving the opportunity to, but over here we're trying to win, and Terance can help that in a big way for sure. I'm a big fan of his.",
+      "verbatim_original_language": "",
+      "start_seconds": 106,
+      "end_seconds": 158,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Michael Porter Jr calls Terance Mann one of the best teammates he has ever had. He describes Mann as a Swiss Army knife who can guard one through five and says he is a big fan of his game.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Terance Mann"
+        ],
+        "teams": [
+          "NOP",
+          "BKN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Michael Porter Jr. praises the versatility and character of his teammate Terance Mann following their trade to New Orleans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Michael Porter Jr.",
+      "timestamp": "02:32",
+      "summary_phrase": "Michael Porter Jr. on the veteran leadership of DeAndre Jordan",
+      "names_mentioned": [
+        "DeAndre Jordan"
+      ],
+      "excerpt": "he's probably the best vet in the history of the history of the sport.",
+      "quote": "I think he's the best vet, he's probably the best vet in the history of the history of the sport. He's just so consistent as a person, and even in his work ethic. You can learn so much from him and the way he's approached his body and taking care of himself to be able to do what he can do. To jump the way he can still jump, take care of his body the way he does, he's been one of my all-time teammates as well.",
+      "verbatim_original_language": "",
+      "start_seconds": 152,
+      "end_seconds": 182,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Michael Porter Jr calls DeAndre Jordan the best vet in the history of the sport. He credits Jordan for his consistency and the way he takes care of his body to stay effective.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "DeAndre Jordan"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Michael Porter Jr. highlights the veteran leadership and work ethic of DeAndre Jordan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "oFtEtj878t0",
+  "url": "https://www.youtube.com/watch?v=oFtEtj878t0",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-13T16:54:31Z",
+  "duration_seconds": 182,
+  "processed_at": "2026-12-14T05:01:47Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false
+}

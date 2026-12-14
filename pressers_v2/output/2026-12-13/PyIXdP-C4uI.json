@@ -1,0 +1,228 @@
+{
+  "video_title": "Bennett Stirtz on Continued Growth | Postgame Media | December 13, 2026",
+  "speakers_seen": [
+    "Bennett Stirtz"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "00:14",
+      "summary_phrase": "Bennett Stirtz on handling double teams and finding open teammates",
+      "names_mentioned": [],
+      "excerpt": "Obviously they double-shade, triple-shade a lot, so there's going to be openings for me and other guys.",
+      "quote": "I think part of it is just basketball IQ from different guys. Obviously they double-shade, triple-shade a lot, so there's going to be openings for me and other guys, and it's just having the confidence to step up and take the shots.",
+      "verbatim_original_language": "",
+      "start_seconds": 14,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bennett Stirtz on handling defensive pressure and double teams: I think part of it is just basketball IQ from different guys. Obviously they double-shade, triple-shade a lot, so there's going to be openings for me and other guys.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Bennett Stirtz discusses how he handles defensive double teams and finding open teammates during a postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "00:43",
+      "summary_phrase": "Bennett Stirtz on the team's defensive focus on ball pressure",
+      "names_mentioned": [],
+      "excerpt": "The main thing is just like ball pressure, ball pressure, ball pressure and making the other team uncomfortable.",
+      "quote": "The main thing is just like ball pressure, ball pressure, ball pressure and making the other team uncomfortable, even in just like post-entry passes, so I think that's the main thing.",
+      "verbatim_original_language": "",
+      "start_seconds": 43,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Bennett Stirtz on the Thunder defensive identity: The main thing is just ball pressure, ball pressure, ball pressure and making the other team uncomfortable, even in just post-entry passes.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Bennett Stirtz explains the team's defensive focus on applying ball pressure to make opponents uncomfortable.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "01:10",
+      "summary_phrase": "Bennett Stirtz on his competitive chemistry with his teammates",
+      "names_mentioned": [],
+      "excerpt": "It's cool to just have a guy on your side that, you know, you're going to go to war with.",
+      "quote": "I think that's the first time I heard someone trash talk after two made free throws, that was pretty funny. But love his energy, hated playing against him in college, so I already knew that he already had that competitive-ness before even meeting him together as teammates, but it's cool to just have a guy on your side that, you know, you're going to go to war with.",
+      "verbatim_original_language": "",
+      "start_seconds": 70,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 8,
+      "social_post": "Bennett Stirtz on his teammate: I think that's the first time I heard someone trash talk after two made free throws, that was pretty funny. But love his energy, it is cool to have a guy on your side that you are going to go to war with.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bennett Stirtz reflects on the competitive energy of a teammate he previously played against in college.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "01:38",
+      "summary_phrase": "Bennett Stirtz on teammates and coaches encouraging him to shoot",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "Literally everyone on the team just telling me to shoot it.",
+      "quote": "Shai, AC, literally everyone on the team just telling me to shoot it. In film, all the coaches telling me to shoot it more and it just makes it easy to whenever the shot's going up. And I'm mad at myself tonight, I had some shots I probably should have taken that I passed up, so I'm still working on it, still work in progress, but the other guys on the team telling me it's okay, keep shooting it, helps a lot.",
+      "verbatim_original_language": "",
+      "start_seconds": 98,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Bennett Stirtz says Shai and AC are constantly pushing him to be more aggressive: Shai, AC, literally everyone on the team just telling me to shoot it. In film, all the coaches telling me to shoot it more.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates",
+          "coaching decisions"
+        ],
+        "context": "Bennett Stirtz shares how Shai Gilgeous-Alexander and the coaching staff encourage him to be more aggressive with his shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "02:14",
+      "summary_phrase": "Bennett Stirtz on developing chemistry with teammates since training camp",
+      "names_mentioned": [],
+      "excerpt": "Me knowing what he wants and him knowing what I want, I think over time it's going to get better.",
+      "quote": "I think just me knowing what he wants and him knowing what I want, I think over time it's going to get better and that's just the way it is.",
+      "verbatim_original_language": "",
+      "start_seconds": 134,
+      "end_seconds": 146,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Bennett Stirtz on building chemistry with his teammates: I think just me knowing what he wants and him knowing what I want, I think over time it's going to get better and that's just the way it is.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bennett Stirtz discusses the process of building on-court chemistry with his teammates since training camp.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "02:36",
+      "summary_phrase": "Bennett Stirtz on his transition to playing off the ball",
+      "names_mentioned": [],
+      "excerpt": "Ups and downs, but getting used to it, whatever the team needs for me, willing to do it.",
+      "quote": "Ups and downs, but getting used to it, whatever the team needs for me, willing to do it.",
+      "verbatim_original_language": "",
+      "start_seconds": 156,
+      "end_seconds": 163,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Bennett Stirtz on his transition to playing off the ball: Ups and downs, but getting used to it, whatever the team needs for me, willing to do it.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Bennett Stirtz describes his ongoing transition to playing off the ball for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "02:56",
+      "summary_phrase": "Bennett Stirtz on his jump shot becoming a threat",
+      "names_mentioned": [],
+      "excerpt": "I think it's becoming a threat and teams are starting to realize that, so it's opening up the paint.",
+      "quote": "I think it's becoming a threat and teams are starting to realize that, so it's opening up the paint a little bit for me.",
+      "verbatim_original_language": "",
+      "start_seconds": 176,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Bennett Stirtz feels his jump shot is becoming a legitimate threat: I think it's becoming a threat and teams are starting to realize that, so it's opening up the paint a little bit for me.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Bennett Stirtz notes that his jump shot is becoming a threat that helps open up the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "PyIXdP-C4uI",
+  "url": "https://www.youtube.com/watch?v=PyIXdP-C4uI",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-14T01:37:32Z",
+  "duration_seconds": 189,
+  "processed_at": "2026-12-14T05:00:57Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false
+}

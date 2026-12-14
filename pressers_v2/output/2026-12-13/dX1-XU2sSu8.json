@@ -1,0 +1,213 @@
+{
+  "video_title": "Mike Woodson proud of how Kings responded in latest win | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:03",
+      "summary_phrase": "Keegan Murray's ankle injury status and recovery outlook",
+      "names_mentioned": [
+        "Keegan Murray"
+      ],
+      "excerpt": "Let's hope it's not long-term, because he's a big piece to the puzzle.",
+      "quote": "Let's hope it's not long-term, because he's a big piece to the puzzle. I finally got him, he's back playing pretty good basketball for us the last two games, so he has some soreness and couldn't go, so it's next man up. We've got to have a high look at it.",
+      "verbatim_original_language": "",
+      "start_seconds": 3,
+      "end_seconds": 23,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Mike Woodson says Keegan Murray is dealing with ankle soreness and the team is hoping it is not a long term injury. He called Murray a big piece to the puzzle for the Kings.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keegan Murray"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Head coach Mike Woodson provides an update on Keegan Murray's status following his ankle injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:27",
+      "summary_phrase": "Zach LaVine's return to the lineup and rotation adjustments",
+      "names_mentioned": [
+        "Zach LaVine"
+      ],
+      "excerpt": "Zach will start. We're still trying to figure out the rest of the starters.",
+      "quote": "Zach will start. We're still trying to figure out the rest of the starters to go along with that, but it's good to have him back and you just got to get him fitted back in the fold and see if we can keep this thing going.",
+      "verbatim_original_language": "",
+      "start_seconds": 27,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Zach LaVine will return to the starting lineup for the Kings. Mike Woodson says the team is still working to figure out the rest of the starting rotation as they integrate him back into the fold.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach LaVine"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson announces that Zach LaVine will return to the starting lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:50",
+      "summary_phrase": "Kings' intentional strategy to increase pace and fast-break scoring",
+      "names_mentioned": [],
+      "excerpt": "We're trying to pick the pace up. Everybody says in this league they want to run.",
+      "quote": "We're trying to pick the pace up. Everybody says in this league they want to run and fast break and get easy buckets, but you've got to condition yourself to do that and want to do it. I thought the last two games, especially the last game, we had 26 points in fast-break points, and we're just trying to get the ball up where we don't have to live in the half-court setting that much.",
+      "verbatim_original_language": "",
+      "start_seconds": 50,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson says the Kings are making a conscious effort to pick up the pace and get more easy buckets in transition to avoid living in a half court setting.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the team's strategic goal to increase their pace and fast-break scoring.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:28",
+      "summary_phrase": "Defensive challenges posed by Zion Williamson and Norman Powell",
+      "names_mentioned": [
+        "Zion Williamson",
+        "Norman Powell"
+      ],
+      "excerpt": "Zion's a problem. He's kind of had his way with us, so we really got to lock in.",
+      "quote": "Zion's a problem. He's kind of had his way with us, so we really got to lock in on him today. They also brought Norman Powell over, who's an excellent player that can make shots, and they're still talented. I think every test for us is a major test when we go out and play because there's no gimmies in this league by any means.",
+      "verbatim_original_language": "",
+      "start_seconds": 88,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Mike Woodson calls Zion Williamson a problem and says the Kings must lock in defensively to contain him and Norman Powell. He added that there are no gimmies in this league.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson",
+          "Norman Powell"
+        ],
+        "teams": [
+          "SAC",
+          "NOP",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson addresses the defensive challenges posed by Zion Williamson and Norman Powell ahead of an upcoming game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:33",
+      "summary_phrase": "Building a team identity through defensive consistency and rebounding",
+      "names_mentioned": [],
+      "excerpt": "Any team that's good pretty much starts on the defensive end.",
+      "quote": "Any team that's good pretty much starts on the defensive end. And if your defense is tight and you rebound the ball at a pretty high clip, you're going to be in pretty much every game you play. Offense comes and goes, I've said that over my career, but if your defense is solid and you rebound, it puts you in position every night to be in a game.",
+      "verbatim_original_language": "",
+      "start_seconds": 153,
+      "end_seconds": 180,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson emphasizes that team success starts on the defensive end. He says offense comes and goes but solid defense and rebounding put the team in position to win every night.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson explains his philosophy on building team identity through defensive consistency and rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mike Woodson",
+      "timestamp": "04:13",
+      "summary_phrase": "Kings' resilience in the fourth quarter against Minnesota",
+      "names_mentioned": [],
+      "excerpt": "The fact that we didn't quit. We've been in this situation quite often this season.",
+      "quote": "The fact that we didn't quit. We've been in this situation quite often this season where teams punch us in the mouth and then we go the other way, and that didn't happen the other night. We fought back and I praised our guys after the game for that because they could have easily shut it down and said let's get ready for New Orleans, but they didn't, and that's a good sign.",
+      "verbatim_original_language": "",
+      "start_seconds": 253,
+      "end_seconds": 281,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Mike Woodson praised his team for their resilience against Minnesota. He noted that the group did not quit after getting punched in the mouth which he says is a good sign for the team.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "MIN",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Mike Woodson praises his team for their resilience during a recent fourth-quarter comeback against Minnesota.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "dX1-XU2sSu8",
+  "url": "https://www.youtube.com/watch?v=dX1-XU2sSu8",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-14T01:06:05Z",
+  "duration_seconds": 292,
+  "processed_at": "2026-12-14T05:01:01Z",
+  "run_id": "2026-12-14T0500Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
