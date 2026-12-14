@@ -32,7 +32,19 @@ Deuce Mason: "I think the other thing tonight is **Domantas Sabonis**. We are ta
 
 From: [Darius Acuff Jr.‘s 36 points not enough in Kings’ loss to Pels \| NBC Sports California](https://www.youtube.com/watch?v=XA8b2alUMu4) · *Sacramento Kings*
 
-**4. Morgan Ragan — "You rely on Domantas Sabonis for so many different things. So then when you take him out." — Kings rely too heavily on Domantas Sabonis for team identity** [02:22](https://www.youtube.com/watch?v=XA8b2alUMu4&t=142s)
+**4. Bryce McGowens — "He's different, special talent of course. His shot making ability is top notch." — Bryce McGowens on the impact of MPJ's debut** [01:23](https://www.youtube.com/watch?v=QNtyyKJfrqw&t=83s)
+
+**Unidentified reporter:** "First game for **MPJ**, what did you see from him out there tonight?"
+
+**Bryce McGowens:** "He's different, special talent of course. His shot making ability is top notch and bringing that to the table. He did an amazing job in his first game here and of course we have to get acclimated with him, he has to get acclimated with us, but for this being his first game, he's nice."
+
+[https://www.youtube.com/watch?v=QNtyyKJfrqw&t=83s](https://www.youtube.com/watch?v=QNtyyKJfrqw&t=83s)
+
+From: [Bryce McGowens \| Pelicans vs. Kings Postgame Interview 12/13/2026](https://www.youtube.com/watch?v=QNtyyKJfrqw) · *New Orleans Pelicans*
+
+<small>[Clip it](presserclips://clip?v=QNtyyKJfrqw&t=83&q=1) · [Send to Slack](presserclips://clip?v=QNtyyKJfrqw&t=83&q=1&slack=1)</small>
+
+**5. Morgan Ragan — "You rely on Domantas Sabonis for so many different things. So then when you take him out." — Kings rely too heavily on Domantas Sabonis for team identity** [02:22](https://www.youtube.com/watch?v=XA8b2alUMu4&t=142s)
 
 Morgan Ragan: "We talk about a team in the Sacramento Kings that are searching for some sort of identity, some sort of flow. And when he is in that starting lineup, he is going to be playing a lot of minutes night in and night out. You rely on **Domantas Sabonis** for so many different things. So then when you take him out of the picture sometimes, especially going up with a matchup against some other bigs that you need him out there, that you would need to rely on him for, and he is not available, yeah, it is really tough."
 
@@ -40,7 +52,7 @@ Morgan Ragan: "We talk about a team in the Sacramento Kings that are searching f
 
 From: [Darius Acuff Jr.‘s 36 points not enough in Kings’ loss to Pels \| NBC Sports California](https://www.youtube.com/watch?v=XA8b2alUMu4) · *Sacramento Kings*
 
-**5. Michael Porter Jr. — "He is so, you got to load up to him. And you also got to load up to me." — Michael Porter Jr. on playing alongside a star teammate** [00:38](https://www.youtube.com/watch?v=ly-VHlOhNV0&t=38s)
+**6. Michael Porter Jr. — "He is so, you got to load up to him. And you also got to load up to me." — Michael Porter Jr. on playing alongside a star teammate** [00:38](https://www.youtube.com/watch?v=ly-VHlOhNV0&t=38s)
 
 Michael Porter Jr.: "He is so, you got to load up to him. And you also got to load up to me. You can't really leave me on the perimeter, so I think our games complement each other. He also passes very well, so I am looking forward to playing with him."
 
@@ -50,7 +62,7 @@ From: [Michael Porter Jr.'s on-court interview after Pelicans' win vs. Sacrament
 
 <small>[Clip it](presserclips://clip?v=ly-VHlOhNV0&t=38&q=2) · [Send to Slack](presserclips://clip?v=ly-VHlOhNV0&t=38&q=2&slack=1)</small>
 
-**6. Ja'Kobi Gillespie — "getting big fella the ball and daring them to help, honestly I think that's what the plan was" — Ja'Kobi Gillespie on his role in the team's defensive and offensive success** [01:22](https://www.youtube.com/watch?v=ENveqonsLlc&t=82s)
+**7. Ja'Kobi Gillespie — "getting big fella the ball and daring them to help, honestly I think that's what the plan was" — Ja'Kobi Gillespie on his role in the team's defensive and offensive success** [01:22](https://www.youtube.com/watch?v=ENveqonsLlc&t=82s)
 
 Ja'Kobi Gillespie: "Getting big fella the ball and daring them to help, honestly I think that's what the plan was and they weren't helping once I hit some. So, sticking with that for sure. And then they were trying to get me in every action defensively, so just trying to hold my own and be able to interrupt when I can."
 
@@ -60,13 +72,69 @@ From: [Ja'Kobi Gillespie on His Season-High 17 PTS in Comeback Win vs. Clippers]
 
 <small>[Clip it](presserclips://clip?v=ENveqonsLlc&t=82&q=3) · [Send to Slack](presserclips://clip?v=ENveqonsLlc&t=82&q=3&slack=1)</small>
 
-**7. Zach LaVine — "Woody has a whole different coaching style, he reminds me of my old school coaches I had" — Zach LaVine on Mike Woodson's coaching style and team discipline** [13:20](https://www.youtube.com/watch?v=S5W40JOVI5s&t=800s)
+**8. Zach LaVine — "Woody has a whole different coaching style, he reminds me of my old school coaches I had" — Zach LaVine on Mike Woodson's coaching style and team discipline** [13:20](https://www.youtube.com/watch?v=S5W40JOVI5s&t=800s)
 
 Zach LaVine: "**Woody** has a whole different coaching style, he reminds me of my old school coaches I had back my first two, three years in the NBA and I am used to that. He is very detailed and guys are locking in and you have to be with with the coach like that and I think it is good for us."
 
 [https://www.youtube.com/watch?v=S5W40JOVI5s&t=800s](https://www.youtube.com/watch?v=S5W40JOVI5s&t=800s)
 
 From: [Mike Woodson, Kings players recap loss to Pelicans \| NBC Sports California](https://www.youtube.com/watch?v=S5W40JOVI5s) · *Sacramento Kings*
+
+---
+
+## Post Game Press Conference l J.B. Bickerstaff l Pistons vs  Pacers   12.13.26 #NBA — *Detroit Pistons*
+
+Source: [https://www.youtube.com/watch?v=1gsr9uKzMfQ](https://www.youtube.com/watch?v=1gsr9uKzMfQ)
+
+_Speakers identified: J.B. Bickerstaff_
+
+**1. J.B. Bickerstaff — "we didn't do the things necessary to play our best basketball" — J.B. Bickerstaff on Pistons' lack of execution against Pacers** [00:05](https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=5s)
+
+J.B. Bickerstaff: "It was us. It was simple. We didn't do the things necessary to play our best basketball. And the things that impact winning at a high level that we have to do for 48 minutes, we just didn't do enough of it tonight. So we got no one but ourselves to blame for it. We just didn't play our best basketball tonight."
+
+[https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=5s](https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=5s)
+
+<small>[Clip it](presserclips://clip?v=1gsr9uKzMfQ&t=5&q=1) · [Send to Slack](presserclips://clip?v=1gsr9uKzMfQ&t=5&q=1&slack=1)</small>
+
+**2. J.B. Bickerstaff — "the attention to details, the things that we thrive in and when we're at our best" — J.B. Bickerstaff on Zubac's size impact and Pistons' defensive focus** [00:33](https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=33s)
+
+J.B. Bickerstaff: "He is big, the size impacted us, but that wasn't the reason. The attention to details, the things that we thrive in and when we're at our best, that's what was missing. There were pockets of it, but we just didn't put it together tonight. We didn't play well enough to win."
+
+[https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=33s](https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=33s)
+
+<small>[Clip it](presserclips://clip?v=1gsr9uKzMfQ&t=33&q=2) · [Send to Slack](presserclips://clip?v=1gsr9uKzMfQ&t=33&q=2&slack=1)</small>
+
+**3. J.B. Bickerstaff — "most of them came off of things that we didn't do properly" — J.B. Bickerstaff on defensive lapses leading to Pacers' three-point shooting** [00:58](https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=58s)
+
+J.B. Bickerstaff: "Most of them came off of things that we didn't do properly. Again, this is on all of us, me included. The best thing about it is we get to go do it again tomorrow."
+
+[https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=58s](https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=58s)
+
+<small>[Clip it](presserclips://clip?v=1gsr9uKzMfQ&t=58&q=3) · [Send to Slack](presserclips://clip?v=1gsr9uKzMfQ&t=58&q=3&slack=1)</small>
+
+**4. J.B. Bickerstaff — "it's just a matter of all of us getting comfortable playing with him" — J.B. Bickerstaff on integrating new players and building team chemistry** [01:16](https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=76s)
+
+J.B. Bickerstaff: "He is a tough guard, gets to the paint, draws attention, and is capable of making plays from there too. I think he gives you that guy who you know can beat his man, no matter the situation, no matter the time on the clock. It's just a matter of all of us getting comfortable playing with him, and then him getting comfortable with his group as well."
+
+[https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=76s](https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=76s)
+
+<small>[Clip it](presserclips://clip?v=1gsr9uKzMfQ&t=76&q=4) · [Send to Slack](presserclips://clip?v=1gsr9uKzMfQ&t=76&q=4&slack=1)</small>
+
+**5. J.B. Bickerstaff — "we just tried to put bigger bodies out there on Zubac in particular" — J.B. Bickerstaff on adjusting defensive size against Zubac** [01:42](https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=102s)
+
+J.B. Bickerstaff: "We just tried to put bigger bodies out there on **Zubac** in particular. I think we did a better job on him in the second half, obviously, but I think that size was helpful."
+
+[https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=102s](https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=102s)
+
+<small>[Clip it](presserclips://clip?v=1gsr9uKzMfQ&t=102&q=5) · [Send to Slack](presserclips://clip?v=1gsr9uKzMfQ&t=102&q=5&slack=1)</small>
+
+**6. J.B. Bickerstaff — "this isn't our character, this isn't who we are" — J.B. Bickerstaff on maintaining team identity after a loss** [02:04](https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=124s)
+
+J.B. Bickerstaff: "We trust our guys to do the right things. We just had an off night. But this isn't our character, this isn't who we are. We don't have to fight these fights every single night to get guys to do the right thing. We just had a bad night tonight."
+
+[https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=124s](https://www.youtube.com/watch?v=1gsr9uKzMfQ&t=124s)
+
+<small>[Clip it](presserclips://clip?v=1gsr9uKzMfQ&t=124&q=6) · [Send to Slack](presserclips://clip?v=1gsr9uKzMfQ&t=124&q=6&slack=1)</small>
 
 ---
 
@@ -203,6 +271,44 @@ Ja'Kobi Gillespie: "Since I got here and since we started training camp, I've be
 [https://www.youtube.com/watch?v=ENveqonsLlc&t=272s](https://www.youtube.com/watch?v=ENveqonsLlc&t=272s)
 
 <small>[Clip it](presserclips://clip?v=ENveqonsLlc&t=272&q=8) · [Send to Slack](presserclips://clip?v=ENveqonsLlc&t=272&q=8&slack=1)</small>
+
+---
+
+## Bryce McGowens | Pelicans vs. Kings Postgame Interview 12/13/2026 — *New Orleans Pelicans*
+
+Source: [https://www.youtube.com/watch?v=QNtyyKJfrqw](https://www.youtube.com/watch?v=QNtyyKJfrqw)
+
+_Speakers identified: Bryce McGowens_
+
+**1. Bryce McGowens — "He's different, special talent of course. His shot making ability is top notch." — Bryce McGowens on the impact of MPJ's debut** [01:23](https://www.youtube.com/watch?v=QNtyyKJfrqw&t=83s)
+
+**Unidentified reporter:** "First game for **MPJ**, what did you see from him out there tonight?"
+
+**Bryce McGowens:** "He's different, special talent of course. His shot making ability is top notch and bringing that to the table. He did an amazing job in his first game here and of course we have to get acclimated with him, he has to get acclimated with us, but for this being his first game, he's nice."
+
+[https://www.youtube.com/watch?v=QNtyyKJfrqw&t=83s](https://www.youtube.com/watch?v=QNtyyKJfrqw&t=83s)
+
+<small>[Clip it](presserclips://clip?v=QNtyyKJfrqw&t=83&q=1) · [Send to Slack](presserclips://clip?v=QNtyyKJfrqw&t=83&q=1&slack=1)</small>
+
+**2. Bryce McGowens — "We had a real detail practice and then coaches put some things in for him as well." — Bryce McGowens on integrating Michael Porter Jr. into the offense** [01:51](https://www.youtube.com/watch?v=QNtyyKJfrqw&t=111s)
+
+**Unidentified reporter:** "What were some of the things that y'all had to get him acclimated with out on the court offensively?"
+
+**Bryce McGowens:** "We got together yesterday, we had a real detail practice and then coaches put some things in for him as well, just knowing his spots, knowing he likes to get the ball. Even though he can shoot from anywhere, just being in the right spots where he wants to get his shots and where we should be when on the court with him."
+
+[https://www.youtube.com/watch?v=QNtyyKJfrqw&t=111s](https://www.youtube.com/watch?v=QNtyyKJfrqw&t=111s)
+
+<small>[Clip it](presserclips://clip?v=QNtyyKJfrqw&t=111&q=2) · [Send to Slack](presserclips://clip?v=QNtyyKJfrqw&t=111&q=2&slack=1)</small>
+
+**3. Bryce McGowens — "We still a unit, it's all about togetherness at the end of the day." — Bryce McGowens on team optimism following the addition of Michael Porter Jr.** [02:28](https://www.youtube.com/watch?v=QNtyyKJfrqw&t=148s)
+
+**Unidentified reporter:** "How more optimistic are you about the season and what you guys can do with him?"
+
+**Bryce McGowens:** "I just think we still a unit, it's all about togetherness at the end of the day. My thing is if we can get stops, we will be all right. Of course, **MPJ**, he's a great talent, but as long as we can bring it together on the defensive end and play the solid basketball we want to play, get up and down, I think we will be good."
+
+[https://www.youtube.com/watch?v=QNtyyKJfrqw&t=148s](https://www.youtube.com/watch?v=QNtyyKJfrqw&t=148s)
+
+<small>[Clip it](presserclips://clip?v=QNtyyKJfrqw&t=148&q=3) · [Send to Slack](presserclips://clip?v=QNtyyKJfrqw&t=148&q=3&slack=1)</small>
 
 ---
 

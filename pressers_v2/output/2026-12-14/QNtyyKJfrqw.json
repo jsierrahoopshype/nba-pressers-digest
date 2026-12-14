@@ -1,0 +1,158 @@
+{
+  "video_title": "Bryce McGowens | Pelicans vs. Kings Postgame Interview 12/13/2026",
+  "speakers_seen": [
+    "Bryce McGowens"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bryce McGowens",
+      "speakers": [
+        "Unidentified reporter",
+        "Bryce McGowens"
+      ],
+      "timestamp": "01:23",
+      "summary_phrase": "Bryce McGowens on the impact of MPJ's debut",
+      "names_mentioned": [
+        "MPJ"
+      ],
+      "excerpt": "He's different, special talent of course. His shot making ability is top notch.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "First game for MPJ, what did you see from him out there tonight?"
+        },
+        {
+          "speaker": "Bryce McGowens",
+          "text": "He's different, special talent of course. His shot making ability is top notch and bringing that to the table. He did an amazing job in his first game here and of course we have to get acclimated with him, he has to get acclimated with us, but for this being his first game, he's nice."
+        }
+      ],
+      "start_seconds": 83,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Bryce McGowens on Michael Porter Jr. after his Pelicans debut: He is different and a special talent. His shot making ability is top notch and he did an amazing job in his first game here.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Michael Porter Jr."
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bryce McGowens discusses the performance of Michael Porter Jr. in his debut game with the Pelicans.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bryce McGowens",
+      "speakers": [
+        "Unidentified reporter",
+        "Bryce McGowens"
+      ],
+      "timestamp": "01:51",
+      "summary_phrase": "Bryce McGowens on integrating Michael Porter Jr. into the offense",
+      "names_mentioned": [
+        "Michael"
+      ],
+      "excerpt": "We had a real detail practice and then coaches put some things in for him as well.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What were some of the things that y'all had to get him acclimated with out on the court offensively?"
+        },
+        {
+          "speaker": "Bryce McGowens",
+          "text": "We got together yesterday, we had a real detail practice and then coaches put some things in for him as well, just knowing his spots, knowing he likes to get the ball. Even though he can shoot from anywhere, just being in the right spots where he wants to get his shots and where we should be when on the court with him."
+        }
+      ],
+      "start_seconds": 111,
+      "end_seconds": 143,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Bryce McGowens says the team is working on getting Michael Porter Jr. acclimated to the offense by focusing on his spots and where he likes to get the ball.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Michael Porter Jr."
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bryce McGowens explains how the team is working to integrate Michael Porter Jr. into the offensive scheme.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bryce McGowens",
+      "speakers": [
+        "Unidentified reporter",
+        "Bryce McGowens"
+      ],
+      "timestamp": "02:28",
+      "summary_phrase": "Bryce McGowens on team optimism following the addition of Michael Porter Jr.",
+      "names_mentioned": [
+        "Michael",
+        "MPJ"
+      ],
+      "excerpt": "We still a unit, it's all about togetherness at the end of the day.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How more optimistic are you about the season and what you guys can do with him?"
+        },
+        {
+          "speaker": "Bryce McGowens",
+          "text": "I just think we still a unit, it's all about togetherness at the end of the day. My thing is if we can get stops, we will be all right. Of course, MPJ, he's a great talent, but as long as we can bring it together on the defensive end and play the solid basketball we want to play, get up and down, I think we will be good."
+        }
+      ],
+      "start_seconds": 148,
+      "end_seconds": 181,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bryce McGowens on the team outlook with Michael Porter Jr.: It is all about togetherness. If we can get stops and play solid basketball on the defensive end, I think we will be good.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Michael Porter Jr."
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Bryce McGowens shares his thoughts on the team's outlook and the importance of defense following the addition of Michael Porter Jr.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "QNtyyKJfrqw",
+  "url": "https://www.youtube.com/watch?v=QNtyyKJfrqw",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-14T15:15:25Z",
+  "duration_seconds": 185,
+  "processed_at": "2026-12-14T15:48:11Z",
+  "run_id": "2026-12-14-overnight",
+  "is_one_off": false
+}
