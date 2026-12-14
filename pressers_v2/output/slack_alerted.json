@@ -3020,5 +3020,38 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "XA8b2alUMu4": {
+   "channel": "Sacramento Kings",
+   "clip_count": 9,
+   "content_type": "presser",
+   "date": "2026-12-14",
+   "is_one_off": false,
+   "queued_at": "2026-12-14T05:53:17Z",
+   "run_id": "2026-12-14-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-14",
+   "speaker": "Deuce Mason",
+   "title": "Darius Acuff Jr.‘s 36 points not enough in Kings’ loss to Pels | NBC Sports California",
+   "top_quote": "This game was there for the taking. Even after you allowed a 41-point second quarter, you played them even in the first, even in the third, and you outscored them in the fourth. But the difference to me was the third quarter, because you played them even despite the fact that you had nine turnovers in that quarter. That is the quarter I look at and go, that is what shifted the game. If you take care of business in the third quarter, you have a good chance to win on the home floor. Taking care of business is taking care of the details. It is making sure that you are disciplined enough to make the right pass, to not force something. Every possession matters, and I think that is what we saw a little bit more of in that Minnesota game where it felt like every possession was big.",
+   "video_id": "XA8b2alUMu4"
+  },
+  "ly-VHlOhNV0": {
+   "channel": "New Orleans Pelicans",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-14",
+   "is_one_off": false,
+   "queued_at": "2026-12-14T05:53:17Z",
+   "run_id": "2026-12-14-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-14",
+   "speaker": "Michael Porter Jr.",
+   "title": "Michael Porter Jr.'s on-court interview after Pelicans' win vs. Sacramento Kings",
+   "top_quote": "It was easy out there playing with these dudes. I pride myself on being a versatile player that can play in any system. I played alongside some great players like Nikola Jokic and Jamal Murray, and when I was with Brooklyn, it was a little different. Coming over here and playing with these guys, I think it will be fun, and I just wanted to play my game.",
+   "video_id": "ly-VHlOhNV0"
+  }
+ }
 }

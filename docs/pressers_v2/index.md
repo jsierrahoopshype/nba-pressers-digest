@@ -2,6 +2,8 @@
 
 Clip manifest: [latest_clips.json](latest_clips.json)
 
+- 2026-12-14: [Press conferences](2026-12-14/digest.md)
+  - overnight: [Press conferences](2026-12-14/digest-overnight.md)
 - 2026-12-13: [Press conferences](2026-12-13/digest.md) · [Podcasts & shows](2026-12-13/podcasts.md) · [One-offs](2026-12-13/oneoffs.md)
   - overnight: [Press conferences](2026-12-13/digest-overnight.md) · [One-offs](2026-12-13/oneoffs-overnight.md)
   - 14utc: [Press conferences](2026-12-13/digest-14utc.md) · [Podcasts & shows](2026-12-13/podcasts-14utc.md)

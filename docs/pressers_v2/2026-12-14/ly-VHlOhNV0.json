@@ -1,0 +1,146 @@
+{
+  "video_title": "Michael Porter Jr.'s on-court interview after Pelicans' win vs. Sacramento Kings",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Michael Porter Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Michael Porter Jr.",
+      "timestamp": "00:15",
+      "summary_phrase": "Michael Porter Jr. on his versatility and new Pelicans teammates",
+      "names_mentioned": [
+        "Nikola Jokic",
+        "Jamal Murray"
+      ],
+      "excerpt": "I pride myself on being a versatile player that can play in any system.",
+      "quote": "It was easy out there playing with these dudes. I pride myself on being a versatile player that can play in any system. I played alongside some great players like Nikola Jokic and Jamal Murray, and when I was with Brooklyn, it was a little different. Coming over here and playing with these guys, I think it will be fun, and I just wanted to play my game.",
+      "text_blocks": [],
+      "start_seconds": 15,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Michael Porter Jr. on his transition to the Pelicans: It was easy out there playing with these dudes. I pride myself on being a versatile player that can play in any system.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic",
+          "Jamal Murray"
+        ],
+        "teams": [
+          "NOP",
+          "DEN",
+          "BKN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Michael Porter Jr. discusses his transition to the Pelicans and playing alongside his new teammates compared to his previous experiences.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Michael Porter Jr.",
+      "timestamp": "00:38",
+      "summary_phrase": "Michael Porter Jr. on playing alongside a star teammate",
+      "names_mentioned": [],
+      "excerpt": "He is so, you got to load up to him. And you also got to load up to me.",
+      "quote": "He is so, you got to load up to him. And you also got to load up to me. You can't really leave me on the perimeter, so I think our games complement each other. He also passes very well, so I am looking forward to playing with him.",
+      "text_blocks": [],
+      "start_seconds": 38,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Michael Porter Jr. on his fit with his new teammate: You got to load up to him and you also got to load up to me. You cannot really leave me on the perimeter so I think our games complement each other.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Michael Porter Jr. explains how his playing style complements a star teammate on the Pelicans roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Michael Porter Jr.",
+      "timestamp": "00:58",
+      "summary_phrase": "Michael Porter Jr. on the impact of the Pelicans' second unit",
+      "names_mentioned": [],
+      "excerpt": "The second unit came in, and they are the reason we won tonight.",
+      "quote": "The first unit, it is going to take us a while to get it figured out, but the second unit came in, and they are the reason we won tonight. They came in both halves and did what they needed to do, so it was a great team win.",
+      "text_blocks": [],
+      "start_seconds": 58,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Michael Porter Jr. credits the Pelicans bench for the win: The first unit is going to take us a while to get it figured out but the second unit came in and they are the reason we won tonight.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Michael Porter Jr. credits the Pelicans second unit for their performance in the team's victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Michael Porter Jr.",
+      "timestamp": "01:17",
+      "summary_phrase": "Michael Porter Jr. on the timeline for developing team chemistry",
+      "names_mentioned": [],
+      "excerpt": "Chemistry is not developed overnight, but when you got players who know how to play basketball.",
+      "quote": "It is going to take a minute. Chemistry is not developed overnight, but when you got players who know how to play basketball, like a lot of these guys who have been in the NBA for a while, it should not take too long.",
+      "text_blocks": [],
+      "start_seconds": 77,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Michael Porter Jr. on building chemistry in New Orleans: It is going to take a minute. Chemistry is not developed overnight but when you have players who know how to play basketball it should not take too long.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Michael Porter Jr. shares his thoughts on how long it will take for the new Pelicans roster to develop team chemistry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "ly-VHlOhNV0",
+  "url": "https://www.youtube.com/watch?v=ly-VHlOhNV0",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-14T05:04:05Z",
+  "duration_seconds": 89,
+  "processed_at": "2026-12-14T05:53:03Z",
+  "run_id": "2026-12-14-overnight",
+  "is_one_off": false
+}

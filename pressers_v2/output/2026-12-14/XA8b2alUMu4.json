@@ -1,0 +1,359 @@
+{
+  "video_title": "Darius Acuff Jr.‘s 36 points not enough in Kings’ loss to Pels | NBC Sports California",
+  "speakers_seen": [
+    "Morgan Ragan",
+    "Deuce Mason"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Deuce Mason",
+      "speakers": [
+        "Deuce Mason",
+        "Morgan Ragan"
+      ],
+      "timestamp": "00:31",
+      "summary_phrase": "Kings' third quarter turnovers cost them the game against Pelicans",
+      "names_mentioned": [],
+      "excerpt": "If you take care of business in the third quarter, you have a good chance to win.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Deuce Mason",
+          "text": "This game was there for the taking. Even after you allowed a 41-point second quarter, you played them even in the first, even in the third, and you outscored them in the fourth. But the difference to me was the third quarter, because you played them even despite the fact that you had nine turnovers in that quarter. That is the quarter I look at and go, that is what shifted the game. If you take care of business in the third quarter, you have a good chance to win on the home floor."
+        },
+        {
+          "speaker": "Morgan Ragan",
+          "text": "Taking care of business is taking care of the details. It is making sure that you are disciplined enough to make the right pass, to not force something. Every possession matters, and I think that is what we saw a little bit more of in that Minnesota game where it felt like every possession was big."
+        }
+      ],
+      "start_seconds": 31,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Deuce Mason points to the third quarter as the turning point in the Kings loss to the Pelicans, citing nine turnovers as the primary reason the team failed to take care of business.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "NOP",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Deuce Mason discusses how the Kings' turnovers in the third quarter negatively impacted their game against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Deuce Mason",
+      "speakers": [],
+      "timestamp": "01:52",
+      "summary_phrase": "Domantas Sabonis's recent scoring struggles hurt the Kings' offense",
+      "names_mentioned": [
+        "Domantas Sabonis"
+      ],
+      "excerpt": "We are talking about four of the last five games where he scores under 10 points.",
+      "quote": "I think the other thing tonight is Domantas Sabonis. We are talking about four of the last five games where he scores under 10 points. This team is not good enough to survive that if Sabonis is being a non-factor. This is the second game against the Pelicans in the last two matchups where he is playing like 15 to 16 minutes. He was in foul trouble again tonight, and that is just a killer, especially on a night where you are without Keegan Murray, Hunter also in foul trouble, and you do not have a lot of size against a team that has some size.",
+      "verbatim_original_language": "",
+      "start_seconds": 112,
+      "end_seconds": 153,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 5,
+      "social_post": "Deuce Mason highlights a concerning trend for the Kings, noting that Domantas Sabonis has scored under 10 points in four of his last five games, calling his recent lack of production a killer for the team.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Domantas Sabonis",
+          "Keegan Murray",
+          "Hunter"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Deuce Mason analyzes Domantas Sabonis's recent scoring struggles and the impact of foul trouble and injuries on the Kings' performance against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Morgan Ragan",
+      "speakers": [],
+      "timestamp": "02:22",
+      "summary_phrase": "Kings rely too heavily on Domantas Sabonis for team identity",
+      "names_mentioned": [
+        "Domantas Sabonis"
+      ],
+      "excerpt": "You rely on Domantas Sabonis for so many different things. So then when you take him out.",
+      "quote": "We talk about a team in the Sacramento Kings that are searching for some sort of identity, some sort of flow. And when he is in that starting lineup, he is going to be playing a lot of minutes night in and night out. You rely on Domantas Sabonis for so many different things. So then when you take him out of the picture sometimes, especially going up with a matchup against some other bigs that you need him out there, that you would need to rely on him for, and he is not available, yeah, it is really tough.",
+      "verbatim_original_language": "",
+      "start_seconds": 142,
+      "end_seconds": 180,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Morgan Ragan discusses the identity crisis facing the Sacramento Kings, noting that the team relies too heavily on Domantas Sabonis for flow and structure.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Domantas Sabonis"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Morgan Ragan explains the difficulty the Kings face when Domantas Sabonis is unavailable due to his central role in the team's identity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Deuce Mason",
+      "speakers": [],
+      "timestamp": "03:12",
+      "summary_phrase": "Michael Porter Jr.'s debut performance highlights Kings' lack of size",
+      "names_mentioned": [
+        "Michael Porter Jr.",
+        "Keegan Murray",
+        "DeAndre Hunter",
+        "Zion Williamson"
+      ],
+      "excerpt": "Not having Keegan Murray out there to deal with Michael Porter Jr., that is a big loss.",
+      "quote": "I think this is where you miss Keegan Murray the most. DeAndre Hunter, huge shout out to him, I thought he had a good job dealing with Zion Williamson tonight, but not having Keegan Murray out there to deal with Michael Porter Jr., that is a big loss for Sacramento. How do you make up for that? It is really tough. The Kings do not have a lot of size out there that they are comfortable with, so it felt like all of a sudden you are undersized against this Pelicans team.",
+      "verbatim_original_language": "",
+      "start_seconds": 192,
+      "end_seconds": 227,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Deuce Mason notes that the absence of Keegan Murray was a major factor against the Pelicans, leaving the Kings undersized and struggling to contain Michael Porter Jr.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Keegan Murray",
+          "DeAndre Hunter",
+          "Zion Williamson",
+          "Michael Porter Jr."
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Deuce Mason highlights the impact of Keegan Murray's absence on the Kings' ability to defend against Michael Porter Jr. and Zion Williamson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Morgan Ragan",
+      "speakers": [],
+      "timestamp": "03:45",
+      "summary_phrase": "Michael Porter Jr.'s shooting ability is lethal for opponents",
+      "names_mentioned": [
+        "Michael Porter Jr.",
+        "Leaky Black"
+      ],
+      "excerpt": "He can elevate over anyone that is in front of him.",
+      "quote": "He can elevate over anyone that is in front of him. You even saw Leaky Black doing a good job of reaching his arms out, trying to contest, and it is just not enough with someone who is like a sharp shooter like Michael Porter Jr. It is muscle memory, it is the high release, it is the ability to shoot it anywhere on the floor with any body in his face.",
+      "verbatim_original_language": "",
+      "start_seconds": 225,
+      "end_seconds": 253,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Morgan Ragan breaks down why Michael Porter Jr. is so difficult to defend, citing his high release and ability to shoot over anyone as muscle memory that is nearly impossible to contest.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Leaky Black",
+          "Michael Porter Jr."
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Morgan Ragan describes the shooting difficulty posed by Michael Porter Jr. despite defensive efforts from Leaky Black.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Deuce Mason",
+      "speakers": [],
+      "timestamp": "06:05",
+      "summary_phrase": "DeAndre Hunter's limited minutes hurt Kings' defensive and offensive versatility",
+      "names_mentioned": [
+        "DeAndre Hunter",
+        "Zion Williamson"
+      ],
+      "excerpt": "Hunter only played 12 minutes in that first half and I feel like that really hurts.",
+      "quote": "Hunter only played 12 minutes in that first half and I feel like that really hurts Sacramento in this game, because I thought he did a good job dealing with Zion Williamson. But in addition to that, he has been one of the guys lately that you can count on for some additional offense out there. And so you did not get to play him a lot in that first half. I think that definitely hurts Sacramento.",
+      "verbatim_original_language": "",
+      "start_seconds": 365,
+      "end_seconds": 395,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Deuce Mason argues that DeAndre Hunter being limited to 12 first-half minutes hurt the Kings, as his defensive work on Zion Williamson and his recent offensive contributions were missed.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "DeAndre Hunter",
+          "Zion Williamson"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Deuce Mason notes that DeAndre Hunter's limited playing time in the first half hindered the Kings' defensive and offensive efforts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Deuce Mason",
+      "speakers": [],
+      "timestamp": "06:30",
+      "summary_phrase": "Mike Woodson's desire for more post-ups lacks necessary personnel",
+      "names_mentioned": [
+        "Mike Woodson",
+        "Shaquille O'Neal",
+        "Domantas Sabonis"
+      ],
+      "excerpt": "Mike Woodson has talked about he wants to post up more. I just do not think.",
+      "quote": "Mike Woodson has talked about he wants to post up more. I just do not think you have got the personnel to do it. You do not have prime Shaquille O'Neal down there, okay? I want Domantas Sabonis rolling hard to the basket, I want Precious rolling hard to the basket. I do not necessarily like these guys in post-up situations where you are seeking it out.",
+      "verbatim_original_language": "",
+      "start_seconds": 390,
+      "end_seconds": 416,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Deuce Mason critiques Mike Woodson's desire for more post-ups, stating the Kings lack the personnel for it and should focus on rolling to the basket instead.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike Woodson",
+          "Shaquille O'Neal",
+          "Domantas Sabonis",
+          "Precious"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Deuce Mason critiques Mike Woodson's preference for post-up plays, arguing the current roster lacks the personnel for that style.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Morgan Ragan",
+      "speakers": [],
+      "timestamp": "08:16",
+      "summary_phrase": "Kings' reluctance to play freely and flash through the paint",
+      "names_mentioned": [
+        "Mike Woodson"
+      ],
+      "excerpt": "I am still surprised by the unwillingness to just flash.",
+      "quote": "I am still surprised by the unwillingness to just flash. And I understand too when Mike Woodson wants the structure there and he wants more actions going on before someone just tries to play freely and flashes. But at the same time, if you are not getting quick into your actions, someone else just has got to move.",
+      "verbatim_original_language": "",
+      "start_seconds": 496,
+      "end_seconds": 518,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Morgan Ragan expresses frustration with the Kings' lack of movement, noting an unwillingness to flash through the paint and play freely within the current offensive structure.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike Woodson"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Morgan Ragan discusses the tension between Mike Woodson's structured offensive system and the need for players to move more freely.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Deuce Mason",
+      "speakers": [],
+      "timestamp": "10:49",
+      "summary_phrase": "Zach LaVine's scoring is vital, but decision-making needs improvement",
+      "names_mentioned": [
+        "Zach LaVine"
+      ],
+      "excerpt": "The one thing he has got to do a better job of, some of the decision making.",
+      "quote": "The one thing he has got to do a better job of, some of the decision making with the passes. I felt like he had a couple of turnovers that were just backbreaking. They felt like kind of momentum shifting plays, but we know Zach LaVine can score the basketball at a high level.",
+      "verbatim_original_language": "",
+      "start_seconds": 649,
+      "end_seconds": 670,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Deuce Mason acknowledges Zach LaVine's high-level scoring ability but emphasizes that he must improve his decision-making after committing several backbreaking turnovers.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zach LaVine"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Deuce Mason evaluates Zach LaVine's performance, noting his scoring ability while emphasizing the need for better decision-making with the ball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "default",
+  "format": "ytq-1",
+  "video_id": "XA8b2alUMu4",
+  "url": "https://www.youtube.com/watch?v=XA8b2alUMu4",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-14T05:51:01Z",
+  "duration_seconds": 720,
+  "processed_at": "2026-12-14T05:53:16Z",
+  "run_id": "2026-12-14-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
