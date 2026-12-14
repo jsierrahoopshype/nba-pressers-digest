@@ -14,7 +14,17 @@ From: [Can Anthony Davis Save Steph Curry's Championship Dreams? Or Are the Warr
 
 <small>[Clip it](presserclips://clip?v=NY5oDAY1qKM&t=1021&q=8) · [Send to Slack](presserclips://clip?v=NY5oDAY1qKM&t=1021&q=8&slack=1)</small>
 
-**2. Charles Bassey — "Golden State gave me that chance and I never looked back" — Charles Bassey on finding a home with the Warriors** [03:25](https://www.youtube.com/watch?v=S4kjsj9GdsA&t=205s)
+**2. Zach LaVine — "He's not going to give you freedom on offense, and you're going to respect a coach like that." — Zach LaVine on Mike Woodson's high-accountability coaching style** [00:57](https://www.youtube.com/watch?v=WcllvU80tsQ&t=57s)
+
+Zach LaVine: "By the book, you better know your assignments, and you better be playing hard. He's not going to give you freedom on offense, and you're going to respect a coach like that. You know exactly what he's looking for, and if you make a mistake or you do something wrong, you know the repercussions of it. It's a man's league. I think he's doing a good job of trying to enforce that and understand that this isn't a little boys' league."
+
+[https://www.youtube.com/watch?v=WcllvU80tsQ&t=57s](https://www.youtube.com/watch?v=WcllvU80tsQ&t=57s)
+
+From: [Zach LaVine on Mike Woodson's Coaching Style and the Kings' Culture Change](https://www.youtube.com/watch?v=WcllvU80tsQ) · *Sactown Sports 1140*
+
+<small>[Clip it](presserclips://clip?v=WcllvU80tsQ&t=57&q=2) · [Send to Slack](presserclips://clip?v=WcllvU80tsQ&t=57&q=2&slack=1)</small>
+
+**3. Charles Bassey — "Golden State gave me that chance and I never looked back" — Charles Bassey on finding a home with the Warriors** [03:25](https://www.youtube.com/watch?v=S4kjsj9GdsA&t=205s)
 
 Charles Bassey: "Like I said, man, I remember I was telling myself last year when everything was going, I was just telling my family, I needed one team to just give me that chance, man. And Golden State gave me that chance and I never looked back. I just feel like I needed that team to just give me a chance because I feel like I know I've been in this league for a minute, injuries here and there, but I just feel like I haven't really had a chance where a team is giving me and then where I literally was playing consistent every game. My first year with Philly, it didn't happen. Even my past three years with the Spurs, I played games here and there, but I just didn't have the minutes. But I felt like the Warriors is giving me, they gave me that. Steve, he trusts me and I feel like, yeah, this is the team where I feel like they're letting me do what I do defensively and offensively because they know I could play, so it's like I'm showing teams what I can do right now."
 
@@ -24,7 +34,7 @@ From: [Brandin Podziemski on his leap, studying Steph Curry & Harden + Charles B
 
 <small>[Clip it](presserclips://clip?v=S4kjsj9GdsA&t=205&q=5) · [Send to Slack](presserclips://clip?v=S4kjsj9GdsA&t=205&q=5&slack=1)</small>
 
-**3. Brandin Podziemski — "things that I took from Steph that makes him probably the quickest shooter in league history" — Brandin Podziemski on learning from Steph Curry's shooting mechanics** [07:50](https://www.youtube.com/watch?v=S4kjsj9GdsA&t=470s)
+**4. Brandin Podziemski — "things that I took from Steph that makes him probably the quickest shooter in league history" — Brandin Podziemski on learning from Steph Curry's shooting mechanics** [07:50](https://www.youtube.com/watch?v=S4kjsj9GdsA&t=470s)
 
 Brandin Podziemski: "Very subtle things. Things that I took from Steph that makes him probably the quickest shooter in league history. Little things that I've seen with my own two eyes, but then when I was able to flip his video left-handed, it showed me a little bit more and then I just think getting in better shape, being in better shape, the shots feel fresher, things of that nature, so I would say a little bit of those two things."
 
@@ -273,6 +283,54 @@ Brandin Podziemski: "It all goes back to the shooting thing. How can I get two p
 [https://www.youtube.com/watch?v=S4kjsj9GdsA&t=528s](https://www.youtube.com/watch?v=S4kjsj9GdsA&t=528s)
 
 <small>[Clip it](presserclips://clip?v=S4kjsj9GdsA&t=528&q=10) · [Send to Slack](presserclips://clip?v=S4kjsj9GdsA&t=528&q=10&slack=1)</small>
+
+---
+
+## Zach LaVine on Mike Woodson's Coaching Style and the Kings' Culture Change — *Sactown Sports 1140*
+
+Source: [https://www.youtube.com/watch?v=WcllvU80tsQ](https://www.youtube.com/watch?v=WcllvU80tsQ)
+
+_Speakers identified: Zach LaVine_
+
+**1. Zach LaVine — "I think guys are coming together. I think we're playing a lot harder." — Zach LaVine on the Sacramento Kings' recent coaching change and team culture** [00:15](https://www.youtube.com/watch?v=WcllvU80tsQ&t=15s)
+
+Zach LaVine: "The team, obviously with the coach's change and a lot of emotions, I think guys are coming together. I think we're playing a lot harder. Woody has a whole different coaching style. He reminds me of my old school coach I had back my first two, three years in the NBA and I'm used to that. He's very detailed and guys are locking in, and you have to be with a coach like that, and I think it's good for us."
+
+[https://www.youtube.com/watch?v=WcllvU80tsQ&t=15s](https://www.youtube.com/watch?v=WcllvU80tsQ&t=15s)
+
+<small>[Clip it](presserclips://clip?v=WcllvU80tsQ&t=15&q=1) · [Send to Slack](presserclips://clip?v=WcllvU80tsQ&t=15&q=1&slack=1)</small>
+
+**2. Zach LaVine — "He's not going to give you freedom on offense, and you're going to respect a coach like that." — Zach LaVine on Mike Woodson's high-accountability coaching style** [00:57](https://www.youtube.com/watch?v=WcllvU80tsQ&t=57s)
+
+Zach LaVine: "By the book, you better know your assignments, and you better be playing hard. He's not going to give you freedom on offense, and you're going to respect a coach like that. You know exactly what he's looking for, and if you make a mistake or you do something wrong, you know the repercussions of it. It's a man's league. I think he's doing a good job of trying to enforce that and understand that this isn't a little boys' league."
+
+[https://www.youtube.com/watch?v=WcllvU80tsQ&t=57s](https://www.youtube.com/watch?v=WcllvU80tsQ&t=57s)
+
+<small>[Clip it](presserclips://clip?v=WcllvU80tsQ&t=57&q=2) · [Send to Slack](presserclips://clip?v=WcllvU80tsQ&t=57&q=2&slack=1)</small>
+
+**3. Zach LaVine — "Fox and Zion have been so good, his whole career." — Zach LaVine on the offensive contributions of De'Aaron Fox and Zion Williamson** [01:38](https://www.youtube.com/watch?v=WcllvU80tsQ&t=98s)
+
+Zach LaVine: "Fox and Zion have been so good, his whole career. Zion is the bull in the china shop, he's been playing great. They get to the paint so easy. I think in the second quarter, that's what hurt us. We talk about these quarters that hurt, but they got good players. They got a lot of good players and guys that come in and step in and make shots, and they've been adding to their roster."
+
+[https://www.youtube.com/watch?v=WcllvU80tsQ&t=98s](https://www.youtube.com/watch?v=WcllvU80tsQ&t=98s)
+
+<small>[Clip it](presserclips://clip?v=WcllvU80tsQ&t=98&q=3) · [Send to Slack](presserclips://clip?v=WcllvU80tsQ&t=98&q=3&slack=1)</small>
+
+**4. Zach LaVine — "I've had six coaches in six years, my first six years in the NBA." — Zach LaVine on his role as a veteran mentor during coaching transitions** [02:17](https://www.youtube.com/watch?v=WcllvU80tsQ&t=137s)
+
+Zach LaVine: "I've had six coaches in six years, my first six years in the NBA. So, you play the cards you're dealt. For some of these guys that haven't done that or dealt with that, it may have some emotions or have what's going on. So, just being able to talk through that with my own experiences and keep guys still locked into the season, it's still such a young, early in the season. It's not like it's over. We've got to still play and we're going to be expected to play at a certain level, so being able to use my voice for that."
+
+[https://www.youtube.com/watch?v=WcllvU80tsQ&t=137s](https://www.youtube.com/watch?v=WcllvU80tsQ&t=137s)
+
+<small>[Clip it](presserclips://clip?v=WcllvU80tsQ&t=137&q=4) · [Send to Slack](presserclips://clip?v=WcllvU80tsQ&t=137&q=4&slack=1)</small>
+
+**5. Zach LaVine — "Deandre has always been able to score, shoot the ball, shoot the pill." — Zach LaVine on Deandre Ayton's versatility and scoring ability** [03:11](https://www.youtube.com/watch?v=WcllvU80tsQ&t=191s)
+
+Zach LaVine: "I played against Deandre in the beginning of his career all the way to now in the East when he was in Atlanta. Deandre has always been able to score, shoot the ball, shoot the pill, especially when he was in Atlanta. He was playing off the ball with Trey, but in the second unit, he can post up, he can get to the line, he can do a lot of things. Just like a lot of guys in the NBA, you got to play your role or you got to play the opportunity what's presented to you. Deandre is really good. There's a reason why he's been in this league and this effective for this many years."
+
+[https://www.youtube.com/watch?v=WcllvU80tsQ&t=191s](https://www.youtube.com/watch?v=WcllvU80tsQ&t=191s)
+
+<small>[Clip it](presserclips://clip?v=WcllvU80tsQ&t=191&q=5) · [Send to Slack](presserclips://clip?v=WcllvU80tsQ&t=191&q=5&slack=1)</small>
 
 ---
 
