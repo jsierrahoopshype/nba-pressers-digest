@@ -1,0 +1,303 @@
+{
+  "video_title": "Dillon Brooks Shootaround Media Availability | 12-14-26",
+  "speakers_seen": [
+    "Dillon Brooks"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dillon Brooks",
+      "timestamp": "00:14",
+      "summary_phrase": "Dillon Brooks on the team's need for energy and emotion",
+      "names_mentioned": [],
+      "excerpt": "trying to get us some emotion, some energy, and it worked.",
+      "quote": "I think just trying to get us some emotion, some energy, and it worked. We went on a little run after that, but you know, it happens.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 24,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Dillon Brooks says the team is focused on bringing more emotion and energy to their starts after recent struggles.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dillon Brooks discusses the team's need for increased energy and emotion during a shootaround media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dillon Brooks",
+      "timestamp": "00:59",
+      "summary_phrase": "Dillon Brooks on trusting coaching staff rotations and finding his rhythm",
+      "names_mentioned": [],
+      "excerpt": "I trust coaching and his rotations and substitutions. I just got to find ways to implement myself.",
+      "quote": "I trust coaching and his rotations and substitutions. I just got to find ways to implement myself more in that first quarter, and the minutes will matter. I'm going to find my shots, I'm going to find my teammates. It's just got to be better on the defensive end.",
+      "text_blocks": [],
+      "start_seconds": 59,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dillon Brooks says he trusts the coaching staff rotations and is focused on finding ways to be more impactful in the first quarter.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dillon Brooks explains his trust in the coaching staff's rotations and his focus on finding his rhythm within the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dillon Brooks",
+      "timestamp": "01:35",
+      "summary_phrase": "Dillon Brooks on the team's current struggles and finding rhythm",
+      "names_mentioned": [],
+      "excerpt": "we're not where we want to be, but it's good adversity for us to battle through.",
+      "quote": "We're not where we want to be, but it's good adversity for us to battle through. So when we do get it going and find rhythm and find wins and find that energy, we'll be able to look back on the beginning of the year and be like, when we do lose one or two, we'll be like, okay, we've been here before. We figured it out how we did it then, let's do it the same way in the future.",
+      "text_blocks": [],
+      "start_seconds": 95,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dillon Brooks on the team battling through early season adversity: We are not where we want to be but it is good for us to battle through it.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dillon Brooks reflects on the team's early season struggles and the importance of battling through adversity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dillon Brooks",
+      "timestamp": "02:16",
+      "summary_phrase": "Dillon Brooks on defensive positioning and rebounding",
+      "names_mentioned": [],
+      "excerpt": "we got to be able to defend the basketball, being in the right positions.",
+      "quote": "I think our defense kind of translates into that, and we're kind of making it translate into our offense, translate to everything. But it's a separate side. We got to be able to defend the basketball, being in the right positions, so then the rebounds can fall in our lap and be able to get those defensive rebounds and make it translate into our offense.",
+      "text_blocks": [],
+      "start_seconds": 136,
+      "end_seconds": 161,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Dillon Brooks emphasizes the importance of defensive positioning to help the team secure rebounds and transition into offense.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dillon Brooks discusses the importance of defensive positioning and rebounding to fuel the team's offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dillon Brooks",
+      "timestamp": "02:55",
+      "summary_phrase": "Dillon Brooks on his comfort level with his shot",
+      "names_mentioned": [],
+      "excerpt": "when it comes out my hands, it feels good every single time.",
+      "quote": "Very comfortable. I train every day, I shoot those shots every day, a lot of reps. So, when it comes out my hands, it feels good every single time. When I miss it, I know exactly how I missed it. Just trying to keep that rhythm and that aggression and that drive the same every single game.",
+      "text_blocks": [],
+      "start_seconds": 175,
+      "end_seconds": 197,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Dillon Brooks says he remains very comfortable with his shot selection: When it comes out of my hands it feels good every single time.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dillon Brooks talks about his comfort level with his shooting mechanics and his daily training routine.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dillon Brooks",
+      "timestamp": "03:40",
+      "summary_phrase": "Dillon Brooks on the importance of early communication on defense",
+      "names_mentioned": [],
+      "excerpt": "just being early in your spots, communicating them early and loud.",
+      "quote": "Just being early in your spots, communicating them early and loud, so your teammate can know exactly what he needs to do. And then trying to get rid of that indecision. I feel like, especially me, I'm being very indecisive in knowing when to switch, knowing when to help, having those two-way stunts, or like a misstep where, you know, in the NBA, you won't get that back.",
+      "text_blocks": [],
+      "start_seconds": 220,
+      "end_seconds": 246,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dillon Brooks admits he has been indecisive on defense lately and stresses the need for earlier communication on switches and help assignments.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dillon Brooks emphasizes the need for early and loud communication on the defensive end to avoid indecision.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dillon Brooks",
+      "timestamp": "04:28",
+      "summary_phrase": "Dillon Brooks on improving team starts and energy",
+      "names_mentioned": [],
+      "excerpt": "you can't be down that large of a lead and try to expect to come back and win.",
+      "quote": "I think this game I'm going to be way more amped up, try to get my teammates amped up for the beginning of the game, because you can't be down that large of a lead and try to expect to come back and win.",
+      "text_blocks": [],
+      "start_seconds": 268,
+      "end_seconds": 285,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dillon Brooks plans to be way more amped up for the start of the next game to avoid falling into a large early deficit.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dillon Brooks discusses the need for the team to start games with more energy to avoid falling into large deficits.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Dillon Brooks",
+      "timestamp": "04:52",
+      "summary_phrase": "Dillon Brooks on balancing accountability and learning",
+      "names_mentioned": [],
+      "excerpt": "waiting for the next days is to learn for the next game.",
+      "quote": "Waiting for the next days is to learn for the next game, and having that urgency in the game to figure it out. The plays are being run the same, the players are mostly the same in what they're doing. When it's working, they're going to be trying to do it every single time. So, fixing that early and making them go into a different action or a different way of trying to beat our defense.",
+      "text_blocks": [],
+      "start_seconds": 292,
+      "end_seconds": 321,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dillon Brooks on defensive adjustments: We need to fix things early and force opponents into different actions.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dillon Brooks talks about the importance of learning from previous games and maintaining urgency to adjust to opponent actions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Dillon Brooks",
+      "timestamp": "05:17",
+      "summary_phrase": "Dillon Brooks on the need for more direct communication",
+      "names_mentioned": [],
+      "excerpt": "we need more communication, more I guess direct communication.",
+      "quote": "We need more communication, more I guess direct communication. And like I said, the last couple questions, just being vocal early and often.",
+      "text_blocks": [],
+      "start_seconds": 317,
+      "end_seconds": 326,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dillon Brooks says the team needs more direct communication on the floor to improve their defensive consistency.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dillon Brooks reiterates the need for more direct and vocal communication among teammates during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Dillon Brooks",
+      "timestamp": "05:55",
+      "summary_phrase": "Dillon Brooks on maintaining confidence during tough stretches",
+      "names_mentioned": [],
+      "excerpt": "having that confidence every single game to go out there and be your best.",
+      "quote": "Learning, you know the bounces are going to go your way sometime, and having that confidence every single game to go out there and be your best.",
+      "text_blocks": [],
+      "start_seconds": 355,
+      "end_seconds": 365,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Dillon Brooks on maintaining confidence during a tough stretch: You know the bounces are going to go your way sometime.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Dillon Brooks discusses the importance of maintaining confidence and learning during difficult stretches of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "6gXrpGcIDfU",
+  "url": "https://www.youtube.com/watch?v=6gXrpGcIDfU",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-14T19:14:15Z",
+  "duration_seconds": 370,
+  "processed_at": "2026-12-15T15:01:30Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false
+}

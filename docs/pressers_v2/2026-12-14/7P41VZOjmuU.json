@@ -1,0 +1,669 @@
+{
+  "video_title": "POSTGAME SOUND: PHILADELPHIA 76ERS VS. ORLANDO MAGIC | COACH SWEENEY,  GOGA, BLACK, & SUGGS",
+  "speakers_seen": [
+    "Coach Jamahl Mosley",
+    "Goga Bitadze",
+    "Anthony Black",
+    "Jalen Suggs"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Jamahl Mosley",
+      "timestamp": "00:13",
+      "summary_phrase": "Coach Mosley on Wendell Carter Jr. and Jalen Suggs' defensive impact",
+      "names_mentioned": [
+        "Wendell Carter Jr.",
+        "Jalen Suggs",
+        "Jaylen Brown",
+        "Anthony Black",
+        "Tyrese Maxey"
+      ],
+      "excerpt": "Wendell Carter defensively set the tone. Jalen Suggs defensively set the tone. Jalen on offense, his aggressiveness was palpable.",
+      "quote": "Before the game we talked about the energy that we want to see from the team and we want to sustain it. So I thought first and foremost, great energy to start, great energy throughout. A number of guys contributed throughout, but I thought Wendell Carter defensively really set the tone. I thought Jalen Suggs defensively really set the tone. Jalen on offense, his aggressiveness was palpable. And then throughout the course of the game, everybody else joined in. Anthony Black did a great job. I thought Goga Bitadze in that third quarter was excellent. We talked about taking care of the basketball, had too many turnovers in the first half, third quarter only one. I thought that was big for us, so everybody contributed and did a great job.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 63,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Mosley on the Magic defensive effort tonight: Wendell Carter Jr. and Jalen Suggs really set the tone for us defensively and that energy carried throughout the game.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Wendell Carter Jr.",
+          "Jalen Suggs"
+        ],
+        "teams": [
+          "ORL",
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Coach Jamahl Mosley discusses the defensive energy and impact provided by Wendell Carter Jr. and Jalen Suggs during the game against the 76ers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Jamahl Mosley",
+      "timestamp": "00:57",
+      "summary_phrase": "Coach Mosley on Jalen Suggs' poise and defensive development",
+      "names_mentioned": [
+        "Jalen Suggs",
+        "Tyrese Maxey"
+      ],
+      "excerpt": "His aggressiveness with balance was excellent. When he got in the paint, he did a great job.",
+      "quote": "His aggressiveness with balance was excellent. When he got in the paint, he did a great job making paint decisions. And again, talked about with him, we want him to be that point of attack defender which he is. Did a great job on Tyrese Maxey. And then offensively, we want him to be really aggressive when he sees the right play, do it with conviction, make sure we attack it. And you saw that throughout, and his energy being positive like that, lights everybody up.",
+      "text_blocks": [],
+      "start_seconds": 57,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Mosley on Jalen Suggs: We want him to be that point of attack defender which he is. Offensively we want him to be really aggressive when he sees the right play and you saw that throughout tonight.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Suggs",
+          "Tyrese Maxey"
+        ],
+        "teams": [
+          "ORL",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Coach Jamahl Mosley praises Jalen Suggs for his aggressive playmaking and his defensive performance against Tyrese Maxey.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Jamahl Mosley",
+      "timestamp": "01:34",
+      "summary_phrase": "Coach Mosley on Wendell Carter Jr.'s defensive growth and team communication",
+      "names_mentioned": [
+        "Wendell Carter Jr."
+      ],
+      "excerpt": "One of the things we're learning is how good Wendell Carter is defensively.",
+      "quote": "One of the things we're learning is how good Wendell Carter is defensively. But as a group, these guys are locked in. They're doing a great job with game plan. And then one of the things that we want to make sure we're great at is we want to be prepared, but if there's something that we don't see in preparation, stick to your principles, talk as a group, communicate with the guys on the floor, communicate with the coaches, and then get it fixed. And I think we've seen that as we've gotten more comfortable with things, picking that up.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 133,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Mosley on team defensive principles: If there is something that we do not see in preparation stick to your principles talk as a group communicate with the guys on the floor and get it fixed.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Wendell Carter Jr."
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Coach Jamahl Mosley highlights the defensive growth of Wendell Carter Jr. and the team's commitment to communication and principles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Coach Jamahl Mosley",
+      "timestamp": "02:16",
+      "summary_phrase": "Coach Mosley on Jalen Suggs' confidence and team process",
+      "names_mentioned": [
+        "Jalen Suggs"
+      ],
+      "excerpt": "The conversations are sticking to our process, sticking to our principles, knowing who we are.",
+      "quote": "The conversations are sticking to our process, sticking to our principles, knowing who we are, knowing what we're capable of. And I think he's done a great job of sticking with it. And you know, it's going to turn at some point when you put your energy in the right places, which we saw throughout the game tonight and we've seen with him throughout the course of the season. And then anytime a guy has a big game, whether it's a guy I've known since he was a little badass kid running around our AAU gym or one of the guys that's new to the team, we're always happy for them and we celebrate when they do well.",
+      "text_blocks": [],
+      "start_seconds": 136,
+      "end_seconds": 181,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Coach Mosley on the team process: Anytime a guy has a big game whether it is a guy I have known since he was a little kid or one of the guys new to the team we are always happy for them and we celebrate when they do well.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Suggs"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Jamahl Mosley discusses the importance of sticking to team processes and supporting players through their development.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Coach Jamahl Mosley",
+      "timestamp": "03:45",
+      "summary_phrase": "Coach Mosley on the defensive synergy between Black, Suggs, and Banchero",
+      "names_mentioned": [
+        "Anthony Black",
+        "Jalen Suggs",
+        "Paolo Banchero"
+      ],
+      "excerpt": "Their aggressiveness to hunt the right play on offense was there throughout.",
+      "quote": "Their aggressiveness to hunt the right play on offense was there throughout. And then defensively, the energy that they put into the game helped us. If you want to run, oftentimes it starts with your defense. Complementary basketball, and those guys played high-level complementary basketball, not only in terms of how they guarded and how they played on offense, but with each other. They complemented what the other was doing at a high level.",
+      "text_blocks": [],
+      "start_seconds": 225,
+      "end_seconds": 253,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Mosley on complementary basketball: If you want to run oftentimes it starts with your defense. Those guys played high level complementary basketball not only in how they guarded but with each other.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anthony Black",
+          "Jalen Suggs",
+          "Paolo Banchero"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Coach Jamahl Mosley explains how the defensive synergy between Anthony Black, Jalen Suggs, and Paolo Banchero fuels the team's offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Coach Jamahl Mosley",
+      "timestamp": "04:23",
+      "summary_phrase": "Coach Mosley on preparing for the Cavaliers' frontcourt",
+      "names_mentioned": [
+        "James Harden",
+        "Donovan Mitchell",
+        "Evan Mobley"
+      ],
+      "excerpt": "It starts with James Harden, starts with Donovan Mitchell. Those two guys are big-time players.",
+      "quote": "It starts with James Harden, starts with Donovan Mitchell. Those two guys are big-time players, big-time offensive players. Evan Mobley was out the last time we played them and they've shifted their lineup a little bit here in some ways. So we got to make sure that we're ready to go with those two guys first and foremost. And then we know they have rim presence on both sides, so we're going to have to account for that. But more than anything for us, we want to do a great job with our fundamentals and our habits and make sure we're sound in those principles and concepts and then apply them to whomever we're playing.",
+      "text_blocks": [],
+      "start_seconds": 263,
+      "end_seconds": 307,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Mosley on preparing for the Cavaliers: It starts with James Harden and Donovan Mitchell. Those two guys are big time offensive players. We have to make sure we are ready to go with those two guys first and foremost.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "James Harden",
+          "Donovan Mitchell",
+          "Evan Mobley"
+        ],
+        "teams": [
+          "ORL",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Coach Jamahl Mosley discusses the upcoming challenge of facing the Cavaliers and their key players.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Coach Jamahl Mosley",
+      "timestamp": "05:00",
+      "summary_phrase": "Coach Mosley on Wendell Carter Jr.'s defensive versatility",
+      "names_mentioned": [
+        "Wendell Carter Jr.",
+        "Joel Embiid",
+        "LeBron James"
+      ],
+      "excerpt": "On the interior doing a great job guarding guys like Joel Embiid, on the perimeter guarding guys like LeBron.",
+      "quote": "On the interior doing a great job guarding guys like Joel Embiid, on the perimeter guarding guys like LeBron James, being able to switch onto the basketball, being able to protect the rim. You know, guys like that don't come around in this league that often with how well they can anchor your defense. And I think we're seeing that from him. He starts it for us, he ends it for us, and he's done a great job whether it's with another big by himself. It does not matter the combination of players out there, he's done a phenomenal job of impacting the game defensively.",
+      "text_blocks": [],
+      "start_seconds": 300,
+      "end_seconds": 340,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Coach Mosley on Wendell Carter Jr: Guys like that do not come around in this league that often with how well they can anchor your defense. He starts it for us and he ends it for us.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Wendell Carter Jr.",
+          "Joel Embiid",
+          "LeBron James"
+        ],
+        "teams": [
+          "ORL",
+          "PHI",
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Coach Jamahl Mosley praises the defensive versatility of Wendell Carter Jr. in guarding various positions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Goga Bitadze",
+      "timestamp": "06:16",
+      "summary_phrase": "Goga Bitadze on team resilience after injuries",
+      "names_mentioned": [
+        "Jalen Suggs",
+        "Anthony Black",
+        "Tristan Thompson",
+        "Desmond Bane"
+      ],
+      "excerpt": "We knew that nobody's going to come save us, you know. We got to stick together.",
+      "quote": "Being down, you know, two superstars in this league and two of our main guys, I mean, it always hurts to see them go down. But I mean, we knew that nobody's going to come save us, you know. We got to stick together, do it ourselves and everybody throughout the box score, whoever was out there, I mean, we just gave so much energy and shout out to those guys Jalen, Anthony Black, Tristan, Desmond, you know, just everybody was amazing out there. So we stuck together, we shared the ball, 33 assists, you know, we had good energy and it showed on the court.",
+      "text_blocks": [],
+      "start_seconds": 376,
+      "end_seconds": 417,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Goga Bitadze on playing without stars: We knew that nobody is going to come save us. We got to stick together do it ourselves and everybody throughout the box score gave so much energy.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Suggs",
+          "Anthony Black"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Goga Bitadze reflects on the team's resilience and collective effort in securing a win despite missing key players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Goga Bitadze",
+      "timestamp": "07:00",
+      "summary_phrase": "Goga Bitadze on Wendell Carter Jr.'s defensive effort",
+      "names_mentioned": [
+        "Wendell Carter Jr."
+      ],
+      "excerpt": "Every possession is just 100% effort. It's been like, I don't want to say too much good stuff.",
+      "quote": "To be honest, when we watch the clips after the games, you look at him and I mean, every possession is just 100% effort. It's been like, I don't want to say too much good stuff, but it's been like inspirational, you know, what he does and for him as well, you know, playing, it's not easy. He's a five-man, so he's used to being the five-man and just me coming in the lineup and he has to adjust around me. I mean, shout out to him and he does that for the team and that's the type of guy he is and shout out to him. He's been, I mean, great through pretty much every game.",
+      "text_blocks": [],
+      "start_seconds": 420,
+      "end_seconds": 465,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Goga Bitadze on Wendell Carter Jr: When we watch the clips after the games every possession is just 100 percent effort. It has been inspirational what he does.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Wendell Carter Jr."
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Goga Bitadze commends Wendell Carter Jr. for his inspirational effort and willingness to adjust roles for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Goga Bitadze",
+      "timestamp": "08:06",
+      "summary_phrase": "Goga Bitadze on the team's defensive identity",
+      "names_mentioned": [
+        "Wendell Carter Jr.",
+        "Jalen Sugsey",
+        "Tyrese Maxey"
+      ],
+      "excerpt": "It's everybody, too. The board. I mean, guards, they were they were amazing today.",
+      "quote": "We've always been, you know, good defensive team. It took us some time to figure it out, but just everybody, like you said, it's not just Wendell. It's everybody, too. The board. I mean, guards, they were they were amazing today. You know, Jalen made Tyrese Maxey's life miserable today and I think that was really important. This guy right here obviously, you know, going to come and play good defense every single game. So just everybody, like you said, we just needed to click a little bit and we've been doing a good job, so we just got to keep doing it.",
+      "text_blocks": [],
+      "start_seconds": 486,
+      "end_seconds": 526,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Goga Bitadze on defensive identity: It is not just Wendell. It is everybody. Jalen made Tyrese Maxey's life miserable today and I think that was really important.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Wendell Carter Jr.",
+          "Jalen Suggs",
+          "Tyrese Maxey"
+        ],
+        "teams": [
+          "ORL",
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Goga Bitadze discusses the team's defensive identity and the specific impact of Jalen Suggs on Tyrese Maxey.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Goga Bitadze",
+      "timestamp": "09:00",
+      "summary_phrase": "Goga Bitadze on the importance of the home win",
+      "names_mentioned": [],
+      "excerpt": "We've been struggling at home, everybody knows that, so it was really important for us.",
+      "quote": "We've been struggling at home, everybody knows that, so it was really important for us. I think we played some close games here as well, so just pretty much every game, you know, it's been close games. So today to get this win, I think we got the relief and I think for the fans as well, you know, because we really give our like we give good effort every single game and just to show it on the court, now it's it's good for us and yeah, that's it.",
+      "text_blocks": [],
+      "start_seconds": 540,
+      "end_seconds": 575,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Goga Bitadze on the home win: We have been struggling at home so it was really important for us. To get this win I think we got the relief and I think for the fans as well.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Goga Bitadze explains the significance of securing a home win for the team and the fans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Anthony Black",
+      "timestamp": "09:55",
+      "summary_phrase": "Anthony Black on his improved decision-making and driving",
+      "names_mentioned": [],
+      "excerpt": "Watching the game back, I saw a lot of driving angles I maybe didn't take.",
+      "quote": "Just watching the film back, we played the same team twice, it's easy to kind of see what you left on the table, what worked, what didn't work. So, you know, watching that game back, I saw a lot of driving angles I maybe didn't take. So tonight, you know, I just had to get into the paint, finish, you know, make the right play when it's there. And I think, you know, that's why I found success.",
+      "text_blocks": [],
+      "start_seconds": 595,
+      "end_seconds": 625,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Anthony Black on his performance: Watching the game back I saw a lot of driving angles I maybe did not take. So tonight I just had to get into the paint finish and make the right play.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Anthony Black discusses his process of reviewing game film to improve his decision-making and driving ability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Anthony Black",
+      "timestamp": "10:33",
+      "summary_phrase": "Anthony Black on the team's collective effort and spacing",
+      "names_mentioned": [
+        "Paolo Banchero",
+        "Franz Wagner"
+      ],
+      "excerpt": "We got a good offensive in place, good system that gives us a lot of space.",
+      "quote": "We got a good offensive in place, good system that gives us a lot of space to get downhill. And we got a lot of guys who can ball well right now. So, I think, you know, right now when our roster is the way it is, as long as we can give each other space and get to the paint, I think, you know, we'll we'll be able to keep finding good shots, finishing in the paint. And, you know, I think that's how we'll we'll find individual success that also helps, you know, the team win and we got guys out.",
+      "text_blocks": [],
+      "start_seconds": 633,
+      "end_seconds": 673,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Anthony Black on team offense: We have a good system that gives us a lot of space to get downhill. As long as we can give each other space and get to the paint we will be able to keep finding good shots.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Anthony Black explains how the team's offensive system creates spacing and opportunities for players to succeed.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Anthony Black",
+      "timestamp": "11:19",
+      "summary_phrase": "Anthony Black on playing off instincts",
+      "names_mentioned": [],
+      "excerpt": "I try to play off my instincts as much as I can.",
+      "quote": "Like you said, I felt like I was doing that once a game last year, but you know, this year, it's been a little different. And yeah, you know, I try to play off my instincts as much as I can. You know, just having the ball above the break, playing off of those guard-to-guard screens, you know, just allows me to find, you know, rhythm shots and different shots I shoot, you know, when I'm working on my game. So, yeah, you know, if it's there, you know, I'm looking to shoot rhythm shots, open shots. And, you know, especially if I'm, you know, making threes, I'm going to probably try to shoot, you know, a different type of shot.",
+      "text_blocks": [],
+      "start_seconds": 679,
+      "end_seconds": 726,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Anthony Black on his playing style: I try to play off my instincts as much as I can. Playing off of those guard to guard screens allows me to find rhythm shots.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Anthony Black talks about playing off his instincts and finding rhythm in his shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Anthony Black",
+      "timestamp": "12:14",
+      "summary_phrase": "Anthony Black on building momentum from the win",
+      "names_mentioned": [
+        "Franz Wagner",
+        "Paolo Banchero",
+        "Jalen Suggs"
+      ],
+      "excerpt": "It's definitely, you know, a good step in the right direction.",
+      "quote": "I don't know if I would say signature victory, but um, it's definitely, you know, a good step in the right direction. Big win for us, you know, obviously we got to play better at home. So, um, you know, when the atmosphere is how it is and you know, you're playing one of the best teams in the East, um, it's always good to, you know, get a win, build some momentum. You know, we play again here next game, so we're going to try to keep it rolling.",
+      "text_blocks": [],
+      "start_seconds": 734,
+      "end_seconds": 769,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Anthony Black on the win: It is definitely a good step in the right direction. Big win for us and we have to play better at home so we are going to try to keep it rolling.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Anthony Black discusses the importance of building momentum after a significant home win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Jalen Suggs",
+      "timestamp": "13:01",
+      "summary_phrase": "Jalen Suggs on overcoming shooting slumps and maintaining confidence",
+      "names_mentioned": [
+        "Jamahl Mosley",
+        "Jovan",
+        "Jamal Cain",
+        "Scoot Henderson"
+      ],
+      "excerpt": "Trying to understand, you know, that it'll all work itself out. It's intentional that, you know, I'm here.",
+      "quote": "Trying to understand, you know, that it'll all work itself out. It's intentional that, you know, I'm here, playing in Orlando, just playing in general. You know, and God has bigger plans for me than than shooting slumps. You know what I'm saying? And people go through way worse things than shooting slumps. So trying to keep that in perspective that, uh, you know, there's always something to learn, you know, in those moments and and during those, uh, you know, during those slumps. But, um, yeah, I I just wasn't playing up to my standard. I was a bit passive to be honest. So, really I I give a lot of praise to to the Lord first and foremost, but, um, uh, Jamahl Mosley, we had a great conversation and and he kind of put me in a good head space. Jovan, a great vet, one of my favorites, man, and keeping me motivated, you know what I'm saying? Understand that, you know, you got to work your way out of it, you know, and then not give in. And Jamal Cain has been in my ear, uh, Scoot's been in my ear, you know, of late, and his presence so far has been blessed. So, I mean, when you're surrounded by great people like that, you know, it makes it a bit easier to get out of those and and get back to who you are.",
+      "text_blocks": [],
+      "start_seconds": 781,
+      "end_seconds": 873,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 9,
+      "social_post": "Jalen Suggs on his shooting slump: God has bigger plans for me than shooting slumps. People go through way worse things. I just was not playing up to my standard and was a bit passive.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jamahl Mosley"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs discusses how he maintained confidence during a shooting slump with support from his coach and teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Jalen Suggs",
+      "timestamp": "14:26",
+      "summary_phrase": "Jalen Suggs on the team's defensive identity and growth",
+      "names_mentioned": [
+        "Philadelphia 76ers"
+      ],
+      "excerpt": "Energy on the ball first and foremost, you know, not letting teams play comfortably.",
+      "quote": "Energy on the ball first and foremost, you know, not letting teams play comfortably. You know, whether it's transition or the half court, you know, making sure that they feel us, you know, whenever they're bringing the ball up or trying to get in their actions. Secondly, I think we're doing a great job for the most part on the glass, limiting to one shots. Obviously we gave a couple up, especially in that first half, but for the most part, our bigs have done an amazing job in taking care of the paint, you know, and where those guards are, you know, at the elbows taking care of the long rebounds. So, you know, we only get one shot, uh, and we're contesting everything. I mean, it gets pretty hard to score on anybody in this league and I think we're doing a great job being locked in the detail in terms of that.",
+      "text_blocks": [],
+      "start_seconds": 866,
+      "end_seconds": 926,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jalen Suggs on defense: Energy on the ball first and foremost. Not letting teams play comfortably. We are contesting everything and it gets pretty hard to score on anybody in this league.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs details the team's defensive focus on ball pressure and rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Jalen Suggs",
+      "timestamp": "15:24",
+      "summary_phrase": "Jalen Suggs on Anthony Black's growth and potential",
+      "names_mentioned": [
+        "Anthony Black"
+      ],
+      "excerpt": "Anthony Black is a special human being, man, and he's really hard on himself.",
+      "quote": "Anthony Black is a special human being, man, and he's really hard on himself, um, as are a lot of us, you know, in this league and as are the great ones, um, which I think no doubt, he he's on the trajectory to be, man. He's so special. He does so many things on the floor, uh, create create, uh, advantages for open guys, get to the basket, um, get out in transition. Um, he can shoot the ball, you know, when when he's confident and and believing in his work, he can shoot the ball at a high level and then above all else, he guards, you know, like nobody else, you know, and I love being in the backcourt and and knowing that, you know, he's on the opposite wing of me. So, I have so much belief in him, man, and it's been so cool to see him grow, um, and to grow with him and uh, I wouldn't I wouldn't want this performance to go to nobody else, man. I'm so happy for him and uh, yeah, I'll be in his ear to keep it rolling, because this is this is who he is and he can do this consistently.",
+      "text_blocks": [],
+      "start_seconds": 924,
+      "end_seconds": 1003,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jalen Suggs on Anthony Black: Anthony Black is a special human being. He is on the trajectory to be great. I love being in the backcourt and knowing that he is on the opposite wing of me.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Anthony Black"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Suggs shares his admiration for Anthony Black's growth, work ethic, and defensive capabilities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Jalen Suggs",
+      "timestamp": "16:26",
+      "summary_phrase": "Jalen Suggs on reading the defense and Franz Wagner's influence",
+      "names_mentioned": [
+        "Franz Wagner"
+      ],
+      "excerpt": "Just trying to read the game, uh, like to watch Franz Wagner play up close.",
+      "quote": "Just trying to read the game, uh, like to watch Franz Wagner play up close in every single night. So, that's helped, um, and just how he reads, uh, how he slows his processing down and and and gets to his spots, you know, and shoots the shots that he wants to shoot. So, um, a lot of it is that, man, to be honest. Um, staying in the lab with our coaches, they do a great job in in helping me grow and pointing into me in terms of that. Um, and then once you get on the floor, it's trusting everything that you've done, trust everything that you've seen and um, yeah, today I tried to do that to the best of my ability and um, it turned out pretty well, so uh, yeah, a combination of those things.",
+      "text_blocks": [],
+      "start_seconds": 986,
+      "end_seconds": 1040,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jalen Suggs on his development: I like to watch Franz Wagner play up close every single night. How he slows his processing down and gets to his spots has helped me.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Franz Wagner"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs explains how watching Franz Wagner has influenced his own ability to read the game and process plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "7P41VZOjmuU",
+  "url": "https://www.youtube.com/watch?v=7P41VZOjmuU",
+  "channel_team": "Orlando Magic",
+  "published": "2026-12-15T03:15:28Z",
+  "duration_seconds": 1046,
+  "processed_at": "2026-12-15T15:00:14Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false
+}

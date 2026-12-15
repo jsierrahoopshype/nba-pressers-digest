@@ -33,6 +33,10 @@
         "context": "Darko Rajakovic discusses the Raptors' loss to the Hornets and the team's missed opportunities in the fourth quarter.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "-_Pes3THic8",
+        "rank": 1
       }
     },
     {
@@ -67,6 +71,10 @@
         "context": "Darko Rajakovic explains how the team evaluates performance during back-to-back games regardless of fatigue.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "-_Pes3THic8",
+        "rank": 3
       }
     },
     {
@@ -105,6 +113,10 @@
         "context": "Darko Rajakovic discusses the development and learning opportunities for two-way players Malachi Smith and Nate Billey.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "-_Pes3THic8",
+        "rank": 4
       }
     },
     {
@@ -138,6 +150,10 @@
         "context": "Darko Rajakovic praises Scottie Barnes as a superstar and All-Star caliber player.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "-_Pes3THic8",
+        "rank": 5
       }
     },
     {
@@ -173,6 +189,10 @@
         "context": "Darko Rajakovic discusses Jamison Battle's role in the rotation and his future playing time.",
         "best": true,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "-_Pes3THic8",
+        "rank": 7
       }
     },
     {
@@ -202,6 +222,10 @@
         "context": "Jamison Battle discusses the second unit's objective to play hard and maximize their minutes on the court.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "sWk4WZMWLxs",
+        "rank": 1
       }
     },
     {
@@ -233,6 +257,10 @@
         "context": "Jamison Battle talks about the importance of team chemistry and trusting one another on the floor.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "sWk4WZMWLxs",
+        "rank": 2
       }
     },
     {
@@ -263,6 +291,10 @@
         "context": "Jamison Battle reflects on the team's defensive rebounding effort against the Hornets.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "sWk4WZMWLxs",
+        "rank": 3
       }
     },
     {
@@ -299,6 +331,10 @@
         "context": "Jamison Battle discusses how the Hornets' defense targeted Scottie Barnes and how the team can support him.",
         "best": false,
         "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "sWk4WZMWLxs",
+        "rank": 4
       }
     }
   ],

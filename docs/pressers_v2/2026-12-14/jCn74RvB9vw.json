@@ -1,0 +1,254 @@
+{
+  "video_title": "Baylor Scheierman Explains His GROWTH: \"More and More Comfortable\" | Celtics vs Wizards Postgame",
+  "speakers_seen": [
+    "Baylor Scheierman"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Baylor Scheierman",
+      "timestamp": "00:03",
+      "summary_phrase": "Baylor Scheierman on Celtics' team effort during road trip",
+      "names_mentioned": [],
+      "excerpt": "everyone that stepped foot on the court impacted winning in a positive way.",
+      "quote": "Honestly, I just thought of it as an extension of the road trip with it being a back-to-back. It's really just finding a way to finish on a strong note. Obviously, we had some guys out, but with that, we know there's going to be opportunity for guys to step up, and I feel like everyone that stepped foot on the court impacted winning in a positive way.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Baylor Scheierman on the Celtics road trip mentality: We know there is going to be opportunity for guys to step up and I feel like everyone that stepped foot on the court impacted winning in a positive way.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Baylor Scheierman discusses the Celtics team effort during their road trip against the Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Baylor Scheierman",
+      "timestamp": "00:26",
+      "summary_phrase": "Baylor Scheierman on team chemistry and offensive pace",
+      "names_mentioned": [],
+      "excerpt": "we did a great job tonight of just running on makes and misses",
+      "quote": "I think just connection and pace. I think we did a great job tonight of just running on makes and misses, getting into our actions early, and then just doing a good job of sharing the ball, finding the open man, and then obviously making some shots.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Baylor Scheierman on the Celtics offensive flow: I think we did a great job tonight of just running on makes and misses, getting into our actions early, and then just doing a good job of sharing the ball.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Baylor Scheierman explains the team chemistry and offensive pace shown by the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Baylor Scheierman",
+      "timestamp": "00:54",
+      "summary_phrase": "Baylor Scheierman on developing leadership and basketball IQ",
+      "names_mentioned": [],
+      "excerpt": "I'm getting more and more comfortable being more communicative about what I see on the basketball court.",
+      "quote": "I think leadership is in multiple ways. For me, I think I'm getting more and more comfortable being more communicative about what I see on the basketball court. Obviously, I feel like I have a high IQ and so I'm able to read what's going on. And then I think just with my play too, understanding there's multiple ways to impact the game. You can score the ball, but you can also rebound, defend, draw offensive fouls. There's a lot of ways to impact the basketball game other than just that, and so I think that's part of leadership as well.",
+      "text_blocks": [],
+      "start_seconds": 54,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Baylor Scheierman on his development: I am getting more and more comfortable being more communicative about what I see on the basketball court. I feel like I have a high IQ and so I am able to read what is going on.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Baylor Scheierman reflects on his personal development regarding leadership and basketball IQ.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Baylor Scheierman",
+      "timestamp": "01:31",
+      "summary_phrase": "Baylor Scheierman on rebounding effort and ball luck",
+      "names_mentioned": [],
+      "excerpt": "half of rebounding is effort and half of it is you need the ball to bounce your way",
+      "quote": "Sometimes you just get lucky where the ball just seems to continue to bounce in the direction where you're going. I feel like half of rebounding is effort and half of it is you need the ball to bounce your way. In the first half, there were a few rebounds where I definitely made the extra effort to go get it, and then there were some that just bounced right to me. It's a balance of that, but it's more about just going every time because that allows you the best opportunity to get them.",
+      "text_blocks": [],
+      "start_seconds": 91,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Baylor Scheierman on the art of rebounding: I feel like half of rebounding is effort and half of it is you need the ball to bounce your way. Sometimes you just get lucky where the ball just seems to continue to bounce in your direction.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Baylor Scheierman describes his approach to rebounding and the role of effort versus luck.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Baylor Scheierman",
+      "timestamp": "02:16",
+      "summary_phrase": "Baylor Scheierman on maintaining an aggressive mindset",
+      "names_mentioned": [],
+      "excerpt": "I always want to be this aggressive.",
+      "quote": "I always want to be this aggressive. Depending on who's in and out of the lineup, there's more opportunities for that throughout the game. But for me, I've definitely set my mindset to just continue to be super aggressive. The coaches and all the guys are continuing to feed that to me and tell me to continue to be aggressive, continue to try to create for myself and for others.",
+      "text_blocks": [],
+      "start_seconds": 136,
+      "end_seconds": 163,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Baylor Scheierman on his aggressive mindset: I have definitely set my mindset to just continue to be super aggressive. The coaches and all the guys are continuing to feed that to me and tell me to continue to be aggressive.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Baylor Scheierman discusses his mindset regarding maintaining an aggressive offensive approach.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Baylor Scheierman",
+      "timestamp": "02:40",
+      "summary_phrase": "Baylor Scheierman on the art of drawing offensive fouls",
+      "names_mentioned": [],
+      "excerpt": "it starts with just defense and physicality and just pressure on the ball",
+      "quote": "It starts with just defense and physicality and just pressure on the ball and being a hound defensively. That leads to the opportunities. On top of that, you kind of have to have a little anticipation of what's going to happen if there's a screen coming or if you're seeing it in front of you, a guy coming for a dribble handoff. It's just a little bit of both, a little bit of gamesmanship and a little bit of just awareness.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 191,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Baylor Scheierman on drawing offensive fouls: It is just a little bit of both, a little bit of gamesmanship and a little bit of just awareness.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Baylor Scheierman explains the defensive techniques required to draw offensive fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Baylor Scheierman",
+      "timestamp": "03:10",
+      "summary_phrase": "Baylor Scheierman on Derrick White's offensive impact",
+      "names_mentioned": [
+        "Derrick White"
+      ],
+      "excerpt": "his aggressiveness of just really looking to attack and create his own shot has been great for us",
+      "quote": "It's huge for us. I think his aggressiveness of just really looking to attack and create his own shot has been great for us, especially these past few games. It just opens the floor for everyone else too and allows opportunities for everyone else to kind of grow and continue to find theirs.",
+      "text_blocks": [],
+      "start_seconds": 190,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Baylor Scheierman on Derrick White: His aggressiveness of just really looking to attack and create his own shot has been great for us. It just opens the floor for everyone else too.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Derrick White"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Baylor Scheierman praises the offensive impact and aggressiveness of teammate Derrick White.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Baylor Scheierman",
+      "timestamp": "03:46",
+      "summary_phrase": "Baylor Scheierman on maintaining focus during a long season",
+      "names_mentioned": [],
+      "excerpt": "I really just don't care. It's a long season and I understand there's going to be ebbs and flows.",
+      "quote": "I really just don't care. It's a long season and I understand there's going to be ebbs and flows. I think I do a really good job of being able to flush each game regardless if it goes good or bad. The confidence from my work takes over. I'm pretty confident in myself and my ability to impact the game regardless of how it's going for me. Water always finds its levels.",
+      "text_blocks": [],
+      "start_seconds": 226,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Baylor Scheierman on staying focused during a long NBA season: I really just don't care. I think I do a really good job of being able to flush each game regardless if it goes good or bad. Water always finds its levels.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Baylor Scheierman discusses how he maintains focus and confidence throughout the long NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "jCn74RvB9vw",
+  "url": "https://www.youtube.com/watch?v=jCn74RvB9vw",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-15T03:53:00Z",
+  "duration_seconds": 264,
+  "processed_at": "2026-12-15T14:59:32Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

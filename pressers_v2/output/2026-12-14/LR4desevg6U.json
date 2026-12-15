@@ -1,0 +1,245 @@
+{
+  "video_title": "Denver Nuggets Full Practice Media Availability | 12.14.26",
+  "speakers_seen": [
+    "Coach Adelman",
+    "Jamal Murray",
+    "Demar Derozan"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Adelman",
+      "timestamp": "00:57",
+      "summary_phrase": "Coach Adelman on the challenge of integrating new players",
+      "names_mentioned": [
+        "Russ",
+        "Peyton"
+      ],
+      "excerpt": "trying to find the rhythm of who we are going through adversity with this group is completely different",
+      "quote": "This group is trying to find the rhythm of who we are going through adversity with this group is completely different than it was with the group last year, the group the year before when it was more Russ and Peyton coming on. All those teams had to find a different rhythm to how they dealt with adversity. This group has been unique in the sense that for the most part, we have had down moments, we have bounced back outside the road trip where we lost three in a row.",
+      "text_blocks": [],
+      "start_seconds": 57,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Adelman says this year's Nuggets group is unique in how they handle adversity compared to previous seasons, noting the team is still trying to find their rhythm.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Coach Adelman discusses the team's current rhythm and how they are navigating adversity compared to previous seasons.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Adelman",
+      "timestamp": "02:13",
+      "summary_phrase": "Coach Adelman on team expectations and the competitive landscape",
+      "names_mentioned": [],
+      "excerpt": "you really are living day by day and that's why you can't get too high after you win",
+      "quote": "You really are living day by day and that's why you can't get too high after you win a game like we won and you can't get too low when Golden State blows you out. We are working our way through it. I haven't changed expectations. I said it the first day we met with you guys, we just got to get in the tournament.",
+      "text_blocks": [],
+      "start_seconds": 133,
+      "end_seconds": 158,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Adelman on the Nuggets current mindset: You cannot get too high after a win or too low after a blowout loss. He maintains that the primary goal remains just getting into the tournament.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Coach Adelman comments on the team's day-to-day approach and his expectations for the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Adelman",
+      "timestamp": "03:40",
+      "summary_phrase": "Coach Adelman praises Marvin's impact on the team",
+      "names_mentioned": [
+        "Demar",
+        "Marvin"
+      ],
+      "excerpt": "the guy that really stands out to me is Marvin. Marvin's been great",
+      "quote": "Demar has had a really good burst the last few games and the guy that really stands out to me is Marvin. Marvin's been great. His activity at the rim, his ability to put pressure on the rim. We haven't shot the three well this year, but that doesn't mean that his roles don't lead to attacking advantage closeouts. He's been really impressive this year, man. Don't look at the stats, just watch the games. He's been impactful.",
+      "text_blocks": [],
+      "start_seconds": 220,
+      "end_seconds": 250,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Coach Adelman is urging fans to look past the box score when evaluating Marvin. He says Marvin has been incredibly impactful this year through his activity and pressure at the rim.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Demar Derozan",
+          "Marvin"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Coach Adelman praises the recent performance and impact of Demar Derozan and Marvin.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamal Murray",
+      "timestamp": "08:53",
+      "summary_phrase": "Jamal Murray on studying post footwork from other players",
+      "names_mentioned": [
+        "Brandon Roy",
+        "Dirk",
+        "Hakeem"
+      ],
+      "excerpt": "Brandon Roy, Dirk, Hakeem, and then coming up with stuff that works for me and myself",
+      "quote": "They ask me this in the playoffs. Brandon Roy, Dirk, Hakeem, and then coming up with stuff that works for me and myself. I grew up playing the five and then I didn't keep growing so I play the point. So yeah, the post is I love the footwork. I can slow roll it, you can go hard, you can hook shots, there's pump fakes. It's a different pace than playing on the perimeter, so it's just a different, different speed.",
+      "text_blocks": [],
+      "start_seconds": 533,
+      "end_seconds": 564,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Jamal Murray explains his post footwork, citing Brandon Roy, Dirk Nowitzki, and Hakeem Olajuwon as influences. He says he loves the post because it offers a different pace than playing on the perimeter.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brandon Roy",
+          "Dirk Nowitzki",
+          "Hakeem Olajuwon"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Jamal Murray explains how he developed his post footwork by studying other NBA players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamal Murray",
+      "timestamp": "12:32",
+      "summary_phrase": "Jamal Murray on the importance of low-man defense",
+      "names_mentioned": [
+        "Nikola"
+      ],
+      "excerpt": "being there, being there as a low man, talking that you're there as a low man",
+      "quote": "Being there, being there as a low man, talking that you're there as a low man and then giving an appropriate help if you're not needed or if you needed. But being there is a big one. It's better to be there and saying that you're there so that I know that I don't have to be there.",
+      "text_blocks": [],
+      "start_seconds": 752,
+      "end_seconds": 774,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jamal Murray breaks down the importance of low man defense, emphasizing that communication is key so teammates know when help is coming.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Jamal Murray describes the importance of communication and positioning as a low-man defender.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Demar Derozan",
+      "timestamp": "16:30",
+      "summary_phrase": "Demar Derozan on playing with more pace and aggression",
+      "names_mentioned": [
+        "Dejounte"
+      ],
+      "excerpt": "just trying to be aggressive early and not think too much",
+      "quote": "Just trying to be aggressive early and not think too much. Just going out there, just playing. Just trying to make something happen, whether if it's for myself or for my teammates and I think we all kind of been doing that, playing for one another more so than anything.",
+      "text_blocks": [],
+      "start_seconds": 990,
+      "end_seconds": 1009,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Demar Derozan says his focus lately has been on playing with more aggression and not overthinking his decisions on the floor.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Demar Derozan discusses his mindset of playing with aggression and focusing on team play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Demar Derozan",
+      "timestamp": "18:30",
+      "summary_phrase": "Demar Derozan on the joy of playing in the NBA",
+      "names_mentioned": [],
+      "excerpt": "just being able to still play. 18 years, you can't take that for granted at all",
+      "quote": "Just being able to still play. 18 years, you can't take that for granted at all. Not many guys get to have the longevity in this league. It's hard, it's tough. The league is so talented, so many guys coming in every single year. So for me, just being able to have the opportunity to be able to play and playing in front of the fans, being around the league so long, seeing so many changes, it's crazy.",
+      "text_blocks": [],
+      "start_seconds": 1110,
+      "end_seconds": 1140,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Demar Derozan reflects on his 18 year career, saying he does not take his longevity for granted in a league that is constantly getting younger and more talented.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Demar Derozan reflects on his 18-year career and the gratitude he feels for his longevity in the league.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "LR4desevg6U",
+  "url": "https://www.youtube.com/watch?v=LR4desevg6U",
+  "channel_team": "Denver Nuggets",
+  "published": "2026-12-14T20:51:00Z",
+  "duration_seconds": 1295,
+  "processed_at": "2026-12-15T15:01:16Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false
+}

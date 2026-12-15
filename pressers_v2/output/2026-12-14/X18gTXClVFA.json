@@ -1,0 +1,164 @@
+{
+  "video_title": "Cavs Practice | Kenny Atkinson Media Availability | 12.14.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:25",
+      "summary_phrase": "Kenny Atkinson on balancing starting lineups and bench rotations",
+      "names_mentioned": [],
+      "excerpt": "we're looking for the balance lineups, both starters and bench",
+      "quote": "I think that's part of it. I also think we're looking for the balance lineups, both starters and bench. We got to, like I said, look at other options, and that's where we are right now.",
+      "verbatim_original_language": "",
+      "start_seconds": 25,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavs are still looking for the right balance between starters and bench lineups as they evaluate their rotation options.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson discusses his approach to managing starting lineups and bench rotations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:55",
+      "summary_phrase": "Kenny Atkinson on player development and team archetypes",
+      "names_mentioned": [],
+      "excerpt": "it takes time to get that archetype",
+      "quote": "Like anything, it takes time. It takes time to get that archetype. But he's done what we asked, like as far as cutting, being active, running the floor, pushing the ball off of rebounds. So I'm not displeased with how he's picked up what we do.",
+      "verbatim_original_language": "",
+      "start_seconds": 55,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson on player development: It takes time to get that archetype but he is pleased with the effort in cutting and running the floor.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson comments on a player's development and his ability to adapt to the team's offensive system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:31",
+      "summary_phrase": "Kenny Atkinson on offensive flow and second unit opportunities",
+      "names_mentioned": [],
+      "excerpt": "the way we play it rushes out in the flow of things",
+      "quote": "The way we play it rushes out in the flow of things. I definitely think in the second unit there's more opportunity for that. But we do a pretty good job of defining what we want from guys, and we got smart players, so they understand who they're out with.",
+      "verbatim_original_language": "",
+      "start_seconds": 91,
+      "end_seconds": 110,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson notes that the second unit offers more opportunity for offensive flow and believes the team has the smart players to adapt to different lineup combinations.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson explains how the team manages offensive flow and roles within the second unit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:13",
+      "summary_phrase": "Kenny Atkinson on defensive adjustments and team improvement",
+      "names_mentioned": [],
+      "excerpt": "you got to look to tweak and change",
+      "quote": "Listen to us from the 24th on defense. You got to look to tweak and change. We obviously study it. We've done a couple things lately that we're stuck with to change it up to find improvement.",
+      "verbatim_original_language": "",
+      "start_seconds": 133,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavs are actively tweaking their defensive scheme to find improvement after analyzing recent performance data.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson addresses the need for defensive adjustments following the team's recent performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "04:07",
+      "summary_phrase": "Kenny Atkinson on defensive activity and forcing turnovers",
+      "names_mentioned": [],
+      "excerpt": "we've upped our defensive activity",
+      "quote": "For sure, and I think we are looking for little wins. Obviously we've upped our defensive activity. You can see that's helping, kind of incremental gains, forced the Golden State into a lot of turnovers. We just got to generate more with our defense. So definitely seeing an uptick in our general activity.",
+      "verbatim_original_language": "",
+      "start_seconds": 247,
+      "end_seconds": 267,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson wants the Cavs to generate more offense from their defense and is encouraged by the recent uptick in defensive activity and forced turnovers.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson reflects on the team's increased defensive activity and success in forcing turnovers against the Golden State Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "X18gTXClVFA",
+  "url": "https://www.youtube.com/watch?v=X18gTXClVFA",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-14T20:22:39Z",
+  "duration_seconds": 306,
+  "processed_at": "2026-12-15T15:01:23Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false
+}

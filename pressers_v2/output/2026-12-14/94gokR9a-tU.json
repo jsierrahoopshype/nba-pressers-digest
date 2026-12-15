@@ -1,0 +1,377 @@
+{
+  "video_title": "Dusty May on Santi Aldama, Cooper Flagg and Kyrie Irving | Mavericks vs. Bucks Pregame",
+  "speakers_seen": [
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Unidentified speaker",
+      "timestamp": "00:12",
+      "summary_phrase": "Kyrie Irving's injury status and workload management before the game",
+      "names_mentioned": [
+        "Kyrie Irving"
+      ],
+      "excerpt": "I'm not sure what's going to happen, but I don't think we'll know until game day for sure.",
+      "quote": "This is just more of just being precautionary. I'm not sure what's going to happen, but I don't think we'll know until game day for sure.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 22,
+      "speaker_confidence": "inferred",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "Kyrie Irving remains day to day with an injury. The team says they will not know his status for sure until game day.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "The coach discusses the injury status of Kyrie Irving ahead of the upcoming game against the Bucks.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Unidentified speaker",
+      "timestamp": "00:31",
+      "summary_phrase": "Santi Aldama's role and expected impact on the team tonight",
+      "names_mentioned": [
+        "Santi Aldama"
+      ],
+      "excerpt": "We're going to go with Santi tonight to play a little bit bigger.",
+      "quote": "There were several guys that we considered. We're going to go with Santi tonight to play a little bit bigger, to give us a little bit more shooting and floor spacing on the court, and hopefully improve our rebounding as well.",
+      "text_blocks": [],
+      "start_seconds": 31,
+      "end_seconds": 47,
+      "speaker_confidence": "inferred",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Santi Aldama gets the start tonight as the team looks to play bigger and improve their floor spacing and rebounding.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Santi Aldama"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "The coach explains the decision to start Santi Aldama to improve the team's size and floor spacing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Unidentified speaker",
+      "timestamp": "01:08",
+      "summary_phrase": "The team's transition offense success and defensive connection",
+      "names_mentioned": [],
+      "excerpt": "It's probably as much of a connection to our steals and deflections as anything else.",
+      "quote": "Without digging too deep, I would say it's probably as much of a connection to our steals and deflections as anything else where we deflect a pass, we come up with it, and then we're in the open floor. We've done pretty well when we've had numbers getting out. We haven't converted, there have been several one-on-one open court possessions that we haven't been able to convert in the last couple games. I think whenever we get to where we're finishing those more consistently, we'll be able to take another jump.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 103,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "The team is focusing on converting more open court opportunities after steals to help the offense take the next step.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "The coach analyzes the team's transition offense and the need for better finishing on open court possessions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Unidentified speaker",
+      "timestamp": "01:59",
+      "summary_phrase": "The team's long, athletic roster and calculated defensive risks",
+      "names_mentioned": [],
+      "excerpt": "We are long, athletic, and we have some guys with some unique anticipation skills.",
+      "quote": "I'm sure that their confidence increases as something works or decreases as it doesn't work. Also, it's a matter of just our personnel, the way we're built. We are long, athletic, and we have some guys with some unique anticipation skills. And we also have to make a calculated risk. We have some shortcomings in other areas, so how do you make up for your shortcomings? You've got to find some other facets of the game, and so we knew for us to score as much as we needed to, we were going to have to generate some points off of our defense.",
+      "text_blocks": [],
+      "start_seconds": 119,
+      "end_seconds": 159,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Building a defensive identity around length and athleticism is a calculated risk to make up for shortcomings in other areas.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "The coach explains how the team's roster construction necessitates a defensive strategy that generates points.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Unidentified speaker",
+      "timestamp": "02:42",
+      "summary_phrase": "Kyrie Irving's veteran leadership and calming presence on the team",
+      "names_mentioned": [
+        "Kyrie Irving"
+      ],
+      "excerpt": "He just calms us down, he stops runs, and defensively he's solid, he's sound.",
+      "quote": "He just calms us down, he stops runs, and defensively he's solid, he's sound. I think just a number of things. Anytime you have a veteran that's been through the wars, maybe it's just a calming word in a huddle. We are on a one-game winning streak, I think, with our first three without Kyrie. So it's another challenge to see if we can find the offense, find the intangibles without him again tonight.",
+      "text_blocks": [],
+      "start_seconds": 162,
+      "end_seconds": 190,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kyrie Irving provides a calming veteran presence that helps the team stop runs and stay sound defensively.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "The coach describes the veteran leadership and calming influence Kyrie Irving provides to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Unidentified speaker",
+      "timestamp": "03:36",
+      "summary_phrase": "Cooper Flagg's defensive impact and anticipation skills",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "With special talents like Cooper, it's more of the other four guys have to be locked in.",
+      "quote": "With special talents like Cooper, it's more of the other four guys have to be locked in and they're anticipating that he's going to be a little bit more risky when it comes to the steals, and they've got to be in a position to cover for him in a basically a four-man rotation when he isn't able to get the steal. But also, he's doing a good job of playing his gap rules and getting the passes out. He has great length, and we noticed this summer that his anticipation was something that not everyone has, and so we thought that this could be a weapon.",
+      "text_blocks": [],
+      "start_seconds": 216,
+      "end_seconds": 257,
+      "speaker_confidence": "inferred",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Cooper Flagg is being given the freedom to take defensive risks because of his unique anticipation skills, but the rest of the team must be ready to cover for him.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "The coach discusses the defensive risks and anticipation skills shown by Cooper Flagg.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Unidentified speaker",
+      "timestamp": "04:46",
+      "summary_phrase": "The impact of shooting and floor spacing on team performance",
+      "names_mentioned": [
+        "Cooper Flagg",
+        "Kyrie Irving"
+      ],
+      "excerpt": "Anytime you have shooting, you're adding floor spacing, you're adding driving lanes for Cooper and Kyrie.",
+      "quote": "Anytime you have shooting, you're adding floor spacing, you're adding driving lanes for Cooper and Kyrie. You're adding just the game looks different and feels different when you have the more shooting you have on the floor, and we're going to face that tonight with the Bucks. They have an ability to spread the floor, and when you look at the other team's defense, it looks different against them than it does other teams, and so just the value of shooting is something that across the board makes everyone a little bit better.",
+      "text_blocks": [],
+      "start_seconds": 286,
+      "end_seconds": 322,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "The value of shooting cannot be overstated as it creates driving lanes for stars like Cooper Flagg and Kyrie Irving.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg",
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "DAL",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "The coach explains the importance of shooting and floor spacing for the team's offensive efficiency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Unidentified speaker",
+      "timestamp": "05:18",
+      "summary_phrase": "The team's progress toward consistency and fundamental play",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "We're getting closer. We're not playing as consistently as we need to with some of our fundamentals.",
+      "quote": "We're getting closer. We're not playing as consistently as we need to with some of our fundamentals, but we are getting where we're playing much more consistent with our approach. In the last game, anytime we take Cooper out, they would cut the lead down, so no, we're not playing as consistent as we need to with some of our fundamentals, but we are getting where we're playing much more consistent with our approach.",
+      "text_blocks": [],
+      "start_seconds": 318,
+      "end_seconds": 346,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "The team is still working on consistency with their fundamentals, noting that the lead often shrinks when Cooper Flagg is off the floor.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "The coach assesses the team's inconsistency and reliance on Cooper Flagg during game rotations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Unidentified speaker",
+      "timestamp": "06:01",
+      "summary_phrase": "Defining the team's identity as an aggressive, connected unit",
+      "names_mentioned": [],
+      "excerpt": "We want to be a team that's aggressive defensively and active.",
+      "quote": "We want to be a team that's aggressive defensively and active, and we want a team that shares the ball and makes the simple plays. We want to be known as a great passing team and a team defensively that you're flying around, you're making plays, you're covering for each other, and just you look really, really connected.",
+      "text_blocks": [],
+      "start_seconds": 361,
+      "end_seconds": 383,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "The goal is to be a connected team that is aggressive defensively and shares the ball on offense.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "The coach outlines the desired team identity focused on defensive aggression and ball movement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Unidentified speaker",
+      "timestamp": "06:24",
+      "summary_phrase": "The challenge of Milwaukee's shooting and spacing",
+      "names_mentioned": [
+        "Khris Middleton",
+        "AJ Green",
+        "Cooper Flagg"
+      ],
+      "excerpt": "The shooting mainly, especially the ability of Giannis and those guys to shoot pocket threes.",
+      "quote": "The shooting mainly, especially the ability of Giannis and those guys to shoot pocket threes from 27, 28 feet. Obviously Khris wears a threat, and then AJ Green are threats at the pick and pop five. So scoring the ball is where they've been at their best. They've been able to spread you out, make shots. Obviously AJ Green, and they've just got so many shooters. And then when Hakeem was in, he's such a unique one-on-one player that with spacing, he's even more effective. But mostly the shooting and spacing and the guys that can make plays.",
+      "text_blocks": [],
+      "start_seconds": 384,
+      "end_seconds": 422,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Facing the Bucks requires a defensive focus on their elite shooting and spacing from deep.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Khris Middleton",
+          "AJ Green"
+        ],
+        "teams": [
+          "DAL",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "The coach breaks down the offensive threats posed by the Milwaukee Bucks' shooting and spacing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Unidentified speaker",
+      "timestamp": "07:16",
+      "summary_phrase": "Evaluating Santi Aldama's maturity and development as a college freshman",
+      "names_mentioned": [
+        "Santi Aldama"
+      ],
+      "excerpt": "He just seemed very, very mature for a college freshman.",
+      "quote": "He just seemed very, very mature for a college freshman. Obviously rock solid, he's physically developed. He just seemed like someone that didn't get rattled, he ran his team, he did what, he just was one of those guys that looked like a seasoned vet as a 19-year-old.",
+      "text_blocks": [],
+      "start_seconds": 436,
+      "end_seconds": 454,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Santi Aldama stood out as a freshman because he played with the maturity of a seasoned veteran.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Santi Aldama"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "The coach reflects on the maturity and physical development of Santi Aldama as a young player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "94gokR9a-tU",
+  "url": "https://www.youtube.com/watch?v=94gokR9a-tU",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-15T00:35:25Z",
+  "duration_seconds": 461,
+  "processed_at": "2026-12-15T15:00:32Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

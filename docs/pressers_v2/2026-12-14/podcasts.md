@@ -44,7 +44,17 @@ From: [DISASTER Brewing For Cavs? Can Cleveland Fix this Season? \| Hoop Collect
 
 <small>[Clip it](presserclips://clip?v=XSh5qVfEHIQ&t=413&q=2) · [Send to Slack](presserclips://clip?v=XSh5qVfEHIQ&t=413&q=2&slack=1)</small>
 
-**5. Lou Williams — "As is, this team is cooked. Once we get to a place where every week we're having a conversation." — Lou Williams declares the Cleveland Cavaliers are finished as a competitive team** [01:51](https://www.youtube.com/watch?v=KW6hUJE71Bc&t=111s)
+**5. Chris Mannix — "Anthony Davis is the biggest name, and it's no surprise that the Wizards are" — Anthony Davis is the biggest name on the trade market** [03:52](https://www.youtube.com/watch?v=zLK2I3u84dY&t=232s)
+
+Chris Mannix: "I mean **Anthony Davis** is the biggest name, and it's no surprise that the Wizards are. I've gotten no indication from inside the Celtics they're considering it. Maybe it just isn't a fit, maybe the risk of **Anthony Davis** over a multi-year contract extension is too great. These are all opinions that I understand. But **Anthony Davis** is likely to go. It's pretty clear the Wizards don't see an AD contract extension in their future and AD wants to get a new deal."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=232s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=232s)
+
+From: [NBA Trade Season Begins \| The Story with Rachel Nichols](https://www.youtube.com/watch?v=zLK2I3u84dY) · *Sports Illustrated*
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=232&q=8) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=232&q=8&slack=1)</small>
+
+**6. Lou Williams — "As is, this team is cooked. Once we get to a place where every week we're having a conversation." — Lou Williams declares the Cleveland Cavaliers are finished as a competitive team** [01:51](https://www.youtube.com/watch?v=KW6hUJE71Bc&t=111s)
 
 Lou Williams: "As is, this team is cooked. Once we get to a place where every week we're having a conversation about the Cleveland Cavaliers outside of basketball, and it's about what's going on in the locker room, what's going on in the bench, this guy on like that guy, and that guy on like this guy, and this don't mix. Once we get to that place, you're cooked. It's time to start moving some furniture around and start adjusting some things. From where this team started two years ago, from where they are today, it's gotten progressively worse and at this point, it doesn't look like it's going to get any better. So as is, this team is for sure cooked. It's time to start moving some things."
 
@@ -54,7 +64,7 @@ From: [Lou - Cavs are COOKED! James Harden ISN'T the problem in Cleveland?!?](ht
 
 <small>[Clip it](presserclips://clip?v=KW6hUJE71Bc&t=111&q=2) · [Send to Slack](presserclips://clip?v=KW6hUJE71Bc&t=111&q=2&slack=1)</small>
 
-**6. Carmelo Anthony — "He was so hyped that, 'Oh, I got my opportunity. I'm a kill this nigga.'" — Carmelo Anthony on the excitement of playing against LeBron James** [08:13](https://www.youtube.com/watch?v=rVzmykzYkpM&t=493s)
+**7. Carmelo Anthony — "He was so hyped that, 'Oh, I got my opportunity. I'm a kill this nigga.'" — Carmelo Anthony on the excitement of playing against LeBron James** [08:13](https://www.youtube.com/watch?v=rVzmykzYkpM&t=493s)
 
 Carmelo Anthony: "Even like AI coming to the game. That's what I'm saying. When Iverson crossed him, I wonder if he was like, 'Nigga, I'm a kill this nigga.' He was so hyped that, 'Oh, I got my opportunity. I'm a kill this nigga.' That's how AI was. And he bop-bop, and he bit all shit. In the hood, you bop-bop with a nigga and he switch his feet, I got to try it again just to get him out of there. And that's what AI did. And he hit the shot. Mike swung too. That's how I do his feet. He swiped, I said, 'Nigga, you dancing now.' He got that forever. He don't have to do nothing else. He could retire that day."
 
@@ -64,7 +74,7 @@ From: [Carmelo Anthony, KevOnStage & Tony Baker Roast the WILDEST Moments of 202
 
 <small>[Clip it](presserclips://clip?v=rVzmykzYkpM&t=493&q=2) · [Send to Slack](presserclips://clip?v=rVzmykzYkpM&t=493&q=2&slack=1)</small>
 
-**7. Chandler Parsons — "The only thing we hang up in a garden is championship banners." — Celtics should not hang NBA Cup banner at TD Garden** [03:32](https://www.youtube.com/watch?v=6kEtwFUaQCU&t=212s)
+**8. Chandler Parsons — "The only thing we hang up in a garden is championship banners." — Celtics should not hang NBA Cup banner at TD Garden** [03:32](https://www.youtube.com/watch?v=6kEtwFUaQCU&t=212s)
 
 Chandler Parsons: "Tatum was asked about if the Celtics would be hanging the NBA Cup banner in the rafters there at TD Garden. He said, 'The only thing we hang up in a garden is championship banners.' I think we found a sweet spot with the practice facility. I love this comment by **Jayson Tatum**. This has been going on for many years before he was alive and hopefully it goes on many years after. But I think this is a great stepping stone in the middle of a season, but this is not what you play for."
 
@@ -74,7 +84,7 @@ From: [Boogie, Chandler & Lou Debate if the Celtics Should RAISE the NBA Cup Ban
 
 <small>[Clip it](presserclips://clip?v=6kEtwFUaQCU&t=212&q=5) · [Send to Slack](presserclips://clip?v=6kEtwFUaQCU&t=212&q=5&slack=1)</small>
 
-**8. KevOnStage — "In your head you like, 'Nigga, I'm going at him.' You confident because of what you've accomplished." — KevOnStage on his confidence in challenging LeBron James** [07:36](https://www.youtube.com/watch?v=rVzmykzYkpM&t=456s)
+**9. KevOnStage — "In your head you like, 'Nigga, I'm going at him.' You confident because of what you've accomplished." — KevOnStage on his confidence in challenging LeBron James** [07:36](https://www.youtube.com/watch?v=rVzmykzYkpM&t=456s)
 
 **KevOnStage:** "When you come into the league, if he was in for one more year, you confident. In your head you like, 'Nigga, I'm going at him.' You confident because of what you've accomplished."
 
@@ -86,7 +96,7 @@ From: [Carmelo Anthony, KevOnStage & Tony Baker Roast the WILDEST Moments of 202
 
 <small>[Clip it](presserclips://clip?v=rVzmykzYkpM&t=456&q=1) · [Send to Slack](presserclips://clip?v=rVzmykzYkpM&t=456&q=1&slack=1)</small>
 
-**9. Arhii Shumpert — "I feel like they only go as far as Luka is healthy and it looks like he's starting to slow up." — Arhii evaluates the Mavericks' performance and Luka Doncic's health** [1:02:29](https://www.youtube.com/watch?v=KLeWiMdEBVE&t=3749s)
+**10. Arhii Shumpert — "I feel like they only go as far as Luka is healthy and it looks like he's starting to slow up." — Arhii evaluates the Mavericks' performance and Luka Doncic's health** [1:02:29](https://www.youtube.com/watch?v=KLeWiMdEBVE&t=3749s)
 
 Arhii Shumpert: "It's exciting. I'm going to say that. It's exciting. I love seeing the white fire, the white lightning out here. But I agree with you. I feel like they only go as far as **Luka** is healthy and it looks like he's starting to slow up."
 
@@ -853,6 +863,142 @@ Carmelo Anthony: "Even like AI coming to the game. That's what I'm saying. When 
 [https://www.youtube.com/watch?v=rVzmykzYkpM&t=923s](https://www.youtube.com/watch?v=rVzmykzYkpM&t=923s)
 
 <small>[Clip it](presserclips://clip?v=rVzmykzYkpM&t=923&q=3) · [Send to Slack](presserclips://clip?v=rVzmykzYkpM&t=923&q=3&slack=1)</small>
+
+---
+
+## NBA Trade Season Begins | The Story with Rachel Nichols — *Sports Illustrated*
+
+Source: [https://www.youtube.com/watch?v=zLK2I3u84dY](https://www.youtube.com/watch?v=zLK2I3u84dY)
+
+_Speakers identified: Rachel Nichols, Chris Mannix_
+
+**1. Chris Mannix — "it is the unofficial start of trade season in the NBA" — December 15th marks the unofficial start of NBA trade season** [00:40](https://www.youtube.com/watch?v=zLK2I3u84dY&t=40s)
+
+Chris Mannix: "It is the unofficial start of trade season in the NBA where a lot of the players that were signed in the off season, who have contracts that prohibit them from being traded up to a certain point, they are free to be traded. So this is where the action begins, all leading up to the February trade deadline."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=40s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=40s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=40&q=1) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=40&q=1&slack=1)</small>
+
+**2. Chris Mannix — "I think you look at a team like Denver, which has been spinning its wheels" — Denver Nuggets are a team to watch before trade deadline** [01:05](https://www.youtube.com/watch?v=zLK2I3u84dY&t=65s)
+
+Chris Mannix: "I think you have to look up at the top of the standings in both conferences. I think you look at a team like Denver, which has been spinning its wheels for most of this season and has one of the best players still in the NBA in **Nikola Jokic**. That's a team I'm certainly keeping my eye on."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=65s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=65s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=65&q=2) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=65&q=2&slack=1)</small>
+
+**3. Chris Mannix — "Oklahoma City has a cache of draft picks and some movable contracts" — Oklahoma City Thunder have assets to make a trade** [01:35](https://www.youtube.com/watch?v=zLK2I3u84dY&t=95s)
+
+Chris Mannix: "We know Oklahoma City has a cache of draft picks and some movable contracts there. They've been dealing with a lot of injury issues over the course of the season."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=95s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=95s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=95&q=3) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=95&q=3&slack=1)</small>
+
+**4. Chris Mannix — "they're one of the better defensive teams in the NBA, but they could certainly use another scorer" — Atlanta Hawks need another scorer to help their defense** [01:43](https://www.youtube.com/watch?v=zLK2I3u84dY&t=103s)
+
+Chris Mannix: "I think Atlanta is a team to keep an eye on. They've had a pretty good start to this season. They're one of the better defensive teams in the NBA, but they could certainly use another scorer, particularly on that front court, that might be able to help them out."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=103s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=103s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=103&q=4) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=103&q=4&slack=1)</small>
+
+**5. Chris Mannix — "they still got the same problem. They need to get more help for Cade Cunningham" — Detroit Pistons need more help for Cade Cunningham** [02:19](https://www.youtube.com/watch?v=zLK2I3u84dY&t=139s)
+
+Chris Mannix: "I think the Pistons are still in play to make a deal because they still got the same problem. They need to get more help for **Cade Cunningham**, that's for sure."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=139s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=139s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=139&q=5) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=139&q=5&slack=1)</small>
+
+**6. Chris Mannix — "Golden State is out there with some contracts that could be moved, specifically the Kristaps Porzingis" — Golden State Warriors looking to extend Steph Curry's championship window** [02:27](https://www.youtube.com/watch?v=zLK2I3u84dY&t=147s)
+
+Chris Mannix: "We know Golden State is out there with some contracts that could be moved, specifically the **Kristaps Porzingis** semi-expiring contract that they've got. So, they're a team to keep an eye on as they try to extend this **Steph Curry** championship window."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=147s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=147s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=147&q=6) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=147&q=6&slack=1)</small>
+
+**7. Chris Mannix — "I think the team that I'm most intrigued by over the next couple of months is going to be" — Boston Celtics are the team to watch for trade moves** [02:44](https://www.youtube.com/watch?v=zLK2I3u84dY&t=164s)
+
+Chris Mannix: "I think the team that I'm most intrigued by over the next couple of months is going to be the Boston Celtics. They made that deal for **Jaylen Brown** in the off season and when they held their press conference, they being **Brad Stevens**, the president of basketball operations, **Bill Chism**, who is the majority owner, they said that they would be willing to spend if they have to, go all in if it means a pathway to winning a championship. I'm wondering if Boston, which is a good but not great team right now, if they use that **Paul George** contract, use some of the other contracts they can move, use some of the draft cap they've acquired to try to find some more help for **Jason Tatum**."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=164s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=164s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=164&q=7) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=164&q=7&slack=1)</small>
+
+**8. Chris Mannix — "Anthony Davis is the biggest name, and it's no surprise that the Wizards are" — Anthony Davis is the biggest name on the trade market** [03:52](https://www.youtube.com/watch?v=zLK2I3u84dY&t=232s)
+
+Chris Mannix: "I mean **Anthony Davis** is the biggest name, and it's no surprise that the Wizards are. I've gotten no indication from inside the Celtics they're considering it. Maybe it just isn't a fit, maybe the risk of **Anthony Davis** over a multi-year contract extension is too great. These are all opinions that I understand. But **Anthony Davis** is likely to go. It's pretty clear the Wizards don't see an AD contract extension in their future and AD wants to get a new deal."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=232s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=232s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=232&q=8) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=232&q=8&slack=1)</small>
+
+**9. Chris Mannix — "I don't see a natural fit right now for AD" — No natural fit for Anthony Davis on the trade market** [04:36](https://www.youtube.com/watch?v=zLK2I3u84dY&t=276s)
+
+Chris Mannix: "I don't see a natural fit right now for AD. For me, I like Boston because I think AD solves a lot of their concerns. This is a team that has been interested in **Anthony Davis** in the past, so yeah I get that. I can see in Atlanta, that's a team that could certainly use another front court scorer as I alluded to. Golden State, I know they want to keep their powder dry for this off season, but if they can get their hands on **Anthony Davis** at the right price, that's probably somebody they would consider."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=276s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=276s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=276&q=9) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=276&q=9&slack=1)</small>
+
+**10. Chris Mannix — "I would expand the pool to everybody on the Clippers and everybody in the Pelicans" — Clippers and Pelicans have players teams are interested in** [06:10](https://www.youtube.com/watch?v=zLK2I3u84dY&t=370s)
+
+Chris Mannix: "I would expand the pool to everybody on the Clippers and everybody in the Pelicans. While everyone in the Clippers not named **Keed Wagler**, I would say. I think **Derrick Jones Jr.** kind of fits that mold, 3 and D type of guys, been on winning teams before. **Chris Dunn**, more of a D type of guy, defensive type of guy, but he's somebody that I think teams have interest in. Down in New Orleans, you've got **Herbert Jones** who fits that 3 and D description."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=370s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=370s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=370&q=10) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=370&q=10&slack=1)</small>
+
+**11. Chris Mannix — "the Hornets would probably tell you they're more interested in the draft capital" — Charlotte Hornets are focused on draft capital over Naz Reid** [06:35](https://www.youtube.com/watch?v=zLK2I3u84dY&t=395s)
+
+Chris Mannix: "If you look at the Hornets, is **Naz Reid** going to be available? They haven't played well this season. **Naz Reid** was kind of the centerpiece of the deal that brought back **LaMelo Ball**, but I think the Hornets would probably tell you they're more interested in the draft capital over the long term. Can they get a pick for **Naz Reid**? I think that's somebody that will be in play as well."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=395s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=395s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=395&q=11) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=395&q=11&slack=1)</small>
+
+**12. Chris Mannix — "Brook Lopez, lights out from three point range this year, a remarkable, remarkable season he's having" — Brook Lopez is having a remarkable season for the Clippers** [06:55](https://www.youtube.com/watch?v=zLK2I3u84dY&t=415s)
+
+Chris Mannix: "**Brook Lopez**, lights out from three point range this year, a remarkable, remarkable season he's having so far. Teams are starving for centers, that's a good one that's out there."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=415s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=415s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=415&q=12) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=415&q=12&slack=1)</small>
+
+**13. Chris Mannix — "I think Milwaukee right now is, I know they're, they're kind of waiting to see what happens" — Milwaukee Bucks are waiting on Gary Trent Jr. investigation** [07:26](https://www.youtube.com/watch?v=zLK2I3u84dY&t=446s)
+
+Chris Mannix: "I think everybody's on the table in Milwaukee. I think Milwaukee right now is, I know they're, they're kind of waiting to see what happens with this NBA investigation for **Gary Trent** stuff. That could shape the decision making in Milwaukee in the days before the trade deadline."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=446s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=446s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=446&q=13) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=446&q=13&slack=1)</small>
+
+**14. Chris Mannix — "I do get the sense that there are guys that are available, Tyler Herro certainly" — Tyler Herro is available for trade in Milwaukee** [08:02](https://www.youtube.com/watch?v=zLK2I3u84dY&t=482s)
+
+Chris Mannix: "I do get the sense that there are guys that are available, **Tyler Herro** certainly I think is among them."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=482s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=482s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=482&q=14) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=482&q=14&slack=1)</small>
+
+**15. Chris Mannix — "Sacramento is just, they're just, they're just, they're just a mess" — Sacramento Kings are a mess following coaching change** [08:18](https://www.youtube.com/watch?v=zLK2I3u84dY&t=498s)
+
+Chris Mannix: "Sacramento is just, they're just, they're just, they're just a mess. The coaching change predictably seems to have done nothing. And look, there are guys that are available for sure. Outside of **Darius Aicuff**, everybody's available. But **Sabonis** is available, **Zach LaVine** is available, **Malik Monk** if you really want him is available."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=498s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=498s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=498&q=15) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=498&q=15&slack=1)</small>
+
+**16. Chris Mannix — "I think Sabonis is interesting because teams view him as kind of a floor raiser" — Teams view Domantas Sabonis as a floor raiser** [08:33](https://www.youtube.com/watch?v=zLK2I3u84dY&t=513s)
+
+Chris Mannix: "I think Sabonis is interesting because teams view him as kind of a floor raiser, not a ceiling raiser. It might be a ceiling lower in a way because his defensive deficiencies can be problematic in the post season. But there's interest certainly in **Domantas Sabonis**, a very good player."
+
+[https://www.youtube.com/watch?v=zLK2I3u84dY&t=513s](https://www.youtube.com/watch?v=zLK2I3u84dY&t=513s)
+
+<small>[Clip it](presserclips://clip?v=zLK2I3u84dY&t=513&q=16) · [Send to Slack](presserclips://clip?v=zLK2I3u84dY&t=513&q=16&slack=1)</small>
 
 ---
 

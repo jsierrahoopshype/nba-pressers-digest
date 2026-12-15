@@ -1,0 +1,341 @@
+{
+  "video_title": "Micah Nori Media Availability | Dec. 14, 2026 | Portland Trail Blazers",
+  "speakers_seen": [
+    "Micah Nori"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Nori",
+      "timestamp": "00:00",
+      "summary_phrase": "Managing minutes for key players while dealing with injuries",
+      "names_mentioned": [],
+      "excerpt": "trying to maximize the 34 minutes that we have for him",
+      "quote": "We were talking rotations with trying to maximize the 34 minutes that we have for him with what we have now as far as dealing with some injuries and some different guys. We were just figuring out where to pick spots to get him in and out.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 18,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori says the coaching staff is currently focused on managing rotation minutes for key players while navigating the team's recent injury issues.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Micah Nori discusses the challenge of managing player rotations while dealing with current injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Nori",
+      "timestamp": "00:37",
+      "summary_phrase": "Rotation challenges when Drew Eubanks, Damian Lillard, and Jerami Grant are healthy",
+      "names_mentioned": [
+        "Drew Eubanks",
+        "Damian Lillard",
+        "Jerami Grant"
+      ],
+      "excerpt": "when you have Drew, Dame, Jerami all healthy and Denny, you've got four guys",
+      "quote": "It's no secret at the end of the day when you have Drew, Dame, Jerami all healthy and Denny, you've got four guys and you're going to by default have two of them on the floor. When two of your main perimeter guys are on the floor, you then have to figure out how to make sure one of those two are on the floor usually for 48 minutes.",
+      "text_blocks": [],
+      "start_seconds": 37,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Micah Nori explains the rotation challenge of keeping at least one of their main perimeter stars on the floor for all 48 minutes.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Drew Eubanks",
+          "Damian Lillard",
+          "Jerami Grant",
+          "Deni Avdija"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Micah Nori explains the rotation strategy required to keep key players on the floor for 48 minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Nori",
+      "timestamp": "01:20",
+      "summary_phrase": "Benefits of playing Deni Avdija in three-shift rotations",
+      "names_mentioned": [
+        "Deni Avdija"
+      ],
+      "excerpt": "Deni then finishes every quarter and Deni is probably our best guy in generating fouls",
+      "quote": "Deni has been more of a two-shift guy, but the one thing that I like about having him in three shifts is Deni then finishes every quarter and Deni is probably our best guy in generating fouls and getting to the free throw line. Usually at the end of the quarter is when teams are in the penalty, so to use all of his minutes in the first eight and not play the last four, now all of a sudden it's a thing where we're not getting free throws.",
+      "text_blocks": [],
+      "start_seconds": 80,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori explains why he prefers playing Deni Avdija in three shifts to ensure he is on the floor to close quarters and draw fouls when the team is in the penalty.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Deni Avdija"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Micah Nori explains why he prefers playing Deni Avdija in three shifts rather than two.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Micah Nori",
+      "timestamp": "02:07",
+      "summary_phrase": "Deni Avdija's physical status and recovery timeline",
+      "names_mentioned": [
+        "Deni Avdija"
+      ],
+      "excerpt": "it's all range of motion and pain tolerance too",
+      "quote": "It's all range of motion and pain tolerance too. I know he's very very tough, he can play with it, but it's just the range of motion being able to not only with his shooting, but Deni is a physical defender so it's always running into screens and all this. We're trying to get him back as soon as possible, get him cleared when we can.",
+      "text_blocks": [],
+      "start_seconds": 127,
+      "end_seconds": 152,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Micah Nori provides an update on Deni Avdija, noting that his return depends on pain tolerance and range of motion for his physical defensive style.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Deni Avdija"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Micah Nori provides an update on Deni Avdija's physical status and recovery process.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Micah Nori",
+      "timestamp": "02:43",
+      "summary_phrase": "Expectations for Deni Avdija's return to the lineup",
+      "names_mentioned": [
+        "Deni Avdija"
+      ],
+      "excerpt": "I don't want to put a time on it and put any expectation on him",
+      "quote": "I don't want to put a time on it and put any expectation on him, but I would think we'll see him probably not tomorrow, but I think at some point on that road trip. If it continues to progress at the rate at which it is, I think we'll have him at some point on that road trip and hopefully sooner on the trip rather than later.",
+      "text_blocks": [],
+      "start_seconds": 163,
+      "end_seconds": 189,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Micah Nori expects Deni Avdija to return at some point during the upcoming road trip, though he is not ready to put a specific date on his return.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Deni Avdija"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Micah Nori discusses the expected timeline for Deni Avdija to return to the lineup during the upcoming road trip.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Micah Nori",
+      "timestamp": "03:42",
+      "summary_phrase": "Team response to the current three-game losing streak",
+      "names_mentioned": [],
+      "excerpt": "true colors show in adversity and this is the first adversity we've seen",
+      "quote": "True colors show in adversity and this is the first adversity we've seen where we've lost three in a row. We had a good conversational film session yesterday and today was actually getting on the floor at a higher level and competing and just getting back to what makes us good, and that is starting with a defensive intensity and that's staying for 48 minutes.",
+      "text_blocks": [],
+      "start_seconds": 222,
+      "end_seconds": 247,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Micah Nori says the team is facing its first real adversity after a three-game losing streak and is focused on getting back to defensive intensity.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori addresses the team's response to their current three-game losing streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Micah Nori",
+      "timestamp": "04:48",
+      "summary_phrase": "Defensive focus and rebounding as keys to success",
+      "names_mentioned": [],
+      "excerpt": "you can't control shot making, but what we can control is going to get second chance opportunities",
+      "quote": "You can't control shot making, we're still getting good shots, we're turning the ball over too much obviously, but you have 26 offensive rebounds. You can't control your shooting, it's going to come and go. But what we can control is going to get second chance opportunities, so when you're not making shots and you're relying on some of that, it becomes the possession game and shots. How do you get more shots? Is offensive rebounds and take care of the basketball.",
+      "text_blocks": [],
+      "start_seconds": 288,
+      "end_seconds": 320,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori emphasizes that while shot-making fluctuates, the team must control the game through offensive rebounding and limiting turnovers.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori emphasizes the importance of controlling offensive rebounds and turnovers to compensate for shooting struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Micah Nori",
+      "timestamp": "05:39",
+      "summary_phrase": "Coaching philosophy on limiting fouls and playing physical defense",
+      "names_mentioned": [],
+      "excerpt": "if you are physical the whole night, the nature of the system is they will let you play",
+      "quote": "If you are physical the whole night, and we talk about being physical above the three-point line and not slapping and grabbing but being physical and establishing a high line of scrimmage, the nature of the system is they will let you play. They will let both teams do that, but the things that the referees will call is stuff that they can see and as soon as you see someone wrap, they call fouls. It's right there in broad daylight.",
+      "text_blocks": [],
+      "start_seconds": 339,
+      "end_seconds": 370,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Micah Nori discusses the coaching philosophy on defensive physicality, noting that players must avoid grabbing and wrapping to prevent unnecessary fouls.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Micah Nori explains his coaching philosophy regarding physical defense and avoiding fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Micah Nori",
+      "timestamp": "06:50",
+      "summary_phrase": "Upcoming test against Nikola Jokic and Jamal Murray",
+      "names_mentioned": [
+        "Nikola Jokic",
+        "Jamal Murray"
+      ],
+      "excerpt": "going into tomorrow with Jamal and Jokic, you got two guys that are very good",
+      "quote": "Going into tomorrow with Jamal and Jokic, you got two guys that are very good at getting themselves downhill and we're going to be tested. We have to continue to play physical without fouling, show our hands, and then going into tomorrow with Jamal and Jokic, you got two guys that are very good at getting themselves downhill and we're going to be tested.",
+      "text_blocks": [],
+      "start_seconds": 410,
+      "end_seconds": 435,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Micah Nori says the team will be tested tomorrow against Jamal Murray and Nikola Jokic, emphasizing the need to play physical defense without fouling.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamal Murray",
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "POR",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Micah Nori previews the defensive challenge of facing Jamal Murray and Nikola Jokic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Micah Nori",
+      "timestamp": "07:49",
+      "summary_phrase": "Emphasizing proactive rather than reactive defensive play",
+      "names_mentioned": [],
+      "excerpt": "we have to be more anticipatory than reactionary",
+      "quote": "We have to be more anticipatory than reactionary. We have to have a little bit more feel in that regard and making sure that we take care of and put fires out if you will before when they're smoking and when they're a match as opposed to when it's a forest fire. That was probably the big things is just kind of making sure that we're all on the same page, communicating coverages.",
+      "text_blocks": [],
+      "start_seconds": 469,
+      "end_seconds": 497,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori says the team needs to be more anticipatory on defense to put out fires before they become a forest fire.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses the need for the team to be more anticipatory and communicative on defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "HMFnWlRCDT4",
+  "url": "https://www.youtube.com/watch?v=HMFnWlRCDT4",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-14T22:22:52Z",
+  "duration_seconds": 509,
+  "processed_at": "2026-12-15T15:00:52Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false
+}

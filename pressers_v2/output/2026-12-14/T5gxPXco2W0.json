@@ -1,0 +1,282 @@
+{
+  "video_title": "Media Availability: Coach Caporn, Trae Young, and AJ Dybantsa | 12.14.26",
+  "speakers_seen": [
+    "Adam Caporn",
+    "Trae Young",
+    "AJ Dybantsa"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:00",
+      "summary_phrase": "Adam Caporn on the team's lack of competitive intensity",
+      "names_mentioned": [],
+      "excerpt": "we just weren't ready to compete the way we needed to compete against that team",
+      "quote": "To compete defensively, they are a well-drilled, experienced team and they were moving around freely. Obviously made a few early threes and got offensive rebounds. So we just weren't ready to compete the way we needed to compete against that team. Let them run free, shoot threes, do what they want to do and then run free at the glass. That's we're going to get embarrassed and we did at the start.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Adam Caporn did not mince words after the loss to the Celtics, saying the team was not ready to compete and that they got embarrassed at the start.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Head coach Adam Caporn discusses the team's lack of competitive intensity during their recent loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:31",
+      "summary_phrase": "Adam Caporn on the team's focus on consistency and strategy",
+      "names_mentioned": [],
+      "excerpt": "we're trying to pour a lot of time into habits and effort areas and get better",
+      "quote": "We're trying to pour a lot of time into habits and effort areas and get better at them. We've got a ways to go there to be consistent. So we're pouring into that and we're also trying to improve a couple of things strategically. We just missed the mark being ready to compete, which is the main thing, and we've got to make it the main thing all the time.",
+      "verbatim_original_language": "",
+      "start_seconds": 31,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Adam Caporn says the Wizards are still working on consistency and habits, noting that they missed the mark on being ready to compete.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Adam Caporn explains the team's ongoing efforts to improve consistency and strategic execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Adam Caporn",
+      "timestamp": "01:56",
+      "summary_phrase": "Adam Caporn explains the tactical challenge of the Celtics' spacing",
+      "names_mentioned": [],
+      "excerpt": "they stretch you out because they shoot a lot of threes, so they're largely a five-out team",
+      "quote": "They stretch you out because they shoot a lot of threes, so they're largely a five-out team. They are good at getting you in rotations because of the three-point line and the matchups they can cause. So then when they shoot and they're stretched out, you're put in a bind where you either have to choose to hit your man or run in and try and get the rebound. And we as a collective had everyone running into rebound, the ball's bouncing over our head because they're shooting threes and they have free run.",
+      "verbatim_original_language": "",
+      "start_seconds": 116,
+      "end_seconds": 152,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Adam Caporn breaks down the tactical challenge of defending the Celtics, noting that their five out spacing puts the defense in a bind between hitting their man and crashing the glass.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Adam Caporn analyzes the tactical difficulties of defending the Celtics' five-out spacing and rebounding strategy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Adam Caporn",
+      "timestamp": "04:10",
+      "summary_phrase": "Adam Caporn on the decision to play Bob Carrington",
+      "names_mentioned": [
+        "Bob Carrington"
+      ],
+      "excerpt": "I do believe in Bob and trust him as a competitor and felt like we needed a spark",
+      "quote": "I do believe in Bob and trust him as a competitor and felt like we needed a spark clearly. I thought that with his three-point shooting, his mobility, and able to defend and get to people and help us get into offense, I thought he could help us.",
+      "verbatim_original_language": "",
+      "start_seconds": 250,
+      "end_seconds": 268,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Adam Caporn explains the decision to play Bob Carrington, saying he trusted his mobility and shooting to provide a spark for the offense.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bob Carrington"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Adam Caporn explains his decision to play Bob Carrington to provide a spark for the team.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Trae Young",
+      "timestamp": "06:04",
+      "summary_phrase": "Trae Young on the team's failure to secure defensive rebounds",
+      "names_mentioned": [],
+      "excerpt": "we got way too many offensive rebounds, way too many boards",
+      "quote": "We got way too many offensive rebounds, way too many boards. They shoot a lot of threes, so they're long rebounds and they do a good job of tipping it out even if they're not going to grab it themselves. So we just got to be a better do a better job and we knew that coming into the game and we just got to be better.",
+      "verbatim_original_language": "",
+      "start_seconds": 364,
+      "end_seconds": 390,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Trae Young says the Wizards failed to execute on the boards against the Celtics, noting that the team knew long rebounds would be an issue coming into the game.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Trae Young addresses the team's failure to secure defensive rebounds against the opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Trae Young",
+      "timestamp": "07:12",
+      "summary_phrase": "Trae Young on the technique required for long defensive rebounds",
+      "names_mentioned": [],
+      "excerpt": "when you got a rebound you got to go to their body",
+      "quote": "Those rebounds are long rebounds, threes are long rebounds more times than not. And when you got a rebound you got to go to their body and we didn't do a good job tonight. A lot of that's on the guards and a lot of that's on me too, but all of us as a collective we got to be better.",
+      "verbatim_original_language": "",
+      "start_seconds": 432,
+      "end_seconds": 455,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Trae Young takes accountability for the rebounding struggles, saying the guards need to do a better job of getting to bodies on long rebounds.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Trae Young discusses the technical requirements for securing long rebounds after three-point attempts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "08:18",
+      "summary_phrase": "AJ Dybantsa on his gratitude for playing in the NBA",
+      "names_mentioned": [],
+      "excerpt": "I just thank God for me even being in a position to be able to come out",
+      "quote": "I just before the game I pray and I just I just thank I just thank God for me even being in a position to be able to come out and just play on a court that I grew up watching, you know, my favorite players play on. So obviously not the outcome I wanted, not the start that I wanted, but I have plenty more opportunities.",
+      "verbatim_original_language": "",
+      "start_seconds": 498,
+      "end_seconds": 524,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 8,
+      "social_post": "AJ Dybantsa reflects on his NBA journey, saying he prays before games to thank God for the opportunity to play on the same courts he grew up watching his favorite players on.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa reflects on his gratitude for playing in the NBA after his recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "08:46",
+      "summary_phrase": "AJ Dybantsa on his role as a community role model",
+      "names_mentioned": [],
+      "excerpt": "I want to be a role model to these kids",
+      "quote": "It's more so for the community. I want to be a role model to these kids. A lot of kids look up to me and they want to be able to do big things. So for them seeing me on the court, I know it means a lot for them, so it's more so for the community.",
+      "verbatim_original_language": "",
+      "start_seconds": 526,
+      "end_seconds": 548,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "AJ Dybantsa says he is motivated by his role in the community, noting that he wants to be a role model for kids who look up to him.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa discusses his desire to serve as a positive role model for the community.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "10:11",
+      "summary_phrase": "AJ Dybantsa on the team's inconsistent rebounding effort",
+      "names_mentioned": [],
+      "excerpt": "I think our effort on the boards is just inconsistent like we just got to buy in",
+      "quote": "I think our effort on the boards is just inconsistent like we just got to buy in. It's a matter of it's effort, it's not a skill. We just got to go in there and go do the hard things.",
+      "verbatim_original_language": "",
+      "start_seconds": 611,
+      "end_seconds": 626,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "AJ Dybantsa on the team's rebounding struggles: It is not a skill issue, it is an effort issue. We just have to buy in and do the hard things.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa comments on the team's need for more consistent effort when rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "T5gxPXco2W0",
+  "url": "https://www.youtube.com/watch?v=T5gxPXco2W0",
+  "channel_team": "Washington Wizards",
+  "published": "2026-12-15T13:59:37Z",
+  "duration_seconds": 720,
+  "processed_at": "2026-12-15T14:59:37Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false
+}

@@ -1,0 +1,152 @@
+{
+  "video_title": "AJ Dybantsa: Jayson Tatum Told Me KEEP GOING | Celtics vs Wizards Pregame",
+  "speakers_seen": [
+    "AJ Dybantsa",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "AJ Dybantsa",
+      "speakers": [
+        "Unidentified reporter",
+        "AJ Dybantsa"
+      ],
+      "timestamp": "00:09",
+      "summary_phrase": "AJ Dybantsa on whether being a fan makes him a better player",
+      "names_mentioned": [],
+      "excerpt": "I don't think your fandom can really determine your skill set. It just means you love the game.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Do you think that you having this base of having been a fan makes you a better player and appreciate the opportunity that you've earned to be a fan of basketball and the NBA more broadly?"
+        },
+        {
+          "speaker": "AJ Dybantsa",
+          "text": "I don't think your fandom can really determine your skill set. It just means you love the game more, maybe you just enjoy basketball more than others, but I don't think being a fan helps your skill set at all."
+        }
+      ],
+      "start_seconds": 9,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "AJ Dybantsa on whether being a fan helps his game: I do not think your fandom can really determine your skill set. It just means you love the game more, but I do not think being a fan helps your skill set at all.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa is asked by a reporter if his background as a basketball fan influences his skill set as a player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "AJ Dybantsa",
+      "speakers": [
+        "Unidentified reporter",
+        "AJ Dybantsa"
+      ],
+      "timestamp": "00:57",
+      "summary_phrase": "AJ Dybantsa on the mentorship and advice from Jayson Tatum",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "He just kind of told me to stay the course. He's been in my position, being a top pick.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What kind of advice has Jayson Tatum given you in this process and how has he been to have as a mentor?"
+        },
+        {
+          "speaker": "AJ Dybantsa",
+          "text": "It's been really good. Me going to his camps when we were younger, him giving me advice until me DMing him asking him questions when I'm in college, he just kind of told me to stay the course. He's been in my position, being a top pick, being a top high school recruit, coming in with all the hype and just trying to stay the course, so he's been very helpful."
+        }
+      ],
+      "start_seconds": 57,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "AJ Dybantsa on the mentorship he has received from Jayson Tatum: He has been in my position, being a top pick and a top high school recruit, so he has been very helpful. He just told me to stay the course.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa discusses the mentorship and advice he has received from Jayson Tatum throughout his development.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "AJ Dybantsa",
+      "speakers": [
+        "Unidentified reporter",
+        "AJ Dybantsa"
+      ],
+      "timestamp": "01:33",
+      "summary_phrase": "AJ Dybantsa on his first game playing against Jayson Tatum",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "Congratulations, he's good to have me.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Did you get to talk to Jayson for long after that first game and what was it like playing against him for the first time?"
+        },
+        {
+          "speaker": "AJ Dybantsa",
+          "text": "Not for long. It was kind of just quick, like, 'Keep going, congratulations,' he's good to have me."
+        }
+      ],
+      "start_seconds": 93,
+      "end_seconds": 110,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "AJ Dybantsa shares the brief advice Jayson Tatum gave him after their first game playing against each other: It was kind of just quick, like, keep going, congratulations.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa describes his brief interaction with Jayson Tatum following their first game playing against each other.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "4UxV-MoFjQc",
+  "url": "https://www.youtube.com/watch?v=4UxV-MoFjQc",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-14T16:34:45Z",
+  "duration_seconds": 123,
+  "processed_at": "2026-12-15T15:01:33Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

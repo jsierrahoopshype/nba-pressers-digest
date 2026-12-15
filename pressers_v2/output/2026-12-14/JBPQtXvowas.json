@@ -1,0 +1,207 @@
+{
+  "video_title": "Taylor Jenkins on Cooper Flagg, Santi Aldama and Dallas’ Size | Bucks vs. Mavericks Pregame",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:18",
+      "summary_phrase": "Taylor Jenkins on player development and playmaking",
+      "names_mentioned": [],
+      "excerpt": "we've seen some more decisive playmaking",
+      "quote": "A few weeks ago we talked about him with the ball in his hands and we've seen some more decisive playmaking. On the scoring side, I think he is still trying to find his way in the system of the offense and what he needs to be doing off the ball when he is not in that playmaking role.",
+      "text_blocks": [],
+      "start_seconds": 18,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says he is looking for more decisiveness from his player in playmaking roles while noting the ongoing adjustment to the offensive system when playing off the ball.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses a player's development in playmaking and scoring within the offensive system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "02:11",
+      "summary_phrase": "Why Dallas attracts elite basketball talent",
+      "names_mentioned": [],
+      "excerpt": "Texas in general just attracts the best of the best",
+      "quote": "There is probably a lot of factors. First and foremost, it is the individual players, boys and girls, that are coming from the DFW metroplex. I think elite coaching, I think Texas in general just attracts the best of the best when it comes to youth coaches and high school coaches. I think Dallas was just overlooked for a really long time and just stayed the course. You have a lot of players going off and doing great things in college basketball and obviously playing at the professional level.",
+      "text_blocks": [],
+      "start_seconds": 131,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins credits the DFW metroplex and elite coaching for the rise of basketball talent in Dallas saying the area was overlooked for a long time before finally getting its due.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins explains why the Dallas area is successful at attracting and developing elite basketball talent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "02:43",
+      "summary_phrase": "Reflecting on Miles Turner's impact and community work",
+      "names_mentioned": [
+        "Miles Turner"
+      ],
+      "excerpt": "Miles Turner's journey, his community that he grew up in in Bedford",
+      "quote": "Yesterday was a phenomenal celebration for Miles Turner, his family, his journey, his community that he grew up in in Bedford. To walk into that building and see all the history of Miles Turner from Trinity High School, but all the other teams that came before him and have come after him. Just hearing the stories from his former head coach, highlight tapes, all the details that went into building that world-class facility and how everyone talked about this is paying it forward and giving back.",
+      "text_blocks": [],
+      "start_seconds": 163,
+      "end_seconds": 196,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Taylor Jenkins reflects on the celebration for Miles Turner in Bedford calling the event a phenomenal look at his journey and the impact of his world class facility on the community.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Miles Turner"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins reflects on attending a community event celebrating the career and charitable work of Miles Turner.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "05:14",
+      "summary_phrase": "Defensive challenges against Cooper Flagg",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "Flag is an amazing young player, puts a lot of pressure on your defense",
+      "quote": "Flag is an amazing young player, puts a lot of pressure on your defense with his willingness to playmake on top of his ability to score and play with force. Early kick-aheads, guys running without the ball, his ability to get in and navigate pick-and-rolls and force the defense's hand and then playmake to shooters, but guys that are capable of attacking off of the perimeter so they are in constant downhill attack mode.",
+      "text_blocks": [],
+      "start_seconds": 314,
+      "end_seconds": 342,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins on the challenge of defending Cooper Flagg noting his ability to force the defense hand and keep the team in constant downhill attack mode.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins describes the defensive challenges posed by Cooper Flagg and his ability to pressure the defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "06:07",
+      "summary_phrase": "AJ's development as a coach's son",
+      "names_mentioned": [
+        "AJ"
+      ],
+      "excerpt": "AJ is a student of the game, in a way even as a player, a teacher of the game",
+      "quote": "AJ is a student of the game, in a way even as a player, a teacher of the game. You just see how he is talking in timeouts, talking in dead-ball situations, in our film sessions. He has got a high basketball IQ, great feel for the game, both sides of the floor, and an elite shooter, but he can impact the game in so many different ways. He does a great job of communicating that with his teammates and helping and pouring into others. I think that's his soul and his spirit.",
+      "text_blocks": [],
+      "start_seconds": 367,
+      "end_seconds": 403,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins praises AJ for his high basketball IQ and communication skills saying his soul and spirit are defined by how he pours into his teammates.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Taylor Jenkins praises a player for his high basketball IQ and his leadership role in communicating with teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "06:50",
+      "summary_phrase": "Santi Aldama's versatility and impact on Dallas",
+      "names_mentioned": [
+        "Santi Aldama"
+      ],
+      "excerpt": "a guy with his size, his playmaking ability, shooting ability",
+      "quote": "Very versatile. A guy with his size, his playmaking ability, shooting ability, feels a passer, feels a cutter, can play with the ball in his hands, play with the ball off his hands and move really well off the ball. He has got good length and instincts on the defensive side when he plays in gaps and team help defense. A guy with that size and also a great feel for the game can unlock a lot to your team in both sides of the floor.",
+      "text_blocks": [],
+      "start_seconds": 410,
+      "end_seconds": 443,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins highlights the versatility of Santi Aldama noting that his size and feel for the game can unlock a lot for the team on both sides of the floor.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Santi Aldama"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins evaluates the versatility and defensive impact of Santi Aldama on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "JBPQtXvowas",
+  "url": "https://www.youtube.com/watch?v=JBPQtXvowas",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-15T00:36:44Z",
+  "duration_seconds": 476,
+  "processed_at": "2026-12-15T15:00:20Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

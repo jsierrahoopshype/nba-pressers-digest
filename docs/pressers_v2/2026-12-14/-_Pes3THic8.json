@@ -1,0 +1,253 @@
+{
+  "video_title": "Darko Rajakovic | Post Game at Hornets | December 14, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:10",
+      "summary_phrase": "Darko Rajakovic on Raptors' missed opportunities in loss to Hornets",
+      "names_mentioned": [],
+      "excerpt": "the difference in this game was we were getting great looks, wide open looks and we did not make enough threes",
+      "quote": "In the fourth quarter, they were making tough shots. They were making a lot of buzzer-beaters that we played whole defense to the end and they made buzzer-beaters. That's a lot of points there and the difference in this game was we were getting great looks, wide open looks and we did not make enough threes. I think that was the biggest difference in the game. I think we kept this elite offensive rebounding team to only eight offensive rebounds. They had only five second-chance points. That's a huge for us. We did a great job of not fouling, only 23 free throws for them tonight. We got to the free-throw line quite a bit with 37 free throws. The difference was those wide-open shots that tonight did not fall in for us.",
+      "text_blocks": [],
+      "start_seconds": 10,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says the difference in tonight's loss to the Hornets was simply missing wide open looks while the opponent hit tough shots and buzzer beaters",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic explains the reasons behind the Raptors loss to the Hornets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Unidentified reporter",
+      "timestamp": "01:15",
+      "summary_phrase": "Darko Rajakovic denies need for offensive changes for Scottie Barnes",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "Is there any messaging towards the guys in the locker room other than Scottie Barnes taking off some of the offensive load from him? No.",
+      "quote": "Is there any messaging towards the guys in the locker room other than Scottie Barnes taking off some of the offensive load from him? No.",
+      "text_blocks": [],
+      "reporter_question": true,
+      "speaker_confidence": "inferred",
+      "start_seconds": 75,
+      "end_seconds": 85,
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says there is no specific messaging to the locker room regarding reducing Scottie Barnes' offensive load",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic responds to a reporter asking if he plans to reduce Scottie Barnes' offensive workload.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:24",
+      "summary_phrase": "Darko Rajakovic on team fatigue and rhythm during back-to-back games",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Jakob Poeltl"
+      ],
+      "excerpt": "we never look at in in those terms. This is grown man league and we always just try to give our best",
+      "quote": "We never look at in in those terms. This is grown man league and we always just try to give our best at any point of time. We never look at those because we have a lot of opportunities that on the second night of back-to-back that we had better rhythm and making shots better. We don't want to look at that. We want to look at when we look at all the shots we were getting, we looking at the standard. Did we get the shots that we want? Are we being aggressive? Are we sharing the ball? Are we playing off of each other? And that's how we were going to be evaluating our performance.",
+      "text_blocks": [],
+      "start_seconds": 84,
+      "end_seconds": 129,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Darko Rajakovic on playing back to back games: This is a grown man league and we never look at fatigue as an excuse",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses how the team evaluates performance during back-to-back games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "03:05",
+      "summary_phrase": "Darko Rajakovic on development of Malachi Flynn and Nate Billey",
+      "names_mentioned": [
+        "Malachi Flynn",
+        "Nate Billey",
+        "Naz Reid"
+      ],
+      "excerpt": "we had two players in Malachi Flynn and Nate Billey they are two-way players and I think there is opportunity for us to learn",
+      "quote": "I think there is a lot of learning over here. We had two players in Malachi Flynn and Nate Billey they are two-way players and I think there is opportunity for us to learn what they can do. For them, this is super important experience. They get on the court and they get chance to guard 10-year NBA veteran Naz Reid and they get opportunity to go out there and to make mistakes and to learn. There is a lot of opportunities that we are creating for our guys there. What we are looking for is to see the growth, to see improvement from game to game.",
+      "text_blocks": [],
+      "start_seconds": 185,
+      "end_seconds": 226,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on young players Malachi Flynn and Nate Billey getting minutes: It is a super important experience for them to go out there and make mistakes and learn",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Malachi Flynn",
+          "Nate Billey",
+          "Naz Reid"
+        ],
+        "teams": [
+          "TOR",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the development of two-way players Malachi Flynn and Nate Billey.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "04:00",
+      "summary_phrase": "Darko Rajakovic on Scottie Barnes' status as an All-Star",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "Scottie Barnes is a special type of player and he's a special type of talent and he's a superstar, he's an all-star",
+      "quote": "Scottie Barnes is a special type of player and he's a special type of talent and he's a superstar, he's an all-star. You'll see that tomorrow when the all-star voting starts, you'll see that he's an all-star and that I'm not lying. He's just a player who wants to win and he's finding ways constantly how to score for the team, for himself or to find his teammates. It is taxing, but that's the job of superstars in this league and he's learning how to carry that load.",
+      "text_blocks": [],
+      "start_seconds": 240,
+      "end_seconds": 274,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Darko Rajakovic is backing Scottie Barnes for an All-Star nod: Scottie is a special type of talent and he is a superstar",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic praises Scottie Barnes and his status as an All-Star caliber player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "04:35",
+      "summary_phrase": "Darko Rajakovic explains substitution strategy for Bam Adebayo",
+      "names_mentioned": [
+        "Kobe White",
+        "Bam Adebayo"
+      ],
+      "excerpt": "No, no, no, no. We were looking for subs. We're trying to stay away from those situations",
+      "quote": "No, no, no, no. We were looking for subs. We're trying to stay away from those situations because we can get called on delay of the game on those situations there as well.",
+      "text_blocks": [],
+      "start_seconds": 275,
+      "end_seconds": 288,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 1,
+      "social_post": "Darko Rajakovic explains his substitution strategy and the need to avoid delay of game penalties",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bam Adebayo"
+        ],
+        "teams": [
+          "TOR",
+          "MIA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darko Rajakovic explains his substitution strategy regarding Bam Adebayo to avoid delay of game penalties.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "05:06",
+      "summary_phrase": "Darko Rajakovic on potential for Jameson Bell's increased minutes",
+      "names_mentioned": [
+        "Jameson Bell"
+      ],
+      "excerpt": "I think he's earning a right on the court and how much when we are in full strength and we had everybody healthy",
+      "quote": "Jameson Bell, absolutely. I think he's earning a right on the court and how much when we are in full strength and we had everybody healthy, I don't know if he can be in the 25-30 minutes on the court but definitely he's rotational player for us for sure.",
+      "text_blocks": [],
+      "start_seconds": 306,
+      "end_seconds": 325,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic confirms Jameson Bell has earned his spot as a rotational player for the Raptors",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jameson Bell"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darko Rajakovic discusses the potential for Jameson Bell to receive increased playing time in the rotation.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "-_Pes3THic8",
+  "url": "https://www.youtube.com/watch?v=-_Pes3THic8",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-15T03:52:52Z",
+  "duration_seconds": 352,
+  "processed_at": "2026-12-15T14:59:32Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false
+}

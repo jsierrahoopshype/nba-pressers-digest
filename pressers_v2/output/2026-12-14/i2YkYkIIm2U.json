@@ -1,0 +1,298 @@
+{
+  "video_title": "LIVE: Pelicans vs. Lakers Pregame w/ Jamahl Mosley 12/14/2026",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified speaker",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "07:31",
+      "summary_phrase": "Jamahl Mosley on the early chemistry between Michael Porter Jr. and Zion Williamson",
+      "names_mentioned": [
+        "Michael Porter Jr.",
+        "Zion Williamson"
+      ],
+      "excerpt": "I thought it was really good how they developed the chemistry right away",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Revisiting last night. I know it's just one game, but to see Michael Porter Jr. and Zion Williamson, your first impressions of live game action?"
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "I thought it was really good how they developed the chemistry right away. Them talking to each other on the court, their communication was really, really good. Knowing where they wanted the ball, the things that they saw. I thought it was great just to have them develop that chemistry quickly."
+        }
+      ],
+      "start_seconds": 451,
+      "end_seconds": 480,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jamahl Mosley liked the immediate chemistry between Michael Porter Jr and Zion Williamson in their first game together saying their communication on the court was really really good",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Michael Porter Jr.",
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Jamahl Mosley discusses the early on-court chemistry between Michael Porter Jr. and Zion Williamson during a pregame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified reporter",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "07:54",
+      "summary_phrase": "Jamahl Mosley on the Lakers' offensive adjustments without Luka Doncic",
+      "names_mentioned": [
+        "Luka Doncic",
+        "Austin Reaves",
+        "Quentin Grimes",
+        "Redick"
+      ],
+      "excerpt": "It's interesting that they get to the paint more when he's not in the game",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Tonight, no Luka Doncic. How different are the Lakers without him?"
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "It's interesting that they get to the paint more when he's not in the game. They get to the free-throw line similarly. So I think Austin Reaves does an unbelievable job, Quentin Grimes, those guys are pop-up scorers and they play very similar there. So us understanding exactly how good they can be without him, because they all step up to a different level when he's out of games. They still do an incredible job playing the style that Coach Redick wants them to play."
+        }
+      ],
+      "start_seconds": 474,
+      "end_seconds": 511,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley notes the Lakers get to the paint more without Luka Doncic and expects Austin Reaves and Quentin Grimes to step up their scoring roles tonight",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic",
+          "Austin Reaves",
+          "Quentin Grimes",
+          "JJ Redick"
+        ],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley analyzes how the Lakers adjust their offensive playstyle and personnel when Luka Doncic is unavailable.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified reporter",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "08:23",
+      "summary_phrase": "Jamahl Mosley on the team's physical and mental preparation for the road trip",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "Our guys understand that right now",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You're at the end of what's turned into a pretty long road trip. Is this one of those games where you got to power through mentally and physically?"
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "This is part of the season, part of the year. Everybody gets some of this. And I think just us knowing exactly how we need to come out playing these guys before, without Luka Doncic now. But it's a game we got to go take care of. And I think our ability to come out with the physicality, the toughness, resiliency of how we need to play from the beginning tip to the end, our guys understand that right now."
+        }
+      ],
+      "start_seconds": 503,
+      "end_seconds": 545,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the Pelicans are focused on physicality and toughness to close out their long road trip against the Lakers",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the team's mental and physical approach to finishing a long road trip against the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified reporter",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "08:56",
+      "summary_phrase": "Jamahl Mosley emphasizes ball security as a priority against the Lakers' defense",
+      "names_mentioned": [],
+      "excerpt": "We've definitely got to take care of the basketball and be smart in our spacing",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Add on to that, would you put ball security as your number one priority tonight?"
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "They do a great job of turning you over, mixing up defenses, trapping, pressing. They get after it. And I think they've got some very good defenders out there that are looking to create turnovers. So we've definitely got to take care of the basketball and be smart in our spacing and our positioning on the floor."
+        }
+      ],
+      "start_seconds": 536,
+      "end_seconds": 564,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ball security is the top priority for the Pelicans tonight as Jamahl Mosley warns that the Lakers defense is aggressive and looking to create turnovers",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the importance of ball security and spacing when facing the Lakers' defensive pressure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified reporter",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "09:16",
+      "summary_phrase": "Jamahl Mosley praises Zion Williamson's work ethic and coachability",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "I can't say anything other than it's been a joy to coach him",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What's been the experience like coaching Zion Williamson this season?"
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "It's been absolutely fantastic. From the moment stepped in the building, he has been receptive to everything, to coaching, to communicating, to film, to on the floor, what we've asked him to do. His work ethic has been incredible. So I can't say anything other than it's been a joy to coach him, and he brings that spirit to the gym every single day."
+        }
+      ],
+      "start_seconds": 556,
+      "end_seconds": 584,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jamahl Mosley says coaching Zion Williamson has been absolutely fantastic and praises his work ethic and receptiveness to coaching this season",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley reflects on his experience coaching Zion Williamson and praises the player's work ethic and receptiveness to instruction.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "speakers": [
+        "Unidentified reporter",
+        "Jamahl Mosley"
+      ],
+      "timestamp": "09:54",
+      "summary_phrase": "Jamahl Mosley on the physical transformations of Luka Doncic and Zion Williamson",
+      "names_mentioned": [
+        "Luka Doncic",
+        "Zion Williamson"
+      ],
+      "excerpt": "I think they both just want to be great",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Luka Doncic and Zion Williamson went through two pretty public physical transformations over the off-season. What is it about them that made those transitions both easy and necessary?"
+        },
+        {
+          "speaker": "Jamahl Mosley",
+          "text": "I think they both just want to be great. And I think both of them understand that whatever you have to do for your body to be great for an 82-game season is necessary. And so they've both done it in different ways, but that's the thing that they've done for each one of them on their own. Just how do I get through an 82-game season healthy and how can I be in the best shape because I know the physical toll it takes throughout a year."
+        }
+      ],
+      "start_seconds": 594,
+      "end_seconds": 639,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jamahl Mosley on the physical transformations of Luka Doncic and Zion Williamson: I think they both just want to be great and understand what is necessary for an 82 game season",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic",
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the off-season physical transformations of Luka Doncic and Zion Williamson in relation to their desire for greatness.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "i2YkYkIIm2U",
+  "url": "https://www.youtube.com/watch?v=i2YkYkIIm2U",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-15T01:41:20Z",
+  "duration_seconds": 684,
+  "processed_at": "2026-12-15T15:00:07Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false
+}

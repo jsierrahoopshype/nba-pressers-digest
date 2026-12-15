@@ -1,0 +1,205 @@
+{
+  "video_title": "Joe Mazzulla PRAISES Scheierman, Gonzalez, and Walsh | Celtics vs Wizards Pregame",
+  "speakers_seen": [
+    "Joe Mazzulla"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "00:36",
+      "summary_phrase": "Joe Mazzulla on Ron Holland's performance and retirement ceremony",
+      "names_mentioned": [
+        "Ron Holland"
+      ],
+      "excerpt": "we wanted to leverage to where he had to go out and put pressure on him",
+      "quote": "It was half that and half he made us sit on the bus for three and a half hours in traffic, so we wanted to leverage to where he had to go out and put pressure on him to make sure he delivered. So he was two for two from three. I like to think that came from him having to make sure that we were on that bus for three and a half hours for him, and credit to him, he delivered.",
+      "verbatim_original_language": "",
+      "start_seconds": 36,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Joe Mazzulla jokes that Ron Holland had to perform well because he made the team sit on a bus in traffic for three and a half hours. He says he wanted to put pressure on him to make sure he delivered.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla discusses a player's performance and a retirement ceremony during a pregame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "01:08",
+      "summary_phrase": "Joe Mazzulla on the importance of giving young players opportunities",
+      "names_mentioned": [
+        "Ron Holland"
+      ],
+      "excerpt": "opportunities for us to validate the roster and the locker room",
+      "quote": "To your question, opportunities for us to validate the roster and the locker room. Ron is a guy that works his ass off. Anytime you put him in the game, I always think he is going to deliver. And to me, being there and hearing his brother speak about him, his mother speak about him, his coach speak about him, that was really cool to just kind of be a part of his story and have an even better understanding of how he got to where he is today.",
+      "verbatim_original_language": "",
+      "start_seconds": 68,
+      "end_seconds": 102,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Joe Mazzulla on Ron Holland: Anytime you put him in the game I always think he is going to deliver. He says it was cool to be a part of his story and understand how he got to where he is today.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla explains the importance of providing opportunities to young players on the roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "01:38",
+      "summary_phrase": "Joe Mazzulla on his contrarian approach to team management",
+      "names_mentioned": [],
+      "excerpt": "the goal is to just get to the best possible decision",
+      "quote": "I don't know that it's necessarily black and white like that. I think at the end of the day you just work with a group of people and you come to the best decision possible as an organization, as a team, as a staff. There's a lot of people in our organization and the locker room that have a ton of different personalities, so you just want to take advantage of all of those. At the end of the day, the goal is to just get to the best possible decision, whether that's before the game, during the game, after the game, in the off-season. There's no limits or boundaries into how we go about getting to the best possible decision.",
+      "verbatim_original_language": "",
+      "start_seconds": 98,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla on his coaching philosophy: There is no limits or boundaries into how we go about getting to the best possible decision as an organization.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla describes his collaborative approach to making organizational and team decisions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "03:35",
+      "summary_phrase": "Joe Mazzulla on Baylor Scheierman's physicality and screen-setting",
+      "names_mentioned": [
+        "Baylor Scheierman"
+      ],
+      "excerpt": "the willingness to take on a dribble hand-off, knowing they can get your clock cleaned",
+      "quote": "I think the physicality to be able to go work the blow-up of a screen. You have to be able to take on a screen. We talk about physicality, whether it's rebounding, offensive physicality on screening, physicality fighting over screens. But I think the willingness to take on a dribble hand-off, knowing they can get your clock cleaned at any point in time, there's some good screeners out there. But I think the humility and the sacrifice and the physicality to be able to get your clock cleaned and go after that and try and blow up a screen is where it comes from. He has no fear in doing that.",
+      "verbatim_original_language": "",
+      "start_seconds": 215,
+      "end_seconds": 258,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Joe Mazzulla praises Baylor Scheierman for his willingness to take on screens: He has no fear in doing that. He highlights the humility and sacrifice required to blow up a screen knowing you might get your clock cleaned.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Baylor Scheierman"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla praises Baylor Scheierman for his physicality and willingness to set screens.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "04:42",
+      "summary_phrase": "Joe Mazzulla on the team's 'ring the bell' metaphor",
+      "names_mentioned": [],
+      "excerpt": "it's not about you not going to do it, it's the guy next to you",
+      "quote": "Over the course of the season, you're looking for small little things that can just kind of grab your team's attention. Maybe a phrase or a thought or a word or something might carry some momentum. Some stuff that you have an idea of what you're going to do before a season and it may last 10 games and then you're like, that ran its course. Some stuff you just got to use depending upon, you never know where your team is going to be at different points of the season. It's not about you not going to do it, it's the guy next to you not letting you do it. And I think that's the connection that you're trying to build there.",
+      "verbatim_original_language": "",
+      "start_seconds": 282,
+      "end_seconds": 329,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Joe Mazzulla on the importance of team connection: It is not about you not going to do it it is the guy next to you not letting you do it. He discusses how he uses phrases and metaphors to grab the team's attention throughout the season.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla explains the team's use of metaphors and phrases to build connection throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "06:47",
+      "summary_phrase": "Joe Mazzulla on the challenge of differentiating bench players",
+      "names_mentioned": [
+        "Brad Stevens"
+      ],
+      "excerpt": "the standard and what they're held to, it's a pendulum, it's constantly changing",
+      "quote": "I don't think there's one specific role that if they mastered that role they're going to be able to play. I think the master is in the ability to be different and the ability to do different things on different nights. I think you take a look at Baylor, he's doing a good job of being kind of that third ball-handler and making plays there. His offensive rebounding, he rebounds really well, and obviously shot-making. To me, I think Jordan's game against Detroit and his ability to play 12 to 6 and get us off to a good start with our defense and set the tone from a team defense standpoint on the other team's players has been great for us. You just have to master that role.",
+      "verbatim_original_language": "",
+      "start_seconds": 407,
+      "end_seconds": 456,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Joe Mazzulla on bench roles: I do not think there is one specific role that if they mastered that role they are going to be able to play. He emphasizes the ability to be different and do different things on different nights.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Baylor Scheierman",
+          "Jordan Walsh"
+        ],
+        "teams": [
+          "BOS",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla discusses the need for bench players to master multiple roles and highlights specific contributions from Baylor Scheierman and Jordan Walsh.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "bjcumUEGoSw",
+  "url": "https://www.youtube.com/watch?v=bjcumUEGoSw",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-14T23:11:31Z",
+  "duration_seconds": 532,
+  "processed_at": "2026-12-15T15:00:48Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

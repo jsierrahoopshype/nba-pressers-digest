@@ -1,0 +1,288 @@
+{
+  "video_title": "Houston Rockets Postgame: Ime Udoka talks Alperen Sengun and Fred VanVleet",
+  "speakers_seen": [
+    "Ime Udoka"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:00",
+      "summary_phrase": "Ime Udoka on Alperen Sengun's injury status",
+      "names_mentioned": [
+        "Alperen Sengun"
+      ],
+      "excerpt": "try to play through last night, but affected him, see if he's good to go shortly.",
+      "quote": "He's dealing with some soreness in his hip. He tried to play through last night, but it affected him, so we'll see if he's good to go shortly.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 11,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Ime Udoka says Alperen Sengun is dealing with hip soreness and his status for upcoming games is uncertain after he tried to play through the pain last night.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alperen Sengun"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Ime Udoka provides an update on Alperen Sengun's hip injury status following the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:16",
+      "summary_phrase": "Ime Udoka on managing Fred VanVleet's back-to-back minutes",
+      "names_mentioned": [
+        "Fred VanVleet"
+      ],
+      "excerpt": "we'll stagger him with Fred the Fred game and once Fred is off the back-to-back",
+      "quote": "Our depth is good. Fred will be out one of those and we'll stagger him with Fred the Fred game and once Fred is off the back-to-back, given the restriction limit, we'll figure everything out. But I like to stagger him, I like to get him more opportunity, and I think that gives him a chance to get more consistent minutes.",
+      "text_blocks": [],
+      "start_seconds": 16,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Ime Udoka says the Rockets will manage Fred VanVleet during back to back sets to help him maintain consistent minutes as he works through his current restrictions.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Fred VanVleet"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ime Udoka explains his strategy for managing Fred VanVleet's minutes during back-to-back games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:41",
+      "summary_phrase": "Ime Udoka on defensive struggles against penetration",
+      "names_mentioned": [],
+      "excerpt": "our one-on-one defense guarding against penetration, they touched the paint too much.",
+      "quote": "Our one-on-one defense guarding against penetration, they touched the paint too much. We may have overreacted at times to some of their shots made, some of the threes that were made by some of their non-shooters, and went for some pump fakes, got out of position, and they attacked the basket too easily.",
+      "text_blocks": [],
+      "start_seconds": 41,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ime Udoka says the Rockets struggled defensively against penetration because they overreacted to pump fakes and got out of position.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka discusses the team's defensive struggles in preventing penetration and guarding the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ime Udoka",
+      "timestamp": "01:13",
+      "summary_phrase": "Ime Udoka on shooting confidence despite poor performance",
+      "names_mentioned": [],
+      "excerpt": "I'd take the same shots, you got great looks and obviously our numbers this year",
+      "quote": "I'd take the same shots, you got great looks and obviously our numbers this year been great from three. So it kind of snowballed and got contagious on to the wrong way when we you guys miss some early ones, but you know, we continue to take those with the same confidence, be aggressive, those shots are there.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ime Udoka says he is not worried about the team shooting poorly against the Knicks because they were getting great looks and he wants the players to continue shooting with confidence.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka addresses the team's shooting performance and emphasizes maintaining confidence in their shot selection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ime Udoka",
+      "timestamp": "01:31",
+      "summary_phrase": "Ime Udoka on the New York Knicks as a championship-caliber team",
+      "names_mentioned": [],
+      "excerpt": "as far as the Knicks, still championship team, high-level players that some are struggling",
+      "quote": "As far as the Knicks, still championship team, high-level players that some are struggling a little bit of tear in there, but we know how dangerous they are and it doesn't take much for them to get going, so I have to be on on point.",
+      "text_blocks": [],
+      "start_seconds": 91,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Ime Udoka still considers the Knicks a championship caliber team despite their recent struggles, noting that it does not take much for their high level players to get going.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Ime Udoka shares his assessment of the New York Knicks as a dangerous, high-level team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ime Udoka",
+      "timestamp": "01:44",
+      "summary_phrase": "Ime Udoka on uncertainty regarding back-to-back restrictions",
+      "names_mentioned": [
+        "Fred VanVleet",
+        "Steven Adams"
+      ],
+      "excerpt": "Unsure as of now, both coming off surgeries and dealing with some injury things",
+      "quote": "Unsure as of now, both coming off surgeries and dealing with some injury things earlier this year, Steven specifically. Fred, it's more can we get him past the seven-eight minute limit that he's on right now, and that's been good for him, but I want to be smart and look at the big picture, so eventually I'm assuming he'll get there, you have to ask the trainer.",
+      "text_blocks": [],
+      "start_seconds": 104,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Ime Udoka says the team is being cautious with Fred VanVleet and Steven Adams as they return from injuries, noting they are still working to get past current minute restrictions.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Steven Adams",
+          "Fred VanVleet"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Ime Udoka discusses the uncertainty surrounding the injury recovery and playing restrictions for Steven Adams and Fred VanVleet.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Ime Udoka",
+      "timestamp": "02:23",
+      "summary_phrase": "Ime Udoka on rotation changes with Fred VanVleet and Steven Adams",
+      "names_mentioned": [
+        "Fred VanVleet",
+        "Steven Adams",
+        "Reed",
+        "Marcus"
+      ],
+      "excerpt": "it changes quite quite drastically with Fred out and Steven in and Bogan in now",
+      "quote": "It changes quite quite drastically with Fred out and Steven in and Bogan in now, so more opportunity for Reed and and Bogan. Marcus will get the start, but we'll see what it looks like depending on that be.",
+      "text_blocks": [],
+      "start_seconds": 143,
+      "end_seconds": 158,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Ime Udoka confirms Marcus Sasser will get the start as the Rockets adjust their rotation to account for the absences of Fred VanVleet and Steven Adams.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Fred VanVleet",
+          "Steven Adams",
+          "Bojan Bogdanovic",
+          "Paul Reed",
+          "Marcus Sasser"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ime Udoka explains how the rotation will change due to the availability of Fred VanVleet and Steven Adams.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Ime Udoka",
+      "timestamp": "02:56",
+      "summary_phrase": "Ime Udoka on respecting defending champions and high-level talent",
+      "names_mentioned": [
+        "Anthony",
+        "Brunson"
+      ],
+      "excerpt": "they earned their respect and regardless of the championship have high-level players",
+      "quote": "They earned their respect and regardless of the championship have high-level players that you have to really prepare for with Anthony Towns and and Brunson, so I think they get most teams best shot on a nightly basis coming off a championship and so you got to deal with conferences and those things in the standings, but I think teams prepare for you differently.",
+      "text_blocks": [],
+      "start_seconds": 176,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ime Udoka says the Knicks earn every team's best shot because of the high level talent on their roster like Jalen Brunson and Karl Anthony Towns.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Karl-Anthony Towns",
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "HOU",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Ime Udoka reflects on the challenge of playing against high-level talent like Karl-Anthony Towns and Jalen Brunson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "rndoTMrBkI0",
+  "url": "https://www.youtube.com/watch?v=rndoTMrBkI0",
+  "channel_team": "Houston Rockets",
+  "published": "2026-12-15T00:02:26Z",
+  "duration_seconds": 211,
+  "processed_at": "2026-12-15T15:00:29Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

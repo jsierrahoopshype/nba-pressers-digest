@@ -1,0 +1,200 @@
+{
+  "video_title": "How to Fix the NBA Cup (It Needs THIS)",
+  "speakers_seen": [
+    "Cyro Asseo",
+    "Sam Yip"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cyro Asseo",
+      "timestamp": "00:00",
+      "summary_phrase": "Proposing a first-round draft pick as an NBA Cup incentive",
+      "names_mentioned": [],
+      "excerpt": "I think the cup winners would get a bonus pick at the end of the first round.",
+      "quote": "I think the cup winners would get a bonus pick at the end of the first round. The pick would be frozen until draft night. It fixes the biggest weakness of the cup. Right now, nothing goes to the franchise or the fans. The cup's stakes are all player's paychecks. Nothing goes to the franchise or the fans.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Cyro Asseo suggests the NBA Cup needs higher stakes for franchises and fans. He proposes awarding the winner a frozen first round draft pick that cannot be traded until draft night to fix the tournament's biggest weakness.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [],
+        "topics": [],
+        "context": "Cyro Asseo proposes that the winner of the NBA Cup should be awarded an additional first-round draft pick as an incentive.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cyro Asseo",
+      "speakers": [
+        "Cyro Asseo",
+        "Sam Yip"
+      ],
+      "timestamp": "00:35",
+      "summary_phrase": "Comparing the atmosphere of college venues to NBA arenas",
+      "names_mentioned": [
+        "Adam Silver"
+      ],
+      "excerpt": "It did feel a bit more intimate, the arena was a lot smaller.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Cyro Asseo",
+          "text": "Did you watch the game? What was your thoughts from the broadcast view as you weren't in attendance like I was in person?"
+        },
+        {
+          "speaker": "Sam Yip",
+          "text": "From what I saw on Amazon, it did feel a bit more intimate, the arena was a lot smaller. There is only so much you can see from a broadcast perspective. It did feel like it was a lot smaller, more intimate, and better than Vegas in terms of fan engagement."
+        }
+      ],
+      "start_seconds": 35,
+      "end_seconds": 63,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Cyro Asseo shares his experience attending an NBA Cup game in person, noting that the smaller arena atmosphere felt more intimate and engaging for fans than the neutral site games in Las Vegas.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [],
+        "topics": [],
+        "context": "Cyro Asseo and Sam Yip discuss their observations regarding the atmosphere and fan engagement at a recent NBA Cup game held at a college venue.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cyro Asseo",
+      "timestamp": "04:01",
+      "summary_phrase": "Incentivizing fans with a frozen draft pick for the winner",
+      "names_mentioned": [],
+      "excerpt": "They should incentivize fans by saying if your team wins this, you get a frozen draft pick.",
+      "quote": "There is no fan incentive outside of, yeah, the players are incentivized to win money, but unlike Premier League soccer, they should incentivize fans by saying if your team wins this, you get a frozen draft pick, the 30th first pick of the draft. Once the teams expand, it will be the 33rd pick, and it can't be traded until draft night. If your team doesn't have a draft pick and they won, now they have a draft pick.",
+      "text_blocks": [],
+      "start_seconds": 241,
+      "end_seconds": 271,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "To boost fan interest in the NBA Cup, Cyro Asseo argues the league should offer a frozen draft pick to the winning team, giving franchises a tangible asset that currently does not exist for the tournament.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [],
+        "topics": [],
+        "context": "Cyro Asseo explains how awarding a frozen draft pick to the NBA Cup winner would provide a tangible incentive for fans of the winning team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cyro Asseo",
+      "timestamp": "08:09",
+      "summary_phrase": "Challenges of hosting NBA Cup games in cold weather",
+      "names_mentioned": [],
+      "excerpt": "It was like 30 degrees outside. Nobody was really wanting to stand outside.",
+      "quote": "It was like 30 degrees outside. Nobody was really wanting to stand outside, so people were packing into the concourses. Because it was an older arena and it's not the richest school, the concourses are very narrow. There were super long lines for concessions. It was very beautiful, very modernized, but you could see the difference between a school that has a larger endowment, larger funding, where it probably would be better.",
+      "text_blocks": [],
+      "start_seconds": 489,
+      "end_seconds": 517,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 3,
+      "social_post": "Cyro Asseo discusses the logistical challenges of hosting NBA Cup games at older college venues, citing narrow concourses and long concession lines as issues that impacted the fan experience during cold weather games.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [],
+        "topics": [],
+        "context": "Cyro Asseo describes the logistical challenges and facility limitations experienced while attending an NBA Cup game at a college arena during cold weather.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cyro Asseo",
+      "timestamp": "23:04",
+      "summary_phrase": "How a frozen draft pick benefits different types of teams",
+      "names_mentioned": [],
+      "excerpt": "If your team wants to have some trade ammunition to make a deal in the draft night.",
+      "quote": "If your team wants to have some trade ammunition to make a deal in the draft night, which a lot of deals happen, but you don't have a pick, now you have one. If you're a team that's rebuilding but only have one pick, or you're like the Brooklyn Nets or the Milwaukee Bucks that you don't actually have your own picks, maybe you don't even have a pick that year, you go ahead and you have a pick now. That's better than nothing.",
+      "text_blocks": [],
+      "start_seconds": 1384,
+      "end_seconds": 1416,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cyro Asseo explains how a frozen draft pick for NBA Cup winners would benefit teams like the Nets or Bucks who lack their own picks, providing them with valuable trade ammunition for draft night.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "BKN",
+          "MIL"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Cyro Asseo explains how an additional draft pick would benefit teams like the Nets or Bucks that currently lack their own draft capital.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Cyro Asseo",
+      "timestamp": "29:38",
+      "summary_phrase": "Proposing a veteran two-way contract to help roster flexibility",
+      "names_mentioned": [],
+      "excerpt": "First, they shouldn't count against the salary cap. Don't have them count towards your second apron.",
+      "quote": "First, they shouldn't count against the salary cap. Don't have them count towards your second apron or your first apron or to tax purposes. Each team should be incentivized to have two-way contracts, but make a fourth two-way contract and it being called the veteran two-way. Same things, they can only play 50 games in the NBA and then they have to spend the rest of the time being a two-way, but it has to be for a guy that spent at least 10 years, so that way they're qualified for the NBA.",
+      "text_blocks": [],
+      "start_seconds": 1778,
+      "end_seconds": 1814,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Cyro Asseo proposes a new veteran two way contract for players with at least 10 years of experience, suggesting these spots should not count against the salary cap or tax aprons to improve roster flexibility.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Cyro Asseo proposes the creation of a veteran two-way contract that would not count against the salary cap to improve roster flexibility.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "sv3Ut6Cw61Y",
+  "url": "https://www.youtube.com/watch?v=sv3Ut6Cw61Y",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-14T23:46:16Z",
+  "duration_seconds": 2045,
+  "processed_at": "2026-12-15T15:00:52Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false
+}

@@ -1,0 +1,116 @@
+{
+  "video_title": "Post Game Press Conference l Daniss Jenkins l Pistons vs  Nets   12.14.26 #NBA",
+  "speakers_seen": [
+    "Daniss Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Daniss Jenkins",
+      "timestamp": "00:00",
+      "summary_phrase": "Daniss Jenkins on the importance of team trust and execution",
+      "names_mentioned": [],
+      "excerpt": "just trust one another. Like if it's somebody open, teams is like they they heavy pinch.",
+      "quote": "The biggest thing, you know, and just trust one another. Like if it's somebody open, teams is like they they heavy pinch, you know what I mean? Like when you think you got a gap, a lane, somebody is right there ready to steal the ball. So some of those, those the ones that hurt. I mean, honestly, I think like the if you try to head man the ball or try to throw it up the court and try to get an advantage, I don't think we really too mad at those, but just the ones that we know they're going to do like on the scout, you go over things and you think how they going to play us, and then when we go out and don't execute it the right way, I think those are the one that hurt.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Daniss Jenkins on the Pistons offensive struggles: When we do not execute the scout report and turn the ball over on plays we know are coming, those are the ones that hurt.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Daniss Jenkins discusses the team's need to improve execution and trust during a post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Daniss Jenkins",
+      "timestamp": "00:35",
+      "summary_phrase": "Daniss Jenkins evaluates the recent production of Ivey and Coby",
+      "names_mentioned": [
+        "Ivey",
+        "Coby"
+      ],
+      "excerpt": "when you got somebody is quick and deceptive as he is with the ball, I mean, I mean",
+      "quote": "Yeah man, I think when you got somebody is quick and deceptive as he is with the ball, I mean, I mean like there's a lot of open space, you know what I'm saying? He's going to get downhill, he can shoot it, pass it, float it, finish it, you know what I mean? He got a lot of tools. So with all that space and him just getting comfortable and really understanding the game and figuring out our style and stuff like that, I mean, he's just going to keep getting better.",
+      "text_blocks": [],
+      "start_seconds": 35,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Daniss Jenkins on the development of his teammates: With all that space and him just getting comfortable and really understanding the game and figuring out our style, he is just going to keep getting better.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden Ivey",
+          "Coby White"
+        ],
+        "teams": [
+          "DET",
+          "CHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Daniss Jenkins evaluates the offensive tools and development of his teammates Jaden Ivey and Coby White.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Daniss Jenkins",
+      "timestamp": "01:07",
+      "summary_phrase": "Daniss Jenkins on the team's need to execute and play together",
+      "names_mentioned": [
+        "JB"
+      ],
+      "excerpt": "we got to really come together and we got to go out and execute better together.",
+      "quote": "Yeah, I think the biggest thing is this, we got to really come together and we got to go out and execute better together, you know what I mean? Like it's easy to everybody going their own way and try to come out and get do more individually. Now we got to just really lean into the team and figure out how we were executing. Like when we beat teams, it's together, you know what I mean? Like we playing together on both ends of the floor and we're clicking on all cylinders on both ends. I think we just got to get back to that, celebrating each other, energy right, spirit right, moving the ball, trusting each other on defense, trusting each other on offense. Somebody open just pass it to them, talking to each other on both ends. You know, we just got to get back to our spirit and our energy and that team chemistry. We just got to get back to that.",
+      "text_blocks": [],
+      "start_seconds": 67,
+      "end_seconds": 131,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Daniss Jenkins says the Pistons need to get back to their team identity: We have to lean into the team and figure out how we were executing. When we beat teams, it is together.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Daniss Jenkins reflects on the importance of team chemistry and collective effort following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "deUTYWXFoHA",
+  "url": "https://www.youtube.com/watch?v=deUTYWXFoHA",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-15T03:40:28Z",
+  "duration_seconds": 136,
+  "processed_at": "2026-12-15T14:59:43Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false
+}

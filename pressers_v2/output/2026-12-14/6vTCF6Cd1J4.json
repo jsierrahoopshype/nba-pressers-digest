@@ -1,0 +1,201 @@
+{
+  "video_title": "Cavs Practice | Peyton Watson Media Availability | 12.14.2026",
+  "speakers_seen": [
+    "Peyton Watson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Peyton Watson",
+      "timestamp": "00:07",
+      "summary_phrase": "Peyton Watson on finding ways to provide a spark for the team",
+      "names_mentioned": [],
+      "excerpt": "just looking for ways to give the team a spark and try to really maximize myself",
+      "quote": "Just looking for ways to give the team a spark and try to really maximize myself as a player and just trying to see what will help the team, you know. We are trying to figure out answers, so some changes obviously were inevitable and he was transparent with me, open.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Peyton Watson says changes to the rotation were inevitable and the coaching staff has been transparent with him about his role as the team looks for answers.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson discusses his mindset regarding recent team changes and his effort to contribute to the Cavaliers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Peyton Watson",
+      "timestamp": "00:40",
+      "summary_phrase": "Peyton Watson on his role and maximizing his impact on the floor",
+      "names_mentioned": [],
+      "excerpt": "just to go come in and control what I can control, do the hardest playing",
+      "quote": "Just to go come in and control what I can control, do the hardest playing, hardest working guy on the floor, play amazing defense, help my brothers out, play the game the right way, drive, facilitate, take advantage of the looks that I get.",
+      "text_blocks": [],
+      "start_seconds": 40,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Peyton Watson on his current focus: I just want to come in and control what I can control, be the hardest working guy on the floor, play amazing defense, and help my brothers out.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson describes his approach to playing hard and maximizing his impact on the floor for the Cavaliers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Peyton Watson",
+      "timestamp": "01:05",
+      "summary_phrase": "Peyton Watson clarifies his role and focus on defensive improvement",
+      "names_mentioned": [],
+      "excerpt": "I remember specifically addressing a question about 3-and-D and just kind of my views about myself",
+      "quote": "I don't remember saying that I wanted to be a 3-and-D player. I remember specifically addressing a question about 3-and-D and just kind of my views about myself, but overall, that's the role that I've been asked to play for this team. So in that role, I think that I'm improving as we go. It's an adjustment and every game is going to be different, so I think that I've just got to be more comfortable with the randomness and just kind of the opportunistic style of play that I'm playing.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 100,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Peyton Watson clarifies his role: I do not remember saying I wanted to be a 3 and D player, but that is the role I have been asked to play for this team and I am working to get more comfortable with it.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson clarifies his perspective on his role as a 3-and-D player and his adjustment to the team's style of play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Peyton Watson",
+      "timestamp": "02:12",
+      "summary_phrase": "Peyton Watson on team communication and holding each other accountable",
+      "names_mentioned": [
+        "Ernest Udeh"
+      ],
+      "excerpt": "communicating as a team and player to player and trying to hold one another accountable",
+      "quote": "Communicating as a team and player to player and trying to hold one another accountable, that's been our main approach to it. Looking inwards, seeing what I individually could do to help the team and then how the team can do better and come together and just being one cohesive force. Our rookie too, Ernest Udeh, in Miami after the game was speaking up and sharing ways that he felt that the team could be better and ways that we could hold each other accountable better.",
+      "text_blocks": [],
+      "start_seconds": 132,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Peyton Watson highlights rookie Ernest Udeh for speaking up and helping the team hold each other accountable after a tough loss in Miami.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ernest Udeh"
+        ],
+        "teams": [
+          "CLE",
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Peyton Watson explains the team's focus on accountability and highlights rookie Ernest Udeh for speaking up after a game in Miami.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Peyton Watson",
+      "timestamp": "02:46",
+      "summary_phrase": "Peyton Watson on the team's culture of open communication",
+      "names_mentioned": [],
+      "excerpt": "everybody cares, everybody is willing to speak up, everybody has a voice",
+      "quote": "Everybody cares, everybody is willing to speak up, everybody has a voice from the first man down to the 15th man. Everybody is just being open and trying to voice their opinion on what we could do better and how we can help each other.",
+      "text_blocks": [],
+      "start_seconds": 166,
+      "end_seconds": 183,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Peyton Watson on the team culture: Everybody cares, everybody is willing to speak up, and everybody has a voice from the first man down to the 15th man.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson comments on the open communication and team culture within the Cavaliers locker room.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Peyton Watson",
+      "timestamp": "03:33",
+      "summary_phrase": "Peyton Watson on his personal growth and team-first mentality",
+      "names_mentioned": [
+        "Jamal Murray"
+      ],
+      "excerpt": "it's about who is willing to sacrifice to make the team better",
+      "quote": "I think that I'm definitely better than where I started. I think that it's just challenging because like I said, every single game is different. So every game isn't my game to score. It's about who is willing to sacrifice to make the team better and I've always been a guy who's done things like that. It's never been about me. I've always strived to be the most selfless player that I can and try to be a winner. I think to be a winner you need to be able to sacrifice and you need to be able to give yourself up sometimes and put your ego to the side for the betterment of the team. Last year when I played for the Denver Nuggets, we had a stretch where literally almost all five of our starters were out, pretty much everyone except for Jamal, and we were able to over that stretch go 10 and 6.",
+      "text_blocks": [],
+      "start_seconds": 213,
+      "end_seconds": 273,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Peyton Watson on his team first mentality: To be a winner you need to be able to sacrifice and you need to be able to give yourself up sometimes and put your ego to the side for the betterment of the team.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jamal Murray"
+        ],
+        "teams": [
+          "CLE",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Peyton Watson reflects on his personal growth and his experience playing for the Denver Nuggets last season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "6vTCF6Cd1J4",
+  "url": "https://www.youtube.com/watch?v=6vTCF6Cd1J4",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-14T20:30:16Z",
+  "duration_seconds": 343,
+  "processed_at": "2026-12-15T15:01:07Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false
+}

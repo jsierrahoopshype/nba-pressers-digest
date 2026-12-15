@@ -1,0 +1,280 @@
+{
+  "video_title": "Joe Mazzulla EXPLAINS Why Celtics Defense Has Been the League's Best | Celtics vs Wizards Postgame",
+  "speakers_seen": [
+    "Joe Mazzulla"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "00:13",
+      "summary_phrase": "Joe Mazzulla on what makes Al Horford a successful player",
+      "names_mentioned": [],
+      "excerpt": "he just does a great job of not letting the last play impact the next play.",
+      "quote": "His work ethic. He just does a great job of not letting the last play impact the next play. You go back to the Brooklyn game, he had a live ball turnover, comes right back, hits two shots, gets a turnover for himself, and just has an innate ability, whether the last possession was good or bad, to move on to the next one. So his high-level competitiveness, his work ethic, and the mentality that he plays with, it's good to see him continue to take his game to the next level for us.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla praises Al Horford for his high level competitiveness and his ability to not let the last play impact the next one",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Al Horford"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joe Mazzulla discusses the work ethic and competitiveness that make Al Horford a successful player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "00:43",
+      "summary_phrase": "Joe Mazzulla on Al Horford's defensive impact",
+      "names_mentioned": [
+        "Trey Young"
+      ],
+      "excerpt": "defending at the point of attack.",
+      "quote": "Defending at the point of attack. Last time we played Washington, he did a great job in the second half on Trey Young. He did a good job on Trey Young in moments tonight. Just defending at the point of attack, obviously the ability to be physical on screens and his rebounding. But I think one, his mentality and his competitiveness, it's the intangible things. Again, it's easy to see the box score tonight and the way he played, but even without that, the intangibles that he brings from a leadership and mentality and a competitiveness is just as, if not more important.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla highlights the intangibles Al Horford brings to the Celtics beyond the box score",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Al Horford",
+          "Trae Young"
+        ],
+        "teams": [
+          "BOS",
+          "ATL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joe Mazzulla explains how Al Horford impacts the game defensively, specifically mentioning his performance against Trae Young.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "01:23",
+      "summary_phrase": "Joe Mazzulla on Luka Samanic's professionalism and readiness",
+      "names_mentioned": [
+        "Luka Samanic"
+      ],
+      "excerpt": "he's a guy when he goes in, you know what you're getting.",
+      "quote": "Professionalism and patience. He has a clear understanding, he's a smart player, he knows the game, he knows the nights to be able to pick and choose his spots. But to me, it's just he's a guy when he goes in, you know what you're getting. You know you're going to get physicality, you know you're going to get offensive rebounding, you know you're going to get, just at the rim he had two blocks tonight, forced a couple steals. But one, he's a great teammate, two, he's a great professional, three, he's a great competitor. So when you can rely on stuff like that, it's super important.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 125,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla on Luka Samanic: You know what you are getting when he goes in",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Samanic"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joe Mazzulla praises the professionalism and readiness of Luka Samanic after his performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "02:01",
+      "summary_phrase": "Joe Mazzulla on Derrick White's offensive efficiency",
+      "names_mentioned": [
+        "Derrick White"
+      ],
+      "excerpt": "when he plays at this level, we're just a different team.",
+      "quote": "Just staying steady. He's getting relatively the same shots. He just stays steady in the process and the work ethic. But I think as everybody can see, when he plays at this level, we're just a different team. He has the ability to take his game to a different level and it's important for us to know how important he is to us. So when you see that, obviously it makes our team different, but he does a great job of staying steady through and now that we're in this good time, he'll keep competing, continue to get better as a leader, but that's what we need from him to take our team to the next level.",
+      "text_blocks": [],
+      "start_seconds": 121,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Joe Mazzulla says the Celtics are a different team when Derrick White plays at his current level",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Derrick White"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joe Mazzulla describes how Derrick White staying steady in his process elevates the team's performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "02:48",
+      "summary_phrase": "Joe Mazzulla on the keys to the Celtics' defensive success",
+      "names_mentioned": [],
+      "excerpt": "you can't have a good defensive coaches if you don't have good defensive players.",
+      "quote": "One, our defense team is really good as far as the coaching staff. They do a tremendous job pinpointing what we need to focus on day in and day out. But two, it's just the effort from the guys. Defense is about effort mainly, and then it's also about schematics and being able to think in real time and make reads and being connected with that. So you can't have a good defensive coaches if you don't have good defensive players or guys that are willing to buy into defense. So there's an effort, there's a consistency, there's a pride in defense, and so I think it starts with that from the players and then I think our defensive team is really good at what they do.",
+      "text_blocks": [],
+      "start_seconds": 168,
+      "end_seconds": 217,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla credits the Celtics defensive success to player effort and buy in",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla explains the keys to the Celtics defensive success, emphasizing the importance of effort and coaching.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "03:39",
+      "summary_phrase": "Joe Mazzulla on maintaining focus during a long season",
+      "names_mentioned": [
+        "Derrick White",
+        "Mitch"
+      ],
+      "excerpt": "our preseason expectations for us every year is to put us in position of the best process.",
+      "quote": "Preseason expectations for us every year is to put us in position of the best process we can get to win every single game. That's the expectation is to have a level of effort, a level of mentality, a level of competitiveness and teamwork to put us in position to play the right way with the chance to win every single night and then learn from that and move on to the next one. We also have an understanding of the team that we play for and the responsibility that comes with that. But I think at the end of the day, we just have to stay even keel. I think the best thing about this team and really all the teams that we've had is we don't overreact to wins and you don't overreact to losses.",
+      "text_blocks": [],
+      "start_seconds": 219,
+      "end_seconds": 272,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla on the Celtics mindset: We do not overreact to wins and you do not overreact to losses",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla discusses the team's philosophy on maintaining focus and not overreacting to individual wins or losses throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "06:53",
+      "summary_phrase": "Joe Mazzulla on the importance of effort-based plays",
+      "names_mentioned": [],
+      "excerpt": "in those times you don't want to rely on your shot making, you want to rely on the things that require effort.",
+      "quote": "In games like that, you don't want to rely on your shot making. You want to rely on the things that require effort. We had 15 offensive rebounds in the first half, actually zero in the second half, that's not good. But in those times you don't want to rely on your shot making, you want to rely on the things that require effort. There's only one time in the first half where we scored and they scored. That's usually a sign that you're checked out. If you score a basket, a lot of the other teams score right away. We only had one of those, thought we handled it well. It was a three-pointer in the corner in the second quarter, but you need to make those plays in those moments to know that the effort level is there and I thought those guys made that.",
+      "text_blocks": [],
+      "start_seconds": 413,
+      "end_seconds": 470,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla emphasizes that you cannot rely on shot making alone and must rely on things that require effort",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla explains why the team must prioritize effort-based plays over shot-making to maintain consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "07:52",
+      "summary_phrase": "Joe Mazzulla on Mike Muscala's role and veteran leadership",
+      "names_mentioned": [
+        "Mike"
+      ],
+      "excerpt": "he's a guy that can just lift others up on the court.",
+      "quote": "It's fortunate enough, Mike kind of said it himself a couple times that I've asked him earlier in the season about what his role is and he just says he's used to kind of being a pitch hitter. So to me, obviously on nights that you're not healthy, he has a role to fill that's consistent and he knows when he's going in what he's going to do for us. But at the same time, he's a guy that can just lift others up on the court and there's been times this year where we've been healthy where I thought he was going to give us the best chance to win a run in those moments and it's just a testament to his ability to just play.",
+      "text_blocks": [],
+      "start_seconds": 472,
+      "end_seconds": 521,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla calls Mike Muscala a pitch hitter who is always ready to lift others up on the court",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mike Muscala"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joe Mazzulla discusses Mike Muscala's role as a veteran leader and his ability to contribute when called upon.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "_6n1yqtrqSs",
+  "url": "https://www.youtube.com/watch?v=_6n1yqtrqSs",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-15T03:36:55Z",
+  "duration_seconds": 565,
+  "processed_at": "2026-12-15T15:00:01Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

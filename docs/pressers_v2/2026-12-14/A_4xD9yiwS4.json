@@ -1,0 +1,108 @@
+{
+  "video_title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs  Nets   12.14.26 #NBA",
+  "speakers_seen": [
+    "J.B. Bickerstaff"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:02",
+      "summary_phrase": "J.B. Bickerstaff on the team's frustration after a difficult loss",
+      "names_mentioned": [],
+      "excerpt": "it's frustration, but it's not just because of the finish. There was too many things that happened",
+      "quote": "It's frustration, but it's not just because of the finish. There was too many things that happened during that game that put us in position for that to happen. And that's where the frustration lies. Julius made a heck of a shot over a contest, you give him credit, but to get us to that point, a place where we never should have been if we did the things we needed to do.",
+      "text_blocks": [],
+      "start_seconds": 2,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff says the frustration after the loss to the Nets goes beyond the final shot. He points to the team failing to do what they needed to do throughout the game to avoid being in that position.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Julius Randle"
+        ],
+        "teams": [
+          "DET",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff discusses the team's frustration following a loss to the Nets and acknowledges a difficult shot made by Julius Randle.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:30",
+      "summary_phrase": "J.B. Bickerstaff on the team's lack of consistency and high turnover rate",
+      "names_mentioned": [],
+      "excerpt": "we just didn't do enough. Every time we cut, move the ball, we got great looks.",
+      "quote": "We just didn't do enough. Every time we cut, move the ball, we got great looks. When we stand still, we tried to play one-on-one, we ended up with 20 turnovers. That team has great length, great size. If you allow them to just stay in place, they make it difficult on you. But literally, every time we moved them around, we got great looks and we just didn't do enough.",
+      "text_blocks": [],
+      "start_seconds": 30,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff attributes the Pistons 20 turnovers against the Nets to stagnant play. He says when they move the ball they get great looks but when they stand still and play one on one they struggle against the size of the defense.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff explains that the team struggled with turnovers and stagnant play against the defensive length of the Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:07",
+      "summary_phrase": "J.B. Bickerstaff on the team's poor decision-making and passing",
+      "names_mentioned": [],
+      "excerpt": "a combination of both, decision making, the willingness to make the simple pass when it's right",
+      "quote": "A combination of both, decision making, the willingness to make the simple pass when it's right in front of us. They play a defense, you see them more and more where they just pinch around the ball. The simple thing to do is throw the ball to the open man and then make the next read. We did it in spurts, but we didn't do it enough.",
+      "text_blocks": [],
+      "start_seconds": 67,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff says the Pistons struggled with decision making and the willingness to make the simple pass against the Nets defense. He noted they only executed that style of play in spurts.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff addresses the team's poor decision-making and failure to consistently execute simple passes against the Nets defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "A_4xD9yiwS4",
+  "url": "https://www.youtube.com/watch?v=A_4xD9yiwS4",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-15T03:39:23Z",
+  "duration_seconds": 109,
+  "processed_at": "2026-12-15T14:59:47Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false
+}

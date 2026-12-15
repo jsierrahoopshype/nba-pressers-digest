@@ -1,0 +1,171 @@
+{
+  "video_title": "Dennis Schröder Shootaround Media Availability | 12/14/26",
+  "speakers_seen": [
+    "Dennis Schröder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dennis Schröder",
+      "timestamp": "00:06",
+      "summary_phrase": "Dennis Schröder on his recovery from a four-week hamstring injury",
+      "names_mentioned": [],
+      "excerpt": "four weeks, I think that was my longest streak of not playing. So I try to get my win back.",
+      "quote": "Four weeks, I think that was my longest streak of not playing. So I try to get my win back, but we try to improve. We try to win games and there's no excuses right now.",
+      "start_seconds": 6,
+      "end_seconds": 20,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dennis Schroder says he is back after a four week hamstring injury. He says he is trying to get his wind back and there are no excuses for the team right now.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHO"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dennis Schroder discusses his return to the court after missing four weeks due to a hamstring injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dennis Schröder",
+      "timestamp": "00:28",
+      "summary_phrase": "Dennis Schröder explains the difficulty of recovering from a hamstring injury",
+      "names_mentioned": [],
+      "excerpt": "Hamstring, you know, that's a tricky one because we running up and down, you pushing off.",
+      "quote": "Hamstring, that's a tricky one because we running up and down, you pushing off. The coaching staff and physios did a great job letting me go to Germany and recover. When I got back here, doing sprints and everything, so overall it was great and now I'm back.",
+      "start_seconds": 28,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dennis Schroder calls hamstring injuries tricky because of the constant pushing off. He credits the Hornets staff for letting him recover in Germany before returning to sprints.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHO"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dennis Schroder describes the rehabilitation process for his hamstring injury and the support he received from the team staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dennis Schröder",
+      "timestamp": "01:11",
+      "summary_phrase": "Dennis Schröder on the Hornets' response to trailing in games",
+      "names_mentioned": [],
+      "excerpt": "we responded well as a unit, staying together and doing it possession by possession.",
+      "quote": "The first half we put us in a position to lose a game, down 23 at some point. We responded well as a unit, staying together and doing it possession by possession. We got to do it from the start today, and everybody from 1 to 13, everybody just got to be ready to give it their all on the defensive end and offensively it will come.",
+      "start_seconds": 71,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dennis Schroder says the Hornets need to start games better after trailing by 23 in the first half. He says everyone from 1 to 13 must be ready to give it their all on the defensive end.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHO"
+        ],
+        "topics": [],
+        "context": "Dennis Schroder reflects on the team's performance after trailing by 23 points in a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dennis Schröder",
+      "timestamp": "01:42",
+      "summary_phrase": "Dennis Schröder on Christian Wood's development and aggressive play",
+      "names_mentioned": [
+        "Christian Wood"
+      ],
+      "excerpt": "He's great, he's special. He got to be more aggressive in games as well.",
+      "quote": "He's great, he's special. He got to be more aggressive in games as well. He did it a little bit in DC where he helped us staying in the game. I think he's in a great place. I remember my first year, I went to the G League for six games, kind of getting my rhythm, and he got to do the same thing. He just got to stay ready, getting his reps, and once he steps on the court, be aggressive, be you, and I think when he does that, he's going to be great for us.",
+      "start_seconds": 102,
+      "end_seconds": 140,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Dennis Schroder says Christian Wood is special but needs to be more aggressive. He compared Wood's current development to his own early career experience in the G League.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Christian Wood"
+        ],
+        "teams": [
+          "CHO"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dennis Schroder offers advice and praise regarding the development and playing style of teammate Christian Wood.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dennis Schröder",
+      "timestamp": "02:31",
+      "summary_phrase": "Dennis Schröder on the defensive game plan against Scottie Barnes",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "We got to just beat them, get to the paint and then from there make great decisions.",
+      "quote": "We got to just beat them, get to the paint and then from there make great decisions. We missed a couple of easy ones in Toronto. Using their physicality against them, beating them, and obviously on the defensive end, make sure that they're not that easy and comfortable in the paint. I think Scottie Barnes had like 24 or 26 points in the paint and we got to make it a little bit more difficult for him.",
+      "start_seconds": 151,
+      "end_seconds": 181,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dennis Schroder says the Hornets must make things more difficult for Scottie Barnes in the paint. He noted that Barnes had too many easy points in their previous matchup.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "CHO",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Dennis Schroder discusses the defensive strategy for limiting Scottie Barnes and the Raptors in the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "orHm6AMnIOI",
+  "url": "https://www.youtube.com/watch?v=orHm6AMnIOI",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-14T17:15:33Z",
+  "duration_seconds": 200,
+  "processed_at": "2026-12-15T15:01:29Z",
+  "run_id": "2026-12-15T1458Z-20utc",
+  "is_one_off": false
+}
