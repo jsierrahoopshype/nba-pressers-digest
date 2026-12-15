@@ -1,0 +1,273 @@
+{
+  "video_title": "Isaiah Stewart and Jerami Grant Press Conference | Grizzlies vs. Warriors",
+  "speakers_seen": [
+    "Isaiah Stewart",
+    "Jerami Grant"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Isaiah Stewart",
+      "speakers": [],
+      "timestamp": "00:18",
+      "summary_phrase": "Isaiah Stewart on the team's culture and fan support",
+      "names_mentioned": [],
+      "excerpt": "I love these fans, I love the city and I'm really happy to be here.",
+      "quote": "I thought the chants were awesome. I think that's the first time in my career I had that beef stew chant, so I think it was awesome, man. Again, I love these fans, I love the city and I know I've been here for a short time, but I'm really happy to be here and that's why I try to put my best foot forward every single game for the fan base and for the organization.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 18,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Isaiah Stewart on hearing the Beef Stew chants from the home crowd for the first time: I thought the chants were awesome. I love these fans and I love the city.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Isaiah Stewart discusses his appreciation for the fans and the team's atmosphere during a press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jerami Grant",
+      "speakers": [
+        "Jerami Grant",
+        "Isaiah Stewart"
+      ],
+      "timestamp": "00:56",
+      "summary_phrase": "Jerami Grant and Isaiah Stewart on the team's dog culture",
+      "names_mentioned": [
+        "Isaiah Stewart"
+      ],
+      "excerpt": "It's just bringing the culture here, the dog culture, the culture that every team really wants.",
+      "text_blocks": [
+        {
+          "speaker": "Jerami Grant",
+          "text": "Obviously a career night for him. That's a part of stew, right? It's just bringing the culture here, the dog culture, the culture that every team really wants, but you got to have somebody like him to have it. So him bringing the belt and obviously said, winning the two times in a row with a career night is big for us."
+        },
+        {
+          "speaker": "Isaiah Stewart",
+          "text": "We told him to keep it."
+        }
+      ],
+      "start_seconds": 56,
+      "end_seconds": 82,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Jerami Grant on Isaiah Stewart bringing a dog culture to the team: It is just bringing the culture here, the dog culture, the culture that every team really wants, but you got to have somebody like him to have it.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Isaiah Stewart"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jerami Grant praises Isaiah Stewart for his performance and his role in establishing the team's culture.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jerami Grant",
+      "speakers": [
+        "Jerami Grant",
+        "Isaiah Stewart"
+      ],
+      "timestamp": "01:44",
+      "summary_phrase": "Jerami Grant and Isaiah Stewart on maintaining a winning culture",
+      "names_mentioned": [
+        "Isaiah Stewart"
+      ],
+      "excerpt": "We all want to be winners and obviously we came from a situation where we were winning.",
+      "text_blocks": [
+        {
+          "speaker": "Jerami Grant",
+          "text": "We all want to be winners and obviously we came from a situation where we were winning, so we just want to translate. Stewart is on a lot of people to make sure that we build that culture and we doing that in the right way, so we just got to stay consistent to be honest."
+        },
+        {
+          "speaker": "Isaiah Stewart",
+          "text": "We all want to win and you feel that in the locker room, in the practices, amongst all of us. So, just trying again, just put your best foot forward and doing everything I can to help and I think everyone is buying in against the system and coach's game plan every single game and it's paying off."
+        }
+      ],
+      "start_seconds": 104,
+      "end_seconds": 148,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jerami Grant on the team's commitment to winning: We all want to be winners and we just want to translate. We just got to stay consistent to be honest. Everyone is buying in against the system and coach's game plan.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Isaiah Stewart"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates",
+          "coaching decisions"
+        ],
+        "context": "Jerami Grant discusses the team's commitment to winning and the importance of following the coaching staff's game plan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jerami Grant",
+      "speakers": [],
+      "timestamp": "03:00",
+      "summary_phrase": "Jerami Grant on the team's competitive identity",
+      "names_mentioned": [],
+      "excerpt": "The thing that separates us is we play hard. We play hard every night.",
+      "quote": "The whole NBA has talent. I think the thing that separates us is we play hard. We play hard every night and the way we're playing is different than other teams. Other teams are coming in and kind of easing into the game and we're getting a jump start pretty much every game and I think that's separating us.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 180,
+      "end_seconds": 203,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jerami Grant on what separates this team from the rest of the NBA: The whole NBA has talent. I think the thing that separates us is we play hard. We play hard every night and the way we are playing is different than other teams.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Jerami Grant explains the competitive identity and high effort level that differentiates the team from their opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jerami Grant",
+      "speakers": [],
+      "timestamp": "04:33",
+      "summary_phrase": "Jerami Grant on the team's system and coaching",
+      "names_mentioned": [],
+      "excerpt": "I love the system, man. It seems like he's been through a journey of creating this system.",
+      "quote": "I love the system, man. It seems like he's been through a journey of creating this system and how it always prevailed wherever he was at before he got to the league and now he's here on the big stage and this system is working and I enjoy it. I enjoy it because everybody touches the rock, we all play together and it's a very fun system to play in and when you have a game you really look forward to getting out there and definitely running the system.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 273,
+      "end_seconds": 307,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jerami Grant on the team's offensive system: I love the system. It is a very fun system to play in and when you have a game you really look forward to getting out there and definitely running the system.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jerami Grant shares his positive experience playing within the team's current offensive system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Isaiah Stewart",
+      "speakers": [],
+      "timestamp": "07:17",
+      "summary_phrase": "Isaiah Stewart on the team's culture and accountability",
+      "names_mentioned": [],
+      "excerpt": "He's a culture setter. He's somebody that you want on your team, especially if you want to win.",
+      "quote": "He's been huge for us. He was huge for us in Detroit as well. I think he's a culture setter. He's somebody that you want on your team, especially if you want to win, especially if you want to grit and grind. He's been bringing that. He's been vocal with all the guys, making sure everybody is in the right spots, everybody is doing what they're supposed to, not doing too much joking around and stuff during the game. So, he's been huge for us and he's probably the biggest reason why we're doing what we're doing.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 437,
+      "end_seconds": 474,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Isaiah Stewart on Jerami Grant's leadership: He is a culture setter. He is somebody that you want on your team, especially if you want to win, especially if you want to grit and grind.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jerami Grant"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Isaiah Stewart highlights the leadership and culture-setting impact Jerami Grant has had on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Isaiah Stewart",
+      "speakers": [],
+      "timestamp": "08:19",
+      "summary_phrase": "Isaiah Stewart on the team's depth and execution",
+      "names_mentioned": [],
+      "excerpt": "Everybody is just stepping up and doing their job and you never know what kind of night.",
+      "quote": "Everybody is just stepping up and doing their job and you never know what kind of night it might be for you, but everyone wants to come inside the game and execute the system and do what coach is asking of us and again, the system is fun. We all like running the system and we enjoy it, so I feel like that's why you see everyone succeeding.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 499,
+      "end_seconds": 525,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Isaiah Stewart on the team's depth: Everybody is just stepping up and doing their job and you never know what kind of night it might be for you, but everyone wants to come inside the game and execute the system.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Isaiah Stewart explains how the team's collective success is driven by everyone executing the coach's system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "kkVtZxuX8HE",
+  "url": "https://www.youtube.com/watch?v=kkVtZxuX8HE",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-15T05:45:47Z",
+  "duration_seconds": 575,
+  "processed_at": "2026-12-15T11:26:13Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

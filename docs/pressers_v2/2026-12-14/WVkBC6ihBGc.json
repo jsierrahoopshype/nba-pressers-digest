@@ -1,0 +1,54 @@
+{
+  "video_title": "Erik Spoelstra on Giannis Antetokounmpo after the Heat win vs the Bulls to practice free throws",
+  "speakers_seen": [
+    "Erik Spoelstra"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "00:13",
+      "summary_phrase": "Erik Spoelstra on Giannis Antetokounmpo's uncommon drive and competitiveness",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "He's got a drive that is uncommon. A drive to be the best, a drive to win.",
+      "quote": "He's got a drive that is uncommon. A drive to be the best, a drive to win. You can't put a price on that. He's extremely driven. He's a perfectionist in all the good ways. He's got a routine, he's very serious about his approach to competition. He's very serious about competing to win, not just going out there and hooping. It's about winning with him. I don't even know what he's been shooting, his free throws good. I know what's happened the last couple of games, but that's just an example that he takes it very, very seriously.",
+      "verbatim_original_language": "",
+      "start_seconds": 13,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Erik Spoelstra on Giannis Antetokounmpo: He has a drive that is uncommon. He is a perfectionist in all the good ways and is very serious about his approach to competition. It is about winning with him.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MIA",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses Giannis Antetokounmpo's competitive nature and work ethic following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "WVkBC6ihBGc",
+  "url": "https://www.youtube.com/watch?v=WVkBC6ihBGc",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-15T09:35:28Z",
+  "duration_seconds": 64,
+  "processed_at": "2026-12-15T11:25:33Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

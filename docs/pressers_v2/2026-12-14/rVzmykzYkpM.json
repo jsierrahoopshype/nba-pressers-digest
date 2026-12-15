@@ -1,0 +1,503 @@
+{
+  "video_title": "Carmelo Anthony, KevOnStage & Tony Baker Roast the WILDEST Moments of 2026",
+  "speakers_seen": [
+    "Carmelo Anthony",
+    "Kazeem Famuyide",
+    "KevOnStage",
+    "Tony Baker",
+    "Druski"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "KevOnStage",
+      "speakers": [
+        "KevOnStage",
+        "Carmelo Anthony"
+      ],
+      "timestamp": "07:36",
+      "summary_phrase": "KevOnStage on his confidence in challenging LeBron James",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "In your head you like, 'Nigga, I'm going at him.' You confident because of what you've accomplished.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "KevOnStage",
+          "text": "When you come into the league, if he was in for one more year, you confident. In your head you like, 'Nigga, I'm going at him.' You confident because of what you've accomplished."
+        },
+        {
+          "speaker": "Carmelo Anthony",
+          "text": "You confident because of what you've accomplished. But you also know the build-up. Right, right, right. Like, 'Motherfucker, this is LeBron James.' We didn't sit and watch, you know what I mean? It's like, 'Damn.'"
+        }
+      ],
+      "start_seconds": 456,
+      "end_seconds": 482,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 7,
+      "social_post": "KevOnStage on the mindset of facing LeBron James: When you come into the league and you are confident in your own accomplishments, you look at him and think I am going at him. But you also know the build up. Motherfucker this is LeBron James.",
+      "team": "7PM in Brooklyn"
+    },
+    {
+      "rank": 2,
+      "speaker": "Carmelo Anthony",
+      "timestamp": "08:13",
+      "summary_phrase": "Carmelo Anthony on the excitement of playing against LeBron James",
+      "names_mentioned": [
+        "Allen Iverson",
+        "LeBron James",
+        "Kevin Durant"
+      ],
+      "excerpt": "He was so hyped that, 'Oh, I got my opportunity. I'm a kill this nigga.'",
+      "quote": "Even like AI coming to the game. That's what I'm saying. When Iverson crossed him, I wonder if he was like, 'Nigga, I'm a kill this nigga.' He was so hyped that, 'Oh, I got my opportunity. I'm a kill this nigga.' That's how AI was. And he bop-bop, and he bit all shit. In the hood, you bop-bop with a nigga and he switch his feet, I got to try it again just to get him out of there. And that's what AI did. And he hit the shot. Mike swung too. That's how I do his feet. He swiped, I said, 'Nigga, you dancing now.' He got that forever. He don't have to do nothing else. He could retire that day.",
+      "start_seconds": 493,
+      "end_seconds": 540,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 8,
+      "social_post": "Carmelo Anthony on Allen Iverson: When AI crossed Michael Jordan he was so hyped. He had that opportunity and he was going to kill him. He hit the shot and he got that forever. He could have retired that day.",
+      "team": "7PM in Brooklyn"
+    },
+    {
+      "rank": 3,
+      "speaker": "KevOnStage",
+      "speakers": [
+        "KevOnStage",
+        "Carmelo Anthony"
+      ],
+      "timestamp": "15:23",
+      "summary_phrase": "KevOnStage on the risks of boxing on camera without training",
+      "names_mentioned": [
+        "Tyler Herro",
+        "Gilbert Arenas",
+        "Mike Tyson"
+      ],
+      "excerpt": "I am a firm belief you should not box on camera if you don't have some hands.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "KevOnStage",
+          "text": "I am a firm belief you should not box on camera if you don't have some hands. There is no way to look cool. Cut the camera. I'm a professional, yo. Unless you're a professional, you've been in there for some years, you always going to look like you don't have no hands. You just don't. It's a skill, man. I'd rather you fight somebody than just throw punches."
+        },
+        {
+          "speaker": "Carmelo Anthony",
+          "text": "Because if you throw those same punches to a human, oh, you got hands a little bit, you know what I'm saying? Once you, if it's a robot, if that happens on an NBA court, they're like, 'Yo, he's a real fighter.'"
+        }
+      ],
+      "start_seconds": 923,
+      "end_seconds": 966,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 3,
+      "social_post": "KevOnStage on boxing: I am a firm believer you should not box on camera if you do not have some hands. There is no way to look cool. If that happens on an NBA court they are like yo he is a real fighter.",
+      "team": "7PM in Brooklyn"
+    },
+    {
+      "rank": 4,
+      "speaker": "KevOnStage",
+      "timestamp": "1:00:45",
+      "summary_phrase": "Mainstream music industry shifts due to algorithms and streaming",
+      "names_mentioned": [],
+      "excerpt": "There's no way rap is dead. It's just that mainstream don't exist the way it did.",
+      "quote": "There's no way rap is dead. It's just that mainstream don't exist the way it did because of algorithms and Spotify and Apple Music. You don't have the same top 40 like you did in the 90s. But an arena tour, by yourself, never had a number one hit, people say rap is dead. Rap is doing good. It's just we're not seeing the rap albums in that top 10 lingering like before.",
+      "text_blocks": [],
+      "start_seconds": 3645,
+      "end_seconds": 3673,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "KevOnStage on the music industry: There is no way rap is dead. It is just that mainstream does not exist the way it did because of algorithms and streaming. You do not have the same top 40 like you did in the 90s.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 5,
+      "speaker": "KevOnStage",
+      "speakers": [
+        "KevOnStage",
+        "Tony Baker"
+      ],
+      "timestamp": "1:01:03",
+      "summary_phrase": "J. Cole's tour success despite lack of radio hits",
+      "names_mentioned": [
+        "J. Cole"
+      ],
+      "excerpt": "J. Cole never had a number one hit. He backed out. Does it look like anything happened?",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "KevOnStage",
+          "text": "J. Cole never had a number one hit. He backed out. Does it look like anything happened? He got a 12-year-old white kid rapping every lyric he ever wrote."
+        },
+        {
+          "speaker": "Tony Baker",
+          "text": "For sure. Rap is doing good."
+        }
+      ],
+      "start_seconds": 3663,
+      "end_seconds": 3676,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "KevOnStage on J. Cole: J. Cole never had a number one hit but he is selling out arenas. He has a 12 year old white kid rapping every lyric he ever wrote. Rap is doing good.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 6,
+      "speaker": "KevOnStage",
+      "timestamp": "1:01:34",
+      "summary_phrase": "Black culture's influence on music and cultural trends",
+      "names_mentioned": [],
+      "excerpt": "Black people we're always about culture. A hit don't have to be a hit on Billboard.",
+      "quote": "Black people we're always about culture. A hit don't have to be a hit on Billboard for it to be a hit with Black people. I agree. I just like to see it. I like to see us in there.",
+      "text_blocks": [],
+      "start_seconds": 3694,
+      "end_seconds": 3709,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "KevOnStage on music culture: A hit does not have to be a hit on Billboard for it to be a hit with Black people. I just like to see us in there.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 7,
+      "speaker": "KevOnStage",
+      "timestamp": "1:01:52",
+      "summary_phrase": "Kanye West's diverse fan base and arena tour success",
+      "names_mentioned": [
+        "Kanye West"
+      ],
+      "excerpt": "A lot of his fan base are not Black. So you need more than Black people.",
+      "quote": "It's a lot of his fan base are not Black. So you need more than Black people. If you're selling out arenas, you need more than Black people. In hip-hop, you have often white people, Mexican people. So Black people can still be upset and you can still fill out an arena.",
+      "text_blocks": [],
+      "start_seconds": 3712,
+      "end_seconds": 3732,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "KevOnStage on concert demographics: If you are selling out arenas you need more than Black people. In hip hop you have white people and Mexican people. Black people can still be upset and you can still fill out an arena.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 8,
+      "speaker": "Carmelo Anthony",
+      "timestamp": "1:02:07",
+      "summary_phrase": "Historical context of hip-hop artists filling arenas",
+      "names_mentioned": [
+        "Kanye West"
+      ],
+      "excerpt": "We've seen this happen before. We've seen this in boxing with Ali back in the day.",
+      "quote": "We've seen this happen before. We've seen this in boxing with Ali back in the day. We see Kanye. We've seen this along the timeline of hip-hop.",
+      "text_blocks": [],
+      "start_seconds": 3727,
+      "end_seconds": 3737,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Carmelo Anthony on music history: We have seen this happen before. We have seen this in boxing with Ali back in the day. We see Kanye. We have seen this along the timeline of hip hop.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 9,
+      "speaker": "KevOnStage",
+      "timestamp": "1:03:36",
+      "summary_phrase": "Kanye West's influence on fashion and brand authenticity",
+      "names_mentioned": [
+        "Kanye West"
+      ],
+      "excerpt": "He showed you like swatches, patterns, fabric. That's what people want nowadays.",
+      "quote": "He showed you like swatches, patterns, fabric. That's what people want nowadays. You want the authenticity, the currency. He's not afraid of failing in front of people. I think that's what makes his audience kind of connect with him.",
+      "text_blocks": [],
+      "start_seconds": 3816,
+      "end_seconds": 3831,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 3,
+      "social_post": "KevOnStage on Kanye West: He showed you swatches and patterns and fabric. That is what people want nowadays. You want the authenticity and the currency. He is not afraid of failing in front of people.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 10,
+      "speaker": "KevOnStage",
+      "timestamp": "1:04:06",
+      "summary_phrase": "Kanye West's blueprint for Black artist success",
+      "names_mentioned": [
+        "Kanye West",
+        "Jay-Z",
+        "Rihanna"
+      ],
+      "excerpt": "He was already the blueprint for Black streamers. You watch Jay-Z, Rihanna, Kanye.",
+      "quote": "He was already the blueprint for Black streamers. You watch Jay-Z, Rihanna, Kanye. They use their main thing, music, but their real money always comes from their second thing, the product line, Reebok by Jay-Z, 50 Cent vitamin water. You get on with people, then you can introduce something else.",
+      "text_blocks": [],
+      "start_seconds": 3846,
+      "end_seconds": 3865,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 3,
+      "social_post": "KevOnStage on artist business models: You watch Jay-Z and Rihanna and Kanye. They use their main thing, music, but their real money always comes from their second thing, the product line. You get on with people, then you can introduce something else.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 11,
+      "speaker": "Carmelo Anthony",
+      "timestamp": "1:04:16",
+      "summary_phrase": "Kanye West's unique control over youth and audience engagement",
+      "names_mentioned": [
+        "Kanye West"
+      ],
+      "excerpt": "I've rarely seen somebody have that much of a control on the youth and the audience.",
+      "quote": "I've rarely seen somebody have that much of a control on the youth and the audience. So when you see him launching a clothing brand, you're not shocked by it. You're just like, all right, we're just going to watch this happen and then eventually that's going to be another multi-million dollar stream.",
+      "text_blocks": [],
+      "start_seconds": 3856,
+      "end_seconds": 3876,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Carmelo Anthony on Kanye West: I have rarely seen somebody have that much control on the youth and the audience. When you see him launching a clothing brand, you are not shocked by it.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 12,
+      "speaker": "KevOnStage",
+      "timestamp": "1:04:34",
+      "summary_phrase": "Artists leveraging music for secondary product success",
+      "names_mentioned": [
+        "Jay-Z",
+        "Rihanna",
+        "Kanye West"
+      ],
+      "excerpt": "They use their main thing, music, but their real money always comes from their second thing.",
+      "quote": "You watch Jay-Z, Rihanna, Kanye. They use their main thing, music, but their real money always comes from their second thing, the product line, Reebok by Jay-Z, 50 Cent vitamin water. You get on with people, then you can introduce something else.",
+      "text_blocks": [],
+      "start_seconds": 3874,
+      "end_seconds": 3890,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "KevOnStage on secondary income: You watch Jay-Z and Rihanna and Kanye. They use their main thing, music, but their real money always comes from their second thing, the product line.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 13,
+      "speaker": "Carmelo Anthony",
+      "timestamp": "1:06:05",
+      "summary_phrase": "J. Cole's consistency and classic album status",
+      "names_mentioned": [
+        "J. Cole"
+      ],
+      "excerpt": "To finally have the courage to come out and drop that album in a new time.",
+      "quote": "Like after building that album for 10 years and then finally having the courage to come out and drop that album in a new time with a new sound and still be confident to know that you going to drop a classic album. To me personally, it's a classic album.",
+      "text_blocks": [],
+      "start_seconds": 3965,
+      "end_seconds": 3984,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Carmelo Anthony on J. Cole: After building that album for 10 years and having the courage to drop it in a new time with a new sound and still be confident to know that you are going to drop a classic album. To me, it is a classic.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 14,
+      "speaker": "Tony Baker",
+      "timestamp": "1:06:21",
+      "summary_phrase": "J. Cole's consistency and lack of bad albums",
+      "names_mentioned": [
+        "J. Cole"
+      ],
+      "excerpt": "He don't have a lot of bad tracks or or bad albums.",
+      "quote": "He don't have a lot of bad tracks or or bad albums. He's really consistent. Yeah. He don't have a lot of bad tracks or or bad albums.",
+      "text_blocks": [],
+      "start_seconds": 3981,
+      "end_seconds": 3992,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Tony Baker on J. Cole: He does not have a lot of bad tracks or bad albums. He is really consistent.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 15,
+      "speaker": "Carmelo Anthony",
+      "timestamp": "1:07:39",
+      "summary_phrase": "Drake's influence and consistency as an artist",
+      "names_mentioned": [
+        "Drake"
+      ],
+      "excerpt": "Drake had a very pivotal album after the whole beef and trying to see if he.",
+      "quote": "Drake had a very pivotal album after the whole beef and trying to see if he could come back and all that type of stuff. And he's still thriving. Drake had a very pivotal album after the whole beef and trying to see if he could come back and all that type of stuff.",
+      "text_blocks": [],
+      "start_seconds": 4059,
+      "end_seconds": 4080,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Carmelo Anthony on Drake: Drake had a very pivotal album after the whole beef and trying to see if he could come back and all that type of stuff. And he is still thriving.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 16,
+      "speaker": "Carmelo Anthony",
+      "timestamp": "1:08:18",
+      "summary_phrase": "Drake's influence on other artists and industry dynamics",
+      "names_mentioned": [
+        "Drake"
+      ],
+      "excerpt": "How you know he's not the influence to those guys in that studio?",
+      "quote": "How you know he's not the influence to those guys in that studio? They all in the circle. So if he got all of them motherfuckers in one bubble, how you know he's not the influence in that in that studio?",
+      "text_blocks": [],
+      "start_seconds": 4098,
+      "end_seconds": 4114,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Carmelo Anthony on Drake: How do you know he is not the influence to those guys in that studio? They all in the circle. If he has all of them motherfuckers in one bubble, how do you know he is not the influence?",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 17,
+      "speaker": "Tony Baker",
+      "timestamp": "1:08:35",
+      "summary_phrase": "Don Toliver's recent rise and musical impact",
+      "names_mentioned": [
+        "Don Toliver"
+      ],
+      "excerpt": "I've heard of him for a long time. He's always kind of been around.",
+      "quote": "I've heard of him for a long time. He's always kind of been around. But in the past like year or two, he sort of he's taking off. Taking off. My son and all his friends is all Don Toliver. That is they nigga Don Toliver for the last three years.",
+      "text_blocks": [],
+      "start_seconds": 4115,
+      "end_seconds": 4135,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Tony Baker on Don Toliver: I have heard of him for a long time. But in the past year or two he is taking off. My son and all his friends is all Don Toliver.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 18,
+      "speaker": "KevOnStage",
+      "timestamp": "1:08:51",
+      "summary_phrase": "Don Toliver's rising popularity among the younger generation",
+      "names_mentioned": [
+        "Don Toliver"
+      ],
+      "excerpt": "His rise feels like and you know when you in like high school college.",
+      "quote": "His rise feels like and you know when you in like high school college, the person that's coming up at your coming of age, you ride in harder for them. And if their parents don't like it, that makes them better.",
+      "text_blocks": [],
+      "start_seconds": 4131,
+      "end_seconds": 4147,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "KevOnStage on Don Toliver: His rise feels like the person that is coming up at your coming of age. You ride in harder for them. And if their parents do not like it, that makes them better.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 19,
+      "speaker": "KevOnStage",
+      "timestamp": "1:09:05",
+      "summary_phrase": "The generational divide in music appreciation",
+      "names_mentioned": [
+        "Don Toliver"
+      ],
+      "excerpt": "You got a P, man. I can't like what you like, man. You got a P at 6:30, man.",
+      "quote": "You got a P, man. I can't like what you like, man. You got a P at 6:30, man. The fact that you like him, I mean, I am more Don Toliver, man. I'm not that old, yo.",
+      "text_blocks": [],
+      "start_seconds": 4145,
+      "end_seconds": 4160,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "KevOnStage on music taste: I cannot like what you like. I am more Don Toliver, man. I am not that old.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 20,
+      "speaker": "Tony Baker",
+      "timestamp": "1:09:12",
+      "summary_phrase": "Tony Baker's defense of his age and musical taste",
+      "names_mentioned": [
+        "Don Toliver"
+      ],
+      "excerpt": "I'm not that old, yo. I'm not that old, yo.",
+      "quote": "I'm not that old, yo. I'm not that old, yo.",
+      "text_blocks": [],
+      "start_seconds": 4152,
+      "end_seconds": 4157,
+      "speaker_confidence": "named",
+      "news_score": 1,
+      "social_score": 2,
+      "social_post": "Tony Baker on age: I am not that old.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 21,
+      "speaker": "Carmelo Anthony",
+      "timestamp": "1:09:22",
+      "summary_phrase": "Don Toliver's style and aesthetic appeal",
+      "names_mentioned": [
+        "Don Toliver"
+      ],
+      "excerpt": "You got the outfit for that album, you know what I mean? That's what it is.",
+      "quote": "You got the outfit for that album, you know what I mean? That's what it is.",
+      "text_blocks": [],
+      "start_seconds": 4162,
+      "end_seconds": 4168,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Carmelo Anthony on Don Toliver: You got the outfit for that album, you know what I mean? That is what it is.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    },
+    {
+      "rank": 22,
+      "speaker": "Tony Baker",
+      "timestamp": "1:09:26",
+      "summary_phrase": "Tony Baker's appreciation for Don Toliver's aesthetic",
+      "names_mentioned": [
+        "Don Toliver"
+      ],
+      "excerpt": "I will never look more old than I do right now, bro. But this Don Toliver.",
+      "quote": "I will never look more old than I do right now, bro. But this Don Toliver nigga, I don't know.",
+      "text_blocks": [],
+      "start_seconds": 4166,
+      "end_seconds": 4174,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 2,
+      "social_post": "Tony Baker on Don Toliver: I will never look more old than I do right now, bro. But this Don Toliver nigga, I do not know.",
+      "team": "7PM in Brooklyn",
+      "non_nba": true
+    }
+  ],
+  "content_type": "podcast",
+  "content_type_source": "yt-quotes rotation",
+  "source": "hoopshype-yt-quotes",
+  "format": "ytq-1",
+  "video_id": "rVzmykzYkpM",
+  "url": "https://www.youtube.com/watch?v=rVzmykzYkpM",
+  "channel_team": "7PM in Brooklyn",
+  "published": "2026-12-14T17:00:08Z",
+  "duration_seconds": 5122,
+  "processed_at": "2026-12-15T11:25:28Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

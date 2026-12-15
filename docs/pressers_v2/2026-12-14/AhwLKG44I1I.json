@@ -1,0 +1,114 @@
+{
+  "video_title": "Jamahl Mosley | Pelicans vs. Lakers Postgame Interview 12/14/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:17",
+      "summary_phrase": "Jamahl Mosley on the momentum shift from Laravia's three-pointers",
+      "names_mentioned": [
+        "Laravia"
+      ],
+      "excerpt": "those two big threes that Laravia hit, kind of changed the momentum of the game",
+      "quote": "That was a big turning point in the game. Those two big threes that Laravia hit, kind of changed the momentum of the game. One time we got down there, didn't finish. Next time down, got to the basket, got the ball taken from us, and he comes down and hits two big threes. That was a big momentum shift in the game.",
+      "text_blocks": [],
+      "start_seconds": 17,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley points to Laravia's back to back threes as the turning point in tonight's game against the Lakers. He says those shots shifted the momentum when the team struggled to finish at the rim.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jake LaRavia"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses how Jake LaRavia's three-pointers shifted the momentum during the game against the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:46",
+      "summary_phrase": "Jamahl Mosley on the team's transition defense and turnover issues",
+      "names_mentioned": [],
+      "excerpt": "we got to do a better job of not allowing 62 points in the paint",
+      "quote": "Smart by them to get out, throw some different junk defenses out there, trap, press, run around, speed up the floor, speed up the game. We got to do a better job of not allowing 62 points in the paint, a lot of those coming in transition. And then our turnovers, we got to make sure we're taking care of the basketball better. 17 for 24 points, you're not giving yourself a chance, especially in an eight-point game.",
+      "text_blocks": [],
+      "start_seconds": 46,
+      "end_seconds": 76,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley identifies transition defense and turnovers as the primary culprits in tonight's loss. He notes that allowing 62 points in the paint and giving up 24 points off 17 turnovers makes it impossible to win close games.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley addresses the team's defensive struggles in the paint and high turnover count following the loss to the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:30",
+      "summary_phrase": "Jamahl Mosley on Jalen Green's late-game performance",
+      "names_mentioned": [
+        "Jalen Green"
+      ],
+      "excerpt": "Jalen Green took the game over and gave you an opportunity to win it",
+      "quote": "Jalen Green took the game over and gave you an opportunity to win it, and we just got a glimpse of what he is capable of there. Being able to milk him down the stretch was big. Put the ball in his hands, he was able to get downhill, hit some tough ones, made some right plays, got some open looks down the stretch. Be able to knock those down, but again, I think our defense down the stretch, we fouled probably before we needed to.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley praised Jalen Green for his late game performance saying he took the game over and showed what he is capable of. Mosley noted that while Green made the right plays down the stretch the team defense failed by fouling too early.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Green"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley evaluates Jalen Green's performance and decision-making during the final minutes of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "AhwLKG44I1I",
+  "url": "https://www.youtube.com/watch?v=AhwLKG44I1I",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-15T06:10:05Z",
+  "duration_seconds": 146,
+  "processed_at": "2026-12-15T11:25:58Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

@@ -1,0 +1,329 @@
+{
+  "video_title": "Dusty May on Cooper Flagg and Dallas’ Second-Half Surge | Mavericks Postgame vs. Bucks",
+  "speakers_seen": [
+    "Dusty May"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:00",
+      "summary_phrase": "Mavericks' second-half physical turnaround and hustle plays",
+      "names_mentioned": [],
+      "excerpt": "Guys did a nice job of regrouping at halftime and coming out and playing with much more physicality",
+      "quote": "Guys did a nice job of regrouping at halftime and coming out and playing with much more physicality, a greater sense of urgency. I think we made a lot of plays that became contagious, offensive rebounds, just overall hustle plays. Our blue guys, their energy and effort changed the complexion of the game and fortunately we were able to turn them over as well as they shot it tonight.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on the Mavericks second half turnaround against the Bucks: Guys did a nice job of regrouping at halftime and coming out and playing with much more physicality and a greater sense of urgency.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the team's improved physicality and hustle during the second half of the game against the Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "00:33",
+      "summary_phrase": "Cooper Flagg's growth and decision-making in the second half",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "When he's got any space, he makes such great decisions most of the time",
+      "quote": "We were doing a great job early. They were top-locking and they were fighting every catch and we kind of gave into it. I thought in the second half we started screening better for him. We put him in some different positions and we allowed him to get a clean catch and then when he's got any space, he makes such great decisions most of the time. These are becoming incredibly normal for him to do this. The rebound, pass, and score the way he is, just keeps getting better.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Dusty May on Cooper Flagg: These are becoming incredibly normal for him to do this. The rebound, pass, and score the way he is, just keeps getting better.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May explains how the team adjusted their screening to help Cooper Flagg find better scoring opportunities in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "01:14",
+      "summary_phrase": "Zach Edey's transition speed and team rebounding",
+      "names_mentioned": [
+        "Zach Edey"
+      ],
+      "excerpt": "Zach just his ability to separate from the pack with his speed and his willingness to do it",
+      "quote": "Zach just his ability to separate from the pack with his speed and his willingness to do it over and over again. And then I thought our guys on the glass were doing a nice job of rebounding and then immediately looking up the floor. There's a chain reaction that when we were able to create a little bit of space and separation, it was mostly because of our ability to get stops and get out in the open floor.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Dusty May on Zach Edey: His ability to separate from the pack with his speed and his willingness to do it over and over again.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach Edey"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May praises Zach Edey for his transition speed and the team's overall rebounding effort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "01:57",
+      "summary_phrase": "Cooper Flagg's gravity and playmaking growth",
+      "names_mentioned": [
+        "Cooper Flagg",
+        "Kyrie Irving"
+      ],
+      "excerpt": "I think what's really unique is his touch throwing the lobs.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "When Kyrie Irving is out tonight and then he has a night like tonight with the 11 assists, how have you seen him grow with gravity on him, especially when a guy like that's out of the lineup?"
+        },
+        {
+          "speaker": "Dusty May",
+          "text": "I think what's really unique is his touch throwing the lobs. When you look at a lot of his assists, his ability to be driving full speed and stop and put the right amount of touch on the ball. These numbers could be even inflated even more, especially on a night like tonight when we weren't making shots."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Dusty May"
+      ],
+      "reporter_split": true,
+      "start_seconds": 117,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Dusty May on Cooper Flagg's playmaking: What is really unique is his touch throwing the lobs. When you look at his assists, his ability to be driving full speed and stop and put the right amount of touch on the ball.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kyrie Irving",
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses Cooper Flagg's playmaking growth and ability to handle increased defensive attention while Kyrie Irving is out.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "03:15",
+      "summary_phrase": "Mavericks' shot selection and rhythm three-pointers",
+      "names_mentioned": [
+        "Zach Edey"
+      ],
+      "excerpt": "We want rhythm threes, the ones with like I said, I mean there's what 29, 37 threes",
+      "quote": "I think we all know what kind of shots we're hunting. We want rhythm threes, the ones with like I said, I mean there's what 29, 37 threes. I thought a handful of those we could have gotten much better looks. The ones where we're paint kicking to shooters that are career 35 plus, Zach's last quarter three, we want those shots. You're wide open, they draw the entire team, fans it out, catch and shoot three from the paint. My career 35 plus guys, yeah, we certainly believe in our guys, they're going to knock them down.",
+      "text_blocks": [],
+      "start_seconds": 195,
+      "end_seconds": 233,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on Mavericks shot selection: We want rhythm threes. The ones where we are paint kicking to shooters that are career 35 plus, we want those shots.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach Edey"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May evaluates the team's shot selection and preference for rhythm three-pointers during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dusty May",
+      "timestamp": "03:57",
+      "summary_phrase": "Injury update on PJ Washington and Dereck Lively II",
+      "names_mentioned": [
+        "PJ Washington",
+        "Dereck Lively II"
+      ],
+      "excerpt": "The x-ray was negative on PJ's hand",
+      "quote": "The x-ray was negative on PJ's hand. I thought he crashed with some physicality, and Dereck Lively II is a physical player. I thought there was a collision, and I thought Dereck Lively II pulling him down there might be a little bit, there might be a little bit more, but just grateful that neither guy went too far. No one came off the bench and went too far, so it's not going to impact anyone's game scoring forward.",
+      "text_blocks": [],
+      "start_seconds": 237,
+      "end_seconds": 267,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Injury update from Dusty May: The x-ray was negative on PJ Washington's hand. Grateful that neither guy went too far.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "PJ Washington",
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dusty May provides an injury update on PJ Washington following a collision with Dereck Lively II.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dusty May",
+      "timestamp": "04:48",
+      "summary_phrase": "Cooper Flagg's decision-making on rhythm three-pointers",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "I thought his second half threes were the right ones",
+      "quote": "I thought his second half threes were the right ones. In the first half, just my personal opinion, he wasn't running fast enough to get it into his space and he was just kind of playing behind it. We threw it to him a little bit too early, so he's probably a couple steps further back than he could have been, and he was probably his momentum was going too far forward. We want our shooters to be thinking catch and shoot, but each shot has a life of its own.",
+      "text_blocks": [],
+      "start_seconds": 288,
+      "end_seconds": 323,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on Cooper Flagg's shooting: We want our shooters to be thinking catch and shoot, but each shot has a life of its own.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May critiques Cooper Flagg's shot mechanics and positioning during his three-point attempts throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Dusty May",
+      "timestamp": "05:34",
+      "summary_phrase": "Dereck Lively II's defensive impact and screen setting",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "His ball screen defense, we're asking to do a lot",
+      "quote": "I thought Dereck Lively II, once again, his ball screen defense, we're asking to do a lot. He's in coverage, he's setting great screens. His stat line has been impressive lately, but the plays behind the stats have been even more impressive. I think he's stacking together real consistent, solid, winning basketball.",
+      "text_blocks": [],
+      "start_seconds": 334,
+      "end_seconds": 354,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May on Dereck Lively II: His stat line has been impressive lately, but the plays behind the stats have been even more impressive. He is stacking together real consistent, solid, winning basketball.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May highlights the consistent defensive impact and screen-setting contributions of Dereck Lively II.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Dusty May",
+      "timestamp": "05:59",
+      "summary_phrase": "Walter Clayton Jr.'s impact off the bench",
+      "names_mentioned": [
+        "Walter Clayton Jr."
+      ],
+      "excerpt": "We were in a funk, especially early in the game, I think he had 12 in the first half",
+      "quote": "We were in a funk, especially early in the game, I think he had 12 in the first half. We were struggling to score and his aggressiveness, he made a couple shots, he got in the paint, made a couple good plays. A night without Kai, we need someone to step up and create a little bit of offense off of our ball screen actions.",
+      "text_blocks": [],
+      "start_seconds": 359,
+      "end_seconds": 382,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dusty May on Walter Clayton Jr: A night without Kai, we need someone to step up and create a little bit of offense off of our ball screen actions.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Walter Clayton Jr.",
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the offensive spark provided by Walter Clayton Jr. while Kyrie Irving was out of the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "JnGPIEALhp8",
+  "url": "https://www.youtube.com/watch?v=JnGPIEALhp8",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-15T04:33:08Z",
+  "duration_seconds": 382,
+  "processed_at": "2026-12-15T11:27:01Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

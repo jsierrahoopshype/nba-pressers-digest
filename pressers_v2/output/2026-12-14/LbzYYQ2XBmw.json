@@ -1,0 +1,257 @@
+{
+  "video_title": "Cooper Flagg on 35 Points, 11 Assists and Dallas’ Turnaround | Mavericks Postgame vs. Bucks",
+  "speakers_seen": [
+    "Cooper Flagg",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cooper Flagg",
+      "speakers": [
+        "Unidentified reporter",
+        "Cooper Flagg"
+      ],
+      "timestamp": "00:06",
+      "summary_phrase": "Cooper Flagg on his growth as a playmaker for the Mavericks",
+      "names_mentioned": [
+        "Kyrie Irving"
+      ],
+      "excerpt": "I think just being confident, playing in the system, but also being aggressive and not going stretches without being in the action",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Cooper, you talked a lot about your growth just with gravity this season. Kyrie is out tonight, you had 35 points and 11 assists. Where do you think you're growing in that area and just how you're looking to make those reads to your teammates?"
+        },
+        {
+          "speaker": "Cooper Flagg",
+          "text": "I think just being confident, playing in the system, but also being aggressive and not going stretches without being in the action or being in the play and being a playmaker. So I think just being so much more assertive and comfortable in the offense."
+        }
+      ],
+      "start_seconds": 6,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on his 35 point and 11 assist performance with Kyrie Irving out: I think just being so much more assertive and comfortable in the offense.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg discusses his growth as a playmaker and his increased assertiveness in the Mavericks offense while Kyrie Irving is sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cooper Flagg",
+      "speakers": [
+        "Unidentified reporter",
+        "Cooper Flagg"
+      ],
+      "timestamp": "01:13",
+      "summary_phrase": "Cooper Flagg on the team's energy shift in the third quarter",
+      "names_mentioned": [
+        "Zach",
+        "Caleb",
+        "Naji",
+        "PJ",
+        "Gaff"
+      ],
+      "excerpt": "Obviously Zach and Caleb picked it up, our pick-up points defensively and just the high level of energy",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What happened with the run change in the third quarter?"
+        },
+        {
+          "speaker": "Cooper Flagg",
+          "text": "Just the energy. Obviously Zach and Caleb picked it up, our pick-up points defensively and just the high level of energy and it was contagious for everybody. I thought it gave me some more energy and I started making some energy plays. I thought Naji, PJ, Gaff, everybody, the energy raised as a unit out there."
+        }
+      ],
+      "start_seconds": 73,
+      "end_seconds": 98,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cooper Flagg credits the Mavericks third quarter turnaround to a collective energy shift: It was contagious for everybody.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zach Collins",
+          "Caleb Martin",
+          "Naji Marshall",
+          "PJ Washington",
+          "Daniel Gafford"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cooper Flagg explains the shift in team energy during the third quarter and credits several teammates for their defensive intensity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cooper Flagg",
+      "speakers": [
+        "Unidentified reporter",
+        "Cooper Flagg"
+      ],
+      "timestamp": "02:31",
+      "summary_phrase": "Cooper Flagg on his improved decision-making and patience this season",
+      "names_mentioned": [],
+      "excerpt": "I think just decision-making and patience, playing off two feet a little bit better and finding ways to draw contact",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You're already at 77 attempts for the season and that's more than you had last year as a rookie. What's been the biggest adjustment or biggest difference that you needed to make?"
+        },
+        {
+          "speaker": "Cooper Flagg",
+          "text": "I think just decision-making and patience, playing off two feet a little bit better and finding ways to draw contact. I think I've learned some tricks and different things that you can do to get yourself to the line more, but I think just being comfortable against my spots and when you know what you want to do, it helps you to be more patient and live with the results."
+        }
+      ],
+      "start_seconds": 151,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on his development as a sophomore: I think just decision making and patience, playing off two feet a little bit better and finding ways to draw contact.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg describes the adjustments he has made to his game, specifically regarding decision-making, patience, and drawing contact to get to the free-throw line.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cooper Flagg",
+      "speakers": [
+        "Unidentified reporter",
+        "Cooper Flagg"
+      ],
+      "timestamp": "03:10",
+      "summary_phrase": "Cooper Flagg on Walt's impact off the bench",
+      "names_mentioned": [
+        "Kyrie",
+        "Walt"
+      ],
+      "excerpt": "He came in and was assertive and aggressive and you know, Walt's a scorer",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Walt stepped up tonight with Kyrie out, 16 points off the bench. What did he do so well to keep y'all's offense going?"
+        },
+        {
+          "speaker": "Cooper Flagg",
+          "text": "He came in and was assertive and aggressive and you know, Walt's a scorer. So it's a great sign when he comes in and gets a couple clean looks early, a couple floaters, a couple threes. So we want him to do that when we're giving him the green light to come in and fill that spot."
+        }
+      ],
+      "start_seconds": 190,
+      "end_seconds": 221,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on Walt stepping up off the bench: We want him to do that when we are giving him the green light to come in and fill that spot.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Walt Williams"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cooper Flagg praises teammate Walt Williams for his aggressive scoring performance off the bench in the absence of Kyrie Irving.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cooper Flagg",
+      "speakers": [
+        "Unidentified speaker",
+        "Cooper Flagg"
+      ],
+      "timestamp": "04:40",
+      "summary_phrase": "Cooper Flagg on his childhood love for Harry Potter",
+      "names_mentioned": [],
+      "excerpt": "I grew up a Harry Potter fan as a kid, so it's really cool to kind of have that",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "For you, a Harry Potter guy?"
+        },
+        {
+          "speaker": "Cooper Flagg",
+          "text": "Yes. I grew up a Harry Potter fan as a kid, so it's really cool to kind of have that and see that. I saw a couple of the Jumbotron videos and stuff like that, I thought it was funny. So yeah, I love Harry Potter, grew up as a kid and even now, so it's cool."
+        }
+      ],
+      "start_seconds": 280,
+      "end_seconds": 304,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 8,
+      "social_post": "Cooper Flagg confirms he is a big Harry Potter fan: I grew up a Harry Potter fan as a kid, so it is really cool to kind of have that and see that.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg shares his personal interest in the Harry Potter franchise after being asked about Jumbotron videos shown during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "LbzYYQ2XBmw",
+  "url": "https://www.youtube.com/watch?v=LbzYYQ2XBmw",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-15T04:33:49Z",
+  "duration_seconds": 321,
+  "processed_at": "2026-12-15T11:26:51Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

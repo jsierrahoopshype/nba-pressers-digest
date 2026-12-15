@@ -1,0 +1,362 @@
+{
+  "video_title": "Cedric Coward Press Conference | Grizzlies vs. Warriors",
+  "speakers_seen": [
+    "Cedric Coward",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cedric Coward",
+      "speakers": [],
+      "timestamp": "00:18",
+      "summary_phrase": "Cedric Coward on the team's game plan and execution",
+      "names_mentioned": [],
+      "excerpt": "before we stepped on the court, we knew the game plan and what we had to do",
+      "quote": "For the team perspective, I felt before we stepped on the court, we knew the game plan and what we had to do to execute. We could have executed better, but we came out with the win, so that is always the goal.",
+      "verbatim_original_language": "",
+      "start_seconds": 18,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cedric Coward on the Grizzlies win over the Warriors: We knew the game plan and what we had to do to execute. We could have executed better, but we came out with the win, so that is always the goal.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Cedric Coward discusses the team's execution and game plan following their victory against the Golden State Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cedric Coward",
+      "speakers": [],
+      "timestamp": "01:10",
+      "summary_phrase": "Cedric Coward on keeping his offensive game simple",
+      "names_mentioned": [],
+      "excerpt": "my goal is to keep it as simple as possible",
+      "quote": "For me, it is always just playing my game, trying to keep it as simple as possible. That is what coach preaches to me all the time offensively, just keeping it simple because at the end of the day, no matter what the stats are, if I am myself, it should result in something good.",
+      "verbatim_original_language": "",
+      "start_seconds": 70,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cedric Coward on his offensive approach: It is always just playing my game, trying to keep it as simple as possible. That is what coach preaches to me all the time offensively.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cedric Coward explains his approach to keeping his offensive game simple as instructed by his coach.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cedric Coward",
+      "speakers": [],
+      "timestamp": "01:28",
+      "summary_phrase": "Cedric Coward on the impact of his grandfather's presence",
+      "names_mentioned": [],
+      "excerpt": "my grandpa being here, that is definitely an incentive",
+      "quote": "My grandpa being here, that is definitely an incentive. I am glad he is able to see it in person, which is great because that is my best friend. If I keep playing like this, I am going to need him to stay with me even longer.",
+      "verbatim_original_language": "",
+      "start_seconds": 88,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 8,
+      "social_post": "Cedric Coward on having his grandfather in the stands: My grandpa being here, that is definitely an incentive. I am glad he is able to see it in person, which is great because that is my best friend.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cedric Coward reflects on the personal motivation provided by his grandfather attending the game in person.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cedric Coward",
+      "speakers": [],
+      "timestamp": "02:00",
+      "summary_phrase": "Cedric Coward on his growth and impact on both ends",
+      "names_mentioned": [],
+      "excerpt": "I wasn't impacting both ends of the ball like I could have",
+      "quote": "Especially compared to games in the past, not only this year, but even last year, games where I felt like I wasn't my full self or I wasn't impacting both ends of the ball like I could have. To be honest, that is my favorite play too, because I felt like that was the game-sealing play.",
+      "verbatim_original_language": "",
+      "start_seconds": 120,
+      "end_seconds": 142,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cedric Coward on his growth: Compared to games in the past, not only this year, but even last year, games where I felt like I was not my full self or I was not impacting both ends of the ball like I could have.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cedric Coward discusses his personal growth and impact on the court compared to previous seasons.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cedric Coward",
+      "speakers": [],
+      "timestamp": "02:49",
+      "summary_phrase": "Cedric Coward on the team's composure against Golden State",
+      "names_mentioned": [
+        "Cam Spencer"
+      ],
+      "excerpt": "we never thought, damn, we got to do something more",
+      "quote": "No matter when they went on a run or we were going back and forth, we never thought, damn, we got to do something more. We just had to keep playing our game. I think Cam Spencer, he wasn't hitting shots the whole three quarters, and I was telling him, dude, keep going. They are going to go in, and I am going to keep finding you.",
+      "verbatim_original_language": "",
+      "start_seconds": 169,
+      "end_seconds": 195,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cedric Coward on keeping teammates confident: Cam Spencer, he was not hitting shots the whole three quarters, and I was telling him, dude, keep going. They are going to go in, and I am going to keep finding you.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cam Spencer"
+        ],
+        "teams": [
+          "MEM",
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cedric Coward describes the team's composure during the game and his encouragement toward teammate Cam Spencer.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Cedric Coward",
+      "speakers": [],
+      "timestamp": "03:42",
+      "summary_phrase": "Cedric Coward on his career-high 44-point performance",
+      "names_mentioned": [],
+      "excerpt": "my teammates found me, I am wide open, and I do things I practice",
+      "quote": "My goal wasn't to get 40, but when it happened, I was like, hey, that is pretty cool. At the end of the day, my teammates found me, I am wide open, and I do things I practice.",
+      "verbatim_original_language": "",
+      "start_seconds": 222,
+      "end_seconds": 237,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Cedric Coward on his 44 point night: My goal was not to get 40, but when it happened, I was like, hey, that is pretty cool. At the end of the day, my teammates found me, I am wide open, and I do things I practice.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cedric Coward reflects on his 44-point performance and the role his teammates played in his success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Cedric Coward",
+      "speakers": [],
+      "timestamp": "04:21",
+      "summary_phrase": "Cedric Coward on trusting the game plan over individual stats",
+      "names_mentioned": [],
+      "excerpt": "the ball will find you if you are executing what you are supposed to",
+      "quote": "The ball will find you if you are executing what you are supposed to. For me, coach has a lot of trust in me, my teammates have a lot of trust in me in order for me to get the ball, and then obviously you just take advantage of your time and what your spacings are.",
+      "verbatim_original_language": "",
+      "start_seconds": 261,
+      "end_seconds": 283,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cedric Coward on his role: The ball will find you if you are executing what you are supposed to. Coach has a lot of trust in me, my teammates have a lot of trust in me in order for me to get the ball.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cedric Coward discusses the importance of trusting the team's game plan over focusing on individual statistics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Cedric Coward",
+      "speakers": [],
+      "timestamp": "05:08",
+      "summary_phrase": "Cedric Coward on playing against Steph Curry",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "he is a legend in this game",
+      "quote": "Before I walked in here, I didn't even know he had 40. He is a legend in this game. My goal is, if he is dropping 40, I need to match it and drop 40. It is super cool to share the court with a guy like that.",
+      "verbatim_original_language": "",
+      "start_seconds": 308,
+      "end_seconds": 326,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 9,
+      "social_post": "Cedric Coward on matching Steph Curry: He is a legend in this game. My goal is, if he is dropping 40, I need to match it and drop 40. It is super cool to share the court with a guy like that.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "MEM",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Cedric Coward shares his thoughts on playing against Stephen Curry and his competitive mindset during the matchup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Cedric Coward",
+      "speakers": [],
+      "timestamp": "05:58",
+      "summary_phrase": "Cedric Coward on overcoming injury and his development",
+      "names_mentioned": [],
+      "excerpt": "God gives his toughest battles to his strongest soldiers",
+      "quote": "God gives his toughest battles to his strongest soldiers. This was the first time in a while I have had a full off-season. To see everything come full circle, that just shows the work that has been put in and the belief that has been placed on me, not only by myself, but by the organization as a whole.",
+      "verbatim_original_language": "",
+      "start_seconds": 358,
+      "end_seconds": 381,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Cedric Coward on his development: God gives his toughest battles to his strongest soldiers. This was the first time in a while I have had a full off-season. To see everything come full circle shows the work that has been put in.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cedric Coward discusses his development and overcoming past injuries after completing a full off-season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Cedric Coward",
+      "speakers": [],
+      "timestamp": "07:26",
+      "summary_phrase": "Cedric Coward on team goals and All-Star consideration",
+      "names_mentioned": [
+        "Chris"
+      ],
+      "excerpt": "my main goal is to impact this team and try to help us win",
+      "quote": "An All-Star is a hell of an accomplishment, but that is not my main goal. My main goal is to impact this team and try to help us win. I believe we have a whole team of All-Stars. I shout out to Chris, he wasn't playing early in the season and now he is starting, playing 30 plus minutes a game.",
+      "verbatim_original_language": "",
+      "start_seconds": 446,
+      "end_seconds": 469,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Cedric Coward on All-Star talk: An All-Star is a hell of an accomplishment, but that is not my main goal. My main goal is to impact this team and try to help us win. I believe we have a whole team of All-Stars.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chris"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cedric Coward discusses his team-first goals and praises the development of his teammate Chris.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Cedric Coward",
+      "speakers": [],
+      "timestamp": "08:43",
+      "summary_phrase": "Cedric Coward on his comfort level on the NBA floor",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "I am nowhere near as comfortable as I know I can be",
+      "quote": "I am nowhere near as comfortable as I know I can be and I should be. But at the end of the day, I am comfortable enough to where, no matter who is in front of me, I know I can go do what I need to do.",
+      "verbatim_original_language": "",
+      "start_seconds": 523,
+      "end_seconds": 541,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Cedric Coward on his comfort level: I am nowhere near as comfortable as I know I can be. But at the end of the day, I am comfortable enough to where, no matter who is in front of me, I know I can go do what I need to do.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cedric Coward reflects on his current comfort level while playing on the NBA floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "XvFZk987KgA",
+  "url": "https://www.youtube.com/watch?v=XvFZk987KgA",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-15T04:51:48Z",
+  "duration_seconds": 573,
+  "processed_at": "2026-12-15T11:26:34Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

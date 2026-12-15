@@ -1,0 +1,358 @@
+{
+  "video_title": "Lakers vs Pelicans | Postgame Interviews x Highlights: December 14, 2026",
+  "speakers_seen": [
+    "JJ Redick",
+    "Walker Kessler",
+    "Austin Reaves",
+    "Quentin Grimes"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "JJ Redick",
+      "timestamp": "00:00",
+      "summary_phrase": "JJ Redick on Lakers' defensive execution and transition play",
+      "names_mentioned": [
+        "Jake",
+        "Jaylen Green",
+        "Austin",
+        "Matis",
+        "Walker",
+        "Zion",
+        "AR"
+      ],
+      "excerpt": "we measure fast break points differently than the traditional box score, but for transition tonight we had 29",
+      "quote": "I thought defensively we were good. Even as we were extending that lead after Jake's run, Jaylen Green got going, but every basket of his but one was a mid-range shot. You have to be able to live with that and try to execute on the other end. We had Austin a layup that he missed, we had Matis an open corner three. We had the one end-of-shot-clock tough thing. After we did a great job executing an inbounds play that we had gone over this morning and Jake gets the dunk. So execution-wise, it was a good job on both sides of the ball. We measure fast break points differently than the traditional box score, but for transition tonight we had 29, they had four, and that's such a big improvement from what we did down in New Orleans 12 days ago.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JJ Redick notes a major improvement in transition play for the Lakers tonight, outscoring the Pelicans 29 to 4 in that category compared to their matchup 12 days ago.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses the Lakers' defensive execution and transition performance against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "02:18",
+      "summary_phrase": "JJ Redick on Jake's growth and defensive reliability",
+      "names_mentioned": [
+        "Jake",
+        "Zion",
+        "Fears"
+      ],
+      "excerpt": "I talk all the time about him being a winning player and making winning plays",
+      "quote": "I talk all the time about him being a winning player and making winning plays. I think he is playing with a lot more confidence. It is funny that right before that, he had gotten a loose ball and missed a layup. Being able to get to the next play, shoot with confidence, I thought that was great. He is going to try to execute our defense every night. He does it as well as anyone on our team. He had an okay defensive night, he let the ball get middle a couple times versus Zion and Fears, but you trust him because you know he is going to execute what we want to do defensively at a really, really high level.",
+      "text_blocks": [],
+      "start_seconds": 138,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "JJ Redick on his trust in Jake: He is going to try to execute our defense every night. He does it as well as anyone on our team.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jake"
+        ],
+        "teams": [
+          "LAL",
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick praises Jake's confidence and defensive reliability after a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "JJ Redick",
+      "timestamp": "03:13",
+      "summary_phrase": "JJ Redick on team's proactive approach to handling losses",
+      "names_mentioned": [],
+      "excerpt": "it's not that I'm going in there and saying guys we can't lose two games in a row",
+      "quote": "It's about improvement and fixing things and trying to identify where we can be better. There are cycles and flows to that throughout the season and our guys are very receptive. It's not that I'm going in there and saying guys we can't lose two games in a row, that's reactive. This group has not been reactive. It's hey, this is how we played, this is what we can do better, this is what you guys are doing well, let's continue to emphasize these things and let's make improvements here and they have accepted that and it's been nice to coach.",
+      "text_blocks": [],
+      "start_seconds": 193,
+      "end_seconds": 232,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JJ Redick says the Lakers are not a reactive group when it comes to losses: It is about improvement and fixing things and trying to identify where we can be better.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick explains his proactive coaching philosophy regarding team improvement and handling losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "JJ Redick",
+      "timestamp": "04:30",
+      "summary_phrase": "JJ Redick on Walker's rim protection and defensive positioning",
+      "names_mentioned": [
+        "Walker",
+        "Zion",
+        "Jared Allen"
+      ],
+      "excerpt": "I thought he did a pretty good job of that. There were two times that we got into empty corner",
+      "quote": "I thought he did a pretty good job of that. There were two times that we got into empty corner iso, where he was the low man, which is what we kind of wanted so that when Zion drove, it was Walker meeting him there and not a smaller guy. Typically with, we sometimes want Walker to be that next low man, so on the weak side, we weren't pulled in with our low man and so when the ball got reversed, his guy scored. That's where our defense still has room to improve with like execution and connectivity, especially in big moments in the second half. But I think his willingness consistently, we've seen it time and time again, his willingness to just, Jared Allen talked about this one time on a podcast called The Old Man and the Three, but yeah, but you trust him because you know he is going to execute what we want to do defensively at a really, really high level.",
+      "text_blocks": [],
+      "start_seconds": 270,
+      "end_seconds": 334,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JJ Redick on Walker Kessler's defensive role: We wanted him to be the low man so when Zion drove, it was Walker meeting him there and not a smaller guy.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Walker Kessler",
+          "Zion Williamson",
+          "Jared Allen"
+        ],
+        "teams": [
+          "LAL",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "JJ Redick analyzes Walker Kessler's rim protection and defensive positioning during specific game sequences.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Walker Kessler",
+      "timestamp": "08:46",
+      "summary_phrase": "Walker Kessler on rim protection and defensive mindset",
+      "names_mentioned": [
+        "JJ",
+        "Green",
+        "Sadik Bay"
+      ],
+      "excerpt": "I think I was covering Sadik Bay in the corner maybe. Usually not supposed to really do strong side help",
+      "quote": "I think I was covering Sadik Bay in the corner maybe. Usually not supposed to really do strong side help, but once I kind of saw that Jaylen Green was not really going to pass the ball and kind of go towards the basket, I just went in there and went vertical. I kind of protected that side of the rim. If he went to the other side, it would have been a tough finish, but I went with my hands and got the rebound. That's basically it.",
+      "text_blocks": [],
+      "start_seconds": 526,
+      "end_seconds": 560,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Walker Kessler on his rim protection mindset: I just went in there and went vertical. I kind of protected that side of the rim.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Saddiq Bey",
+          "Jalen Green"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Walker Kessler describes his defensive decision to provide help and protect the rim against Jalen Green.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Walker Kessler",
+      "timestamp": "10:26",
+      "summary_phrase": "Walker Kessler on the importance of rim protection",
+      "names_mentioned": [],
+      "excerpt": "biggest thing is rim collisions, you know, stay vertical. Other than that, that's getting a block or just getting in the way",
+      "quote": "Biggest thing is rim collisions, you know, stay vertical. Other than that, that's getting a block or just getting in the way. They're going to score, obviously they're the best players in the world, but just continue to make it difficult, you know, all night and not let them get any easy looks in the paint.",
+      "text_blocks": [],
+      "start_seconds": 626,
+      "end_seconds": 648,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Walker Kessler on defending stars: They are going to score, obviously they are the best players in the world, but just continue to make it difficult all night.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Walker Kessler explains his defensive mindset regarding rim protection and verticality.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Walker Kessler",
+      "timestamp": "11:12",
+      "summary_phrase": "Walker Kessler on team consistency and fourth quarter response",
+      "names_mentioned": [
+        "Jake"
+      ],
+      "excerpt": "we're big on not getting too high or too low, you know, when the moments are tough, you know, to encourage each other",
+      "quote": "We're big on not getting too high or too low, you know, when the moments are tough, you know, to encourage each other and keep going. I think our fourth quarter response was really good, especially Jake, you know, he popped off. He had a great fourth quarter, great game as well. But yeah, you know, it was just about just keep, keep staying consistent. That's what we did.",
+      "text_blocks": [],
+      "start_seconds": 672,
+      "end_seconds": 699,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Walker Kessler on the Lakers mindset: We are big on not getting too high or too low when the moments are tough.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jake"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Walker Kessler discusses the importance of team consistency and praises Jake's fourth-quarter performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Austin Reaves",
+      "timestamp": "15:23",
+      "summary_phrase": "Austin Reaves on Jake's fourth quarter performance",
+      "names_mentioned": [
+        "Jake"
+      ],
+      "excerpt": "Jake had a huge fourth quarter, stepped up made shots and made plays defensively",
+      "quote": "Jake had a huge fourth quarter, stepped up made shots and made plays defensively. You know, just does what he does every single night. He's been playing at a high level. We got a lot of confidence in him and he showed up tonight in the fourth. Then just continued to plug away. They're a very new team to each other with some of the trades and stuff, but they got a lot of talent.",
+      "text_blocks": [],
+      "start_seconds": 923,
+      "end_seconds": 952,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Austin Reaves on Jake's performance: Jake had a huge fourth quarter, stepped up made shots and made plays defensively. He has been playing at a high level.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jake"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Austin Reaves comments on Jake's performance and the talent level of their opponents following recent roster changes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Quentin Grimes",
+      "timestamp": "18:37",
+      "summary_phrase": "Quentin Grimes on team trust and playing through adversity",
+      "names_mentioned": [
+        "AR",
+        "Luka"
+      ],
+      "excerpt": "they got a lot of trust in me. They know what I'm capable of, whether AR or Luka is out",
+      "quote": "They got a lot of trust in me. They know what I'm capable of, whether AR or Luka is out and I feel like whenever the one of those guys are out I fill that void pretty well. We know tonight, especially if Luka is out, we're not going to make up 36 points as a team, but they know what I'm capable of. They know I can kind of make plays for others and also kind of fill it up as well. So I feel like having that relationship and trust from the coaches kind of makes me play my game a little bit even better for sure.",
+      "text_blocks": [],
+      "start_seconds": 1117,
+      "end_seconds": 1159,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Quentin Grimes on his role with the Lakers: Whenever one of those guys are out I fill that void pretty well. They know I can make plays for others and also kind of fill it up as well.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Austin Reaves",
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Quentin Grimes discusses his role and the trust he receives from the coaching staff when teammates are sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Quentin Grimes",
+      "timestamp": "22:16",
+      "summary_phrase": "Quentin Grimes on team accountability and long-term goals",
+      "names_mentioned": [
+        "JJ"
+      ],
+      "excerpt": "being held accountable and owning up on mistakes and I feel like when you're able to face things head on",
+      "quote": "Being held accountable and owning up on mistakes and I feel like when you're able to face things head on, you can kind of flush it, move on to the next thing and kind of keep chipping at the the overall bigger goal and that's to win an NBA championship for sure.",
+      "text_blocks": [],
+      "start_seconds": 1336,
+      "end_seconds": 1356,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quentin Grimes on the team's focus: Being held accountable and owning up on mistakes is how you keep chipping at the overall bigger goal and that is to win an NBA championship.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Quentin Grimes talks about the importance of accountability and maintaining focus on the team's championship goal.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "cfvhxdt9J1w",
+  "url": "https://www.youtube.com/watch?v=cfvhxdt9J1w",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-15T07:37:59Z",
+  "duration_seconds": 1564,
+  "processed_at": "2026-12-15T11:25:48Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

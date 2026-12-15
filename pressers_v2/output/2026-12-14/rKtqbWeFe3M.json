@@ -1,0 +1,267 @@
+{
+  "video_title": "Houston Rockets Postgame: Ime Udoka talks refs and second straight loss",
+  "speakers_seen": [
+    "Ime Udoka"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:07",
+      "summary_phrase": "Ime Udoka criticizes officiating and team inconsistency",
+      "names_mentioned": [
+        "Scott Foster"
+      ],
+      "excerpt": "There's a lot of missed calls and inconsistency at the start.",
+      "quote": "It wasn't just him. I got one from, I think it was, the first one. But there's a lot of missed calls and inconsistency at the start. He came to say today.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 19,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Ime Udoka says the Rockets are dealing with missed calls and inconsistency early in games",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Ime Udoka discusses the officiating and his frustration with the referees during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:27",
+      "summary_phrase": "Ime Udoka reflects on team performance and shooting struggles",
+      "names_mentioned": [],
+      "excerpt": "If we played that hard last night, we probably get a win in Chicago.",
+      "quote": "It seemed like they competed harder after I got tossed. If we played that hard last night, we probably get a win in Chicago, but another rough shooting night. We didn't play the smartest at times and just a little too sloppy. When shots aren't falling, it affects a lot of other areas in the game and you can see that happen tonight.",
+      "text_blocks": [],
+      "start_seconds": 27,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ime Udoka says the Rockets did not play smart and were too sloppy in their loss tonight",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Ime Udoka reflects on the team's lack of effort and poor shooting performance compared to the previous game against Chicago.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ime Udoka",
+      "timestamp": "00:50",
+      "summary_phrase": "Ime Udoka addresses perimeter shooting and team defensive effort",
+      "names_mentioned": [],
+      "excerpt": "You're leaving a lot of guys open and you're missing badly.",
+      "quote": "They're leaving a lot of guys open and you're missing badly. You have to do other things. You can't just continue to launch and impact the game other ways, whether it's touching the paint to get other guys looks or getting on the glass. We actually defended well in that fourth quarter to have a 7.5-point game late, and have some of the turnovers or missed shots that we did. The shots impacted the defense and everything else, so we still have to play on that end.",
+      "text_blocks": [],
+      "start_seconds": 50,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ime Udoka on the Rockets shooting struggles: You cannot just continue to launch when shots are not falling",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka explains that players must contribute in other ways when their perimeter shots are not falling.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ime Udoka",
+      "timestamp": "01:40",
+      "summary_phrase": "Ime Udoka encourages team to maintain offensive aggression",
+      "names_mentioned": [],
+      "excerpt": "You still have to guard, still have to do different things offensively.",
+      "quote": "It seems like you're getting open looks and you're still having to do other things. You can't just rely on that when they're missing. You still have to guard, still have to do different things offensively. We touched on the paint especially last night, but everybody seems to take on a little bit more when you're down Alpi or you're down Fred. It looked like that tonight. Guys were pressing a little bit and when we're not whole, you can see some of our warts a little bit more.",
+      "text_blocks": [],
+      "start_seconds": 100,
+      "end_seconds": 134,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ime Udoka says when the Rockets are not whole you can see their warts a little bit more",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alperen Sengun",
+          "Fred VanVleet"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka discusses how the team struggles to maintain offensive rhythm while Alperen Sengun and Fred VanVleet are sidelined.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ime Udoka",
+      "timestamp": "02:25",
+      "summary_phrase": "Ime Udoka praises player performance and aggression",
+      "names_mentioned": [],
+      "excerpt": "He played at a different level tonight than anybody.",
+      "quote": "He played at a different level tonight than anybody, being aggressive and double-double by halftime. Obviously working on the defensive end as well. Took what they gave him but was in attack mode all night, so I loved how he played.",
+      "text_blocks": [],
+      "start_seconds": 145,
+      "end_seconds": 161,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ime Udoka praises a player for being in attack mode all night and playing at a different level",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka praises an unnamed player for their aggressive play and double-double performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ime Udoka",
+      "timestamp": "02:49",
+      "summary_phrase": "Ime Udoka discusses shot selection and team efficiency",
+      "names_mentioned": [
+        "Jabari",
+        "Marcus"
+      ],
+      "excerpt": "If you're missing at some point you have to try to do something different to impact.",
+      "quote": "The looks were open, but if you're missing at some point you have to try to do something different to impact. On the second side, they were loading up on certain guys and giving those shots. We want to encourage the right ones, whether you get a corner three and those looks are good, but at the same time if you're struggling there, you can do other things to impact it.",
+      "text_blocks": [],
+      "start_seconds": 169,
+      "end_seconds": 196,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ime Udoka says if players are struggling with their shot they need to do other things to impact the game",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka discusses the team's shot selection and the need to impact the game differently when shots are missed.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Ime Udoka",
+      "timestamp": "03:19",
+      "summary_phrase": "Ime Udoka addresses team's overall sharpness and turnovers",
+      "names_mentioned": [
+        "Marcus"
+      ],
+      "excerpt": "In general we weren't as sharp as we need to be from the start.",
+      "quote": "In general we weren't as sharp as we need to be from the start. So before the shots were missed, just too many turnovers, trying to bait the game a little bit too much instead of just playing and taking what the refs give you or don't give you and kind of play through that. No, I don't think that. I think he missed some late, really good looks in the corner. Obviously missed them poorly, but from the start, you just got to be a little bit more sharp when you're in different roles.",
+      "text_blocks": [],
+      "start_seconds": 199,
+      "end_seconds": 236,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ime Udoka says the Rockets were not sharp from the start and had too many turnovers",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka addresses the team's lack of sharpness and high turnover rate from the start of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Ime Udoka",
+      "timestamp": "04:00",
+      "summary_phrase": "Ime Udoka discusses team adjustments during player absences",
+      "names_mentioned": [
+        "Kevin",
+        "Alpi",
+        "Fred"
+      ],
+      "excerpt": "When you got two of your main hubs out there missing, other guys try to show their load.",
+      "quote": "When you got two of your main hubs out there missing, other guys try to show their load, do more. I'm not worried about Kevin and his shot selection. He's very efficient on a nightly basis, so you're not getting the same easy looks. Doubles off Alpi or Fred setting guys up and so, down the line, it's not just Kevin. Everybody else tried to do a little bit more and at times too much in the crowd and not making the easy play.",
+      "text_blocks": [],
+      "start_seconds": 240,
+      "end_seconds": 272,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ime Udoka says when main hubs are out other guys try to do too much and are not making the easy play",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kevin Porter Jr.",
+          "Alperen Sengun",
+          "Fred VanVleet"
+        ],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ime Udoka discusses how players are overcompensating for the absence of Alperen Sengun and Fred VanVleet.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "rKtqbWeFe3M",
+  "url": "https://www.youtube.com/watch?v=rKtqbWeFe3M",
+  "channel_team": "Houston Rockets",
+  "published": "2026-12-15T04:19:53Z",
+  "duration_seconds": 277,
+  "processed_at": "2026-12-15T11:27:08Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

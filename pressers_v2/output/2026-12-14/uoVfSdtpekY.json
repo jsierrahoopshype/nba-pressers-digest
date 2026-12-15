@@ -1,0 +1,204 @@
+{
+  "video_title": "Devin Booker Postgame Media Availability | 12-14-26",
+  "speakers_seen": [
+    "Devin Booker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Devin Booker",
+      "timestamp": "02:22",
+      "summary_phrase": "Devin Booker on the team's need to improve after recent losses",
+      "names_mentioned": [],
+      "excerpt": "We've dropped too many games so we have some making up to do.",
+      "quote": "We've dropped too many games so we have some making up to do. And we have time to do that. I believe in the group, but it's not going to get easier. We've been relatively healthy this year and with Colin going down, sure he's going to miss a few games and he's been a big part of what we do, so everyone's going to have to give a little bit more.",
+      "verbatim_original_language": "",
+      "start_seconds": 142,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Devin Booker says the Suns have some making up to do after dropping seven of their last eight games and acknowledges the team will need to step up with Colin out due to injury.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Colin"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Devin Booker discusses the team needing to improve after recent losses and notes that teammate Colin will miss games due to injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Devin Booker",
+      "timestamp": "05:04",
+      "summary_phrase": "Devin Booker addresses trade rumors and his commitment to the team",
+      "names_mentioned": [],
+      "excerpt": "I'm going to hold myself accountable first.",
+      "quote": "I'm going to hold myself accountable first. We just lost seven out of eight games so people are going to say something and I realize that's going to start at the top. I realize my name's going to get a lot of attraction for people and that's their job at the end of the day. Whatever side you're on, either way is fine with me. I don't skip any steps when it comes to this game. The game's been too good to me and I'm going to continue to do so regardless.",
+      "verbatim_original_language": "",
+      "start_seconds": 304,
+      "end_seconds": 339,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 6,
+      "social_post": "Devin Booker addresses the recent trade rumors surrounding him: I realize my name is going to get a lot of attraction and that is their job at the end of the day. I do not skip any steps when it comes to this game.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker addresses recent trade rumors and media speculation regarding his future with the Phoenix Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Devin Booker",
+      "timestamp": "06:12",
+      "summary_phrase": "Devin Booker on the importance of collective team success over individual stats",
+      "names_mentioned": [],
+      "excerpt": "I want to get everybody on the same page on both sides of the ball.",
+      "quote": "I want to get everybody on the same page on both sides of the ball and that's part of the leadership aspect of it. As much as people just want me to hunt my shot the entire game, that's not the recipe every time. I want to get the best available shot. Sometimes that might be me being aggressive and shooting over two people, but doing that for an entire game will rub your teammates the wrong way, and we need everybody on the same page right now.",
+      "verbatim_original_language": "",
+      "start_seconds": 372,
+      "end_seconds": 406,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Devin Booker on his leadership approach: As much as people want me to hunt my shot the entire game, that is not the recipe. Doing that for an entire game will rub your teammates the wrong way.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Devin Booker explains his leadership philosophy and the importance of prioritizing team ball over individual shot hunting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Devin Booker",
+      "timestamp": "07:09",
+      "summary_phrase": "Devin Booker on the development of teammates in the four-on-three pocket",
+      "names_mentioned": [
+        "Colin"
+      ],
+      "excerpt": "He's getting better at it.",
+      "quote": "He's getting better at it. He has to realize, especially when it's high up the floor like that and he's catching above the free throw line, the plays I was talking about earlier where Miles got a dunk and Ryan cut, if the weak side man drops to take that away, it's going to be the other guard shaking down. We have to be in the right spacing for him so he can see it, but I think the more times he's put in that situation, it's going to get easier and easier and it's going to slow down for him.",
+      "verbatim_original_language": "",
+      "start_seconds": 429,
+      "end_seconds": 468,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Booker breaks down the development of his teammates in the four on three pocket and the importance of spacing to make the game slow down for them.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Miles",
+          "Ryan"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Devin Booker analyzes the development of his teammates in specific offensive situations and the importance of proper spacing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Devin Booker",
+      "timestamp": "08:39",
+      "summary_phrase": "Devin Booker on the importance of communication during game possessions",
+      "names_mentioned": [],
+      "excerpt": "At the end of the day, it has to be the five guys that are out there together.",
+      "quote": "At the end of the day, it has to be the five guys that are out there together. Even the first few possessions tonight, I felt like we were a little quiet and you can't really say the wrong thing, especially defensively. As long as you're talking to each other, I think you can sort those little mishaps out because those split seconds where people are on the same page cost you in this league.",
+      "verbatim_original_language": "",
+      "start_seconds": 519,
+      "end_seconds": 548,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Booker emphasizes the need for better communication on the floor: You cannot really say the wrong thing, especially defensively. As long as you are talking to each other, you can sort those little mishaps out.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker emphasizes the necessity of constant communication between the five players on the floor during defensive possessions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Devin Booker",
+      "timestamp": "10:16",
+      "summary_phrase": "Devin Booker on his ultimate goal of winning an NBA championship",
+      "names_mentioned": [],
+      "excerpt": "I want to win a championship, that's the goal.",
+      "quote": "I want to win a championship, that's the goal. As far as the contract, I see a lot of people talking about that too. I don't know when pocket watching became an okay thing to do, but I guess that's the world we live in. I'm not skipping any steps, the numbers will be what they are, but a ring is the most important thing.",
+      "verbatim_original_language": "",
+      "start_seconds": 616,
+      "end_seconds": 641,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Devin Booker on his contract and championship goals: I do not know when pocket watching became an okay thing to do, but I guess that is the world we live in. A ring is the most important thing.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Devin Booker reiterates his focus on winning an NBA championship rather than external discussions regarding his contract.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "uoVfSdtpekY",
+  "url": "https://www.youtube.com/watch?v=uoVfSdtpekY",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-15T06:43:06Z",
+  "duration_seconds": 645,
+  "processed_at": "2026-12-15T11:25:47Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

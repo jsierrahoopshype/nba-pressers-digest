@@ -1,0 +1,237 @@
+{
+  "video_title": "Zaccharie Risacher on His 18 Points and Running With Cooper Flagg | Mavericks Postgame",
+  "speakers_seen": [
+    "Zaccharie Risacher"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "00:11",
+      "summary_phrase": "Zaccharie Risacher on the Mavericks' defensive execution in the second half",
+      "names_mentioned": [],
+      "excerpt": "I feel like we were solid, we were playing hard, we were making stops too.",
+      "quote": "I feel like we were solid, we were playing hard, we were making stops too. That's the team we need to be to fuel our offense too as well. Just being aggressive and having each other's back was a big part of our defense tonight and I feel like that really helped us on the other end.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Zaccharie Risacher on the Mavericks defensive identity: Being aggressive and having each others back was a big part of our defense tonight and I feel like that really helped us on the other end.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher discusses the Mavericks' defensive performance and intensity during the second half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "00:54",
+      "summary_phrase": "Zaccharie Risacher on the team's fast-paced transition offense",
+      "names_mentioned": [],
+      "excerpt": "We were playing really hard on defense and that really helped us running the floor in transition.",
+      "quote": "We were playing really hard on defense and that really helped us running the floor in transition and getting quick baskets. I feel like we have the players to do that, just athletic, long wings, people that like to run the floor and that's what we did. We got to keep doing it because then it's easier to get the rhythm and once we did that, it was easier for us to get settled in and play our offense.",
+      "text_blocks": [],
+      "start_seconds": 54,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Zaccharie Risacher on the Mavericks transition game: We have the players to do that, just athletic, long wings, people that like to run the floor and that is what we did.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher explains how the team's defensive effort fuels their transition offense and rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "02:49",
+      "summary_phrase": "Zaccharie Risacher on his personal shooting development and mechanics",
+      "names_mentioned": [],
+      "excerpt": "The thing I work on the most is probably getting one or two inches lower.",
+      "quote": "The thing I work on the most is probably getting one or two inches lower. Especially when I'm running a lot during the game, I'm standing up too much when I'm not involved in the offense. As a shooter, you got to stay a bit lower, get settled in a little bit quicker and I feel like that's the thing we will be working on the most, just trying to stay a bit lower so I can find my rhythm, find my hips and let it fly.",
+      "text_blocks": [],
+      "start_seconds": 169,
+      "end_seconds": 202,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Zaccharie Risacher on his shooting mechanics: The thing I work on the most is probably getting one or two inches lower. As a shooter, you got to stay a bit lower, get settled in a little bit quicker.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher describes the specific mechanical adjustments he is making to improve his shooting consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "03:32",
+      "summary_phrase": "Zaccharie Risacher on Cooper Flagg's impressive play at 19 years old",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "It is amazing to be able to witness what he does every night.",
+      "quote": "It is crazy. It is amazing to be able to witness what he does every night and I feel like just being a part of it, it is great. I am super proud of playing with him and as long as he keeps doing what he is doing, it is going to be great for us. We need him like this and it is just amazing to see that and be able to be around him every day.",
+      "text_blocks": [],
+      "start_seconds": 212,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Zaccharie Risacher on playing alongside Cooper Flagg: It is crazy. It is amazing to be able to witness what he does every night and I feel like just being a part of it, it is great.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Zaccharie Risacher shares his thoughts on playing alongside teammate Cooper Flagg and witnessing his performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "04:38",
+      "summary_phrase": "Zaccharie Risacher on Cooper Flagg's complete game and versatility",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "He can really do anything on the court, bringing the ball up, getting his mid-range, can shoot threes.",
+      "quote": "He can really do anything on the court, bringing the ball up, getting his mid-range, can shoot threes, aggressive in transition, set our offense, making free throws. It is really aggressive and I feel like he is just a complete player and it is tough for other defenses to try and guard him. It is a great player.",
+      "text_blocks": [],
+      "start_seconds": 278,
+      "end_seconds": 300,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "Zaccharie Risacher on Cooper Flagg: He can really do anything on the court. He is just a complete player and it is tough for other defenses to try and guard him.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Zaccharie Risacher highlights the versatility and complete skill set of teammate Cooper Flagg.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "05:23",
+      "summary_phrase": "Zaccharie Risacher on team communication and coaching under Jason Kidd",
+      "names_mentioned": [
+        "Jason Kidd"
+      ],
+      "excerpt": "Coach does a good job to talk and communicate with the guys.",
+      "quote": "I feel like the communication is good. We have a roster full of talented guys that can play 25-30 minutes each night, but it is not going to happen for everybody at the same time. Coach does a good job to talk and communicate with the guys and for me, it is great to be able to understand what I need to do to get those minutes and to be able to be on the court as often as I can.",
+      "text_blocks": [],
+      "start_seconds": 323,
+      "end_seconds": 354,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Zaccharie Risacher on playing for Jason Kidd: Coach does a good job to talk and communicate with the guys and for me, it is great to be able to understand what I need to do to get those minutes.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jason Kidd"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Zaccharie Risacher discusses team communication and how coach Jason Kidd manages the rotation of the roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "06:29",
+      "summary_phrase": "Zaccharie Risacher on his defensive responsibilities and rebounding goals",
+      "names_mentioned": [],
+      "excerpt": "Obviously defensively, that is what I have to bring to the table too.",
+      "quote": "Obviously defensively, that is what I have to bring to the table too, being a guy guarding the best player from the other team, putting pressure, guarding 94 feet and crashing every time, trying to get those three rounds. I feel like that is the main thing we talked about and then let the offense take off itself like last night.",
+      "text_blocks": [],
+      "start_seconds": 389,
+      "end_seconds": 412,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Zaccharie Risacher on his defensive role: That is what I have to bring to the table, being a guy guarding the best player from the other team, putting pressure, guarding 94 feet and crashing every time.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher outlines his personal defensive responsibilities and rebounding goals for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "uBxPsknMMUo",
+  "url": "https://www.youtube.com/watch?v=uBxPsknMMUo",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-15T04:39:31Z",
+  "duration_seconds": 462,
+  "processed_at": "2026-12-15T11:26:46Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

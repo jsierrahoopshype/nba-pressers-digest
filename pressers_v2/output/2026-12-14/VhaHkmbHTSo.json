@@ -1,0 +1,318 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Post Game at Hornets | December 14, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic",
+    "Jamison Battle"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "speakers": [],
+      "timestamp": "00:09",
+      "summary_phrase": "Darko Rajakovic on the Raptors' missed opportunities in the fourth quarter",
+      "names_mentioned": [],
+      "excerpt": "The difference in this game was we were getting great looks, wide-open looks, and we did not make enough threes.",
+      "quote": "In the fourth quarter, the whole game they were making tough shots. They were making a lot of buzzer-beaters that we played whole defense to the end and they made buzzer-beaters. That is a lot of points there and the difference in this game was we were getting great looks, wide-open looks, and we did not make enough threes. I think that was the biggest difference in the game. We kept this elite offensive rebounding team to only eight offensive rebounds. They had only five second-chance points. That is a huge for us. We did a great job of not fouling, only 23 free throws for them tonight. We got to the free-throw line quite a bit with 37 free throws. The difference was those wide-open shots that tonight did not fall in for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 9,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says the difference in tonight's loss was simple: the Raptors got wide-open looks but just did not make enough threes.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the Raptors' loss to the Hornets and the team's missed opportunities in the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "speakers": [],
+      "timestamp": "01:40",
+      "summary_phrase": "Darko Rajakovic on managing player fatigue during back-to-back games",
+      "names_mentioned": [
+        "Naz Reid"
+      ],
+      "excerpt": "This is a grown man league and we always just try to give our best at any point of time.",
+      "quote": "We never look at it in those terms. This is a grown man league and we always just try to give our best at any point of time. We never look at those because we have a lot of opportunities that on the second night of back-to-back that we had better rhythm and making shots better. We don't want to look at that. When we look at all the shots we were getting, we are looking at the standard. Did we get the shots that we want? Are we being aggressive? Are we sharing the ball? Are we playing off of each other? And that is how we are going to be evaluating our performance. We have a lot of opportunities that we get to guard 10-year NBA veteran Naz Reid and they get opportunity to go out there and to make mistakes and to learn.",
+      "verbatim_original_language": "",
+      "start_seconds": 100,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Darko Rajakovic on back-to-back games: We never look at it in those terms. This is a grown man league and we always just try to give our best at any point of time.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Naz Reid"
+        ],
+        "teams": [
+          "TOR",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic explains how the team evaluates performance during back-to-back games regardless of fatigue.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "speakers": [],
+      "timestamp": "03:05",
+      "summary_phrase": "Darko Rajakovic on the development of Malachi Smith and Nate Billey",
+      "names_mentioned": [
+        "Malachi Smith",
+        "Nate Billey",
+        "Naz Reid"
+      ],
+      "excerpt": "We had two players in Malachi Smith and Nate Billey, they are two-way players, and I think there is opportunity for us to learn.",
+      "quote": "We had two players in Malachi Smith and Nate Billey, they are two-way players, and I think there is opportunity for us to learn what they can do. For them, this is super important experience. They get on the court and they get chance to guard 10-year NBA veteran Naz Reid and they get opportunity to go out there and to make mistakes and to learn. There is a lot of opportunities that we are creating for our guys there. What we are looking for is to see the growth, to see improvement from game to game. Nate in the last game was really struggling in pick-and-roll coverage. He got much better today. He was protecting better the paint and he was at the rim, he had the block shot, constantly trying to move the needle for our whole group.",
+      "verbatim_original_language": "",
+      "start_seconds": 185,
+      "end_seconds": 239,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic is looking for growth from two-way players Malachi Smith and Nate Billey, noting that Billey showed significant improvement in his pick-and-roll coverage tonight.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Malachi Smith",
+          "Nate Billey",
+          "Naz Reid"
+        ],
+        "teams": [
+          "TOR",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the development and learning opportunities for two-way players Malachi Smith and Nate Billey.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "speakers": [],
+      "timestamp": "04:00",
+      "summary_phrase": "Darko Rajakovic on Scottie Barnes' status as an elite NBA player",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "Scottie is a special type of player and he's a special type of talent and he's a superstar.",
+      "quote": "Scottie is a special type of player and he's a special type of talent and he's a superstar. He's an All-Star and you'll see that tomorrow when the All-Star voting starts. You'll see that he's an All-Star and that I'm not lying. He's just a player who wants to win and he's finding ways constantly how to score for the team, for himself, or to find his teammates. It is taxing, but that is the job of superstars in this league and he is learning how to carry that load.",
+      "verbatim_original_language": "",
+      "start_seconds": 240,
+      "end_seconds": 275,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Darko Rajakovic is campaigning for his star: Scottie Barnes is a superstar and an All-Star, and you will see that when the voting starts tomorrow.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic praises Scottie Barnes as a superstar and All-Star caliber player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "speakers": [],
+      "timestamp": "05:32",
+      "summary_phrase": "Darko Rajakovic on Jamison Battle's role in the rotation",
+      "names_mentioned": [
+        "Jamison Battle"
+      ],
+      "excerpt": "I think he's earning a right on the court and how much when we are in full strength.",
+      "quote": "Jamison Battle, absolutely. I think he's earning a right on the court and how much when we are in full strength and we had everybody healthy. I don't know if he can be in the 25-30 minutes on the court, but definitely he's a rotational player for us, for sure.",
+      "verbatim_original_language": "",
+      "start_seconds": 332,
+      "end_seconds": 351,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic confirms Jamison Battle has earned his spot in the rotation, stating he is definitely a rotational player for the team moving forward.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamison Battle"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darko Rajakovic discusses Jamison Battle's role in the rotation and his future playing time.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamison Battle",
+      "speakers": [],
+      "timestamp": "06:07",
+      "summary_phrase": "Jamison Battle on the second unit's goal to play hard",
+      "names_mentioned": [],
+      "excerpt": "I think it's just to take advantage of our minutes, take advantage of the opportunity, and just to go out there and play hard.",
+      "quote": "I think it's just to take advantage of our minutes, take advantage of the opportunity, and just to go out there and play hard. And I think that's what we have to do as the second unit. And there are times and stretches where we do it and there are times and stretches where, you know, it gets a little bogged down and, you know, we don't have much flow on offense, so it's just trying to figure out spots where we can get to that.",
+      "verbatim_original_language": "",
+      "start_seconds": 367,
+      "end_seconds": 400,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamison Battle on the second unit's struggles: We have to take advantage of our minutes and play hard, but there are times where we do not have much flow on offense.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jamison Battle discusses the second unit's objective to play hard and maximize their minutes on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamison Battle",
+      "speakers": [],
+      "timestamp": "06:28",
+      "summary_phrase": "Jamison Battle on team chemistry and trusting one another",
+      "names_mentioned": [],
+      "excerpt": "I think we have a good feel for each other regardless just of watching film and then knowing who we are as players.",
+      "quote": "I think we have a good feel for each other regardless just of watching film and then knowing who we are as players. So I think it's just finding those moments and just trusting and believing in one another. I think just believing in each other and just keep trusting what we're doing, keep working, and just continue just to trust in the work that we're putting in. I think we we believe in it and I think if we continue to do it, it's only going to grow and get better from there.",
+      "verbatim_original_language": "",
+      "start_seconds": 388,
+      "end_seconds": 424,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamison Battle says the team is focused on building chemistry through film study and continuing to trust the work they are putting in together.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamison Battle talks about the importance of team chemistry and trusting one another on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jamison Battle",
+      "speakers": [],
+      "timestamp": "07:05",
+      "summary_phrase": "Jamison Battle on the importance of defensive rebounding",
+      "names_mentioned": [],
+      "excerpt": "They're one of the best offensive rebounding teams in the league, so just trying to keep them off the glass.",
+      "quote": "They're one of the best offensive rebounding teams in the league, so just trying to keep them off the glass, I think was a big emphasis this game compared to last game. And I think we did a good job of that tonight and there's just other things that led to their win.",
+      "verbatim_original_language": "",
+      "start_seconds": 425,
+      "end_seconds": 445,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jamison Battle notes that keeping the Hornets off the glass was a major emphasis for the Raptors tonight, and he believes the team did a good job in that area.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Jamison Battle reflects on the team's defensive rebounding effort against the Hornets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jamison Battle",
+      "speakers": [],
+      "timestamp": "07:26",
+      "summary_phrase": "Jamison Battle on how the Hornets defended Scottie Barnes",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "I think they're just throwing whatever, you know, whether it's doubles, whether it's quick hits to get the ball out of his hands.",
+      "quote": "I think they're just throwing whatever, you know, whether it's doubles, whether it's quick hits to get the ball out of his hands. But I think he just does a really good job of just finding ways to to get open and then also just to be able to get to his spots regardless of what the defense is throwing at him. So we got to be out there and helping him and I think just finding spots where he can hit us and then we can make it easier on him. I think that's what we have to continue to do.",
+      "verbatim_original_language": "",
+      "start_seconds": 446,
+      "end_seconds": 485,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamison Battle on how teams defend Scottie Barnes: They are throwing doubles and quick hits to get the ball out of his hands, so we have to be out there helping him.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR",
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamison Battle discusses how the Hornets' defense targeted Scottie Barnes and how the team can support him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "VhaHkmbHTSo",
+  "url": "https://www.youtube.com/watch?v=VhaHkmbHTSo",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-15T04:00:46Z",
+  "duration_seconds": 499,
+  "processed_at": "2026-12-15T11:27:34Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

@@ -1,0 +1,230 @@
+{
+  "video_title": "Cedric Coward Walk-Off Interview | Grizzlies vs. Golden State",
+  "speakers_seen": [
+    "Rob Fischer",
+    "Cedric Coward"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cedric Coward",
+      "speakers": [
+        "Unidentified reporter",
+        "Cedric Coward"
+      ],
+      "timestamp": "00:01",
+      "summary_phrase": "Cedric Coward on his breakout scoring performance against Golden State",
+      "names_mentioned": [
+        "Cedric Coward"
+      ],
+      "excerpt": "The ball is going in the basket, but my teammates are putting me in great positions.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Cedric, an entertaining game, a fun game for us to watch. To play knowing that you just can't stop scoring, how's that feeling in your mind during the game?"
+        },
+        {
+          "speaker": "Cedric Coward",
+          "text": "It feels great. The ball is going in the basket, but my teammates are putting me in great positions to get the ball. Coach drawing up great stuff. I mean, it was my night tonight, but we got guys that got me open through their gravity and drawing attention to themselves, and I just thank God for allowing the ball to go in the basket."
+        }
+      ],
+      "start_seconds": 1,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Cedric Coward on his big scoring night against the Warriors: It feels great. The ball is going in the basket, but my teammates are putting me in great positions to get the ball.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cedric Coward explains how his teammates and coaching staff helped him achieve a high-scoring performance against the Golden State Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cedric Coward",
+      "speakers": [
+        "Unidentified reporter",
+        "Cedric Coward"
+      ],
+      "timestamp": "00:30",
+      "summary_phrase": "Cedric Coward on maintaining his scoring rhythm and winning",
+      "names_mentioned": [],
+      "excerpt": "The shots were falling more tonight than in the past, which is great.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "When do you feel during the game that it could be your night?"
+        },
+        {
+          "speaker": "Cedric Coward",
+          "text": "I honestly always feel that way, but sometimes it doesn't happen. Obviously, the shots were falling more tonight than in the past, which is great, and let's see if I can keep it rolling and we can keep it rolling winning."
+        }
+      ],
+      "start_seconds": 30,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Cedric Coward on his scoring rhythm: I honestly always feel that way, but sometimes it does not happen. Obviously, the shots were falling more tonight than in the past.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cedric Coward reflects on his scoring rhythm and his desire to maintain the team's winning momentum.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cedric Coward",
+      "speakers": [
+        "Unidentified reporter",
+        "Cedric Coward"
+      ],
+      "timestamp": "00:46",
+      "summary_phrase": "Cedric Coward on the Grizzlies' offensive execution and improvement",
+      "names_mentioned": [],
+      "excerpt": "We're executing almost to perfection. We still have stuff to get better at.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Offense has been great these last two games against the Bucks and then again tonight. Have you guys found something?"
+        },
+        {
+          "speaker": "Cedric Coward",
+          "text": "Hopefully. We still got to keep going day by day, quarter by quarter, game by game, but at the same time, we're moving the ball great. We're executing almost to perfection. We still have stuff to get better at, but at the same time, we're putting points on that board, so that's all that matters."
+        }
+      ],
+      "start_seconds": 46,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Cedric Coward on the Grizzlies offensive execution: We are moving the ball great. We are executing almost to perfection. We still have stuff to get better at, but we are putting points on that board.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Cedric Coward discusses the recent improvement in the Grizzlies' offensive execution following games against the Bucks and Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cedric Coward",
+      "speakers": [
+        "Unidentified reporter",
+        "Cedric Coward"
+      ],
+      "timestamp": "01:05",
+      "summary_phrase": "Cedric Coward on the defensive challenge of guarding Golden State",
+      "names_mentioned": [],
+      "excerpt": "We can't let them get that rhythm next time.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "It was a great effort defensively. The numbers don't look like it was a great night defensively. How hard is this team to guard and how did you guys do?"
+        },
+        {
+          "speaker": "Cedric Coward",
+          "text": "Super hard. They got 30 over there and a whole bunch of guys that play great in their own way and play great off of him. He started the game, I think, five for five, so it was super tough. We can't let them get that rhythm next time, but at the same time, I'm proud of our effort, what we did tonight, and basically just keep it going."
+        }
+      ],
+      "start_seconds": 65,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Cedric Coward on the challenge of guarding the Warriors: They have 30 over there and a whole bunch of guys that play great in their own way. We cannot let them get that rhythm next time.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Cedric Coward describes the difficulty of defending the Golden State Warriors and their offensive rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cedric Coward",
+      "speakers": [
+        "Unidentified reporter",
+        "Cedric Coward"
+      ],
+      "timestamp": "01:29",
+      "summary_phrase": "Cedric Coward on the importance of the upcoming home stand",
+      "names_mentioned": [],
+      "excerpt": "Super important. We're locking in on Miami.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Three more at home this week. How important to take care of the home floor?"
+        },
+        {
+          "speaker": "Cedric Coward",
+          "text": "Super important. Take it game by game. I think the Heat are next, so we're locking in on Miami."
+        }
+      ],
+      "start_seconds": 89,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Cedric Coward on the upcoming home stand: It is super important. Take it game by game. I think the Heat are next, so we are locking in on Miami.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Cedric Coward emphasizes the importance of the upcoming home stand starting with a game against the Miami Heat.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "PKCprQSbIUA",
+  "url": "https://www.youtube.com/watch?v=PKCprQSbIUA",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-15T03:53:43Z",
+  "duration_seconds": 101,
+  "processed_at": "2026-12-15T11:27:27Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

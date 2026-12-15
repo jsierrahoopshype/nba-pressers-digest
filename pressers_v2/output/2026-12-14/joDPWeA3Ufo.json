@@ -1,0 +1,224 @@
+{
+  "video_title": "Devin Booker Postgame On-Court Interview after Suns win against Atlanta Hawks 124-106",
+  "speakers_seen": [
+    "Devin Booker",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Devin Booker",
+      "timestamp": "00:14",
+      "summary_phrase": "Devin Booker on the Suns' renewed intensity and team focus",
+      "names_mentioned": [],
+      "excerpt": "tonight was a good time to to get it back before we get on the road",
+      "quote": "It is definitely what we have been preaching. Something that we stood on last year and like you said, we have lost a little bit, so tonight was a good time to get it back before we get on the road. We have been feeling in the locker room, we have been trying to pick it up and tonight was a good step forward.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Booker says the Suns are focused on regaining the intensity they had last season as they head out on a road trip",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker discusses the team's renewed focus and intensity following a victory over the Atlanta Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speakers": [
+        "Unidentified speaker",
+        "Devin Booker"
+      ],
+      "timestamp": "00:35",
+      "summary_phrase": "Devin Booker on the defensive challenge posed by the Hawks",
+      "names_mentioned": [
+        "Lou Williams",
+        "Dyson Daniels"
+      ],
+      "excerpt": "I knew we were going to have to bring it. Atlanta has been playing great basketball",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Devin, I know you try to lead in different ways and tonight I just like the fact that you came out and set the example, especially against a very good defensive-minded team."
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "I knew coming in tonight, especially with Lou back, Dyson, two guys that I highly respect in that regard, and Nnaji also. So I knew we were going to have to bring it. Atlanta has been playing great basketball all year. They just had a big win in Portland, so we just want to get a big win before we get on the road."
+        }
+      ],
+      "reporter_question": true,
+      "speaker": "Unidentified reporter",
+      "speaker_confidence": "inferred",
+      "start_seconds": 35,
+      "end_seconds": 72,
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Devin Booker credits the Hawks defensive intensity for forcing the Suns to bring their best effort tonight",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Lou Williams",
+          "Dyson Daniels",
+          "Zeke Nnaji"
+        ],
+        "teams": [
+          "PHX",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Devin Booker reacts to a reporter's question about setting a defensive example against the Atlanta Hawks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Devin Booker",
+      "timestamp": "01:05",
+      "summary_phrase": "Devin Booker on the team's next-man-up mentality after injury",
+      "names_mentioned": [
+        "CG"
+      ],
+      "excerpt": "Obviously CG went down that's a tough one for us but next man up mentality",
+      "quote": "Obviously CG went down that is a tough one for us, but next man up mentality and we are going to take care of the road.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Devin Booker addresses the injury to CG and says the team is adopting a next man up mentality to handle the upcoming road games",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cameron Payne"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Devin Booker addresses the team's next-man-up mentality following an injury to a teammate.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Devin Booker",
+      "timestamp": "01:26",
+      "summary_phrase": "Devin Booker on the team's emphasis on ball security",
+      "names_mentioned": [],
+      "excerpt": "It was a point of emphasis, take care of the ball especially with those guys in the area",
+      "quote": "It was a point of emphasis, take care of the ball especially with those guys in the area, and we need to continue to preach that, especially with our starting point guard out. Everyone is going to have to do a little bit more. We understand that. Hopefully he is back sooner than later, but we are going to pray for a speedy recovery.",
+      "text_blocks": [],
+      "start_seconds": 86,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "With their starting point guard out Devin Booker says everyone on the Suns will have to do a little bit more to take care of the ball",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Devin Booker discusses the importance of ball security while the team's starting point guard is sidelined with an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Devin Booker",
+      "timestamp": "01:56",
+      "summary_phrase": "Devin Booker on the importance of second-chance opportunities",
+      "names_mentioned": [],
+      "excerpt": "That is what we have been preaching. I feel like that is what the NBA is turning to",
+      "quote": "Let us get it on the rim. I know late, man-man grabbing a few of them. That is what we have been preaching. I feel like that is what the NBA is turning to. That is what we hung our hat on a lot last year was getting those extra possessions, beating people in the possession game. Obviously we have been struggling on the defensive rebounds this year, but we are not hanging our heads low. We are going to keep going, we are going to keep getting better. It is a long season.",
+      "text_blocks": [],
+      "start_seconds": 116,
+      "end_seconds": 152,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Booker says the Suns are focused on winning the possession game and improving their defensive rebounding as the season progresses",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker explains the team's focus on securing second-chance opportunities and improving defensive rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Devin Booker",
+      "timestamp": "02:35",
+      "summary_phrase": "Devin Booker on passing Walter Davis in Suns history",
+      "names_mentioned": [
+        "Walter Davis"
+      ],
+      "excerpt": "He set the example for us. He paved the way, so we are just following the lead",
+      "quote": "Rest in peace to him. He set the example for us. He paved the way, so we are just following the lead. This is the next generation and I am trying to represent Phoenix to the best of my ability and to go down in the history books with that is something that is special to me and my family and everybody that has been watching me here for the past 11 years.",
+      "text_blocks": [],
+      "start_seconds": 155,
+      "end_seconds": 183,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Devin Booker on passing Walter Davis in Suns history and representing the franchise for the past 11 years",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Walter Davis"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker reflects on passing the late Walter Davis in the Phoenix Suns' all-time scoring records.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "joDPWeA3Ufo",
+  "url": "https://www.youtube.com/watch?v=joDPWeA3Ufo",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-15T05:20:26Z",
+  "duration_seconds": 204,
+  "processed_at": "2026-12-15T11:26:21Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

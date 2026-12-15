@@ -1,0 +1,148 @@
+{
+  "video_title": "Isaiah Stewart Walk-Off Interview | Grizzlies vs. Warriors",
+  "speakers_seen": [
+    "Jessica Benson",
+    "Isaiah Stewart"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Isaiah Stewart",
+      "speakers": [
+        "Unidentified reporter",
+        "Isaiah Stewart"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Isaiah Stewart on the Grizzlies' late-game execution and team focus",
+      "names_mentioned": [],
+      "excerpt": "I think we did a good job with just staying in the game, staying focused on the game plan",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Beef Stew, a really fun, explosive game start to finish. What allowed this group to close it out down the stretch for the win?"
+        },
+        {
+          "speaker": "Isaiah Stewart",
+          "text": "Just staying with it. Keeping that great, keeping that grind, and just working through it. I think we did a good job with just staying in the game, staying focused on the game plan and getting the job done tonight."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Isaiah Stewart on the Grizzlies closing out the win tonight: We did a good job with just staying in the game, staying focused on the game plan and getting the job done.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Isaiah Stewart discusses the Grizzlies' late-game execution and focus following their victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Isaiah Stewart",
+      "speakers": [
+        "Unidentified reporter",
+        "Isaiah Stewart"
+      ],
+      "timestamp": "00:17",
+      "summary_phrase": "Isaiah Stewart praises teammate Cedric Coward's career-high scoring performance",
+      "names_mentioned": [
+        "Cedric Coward"
+      ],
+      "excerpt": "He truly believed that he wants to be the best basketball player ever",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "A career night for your teammate, Cedric Coward. 44 points, he was in the zone from the jump. What'd you see from him?"
+        },
+        {
+          "speaker": "Isaiah Stewart",
+          "text": "He's just being himself. He truly believed that he wants to be the best basketball player ever and he has that confidence, so we're not surprised. That's Cedric."
+        }
+      ],
+      "start_seconds": 17,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "Isaiah Stewart on Cedric Coward after his 44 point career night: He truly believed that he wants to be the best basketball player ever and he has that confidence, so we are not surprised.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cedric Coward"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Isaiah Stewart reacts to Cedric Coward scoring a career-high 44 points during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Isaiah Stewart",
+      "speakers": [
+        "Unidentified reporter",
+        "Isaiah Stewart"
+      ],
+      "timestamp": "00:36",
+      "summary_phrase": "Isaiah Stewart on the Grizzlies' home-court winning streak",
+      "names_mentioned": [],
+      "excerpt": "We just got to take it one game at a time. It's a tough stretch.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "An opportunity for this team to keep stacking some wins here at home this week. How do you keep this rolling?"
+        },
+        {
+          "speaker": "Isaiah Stewart",
+          "text": "We just got to take it one game at a time. It's a tough stretch. We got some tough games coming up, so we just got to take it one game at a time and protect the crib."
+        }
+      ],
+      "start_seconds": 36,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 1,
+      "social_post": "Isaiah Stewart on the Grizzlies keeping their home winning streak alive: We just got to take it one game at a time and protect the crib.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Isaiah Stewart is asked how the Grizzlies plan to maintain their winning streak at home.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "ZRnCoivx-N8",
+  "url": "https://www.youtube.com/watch?v=ZRnCoivx-N8",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-15T04:12:22Z",
+  "duration_seconds": 63,
+  "processed_at": "2026-12-15T11:27:16Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

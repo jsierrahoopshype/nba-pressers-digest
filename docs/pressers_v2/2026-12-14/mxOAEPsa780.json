@@ -1,0 +1,646 @@
+{
+  "video_title": "Full Mavericks Postgame: Dusty May, Cooper Flagg & Zaccharie Risacher After Win vs. Bucks",
+  "speakers_seen": [
+    "Dusty May",
+    "Cooper Flagg",
+    "Zaccharie Risacher"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:01",
+      "summary_phrase": "Dusty May praises team's physical response and hustle in second half",
+      "names_mentioned": [],
+      "excerpt": "we made a lot of plays that became contagious, offensive rebounds, just overall hustle plays",
+      "quote": "Guys did a nice job of regrouping at halftime and coming out and playing with much more physicality, a greater sense of urgency. We made a lot of plays that became contagious, offensive rebounds, just overall hustle plays. Our blue guys, their energy and effort changed the complexion of the game and fortunately we were able to turn them over as well as they shot it tonight.",
+      "text_blocks": [],
+      "start_seconds": 1,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on the team's second half turnaround: Guys did a nice job of regrouping at halftime and coming out and playing with much more physicality and a greater sense of urgency.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the team's improved physicality and hustle during the second half of the game against the Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "JnGPIEALhp8",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "01:14",
+      "summary_phrase": "Dusty May on Zach's ability to separate with speed and transition play",
+      "names_mentioned": [
+        "Zach"
+      ],
+      "excerpt": "Zach just his ability to separate from the pack with his speed and his willingness to do it",
+      "quote": "Zach just his ability to separate from the pack with his speed and his willingness to do it over and over again. And I thought our guys on the glass were doing a nice job of rebounding and then immediately looking up the floor. There is a chain reaction that when we were able to create a little bit of space and separation, it was mostly because of our ability to get stops and get out in the open floor.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on Zach's transition play: It is mostly because of our ability to get stops and get out in the open floor.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zaccharie Risacher"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May explains how Zaccharie Risacher uses his speed to create separation in transition.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "JnGPIEALhp8",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "02:13",
+      "summary_phrase": "Dusty May on Cooper Flagg's growth and playmaking with gravity",
+      "names_mentioned": [
+        "Cooper Flagg",
+        "Gaff"
+      ],
+      "excerpt": "what's really unique is his touch on the lobs. When you look at a lot of his assist",
+      "quote": "What's really unique is his touch on the lobs. When you look at a lot of his assist, his ability to be driving full speed and stop and put the right amount of touch on the ball. Gaff had another dunk or rim out. These numbers could be even inflated even more, especially on a night like tonight when we weren't making shots.",
+      "text_blocks": [],
+      "start_seconds": 133,
+      "end_seconds": 157,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dusty May on Cooper Flagg's playmaking: What is really unique is his touch on the lobs. His ability to be driving full speed and stop and put the right amount of touch on the ball.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May highlights the unique playmaking ability and touch Cooper Flagg displays when driving to the basket.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "JnGPIEALhp8",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "03:15",
+      "summary_phrase": "Dusty May on the team's shot selection and rhythm",
+      "names_mentioned": [
+        "Zach"
+      ],
+      "excerpt": "we want rhythm threes, the ones where we're paint kicking to shooters that are career 35 plus",
+      "quote": "We want rhythm threes, the ones where we're paint kicking to shooters that are career 35 plus. Zach's last corner three, we love those shots. We were wide open. They draw the entire team, fans it out, catch and shoot three from the paint. My career 35 plus guys, yeah, we certainly believe in our guys. They're going to knock them down.",
+      "text_blocks": [],
+      "start_seconds": 195,
+      "end_seconds": 219,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on shot selection: We want rhythm threes, the ones where we are paint kicking to shooters that are career 35 plus. We certainly believe in our guys.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zaccharie Risacher"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the team's offensive philosophy regarding rhythm three-pointers and mentions Zaccharie Risacher's shot selection.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "JnGPIEALhp8",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "04:04",
+      "summary_phrase": "Dusty May confirms PJ and Rollins are okay after collision",
+      "names_mentioned": [
+        "PJ",
+        "Rollins"
+      ],
+      "excerpt": "the X-ray was negative on PJ's hand. I thought he crashed with some physicality, Rollins is a physical player",
+      "quote": "The X-ray was negative on PJ's hand. I thought he crashed with some physicality, Rollins is a physical player. I thought there was a collision and then I thought Rollins pulling him down there might be a little bit, there might be a little bit more, but just grateful that neither guy went too far.",
+      "text_blocks": [],
+      "start_seconds": 244,
+      "end_seconds": 265,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Injury update from Dusty May: The X-ray was negative on PJ's hand. Just grateful that neither guy went too far.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "PJ Washington",
+          "Rollins"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dusty May provides an injury update confirming that PJ Washington's X-rays were negative following a collision with Rollins.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "JnGPIEALhp8",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dusty May",
+      "timestamp": "05:02",
+      "summary_phrase": "Dusty May on PJ's shot selection and second-half adjustments",
+      "names_mentioned": [
+        "PJ"
+      ],
+      "excerpt": "I thought his second-half threes were the right ones. In the first half, he wasn't running fast enough",
+      "quote": "I thought his second-half threes were the right ones. In the first half, he wasn't running fast enough to get it into his space and he was just kind of playing behind it. We threw it to him a little bit too early, so he was probably a couple steps further back than he could have been and his momentum was going too far forward.",
+      "text_blocks": [],
+      "start_seconds": 302,
+      "end_seconds": 327,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on PJ's shot selection: I thought his second-half threes were the right ones. In the first half, he was just kind of playing behind it.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "PJ Washington"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May analyzes PJ Washington's shot selection and movement during the first and second halves.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "JnGPIEALhp8",
+        "rank": 7
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dusty May",
+      "timestamp": "05:39",
+      "summary_phrase": "Dusty May praises Gaf's ball-screen defense and consistency",
+      "names_mentioned": [
+        "Gaf"
+      ],
+      "excerpt": "Gaf once again, his ball screen defense, we're asking him to do a lot. He's in coverage",
+      "quote": "Gaf once again, his ball screen defense, we're asking him to do a lot. He's in coverage, he's setting great screens. His stat line has been impressive lately, but the plays behind the stats have been even more impressive by Gaf. He's stacking together real consistent, solid winning basketball.",
+      "text_blocks": [],
+      "start_seconds": 339,
+      "end_seconds": 358,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May on Gaf's impact: His stat line has been impressive lately, but the plays behind the stats have been even more impressive. He is stacking together real consistent, solid winning basketball.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Daniel Gafford"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May praises Daniel Gafford for his consistent ball-screen defense and overall impact on the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "JnGPIEALhp8",
+        "rank": 8
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Cooper Flagg",
+      "timestamp": "06:42",
+      "summary_phrase": "Cooper Flagg on his growth in confidence and playing within the system",
+      "names_mentioned": [],
+      "excerpt": "just being confident, you know, I think playing in the system but also being aggressive",
+      "quote": "Just being confident, you know, I think playing in the system but also being aggressive and not going stretches without being in the action or being in the play and being a playmaker. So I think just just being so so much more assertive and comfortable in the offense.",
+      "text_blocks": [],
+      "start_seconds": 402,
+      "end_seconds": 421,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on his offensive growth: I think playing in the system but also being aggressive and not going stretches without being in the action or being in the play and being a playmaker.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg describes his personal growth in confidence and assertiveness within the team's offensive system.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "LbzYYQ2XBmw",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Cooper Flagg",
+      "timestamp": "07:13",
+      "summary_phrase": "Cooper Flagg on his mindset of finding teammates first",
+      "names_mentioned": [],
+      "excerpt": "for me it's never, you know, I'm looking for my teammates first over, you know, looking for myself",
+      "quote": "For me it's never, you know, I'm looking for my teammates first over, you know, looking for myself first. It's more just making the right play and you know, that was something we talked about a lot coming into tonight that they they were a heavy heavy gap team and they were going to, you know, plug the gaps hard.",
+      "text_blocks": [],
+      "start_seconds": 433,
+      "end_seconds": 456,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on his playmaking mindset: For me it is never looking for myself first. It is more just making the right play.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg explains his mindset of prioritizing teammates and making the right play against a defense that plugs gaps.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Cooper Flagg",
+      "timestamp": "07:38",
+      "summary_phrase": "Cooper Flagg on the team's energy shift in the second half",
+      "names_mentioned": [
+        "Zach",
+        "Caleb"
+      ],
+      "excerpt": "just the energy, you know, I think obviously Zach and Caleb picked it up, you know, our pick up",
+      "quote": "Just the energy, you know, I think obviously Zach and Caleb picked it up, you know, our pick up points defensively and and just the high level of energy and it was, you know, contagious for everybody, you know. I thought it gave me some more energy and I started making some some energy plays.",
+      "text_blocks": [],
+      "start_seconds": 458,
+      "end_seconds": 479,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on the team's energy: I thought it gave me some more energy and I started making some energy plays.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zaccharie Risacher",
+          "Caleb Martin"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg credits Zaccharie Risacher and Caleb Martin for sparking the team's energy shift in the second half.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "LbzYYQ2XBmw",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Cooper Flagg",
+      "timestamp": "09:08",
+      "summary_phrase": "Cooper Flagg on his improved decision-making and patience",
+      "names_mentioned": [],
+      "excerpt": "just decision making and patience, you know, playing off two feet a little bit better",
+      "quote": "Just decision making and patience, you know, playing off two feet a little bit better and finding ways to draw contact and I think I've learned some, you know, tricks and different things that that you can do to get yourself to the line more.",
+      "text_blocks": [],
+      "start_seconds": 548,
+      "end_seconds": 565,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on his development: Just decision making and patience, playing off two feet a little bit better and finding ways to draw contact.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg discusses his focus on improved decision-making, patience, and drawing contact to get to the free-throw line.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "LbzYYQ2XBmw",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Cooper Flagg",
+      "timestamp": "09:42",
+      "summary_phrase": "Cooper Flagg on Zaccharie Risacher's impact off the bench",
+      "names_mentioned": [
+        "Zaccharie Risacher",
+        "Walt"
+      ],
+      "excerpt": "he came in and was assertive and aggressive and you know, Walt's a scorer",
+      "quote": "He came in and was assertive and aggressive and you know, Walt's a scorer, so it's a great sign when he comes in and gets a couple, you know, clean looks early, a little floater, a couple threes. So, you know, we want him to do that, you know, when we're giving him the green light to come in and and fill that spot.",
+      "text_blocks": [],
+      "start_seconds": 582,
+      "end_seconds": 607,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on Zaccharie Risacher: He came in and was assertive and aggressive. We want him to do that, we are giving him the green light to come in and fill that spot.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zaccharie Risacher"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg praises Zaccharie Risacher for his aggressive play and impact off the bench.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "LbzYYQ2XBmw",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "11:54",
+      "summary_phrase": "Zaccharie Risacher on the team's solid defensive effort in the second half",
+      "names_mentioned": [],
+      "excerpt": "I feel like we we were solid, we was playing hard, we was making stops too",
+      "quote": "I feel like we we were solid, we was playing hard, we was making stops too and that's the team we need to do to fill our offense too as well. So, I feel like just just being aggressive and having each other's back was a big part of our defense tonight and I feel like that really helped us on the other end.",
+      "text_blocks": [],
+      "start_seconds": 714,
+      "end_seconds": 739,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Zaccharie Risacher on the defensive effort: I feel like just being aggressive and having each other's back was a big part of our defense tonight.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher reflects on the team's defensive effort and the importance of having each other's back.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "uBxPsknMMUo",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "12:36",
+      "summary_phrase": "Zaccharie Risacher on the team's fast-paced transition offense",
+      "names_mentioned": [
+        "Cooper"
+      ],
+      "excerpt": "we was playing really hard on defense and that really helped us like running the floor in transition",
+      "quote": "We was playing really hard on defense and that really helped us like running the floor in transition and and getting, you know, quick baskets and I feel like we we have the the player to do that, just like athlete, long wing, people that like to run the floor and that's what we did.",
+      "text_blocks": [],
+      "start_seconds": 756,
+      "end_seconds": 777,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Zaccharie Risacher on transition offense: We have the players to do that, just like athlete, long wing, people that like to run the floor and that is what we did.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher explains how the team's defensive intensity fuels their fast-paced transition offense.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "uBxPsknMMUo",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "13:28",
+      "summary_phrase": "Zaccharie Risacher on the team's collective effort without Kyrie",
+      "names_mentioned": [
+        "Kyrie"
+      ],
+      "excerpt": "it's important to us, you know, to be able to like get things done and win even",
+      "quote": "It's important to us, you know, to be able to like get things done and win even when Kyrie is not not with us. But I feel like it's uh, yeah, it's just a continuation of the work that we all putting together every every day and and I feel like it's uh, it's it's it's good.",
+      "text_blocks": [],
+      "start_seconds": 808,
+      "end_seconds": 830,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Zaccharie Risacher on winning without Kyrie: It is important to us to be able to get things done and win even when Kyrie is not with us.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher discusses the team's ability to win and maintain their work ethic even when Kyrie Irving is unavailable.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "14:30",
+      "summary_phrase": "Zaccharie Risacher on his focus on staying lower while shooting",
+      "names_mentioned": [],
+      "excerpt": "the thing I work on the most is probably like getting getting one or two inch lower",
+      "quote": "The thing I work on the most is probably like getting getting one or two inch lower, like when I'm running a lot during the game, so I'm kind of standing up too much when I'm not like involving into into the offense and as a shooter you got to, you know, stay a bit lower, get to the and a little bit quicker and I feel like that's the thing we we'll be working on the most.",
+      "text_blocks": [],
+      "start_seconds": 870,
+      "end_seconds": 900,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Zaccharie Risacher on his shooting mechanics: The thing I work on the most is probably like getting one or two inch lower, like when I'm running a lot during the game.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher explains the technical adjustments he is working on regarding his shooting form and body positioning.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "uBxPsknMMUo",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "15:13",
+      "summary_phrase": "Zaccharie Risacher on Cooper Flagg's impressive performance at 19",
+      "names_mentioned": [
+        "Cooper"
+      ],
+      "excerpt": "it is crazy. It is crazy and it's it's amazing to be able to to witness",
+      "quote": "It is crazy. It is crazy and it's it's amazing to be able to to witness like what what he does every night and and I feel like it's it's just being a part of it. It's it's great and uh, yeah, I'm super proud of of playing with him.",
+      "text_blocks": [],
+      "start_seconds": 913,
+      "end_seconds": 932,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 8,
+      "social_post": "Zaccharie Risacher on Cooper Flagg: It is crazy. It is amazing to be able to witness what he does every night and I am super proud of playing with him.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Zaccharie Risacher expresses his admiration for Cooper Flagg's performance and his pride in being his teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "16:20",
+      "summary_phrase": "Zaccharie Risacher on Cooper Flagg's complete player profile",
+      "names_mentioned": [
+        "Cooper"
+      ],
+      "excerpt": "he can really do anything on the floor, you know, he's bringing the ball up, he's meeting",
+      "quote": "He can really do anything on the floor, you know, he's bringing the ball up, he's meeting, can shoot threes, aggressively in transition, set up the offense, so like making free throws like you say, it's it's really aggressive and I feel like he's just like complete player and and it's tough for other defense to to try and guard him.",
+      "text_blocks": [],
+      "start_seconds": 980,
+      "end_seconds": 1003,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Zaccharie Risacher on why Cooper Flagg is a complete player: He can really do anything on the floor. It is tough for other defense to try and guard him.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher describes Cooper Flagg as a complete player who is difficult for opposing defenses to guard.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "uBxPsknMMUo",
+        "rank": 5
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "mxOAEPsa780",
+  "url": "https://www.youtube.com/watch?v=mxOAEPsa780",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-15T04:48:42Z",
+  "duration_seconds": 1164,
+  "processed_at": "2026-12-15T11:26:53Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

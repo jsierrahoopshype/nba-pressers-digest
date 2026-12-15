@@ -1,0 +1,109 @@
+{
+  "video_title": "LaMelo Ball Postgame Interview After Win Against Utah Jazz | 12.14.26",
+  "speakers_seen": [
+    "Meghan McPeak",
+    "LaMelo Ball"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "LaMelo Ball",
+      "speakers": [
+        "Unidentified reporter",
+        "LaMelo Ball"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "LaMelo Ball on the Hornets' gritty win against the Utah Jazz",
+      "names_mentioned": [],
+      "excerpt": "This was one of those gutted out, grinded out and find a way to win.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "This was not one of those easy come to Utah get a win. They got bodies back, you guys got bodies back. This was one of those gutted out, grinded out and find a way to win. What was the mentality down the stretch, especially the defensive play down here to close it out?"
+        },
+        {
+          "speaker": "LaMelo Ball",
+          "text": "Pretty much what you just said, just gutted out. We had to stick with it. We had a good lead, we built ourselves a lead, but then we played with the game and that's what happens. It's the NBA, you know people can come back from 20. So that's what happened and we just had to do our best and finish it, and we did that."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "LaMelo Ball on the Hornets closing out a tough win against Utah: It was a game where we had to just gut it out and stick with it. We built a lead but played with the game and had to do our best to finish it.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball discusses the team's mentality during the final minutes of their win against the Utah Jazz.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "LaMelo Ball",
+      "speakers": [
+        "Unidentified reporter",
+        "LaMelo Ball"
+      ],
+      "timestamp": "00:40",
+      "summary_phrase": "LaMelo Ball on trusting his teammates despite shooting slumps",
+      "names_mentioned": [
+        "JK"
+      ],
+      "excerpt": "We trust everybody on this team. That's my guy forever.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "It was a big momentum play. JK had a tough shooting night. You guys get the rebound, you make the attack, and you find him in the corner for his big three. Just the mindset to always go to your guys, no matter what type of night they're having is what for you?"
+        },
+        {
+          "speaker": "LaMelo Ball",
+          "text": "No, for sure. We trust everybody on this team. That's my guy forever. He already knows how we get, we rock like that. He was having a little slump or whatever, but I don't see it like that. I seen him wide open and I know he can make the play, so we got it to him."
+        }
+      ],
+      "start_seconds": 40,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "LaMelo Ball on trusting his teammates even during shooting slumps: We trust everybody on this team. That is my guy forever. I saw him wide open and I know he can make the play so we got it to him.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jonathan Kuminga"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "LaMelo Ball explains his decision to pass to Jonathan Kuminga for a late three-pointer despite Kuminga's shooting struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "EH7LxJi750w",
+  "url": "https://www.youtube.com/watch?v=EH7LxJi750w",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-15T04:31:28Z",
+  "duration_seconds": 71,
+  "processed_at": "2026-12-15T11:26:59Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

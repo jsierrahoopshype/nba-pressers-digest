@@ -1,0 +1,218 @@
+{
+  "video_title": "Jaden McDaniels Postgame Interview With Alan Horton | 12.14.26",
+  "speakers_seen": [
+    "Alan Horton",
+    "Jaden McDaniels"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Alan Horton",
+      "speakers": [
+        "Alan Horton",
+        "Jaden McDaniels"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Jaden McDaniels on Timberwolves' late-game discipline and resilience",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "We were just lacking discipline at the beginning of the half and we kind of gave them life.",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "Jaden, that one got a little close, maybe too close for comfort down the stretch?"
+        },
+        {
+          "speaker": "Jaden McDaniels",
+          "text": "We were just lacking discipline at the beginning of the half and we kind of gave them life. Good teams like that, you don't want to do that. It could have been a worse outcome, but we were able to figure out how to win."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 23,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jaden McDaniels on the Timberwolves late game struggles: We were just lacking discipline at the beginning of the half and we kind of gave them life. Good teams like that you do not want to do that.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels discusses the team's late-game performance and lack of discipline during the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Alan Horton",
+      "speakers": [
+        "Unidentified reporter",
+        "Jaden McDaniels"
+      ],
+      "timestamp": "00:20",
+      "summary_phrase": "Jaden McDaniels on LaMelo Ball's impact on the Timberwolves' offense",
+      "names_mentioned": [
+        "LaMelo Ball",
+        "Jaden McDaniels"
+      ],
+      "excerpt": "He creates so much gravity to where there's a lot of open shots, a lot of open gaps.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "That voice that fans just heard was LaMelo Ball coming up to you. How great was it to have him back in the lineup?"
+        },
+        {
+          "speaker": "Jaden McDaniels",
+          "text": "It's great. He can do everything on the floor, he reads the floor well. He helps us win and we miss our brother. We got a couple more brothers on their way back and we just can't wait. He creates so much gravity to where there's a lot of open shots, a lot of open gaps and I'm just willing to be aggressive and confident when I get the ball."
+        }
+      ],
+      "start_seconds": 20,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Jaden McDaniels on the return of LaMelo Ball: He can do everything on the floor, he reads the floor well. He helps us win and we miss our brother. We got a couple more brothers on their way back and we just cannot wait.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaden McDaniels reacts to LaMelo Ball returning to the lineup and the impact he has on the team's offense.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Alan Horton",
+      "speakers": [
+        "Unidentified reporter",
+        "Jaden McDaniels"
+      ],
+      "timestamp": "01:00",
+      "summary_phrase": "Jaden McDaniels on his career-high rebounding and role for the team",
+      "names_mentioned": [
+        "Jaden McDaniels",
+        "Julius Randle",
+        "Naz Reid"
+      ],
+      "excerpt": "We got rid of a couple great rebounders, Julius and Naz, so it was only right I had to step up.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You had a career-high 14 rebounds tonight. What's been the key for you this season in putting up those big rebounding totals?"
+        },
+        {
+          "speaker": "Jaden McDaniels",
+          "text": "We got rid of a couple great rebounders, Julius and Naz, so it was only right I had to step up. ET told me just give him two more games and that's all I'm trying to do for ET."
+        }
+      ],
+      "start_seconds": 60,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jaden McDaniels on his career high 14 rebounds: We got rid of a couple great rebounders, Julius and Naz, so it was only right I had to step up.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Julius Randle",
+          "Naz Reid"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels explains his increased rebounding efforts following the absence of teammates Julius Randle and Naz Reid.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "01:28",
+      "summary_phrase": "Jaden McDaniels on his playmaking development and triple-double aspirations",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "I'm trying to get a triple-double one day, so I'm on the verge.",
+      "quote": "Just playing smart, playing slow and just taking my time and just reading the game. I'm trying to get a triple-double one day, so I'm on the verge.",
+      "verbatim_original_language": "",
+      "start_seconds": 88,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 7,
+      "social_post": "Jaden McDaniels has his eyes on a new goal: I am trying to get a triple double one day, so I am on the verge.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels describes his approach to reading the game and his personal goal of recording a triple-double.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "01:40",
+      "summary_phrase": "Jaden McDaniels on the Timberwolves' resilience during their 20-win start",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "Resiliency, standing together and just continuing to work. We all work on our game every day.",
+      "quote": "Resiliency, standing together and just continuing to work. We all work on our game every day and that's why you see when someone comes in that hasn't played, they affect the game immediately. So just us standing together and us keep working.",
+      "verbatim_original_language": "",
+      "start_seconds": 100,
+      "end_seconds": 116,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jaden McDaniels on the Timberwolves 20 win start: Resiliency, standing together and just continuing to work. We all work on our game every day and that is why you see when someone comes in that has not played, they affect the game immediately.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels reflects on the team's resilience and collective work ethic during their strong start to the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "8XnysXGSIiA",
+  "url": "https://www.youtube.com/watch?v=8XnysXGSIiA",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-15T04:43:47Z",
+  "duration_seconds": 152,
+  "processed_at": "2026-12-15T11:26:38Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

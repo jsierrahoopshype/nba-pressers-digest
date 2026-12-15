@@ -1,0 +1,105 @@
+{
+  "video_title": "“Whenever You Hit Your First Shot It’s A Great Game.\" | LaMelo Ball Postgame Sound | 12.14.26",
+  "speakers_seen": [
+    "LaMelo Ball"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "LaMelo Ball",
+      "speakers": [
+        "Unidentified reporter",
+        "LaMelo Ball"
+      ],
+      "timestamp": "00:25",
+      "summary_phrase": "LaMelo Ball on the Timberwolves' second-half offensive struggles",
+      "names_mentioned": [
+        "Key"
+      ],
+      "excerpt": "It wasn't moving as well. First half it was just shots, so we were getting stops too.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "There was a little bit in the second half where things kind of fell off and it didn't seem like things were moving as well offensively. What did you see during that time?"
+        },
+        {
+          "speaker": "LaMelo Ball",
+          "text": "It pretty much what you just said. It wasn't moving as well. First half it was just shots, so we were getting stops too. I mean stops always helps. They kind of came out, Key was scoring a lot, so got to get stops."
+        }
+      ],
+      "start_seconds": 25,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "LaMelo Ball on the Timberwolves offensive struggles in the second half: It was not moving as well as the first half and we need to get more stops on defense.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball discusses the team's offensive struggles and defensive lapses during the second half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "LaMelo Ball",
+      "speakers": [
+        "Unidentified reporter",
+        "LaMelo Ball"
+      ],
+      "timestamp": "01:12",
+      "summary_phrase": "LaMelo Ball on managing his return from ankle injuries",
+      "names_mentioned": [],
+      "excerpt": "Whenever I can make my little cuts and you know just run, I feel like I'm good.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "They wanted to be conscious of you because you had ankle injuries before and so they wanted to make sure you were feeling 100%. How long have you felt like you were itching to get back?"
+        },
+        {
+          "speaker": "LaMelo Ball",
+          "text": "I just feel like whenever I can make my little cuts and you know just run, I feel like I'm good."
+        }
+      ],
+      "start_seconds": 72,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "LaMelo Ball says he knows he is ready to play whenever he can make his cuts and run comfortably.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "LaMelo Ball explains how he determines when he is physically ready to return to play after dealing with ankle injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "NSSiSedDALk",
+  "url": "https://www.youtube.com/watch?v=NSSiSedDALk",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-15T05:16:54Z",
+  "duration_seconds": 99,
+  "processed_at": "2026-12-15T11:26:17Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

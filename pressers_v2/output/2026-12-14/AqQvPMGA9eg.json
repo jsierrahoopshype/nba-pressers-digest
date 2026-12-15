@@ -1,0 +1,175 @@
+{
+  "video_title": "Derrick White REACTS to His Recent Strong Shooting Stretch | Celtics vs Wizards Postgame",
+  "speakers_seen": [
+    "Derrick White"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Derrick White",
+      "timestamp": "00:16",
+      "summary_phrase": "Derrick White on maintaining consistency in his shooting form",
+      "names_mentioned": [],
+      "excerpt": "don't let a bad shooting night affect the next one and don't let the good shooting night",
+      "quote": "I think it is just an ongoing process. Just stay consistent with my form, stay consistent with my shot. Don't let a bad shooting night affect the next one and don't let the good shooting night affect the next one. So just take it game by game. It has been feeling pretty good lately and I think my teammates and everybody is just trying to tell me to be confident, be me out there. So just go out there and shoot with confidence, try not to think too much and let it fly.",
+      "verbatim_original_language": "",
+      "start_seconds": 16,
+      "end_seconds": 52,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Derrick White on his recent shooting success: I just try to stay consistent with my form and not let a bad night affect the next one. Just go out there and shoot with confidence and let it fly.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Derrick White discusses his mindset regarding his recent shooting performance after the game against the Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Derrick White",
+      "timestamp": "01:23",
+      "summary_phrase": "Derrick White on why Payton Pritchard is so effective",
+      "names_mentioned": [
+        "Payton Pritchard"
+      ],
+      "excerpt": "he has a knack for always being in the right place at the right time",
+      "quote": "I mean I think he is just a really good basketball player. Whether guys are in, guys are out, you just know what to expect from him. He has a knack for always being in the right place at the right time and always just finding those 50-50 balls, finding those offensive rebounds, and defensively being in the right place at the right time. So he is really good at basketball and he just knows how to play the game.",
+      "verbatim_original_language": "",
+      "start_seconds": 83,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Derrick White on Payton Pritchard: He has a knack for always being in the right place at the right time and finding those 50 50 balls. He is really good at basketball and he just knows how to play the game.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Payton Pritchard"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Derrick White explains why his teammate Payton Pritchard is an effective player during his postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Derrick White",
+      "timestamp": "02:04",
+      "summary_phrase": "Derrick White on Payton Pritchard's growth as a playmaker",
+      "names_mentioned": [
+        "Payton Pritchard"
+      ],
+      "excerpt": "we have given him the ball more, ran some plays for him, allowed him to create",
+      "quote": "I think we have given him the ball more, ran some plays for him, allowed him to create, to playmake, to kind of get into his bag a little bit. It is showing that he is not just a shooter and can do a lot of different things out there.",
+      "verbatim_original_language": "",
+      "start_seconds": 124,
+      "end_seconds": 143,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Derrick White says the Celtics are giving Payton Pritchard more opportunities to create and playmake: It is showing that he is not just a shooter and can do a lot of different things out there.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Payton Pritchard"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Derrick White discusses the expanded role and playmaking growth of Payton Pritchard within the Celtics offense.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Derrick White",
+      "timestamp": "02:33",
+      "summary_phrase": "Derrick White on finding balance in his own aggressiveness",
+      "names_mentioned": [],
+      "excerpt": "trying to find that balance each and every game",
+      "quote": "I always just pride myself on reading the game and just taking what the game tells me to do. There is also times where you just have to make it happen yourself. So trying to find that balance each and every game and obviously got to go on early and I think we had a really good balance throughout the night.",
+      "verbatim_original_language": "",
+      "start_seconds": 153,
+      "end_seconds": 176,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Derrick White on his approach to the game: I always just pride myself on reading the game and taking what the game tells me to do. There are also times where you just have to make it happen yourself.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Derrick White describes his approach to balancing his own aggressiveness with reading the flow of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Derrick White",
+      "timestamp": "03:43",
+      "summary_phrase": "Derrick White on the Celtics' team-wide defensive commitment",
+      "names_mentioned": [],
+      "excerpt": "we have been defending at a high level all year",
+      "quote": "Obviously we have been defending at a high level all year, but I just think that just the collective joy of celebrating everybody's success, you can see it from the bench. And then when your name is called and the opportunity presents itself, they are ready to go. So we got a lot of depth, we got a lot of guys that can do a lot of different things and it is just great to go out there, compete with people that care about you.",
+      "verbatim_original_language": "",
+      "start_seconds": 223,
+      "end_seconds": 256,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Derrick White on the Celtics defensive identity: It is the collective joy of celebrating everybody success. You can see it from the bench. It is just great to go out there and compete with people that care about you.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Derrick White comments on the team's defensive commitment and the depth of the Celtics roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "AqQvPMGA9eg",
+  "url": "https://www.youtube.com/watch?v=AqQvPMGA9eg",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-15T04:12:58Z",
+  "duration_seconds": 287,
+  "processed_at": "2026-12-15T11:27:11Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

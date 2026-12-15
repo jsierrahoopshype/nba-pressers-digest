@@ -1,0 +1,110 @@
+{
+  "video_title": "Devin Booker on mock trade rumors",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Devin Booker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Unidentified speaker",
+        "Devin Booker"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Devin Booker addresses recent trade rumors and team performance",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "I'm going to hold myself accountable first. We just lost seven out of eight games.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "I don't know how often these things reach you, but I've seen a lot of stuff online the last day or two about proposed Devin Booker trades. Given where you're at in your career here, just curious how those things even land with you."
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "That's a good question. I obviously see it. It doesn't do anything to me, to be completely honest. I'm going to hold myself accountable first. We just lost seven out of eight games, so people are going to say something and I realize that's going to start at the top. I realize my name is going to get a lot of traction for people and that's their job at the end of the day. Whatever side you're on, either way it's fine with me. I don't skip any steps when it comes to this game. I've been in it too long and the game's been too good to me and I'm going to continue to do so regardless."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Devin Booker on the recent trade rumors surrounding him: It does not do anything to me. I realize my name is going to get a lot of traction and that is their job at the end of the day.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Devin Booker responds to a reporter asking how he reacts to online trade rumors following the team's recent poor performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Unidentified speaker",
+        "Devin Booker"
+      ],
+      "timestamp": "01:00",
+      "summary_phrase": "Devin Booker reaffirms his commitment to winning a championship",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "I want to win a championship. That's the goal.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Following up my next question, I just assumed that with your max contract it's going to be difficult to trade you anyway. But your preference I assume was to play out your career here and have your numbers go up in the Ring of Honor and that's the way you want it to be. Am I right? I want to win a championship."
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "I want to win a championship. That's the goal. As far as the contract, I see a lot of people talking about that too. I don't know when pocket watching has become an okay thing to do, but I guess that's the world we live in. But like I said, I'm not skipping any steps. The numbers will be what they are, but a ring is the most important thing."
+        }
+      ],
+      "start_seconds": 60,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 6,
+      "social_post": "Devin Booker on his future and trade speculation: I want to win a championship. I do not know when pocket watching has become an okay thing to do, but I guess that is the world we live in.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Devin Booker reiterates his desire to win a championship with the team and addresses public discussion regarding his contract.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "yAjD18bJj-c",
+  "url": "https://www.youtube.com/watch?v=yAjD18bJj-c",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-15T09:36:04Z",
+  "duration_seconds": 108,
+  "processed_at": "2026-12-15T11:25:34Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

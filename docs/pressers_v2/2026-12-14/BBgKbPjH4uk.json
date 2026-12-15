@@ -1,0 +1,172 @@
+{
+  "video_title": "Hawks vs. Suns Postgame Press Conference: Head Coach Quin Snyder",
+  "speakers_seen": [
+    "Quin Snyder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:12",
+      "summary_phrase": "Quin Snyder on defensive execution and rotation breakdowns against Phoenix",
+      "names_mentioned": [],
+      "excerpt": "first things first for us, executing on the defensive end. We were having breakdowns on rotational situations",
+      "quote": "There was 36-30 at one point. Really, first things first for us, executing on the defensive end. We were having breakdowns on rotational situations, things that we've done and I know we can do. We didn't guard the ball.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quin Snyder on the Hawks defensive struggles against the Suns: We were having breakdowns on rotational situations, things that we have done and I know we can do. We did not guard the ball.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Quin Snyder discusses the team's defensive breakdowns and lack of execution during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:40",
+      "summary_phrase": "Quin Snyder on slowing down Devin Booker and team-wide defensive effort",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "Booker got going early, but we started hitting him and had a little bit of success",
+      "quote": "Booker got going early, but we started hitting him and had a little bit of success slowing him down. But it wasn't any one player. It was their team, and we weren't at the level tonight that we needed to be at.",
+      "text_blocks": [],
+      "start_seconds": 40,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Quin Snyder on slowing down Devin Booker: Booker got going early, but we started hitting him and had a little bit of success slowing him down. But it was not any one player. It was their team.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "ATL",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Quin Snyder explains the defensive strategy used to slow down Devin Booker during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Quin Snyder",
+      "timestamp": "01:14",
+      "summary_phrase": "Quin Snyder identifies lack of communication as the primary issue",
+      "names_mentioned": [],
+      "excerpt": "the biggest thing to me that you could feel was just our lack of communication",
+      "quote": "I think maybe the biggest thing to me that you could feel was just our lack of communication. We have to be connected on both ends of the floor to play the way we want to play to be successful.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quin Snyder identifies communication as the primary issue for the Hawks: I think maybe the biggest thing to me that you could feel was just our lack of communication. We have to be connected on both ends of the floor.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder identifies poor communication as the primary reason for the team's struggles on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Quin Snyder",
+      "timestamp": "01:30",
+      "summary_phrase": "Quin Snyder on the impact of road games on team performance",
+      "names_mentioned": [],
+      "excerpt": "your performance and execution can't be that impacted on external things that you can't control",
+      "quote": "You don't go into the game thinking that. If you are feeling that, your performance and execution can't be that impacted on external things that you can't control. Our schedule is our schedule. We need to get our juice back.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quin Snyder on the Hawks needing to find their energy: Our schedule is our schedule. We need to get our juice back.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder addresses whether the team's road schedule is impacting their performance and execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Quin Snyder",
+      "timestamp": "02:07",
+      "summary_phrase": "Quin Snyder credits Phoenix and Frank Vogel for their aggressive play",
+      "names_mentioned": [
+        "Jordan"
+      ],
+      "excerpt": "give Jordan credit for the job that he's done with those guys, keeping them together",
+      "quote": "Phoenix played well. That's the other thing. They made plays to, not just made shots. Give Jordan credit for the job that he's done with those guys, keeping them together. They needed to win. You could feel they were the more urgent team, and I think the more aggressive team.",
+      "text_blocks": [],
+      "start_seconds": 127,
+      "end_seconds": 146,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quin Snyder admits the Suns played with more urgency: You could feel they were the more urgent team, and I think the more aggressive team.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Frank Vogel"
+        ],
+        "teams": [
+          "ATL",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Quin Snyder credits Frank Vogel and the Phoenix Suns for playing with more urgency and aggression.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "BBgKbPjH4uk",
+  "url": "https://www.youtube.com/watch?v=BBgKbPjH4uk",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-15T04:50:43Z",
+  "duration_seconds": 154,
+  "processed_at": "2026-12-15T11:26:30Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

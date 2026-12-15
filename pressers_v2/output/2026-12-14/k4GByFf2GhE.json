@@ -1,0 +1,268 @@
+{
+  "video_title": "Tuomas Iisalo Press Conference | Grizzlies vs. Warriors",
+  "speakers_seen": [
+    "Tuomas Iisalo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "00:06",
+      "summary_phrase": "Cedric Coward's impressive performance in the win against the Warriors",
+      "names_mentioned": [
+        "Cedric Coward"
+      ],
+      "excerpt": "Cedric Coward, what did you make of his performance tonight?",
+      "quote": "Winning performance. Played the whole fourth quarter and got going there early on and like our whole team, but he just kept it up for the whole game and was impressive to watch. Just his touch, all sorts of shots at the rim, from the three, off the dribble, off the catch, in the mid-range. Just the complete package and it's really beautiful to watch it come together.",
+      "verbatim_original_language": "",
+      "start_seconds": 6,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Tuomas Iisalo on Cedric Coward after his 44 point night against the Warriors: He is just the complete package and it is really beautiful to watch it come together.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cedric Coward"
+        ],
+        "teams": [
+          "MEM",
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Tuomas Iisalo discusses Cedric Coward's performance in the victory against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "01:03",
+      "summary_phrase": "The Grizzlies' maturation in beating a high-level Warriors opponent",
+      "names_mentioned": [],
+      "excerpt": "You see that these are championship caliber players that have that pedigree and execute really well.",
+      "quote": "They are a very strong opponent. When we played them earlier in the season, there was a lot of talk that we played a soft schedule and then they rolled out a bunch of wins after this and already against us, when I went back and watched the tape, some of the things they were doing were very, very high level. You see that these are championship caliber players that have that pedigree and execute really well and we did really great in that game to win.",
+      "verbatim_original_language": "",
+      "start_seconds": 63,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo says the Warriors are championship caliber players with pedigree and that the Grizzlies win against them was a high level performance.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo reflects on the Grizzlies' win against the Warriors and the high level of play from the opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "02:26",
+      "summary_phrase": "Cedric Coward's growth into a great player in this league",
+      "names_mentioned": [
+        "Cedric Coward"
+      ],
+      "excerpt": "Cedric is a very talented player and he's on his way to become a really great player.",
+      "quote": "I thought maybe his biggest play was that getting on the passing lane, getting the steal and then getting to the other end. That came at a really important time and it's one thing, Cedric is a very talented player and he's on his way to become a really great player in this league, but that situation, how locked in everybody was and how he was attuned to what was going on on the court and for him to make that play at that point, because he could have just said, okay, I'll take the defensive possession off or rest so I can get my, but none of that. He was very connected on that play, so that's the one that jumps at me right now.",
+      "verbatim_original_language": "",
+      "start_seconds": 146,
+      "end_seconds": 194,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo on Cedric Coward: He is a very talented player and he is on his way to become a really great player in this league.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cedric Coward"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tuomas Iisalo highlights a specific defensive play made by Cedric Coward during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "04:18",
+      "summary_phrase": "Zach Edey's development and impact as a versatile big man",
+      "names_mentioned": [
+        "Zach Edey"
+      ],
+      "excerpt": "He's just an unbelievable player.",
+      "quote": "He's just an unbelievable player. Really. And I say this time and time again, but he just finds a way. Watching the video back from that first game and the same will be watching the game back tonight, him working his way up from the paint into the level of the screen and you can start going through the Curry threes and check out how many times he is involved in those situations. He's just not involved and he at the same time finds a way to get rebounds, protect the rim, but works his way up and this guy we're talking about is 7-5 and in his third year in the league and has played about 100 basketball games in the NBA. So that's really exciting.",
+      "verbatim_original_language": "",
+      "start_seconds": 258,
+      "end_seconds": 307,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo on Zach Edey: This guy is 7-5 and in his third year in the league and has played about 100 basketball games in the NBA. That is really exciting.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach Edey"
+        ],
+        "teams": [
+          "MEM",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo praises the development and versatility of Zach Edey following the win against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "06:17",
+      "summary_phrase": "Isaiah Stewart's energy and leadership impact on the team",
+      "names_mentioned": [
+        "Isaiah Stewart"
+      ],
+      "excerpt": "I feel like with Stew we have somebody that has such a strong ownership.",
+      "quote": "From the beginning, it's not just when he steps into the game, but if you watch our team in the pregame when the starters go out and he huddles everybody up, it's that, it's in the postgame when he's making sure the guys who do the dirty work get appreciation from the group. He's really, you know we always talk about like teams got to have accountability, but I feel like with Stew we have somebody that has such a strong ownership that it rubs off on everybody in the in the group and just that everything, everything is important, we're doing something together and that's really unique.",
+      "verbatim_original_language": "",
+      "start_seconds": 377,
+      "end_seconds": 419,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Tuomas Iisalo on Isaiah Stewart: We have somebody that has such a strong ownership that it rubs off on everybody in the group and just that everything is important.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Isaiah Stewart"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tuomas Iisalo describes the leadership and energy Isaiah Stewart brings to the Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "07:39",
+      "summary_phrase": "Jeremy Grant's role and balance in the Grizzlies' rotation",
+      "names_mentioned": [
+        "Jeremy Grant",
+        "Chris",
+        "Jaylen"
+      ],
+      "excerpt": "He brought a necessary balance for us.",
+      "quote": "That was not the plan, that was not the instructions I got with his minutes, but he had a really good game and I thought he brought a necessary balance for us and this also having him on the court, like we had the luxury of having both Chris and Jaylen guarding Curry down the stretch and Jaylen was doing such a magnificence job there after Chris fouled out and played really well also that it allowed us to put one more shooter into the game and Jeremy just, he plays a very, very simple game, makes the basic reads and really complements the other guys that we have.",
+      "verbatim_original_language": "",
+      "start_seconds": 459,
+      "end_seconds": 501,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo on Jeremy Grant: He plays a very simple game, makes the basic reads and really complements the other guys that we have.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jeremy Grant",
+          "Chris",
+          "Jaylen",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "MEM",
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tuomas Iisalo explains his rotation decisions regarding Jeremy Grant and the defensive strategy against Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "08:42",
+      "summary_phrase": "The Grizzlies' collective approach and individual player contributions",
+      "names_mentioned": [
+        "Ty Jerome",
+        "Cam",
+        "Cedric",
+        "Zach",
+        "Booz"
+      ],
+      "excerpt": "We are more than the sum of the parts.",
+      "quote": "I believe in these guys, you know. If you ask me, they're winners. They're winners and if you look at what the team's been able to accomplish, you know, it's it's it is because we are, you know, as a group, we are more than the sum of the parts and that allows each individual then on different nights to shine. It allows, you know, Ty Jerome to get us off on the on the right foot, you know, with his 45-point game. We have, we have Cam, you know, in certain nights lighting it up. We have Cedric with his career high 44 tonight and we always we always find somebody and that's the that's the beauty of this group and we have so many guys that are that are deserving of that, Zach, Booz, so I hope that the voters take into account, you know, who who actually moves the needle, you know, and not just not just the stat lines and that's that's the best best argument I can make for this group.",
+      "verbatim_original_language": "",
+      "start_seconds": 522,
+      "end_seconds": 590,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Tuomas Iisalo on his team: I hope that the voters take into account who actually moves the needle and not just the stat lines. That is the best argument I can make for this group.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ty Jerome",
+          "Cam",
+          "Cedric Coward",
+          "Zach Edey",
+          "Booz"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tuomas Iisalo discusses the collective strength of his team and individual contributions from various players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "k4GByFf2GhE",
+  "url": "https://www.youtube.com/watch?v=k4GByFf2GhE",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-15T04:17:15Z",
+  "duration_seconds": 606,
+  "processed_at": "2026-12-15T11:27:17Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

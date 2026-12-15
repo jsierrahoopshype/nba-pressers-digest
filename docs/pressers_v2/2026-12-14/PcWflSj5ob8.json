@@ -1,0 +1,145 @@
+{
+  "video_title": "Jaren Jackson Jr. talks with the media after his first game back vs. Timberwolves.",
+  "speakers_seen": [
+    "Jaren Jackson Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jaren Jackson Jr.",
+      "timestamp": "00:04",
+      "summary_phrase": "Jaren Jackson Jr. on returning to play after injury",
+      "names_mentioned": [],
+      "excerpt": "to sit out for an extended period, it's a lot of time on the bench, a lot of time watching.",
+      "quote": "It felt great. To sit out for an extended period, it's a lot of time on the bench, a lot of time watching, but just to be out there and doing anything is a blessing, so I don't take it for granted for sure.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jaren Jackson Jr. on returning to the court after his injury absence: It felt great. To sit out for an extended period is a lot of time watching, but just to be out there and doing anything is a blessing, so I do not take it for granted.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jaren Jackson Jr. discusses his feelings after returning to the court following an extended absence due to injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jaren Jackson Jr.",
+      "timestamp": "01:12",
+      "summary_phrase": "Jaren Jackson Jr. on the team's second-half energy adjustment",
+      "names_mentioned": [],
+      "excerpt": "our energy level, I think we just raised our energy, sped them up a little bit.",
+      "quote": "Probably just our energy level, I think we just raised our energy, sped them up a little bit, just played with more force. Sometimes the game is going to go like that, but our energy was a lot better second half.",
+      "text_blocks": [],
+      "start_seconds": 72,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jaren Jackson Jr. on the Grizzlies second half turnaround: We just raised our energy, sped them up a little bit, and played with more force. Our energy was a lot better in the second half.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Jaren Jackson Jr. explains the team's adjustment in energy level during the second half of the game against the Timberwolves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jaren Jackson Jr.",
+      "timestamp": "02:47",
+      "summary_phrase": "Jaren Jackson Jr. on the passing abilities of Nerk and Jackson",
+      "names_mentioned": [
+        "Nerk",
+        "Jackson"
+      ],
+      "excerpt": "Nerk's one of the best passers in our game, definitely one of the best big passers I've ever played with.",
+      "quote": "They both have some real great skill sets. Nerk's one of the best passers in our game, definitely one of the best big passers I've ever played with. Just his feel for the game is just crazy. And Jackson, his athleticism and getting lob threats and his ability to be above the rim at all times, it just opens up the floor for everybody else.",
+      "text_blocks": [],
+      "start_seconds": 167,
+      "end_seconds": 192,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jaren Jackson Jr. on his teammates: Nerk is one of the best passers in our game, definitely one of the best big passers I have ever played with. His feel for the game is just crazy.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jusuf Nurkic",
+          "Jackson"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaren Jackson Jr. praises the passing skills of Jusuf Nurkic and the athleticism of his teammate Jackson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jaren Jackson Jr.",
+      "timestamp": "03:19",
+      "summary_phrase": "Jaren Jackson Jr. on team chemistry with everyone returning",
+      "names_mentioned": [],
+      "excerpt": "now that we're all back, comes expectations and meeting those, I think that's just the exciting part.",
+      "quote": "It's higher for sure. When you got a bunch of dudes in outfits just chilling, the vibes are a little bit lower just because you want to help, especially the dudes that are out, you want to help, you want to do something, but all you can do is just talk and yell and support. But now that we're all back, comes expectations and meeting those, I think that's just the exciting part, doing stuff that's meaningful.",
+      "text_blocks": [],
+      "start_seconds": 199,
+      "end_seconds": 229,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Jaren Jackson Jr. on the team chemistry now that players are returning: When you have a bunch of dudes in outfits just chilling, the vibes are a little bit lower. Now that we are all back, it comes down to expectations and doing meaningful stuff.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaren Jackson Jr. reflects on the improved team chemistry and higher expectations now that injured players have returned to the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "PcWflSj5ob8",
+  "url": "https://www.youtube.com/watch?v=PcWflSj5ob8",
+  "channel_team": "Utah Jazz",
+  "published": "2026-12-15T05:15:59Z",
+  "duration_seconds": 229,
+  "processed_at": "2026-12-15T11:26:24Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

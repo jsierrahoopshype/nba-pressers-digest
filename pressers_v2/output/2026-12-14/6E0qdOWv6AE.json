@@ -1,0 +1,323 @@
+{
+  "video_title": "LIVE: Pelicans vs. Lakers Postgame Interviews 12/14/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:18",
+      "summary_phrase": "Jamahl Mosley on the impact of turnovers in the loss",
+      "names_mentioned": [],
+      "excerpt": "some really unfortunate turnovers kind of turned the tide and allowed the Lakers to get an advantage",
+      "quote": "It just seemed in the latter stages of the third quarter and the fourth quarter some really unfortunate turnovers kind of turned the tide and allowed the Lakers to get an advantage.",
+      "text_blocks": [],
+      "start_seconds": 258,
+      "end_seconds": 270,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley points to unfortunate turnovers in the third and fourth quarters as the primary reason the momentum shifted in the loss to the Lakers.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the impact of turnovers during the Pelicans loss to the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:27",
+      "summary_phrase": "Jamahl Mosley on the momentum shift from Lakers' three-pointers",
+      "names_mentioned": [
+        "Laravia"
+      ],
+      "excerpt": "those two big threes that Laravia hit, you know, kind of changed the momentum of the game",
+      "quote": "That was a big turning point in the game. Get down, those two big threes that Laravia hit, you know, kind of changed the momentum of the game. One time we got down there, didn't finish. Next time down, got to the basket, got the ball taken from us. He comes down and hits two big threes, and that was a big momentum shift in the game.",
+      "text_blocks": [],
+      "start_seconds": 267,
+      "end_seconds": 293,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley identifies two big threes from Laravia as the major momentum shift that allowed the Lakers to pull away late in the game.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jake LaRavia"
+        ],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains how Jake LaRavia hitting two three-pointers shifted the momentum in favor of the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "AhwLKG44I1I",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:45",
+      "summary_phrase": "Jamahl Mosley on the Lakers' floor spacing and late-game execution",
+      "names_mentioned": [
+        "Kessler"
+      ],
+      "excerpt": "pinned in a couple times with big Kessler and they got some big threes down the stretch",
+      "quote": "Our lines of communication down the stretch, just being able to space the floor the way that they did. Pinned in a couple times with big Kessler and they got some big threes down the stretch.",
+      "text_blocks": [],
+      "start_seconds": 285,
+      "end_seconds": 299,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley cites defensive communication breakdowns and the Lakers ability to space the floor as key factors in the late game loss.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Walker Kessler"
+        ],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley analyzes the defensive communication issues regarding Walker Kessler and the Lakers floor spacing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:57",
+      "summary_phrase": "Jamahl Mosley on the Pelicans' transition game and fast break points",
+      "names_mentioned": [
+        "JJ Redick"
+      ],
+      "excerpt": "we heard pregame that JJ Redick talking about he knew what the travel schedule has been",
+      "quote": "We heard pregame that JJ Redick talking about he knew what the travel schedule has been and tried to run at will. You look at the fast break points and look, you guys are top five in that category and to see 28 to 2, it appeared the game plan worked.",
+      "text_blocks": [],
+      "start_seconds": 297,
+      "end_seconds": 317,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley acknowledges the Pelicans were outmatched in transition, noting the 28 to 2 fast break point deficit against the Lakers.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "JJ Redick"
+        ],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley reacts to Lakers coach JJ Redick implementing a fast-paced game plan against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "05:15",
+      "summary_phrase": "Jamahl Mosley on defensive lapses and transition scoring",
+      "names_mentioned": [],
+      "excerpt": "we got to do a better job of not allowing 62 points in the paint",
+      "quote": "Not an excuse. It's smart by them to get out, throw some different junk defenses out there, trap, press, run around, speed up the floor, speed up the game. But we got to do a better job of not allowing 62 points in the paint and a lot of those coming in transition.",
+      "text_blocks": [],
+      "start_seconds": 315,
+      "end_seconds": 335,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the team must improve defensively after allowing 62 points in the paint, noting the Lakers were smart to speed up the game with junk defenses.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley addresses the defensive lapses and transition points allowed by the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "AhwLKG44I1I",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "05:31",
+      "summary_phrase": "Jamahl Mosley on the team's turnover issues",
+      "names_mentioned": [],
+      "excerpt": "our turnovers, we got to make sure we're taking care of the basketball better",
+      "quote": "Then our turnovers, we got to make sure we're taking care of the basketball better. 17 for 24 points, you're not giving yourself a chance, especially in an eight-point game.",
+      "text_blocks": [],
+      "start_seconds": 331,
+      "end_seconds": 343,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the turnover battle: 17 turnovers leading to 24 points makes it impossible to win an eight point game.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley highlights the negative impact of the team's 17 turnovers on the final score.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "AhwLKG44I1I",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "05:41",
+      "summary_phrase": "Jamahl Mosley on Jalen Green's late-game performance",
+      "names_mentioned": [
+        "Jalen Green"
+      ],
+      "excerpt": "Jalen Green took the game over and gave you an opportunity to win it",
+      "quote": "Jalen Green took the game over and gave you an opportunity to win it and we just got a glimpse of what he is capable of there.",
+      "text_blocks": [],
+      "start_seconds": 341,
+      "end_seconds": 351,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jamahl Mosley praised Jalen Green for his late game performance, saying he took the game over and gave the team an opportunity to win.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Green"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamahl Mosley praises Jalen Green for his late-game performance and potential.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "AhwLKG44I1I",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "05:49",
+      "summary_phrase": "Jamahl Mosley on Jalen Green's late-game decision making",
+      "names_mentioned": [
+        "Jalen Green"
+      ],
+      "excerpt": "being able to milk him down the stretch was big, put the ball in his hands",
+      "quote": "Being able to milk him down the stretch was big, put the ball in his hands. He was able to get downhill, hit some tough ones, made some right plays, got some open looks down the stretch, be able to knock those down. But again, I think our defense down the stretch, we fouled probably before we needed to.",
+      "text_blocks": [],
+      "start_seconds": 349,
+      "end_seconds": 372,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley says the plan was to put the ball in Jalen Green's hands down the stretch, but defensive fouling ultimately hurt the team's chances.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Green"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamahl Mosley evaluates Jalen Green's decision-making and the team's defensive fouling in the final minutes.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "AhwLKG44I1I",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "06:17",
+      "summary_phrase": "Jamahl Mosley on the upcoming five-game homestand",
+      "names_mentioned": [],
+      "excerpt": "excited to get back home in front of our fans",
+      "quote": "Excited to get back home in front of our fans. We got a five-game homestand and we just told those guys in the locker room we have to take care of home with this group being available now who we have ready to go, come out and have a great game against the Knicks.",
+      "text_blocks": [],
+      "start_seconds": 377,
+      "end_seconds": 398,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley says the team is focused on their upcoming five game homestand and taking care of business starting with the Knicks.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley looks ahead to the upcoming five-game homestand starting with a game against the Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "6E0qdOWv6AE",
+  "url": "https://www.youtube.com/watch?v=6E0qdOWv6AE",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-15T05:56:34Z",
+  "duration_seconds": 712,
+  "processed_at": "2026-12-15T11:26:10Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

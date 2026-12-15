@@ -1,0 +1,135 @@
+{
+  "video_title": "Ryan Rollins Postgame Media Availability | 12.14.26",
+  "speakers_seen": [
+    "Ryan Rollins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ryan Rollins",
+      "timestamp": "00:09",
+      "summary_phrase": "Ryan Rollins on the importance of aggressive ball movement",
+      "names_mentioned": [],
+      "excerpt": "when we are aggressive, into the ball, making it hard for them, I think that's our best defense.",
+      "quote": "I think it is just energy and effort. I think for the main part, we were just initiating the contact first for the most part of the game. I think the third quarter got away from us, but when we are aggressive, into the ball, making it hard for them, and just start the offense and get into the rhythm of what the other team wants to do, I think that's our best defense. I think we did that for the first half and the majority of the game.",
+      "text_blocks": [],
+      "start_seconds": 9,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ryan Rollins says the Bucks are at their best defensively when they are aggressive and initiating contact first",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins discusses the team's defensive effort and energy levels during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ryan Rollins",
+      "timestamp": "00:44",
+      "summary_phrase": "Ryan Rollins on the Bucks' defensive challenges against active teams",
+      "names_mentioned": [],
+      "excerpt": "they are just an active team, they try to play the passing lanes very well.",
+      "quote": "They are just an active team, they try to play the passing lanes very well. So, when we drive, they are helping out. It is a big team, too. I think everybody in the starting five was 6'7\" and above, so that helps. They are just an active team on defense, they look for steals more than they play solid defense.",
+      "text_blocks": [],
+      "start_seconds": 44,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ryan Rollins on facing an active defense: They look for steals more than they play solid defense",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins describes the defensive challenges posed by the opposing team's active playstyle.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ryan Rollins",
+      "timestamp": "01:02",
+      "summary_phrase": "Ryan Rollins on the importance of team playmaking",
+      "names_mentioned": [],
+      "excerpt": "when we move the ball, we get down in the paint, just playmaking, that is our best offense.",
+      "quote": "I think it starts with us three, but I think it is a whole trickle-down effect for the whole team. When we move the ball, we get down in the paint, just playmaking, that is our best offense. Our shots there, we shoot that, just kicking out and making the easy play. Somebody is open and we are getting off it. I think when we do that, that is our best offense.",
+      "text_blocks": [],
+      "start_seconds": 62,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ryan Rollins says the Bucks offense is at its best when they move the ball and make the easy play",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins explains the importance of ball movement and playmaking for the team's offensive success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ryan Rollins",
+      "timestamp": "01:41",
+      "summary_phrase": "Ryan Rollins on the late-game ejection incident",
+      "names_mentioned": [
+        "PGA"
+      ],
+      "excerpt": "he was trying to be over-aggressive, trying to like push me over and shove through me.",
+      "quote": "He was trying to be over-aggressive, trying to like push me over and shove through me and I just wasn't having it and it turned into what it turned into. So, it is what it is.",
+      "text_blocks": [],
+      "start_seconds": 101,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Ryan Rollins on his late game ejection: He was trying to be over aggressive and push me over and I just was not having it",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins addresses an altercation that occurred during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "iM8ISVqZ1pw",
+  "url": "https://www.youtube.com/watch?v=iM8ISVqZ1pw",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-15T04:03:59Z",
+  "duration_seconds": 128,
+  "processed_at": "2026-12-15T11:27:20Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

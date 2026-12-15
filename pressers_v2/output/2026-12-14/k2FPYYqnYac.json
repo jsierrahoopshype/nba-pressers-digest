@@ -1,0 +1,153 @@
+{
+  "video_title": "Taylor Jenkins Postgame Press Conference | 12.14.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:17",
+      "summary_phrase": "Taylor Jenkins on Milwaukee's defensive lapses and third-quarter struggles",
+      "names_mentioned": [],
+      "excerpt": "can't give up a 40 ball in a quarter and think you're going to have a really good chance to win",
+      "quote": "I think I was encouraged to see how we started the game defensively, starting with a 20-point quarter, held them under 50, but then we just let a dud in the third quarter. Turnovers, some sloppy play on the offensive side, got them out and going, they turned us over. We had some trying to play in a crowd at the rim and I'm making the pass, but then we just weren't connected on the defensive side. Can't give up a 40 ball in a quarter and think you're going to have a really good chance to win and we dug ourselves a hole there.",
+      "verbatim_original_language": "",
+      "start_seconds": 17,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says the Bucks defensive lapses and a 40 point third quarter were the difference in tonight's loss. He noted that the team simply was not connected on the defensive side after a strong start.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the defensive lapses and offensive struggles during the third quarter of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:40",
+      "summary_phrase": "Taylor Jenkins on the offensive chemistry between Braden and Tyler",
+      "names_mentioned": [
+        "Braden",
+        "Tyler"
+      ],
+      "excerpt": "Braden's ability to play in open space and attack and collapse, we were playing that way",
+      "quote": "When we got to next actions, we were able to touch the paint and you know, they're scrambled around, gambling, trying to turn you over, that's what their MO is as a defense. Thought our guys did a good job, Braden in particular, getting downhill. I think Tyler had four assists in the first quarter. Braden's ability to play in open space and attack and collapse, we were playing that way. Whether we're playing big or small or whatever three guards, like what I saw in that group, we got to continue to build on that team-wide, that's our style of play.",
+      "verbatim_original_language": "",
+      "start_seconds": 100,
+      "end_seconds": 139,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins praised the offensive chemistry between Braden and Tyler tonight, noting that Braden's ability to get downhill and collapse the defense is a key part of the team's style of play.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Braden",
+          "Tyler"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Taylor Jenkins comments on the offensive chemistry and playmaking between Braden and Tyler.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "02:39",
+      "summary_phrase": "Taylor Jenkins on Braden's physical play and continued growth",
+      "names_mentioned": [
+        "Braden"
+      ],
+      "excerpt": "I continue to want him in his what, 24 minutes even more and more and more",
+      "quote": "I thought he played with some good physicality throughout the game. There were moments where he could have been even more physical. He's dynamic with the ball in his hands, rejecting, playing the open space like I said. He's keep coming at you. I continue to want him in his what, 24 minutes even more and more and more. Thought he shot the ball with confidence, get six rebounds, four assists, his willingness to go get defensive rebounds when sometimes we are playing smaller lineups to ignite our offense. He's still continuing to find his flow as our lineups are changing.",
+      "verbatim_original_language": "",
+      "start_seconds": 159,
+      "end_seconds": 198,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins wants to see more from Braden as he continues to grow. He highlighted Braden's physicality and willingness to crash the boards to ignite the offense while playing in smaller lineups.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Braden"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins evaluates the physical play and overall performance of Braden during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "04:08",
+      "summary_phrase": "Taylor Jenkins on the decision to start Caris and use Pete as backup five",
+      "names_mentioned": [
+        "Caris",
+        "Pete"
+      ],
+      "excerpt": "went with the decision to bring Pete off the bench just so that we could have two bigs",
+      "quote": "Just went with the decision to bring Pete off the bench just so that we could have two bigs. Sometimes we get in some foul trouble and that kind of throws the game plan, the script off a little bit. But Caris plays with pop, spirit and energy. I know he only just made one shot, but he just plays the right way, he's a ball mover, he's a communicator out there, he's competing his tail off. Great opportunity for him, got to see him in that role do some good things and go back and watch the film and see if that's something that we need if we got guys out for any period of time.",
+      "verbatim_original_language": "",
+      "start_seconds": 248,
+      "end_seconds": 293,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins explains the decision to move Pete to the bench and start Caris, citing the need for two bigs to manage foul trouble and the energy Caris brings to the floor as a communicator.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caris",
+          "Pete"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Taylor Jenkins explains the rotation change to start Caris and move Pete to a backup center role.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "k2FPYYqnYac",
+  "url": "https://www.youtube.com/watch?v=k2FPYYqnYac",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-15T03:53:03Z",
+  "duration_seconds": 296,
+  "processed_at": "2026-12-15T11:27:30Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

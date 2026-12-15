@@ -1,0 +1,150 @@
+{
+  "video_title": "“We Got A Lot Of Fire Power.” | Bones Hyland Postgame Sound | 12.14.26",
+  "speakers_seen": [
+    "Bones Hyland",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:15",
+      "summary_phrase": "Bones Hyland on his work ethic and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "I work hard every single day. I work to exhaustion in the summertime and just showing for me.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "The same thing working for you tonight that's been working for a while. What have you been seeing out there?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "Just the work. I work hard every single day. I work to exhaustion in the summertime and just showing for me. So, continue to do that. My teammates find me in the flow of the offense, and I just pick my spots and get going from there."
+        }
+      ],
+      "start_seconds": 15,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Bones Hyland on his recent performance: I work hard every single day. I work to exhaustion in the summertime and it is just showing for me.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland discusses his personal work ethic and how his teammates facilitate his scoring during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:35",
+      "summary_phrase": "Bones Hyland on the Timberwolves' second-half urgency",
+      "names_mentioned": [],
+      "excerpt": "I think our urgency and I think that's a spot where we have to grow up at.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What do you think fell off in that second half?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "I think our urgency and I think that's a spot where we have to grow up at, coming out of the halftime and keeping the foot on the gas. I think that's where we got to grow up at."
+        }
+      ],
+      "start_seconds": 35,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Bones Hyland says the Timberwolves need to grow up when it comes to second half urgency: I think that is a spot where we have to grow up at, coming out of the halftime and keeping the foot on the gas.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland reflects on the team's lack of urgency during the second half and the need for the group to mature.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bones Hyland",
+      "speakers": [
+        "Unidentified reporter",
+        "Bones Hyland"
+      ],
+      "timestamp": "00:49",
+      "summary_phrase": "Bones Hyland on Timberwolves' roster depth and potential",
+      "names_mentioned": [
+        "Anthony Edwards",
+        "Dante",
+        "TJ"
+      ],
+      "excerpt": "We got a lot of fire power. We got 13, 14 guys that can go in and change the dynamic.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You get a little more back, the idea of, you know, Ant, Dante, like even TJ, guys getting back into the lineup. What do you feel like when you think of what this team could be at full strength?"
+        },
+        {
+          "speaker": "Bones Hyland",
+          "text": "Man, I don't even know, man. It's scary, honestly. We got a lot of fire power. We got 13, 14 guys that can go in and change the dynamic of a whole game. So, yeah, I can't wait to see it for sure."
+        }
+      ],
+      "start_seconds": 49,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Bones Hyland on the Timberwolves at full strength: It is scary, honestly. We got a lot of fire power. We got 13, 14 guys that can go in and change the dynamic of a whole game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Anthony Edwards",
+          "Dante DiVincenzo",
+          "TJ Warren"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Bones Hyland expresses excitement about the team's potential and depth once injured players return to the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "-magn1zSxmk",
+  "url": "https://www.youtube.com/watch?v=-magn1zSxmk",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-15T05:37:03Z",
+  "duration_seconds": 86,
+  "processed_at": "2026-12-15T11:26:07Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}

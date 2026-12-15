@@ -1,0 +1,125 @@
+{
+  "video_title": "“He [LaMelo] Helps Us Out A Lot.\" | Jaden McDaniels Postgame Sound | 12.14.26",
+  "speakers_seen": [
+    "Jaden McDaniels"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "00:04",
+      "summary_phrase": "Jaden McDaniels on the impact of LaMelo Ball's return",
+      "names_mentioned": [
+        "LaMelo Ball"
+      ],
+      "excerpt": "It is really exciting. When other teams got to respect him, it helps us out a lot.",
+      "quote": "It is really exciting. When other teams got to respect him, it helps us out a lot, just him being out there.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 12,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jaden McDaniels on the return of LaMelo Ball: It is really exciting. When other teams have to respect him, it helps us out a lot just him being out there.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "MIN",
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaden McDaniels discusses the impact of LaMelo Ball returning to the lineup after a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "00:31",
+      "summary_phrase": "McDaniels praises the team's depth and versatility during injuries",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "It just shows how versatile we are, how deep of a team we are.",
+      "quote": "It just shows how versatile we are, how deep of a team we are, and the credit goes out to whoever is next up. They are always working on their game, even when they are out the rotation. It shows why, like how you see Zion Williamson came in 25 last game, and someone is always affecting the game.",
+      "text_blocks": [],
+      "start_seconds": 31,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jaden McDaniels credits the depth of the roster for staying ready: It shows how versatile we are and how deep of a team we are. The credit goes to whoever is next up.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "MIN",
+          "NOP"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Jaden McDaniels comments on the team's depth and versatility while referencing Zion Williamson's recent performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "01:27",
+      "summary_phrase": "McDaniels identifies defensive intensity as the cause of second-half struggles",
+      "names_mentioned": [
+        "Keonte George"
+      ],
+      "excerpt": "Dropped our intensity on defense, and that gave Keonte George a couple easy drives.",
+      "quote": "Dropped our intensity on defense, and that gave Keonte George a couple easy drives that we shouldn't have allowed. It is just the defensive intensity and game plan mistakes.",
+      "text_blocks": [],
+      "start_seconds": 87,
+      "end_seconds": 98,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jaden McDaniels points to defensive lapses for the second half struggles: Dropped our intensity on defense and that gave Keonte George a couple easy drives that we should not have allowed.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Keyonte George"
+        ],
+        "teams": [
+          "MIN",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels explains the defensive lapses that allowed Keyonte George to score during the second half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "dtf4ZnsPyrY",
+  "url": "https://www.youtube.com/watch?v=dtf4ZnsPyrY",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-15T06:18:02Z",
+  "duration_seconds": 109,
+  "processed_at": "2026-12-15T11:25:56Z",
+  "run_id": "2026-12-15T1124Z-14utc",
+  "is_one_off": false
+}
