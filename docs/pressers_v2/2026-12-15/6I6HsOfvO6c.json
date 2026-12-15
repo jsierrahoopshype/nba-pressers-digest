@@ -1,0 +1,217 @@
+{
+  "video_title": "Rick Carlisle, Tyrese Haliburton and Kelly Oubre Jr. Practice Media Availability",
+  "speakers_seen": [
+    "Rick Carlisle",
+    "Tyrese Haliburton",
+    "Kelly Oubre Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:04",
+      "summary_phrase": "Rick Carlisle denies Jenny Boucek as a candidate for the Fever head coaching job",
+      "names_mentioned": [
+        "Jenny Boucek"
+      ],
+      "excerpt": "Jenny's name's come up a lot as a possible candidate for the Fever job. She will not be.",
+      "quote": "Jenny's name's come up a lot as a possible candidate for the Fever job. She will not be a candidate for the Fever job. She's in the NBA. She would be a great candidate for NBA teams to talk to about head coaching positions in the NBA.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Rick Carlisle confirms Jenny Boucek will not be a candidate for the Indiana Fever head coaching job but adds she would be a great candidate for NBA teams to talk to about head coaching positions.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jenny Boucek"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Rick Carlisle addresses rumors regarding Jenny Boucek as a candidate for the Indiana Fever head coaching position.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "02:20",
+      "summary_phrase": "Rick Carlisle praises T.J. McConnell's work ethic and unique athletic ability",
+      "names_mentioned": [
+        "T.J. McConnell",
+        "Pele"
+      ],
+      "excerpt": "He's an amazing athlete and he puts incredible amount of work in every day.",
+      "quote": "He's an amazing athlete and he puts incredible amount of work in every day. It's interesting, I watched a documentary a few years ago where Pele was featured and he talked about how he studied martial arts to learn how to fall because there's a lot of maneuvers in soccer where you hit the ground. I don't think T.J. McConnell is a martial arts person, but he has learned that when he does hit the floor, how to do it so that he can absorb the fall and get right back up. He's a very unique player.",
+      "text_blocks": [],
+      "start_seconds": 140,
+      "end_seconds": 177,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Rick Carlisle compares TJ McConnell to Pele when discussing his unique ability to hit the floor and get right back up. He calls McConnell a very unique player.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "T.J. McConnell"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rick Carlisle discusses the unique athletic ability and work ethic of T.J. McConnell.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "06:44",
+      "summary_phrase": "Tyrese Haliburton discusses his calf injury and cautious return to play",
+      "names_mentioned": [],
+      "excerpt": "I thought I'd feel better going into game day and prepared to play that game.",
+      "quote": "I thought I'd feel better going into game day and prepared to play that game, and that afternoon did not feel like I could play. So, obviously taking a cautious approach with that being my bad leg and my calf, and obviously having an experience with that being sore previously. So, just kind of approach it the right way because there's no point to trying to push through that at game 25. I want to feel good as best I can.",
+      "text_blocks": [],
+      "start_seconds": 404,
+      "end_seconds": 435,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "Tyrese Haliburton explains his cautious approach to his calf injury saying there is no point in trying to push through it at game 25. He wants to feel as good as he can.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tyrese Haliburton explains his decision to sit out due to calf soreness to ensure a cautious recovery.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyrese Haliburton",
+      "timestamp": "09:53",
+      "summary_phrase": "Tyrese Haliburton on his relationship with Stephen Curry",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "Steph is a guy who I've been able to grow an awesome relationship with from the Olympics.",
+      "quote": "Steph is a guy who I've been able to grow an awesome relationship with from the Olympics and we talk pretty often. We actually talked on the phone the day after the Miami game. I was like, man, I had a good game, I can't wait to get to social media, this is going to be my day, and it all was Steph Curry. So I called him and yelled at him about that.",
+      "text_blocks": [],
+      "start_seconds": 593,
+      "end_seconds": 621,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 9,
+      "social_post": "Tyrese Haliburton jokes about calling Steph Curry to yell at him after Curry stole his social media moment following a big game. The two have grown an awesome relationship since the Olympics.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "IND",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Tyrese Haliburton shares details about his friendship with Stephen Curry and their recent phone conversation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kelly Oubre Jr.",
+      "timestamp": "14:13",
+      "summary_phrase": "Kelly Oubre Jr. reflects on Steph Curry's humility and character",
+      "names_mentioned": [
+        "Steph Curry"
+      ],
+      "excerpt": "The humility that he displays of somebody at his stature is pretty big time.",
+      "quote": "He's a great person, a great human being. Obviously, what he does on the basketball court is exceptional, but the humility that he displays of somebody at his stature is pretty big time. You don't really see that a lot. And it kind of makes sense, he does so well in the basketball court, but he treats people with love and respect. So I think the universe pays the respect back to him.",
+      "text_blocks": [],
+      "start_seconds": 853,
+      "end_seconds": 881,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Kelly Oubre Jr reflects on the humility of Steph Curry saying it is big time to see someone of his stature treat people with love and respect.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "PHI",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Kelly Oubre Jr. reflects on the character and humility of his former teammate Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kelly Oubre Jr.",
+      "timestamp": "16:05",
+      "summary_phrase": "Kelly Oubre Jr. on the adversity he faced during his time with the Warriors",
+      "names_mentioned": [],
+      "excerpt": "It was a lot of adversity, I'm not even going to lie to you.",
+      "quote": "It was a lot of adversity, I'm not even going to lie to you. But to be able to get through that, to be able to still do life and come out on top, I think it taught me a lot of resilience. It taught me that I'm just a blip in time and things go on, but I have to continue to just improve myself and be better.",
+      "text_blocks": [],
+      "start_seconds": 965,
+      "end_seconds": 992,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Kelly Oubre Jr opens up about his time with the Warriors saying it was a lot of adversity but it taught him resilience and the importance of continuing to improve himself.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Kelly Oubre Jr. discusses the personal growth and resilience he developed while playing for the Golden State Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "6I6HsOfvO6c",
+  "url": "https://www.youtube.com/watch?v=6I6HsOfvO6c",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-12-15T19:43:24Z",
+  "duration_seconds": 1085,
+  "processed_at": "2026-12-15T20:25:10Z",
+  "run_id": "2026-12-15-overnight",
+  "is_one_off": false
+}

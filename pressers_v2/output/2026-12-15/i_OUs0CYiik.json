@@ -1,0 +1,126 @@
+{
+  "video_title": "Will Hardy talks about finding consistency and being accountable vs. Timberwolves",
+  "speakers_seen": [
+    "Will Hardy"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Will Hardy",
+      "timestamp": "00:00",
+      "summary_phrase": "Will Hardy on the need for consistent competitiveness and accountability",
+      "names_mentioned": [],
+      "excerpt": "We've got to find a consistency of competitiveness, execution. It's everybody, take accountability.",
+      "quote": "If it mattered to us in the first half the way it mattered to us in the second half, the game would have been a different story. We've got to find a consistency of competitiveness, execution. It's everybody, take accountability. That's the end of the story. There's technical things all over the place, that's fine, it has nothing to do with being a competitor. I thought the team was outstanding in the second half.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Will Hardy says the Jazz need to find a consistency of competitiveness and accountability, noting that the game would have been a different story if the team played with the same urgency in the first half as they did in the second.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Will Hardy discusses the need for consistent competitiveness and accountability following the team's performance against the Timberwolves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Will Hardy",
+      "speakers": [
+        "Unidentified reporter",
+        "Will Hardy"
+      ],
+      "timestamp": "00:30",
+      "summary_phrase": "Will Hardy explains technical basketball issues versus competitive mindset",
+      "names_mentioned": [],
+      "excerpt": "There's the nuance of basketball that we can nitpick all day, but this is a human sport.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What do you mean by technical things all over the place?"
+        },
+        {
+          "speaker": "Will Hardy",
+          "text": "Coverages, play call, this pick and roll read, throw it there instead of there. There's the nuance of basketball that we can nitpick all day, but this is a human sport. Need to be a competitor. That's how you win in the NBA. That's how you have a sustainable ability to win in this league is just being able to show up every night and say, it doesn't matter if I make or miss, it doesn't matter if I make a perfect read or not. The essence of being a competitor is the most important thing."
+        }
+      ],
+      "start_seconds": 30,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Will Hardy says while there are technical nuances to basketball, the essence of being a competitor is the most important thing for sustainable winning in the NBA.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy clarifies his comments regarding technical basketball execution versus the importance of a competitive mindset.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Will Hardy",
+      "timestamp": "01:35",
+      "summary_phrase": "Will Hardy praises Jackson Hayes's activity and impact on the game",
+      "names_mentioned": [
+        "Jackson Hayes",
+        "Nurk"
+      ],
+      "excerpt": "I thought his activity both sides of the ball, a couple big blocks, obviously the plays.",
+      "quote": "I thought his activity both sides of the ball, a couple big blocks, obviously the plays, catching it in the pocket, playing downhill towards the rim, lob threat. You know, I thought the tempo was faster on some of the plays in transition. Obviously he and Nurk give us very different looks and tonight it just felt like Jackson was a better option as we were going down the stretch.",
+      "verbatim_original_language": "",
+      "start_seconds": 95,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Will Hardy explains why he went with Jaxson Hayes down the stretch, citing his activity on both sides of the ball, transition tempo, and his role as a lob threat.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaxson Hayes",
+          "Jusuf Nurkic"
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Will Hardy explains his decision to play Jaxson Hayes over Jusuf Nurkic down the stretch due to his activity and impact.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "i_OUs0CYiik",
+  "url": "https://www.youtube.com/watch?v=i_OUs0CYiik",
+  "channel_team": "Utah Jazz",
+  "published": "2026-12-15T16:58:18Z",
+  "duration_seconds": 124,
+  "processed_at": "2026-12-15T20:24:57Z",
+  "run_id": "2026-12-15-overnight",
+  "is_one_off": false
+}

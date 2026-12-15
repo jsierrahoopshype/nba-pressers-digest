@@ -411,12 +411,6 @@
    "run_id": "2026-12-07T0151Z-20utc",
    "slot_date": "2026-12-06"
   },
-  "7pPIIZSg5mo": {
-   "at": "2026-12-01T17:30:23Z",
-   "quote": "i got a little layup and did a little shimmy i just figured i d pay a homage to my younger self and that s where the celebration came from",
-   "run_id": "2026-12-01-overnight",
-   "slot_date": "2026-12-01"
-  },
   "7vkWbj1i0wk": {
    "at": "2026-12-03T16:38:03Z",
    "quote": "disappointed we re disappointed that we weren t able to come out here with the win tonight but we competed at a high level and just lost our shooters and credited to da silva and bane and those guys t",
@@ -1505,12 +1499,6 @@
    "run_id": "2026-12-09-overnight",
    "slot_date": "2026-12-09"
   },
-  "UrbwQLHgLo8": {
-   "at": "2026-12-01T17:30:23Z",
-   "quote": "i think just utilizing the time to get back to the basics as a team get some good practices with all our heads under one roof and getting on the same page with a lot of stuff i think just utilizing th",
-   "run_id": "2026-12-01-overnight",
-   "slot_date": "2026-12-01"
-  },
   "VBVbFSDdoLY": {
    "at": "2026-12-02T12:30:35Z",
    "quote": "obviously i am just super grateful that we have him here in a miami heat uniform i have really enjoyed this early part of the season and competing and trying to figure this all out he is playing at an",
@@ -1817,12 +1805,6 @@
    "quote": "obviously it s still season so you can t do too much but today we had an extended practice it was good to get some practice time in with the guys and shore up a few things",
    "run_id": "2026-12-07-overnight",
    "slot_date": "2026-12-07"
-  },
-  "acxYyNg8SCc": {
-   "at": "2026-12-01T17:30:23Z",
-   "quote": "look at your percentage let s put your percentage up you re gonna say we re bricklayers we can t shoot when you re one of the worst shooters in the history of the game you re not even good enough to b",
-   "run_id": "2026-12-01-overnight",
-   "slot_date": "2026-12-01"
   },
   "agN3WOe0EIg": {
    "at": "2026-12-05T18:09:15Z",
@@ -2439,12 +2421,6 @@
    "run_id": "2026-12-04-overnight",
    "slot_date": "2026-12-04"
   },
-  "nim3zCrToP0": {
-   "at": "2026-12-01T17:30:23Z",
-   "quote": "when you study the rebuilds and what it takes we spend a lot of time on net rating we asked to be in more competitive basketball games i think through the first 20 we ve probably done that in 12 of th",
-   "run_id": "2026-12-01-overnight",
-   "slot_date": "2026-12-01"
-  },
   "nlyHXa9z6CU": {
    "at": "2026-12-15T11:27:50Z",
    "quote": "just right ankle spring it looked like they just stepped on the back of him as he was trying to go for a rebound",
@@ -3021,5 +2997,38 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "6I6HsOfvO6c": {
+   "channel": "Indiana Pacers",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-15",
+   "is_one_off": false,
+   "queued_at": "2026-12-15T20:25:10Z",
+   "run_id": "2026-12-15-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-15",
+   "speaker": "Rick Carlisle",
+   "title": "Rick Carlisle, Tyrese Haliburton and Kelly Oubre Jr. Practice Media Availability",
+   "top_quote": "Jenny's name's come up a lot as a possible candidate for the Fever job. She will not be a candidate for the Fever job. She's in the NBA. She would be a great candidate for NBA teams to talk to about head coaching positions in the NBA.",
+   "video_id": "6I6HsOfvO6c"
+  },
+  "i_OUs0CYiik": {
+   "channel": "Utah Jazz",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-15",
+   "is_one_off": false,
+   "queued_at": "2026-12-15T20:25:10Z",
+   "run_id": "2026-12-15-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-15",
+   "speaker": "Will Hardy",
+   "title": "Will Hardy talks about finding consistency and being accountable vs. Timberwolves",
+   "top_quote": "If it mattered to us in the first half the way it mattered to us in the second half, the game would have been a different story. We've got to find a consistency of competitiveness, execution. It's everybody, take accountability. That's the end of the story. There's technical things all over the place, that's fine, it has nothing to do with being a competitor. I thought the team was outstanding in the second half.",
+   "video_id": "i_OUs0CYiik"
+  }
+ }
 }
