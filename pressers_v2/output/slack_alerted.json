@@ -327,6 +327,12 @@
    "run_id": "2026-12-15T1124Z-14utc",
    "slot_date": "2026-12-14"
   },
+  "6I6HsOfvO6c": {
+   "at": "2026-12-15T20:25:10Z",
+   "quote": "jenny s name s come up a lot as a possible candidate for the fever job she will not be a candidate for the fever job she s in the nba she would be a great candidate for nba teams to talk to about head",
+   "run_id": "2026-12-15-overnight",
+   "slot_date": "2026-12-15"
+  },
   "6JvTGUOVeTg": {
    "at": "2026-12-10T05:04:02Z",
    "quote": "it s bad if your team doesn t care and doesn t talk to each other and now it s also bad when they do care in the most consequential game that they ve had because there s money on the line and they re ",
@@ -2166,6 +2172,12 @@
    "run_id": "2026-12-15T1124Z-14utc",
    "slot_date": "2026-12-14"
   },
+  "i_OUs0CYiik": {
+   "at": "2026-12-15T20:25:10Z",
+   "quote": "if it mattered to us in the first half the way it mattered to us in the second half the game would have been a different story we ve got to find a consistency of competitiveness execution it s everybo",
+   "run_id": "2026-12-15-overnight",
+   "slot_date": "2026-12-15"
+  },
   "ianRhwvGIOE": {
    "at": "2026-12-03T20:35:17Z",
    "quote": "it was fun it has been a minute since i had to go against him and you know reminded me how physical he can be but yeah it was fun",
@@ -2997,38 +3009,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "6I6HsOfvO6c": {
-   "channel": "Indiana Pacers",
-   "clip_count": 6,
-   "content_type": "presser",
-   "date": "2026-12-15",
-   "is_one_off": false,
-   "queued_at": "2026-12-15T20:25:10Z",
-   "run_id": "2026-12-15-overnight",
-   "run_slot": "overnight",
-   "single_speaker": false,
-   "slot_date": "2026-12-15",
-   "speaker": "Rick Carlisle",
-   "title": "Rick Carlisle, Tyrese Haliburton and Kelly Oubre Jr. Practice Media Availability",
-   "top_quote": "Jenny's name's come up a lot as a possible candidate for the Fever job. She will not be a candidate for the Fever job. She's in the NBA. She would be a great candidate for NBA teams to talk to about head coaching positions in the NBA.",
-   "video_id": "6I6HsOfvO6c"
-  },
-  "i_OUs0CYiik": {
-   "channel": "Utah Jazz",
-   "clip_count": 3,
-   "content_type": "presser",
-   "date": "2026-12-15",
-   "is_one_off": false,
-   "queued_at": "2026-12-15T20:25:10Z",
-   "run_id": "2026-12-15-overnight",
-   "run_slot": "overnight",
-   "single_speaker": true,
-   "slot_date": "2026-12-15",
-   "speaker": "Will Hardy",
-   "title": "Will Hardy talks about finding consistency and being accountable vs. Timberwolves",
-   "top_quote": "If it mattered to us in the first half the way it mattered to us in the second half, the game would have been a different story. We've got to find a consistency of competitiveness, execution. It's everybody, take accountability. That's the end of the story. There's technical things all over the place, that's fine, it has nothing to do with being a competitor. I thought the team was outstanding in the second half.",
-   "video_id": "i_OUs0CYiik"
-  }
- }
+ "pending": {}
 }
