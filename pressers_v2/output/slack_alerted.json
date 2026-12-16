@@ -3045,5 +3045,22 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "_jMWLC-qs5g": {
+   "channel": "Portland Trail Blazers",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-16",
+   "is_one_off": false,
+   "queued_at": "2026-12-16T07:50:31Z",
+   "run_id": "2026-12-16-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-16",
+   "speaker": "Micah Nori",
+   "title": "Micah Nori Postgame Interview | Portland Trail Blazers 111, Denver Nuggets 120 | Dec. 15, 2026",
+   "top_quote": "We sub. We sub. Guys can't play 48 minutes. I mean, we're up 15 to 8, to your point, Sean. We sub, they go 16 to 31.",
+   "video_id": "_jMWLC-qs5g"
+  }
+ }
 }

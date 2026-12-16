@@ -1,0 +1,218 @@
+{
+  "video_title": "Micah Nori Postgame Interview | Portland Trail Blazers 111, Denver Nuggets 120 | Dec. 15, 2026",
+  "speakers_seen": [
+    "Micah Nori"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Nori",
+      "timestamp": "00:12",
+      "summary_phrase": "Micah Nori on the Trail Blazers' bench performance issues",
+      "names_mentioned": [],
+      "excerpt": "We sub. Guys can't play 48 minutes.",
+      "quote": "We sub. We sub. Guys can't play 48 minutes. I mean, we're up 15 to 8, to your point, Sean. We sub, they go 16 to 31.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Micah Nori on the bench struggles after a lead change: We sub and they go 16 to 31. Guys cannot play 48 minutes.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Micah Nori discusses the negative impact of bench substitutions on the team's momentum during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Nori",
+      "timestamp": "00:37",
+      "summary_phrase": "Micah Nori on the on-court incident and player reactions",
+      "names_mentioned": [
+        "Ja"
+      ],
+      "excerpt": "Ja felt that he was kicked, and then on the review they weren't allowed to go back.",
+      "quote": "When things get out of hand earlier and things get a little bit out of control, then players take matters into their own hands to try to. I think that Ja felt that he was kicked, and then on the review they weren't allowed to go back far enough to see the kick. And then I think that kind of led to the overspill, and both guys were ejected, and to me, I think that should be the end of it, quite honestly.",
+      "text_blocks": [],
+      "start_seconds": 37,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Micah Nori on the on court incident: I think Ja felt he was kicked and the review could not go back far enough to see it. That led to the overspill and both guys were ejected.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ja Morant"
+        ],
+        "teams": [
+          "POR",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Micah Nori explains his perspective on an on-court incident involving Ja Morant that led to player ejections.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Nori",
+      "timestamp": "01:21",
+      "summary_phrase": "Micah Nori on the need for better defensive intensity",
+      "names_mentioned": [
+        "Beasley",
+        "DeMar DeRozan"
+      ],
+      "excerpt": "We just have to find the energy and just quite honestly just the intestinal fortitude to compete.",
+      "quote": "We just have to find the energy and just quite honestly just the intestinal fortitude to compete and don't just feel for the game. I thought that we were a little passive with our, you know, passed up some shots. And then defensively, that starting group, quite honestly, we implored them to set the tone defensively and they did. And then when we subbed, you know, Beasley, couple of soft threes, we're just down the floor, no urgency to close out, shoot around two threes. DeMar DeRozan lines up a three, then we go for a shot fake on DeMar DeRozan, the same movie he's been doing for 17 years that we know, stay down, and you know, we have length on him and we foul him and give him an and-one.",
+      "text_blocks": [],
+      "start_seconds": 81,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Micah Nori on defensive lapses: We go for a shot fake on DeMar DeRozan, the same movie he has been doing for 17 years that we know. Stay down.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Malik Beasley",
+          "DeMar DeRozan"
+        ],
+        "teams": [
+          "POR",
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Micah Nori critiques the defensive intensity and specific errors made by his players against DeMar DeRozan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Micah Nori",
+      "timestamp": "02:10",
+      "summary_phrase": "Micah Nori on DeMar DeRozan's first-half performance",
+      "names_mentioned": [
+        "DeMar DeRozan"
+      ],
+      "excerpt": "DeMar DeRozan has 17 points in the first half.",
+      "quote": "DeMar DeRozan has 17 points in the first half. Didn't score in the second half, but he shoots, he goes six free throws in the first half and 17 points off the bench, five for six. And I'm not blaming the bench, but I'm just you want to know, I'm just going to tell you the truth. We subbed and our bench was outscored at one time, I think it was what, 31 to 7 at half.",
+      "text_blocks": [],
+      "start_seconds": 130,
+      "end_seconds": 160,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Micah Nori on the bench performance: I am not blaming the bench, but I am just going to tell you the truth. We subbed and our bench was outscored 31 to 7 at half.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "DeMar DeRozan"
+        ],
+        "teams": [
+          "POR",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Micah Nori analyzes DeMar DeRozan's first-half scoring performance and the bench's struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Micah Nori",
+      "timestamp": "02:43",
+      "summary_phrase": "Micah Nori on poor shooting from Scoot Henderson and others",
+      "names_mentioned": [
+        "Scoot Henderson",
+        "Robert"
+      ],
+      "excerpt": "Scoot's been really good of late, really, really good and he goes three for 11.",
+      "quote": "We miss some shots. I mean, Scoot, God bless, Scoot's been really good of late, really, really good and he goes three for 11, two for seven from three. City's one for four, one of three, he's a minus 15 in 24 minutes. And Robert, he's O for four. So, I mean, they just had a tough time and I don't care about the shot making or missing, quite honestly. What I care about is the the defensive end and then the fouling and then again, that's where the that's where the game happens.",
+      "text_blocks": [],
+      "start_seconds": 163,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Micah Nori on the team shooting struggles: I do not care about the shot making or missing. What I care about is the defensive end and the fouling.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scoot Henderson"
+        ],
+        "teams": [
+          "POR",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Micah Nori addresses the poor shooting performance of Scoot Henderson and others while emphasizing defensive concerns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Micah Nori",
+      "timestamp": "03:13",
+      "summary_phrase": "Micah Nori on the impact of excessive fouling",
+      "names_mentioned": [],
+      "excerpt": "When you foul and you give them 42 free throws, 31 of which I think were in the second half.",
+      "quote": "When you foul and you give them 42 free throws, 31 of which I think were in the second half, it's hard to come back in games because you can't sustain a run. In other words, you know, the 8-0 runs, the 10-2 runs. When you foul, then those guys are shooting free throws and we get into the penalty at 9:35 in the third quarter. So now every little touch foul, every little bump is two free throws. So it's really hard when you're down to to come back.",
+      "text_blocks": [],
+      "start_seconds": 193,
+      "end_seconds": 222,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Micah Nori on the impact of free throws: When you give them 42 free throws, 31 of which were in the second half, it is hard to come back because you cannot sustain a run.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Micah Nori explains how excessive fouling throughout the second half prevented the team from mounting a comeback.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "_jMWLC-qs5g",
+  "url": "https://www.youtube.com/watch?v=_jMWLC-qs5g",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-16T07:20:10Z",
+  "duration_seconds": 222,
+  "processed_at": "2026-12-16T07:50:31Z",
+  "run_id": "2026-12-16-overnight",
+  "is_one_off": false
+}
