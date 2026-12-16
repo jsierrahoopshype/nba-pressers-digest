@@ -1,0 +1,182 @@
+{
+  "video_title": "EXCLUSIVE: John Ourand Breaks Lakers vs Charter Dispute, Joins Sedano & Kap",
+  "speakers_seen": [
+    "Jorge Sedano",
+    "John Ourand"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "John Ourand",
+      "timestamp": "00:00",
+      "summary_phrase": "Charter Communications' financial dispute over Lakers' regional sports network deal",
+      "names_mentioned": [],
+      "excerpt": "the 200 million that they have been getting from Charter, unless there's a court that says Charter has to pay them, they're not going to make nearly that amount from any of the future scenarios.",
+      "quote": "The basic point here is that the 200 million that they have been getting from Charter, unless there's a court that says Charter has to pay them, they're not going to make nearly that amount from any of the future scenarios.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 16,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "John Ourand explains the Lakers Charter dispute, noting the team is unlikely to recoup their current 200 million dollar annual deal in future scenarios unless a court intervenes.",
+      "team": "ESPN LA"
+    },
+    {
+      "rank": 2,
+      "speaker": "John Ourand",
+      "timestamp": "01:18",
+      "summary_phrase": "Lakers' regional sports deal and the team's pending ownership change",
+      "names_mentioned": [],
+      "excerpt": "the Lakers franchise is in the process of being sold for 12.5 billion dollars.",
+      "quote": "The timing of this is speculation, but what Charter saw is the Lakers franchise is in the process of being sold for 12.5 billion dollars. They see all this money around the franchise and they're stuck underwater with a regional sports deal that still goes into the 2030s and they're just losing money on it. This was the timing to get it out. Why it's mid-season, this has never happened before in any major sport, so I think that you can really tie it to the change of ownership that's going to become official over the next couple of weeks.",
+      "text_blocks": [],
+      "start_seconds": 78,
+      "end_seconds": 116,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "John Ourand suggests the timing of the Lakers Charter dispute is tied to the pending 12.5 billion dollar franchise sale, noting this mid-season conflict is unprecedented in major sports.",
+      "team": "ESPN LA"
+    },
+    {
+      "rank": 3,
+      "speaker": "John Ourand",
+      "timestamp": "02:13",
+      "speakers": [
+        "Jorge Sedano",
+        "John Ourand"
+      ],
+      "summary_phrase": "Financial instability of regional sports networks and the Lakers' deal",
+      "names_mentioned": [],
+      "excerpt": "200 million dollars is the highest in terms of the Lakers are making right now per year.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Jorge Sedano",
+          "text": "How underwater are they in this deal?"
+        },
+        {
+          "speaker": "John Ourand",
+          "text": "The exact numbers I don't have, but 200 million dollars is the highest in terms of the Lakers are making right now per year. That's the highest by far in the NBA. You can see over another big market team, the Knicks, MSG is owned by Dolan as well, so it's sort of giving money across the table to each other, but they had to renew their deal because MSG was just underwater and losing money on that as well. They're losing subscribers, they're losing revenue, and Diamond Sports, which had regional sports networks across the country, had to just close up shop. It's not good to be a regional sports network right now."
+        }
+      ],
+      "start_seconds": 133,
+      "end_seconds": 180,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "The regional sports network business is in trouble. John Ourand points out that the Lakers 200 million dollar deal is the highest in the NBA, but the broader market is collapsing as subscribers and revenue decline.",
+      "team": "ESPN LA"
+    },
+    {
+      "rank": 4,
+      "speaker": "John Ourand",
+      "timestamp": "03:44",
+      "summary_phrase": "Legal options for the Lakers in the Charter dispute",
+      "names_mentioned": [
+        "Josh Kushner",
+        "Bob Iger",
+        "Michael Bair"
+      ],
+      "excerpt": "the recourse is that they can either take over the rights and then try to resell them elsewhere.",
+      "quote": "The recourse is that they can either take over the rights and then try to resell them elsewhere. There's almost no chance that anybody's going to step up and say, okay, we'll pay you 200 million for it. And the other recourse is a long court fight, and the courts are going to decide whether or not Charter has the right. Charter believes it has the right to take its RSN and go bankrupt and then nobody gets anything. The Lakers believe that Charter can't do that. Charter is a big cable operator that owns cable systems across the country and makes a ton of money and they think that it's backed by Charter. Charter doesn't believe that it is, and that's something that a court of law is going to decide.",
+      "text_blocks": [],
+      "start_seconds": 224,
+      "end_seconds": 275,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "The Lakers Charter dispute is headed for a legal battle. John Ourand says the courts must decide if Charter can take its RSN bankrupt or if the parent company is liable for the current contract.",
+      "team": "ESPN LA"
+    },
+    {
+      "rank": 5,
+      "speaker": "John Ourand",
+      "timestamp": "04:49",
+      "summary_phrase": "Lakers' Charter dispute as a negotiating tactic",
+      "names_mentioned": [],
+      "excerpt": "the Lakers will tell you that this is an elaborate negotiating tactic.",
+      "quote": "The Lakers will tell you that this is an elaborate negotiating tactic. It does have a look and feel and smell of an elaborate negotiating tactic to say, look, we can't afford 200, we have to make it more digestible. What Charter will tell you is that for the past year, they've been trying to sell the regional sports network. They haven't found any bidders that are willing to step in with the current contracts that they have and that they could make money by closing it. I've covered these types of things before and this does feel like a negotiating ploy and it does feel like leverage.",
+      "text_blocks": [],
+      "start_seconds": 289,
+      "end_seconds": 331,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Is the Lakers Charter dispute just a negotiating tactic? John Ourand says it has the look and feel of leverage to make the current 200 million dollar deal more digestible for the cable operator.",
+      "team": "ESPN LA"
+    },
+    {
+      "rank": 6,
+      "speaker": "John Ourand",
+      "timestamp": "05:52",
+      "summary_phrase": "Potential personal conflict between John Malone and Bob Iger",
+      "names_mentioned": [
+        "John Malone",
+        "Bob Iger"
+      ],
+      "excerpt": "when Bob Iger was running Disney, they had some big battles with Charter and there was some bad blood.",
+      "quote": "I know, having covered John Malone since the early 1990s, that I wouldn't put it past him. I have no knowledge that that would come into play at all, but when Bob Iger was running Disney, they had some big battles with Charter and there was some bad blood. Does it play a factor in this? I wouldn't be surprised, but none of my reporting suggests that.",
+      "text_blocks": [],
+      "start_seconds": 352,
+      "end_seconds": 378,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Could bad blood between John Malone and Bob Iger be fueling the Lakers Charter dispute? John Ourand says he would not be surprised, though he has no direct reporting to confirm it.",
+      "team": "ESPN LA"
+    },
+    {
+      "rank": 7,
+      "speaker": "John Ourand",
+      "timestamp": "07:12",
+      "summary_phrase": "Lakers' awareness of potential Charter deal issues",
+      "names_mentioned": [
+        "Bob Iger",
+        "Josh Kushner"
+      ],
+      "excerpt": "I have sources to say that they were completely aware that this was something that might happen.",
+      "quote": "I have sources to say that they were completely aware that this was something that might happen. Again, a year ago, news broke that Charter hired a bank, they hired the Raine Group, to try to find a buyer for the RSN. So anybody buying the team would certainly know that the RSN was in a precarious position. And then as a final point, Iger comes from the media business. He sees that ESPN went from a distribution of about 100 million homes 10 years ago to in about 54 million now. That's happening across the business and it's certainly happening even worse with the regional sports networks. So he was under no illusions that the local sports rights are in a healthy place with the Charter RSN.",
+      "text_blocks": [],
+      "start_seconds": 432,
+      "end_seconds": 481,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "John Ourand notes that the Lakers were aware of the precarious position of their RSN, as Charter had been trying to find a buyer for the network for over a year.",
+      "team": "ESPN LA"
+    },
+    {
+      "rank": 8,
+      "speaker": "John Ourand",
+      "timestamp": "08:38",
+      "summary_phrase": "Potential future distribution models for the Lakers",
+      "names_mentioned": [
+        "Adam Silver"
+      ],
+      "excerpt": "Adam Silver has been wanting to aggregate all of these local rights into one big package.",
+      "quote": "One option is that Adam Silver has been wanting to aggregate all of these local rights into one big package that it would then take to the market. You have companies like ESPN, which has an app that they're trying to gain subscribers to. You have companies like Amazon, which really like the idea of owning all these local rights. You have a company like The Zone that's out there that is increasingly trying to get a hold of the local rights, willing to pay a lot of money for these rights. And that if you include the local LA Lakers in those rights, it makes that package even better for the league. So that's one option there. Another option is that you do a deal with a The Zone or an ESPN or just the Lakers themselves just for the local rights that would be both streaming and maybe some over the air with it.",
+      "text_blocks": [],
+      "start_seconds": 518,
+      "end_seconds": 578,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "What comes next for Lakers local broadcasts? John Ourand highlights potential future models including an Adam Silver led league-wide package or direct deals with streaming platforms like Amazon or DAZN.",
+      "team": "ESPN LA"
+    }
+  ],
+  "content_type": "oneoff",
+  "content_type_source": "yt-quotes one-off",
+  "source": "hoopshype-yt-quotes",
+  "format": "ytq-1",
+  "video_id": "WfhWrPZhqQI",
+  "url": "https://www.youtube.com/watch?v=WfhWrPZhqQI",
+  "channel_team": "ESPN LA",
+  "published": "2026-12-15T17:33:24Z",
+  "duration_seconds": 747,
+  "processed_at": "2026-12-16T09:33:47Z",
+  "run_id": "2026-12-16-overnight",
+  "is_one_off": true
+}

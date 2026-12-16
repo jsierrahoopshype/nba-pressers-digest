@@ -1,0 +1,113 @@
+{
+  "video_title": "Ja Morant speaks on fight with Nikola Jokic & Jokic shocked he was ejected 👀",
+  "speakers_seen": [
+    "Nikola Jokic",
+    "Ja Morant",
+    "Michael Malone"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Nikola Jokic",
+      "timestamp": "00:14",
+      "summary_phrase": "Nikola Jokic questions the reasoning behind his ejection",
+      "names_mentioned": [],
+      "excerpt": "I just want to know why I'm ejected. I only know what I did to get ejected.",
+      "quote": "I'm not going to talk. I just want to know why I'm ejected. I only know what I did to get ejected. That's what I want to know.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 5,
+      "social_post": "Nikola Jokic on his ejection: I just want to know why I am ejected. I only know what I did to get ejected. That is what I want to know.",
+      "team": "Chaz NBA"
+    },
+    {
+      "rank": 2,
+      "speaker": "Nikola Jokic",
+      "timestamp": "00:21",
+      "summary_phrase": "Nikola Jokic on the increased physicality of the game",
+      "names_mentioned": [],
+      "excerpt": "It's part of the game we need to adjust and we need to embrace it.",
+      "quote": "Yeah, but you know, it's part of the game we need to adjust and we need to embrace it and we did.",
+      "text_blocks": [],
+      "start_seconds": 21,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Nikola Jokic on the physicality of the game: It is part of the game we need to adjust and we need to embrace it and we did.",
+      "team": "Chaz NBA"
+    },
+    {
+      "rank": 3,
+      "speaker": "Ja Morant",
+      "timestamp": "00:43",
+      "summary_phrase": "Ja Morant explains the physical altercation with Nikola Jokic",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "We got tangled up. He tried to snatch me over and I just grabbed his ass back.",
+      "quote": "We got tangled up. He tried to snatch me over and I just grabbed his ass back. Then he tried to grab me by the back of my head like I'm his son or something. Simple.",
+      "text_blocks": [],
+      "start_seconds": 43,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 9,
+      "social_post": "Ja Morant on his altercation with Nikola Jokic: He tried to snatch me over and I just grabbed his ass back. Then he tried to grab me by the back of my head like I am his son or something.",
+      "team": "Chaz NBA"
+    },
+    {
+      "rank": 4,
+      "speaker": "Ja Morant",
+      "timestamp": "01:27",
+      "summary_phrase": "Ja Morant disputes the nature of the screen set by Nikola Jokic",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "I asked him why he kicked. He said you set a weird back screen.",
+      "quote": "I asked him why he kicked. He said you set a weird back screen. I'm like I wasn't trying to hurt him. I was telling him that fall motion he did wasn't a natural motion. The refs were trying to make it a little extra but yeah.",
+      "text_blocks": [],
+      "start_seconds": 87,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Ja Morant says he told Nikola Jokic that his fall motion was not natural: I asked him why he kicked. He said you set a weird back screen. I am like I was not trying to hurt him.",
+      "team": "Chaz NBA"
+    },
+    {
+      "rank": 5,
+      "speaker": "Michael Malone",
+      "timestamp": "01:48",
+      "summary_phrase": "Michael Malone criticizes the officiating regarding Nikola Jokic's ejection",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "Their staff was trying to help out, they also put him in a compromise position to get hit.",
+      "quote": "They said they thought the altercation included both guys. Looking at it, watching it just a second ago, I think their staff was trying to help out, they also put him in a compromise position to get hit, which bothers me. They said they weren't trying to do anything wrong, just the way that it ended up that way. You trust that crew and they're going to make their own decision. When the replay goes to the league, it'll be interesting to see what they decide.",
+      "text_blocks": [],
+      "start_seconds": 108,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 4,
+      "social_post": "Michael Malone on the Jokic ejection: I think their staff was trying to help out, they also put him in a compromise position to get hit, which bothers me.",
+      "team": "Chaz NBA"
+    }
+  ],
+  "content_type": "oneoff",
+  "content_type_source": "yt-quotes one-off",
+  "source": "hoopshype-yt-quotes",
+  "format": "ytq-1",
+  "video_id": "VceBxVYn2PY",
+  "url": "https://www.youtube.com/watch?v=VceBxVYn2PY",
+  "channel_team": "Chaz NBA",
+  "published": "2026-12-16T08:41:23Z",
+  "duration_seconds": 178,
+  "processed_at": "2026-12-16T09:33:38Z",
+  "run_id": "2026-12-16-overnight",
+  "is_one_off": true
+}

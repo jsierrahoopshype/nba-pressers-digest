@@ -1,5 +1,7 @@
 # NBA Pressers — 2026-12-16
 
+[One-offs](oneoffs.md)
+
 # Best of the best
 
 **1. Nikola Jokic — "I only know about like what I did to get ejected. That's all I want to know." — Nikola Jokic on his ejection from the game** [04:12](https://www.youtube.com/watch?v=NVukVzFsdrM&t=252s)

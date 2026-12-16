@@ -1,0 +1,50 @@
+{
+  "video_title": "LaMelo Ball Tells Kendrick Perkins He's \"Happy As Hell\" in Minnesota 🙏",
+  "speakers_seen": [
+    "Kendrick Perkins",
+    "LaMelo Ball"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kendrick Perkins",
+      "speakers": [
+        "Kendrick Perkins",
+        "LaMelo Ball"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Kendrick Perkins discusses the Timberwolves' team chemistry and joy",
+      "names_mentioned": [],
+      "excerpt": "the thing that pops out is the word joy",
+      "text_blocks": [
+        {
+          "speaker": "Kendrick Perkins",
+          "text": "I'm watching the Timberwolves, bro. I'm watching y'all, and the thing that pops out is the word joy."
+        },
+        {
+          "speaker": "LaMelo Ball",
+          "text": "You breathing, you well. I mean, I'm actually happy as hell. I feel blessed. I know what people go through in this world. There's so much that happen, so it's just like, I don't take nothing for granted."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 17,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Kendrick Perkins says the thing that pops out when watching the Timberwolves is the word joy. He adds that he is happy as hell and does not take anything for granted.",
+      "team": "Ball Facts"
+    }
+  ],
+  "content_type": "oneoff",
+  "content_type_source": "yt-quotes one-off",
+  "source": "hoopshype-yt-quotes",
+  "format": "ytq-1",
+  "video_id": "mkCW1BR6Eio",
+  "url": "https://www.youtube.com/watch?v=mkCW1BR6Eio",
+  "channel_team": "Ball Facts",
+  "published": "2026-12-16T01:06:00Z",
+  "duration_seconds": 17,
+  "processed_at": "2026-12-16T09:33:41Z",
+  "run_id": "2026-12-16-overnight",
+  "is_one_off": true
+}
