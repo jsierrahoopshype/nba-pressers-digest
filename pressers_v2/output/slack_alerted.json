@@ -218,6 +218,12 @@
    "run_id": "2026-12-11-overnight",
    "slot_date": "2026-12-11"
   },
+  "3Xc0CJyTXZY": {
+   "at": "2026-12-16T06:59:12Z",
+   "quote": "obviously we keep our stuff in house but just supporting victor and he s dealing with some personal things and he gave us some great minutes and got wounded last game so nice that he can rest up a lit",
+   "run_id": "2026-12-16T0657Z-14utc",
+   "slot_date": "2026-12-15"
+  },
   "3i7T8XKrvEc": {
    "at": "2026-12-04T22:01:29Z",
    "quote": "i mean this kid is great obviously you know you can see the maturity but i think you know the poise the poise on the court i said it time and time again obviously he s the future of this organization ",
@@ -543,6 +549,12 @@
    "run_id": "2026-12-15T1124Z-14utc",
    "slot_date": "2026-12-14"
   },
+  "B0M6pHZbXms": {
+   "at": "2026-12-16T06:59:12Z",
+   "quote": "i thought they made the big plays at the end and we didn t pretty simple joel embiid had nine straight there kind of sealed it we didn t get good looks down at the end there they played great defense ",
+   "run_id": "2026-12-16T0657Z-14utc",
+   "slot_date": "2026-12-15"
+  },
   "B5-_NZMkXmM": {
    "at": "2026-12-03T16:38:03Z",
    "quote": "the second half i thought our disposition to play tougher to play more together to compete regardless of what took place was really strong we didn t even start the second half the way we wanted to but",
@@ -800,6 +812,12 @@
    "quote": "me and some of the guys are talking about it it feels like college again just four days off before games so it s weird legs feel really good i was dunking today so legs feel energized and ready to go ",
    "run_id": "2026-12-06T0140Z-20utc",
    "slot_date": "2026-12-05"
+  },
+  "GqTgzI7ynJk": {
+   "at": "2026-12-16T06:59:12Z",
+   "quote": "four teams could want anthony davis the washington wizards say he s not going anywhere for now jake fisher and mark stein of the stein line report that the hawks raptors and warriors are all intereste",
+   "run_id": "2026-12-16T0657Z-14utc",
+   "slot_date": "2026-12-15"
   },
   "H1DqFtYDT3Y": {
    "at": "2026-12-03T16:38:03Z",
@@ -1378,6 +1396,12 @@
    "quote": "i threw him in there and i made a comment i said dave joerger s tenure in sacramento was a little different we all agree he s a wonderful coach but he had some personal stuff going on it s not even i ",
    "run_id": "2026-12-10T0500Z-14utc",
    "slot_date": "2026-12-09"
+  },
+  "T13yQh1o5_w": {
+   "at": "2026-12-16T06:59:12Z",
+   "quote": "i thought it was just really well execution in a lot of different phases tonight was just a really fun game because of the competitiveness required because there s just a lot of new with the combinati",
+   "run_id": "2026-12-16T0657Z-14utc",
+   "slot_date": "2026-12-15"
   },
   "T5gxPXco2W0": {
    "at": "2026-12-15T15:01:58Z",
@@ -2263,6 +2287,12 @@
    "run_id": "2026-12-15T1124Z-14utc",
    "slot_date": "2026-12-14"
   },
+  "k3gFvaHwmGQ": {
+   "at": "2026-12-16T06:59:12Z",
+   "quote": "of course growing up with a father that played professionally and seeing how a lot of the young kids looked up to him now young kids are looking up to you what does that mean to you and what does it m",
+   "run_id": "2026-12-16T0657Z-14utc",
+   "slot_date": "2026-12-15"
+  },
   "k4GByFf2GhE": {
    "at": "2026-12-15T11:27:50Z",
    "quote": "winning performance played the whole fourth quarter and got going there early on and like our whole team but he just kept it up for the whole game and was impressive to watch just his touch all sorts ",
@@ -2383,6 +2413,12 @@
    "quote": "it s the hardest part of the league because you develop relationships with these guys i always said jalen came in his intention was right he wanted to learn he wanted to make it work we simply just co",
    "run_id": "2026-12-03T1632Z-14utc",
    "slot_date": "2026-12-03"
+  },
+  "m4azLMwhwcM": {
+   "at": "2026-12-16T06:59:12Z",
+   "quote": "so they offer us some solutions some situations over the game and we chose the right answer at the end it was like we had to figure it out throughout the game but we made the right choices this is one",
+   "run_id": "2026-12-16T0657Z-14utc",
+   "slot_date": "2026-12-15"
   },
   "m4oSrXSDY7A": {
    "at": "2026-12-02T16:07:08Z",
@@ -3009,102 +3045,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "3Xc0CJyTXZY": {
-   "channel": "San Antonio Spurs",
-   "clip_count": 5,
-   "content_type": "presser",
-   "date": "2026-12-15",
-   "is_one_off": false,
-   "queued_at": "2026-12-16T06:59:12Z",
-   "run_id": "2026-12-16T0657Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-15",
-   "speaker": "Mitch Johnson",
-   "title": "Mitch Johnson on Back-To-Back Road Games and Managing Player Time",
-   "top_quote": "Obviously we keep our stuff in-house, but just supporting Victor and he's dealing with some personal things and he gave us some great minutes and got wounded last game. So nice that he can rest up a little bit tonight hopefully and get better, but yeah, just supporting him right now.",
-   "video_id": "3Xc0CJyTXZY"
-  },
-  "B0M6pHZbXms": {
-   "channel": "Cleveland Cavaliers",
-   "clip_count": 7,
-   "content_type": "presser",
-   "date": "2026-12-15",
-   "is_one_off": false,
-   "queued_at": "2026-12-16T06:59:12Z",
-   "run_id": "2026-12-16T0657Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-15",
-   "speaker": "Kenny Atkinson",
-   "title": "Cavs vs Spurs | Kenny Atkinson Post Game | 12.15.2026",
-   "top_quote": "I thought they made the big plays at the end, and we didn't. Pretty simple. Joel Embiid had nine straight there, kind of sealed it. We didn't get good looks down at the end there. They played great defense, we could have executed better.",
-   "video_id": "B0M6pHZbXms"
-  },
-  "GqTgzI7ynJk": {
-   "channel": "HoopsHype",
-   "clip_count": 7,
-   "content_type": "presser",
-   "date": "2026-12-15",
-   "is_one_off": false,
-   "queued_at": "2026-12-16T06:59:12Z",
-   "run_id": "2026-12-16T0657Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-15",
-   "speaker": "",
-   "title": "Hawks, Pistons, Raptors, Warriors Interested In Anthony Davis",
-   "top_quote": "Four teams could want Anthony Davis. The Washington Wizards say he's not going anywhere for now. Jake Fisher and Mark Stein of the Stein Line report that the Hawks, Raptors, and Warriors are all interested if Washington makes him available. Ian Begley of SNY added the Pistons. Right now, Washington is not engaging in trade talks, but the Wizards are 9-17, they've already fired their coach, and Anthony Davis may opt out for a max deal via free agency.",
-   "video_id": "GqTgzI7ynJk"
-  },
-  "T13yQh1o5_w": {
-   "channel": "San Antonio Spurs",
-   "clip_count": 7,
-   "content_type": "presser",
-   "date": "2026-12-15",
-   "is_one_off": false,
-   "queued_at": "2026-12-16T06:59:12Z",
-   "run_id": "2026-12-16T0657Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-15",
-   "speaker": "Mitch Johnson",
-   "title": "Mitch Johnson on Spurs Competitive Nature and Showing Out for Big Road Win",
-   "top_quote": "I thought it was just really well execution in a lot of different phases. Tonight was just a really fun game because of the competitiveness required because there's just a lot of new with the combinations and what we're asking. I thought it was one of our best games just in terms of our responses and reactions to whatever happened on the previous play in terms of short memory and just moving on to the next play. It was a fun game to be a part of.",
-   "video_id": "T13yQh1o5_w"
-  },
-  "k3gFvaHwmGQ": {
-   "channel": "Houston Rockets",
-   "clip_count": 5,
-   "content_type": "presser",
-   "date": "2026-12-15",
-   "is_one_off": false,
-   "queued_at": "2026-12-16T06:59:12Z",
-   "run_id": "2026-12-16T0657Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-15",
-   "speaker": "Jabari Smith",
-   "title": "Houston Rockets Jabari Smith talks giving back and bowling",
-   "top_quote": "Of course growing up with a father that played professionally and seeing how a lot of the young kids looked up to him, now young kids are looking up to you. What does that mean to you and what does it mean to be able to give back every single year? It means a lot. I saw my dad always find a way to get back to kids and interacting with kids, whether it's at the gym, grocery store, or wherever it is. It's just cool to give kids that special moment, no matter how their day been going, how their life going. So I always appreciate these moments and I have the ability to do this, so it feels good.",
-   "video_id": "k3gFvaHwmGQ"
-  },
-  "m4azLMwhwcM": {
-   "channel": "San Antonio Spurs",
-   "clip_count": 6,
-   "content_type": "presser",
-   "date": "2026-12-15",
-   "is_one_off": false,
-   "queued_at": "2026-12-16T06:59:12Z",
-   "run_id": "2026-12-16T0657Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-15",
-   "speaker": "Victor Wembanyama",
-   "title": "Victor Wembanyama on Team Improving Every Day and Having Fun Together",
-   "top_quote": "So they offer us some solutions, some situations over the game, and we chose the right answer at the end. It was like we had to figure it out throughout the game, but we made the right choices. This is one of the things we improved the most.",
-   "video_id": "m4azLMwhwcM"
-  }
- }
+ "pending": {}
 }
