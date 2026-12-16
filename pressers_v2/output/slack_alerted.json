@@ -19,6 +19,12 @@
    "run_id": "2026-12-15T1458Z-20utc",
    "slot_date": "2026-12-14"
   },
+  "-ilwd9ZoBlg": {
+   "at": "2026-12-16T22:12:04Z",
+   "quote": "i think just making shots early and then it allowed me to get a longer leash just staying in the game and playing my game and catching rhythm",
+   "run_id": "2026-12-16T2210Z-14utc",
+   "slot_date": "2026-12-16"
+  },
   "-kPuFAPFejw": {
    "at": "2026-12-13T05:39:30Z",
    "quote": "what was your reaction when you first heard this deal that the nets have made my first reaction was oh lord i have about 15 minutes to turn this around my second reaction was i fully expected i knew t",
@@ -252,6 +258,12 @@
    "quote": "i don t want you to take this the wrong way but it actually gets me nervous a little bit because i feel that the other guys lessen their aggression across the board and not an aggressive meaning just ",
    "run_id": "2026-12-08-overnight",
    "slot_date": "2026-12-08"
+  },
+  "59qdSF5dtgI": {
+   "at": "2026-12-16T22:12:04Z",
+   "quote": "there s a very good chance we re seeing the end of an era potentially in denver with the nuggets because from my understanding there s only one untouchable on this roster that s nikola jokic that s wh",
+   "run_id": "2026-12-16T2210Z-14utc",
+   "slot_date": "2026-12-16"
   },
   "5AMvn8YmUgE": {
    "at": "2026-12-03T16:38:03Z",
@@ -1570,6 +1582,12 @@
    "run_id": "2026-12-03T1632Z-14utc",
    "slot_date": "2026-12-03"
   },
+  "XK3gkibsfDg": {
+   "at": "2026-12-16T22:12:04Z",
+   "quote": "being 7 3 he s very skilled and he s able to make plays so it s huge for us it s great to have him on the team obviously we know he s a rookie but he s been doing great and it s fun to see his evoluti",
+   "run_id": "2026-12-16T2210Z-14utc",
+   "slot_date": "2026-12-16"
+  },
   "XYSSzO4habU": {
    "at": "2026-12-04T22:01:29Z",
    "quote": "i rolled my ankle pretty early on this season in the philadelphia game i sprained it i think it was in maybe the second quarter or second half i continued to play through it it was feeling good but kn",
@@ -1840,6 +1858,12 @@
    "run_id": "2026-12-07T0151Z-20utc",
    "slot_date": "2026-12-06"
   },
+  "eFtbmiOBAxA": {
+   "at": "2026-12-16T22:12:04Z",
+   "quote": "the sixers have gone from being one of the east s best teams to not they get beat in orlando they ve lost a back to back home and home with orlando now by a combined 51 points which is especially not ",
+   "run_id": "2026-12-16T2210Z-14utc",
+   "slot_date": "2026-12-16"
+  },
   "ePyvUmiwzXI": {
    "at": "2026-12-03T16:38:03Z",
    "quote": "i just try to get advantage of the teams that do well i try use my speed and explosiveness against him yeah and just stick to the game plan defensively and offensively try to crash the board as much a",
@@ -1899,6 +1923,12 @@
    "quote": "that first quarter was big for us first and third holding them to 17 and 24 it kind of gave us the cushion that we needed obviously bobby gave us that unbelievable run and it was a collective effort a",
    "run_id": "2026-12-13T0536Z-14utc",
    "slot_date": "2026-12-12"
+  },
+  "fqed3gpLN6I": {
+   "at": "2026-12-16T22:12:04Z",
+   "quote": "for me it started with baseball i played baseball early on that was my main sport from probably six until thirteen it was my first love i was really good at it something that i worked at but living in",
+   "run_id": "2026-12-16T2210Z-14utc",
+   "slot_date": "2026-12-16"
   },
   "fycORsqI_Z0": {
    "at": "2026-12-10T05:04:02Z",
@@ -2820,83 +2850,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "-ilwd9ZoBlg": {
-   "channel": "Milwaukee Bucks",
-   "clip_count": 5,
-   "content_type": "presser",
-   "date": "2026-12-16",
-   "is_one_off": false,
-   "queued_at": "2026-12-16T22:12:04Z",
-   "run_id": "2026-12-16T2210Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-16",
-   "speaker": "Ryan Rollins",
-   "title": "Ryan Rollins Shootaround Media Availability | 12.16.26",
-   "top_quote": "I think just making shots early and then it allowed me to get a longer leash. Just staying in the game and playing my game and catching rhythm.",
-   "video_id": "-ilwd9ZoBlg"
-  },
-  "59qdSF5dtgI": {
-   "channel": "Game Theory Podcast w/ Sam Vecenie",
-   "clip_count": 12,
-   "content_type": "oneoff",
-   "date": "2026-12-16",
-   "is_one_off": true,
-   "queued_at": "2026-12-16T22:12:04Z",
-   "run_id": "2026-12-16T2210Z-14utc",
-   "run_slot": "14utc",
-   "slot_date": "2026-12-16",
-   "speaker": "Sam Vecenie",
-   "title": "Nuggets' \"End of an Era?\" Murray Trade Rumors? | Wemby's Laughable Dominance",
-   "top_quote": "There's a very good chance we're seeing the end of an era potentially in Denver with the Nuggets, because from my understanding there's only one untouchable on this roster, that's Nikola Jokic. That's what the Nuggets, I'm told, have made clear around the league, and that includes someone like Jamal Murray. You hear his name potentially being talked about around teams, but listen, the sky-high price that would be for Jamal Murray, the way he's played this year and an All-Star, All-NBA caliber level, they would obviously not want to trade a Jamal Murray. But you look at this roster, you look at the other names like Aaron Gordon, Cam Johnson, there's other players on that bench. They're the only team in the NBA in the second apron, so getting out of that second apron for a team that right now is playing in the play-in tournament potentially could be a priority.",
-   "video_id": "59qdSF5dtgI"
-  },
-  "XK3gkibsfDg": {
-   "channel": "Oklahoma City Thunder",
-   "clip_count": 6,
-   "content_type": "presser",
-   "date": "2026-12-16",
-   "is_one_off": false,
-   "queued_at": "2026-12-16T22:12:04Z",
-   "run_id": "2026-12-16T2210Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-16",
-   "speaker": "Ajay",
-   "title": "Shootaround Media Availability with Ajay & Jaylin Williams | December 16, 2026 | OKC Thunder",
-   "top_quote": "Being 7'3\", he's very skilled and he's able to make plays, so it's huge for us. It's great to have him on the team. Obviously we know he's a rookie but he's been doing great and it's fun to see his evolution.",
-   "video_id": "XK3gkibsfDg"
-  },
-  "eFtbmiOBAxA": {
-   "channel": "NBA on ESPN",
-   "clip_count": 12,
-   "content_type": "oneoff",
-   "date": "2026-12-16",
-   "is_one_off": true,
-   "queued_at": "2026-12-16T22:12:04Z",
-   "run_id": "2026-12-16T2210Z-14utc",
-   "run_slot": "14utc",
-   "slot_date": "2026-12-16",
-   "speaker": "Brian Windhorst",
-   "title": "Who Are TRUE Contenders In The Eastern Conference? + MAJOR Lakers TV Drama | Hoop Collective",
-   "top_quote": "The Sixers have gone from being one of the East's best teams to not. They get beat in Orlando. They've lost a back-to-back home-and-home with Orlando now by a combined 51 points, which is especially not good because Franz Wagner, who's having an All-Star season, didn't play in about 85% of those games. He got hurt early in the going on the first one and didn't play at all on Monday night. And so, Bobby, it's now five losses in seven games for the Sixers. And look, there's a theme that is developing across the league. It's fully developed. But one of the things that I'm watching as we get now into the 25-game mark is you really need to have size, depth, and ideally speed. And those are the things that really, as the season wears on, start to show up. Now, top-end talent is ultimately going to be the definer, but with where the league is now, size, depth, and speed are the things that I see from several teams that are lagging.",
-   "video_id": "eFtbmiOBAxA"
-  },
-  "fqed3gpLN6I": {
-   "channel": "Dallas Mavericks",
-   "clip_count": 25,
-   "content_type": "oneoff",
-   "date": "2026-12-16",
-   "is_one_off": true,
-   "queued_at": "2026-12-16T22:12:04Z",
-   "run_id": "2026-12-16T2210Z-14utc",
-   "run_slot": "14utc",
-   "slot_date": "2026-12-16",
-   "speaker": "Devin Harris",
-   "title": "The Highs and Lows and Every Bounce Between: Devin Harris | Skin in the Game",
-   "top_quote": "For me, it started with baseball. I played baseball early on, that was my main sport from probably six until thirteen. It was my first love, I was really good at it, something that I worked at. But living in the neighborhood that I grew up, it was not very popular. Basketball was always viewed as the sport to play. I played it for fun, I had an older brother that was really good, my dad was a major part of our lives from a coaching perspective, baseball and basketball. But I was a late bloomer, baseball came more natural to me, but basketball was something that I had to really work at. So thirteen is when I really started playing full-time.",
-   "video_id": "fqed3gpLN6I"
-  }
- }
+ "pending": {}
 }
