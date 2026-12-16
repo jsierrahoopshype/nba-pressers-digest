@@ -1144,6 +1144,12 @@
    "run_id": "2026-12-15T1124Z-14utc",
    "slot_date": "2026-12-14"
   },
+  "NVukVzFsdrM": {
+   "at": "2026-12-16T09:12:12Z",
+   "quote": "they said they thought the altercation included both guys looking at it watching it just a second ago i think their staff was trying to help out they also put him in a compromise position to get hit w",
+   "run_id": "2026-12-16-overnight",
+   "slot_date": "2026-12-16"
+  },
   "NY5oDAY1qKM": {
    "at": "2026-12-13T14:31:20Z",
    "quote": "i think it accomplishes nothing in the short term because neither one of these teams is close to winning and neither one of these moves help the team win if i had to say who the winner of this trade i",
@@ -1799,6 +1805,12 @@
    "quote": "it is not about me it is about the players they need a win i am along for the ride trying to get them to understand it is okay to win and losing is not acceptable i am anxious excited and hopefully we",
    "run_id": "2026-12-11-overnight",
    "slot_date": "2026-12-11"
+  },
+  "_jMWLC-qs5g": {
+   "at": "2026-12-16T09:12:12Z",
+   "quote": "we sub we sub guys can t play 48 minutes i mean we re up 15 to 8 to your point sean we sub they go 16 to 31",
+   "run_id": "2026-12-16-overnight",
+   "slot_date": "2026-12-16"
   },
   "_kaKAY8FeP8": {
    "at": "2026-12-08T09:31:21Z",
@@ -3045,38 +3057,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "NVukVzFsdrM": {
-   "channel": "Denver Nuggets",
-   "clip_count": 8,
-   "content_type": "presser",
-   "date": "2026-12-16",
-   "is_one_off": false,
-   "queued_at": "2026-12-16T08:42:14Z",
-   "run_id": "2026-12-16-overnight",
-   "run_slot": "overnight",
-   "single_speaker": false,
-   "slot_date": "2026-12-16",
-   "speaker": "David Adelman",
-   "title": "Full Denver Nuggets Postgame Media Availability vs. POR 🎙",
-   "top_quote": "They said they thought the altercation included both guys. Looking at it, watching it just a second ago, I think their staff was trying to help out, they also put him in a compromise position to get hit, which bothers me. They said they weren't trying to do anything wrong, just the way that it ended up that way. You trust that crew and they're going to make their own decision. I think when the replay goes to the league, it'll be interesting to see what they decide.",
-   "video_id": "NVukVzFsdrM"
-  },
-  "_jMWLC-qs5g": {
-   "channel": "Portland Trail Blazers",
-   "clip_count": 6,
-   "content_type": "presser",
-   "date": "2026-12-16",
-   "is_one_off": false,
-   "queued_at": "2026-12-16T07:50:31Z",
-   "run_id": "2026-12-16-overnight",
-   "run_slot": "overnight",
-   "single_speaker": true,
-   "slot_date": "2026-12-16",
-   "speaker": "Micah Nori",
-   "title": "Micah Nori Postgame Interview | Portland Trail Blazers 111, Denver Nuggets 120 | Dec. 15, 2026",
-   "top_quote": "We sub. We sub. Guys can't play 48 minutes. I mean, we're up 15 to 8, to your point, Sean. We sub, they go 16 to 31.",
-   "video_id": "_jMWLC-qs5g"
-  }
- }
+ "pending": {}
 }
