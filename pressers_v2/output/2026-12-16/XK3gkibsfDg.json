@@ -1,0 +1,204 @@
+{
+  "video_title": "Shootaround Media Availability with Ajay & Jaylin Williams | December 16, 2026 | OKC Thunder",
+  "speakers_seen": [
+    "Ajay",
+    "Jaylin Williams"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ajay",
+      "timestamp": "00:12",
+      "summary_phrase": "Ajay on the unique offensive threat of rookie Jaylin Williams",
+      "names_mentioned": [
+        "Jaylin Williams"
+      ],
+      "excerpt": "he's very skilled and he's able to make plays, so it's huge for us",
+      "quote": "Being 7'3\", he's very skilled and he's able to make plays, so it's huge for us. It's great to have him on the team. Obviously we know he's a rookie but he's been doing great and it's fun to see his evolution.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ajay on rookie Jaylin Williams: Being 7'3 and skilled is huge for us. It is fun to see his evolution.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaylin Williams"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ajay discusses the offensive skills and development of teammate Jaylin Williams during a media availability session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ajay",
+      "timestamp": "00:38",
+      "summary_phrase": "Ajay on the defensive growth required for his perimeter assignments",
+      "names_mentioned": [],
+      "excerpt": "learning how much it takes to be able to guard those guys, knowing their tendencies",
+      "quote": "Learning how much it takes to be able to guard those guys, knowing their tendencies, knowing how you can disrupt them in any ways. At the end of the day, it's just being aggressive and competing, going out there trying to stop main guys and just having fun. Every time I step on the floor and I'm able to go out there and compete against those guys, I just get better defensively.",
+      "text_blocks": [],
+      "start_seconds": 38,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ajay on his defensive growth: Learning how much it takes to guard those guys and knowing their tendencies is key to getting better.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay explains his personal approach to improving defensively by studying opponent tendencies and competing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ajay",
+      "timestamp": "01:37",
+      "summary_phrase": "Ajay on how roster adversity builds defensive versatility for the team",
+      "names_mentioned": [],
+      "excerpt": "guys will be ready to guard anyone really, and I think it helps defensively",
+      "quote": "It's important. Obviously it's a long season and a lot of guys were exposed to stuff that maybe we weren't expecting when the season started. That will help us. Guys will be ready to guard anyone really, and I think it helps defensively, but it also helps offensively, finding different ways we can impact the game.",
+      "text_blocks": [],
+      "start_seconds": 97,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ajay says the Thunder roster adversity has helped the team become more versatile defensively and offensively.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay reflects on how roster adversity and player absences have helped the team develop defensive versatility.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ajay",
+      "timestamp": "03:11",
+      "summary_phrase": "Ajay on the resilience and basketball IQ of Jaylin Williams",
+      "names_mentioned": [
+        "Jaylin Williams"
+      ],
+      "excerpt": "he's done an incredible job just getting back to who he was",
+      "quote": "He's very smart, very skilled point guard and obviously he knows the game really well. He's gone through a lot, but just seeing the resilience, he's done an incredible job just getting back to who he was and it's amazing to see him back on the court.",
+      "text_blocks": [],
+      "start_seconds": 191,
+      "end_seconds": 209,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ajay praises Jaylin Williams for his resilience and basketball IQ after returning to the court.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaylin Williams"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ajay praises the basketball IQ and resilience of Jaylin Williams as he returns to the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jaylin Williams",
+      "timestamp": "05:06",
+      "summary_phrase": "Jaylin Williams on returning to the court after dealing with injuries",
+      "names_mentioned": [],
+      "excerpt": "just being grateful to be back out there on the court",
+      "quote": "Just being grateful to be back out there on the court. I've been dealing with some injuries throughout the whole year, so trying not to take for granted being healthy and being out there with the guys. I'm just super excited to compete.",
+      "text_blocks": [],
+      "start_seconds": 306,
+      "end_seconds": 323,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jaylin Williams on his return from injury: I am just grateful to be back out there and trying not to take for granted being healthy.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jaylin Williams expresses gratitude for returning to play after dealing with injuries throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jaylin Williams",
+      "timestamp": "06:52",
+      "summary_phrase": "Jaylin Williams on how roster rotation builds long-term team depth",
+      "names_mentioned": [],
+      "excerpt": "it's putting us in different situations, different opportunities that we probably wouldn't be in",
+      "quote": "It's growing everybody. It's growing everybody's game. It's putting us in different situations, different opportunities that we probably wouldn't be in if we were completely healthy. Us dealing with it now is just preparing us if the worst case scenario does ever happen again or just preparing everybody for if an opportunity does present itself to get out there on the court.",
+      "text_blocks": [],
+      "start_seconds": 412,
+      "end_seconds": 436,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jaylin Williams says the current rotation challenges are growing everybody's game and preparing the team for the long term.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jaylin Williams discusses how the team's rotation and injury situation have helped build depth for the roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "XK3gkibsfDg",
+  "url": "https://www.youtube.com/watch?v=XK3gkibsfDg",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-16T18:45:54Z",
+  "duration_seconds": 489,
+  "processed_at": "2026-12-16T22:12:03Z",
+  "run_id": "2026-12-16T2210Z-14utc",
+  "is_one_off": false
+}

@@ -1,0 +1,196 @@
+{
+  "video_title": "Ryan Rollins Shootaround Media Availability | 12.16.26",
+  "speakers_seen": [
+    "Ryan Rollins",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ryan Rollins",
+      "timestamp": "00:05",
+      "summary_phrase": "Ryan Rollins on his recent scoring surge and finding rhythm",
+      "names_mentioned": [],
+      "excerpt": "I think just making shots early and then it allowed me to get a longer leash.",
+      "quote": "I think just making shots early and then it allowed me to get a longer leash. Just staying in the game and playing my game and catching rhythm.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 16,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ryan Rollins on his recent scoring surge: I think just making shots early allowed me to get a longer leash. Just staying in the game and playing my game and catching rhythm.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins discusses his recent scoring performance and finding his rhythm during a shootaround media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ryan Rollins",
+      "timestamp": "00:16",
+      "summary_phrase": "Ryan Rollins on maintaining a positive mindset through season ups and downs",
+      "names_mentioned": [],
+      "excerpt": "It's peaks and valleys with everything in life, you know, it's never going to be all good.",
+      "quote": "It's peaks and valleys with everything in life, you know, it's never going to be all good. So when things aren't with you feel like they should be, I'm just staying consistent with the process, understanding the journey, appreciating the journey, and just making the most of the opportunity that you're given in that situation. That's kind of been my mindset now, and just having a positive mindset, right attitude coming into this.",
+      "text_blocks": [],
+      "start_seconds": 16,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Ryan Rollins on staying consistent through the season: It is peaks and valleys with everything in life. When things are not where you feel like they should be I am just staying consistent with the process and appreciating the journey.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins explains his mindset regarding maintaining consistency and positivity throughout the ups and downs of the NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ryan Rollins",
+      "timestamp": "00:44",
+      "summary_phrase": "Ryan Rollins on defensive strategy against the Houston Rockets",
+      "names_mentioned": [],
+      "excerpt": "Don't let them get a lot of second chance points, I think that's where they make money.",
+      "quote": "Don't let them get a lot of second chance points, I think that's where they make money. It's off that, so just boxing them out, putting bodies on everybody, and just making it hard for them. Don't let them get the rhythm shots, knowing what they want to get to, and just making it tough for them.",
+      "text_blocks": [],
+      "start_seconds": 44,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Ryan Rollins on the defensive game plan against Houston: Do not let them get a lot of second chance points. That is where they make money. Just boxing them out and putting bodies on everybody.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins outlines the defensive keys for the Milwaukee Bucks to limit the Houston Rockets' second-chance scoring opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ryan Rollins",
+      "timestamp": "01:10",
+      "speakers": [
+        "Unidentified speaker",
+        "Ryan Rollins"
+      ],
+      "summary_phrase": "Ryan Rollins on his defensive impact and pride in his play",
+      "names_mentioned": [
+        "Wemby",
+        "Herb Jones",
+        "Dyson Daniels",
+        "Alex Caruso"
+      ],
+      "excerpt": "I do take pride in my defense. I feel like I put pressure on the ball.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "It is biggest on-off court swing in defensive rating this season. You are number five on this list for the impact that you are making on the defensive end. When you see Wemby, Herb Jones, Dyson Daniels, Alex Caruso ahead of you, to see you on a list with some of the best defenders in the NBA, what does that mean to you?"
+        },
+        {
+          "speaker": "Ryan Rollins",
+          "text": "I do take pride in my defense. I feel like I put pressure on the ball and take my matchup pretty personally. So, I do take pride in it. It's good to see that, and it shows in the numbers. The numbers don't lie, so it's good to see for sure."
+        }
+      ],
+      "start_seconds": 70,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Ryan Rollins on being ranked among the top defensive players in the NBA: I do take pride in my defense. I feel like I put pressure on the ball and take my matchup pretty personally. The numbers do not lie.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama",
+          "Herbert Jones",
+          "Dyson Daniels",
+          "Alex Caruso"
+        ],
+        "teams": [
+          "MIL",
+          "SAS",
+          "NOP",
+          "ATL",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins reacts to being ranked among top NBA defenders alongside players like Victor Wembanyama and Alex Caruso.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ryan Rollins",
+      "timestamp": "01:41",
+      "summary_phrase": "Ryan Rollins on his swimming race against teammate Hami",
+      "names_mentioned": [
+        "Hami",
+        "Calle"
+      ],
+      "excerpt": "Hami did beat me. He's a water boy. He's from Cali, he's good in the water.",
+      "quote": "Hami did beat me. Right after that, Hami is pretty fast. He's a water boy. He's from Cali, he's good in the water, so he got me. Other than Hami though, I don't think nobody else can get me though. Hami got me, that's about it.",
+      "text_blocks": [],
+      "start_seconds": 101,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 8,
+      "social_post": "Ryan Rollins admits teammate Hami beat him in a swimming race: Hami is pretty fast. He is a water boy. He is from Cali, he is good in the water, so he got me. Other than Hami though, I do not think nobody else can get me.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Hamidou Diallo"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ryan Rollins playfully discusses losing a swimming race against his teammate Hamidou Diallo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "-ilwd9ZoBlg",
+  "url": "https://www.youtube.com/watch?v=-ilwd9ZoBlg",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-16T19:05:32Z",
+  "duration_seconds": 145,
+  "processed_at": "2026-12-16T22:11:59Z",
+  "run_id": "2026-12-16T2210Z-14utc",
+  "is_one_off": false
+}
