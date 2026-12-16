@@ -1,0 +1,237 @@
+{
+  "video_title": "Mitch Johnson on Spurs Competitive Nature and Showing Out for Big Road Win",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:08",
+      "summary_phrase": "Mitch Johnson on the Spurs' execution and competitiveness in close games",
+      "names_mentioned": [],
+      "excerpt": "I thought it was just really well execution in a lot of different phases.",
+      "quote": "I thought it was just really well execution in a lot of different phases. Tonight was just a really fun game because of the competitiveness required because there's just a lot of new with the combinations and what we're asking. I thought it was one of our best games just in terms of our responses and reactions to whatever happened on the previous play in terms of short memory and just moving on to the next play. It was a fun game to be a part of.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson praised the Spurs execution and competitiveness in their road win, highlighting the teams ability to maintain a short memory and move on to the next play after mistakes.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the team's execution and competitiveness in a recent road win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:51",
+      "summary_phrase": "Mitch Johnson on Victor Wembanyama's performance and offensive adjustments",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "Stephen Curry"
+      ],
+      "excerpt": "I thought we got to some better shapes to be able to allow him to do that.",
+      "quote": "Obviously we were a little conservative with his minutes in the first half and I thought he did a decent job also just trying to play with his teammates. It wasn't anything intentional. I thought there were a few times where he maybe could have tried to roll behind a little bit in the first half and just short-rolled a little bit and stopped early. But I thought we got to some better shapes to be able to allow him to do that also in the second half and Steph did a great job as well as a few others just in terms of rewarding that and taking advantage of the space that we executed.",
+      "text_blocks": [],
+      "start_seconds": 51,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on Victor Wembanyama's offensive adjustments: We got to some better shapes in the second half to allow him to roll behind and take advantage of the space.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson explains the offensive adjustments made to better utilize Victor Wembanyama during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:36",
+      "summary_phrase": "Mitch Johnson on Victor Wembanyama's patience and growth as a closer",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "There's just no rush to go get it. It's going to be there for him.",
+      "quote": "There's just no rush to go get it. It's going to be there for him as long as there's time out there and I think our team is starting to understand that. The more that we can get other people participating into a rhythm, we know where the bread is buttered and what we can get to and we have some go-to environments where we want to play out of with him and then just allow him to do what he does.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on Victor Wembanyama's growth as a closer: There is no rush to go get it. It is going to be there for him as long as there is time out there and our team is starting to understand that.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses Victor Wembanyama's patience and his role as a closer for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:10",
+      "summary_phrase": "Mitch Johnson on starting Zach Collins and addressing James Harden's foul drawing",
+      "names_mentioned": [
+        "Zach Collins",
+        "James Harden"
+      ],
+      "excerpt": "James Harden has been doing that for quite some time. Still very frustrating, but you got to go through it.",
+      "quote": "I thought he was great. Obviously, not just Zach, we had some undisciplined fouls on those guys. James Harden has been doing that for quite some time. Still very frustrating, but you got to go through it. It's easy to talk about, very hard to execute and I thought he was phenomenal. In terms of why he started, I thought he's earned it. I thought he's played his ass off and I've made him go the long way and through some of the quicksand to get here and now he's earned the equity to be able to start for this team and very happy for him.",
+      "text_blocks": [],
+      "start_seconds": 130,
+      "end_seconds": 171,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Mitch Johnson on Zach Collins earning the starting spot: I have made him go the long way and through some of the quicksand to get here and now he has earned the equity to be able to start for this team.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach Collins",
+          "James Harden"
+        ],
+        "teams": [
+          "SAS",
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson explains the decision to start Zach Collins and addresses the challenge of defending James Harden.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:51",
+      "summary_phrase": "Mitch Johnson on the difficulty of integrating new players into the rotation",
+      "names_mentioned": [],
+      "excerpt": "It's unfair to put expectations on somebody who's been that far removed, first time playing with this team.",
+      "quote": "It's unfair to put expectations on somebody who's been that far removed, first time playing with this team as deep as we are into the season where there's a rhythm and what not. You're trying to not overstep and step on toes, but then be aggressive and make an impact. It's a lot and you just feel how natural he is at doing all of it. So just happy to have him and he was huge for us tonight.",
+      "text_blocks": [],
+      "start_seconds": 171,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson discusses the challenge of integrating new players into the rotation mid-season, noting that it is unfair to put expectations on guys who have been removed from the rhythm of the team.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the challenges of integrating new players into the team's rotation mid-season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:26",
+      "summary_phrase": "Mitch Johnson on the mental toughness of his team during difficult stretches",
+      "names_mentioned": [],
+      "excerpt": "He was just absolute nails in terms of execution, mental, physical toughness, getting other people shots.",
+      "quote": "He and I both had a moment in the game where we probably got a little too preoccupied with putting our energy into stuff that we couldn't control and we had a good conversation during the game and I thought he was just absolute nails in terms of execution, mental, physical toughness, getting other people shots and making plays for them.",
+      "text_blocks": [],
+      "start_seconds": 206,
+      "end_seconds": 229,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Mitch Johnson on his in-game conversation with a player: We both had a moment where we got too preoccupied with things we could not control, but he was absolute nails in terms of execution and toughness after that.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on a conversation he had with a player during the game regarding mental toughness.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mitch Johnson",
+      "timestamp": "04:00",
+      "summary_phrase": "Mitch Johnson on team chemistry and the collective effort to improve",
+      "names_mentioned": [],
+      "excerpt": "We just want to leave no bullets left in the chamber and continue to try to push ourselves.",
+      "quote": "There's a lot of things that we can't control. We got a few guys back home and a few guys out and just want to really embrace it and we're learning so much about our team and just to attack all these opportunities and we just want to leave no bullets left in the chamber and continue to try to push ourselves to be perfect and try to learn about ourselves and continue to improve in so many ways. When you have a group that really cares about each other and there's no agendas and everybody's trying to push towards the same direction, it's a lot of fun.",
+      "text_blocks": [],
+      "start_seconds": 240,
+      "end_seconds": 281,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the Spurs team culture: When you have a group that really cares about each other and there are no agendas and everybody is trying to push towards the same direction, it is a lot of fun.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the team's chemistry and collective effort to improve despite injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "T13yQh1o5_w",
+  "url": "https://www.youtube.com/watch?v=T13yQh1o5_w",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-16T05:03:23Z",
+  "duration_seconds": 281,
+  "processed_at": "2026-12-16T06:58:57Z",
+  "run_id": "2026-12-16T0657Z-14utc",
+  "is_one_off": false
+}

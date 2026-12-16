@@ -1,0 +1,201 @@
+{
+  "video_title": "Victor Wembanyama on Team Improving Every Day and Having Fun Together",
+  "speakers_seen": [
+    "Victor Wembanyama"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "00:03",
+      "summary_phrase": "Victor Wembanyama on the team's improved execution in game situations",
+      "names_mentioned": [],
+      "excerpt": "This is one of the things we improved the most.",
+      "quote": "So they offer us some solutions, some situations over the game, and we chose the right answer at the end. It was like we had to figure it out throughout the game, but we made the right choices. This is one of the things we improved the most.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama says the Spurs are improving at making the right choices in game situations. He notes that figuring out solutions throughout the game has been a major area of growth for the team.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama discusses the team's improved decision-making during game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "00:34",
+      "summary_phrase": "Victor Wembanyama on the importance of having fun during the season",
+      "names_mentioned": [],
+      "excerpt": "If you're not having fun, it wears on you.",
+      "quote": "If you're not having fun, it wears on you. And we all started because it was so much fun. So, at the end of the day, it might be our job, but it's to try and have fun.",
+      "text_blocks": [],
+      "start_seconds": 34,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Victor Wembanyama on the grind of the NBA season: If you are not having fun it wears on you. We all started because it was so much fun. At the end of the day it might be our job but it is to try and have fun.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama explains the importance of maintaining a sense of fun throughout the NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "01:15",
+      "summary_phrase": "Victor Wembanyama on Zach Collins getting his first NBA start",
+      "names_mentioned": [
+        "Zach Collins"
+      ],
+      "excerpt": "It's crazy now he's officially an NBA starter.",
+      "quote": "I was proud. I was proud, and I told him at the beginning. It's crazy now he's officially an NBA starter, so it's definitely a big achievement. I think he's proud, at least I'm proud of him.",
+      "text_blocks": [],
+      "start_seconds": 75,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Victor Wembanyama on Zach Collins getting his first NBA start: I was proud. It is crazy now he is officially an NBA starter so it is definitely a big achievement. I think he is proud at least I am proud of him.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zach Collins"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama expresses pride in his teammate Zach Collins for achieving his first NBA start.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "01:34",
+      "summary_phrase": "Victor Wembanyama on the benefits of playing different team combinations",
+      "names_mentioned": [],
+      "excerpt": "We have to seize opportunities.",
+      "quote": "It's not really realistic to say it's a good or bad thing. We definitely have to seize opportunities, and Zach did, Cedi did, Tre did. We don't know if it's good or bad, we can't say it yet, but we definitely have to seize opportunities.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on the Spurs testing different lineups: We definitely have to seize opportunities. We do not know if it is good or bad we cannot say it yet but we definitely have to seize opportunities.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zach Collins",
+          "Cedi Osman",
+          "Tre Jones"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama discusses the team's need to capitalize on opportunities when playing different lineup combinations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "02:48",
+      "summary_phrase": "Victor Wembanyama on the crowd's support during his rookie season",
+      "names_mentioned": [],
+      "excerpt": "It means a lot to be here.",
+      "quote": "It means a lot of love. It means a lot of love from the crowd. I haven't been here a lot, I don't think I've been here in the last three years. It's my rookie year, but it means a lot to be here for sure.",
+      "text_blocks": [],
+      "start_seconds": 168,
+      "end_seconds": 186,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on the crowd support during his rookie season: It means a lot of love from the crowd. It means a lot to be here for sure.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama reflects on the support he has received from the crowd during his rookie season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "03:22",
+      "summary_phrase": "Victor Wembanyama on using reading as a way to disconnect",
+      "names_mentioned": [],
+      "excerpt": "It's good to not be on the screens in my opinion.",
+      "quote": "It's a good getaway. It's good to not be on the screens in my opinion, especially before games. Maybe it's just in my mind, but I feel like screens make the nervous system not as ready, and without it, it becomes a circadian rhythm disruption. Reading is just a chill activity, which I feel like is calm but also beneficial.",
+      "text_blocks": [],
+      "start_seconds": 202,
+      "end_seconds": 225,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Victor Wembanyama explains why he avoids screens before games: I feel like screens make the nervous system not as ready. Reading is just a chill activity which I feel like is calm but also beneficial.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama explains why he prefers reading over using screens before games to stay calm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "m4azLMwhwcM",
+  "url": "https://www.youtube.com/watch?v=m4azLMwhwcM",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-16T05:06:56Z",
+  "duration_seconds": 307,
+  "processed_at": "2026-12-16T06:58:57Z",
+  "run_id": "2026-12-16T0657Z-14utc",
+  "is_one_off": false
+}

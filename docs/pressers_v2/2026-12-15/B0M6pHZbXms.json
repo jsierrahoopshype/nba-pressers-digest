@@ -1,0 +1,242 @@
+{
+  "video_title": "Cavs vs Spurs | Kenny Atkinson Post Game | 12.15.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:05",
+      "summary_phrase": "Kenny Atkinson on the Cavaliers' inability to close out the game",
+      "names_mentioned": [
+        "Joel Embiid"
+      ],
+      "excerpt": "I thought they made the big plays at the end, and we didn't. Pretty simple.",
+      "quote": "I thought they made the big plays at the end, and we didn't. Pretty simple. Joel Embiid had nine straight there, kind of sealed it. We didn't get good looks down at the end there. They played great defense, we could have executed better.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson on the Cavs loss to the Spurs: I thought they made the big plays at the end and we did not. Pretty simple.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Joel Embiid"
+        ],
+        "teams": [
+          "CLE",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Head coach Kenny Atkinson discusses the team's failure to close out the game against the opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:51",
+      "summary_phrase": "Kenny Atkinson on the team's offensive flow and ball movement",
+      "names_mentioned": [],
+      "excerpt": "Against these elite teams, it's making that extra pass, finding that crease or that opening.",
+      "quote": "Against these elite teams, it's making that extra pass, finding that crease or that opening. They give you very few opportunities. I feel like we didn't get the ball up quick enough. You want to get Joel Embiid set, got to score quickly. But listen, they're a great defensive team, but we definitely could have executed better, could have found better solutions.",
+      "text_blocks": [],
+      "start_seconds": 51,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavs struggled to generate offense against an elite defense: We definitely could have executed better and found better solutions.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Joel Embiid"
+        ],
+        "teams": [
+          "CLE",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson explains the offensive challenges the team faced against the opponent's defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:34",
+      "summary_phrase": "Kenny Atkinson on defensive rotations and competitive spirit",
+      "names_mentioned": [],
+      "excerpt": "I felt like getting a little better grip on rotations and felt a little better.",
+      "quote": "I felt like getting a little better grip on rotations and felt a little better. We're going to find it. We're going to keep at it and keep looking at it, but we're going to find it. I felt like we got closer. I liked our competitive spirit tonight. I think the crowd appreciated we fought against a great team. Unfortunately, we didn't come out with the W.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson on the Cavs defensive progress: I felt like getting a little better grip on rotations and felt a little better. We are going to find it.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson reflects on the team's defensive effort and competitive spirit following the loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:15",
+      "summary_phrase": "Kenny Atkinson on Evan Mobley guarding Victor Wembanyama",
+      "names_mentioned": [
+        "Evan Mobley",
+        "Victor Wembanyama"
+      ],
+      "excerpt": "The guy is obviously a matchup nightmare.",
+      "quote": "The guy is obviously a matchup nightmare. They got us in the pick-and-roll there a little, they go with the Castle, Wembanyama pick-and-roll. But it's great for Evan Mobley. I know he loves competing against the best, so good matchup, good matchup for the fans to see.",
+      "text_blocks": [],
+      "start_seconds": 135,
+      "end_seconds": 153,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Kenny Atkinson on the Mobley vs Wembanyama matchup: The guy is obviously a matchup nightmare. It is great for Evan Mobley. I know he loves competing against the best.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley",
+          "Victor Wembanyama",
+          "Stephon Castle"
+        ],
+        "teams": [
+          "CLE",
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson discusses the defensive matchup between Evan Mobley and Victor Wembanyama during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:47",
+      "summary_phrase": "Kenny Atkinson on the difficulty of guarding Victor Wembanyama",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "He's incredible at getting to his space, right? He's a power guard.",
+      "quote": "He's incredible at getting to his space, right? He's a power guard and he just kind of gets wherever he wants on the court. We couldn't really resist him. We tried a bunch of different matchups, coverages, but you're right, he definitely had control of the game.",
+      "text_blocks": [],
+      "start_seconds": 167,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson on trying to contain Victor Wembanyama: He is a power guard and he just kind of gets wherever he wants on the court. We could not really resist him.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "CLE",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson describes the difficulty of defending Victor Wembanyama throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:20",
+      "summary_phrase": "Kenny Atkinson on team improvement despite the loss",
+      "names_mentioned": [],
+      "excerpt": "Rotations felt a little smoother, combinations were a little better.",
+      "quote": "Rotations felt a little smoother, combinations were a little better. There was a better feel. We're starting to find something a little bit. It's one game, right? Got to go out tomorrow night and play better. Shame we didn't close it out, we had our opportunities.",
+      "text_blocks": [],
+      "start_seconds": 200,
+      "end_seconds": 218,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson on the team despite the loss: Rotations felt a little smoother, combinations were a little better. There was a better feel. We are starting to find something a little bit.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson assesses the team's performance and rotation improvements despite the loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "04:15",
+      "summary_phrase": "Kenny Atkinson on the team's mindset regarding injury timelines",
+      "names_mentioned": [],
+      "excerpt": "Our mindset as an organization is go out and win the next game.",
+      "quote": "Our mindset as an organization is go out and win the next game. Put the best lineup there. There's nothing, no talk about future or timeline or anything of that. Just put the best lineup out there, try to get that next win.",
+      "text_blocks": [],
+      "start_seconds": 255,
+      "end_seconds": 272,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson on the Cavs organizational mindset: Our mindset as an organization is go out and win the next game. Put the best lineup there.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Kenny Atkinson addresses the team's approach to lineup management and injury timelines.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "B0M6pHZbXms",
+  "url": "https://www.youtube.com/watch?v=B0M6pHZbXms",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-16T04:10:07Z",
+  "duration_seconds": 276,
+  "processed_at": "2026-12-16T06:59:11Z",
+  "run_id": "2026-12-16T0657Z-14utc",
+  "is_one_off": false
+}

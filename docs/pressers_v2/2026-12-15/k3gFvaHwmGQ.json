@@ -1,0 +1,224 @@
+{
+  "video_title": "Houston Rockets Jabari Smith talks giving back and bowling",
+  "speakers_seen": [
+    "Jabari Smith",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jabari Smith",
+      "speakers": [
+        "Unidentified speaker",
+        "Jabari Smith"
+      ],
+      "timestamp": "00:05",
+      "summary_phrase": "Jabari Smith on the importance of giving back to the community",
+      "names_mentioned": [],
+      "excerpt": "It's just cool to give kids that special moment, no matter how their day been going.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Of course growing up with a father that played professionally and seeing how a lot of the young kids looked up to him, now young kids are looking up to you. What does that mean to you and what does it mean to be able to give back every single year?"
+        },
+        {
+          "speaker": "Jabari Smith",
+          "text": "It means a lot. I saw my dad always find a way to get back to kids and interacting with kids, whether it's at the gym, grocery store, or wherever it is. It's just cool to give kids that special moment, no matter how their day been going, how their life going. So I always appreciate these moments and I have the ability to do this, so it feels good."
+        }
+      ],
+      "start_seconds": 5,
+      "end_seconds": 52,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Jabari Smith on the importance of giving back to the community: It is cool to give kids that special moment, no matter how their day has been going.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Jabari Smith discusses the importance of giving back to the community and following his father's example.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jabari Smith",
+      "speakers": [
+        "Unidentified reporter",
+        "Jabari Smith"
+      ],
+      "timestamp": "00:34",
+      "summary_phrase": "Jabari Smith on feeling at home in Houston",
+      "names_mentioned": [],
+      "excerpt": "Houston is very welcoming and very warming and so it's easy to get back to that community.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You were happy to be able to ingratiate yourself into the communities for our Houstonians concerned. How much does it remind you of home in Atlanta?"
+        },
+        {
+          "speaker": "Jabari Smith",
+          "text": "Yeah, I think it's easy. Houston is very welcoming and very warming and so it's easy to get back to that community and relate to it a little bit. I always try to put my hands on wherever I'm at. I do stuff back home too, but just being in a city where that's shown me nothing but love and support, it's easy for me to get back here. It's similar to Atlanta in ways. Some people call it the new Atlanta, so it reminds me of home a little bit and I just like giving back here. I love Houston."
+        }
+      ],
+      "start_seconds": 34,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Jabari Smith says Houston feels like home: Houston is very welcoming and very warming, so it is easy to get back to that community. Some people call it the new Atlanta, so it reminds me of home a little bit.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Jabari Smith explains why he feels comfortable in Houston and how the city reminds him of his hometown of Atlanta.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jabari Smith",
+      "speakers": [
+        "Unidentified reporter",
+        "Jabari Smith"
+      ],
+      "timestamp": "01:10",
+      "summary_phrase": "Jabari Smith on the Houston Rockets' culture of community service",
+      "names_mentioned": [],
+      "excerpt": "It's on us to get back to the community, to get back in different ways.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "The Rockets, it's always been a big thing for the Rockets players to give back at this time of year. How easy was it for you to jump in, you know, several years in now, just to participate and help guys out?"
+        },
+        {
+          "speaker": "Jabari Smith",
+          "text": "I think it's our duty. As players of the Rockets, it's on us to get back to the community, to get back in different ways, find different ways to just put your hands on the community. It's fun to me. I like doing it. I like to find different unique ways to do it and just a way to touch kids and touch different people."
+        }
+      ],
+      "start_seconds": 70,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jabari Smith on the Rockets culture of community service: I think it is our duty. As players of the Rockets, it is on us to get back to the community and find different ways to put your hands on the community.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Jabari Smith describes his belief that it is the responsibility of Houston Rockets players to engage with the community.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jabari Smith",
+      "speakers": [
+        "Unidentified reporter",
+        "Jabari Smith"
+      ],
+      "timestamp": "01:40",
+      "summary_phrase": "Jabari Smith on his love for bowling",
+      "names_mentioned": [],
+      "excerpt": "Bowling is definitely a hobby of mine. During the summer I bowl a lot.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "I recall you had a bowling event in Vegas this year. Do you like bowling and if so, what do you like about it?"
+        },
+        {
+          "speaker": "Jabari Smith",
+          "text": "Bowling is definitely a hobby of mine. During the summer I bowl a lot, maybe a few times a week, just with my partners kicking it. Vegas wasn't giving back, you know, kids, but Vegas was definitely another bowling event. I like doing different bowling events. It's just the fellowship, getting together, competitiveness. It's just a good thing to do, I feel like."
+        }
+      ],
+      "start_seconds": 100,
+      "end_seconds": 133,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 4,
+      "social_post": "Jabari Smith reveals bowling is one of his favorite hobbies: During the summer I bowl a lot, maybe a few times a week. I like the fellowship and the competitiveness.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Jabari Smith talks about his interest in bowling as a hobby and a way to build fellowship.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jabari Smith",
+      "speakers": [
+        "Unidentified reporter",
+        "Jabari Smith"
+      ],
+      "timestamp": "02:17",
+      "summary_phrase": "Jabari Smith on creating memories with his daughter",
+      "names_mentioned": [],
+      "excerpt": "I look to have her around me when I'm giving back and when I'm giving back to people.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You are building a once-in-a-lifetime memory for these kids here that you're meeting for the first time. What is it like for you to be able to build these memories with your daughter as well?"
+        },
+        {
+          "speaker": "Jabari Smith",
+          "text": "It's fun. I like her to be around these events as much as possible and obviously she won't remember it when she get older, this event, but I look to have her around me when I'm giving back and when I'm giving back to people who have less, just so she can know it's two sides of it and know how blessed she is. I think that's really important. It makes me feel good to have her here with me and them seeing me be a father to my daughter. It's different ways to view it, but I just think she needed to be here."
+        }
+      ],
+      "start_seconds": 137,
+      "end_seconds": 191,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Jabari Smith on bringing his daughter to charity events: I like her to be around these events so she can know there are two sides to it and know how blessed she is. It makes me feel good to have her here.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Jabari Smith discusses the importance of having his daughter present during his community service events.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "k3gFvaHwmGQ",
+  "url": "https://www.youtube.com/watch?v=k3gFvaHwmGQ",
+  "channel_team": "Houston Rockets",
+  "published": "2026-12-16T02:27:50Z",
+  "duration_seconds": 195,
+  "processed_at": "2026-12-16T06:59:09Z",
+  "run_id": "2026-12-16T0657Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

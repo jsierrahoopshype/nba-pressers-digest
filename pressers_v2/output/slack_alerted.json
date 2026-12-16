@@ -3009,5 +3009,102 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "3Xc0CJyTXZY": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-15",
+   "is_one_off": false,
+   "queued_at": "2026-12-16T06:59:12Z",
+   "run_id": "2026-12-16T0657Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-15",
+   "speaker": "Mitch Johnson",
+   "title": "Mitch Johnson on Back-To-Back Road Games and Managing Player Time",
+   "top_quote": "Obviously we keep our stuff in-house, but just supporting Victor and he's dealing with some personal things and he gave us some great minutes and got wounded last game. So nice that he can rest up a little bit tonight hopefully and get better, but yeah, just supporting him right now.",
+   "video_id": "3Xc0CJyTXZY"
+  },
+  "B0M6pHZbXms": {
+   "channel": "Cleveland Cavaliers",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-15",
+   "is_one_off": false,
+   "queued_at": "2026-12-16T06:59:12Z",
+   "run_id": "2026-12-16T0657Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-15",
+   "speaker": "Kenny Atkinson",
+   "title": "Cavs vs Spurs | Kenny Atkinson Post Game | 12.15.2026",
+   "top_quote": "I thought they made the big plays at the end, and we didn't. Pretty simple. Joel Embiid had nine straight there, kind of sealed it. We didn't get good looks down at the end there. They played great defense, we could have executed better.",
+   "video_id": "B0M6pHZbXms"
+  },
+  "GqTgzI7ynJk": {
+   "channel": "HoopsHype",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-15",
+   "is_one_off": false,
+   "queued_at": "2026-12-16T06:59:12Z",
+   "run_id": "2026-12-16T0657Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-15",
+   "speaker": "",
+   "title": "Hawks, Pistons, Raptors, Warriors Interested In Anthony Davis",
+   "top_quote": "Four teams could want Anthony Davis. The Washington Wizards say he's not going anywhere for now. Jake Fisher and Mark Stein of the Stein Line report that the Hawks, Raptors, and Warriors are all interested if Washington makes him available. Ian Begley of SNY added the Pistons. Right now, Washington is not engaging in trade talks, but the Wizards are 9-17, they've already fired their coach, and Anthony Davis may opt out for a max deal via free agency.",
+   "video_id": "GqTgzI7ynJk"
+  },
+  "T13yQh1o5_w": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-15",
+   "is_one_off": false,
+   "queued_at": "2026-12-16T06:59:12Z",
+   "run_id": "2026-12-16T0657Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-15",
+   "speaker": "Mitch Johnson",
+   "title": "Mitch Johnson on Spurs Competitive Nature and Showing Out for Big Road Win",
+   "top_quote": "I thought it was just really well execution in a lot of different phases. Tonight was just a really fun game because of the competitiveness required because there's just a lot of new with the combinations and what we're asking. I thought it was one of our best games just in terms of our responses and reactions to whatever happened on the previous play in terms of short memory and just moving on to the next play. It was a fun game to be a part of.",
+   "video_id": "T13yQh1o5_w"
+  },
+  "k3gFvaHwmGQ": {
+   "channel": "Houston Rockets",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-15",
+   "is_one_off": false,
+   "queued_at": "2026-12-16T06:59:12Z",
+   "run_id": "2026-12-16T0657Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-15",
+   "speaker": "Jabari Smith",
+   "title": "Houston Rockets Jabari Smith talks giving back and bowling",
+   "top_quote": "Of course growing up with a father that played professionally and seeing how a lot of the young kids looked up to him, now young kids are looking up to you. What does that mean to you and what does it mean to be able to give back every single year? It means a lot. I saw my dad always find a way to get back to kids and interacting with kids, whether it's at the gym, grocery store, or wherever it is. It's just cool to give kids that special moment, no matter how their day been going, how their life going. So I always appreciate these moments and I have the ability to do this, so it feels good.",
+   "video_id": "k3gFvaHwmGQ"
+  },
+  "m4azLMwhwcM": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-15",
+   "is_one_off": false,
+   "queued_at": "2026-12-16T06:59:12Z",
+   "run_id": "2026-12-16T0657Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-15",
+   "speaker": "Victor Wembanyama",
+   "title": "Victor Wembanyama on Team Improving Every Day and Having Fun Together",
+   "top_quote": "So they offer us some solutions, some situations over the game, and we chose the right answer at the end. It was like we had to figure it out throughout the game, but we made the right choices. This is one of the things we improved the most.",
+   "video_id": "m4azLMwhwcM"
+  }
+ }
 }

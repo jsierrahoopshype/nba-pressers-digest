@@ -1,0 +1,81 @@
+{
+  "video_title": "Why Cleveland Needs a Move NOW + Is Wemby Behind or Ahead of Schedule?",
+  "speakers_seen": [
+    "Allie Clifton",
+    "Richard Jefferson",
+    "Kendrick Perkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kendrick Perkins",
+      "speakers": [
+        "Kendrick Perkins",
+        "Richard Jefferson"
+      ],
+      "timestamp": "1:00:02",
+      "summary_phrase": "Kendrick Perkins and Richard Jefferson discuss Eli Manning's podcast appearance",
+      "names_mentioned": [
+        "Eli Manning"
+      ],
+      "excerpt": "You could have had Big Perk.",
+      "text_blocks": [
+        {
+          "speaker": "Kendrick Perkins",
+          "text": "What did I say? What did I say?"
+        },
+        {
+          "speaker": "Richard Jefferson",
+          "text": "You know what you said."
+        },
+        {
+          "speaker": "Kendrick Perkins",
+          "text": "What did I say? You could have had Big Perk."
+        }
+      ],
+      "start_seconds": 3602,
+      "end_seconds": 3611,
+      "speaker_confidence": "named",
+      "news_score": 1,
+      "social_score": 2,
+      "social_post": "Kendrick Perkins reflects on his appearance on Eli Manning's podcast.",
+      "team": "Road Trippin",
+      "non_nba": true
+    },
+    {
+      "rank": 2,
+      "speaker": "Allie Clifton",
+      "speakers": [],
+      "timestamp": "1:00:08",
+      "summary_phrase": "Allie Clifton promotes the Road Trippin' podcast and recent guest Eli Manning",
+      "names_mentioned": [
+        "Zach LaVine",
+        "Tyler Herro",
+        "Eli Manning"
+      ],
+      "excerpt": "Today's episode, get in line. It was with Eli Manning.",
+      "quote": "Make sure to go down the Fanatics Sportsbook app, please comment, like, subscribe, tell a friend to tell a friend. Make sure to hit up Football Related. Zach LaVine and Tyler Herro, they have new episodes dropping weekly. Today's episode, get in line. It was with Eli Manning.",
+      "verbatim_original_language": "",
+      "start_seconds": 3608,
+      "end_seconds": 3626,
+      "speaker_confidence": "named",
+      "news_score": 1,
+      "social_score": 1,
+      "social_post": "Allie Clifton reminds listeners to subscribe to the Road Trippin podcast and check out their recent episode with Eli Manning.",
+      "team": "Road Trippin",
+      "non_nba": true
+    }
+  ],
+  "content_type": "podcast",
+  "content_type_source": "yt-quotes rotation",
+  "source": "hoopshype-yt-quotes",
+  "format": "ytq-1",
+  "video_id": "QZcKRr5xrXU",
+  "url": "https://www.youtube.com/watch?v=QZcKRr5xrXU",
+  "channel_team": "Road Trippin",
+  "published": "2026-12-15T22:45:13Z",
+  "duration_seconds": 3648,
+  "processed_at": "2026-12-16T06:58:21Z",
+  "run_id": "2026-12-16T0657Z-14utc",
+  "is_one_off": false
+}
