@@ -1,0 +1,335 @@
+{
+  "video_title": "Busy trade season due for Knicks? Time to panic about Jalen Brunson? | The Putback with Ian Begley",
+  "speakers_seen": [
+    "Ian Begley",
+    "Dexter Henry",
+    "Matthew Spenley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dexter Henry",
+      "timestamp": "02:11",
+      "summary_phrase": "Karl-Anthony Towns is currently the best player on the Knicks",
+      "names_mentioned": [
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "He has been the best Knick this season. He is allowed to have an off game.",
+      "quote": "I do not think it was his best game, Ian. We have seen better from him this season. It was the best effort, obviously he fouled out at the end on the jump ball, which I know probably frustrated some Knicks fans. But he has been the best Knick this season. He is allowed to have an off game. I do think this double-double streak that we are seeing from him now at 25 games is really impressive. I think, as you know from being around the team as well, Karl-Anthony Towns is just in a good place mentally and also physically. Despite everything that is going on with the talks about his contract, I think he has looked really good.",
+      "start_seconds": 131,
+      "end_seconds": 178,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dexter Henry says Karl-Anthony Towns has been the best player for the Knicks this season despite his recent off game. He notes Towns is in a good place mentally and physically.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Dexter Henry discusses Karl-Anthony Towns' recent performance and contract situation during a media segment.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dexter Henry",
+      "timestamp": "04:25",
+      "summary_phrase": "Landry Shamet is the Knicks' second-best player this season",
+      "names_mentioned": [
+        "Landry Shamet",
+        "Josh Hart",
+        "Mikal Bridges"
+      ],
+      "excerpt": "He has been the Knicks' second-best player in my opinion.",
+      "quote": "You have seen him respond. Even when he had a rough game against Miami, he responded back with another good shooting night in Houston, and then you saw what he did last night with 17 points in 21 minutes against New Orleans. He has been the Knicks' second-best player in my opinion. I agree with you 100 percent. He should be a leading candidate for Sixth Man of the Year. I think fans might get a bit worried about him starting a bit too much, but no, he has been fantastic, not just the shooting, his ability to fight through screens, point-of-attack defense, which you know Mike Brown trusts him. I think that is the biggest thing. We have seen him close games over Josh Hart, over Mikal Bridges at times when those guys have not been as consistent.",
+      "start_seconds": 265,
+      "end_seconds": 318,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Dexter Henry makes the case for Landry Shamet as the Knicks second best player this season and a legitimate candidate for Sixth Man of the Year.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Landry Shamet",
+          "Josh Hart",
+          "Mikal Bridges"
+        ],
+        "teams": [
+          "NYK",
+          "MIA",
+          "HOU",
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dexter Henry evaluates Landry Shamet's performance and his role in the rotation compared to other Knicks players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dexter Henry",
+      "timestamp": "07:32",
+      "summary_phrase": "Knicks need a backup center because current options are struggling",
+      "names_mentioned": [
+        "Mitchell Robinson",
+        "James Wiseman",
+        "Andre Drummond",
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "I think they are going to need a backup center because I am not quite sure right now.",
+      "quote": "The replacements have not worked, if we are being honest. You just gave all those numbers and it is good and you see that Mike Brown is searching for answers. If you look at the last two games, he has gone with James Wiseman as the backup over Andre Drummond, but you gave those numbers and I believe it is a minus 22 when Wiseman is on the court and Karl-Anthony Towns is off. They are losing the minutes when Karl-Anthony Towns is off the court right now and that is troublesome for this team. I do not think it is the only reason that this team has struggled a little bit in their championship defense, but I do think it is part of the reason and I think they are going to need a backup center because I am not quite sure right now that they have an NBA-ready, championship-caliber backup big on this roster.",
+      "start_seconds": 452,
+      "end_seconds": 512,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "Dexter Henry says the Knicks need to find a backup center because the current options are not championship caliber and the team is struggling in minutes when Karl-Anthony Towns is off the floor.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "James Wiseman",
+          "Andre Drummond",
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dexter Henry analyzes the Knicks' struggles with backup center production and the team's need for a roster upgrade.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ian Begley",
+      "speakers": [
+        "Ian Begley",
+        "Matthew Spenley"
+      ],
+      "timestamp": "21:58",
+      "summary_phrase": "Knicks will likely make a trade before the February deadline",
+      "names_mentioned": [],
+      "excerpt": "I would not be surprised if the Knicks did something soon.",
+      "text_blocks": [
+        {
+          "speaker": "Matthew Spenley",
+          "text": "Do you think the Knicks will wait until February towards the deadline to make a deal, or will they want to get something done beforehand?"
+        },
+        {
+          "speaker": "Ian Begley",
+          "text": "I would not be surprised if the Knicks did something soon. The reason there is you kind of know what your needs are. It is not a mystery, I think at this point. But obviously, as always, it is going to come down to price and it is going to come down to what teams are willing to take on to give up what the Knicks are looking for. But I do think that they have been aggressive, at least going back to the 15th, which was a couple of days ago."
+        }
+      ],
+      "start_seconds": 1318,
+      "end_seconds": 1363,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Ian Begley says he would not be surprised if the Knicks make a trade soon to address their roster needs rather than waiting until the February deadline.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Ian Begley discusses the likelihood of the Knicks making a trade before the February deadline.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ian Begley",
+      "speakers": [
+        "Ian Begley",
+        "Matthew Spenley"
+      ],
+      "timestamp": "24:22",
+      "summary_phrase": "Knicks are aggressive in trade talks for backup bigs",
+      "names_mentioned": [
+        "Chris Dunn"
+      ],
+      "excerpt": "They were talking in New Orleans and they were talking to the Clippers.",
+      "text_blocks": [
+        {
+          "speaker": "Matthew Spenley",
+          "text": "Are there any wings you know specifically available that the Knicks would have interest in?"
+        },
+        {
+          "speaker": "Ian Begley",
+          "text": "There, I think you are talking about maybe a bigger salary going out. And in terms of people available, I mean, Herb Jones out of New Orleans is a guy who is known to be available. I do not know what the asking price there is, but he is certainly a name that will come up a lot ahead of this trade deadline. But then, if you are looking at a rotation wing, most likely you are looking at a player who for salary matching purposes, you would need to send out a veteran salary. And so that is where that sits in terms of impactful wing off the bench or wing not necessarily rotation wing. I think those can be had with a combination of players that are on your roster and outside of the starting rotation. But when you talk about a player of Jones's caliber or beyond, that would to me necessitate a bigger salary going out."
+        }
+      ],
+      "start_seconds": 1462,
+      "end_seconds": 1529,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Ian Begley notes that Pelicans wing Herb Jones is a name that will come up a lot ahead of the trade deadline but acquiring him would likely require sending out a significant veteran salary.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Herb Jones"
+        ],
+        "teams": [
+          "NYK",
+          "NOP"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Ian Begley discusses potential wing targets for the Knicks and the salary implications of making a trade.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dexter Henry",
+      "timestamp": "26:26",
+      "summary_phrase": "Knicks will eventually need to trade a key piece",
+      "names_mentioned": [
+        "Karl-Anthony Towns",
+        "Josh Hart",
+        "Duce McBride"
+      ],
+      "excerpt": "At some point this core as we know with the Knicks is no longer going to be here.",
+      "quote": "At some point this core as we know with the Knicks is no longer going to be here and teams just get too expensive in this apron era. We saw this with the Boston Celtics recently and how they have had to retool after winning their title and the Knicks knocked them out of the playoffs a couple years ago, then they traded away key pieces. I think at some point, if the Knicks are trying to resign Karl-Anthony Towns, and then we will see what happens with Josh Hart, I do think they will have to move a key piece. And even if you want to call Duce McBride a key piece, he is a guy that, if they are going to try to upgrade a backup center here by this deadline, he is probably a key piece that is gone.",
+      "start_seconds": 1586,
+      "end_seconds": 1641,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Dexter Henry believes the Knicks will eventually have to move a key piece like Deuce McBride if they want to upgrade their backup center position before the deadline.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns",
+          "Josh Hart",
+          "Duce McBride"
+        ],
+        "teams": [
+          "NYK",
+          "BOS"
+        ],
+        "topics": [
+          "trades",
+          "contracts"
+        ],
+        "context": "Dexter Henry explains why the Knicks may eventually need to trade a key player due to salary cap constraints.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Ian Begley",
+      "timestamp": "28:30",
+      "summary_phrase": "Chris Dunn is trade-eligible before the February deadline",
+      "names_mentioned": [
+        "Chris Dunn"
+      ],
+      "excerpt": "Because he was traded the date that he was traded, I believe he is trade-eligible.",
+      "quote": "There was a trade with the Clippers and the Nuggets, one of the players involved, Chris Dunn, was as I mentioned a guy who is on the Nick radar. The interesting thing there is because he was traded the date that he was traded, I believe he is trade-eligible prior to the trade deadline here February 11th. I think because the timing of that deal happened when it happened and not a few hours later, that makes him trade-eligible. And so just a note there because for the Nick fans who saw Dunn dealt and wiped him off their proverbial board, he should still be on there because he is trade-eligible.",
+      "start_seconds": 1710,
+      "end_seconds": 1753,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Ian Begley clarifies that Chris Dunn is still trade eligible before the February deadline and should remain on the Knicks radar for potential targets.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Chris Dunn"
+        ],
+        "teams": [
+          "NYK",
+          "LAC",
+          "DEN"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Ian Begley clarifies that Chris Dunn remains trade-eligible for the Knicks despite his recent move to the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Dexter Henry",
+      "timestamp": "39:21",
+      "summary_phrase": "Aaron Gordon's trade to the Clippers was good for both sides",
+      "names_mentioned": [
+        "Aaron Gordon",
+        "Nikola Jokic"
+      ],
+      "excerpt": "It told me one they knew what they needed to get better at, and that is defense.",
+      "quote": "It told me one they knew what they needed to get better at, and that is defense. Aaron Gordon has not looked like the same player. You look at all his numbers, just, you know, he has had a lot of injuries. He was a key part of their championship team in 2023, and he just has not been the same player on the defensive side of the ball and offensively as well too. His numbers actually turned to shooting the ball look very much like it did early in his career in Orlando. So I think they knew around Jokic, they have got to get better defensively. But Ian, the other thing with that deal too, if you are looking at it from the Denver side is, it saved them a ton of money, right? It got them out of the second apron, got them closer to the first apron.",
+      "start_seconds": 2361,
+      "end_seconds": 2419,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dexter Henry says the Aaron Gordon trade was a smart move for Denver to improve their defense and get out of the second apron.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Aaron Gordon",
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN",
+          "LAC",
+          "ORL"
+        ],
+        "topics": [
+          "trades",
+          "injuries"
+        ],
+        "context": "Dexter Henry analyzes the trade involving Aaron Gordon and the financial and defensive motivations for the Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "content_type": "podcast",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "AfmWEmSiKwg",
+  "url": "https://www.youtube.com/watch?v=AfmWEmSiKwg",
+  "channel_team": "New York Knicks",
+  "published": "2026-12-17T17:52:59Z",
+  "duration_seconds": 2631,
+  "processed_at": "2026-12-17T19:00:05Z",
+  "run_id": "2026-12-17T1859Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

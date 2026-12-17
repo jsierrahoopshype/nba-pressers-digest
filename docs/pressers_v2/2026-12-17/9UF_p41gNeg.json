@@ -1,0 +1,230 @@
+{
+  "video_title": "Philadelphia 76ers Practice Media Availability 🎙️ | Anfernee Simons | 12.17.26",
+  "speakers_seen": [
+    "Anfernee Simons"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Anfernee Simons",
+      "timestamp": "00:00",
+      "summary_phrase": "Anfernee Simons on the team's need for better starts",
+      "names_mentioned": [],
+      "excerpt": "we need to get off to good starts, everybody just being on one accord and playing the game",
+      "quote": "We need to get off to good starts, everybody just being on one accord and playing the game, playing hard and playing smart and playing together. I think it's that simple. We've had some bad starts, and I think it starts in the first and second unit. We've been coming in and came out a little flat. As long as I think if we get off to a good start, first and second unit, I think we give ourselves a better chance.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Anfernee Simons says the Sixers need to focus on better starts to games to avoid playing from behind. He believes the team is currently coming out flat in the first and second units.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Anfernee Simons discusses the need for the team to improve their starts to games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Anfernee Simons",
+      "timestamp": "00:40",
+      "summary_phrase": "Anfernee Simons on the team's rebounding and communication issues",
+      "names_mentioned": [],
+      "excerpt": "they get offensive rebounds and they get extra chances at scoring and that kind of derailed us",
+      "quote": "It's hard, obviously, we haven't had good possessions in transition, and they get offensive rebounds and they get extra chances at scoring and that kind of derailed us, especially in these last couple games. The other team is just fighting a little bit harder than us. So tonight we got to bring the energy. We got to be the harder-playing team tonight to get us back on the right track.",
+      "verbatim_original_language": "",
+      "start_seconds": 40,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Anfernee Simons admits the team has been struggling with transition defense and rebounding lately. He says the Sixers need to be the harder playing team tonight to get back on track.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Anfernee Simons addresses the team's recent struggles with transition defense and rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Anfernee Simons",
+      "timestamp": "01:11",
+      "summary_phrase": "Anfernee Simons on maintaining team identity during losing streaks",
+      "names_mentioned": [],
+      "excerpt": "we're going to have moments like this. Obviously, the hype around the team, big expectations",
+      "quote": "We're going to have moments like this. Obviously, the hype around the team, big expectations, the way we started the season as well, they feel like we shouldn't go through this. But I feel like this is the perfect storm for us. We get to learn more about ourselves, all the things that we might have ignored because we were winning is coming out now, and we're addressing it right now. So I think it's the perfect storm for us to go out there and see what we made of as a team.",
+      "verbatim_original_language": "",
+      "start_seconds": 71,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Anfernee Simons calls the Sixers current losing stretch the perfect storm. He says the team is finally addressing issues they ignored while they were winning earlier in the season.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Anfernee Simons reflects on how the team is using their current losing streak as a learning opportunity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Anfernee Simons",
+      "timestamp": "02:14",
+      "summary_phrase": "Anfernee Simons on the team's execution in close games",
+      "names_mentioned": [],
+      "excerpt": "we've been in a lot of close games and we've been able to execute when it counted",
+      "quote": "We've been in a lot of close games and we've been able to execute when it counted. Sometimes we were in close games that we feel like we shouldn't have been. But once again, those situations like that are going to help us in the long run as well. Overall, I think we've been focused on everything that we've been doing, doing wrong, maybe mistakes we made in the first three quarters where maybe we should have had a better lead and ended up being a close game.",
+      "verbatim_original_language": "",
+      "start_seconds": 134,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Anfernee Simons on the team's execution in close games: We have been focused on the mistakes we made in the first three quarters that allowed games to stay close when we should have had a better lead.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Anfernee Simons discusses the team's performance and execution in close game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Anfernee Simons",
+      "timestamp": "03:26",
+      "summary_phrase": "Anfernee Simons on the impact of returning injured players",
+      "names_mentioned": [
+        "Jaylen Brown",
+        "Jalen Brunson"
+      ],
+      "excerpt": "obviously we've been struggling to rebound, those guys are very great rebounders, it's going to help us",
+      "quote": "Obviously we've been struggling to rebound, those guys are very great rebounders, it's going to help us out as well. Defensively they're going to help us out as well. Obviously shot-making, Jaylen Brown, Jalen Brunson, it's going to be able to help us obviously in the scoring department, defensive department. Being able to space the floor and being able to throw another body at hoops tonight or something like that. I think obviously before they went out they were helping us out tremendously, so it's going to be good to see them potentially come back.",
+      "verbatim_original_language": "",
+      "start_seconds": 206,
+      "end_seconds": 243,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Anfernee Simons says the potential return of Jaylen Brown and Jalen Brunson will be a major boost for the Sixers in rebounding, defense, and floor spacing.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaylen Brown",
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Anfernee Simons discusses the expected impact of Jaylen Brown and Jalen Brunson returning from injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Anfernee Simons",
+      "timestamp": "04:02",
+      "summary_phrase": "Anfernee Simons on Jaylen Brown and Jalen Brunson's leadership during injury",
+      "names_mentioned": [
+        "Jaylen Brown",
+        "Jalen Brunson"
+      ],
+      "excerpt": "it's been good as obviously to hear his voice and hear his perspective on the things",
+      "quote": "Yeah, Jalen Brunson has been right with us through the storm and I think it's been good as obviously to hear his voice and hear his perspective on the things that we need to get better at, the things that we need to adjust in order to become successful in the game in those moments. And so I think he's going to bring back his dog mentality, his wanting to understand how to win in a multitude of ways. And so I think it's exciting to have them potentially be back.",
+      "verbatim_original_language": "",
+      "start_seconds": 242,
+      "end_seconds": 277,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Anfernee Simons says Jalen Brunson has been vocal during his injury absence and is ready to bring his dog mentality back to the Sixers lineup.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Anfernee Simons praises Jalen Brunson for his leadership and engagement while sidelined with an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Anfernee Simons",
+      "timestamp": "04:39",
+      "summary_phrase": "Anfernee Simons on his shooting slump and overthinking",
+      "names_mentioned": [],
+      "excerpt": "the easy thing to do is overthink it, and I understand that I've been a great shooter",
+      "quote": "The easy thing to do is overthink it, and I understand that I've been a great shooter for most of my career and I've kind of been through every slump. It's a different feeling. I mean, I think the last couple games where I went maybe like 0-for-9 in the past like three games or something like that, that was, you know, it's easy to overthink that situation. But then I kind of go back and respect that at one point in my career I was going 0-for-9 in a game, I mean, one single game. So not overthinking it, but also understand that maybe I need to see the ball go through the net a little bit, get extra shots up, and then go out there and play the game and shoot the ball confidently and live with the results from there.",
+      "verbatim_original_language": "",
+      "start_seconds": 279,
+      "end_seconds": 334,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Anfernee Simons opens up about his recent shooting slump: It is easy to overthink it, but I have to respect that I have been through every slump in my career. I just need to see the ball go through the net.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Anfernee Simons explains his mindset while working through a recent shooting slump.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "9UF_p41gNeg",
+  "url": "https://www.youtube.com/watch?v=9UF_p41gNeg",
+  "channel_team": "Philadelphia 76ers",
+  "published": "2026-12-17T17:54:15Z",
+  "duration_seconds": 348,
+  "processed_at": "2026-12-17T18:59:51Z",
+  "run_id": "2026-12-17T1859Z-14utc",
+  "is_one_off": false
+}
