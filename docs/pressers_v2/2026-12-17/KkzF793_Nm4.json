@@ -1,0 +1,116 @@
+{
+  "video_title": "Michael Porter Jr. | Pelicans vs. Knicks Postgame Interview 12/16/2026",
+  "speakers_seen": [
+    "Michael Porter Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Michael Porter Jr.",
+      "timestamp": "00:41",
+      "summary_phrase": "Michael Porter Jr. on the team's need for chemistry and practice",
+      "names_mentioned": [
+        "Jaylen Brunson"
+      ],
+      "excerpt": "We're not on the same page in terms of what we should get to offensively.",
+      "quote": "Hopefully two or three practices, working on different situations. Fourth quarter in the Laker game, late fourth quarter tonight, I think we're not on the same page in terms of what we should get to offensively. That'll take a little time.",
+      "verbatim_original_language": "",
+      "start_seconds": 41,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Michael Porter Jr says the Pelicans are struggling with late game execution and need more practice time to get on the same page offensively",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Michael Porter Jr. discusses the team's need for more practice time to improve offensive execution during late-game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Michael Porter Jr.",
+      "timestamp": "01:14",
+      "summary_phrase": "Michael Porter Jr. on the team's offensive potential and pace",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "We don't have to stare at a set defense. If you don't have anything, move the ball.",
+      "quote": "I think just pace, moving the ball, getting inside to side. We got a lot of different dudes that can attack. So we don't have to stare at a set defense. If you don't have anything, move the ball, some of those can attack. I think when we play with pace and assertiveness in that way, we're going to be tough to stop.",
+      "verbatim_original_language": "",
+      "start_seconds": 74,
+      "end_seconds": 98,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Michael Porter Jr believes the Pelicans will be tough to stop if they focus on playing with pace and moving the ball to keep defenses from setting up",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Michael Porter Jr. explains how the team can become more difficult to defend by playing with increased pace and ball movement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Michael Porter Jr.",
+      "timestamp": "01:44",
+      "summary_phrase": "Michael Porter Jr. on finding balance playing with Zion Williamson",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "I need to find a balance of spacing and also trying to be involved and be aggressive.",
+      "quote": "I'm coming to a new team. Zion has obviously been here a long time. We want the ball in his hands in the fourth quarter a lot. So I need to find a balance of spacing and also trying to be involved and be aggressive and be in the two-man action with Zion so that they have to pick their poison and either load up to him or stay home with me.",
+      "verbatim_original_language": "",
+      "start_seconds": 104,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Michael Porter Jr on playing alongside Zion Williamson: We want the ball in his hands in the fourth quarter, so I need to find a balance of spacing and being aggressive in our two man action",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Michael Porter Jr. discusses his efforts to adjust his playing style to complement Zion Williamson's role in the offense.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "KkzF793_Nm4",
+  "url": "https://www.youtube.com/watch?v=KkzF793_Nm4",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-17T05:26:54Z",
+  "duration_seconds": 167,
+  "processed_at": "2026-12-17T05:47:20Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

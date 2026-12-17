@@ -1,0 +1,316 @@
+{
+  "video_title": "Jordi Fernández + Trey Murphy III Postgame Press Conferences vs. Dallas",
+  "speakers_seen": [
+    "Jordi Fernández",
+    "Trey Murphy III"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordi Fernández",
+      "timestamp": "00:08",
+      "summary_phrase": "Jordi Fernández on the Nets' turnover issues against Dallas",
+      "names_mentioned": [],
+      "excerpt": "we knew that turnovers were a key, obviously we did a good job in the first half",
+      "quote": "I haven't watched all of them, but I'm pretty sure with the preparation for this game, we knew that turnovers were a key, obviously we did a good job in the first half, not to start the game, but did a very, very good job in the second quarter. You see it in the score and the defense, and then we come out in the third quarter and we had eight turnovers for 14 points on one quarter. And that's hard, that's hard to come back from.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordi Fernandez on the Nets turnover issues against Dallas: We had eight turnovers for 14 points in one quarter and that is hard to come back from.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Jordi Fernández discusses the team's turnover issues during the third quarter of their game against Dallas.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordi Fernández",
+      "timestamp": "00:45",
+      "summary_phrase": "Jordi Fernández on managing Bruce Brown's minutes",
+      "names_mentioned": [
+        "Bruce Brown"
+      ],
+      "excerpt": "it's density of games, played over 30 minutes, obviously we have a plan for him",
+      "quote": "It's density of games, played over 30 minutes, obviously we have a plan for him, and it's as much as I can give you because I'm not going to give you the exact number of what we're doing with. But if you think about it, we have four games a week for whatever two, three, or four straight weeks. So we have to be very smart with that, and that's pretty much it. He had a good game.",
+      "text_blocks": [],
+      "start_seconds": 45,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordi Fernandez says the Nets have a plan to manage Bruce Brown's minutes given the dense schedule of four games a week.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bruce Brown"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernández explains the team's plan for managing Bruce Brown's minutes due to a dense schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordi Fernández",
+      "timestamp": "01:13",
+      "summary_phrase": "Jordi Fernández on the team's foul trouble",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "I'm not going to get fined, so yeah, they did a great job.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "As good as Cooper Flagg is, I mean, how galling is it when one guy gets more free throws than your entire team?"
+        },
+        {
+          "speaker": "Jordi Fernández",
+          "text": "I'm not going to get fined, so yeah, they did a great job. We also fouled, so we got to be better."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Jordi Fernández"
+      ],
+      "reporter_split": true,
+      "start_seconds": 73,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Jordi Fernandez on the free throw disparity against Dallas: How galling is it when one guy gets more free throws than your entire team? I am not going to get fined so yeah they did a great job.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernández reacts to a question about Cooper Flagg getting more free throws than the entire Nets team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordi Fernández",
+      "timestamp": "01:34",
+      "summary_phrase": "Jordi Fernández on Trey Murphy III's second-half performance",
+      "names_mentioned": [
+        "Trey Murphy III"
+      ],
+      "excerpt": "it felt like he's adjusting to things and being more aggressive",
+      "quote": "I don't know because I'm not in his mind, but I think that like you said, it felt like he, you know, like he's adjusting to things and being more aggressive and you know, I like where he's at. Obviously there's got to be more work to do there. He was also part of that turnover crew that didn't help in that third quarter, but obviously I give him a pass because he just got here and we got to keep working.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jordi Fernandez on Trey Murphy III: He was part of that turnover crew that did not help in the third quarter but I give him a pass because he just got here.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Trey Murphy III"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernández evaluates Trey Murphy III's performance and his adjustment to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordi Fernández",
+      "timestamp": "02:28",
+      "summary_phrase": "Jordi Fernández on improving paint scoring opportunities",
+      "names_mentioned": [],
+      "excerpt": "we are creating the threes, but you have to do it through touching the paint",
+      "quote": "I think that if you watch what this team does, it makes sense that you are creating the threes, but you have to do it through touching the paint. I think that a lot of those more ways to get easy paint points are to do it in transition, and for different reasons, lack of rebounding at times, turnovers at times, it's just hard to run. So we got to find those ways, find ball movement, body movement.",
+      "text_blocks": [],
+      "start_seconds": 148,
+      "end_seconds": 178,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Jordi Fernandez says the Nets need to find more ways to get easy paint points through transition and better ball movement.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernández discusses the need for better paint scoring and ball movement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Trey Murphy III",
+      "timestamp": "03:37",
+      "summary_phrase": "Trey Murphy III on the team's turnover struggles",
+      "names_mentioned": [],
+      "excerpt": "I mean we turned the ball over, that was the biggest thing",
+      "quote": "I mean we turned the ball over, that was the biggest thing. They're a good defensive team, especially when they get to switching, so you know, there's not a lot of advantages created because they try to keep a body in front of a body. And yeah, we were just sloppy with the ball and I have four of them myself, so you know, I'll take a lot of the blame on that one.",
+      "text_blocks": [],
+      "start_seconds": 217,
+      "end_seconds": 245,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Trey Murphy III takes accountability for the Nets loss: We were just sloppy with the ball and I have four of them myself so I will take a lot of the blame on that one.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Trey Murphy III takes responsibility for his turnovers during the game against Dallas.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Trey Murphy III",
+      "timestamp": "04:43",
+      "summary_phrase": "Trey Murphy III on adjusting to a new system",
+      "names_mentioned": [],
+      "excerpt": "it takes time to integrate yourself into a team, but I know I'll be fine",
+      "quote": "It's just basketball at the end of the day. Obviously it's a different system and I'm still learning on the fly and still trying to play as hard as I can. It takes time to integrate yourself into a team, but I know I'll be fine and I know I'll be able to help this team get more wins.",
+      "text_blocks": [],
+      "start_seconds": 283,
+      "end_seconds": 306,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Trey Murphy III on adjusting to the Nets system: It is just basketball at the end of the day. It takes time to integrate yourself into a team but I know I will be fine.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Trey Murphy III talks about the process of learning a new system after joining the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Trey Murphy III",
+      "timestamp": "05:19",
+      "summary_phrase": "Trey Murphy III on the shooting of Yegor Demin and Michael Brown Jr.",
+      "names_mentioned": [
+        "Yegor Demin",
+        "Michael Brown Jr."
+      ],
+      "excerpt": "both those guys work extremely hard",
+      "quote": "Both those guys work extremely hard. I saw Yegor in the gym late last night when I was out there shooting. I see Michael shooting before shootaround. Like those guys work really hard, so I'm not surprised when they go out there and hit shots like that. Yegor, he just is a great shooter and so is Michael. He's so dynamic on the ball and his jump shot creates a lot of opportunities for us.",
+      "text_blocks": [],
+      "start_seconds": 319,
+      "end_seconds": 348,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Trey Murphy III praises the work ethic of teammates Yegor Demin and Michael Brown Jr: I am not surprised when they go out there and hit shots like that.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Yegor Demin",
+          "Michael Brown Jr."
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trey Murphy III praises the work ethic and shooting ability of his teammates Yegor Demin and Michael Brown Jr.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Trey Murphy III",
+      "timestamp": "06:38",
+      "summary_phrase": "Trey Murphy III on his deep spacing and Court Brewer's influence",
+      "names_mentioned": [
+        "Court Brewer"
+      ],
+      "excerpt": "Court Brewer, he was my player development coach in New Orleans",
+      "quote": "Court Brewer, he was my player development coach in New Orleans and my second year, he was like, you know, if Z is going to be out there, he's going to need a lot of space. And if you're able to shoot from back here, it's a longer closeout, there's more space for Z. So we're just going to practice out here. We spent a lot of that off-season working on the four-point line.",
+      "text_blocks": [],
+      "start_seconds": 398,
+      "end_seconds": 426,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Trey Murphy III explains his deep shooting range: We spent a lot of that off-season working on the four-point line to create more space for Z.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Court Brewer"
+        ],
+        "teams": [
+          "BKN",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Trey Murphy III explains how his former coach Court Brewer helped him develop his deep shooting range.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "YKg9n4Xamtc",
+  "url": "https://www.youtube.com/watch?v=YKg9n4Xamtc",
+  "channel_team": "Brooklyn Nets",
+  "published": "2026-12-17T05:37:33Z",
+  "duration_seconds": 450,
+  "processed_at": "2026-12-17T05:47:12Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false,
+  "third_party": true
+}

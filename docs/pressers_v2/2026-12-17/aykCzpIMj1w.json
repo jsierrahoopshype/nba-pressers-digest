@@ -1,0 +1,235 @@
+{
+  "video_title": "Jalen Green | Pelicans vs. Knicks Postgame Interview 12/16/2026",
+  "speakers_seen": [
+    "Jalen Green",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jalen Green",
+      "timestamp": "00:04",
+      "summary_phrase": "Jalen Green on the need to better contain Alec Burks",
+      "names_mentioned": [
+        "Alec Burks"
+      ],
+      "excerpt": "We got to do a better job containing Alec Burks towards the end.",
+      "quote": "We got to do a better job containing Alec Burks towards the end. We know what he wanted to do at the end of the game, we've seen it before, so we just got to do a better job with the response there.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jalen Green says the Pelicans need to do a better job containing Alec Burks late in games. We know what he wanted to do at the end of the game, we have seen it before, so we just have to do a better job with the response there.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Alec Burks"
+        ],
+        "teams": [
+          "NOP",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Jalen Green discusses the Pelicans defensive performance against Alec Burks during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jalen Green",
+      "timestamp": "00:31",
+      "summary_phrase": "Jalen Green on adjusting to the team's new starting lineup",
+      "names_mentioned": [],
+      "excerpt": "I think we are adjusting well. I think we are figuring it out each game.",
+      "quote": "I think we are adjusting well. I think we are figuring it out each game. We have been on the road, East Coast, West Coast, new starting lineup, just a lot going on. I think we are adjusting well.",
+      "verbatim_original_language": "",
+      "start_seconds": 31,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jalen Green on the Pelicans adjusting to a new starting lineup: I think we are adjusting well. I think we are figuring it out each game. We have been on the road, East Coast, West Coast, new starting lineup, just a lot going on.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jalen Green reflects on how the team is adjusting to a new starting lineup during a road trip.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jalen Green",
+      "timestamp": "00:43",
+      "summary_phrase": "Jalen Green on the team's need to improve closing games",
+      "names_mentioned": [],
+      "excerpt": "Obviously got to do a better job closing. I feel like we got a good look.",
+      "quote": "Obviously got to do a better job closing. I feel like we got a good look. I mean, I have made that shot a million times, been playing basketball forever, so just short. I think it was a good look overall, but we got to close.",
+      "verbatim_original_language": "",
+      "start_seconds": 43,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Jalen Green on his missed shot at the end of the game: I have made that shot a million times, been playing basketball forever, so just short. I think it was a good look overall, but we have to close.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jalen Green comments on his missed shot and the team's overall failure to close out the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jalen Green",
+      "timestamp": "01:07",
+      "summary_phrase": "Jalen Green on his early impressions playing with Michael Porter Jr.",
+      "names_mentioned": [
+        "Michael Porter Jr."
+      ],
+      "excerpt": "He has a lot of gravity, especially to the floor. Lights out shooter.",
+      "quote": "He has a lot of gravity, especially to the floor. Lights out shooter. It has been great.",
+      "verbatim_original_language": "",
+      "start_seconds": 67,
+      "end_seconds": 74,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jalen Green on playing with Michael Porter Jr.: He has a lot of gravity, especially to the floor. Lights out shooter. It has been great.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Michael Porter Jr."
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Green shares his early impressions of playing alongside teammate Michael Porter Jr.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jalen Green",
+      "timestamp": "01:30",
+      "summary_phrase": "Jalen Green on the team's growing chemistry and maturity",
+      "names_mentioned": [],
+      "excerpt": "We are getting more comfortable with each other.",
+      "quote": "We are getting more comfortable with each other. Last two games were crunch time down the stretch, and I think that is a good sign overall. Obviously, we got to have a little more maturity in closing the games, and that is what will come. I think we figured out what works tonight, had a couple lapses defensively.",
+      "verbatim_original_language": "",
+      "start_seconds": 90,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jalen Green says the Pelicans need more maturity in closing games. We are getting more comfortable with each other. Obviously, we have to have a little more maturity in closing the games, and that is what will come.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jalen Green discusses the team's growing chemistry and the need for more maturity in crunch time situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jalen Green",
+      "timestamp": "02:03",
+      "summary_phrase": "Jalen Green on his individual role and comfort level",
+      "names_mentioned": [],
+      "excerpt": "I feel like I am able to be myself here, get back to myself.",
+      "quote": "I feel like I am able to be myself here, get back to myself, and I feel like each game it is just going to get better and better. Just stacking days and buying into what we got going.",
+      "verbatim_original_language": "",
+      "start_seconds": 123,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jalen Green on his role in New Orleans: I feel like I am able to be myself here, get back to myself, and I feel like each game it is just going to get better and better. Just stacking days and buying into what we have going.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jalen Green talks about his comfort level and individual role within the Pelicans organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jalen Green",
+      "timestamp": "02:31",
+      "summary_phrase": "Jalen Green on Michael Porter Jr.'s ability to get to the rim",
+      "names_mentioned": [
+        "Michael Porter Jr."
+      ],
+      "excerpt": "He gets downhill so easily. It is fun playing with somebody that can get to the rim.",
+      "quote": "He gets downhill so easily. The gravity and him just being very explosive, it is fun playing with somebody that can get to the rim at will. But we got to figure out how to close the games.",
+      "verbatim_original_language": "",
+      "start_seconds": 151,
+      "end_seconds": 166,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jalen Green on Michael Porter Jr.: He gets downhill so easily. The gravity and him just being very explosive, it is fun playing with somebody that can get to the rim at will.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Michael Porter Jr."
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Green praises Michael Porter Jr. for his explosive ability to get to the rim.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "aykCzpIMj1w",
+  "url": "https://www.youtube.com/watch?v=aykCzpIMj1w",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-17T05:26:02Z",
+  "duration_seconds": 175,
+  "processed_at": "2026-12-17T05:47:22Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

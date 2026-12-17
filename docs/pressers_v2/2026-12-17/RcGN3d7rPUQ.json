@@ -1,0 +1,427 @@
+{
+  "video_title": "Victor Wembanyama on Spurs Having Fun in Different Ways During Win Streak",
+  "speakers_seen": [
+    "Victor Wembanyama"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Victor Wembanyama",
+      "speakers": [],
+      "timestamp": "00:14",
+      "summary_phrase": "Victor Wembanyama on managing limited minutes and body maintenance",
+      "names_mentioned": [],
+      "excerpt": "It's that time of the season where we get to take care of our bodies.",
+      "quote": "It's not too difficult. I've been through it before and it's that time of the season where we get to take care of our bodies. We're just going through different kinds of challenges, but it's not the worst.",
+      "verbatim_original_language": "",
+      "start_seconds": 14,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on managing his workload during the season: It is that time of the year where we get to take care of our bodies. We are going through different kinds of challenges but it is not the worst.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Victor Wembanyama discusses his approach to managing his body and limited minutes during a busy stretch of the NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Victor Wembanyama",
+      "speakers": [],
+      "timestamp": "00:57",
+      "summary_phrase": "Victor Wembanyama on the Spurs' recent development and progress",
+      "names_mentioned": [],
+      "excerpt": "It's a great sign of development. It shows potential as well.",
+      "quote": "It's a good sign. We're seeing some new things, some new interesting things in the last two days. It's a great sign of development. It shows potential as well. It's good, we're having fun in different ways, and seeing guys we're not used to seeing on the court that much is also a real pleasure.",
+      "verbatim_original_language": "",
+      "start_seconds": 57,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama says the Spurs are seeing interesting signs of development lately: It is a great sign of development. It shows potential as well. We are having fun in different ways.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama comments on the recent development and progress of his teammates during a winning streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Victor Wembanyama",
+      "speakers": [],
+      "timestamp": "01:36",
+      "summary_phrase": "Victor Wembanyama on prioritizing joy and fun in basketball",
+      "names_mentioned": [],
+      "excerpt": "We all want to be happy. We all want to enjoy life.",
+      "quote": "We all want to be happy. We all want to enjoy life, and this is such an important part of our life. Having fun is the main thing, always. But also, we have fun when we win, so we're doing a pretty good job at it so far.",
+      "verbatim_original_language": "",
+      "start_seconds": 96,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on the importance of joy: We all want to be happy. We all want to enjoy life, and this is such an important part of our life. Having fun is the main thing, always.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama reflects on the importance of finding joy and having fun while playing basketball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Victor Wembanyama",
+      "speakers": [],
+      "timestamp": "02:21",
+      "summary_phrase": "Victor Wembanyama on Scotty Barnes' injury and player health",
+      "names_mentioned": [
+        "Scotty Barnes"
+      ],
+      "excerpt": "It's always so heartbreaking to see guys going down and especially the pain he was in.",
+      "quote": "I didn't say anything to him. He looked in such pain that I don't think he could have heard anyways. It's always so heartbreaking to see guys going down and especially the pain he was in was very hard to see. I want the guys I compete against to be healthy, especially the guys who are good and who offer great competition and great challenges. I'm very empathetic towards that, so it's very sad to see.",
+      "verbatim_original_language": "",
+      "start_seconds": 141,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Victor Wembanyama on seeing Scottie Barnes get injured: It is always so heartbreaking to see guys going down. I want the guys I compete against to be healthy, especially the guys who are good and who offer great competition.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "SAS",
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Victor Wembanyama expresses empathy after witnessing Scottie Barnes suffer an injury during their game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Victor Wembanyama",
+      "speakers": [],
+      "timestamp": "03:14",
+      "summary_phrase": "Victor Wembanyama on the support of Toronto fans",
+      "names_mentioned": [],
+      "excerpt": "It's a different type of crowd. I like Toronto.",
+      "quote": "It's a motivating factor regardless. It's good, it's a different type of crowd. I like Toronto. There's lots of French, lots of French out there. It's fun, it's good, it's a different type of crowd.",
+      "verbatim_original_language": "",
+      "start_seconds": 194,
+      "end_seconds": 207,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on playing in Toronto: I like Toronto. There is lots of French out there. It is fun, it is good, it is a different type of crowd.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama shares his thoughts on the unique atmosphere and support from the crowd in Toronto.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Victor Wembanyama",
+      "speakers": [],
+      "timestamp": "03:44",
+      "summary_phrase": "Victor Wembanyama on playing through injuries and team availability",
+      "names_mentioned": [],
+      "excerpt": "I want to show up, especially when we're hurt.",
+      "quote": "A lot of pride, as we were seeing earlier, we're facing different kinds of challenges throughout the year and I want to show up. I need to show up, especially when we're hurt. Now, there are also times where, as a player who's taking up a lot of the workload because I'm involved a lot and I play the most minutes, these guys are going to have to have my back at times. But in a case like today, I need to show up for the team and show up healthy, in shape, and with the right energy.",
+      "verbatim_original_language": "",
+      "start_seconds": 224,
+      "end_seconds": 262,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on his role and team reliance: There are times where, as a player who is taking up a lot of the workload, these guys are going to have to have my back at times.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Victor Wembanyama discusses his commitment to playing through challenges and the need for team support regarding his workload.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Victor Wembanyama",
+      "speakers": [],
+      "timestamp": "04:57",
+      "summary_phrase": "Victor Wembanyama on the talent of Adama Sanogo",
+      "names_mentioned": [
+        "Adama Sanogo"
+      ],
+      "excerpt": "Very talented, natural. Feels very European.",
+      "quote": "Very talented, natural. Feels very European. Played against a lot of guys who gave me the same feel growing up, especially in FIBA back competitions.",
+      "verbatim_original_language": "",
+      "start_seconds": 297,
+      "end_seconds": 307,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on Adama Sanogo: Very talented, natural. Feels very European. Played against a lot of guys who gave me the same feel growing up.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Adama Sanogo"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama evaluates the playing style and talent of Adama Sanogo.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Victor Wembanyama",
+      "speakers": [],
+      "timestamp": "05:33",
+      "summary_phrase": "Victor Wembanyama on developing his own game and decision-making",
+      "names_mentioned": [
+        "Kevin Durant"
+      ],
+      "excerpt": "At the end of the day, I have to figure out my own answers.",
+      "quote": "Lots of the advice, whether that I've heard personally or which is out there in general, a lot of it is good advice. But at the end of the day, I have to figure out my own answers. Literally nobody knows what it feels like to have a body like mine and to do what I do. So I'm taking the info left and right, taking the insight, experimenting, and figuring out my own answers.",
+      "verbatim_original_language": "",
+      "start_seconds": 333,
+      "end_seconds": 362,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Victor Wembanyama on his unique development: Literally nobody knows what it feels like to have a body like mine and to do what I do. So I am taking the info, experimenting, and figuring out my own answers.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama explains his process for filtering advice and figuring out his own path for his unique body type.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Victor Wembanyama",
+      "speakers": [],
+      "timestamp": "06:28",
+      "summary_phrase": "Victor Wembanyama on balancing aggression and shot selection",
+      "names_mentioned": [],
+      "excerpt": "Being aggressive should be constant.",
+      "quote": "Being aggressive should be constant, because regardless of who we're talking about, shots at the rim are the most effective. But then, you know, if I could go to the rim every time I would, of course, but teams are saying to not let him go to the rim. So it's easy said than done to go to the rim. And now you got to, you know, have a plan B and a plan C and a plan D, etc. And teams go back and forth. When you know, when your plan B becomes very effective, sometimes plan A will be open again. So it's a game of chess, and developing those multiple options and knowing to go there every single time, I feel like it's how you become a great scorer.",
+      "verbatim_original_language": "",
+      "start_seconds": 388,
+      "end_seconds": 439,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Victor Wembanyama on his offensive approach: It is a game of chess, and developing those multiple options and knowing to go there every single time, I feel like it is how you become a great scorer.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama discusses the strategic challenge of balancing aggression at the rim with developing multiple offensive options.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Victor Wembanyama",
+      "speakers": [],
+      "timestamp": "07:41",
+      "summary_phrase": "Victor Wembanyama on his inspiration from Stipe Miocic",
+      "names_mentioned": [
+        "Stipe Miocic"
+      ],
+      "excerpt": "Definitely love his version and a lot of knowledge from Stipe himself.",
+      "quote": "Definitely love his version and a lot of knowledge from Stipe himself on the times we've been together. Great, it was a great person to meet, it was amazing. I'm a big fan. I don't know that much about it, I'm kind of a new fan. I don't know that much about it, but I know what I feel when I watch a fight, especially when I watch a fight from a French fighter. Very, very entertaining, especially the UFC. I've seen it twice now. It's a different kind of entertainment, you know, than team sports. I'm looking forward to learning more about it and watching more fights for sure.",
+      "verbatim_original_language": "",
+      "start_seconds": 461,
+      "end_seconds": 503,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Victor Wembanyama on his interest in the UFC: It is a different kind of entertainment than team sports. I am looking forward to learning more about it and watching more fights for sure.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stipe Miocic"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama talks about his interest in UFC and his appreciation for fighter Stipe Miocic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Victor Wembanyama",
+      "speakers": [],
+      "timestamp": "08:59",
+      "summary_phrase": "Victor Wembanyama on his role in the offense in the fourth quarter",
+      "names_mentioned": [],
+      "excerpt": "C'est quelque chose qui est absolument à faire pendant le match.",
+      "quote": "J'ai déjà fait l'effort par le passé de pas forcément impliquer mes coéquipiers assez. Et c'est quelque chose qui est absolument à faire pendant le match parce que oui évidemment, je pourrais prendre la balle à chaque possession et essayer de marquer, faire des isolations tout simplement. Mais ça n'est pas mes coéquipiers en rythme, ça travaille pas la défense, ça travaille pas les différentes options, ça les pousse pas à aller chercher leur plan B, leur plan C, etc. Et même dans une idée de développement et de conservation d'énergie aussi, il faut impliquer tout le monde. Donc après, il y a des moments comme dans le quatrième quart-temps où il faut juste marquer, peu importe la manière.",
+      "verbatim_original_language": "J'ai déjà fait l'effort par le passé de pas forcément impliquer mes coéquipiers assez. Et c'est quelque chose qui est absolument à faire pendant le match parce que oui évidemment, je pourrais prendre la balle à chaque possession et essayer de marquer, faire des isolations tout simplement. Mais ça n'est pas mes coéquipiers en rythme, ça travaille pas la défense, ça travaille pas les différentes options, ça les pousse pas à aller chercher leur plan B, leur plan C, etc. Et même dans une idée de développement et de conservation d'énergie aussi, il faut impliquer tout le monde. Donc après, il y a des moments comme dans le quatrième quart-temps où il faut juste marquer, peu importe la manière.",
+      "start_seconds": 539,
+      "end_seconds": 585,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on fourth quarter decision making: I could take the ball every possession and try to score, but that does not get my teammates in rhythm. It is about development and conserving energy.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama explains the importance of involving teammates in the offense to maintain rhythm and energy throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Victor Wembanyama",
+      "speakers": [],
+      "timestamp": "09:58",
+      "summary_phrase": "Victor Wembanyama on managing energy during back-to-back games",
+      "names_mentioned": [],
+      "excerpt": "Je suis un peu arrivé à la conclusion que je me sentirais pas forcément bien à chaque match.",
+      "quote": "Je suis un peu arrivé à la conclusion que je me sentirais pas forcément bien à chaque match, peu importe ce que je fais. Et parfois on fait, je dirais même trop d'efforts à l'échauffement et dans la préparation, ce qui fait qu'en fait on va plus perdre de l'énergie. À des moments, il faut, il vaut mieux conserver son énergie, s'échauffer plus doucement, moins longtemps. Après, la vraie clé comme d'habitude, c'est le sommeil. Surtout dans un back-to-back, on arrive, on arrive à quoi, 4h du matin à l'hôtel, faut dormir direct, faut pas traîner, faut pas aller sur son téléphone. Plus facile à dire qu'à faire évidemment, mais c'est le plus important.",
+      "verbatim_original_language": "Je suis un peu arrivé à la conclusion que je me sentirais pas forcément bien à chaque match, peu importe ce que je fais. Et parfois on fait, je dirais même trop d'efforts à l'échauffement et dans la préparation, ce qui fait qu'en fait on va plus perdre de l'énergie. À des moments, il faut, il vaut mieux conserver son énergie, s'échauffer plus doucement, moins longtemps. Après, la vraie clé comme d'habitude, c'est le sommeil. Surtout dans un back-to-back, on arrive, on arrive à quoi, 4h du matin à l'hôtel, faut dormir direct, faut pas traîner, faut pas aller sur son téléphone. Plus facile à dire qu'à faire évidemment, mais c'est le plus important.",
+      "start_seconds": 598,
+      "end_seconds": 642,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Victor Wembanyama on his recovery routine: The real key is sleep. Especially in a back to back, we arrive at 4am at the hotel, you have to sleep direct, you cannot hang around, you cannot go on your phone.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Victor Wembanyama discusses the importance of sleep and energy conservation during back-to-back game schedules.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Victor Wembanyama",
+      "speakers": [],
+      "timestamp": "11:01",
+      "summary_phrase": "Victor Wembanyama on the atmosphere in Toronto",
+      "names_mentioned": [],
+      "excerpt": "C'est en grande partie bien sûr la foule francophone.",
+      "quote": "Il y a peut-être d'autres caractéristiques. Après, je suis pas venu ici assez souvent pour le savoir en détail, j'aimerais bien plus venir. Mais c'est en grande partie bien sûr la foule francophone et le public francophone pardon, et il y a pas mal de maillots des Spurs aussi dans les tribunes aujourd'hui.",
+      "verbatim_original_language": "Il y a peut-être d'autres caractéristiques. Après, je suis pas venu ici assez souvent pour le savoir en détail, j'aimerais bien plus venir. Mais c'est en grande partie bien sûr la foule francophone et le public francophone pardon, et il y a pas mal de maillots des Spurs aussi dans les tribunes aujourd'hui.",
+      "start_seconds": 661,
+      "end_seconds": 681,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on the Toronto crowd: It is in large part of course the French speaking crowd and there are quite a few Spurs jerseys in the stands today.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama comments on the presence of French-speaking fans and Spurs supporters in the Toronto arena.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "RcGN3d7rPUQ",
+  "url": "https://www.youtube.com/watch?v=RcGN3d7rPUQ",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-17T05:44:06Z",
+  "duration_seconds": 687,
+  "processed_at": "2026-12-17T05:47:21Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

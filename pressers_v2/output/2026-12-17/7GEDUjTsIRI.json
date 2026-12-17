@@ -1,0 +1,213 @@
+{
+  "video_title": "Mitch Johnson on Spurs Having the Right Energy and Approach During Win Streak",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:17",
+      "summary_phrase": "Victor Wembanyama's endurance and toughness during his recent scoring streak",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "he wasn't going to play 38 minutes tonight regardless how the game went.",
+      "quote": "He was aware that we were going to be mindful of his minutes, whatever that meant. There was no hard number, but he wasn't going to play 38 minutes tonight regardless how the game went. I thought he, Steph, and Devin, all three of those guys, because we had discussions with them prior to the game just our schedule and what they've been walking out of. I thought the most impressive thing by all three of them and Victor as you referred to, they just played the game. Sometimes when you're used to playing a certain amount of minutes, you can try to take that and fit it into whatever minutes you're giving and that can make you play differently or just not organically or let the game unfold naturally. I thought he just did a great job of being very efficient, being very patient, and finding his spots and still in his dominant way, but just allowed the game to really kind of evolve organically and he picked his spots and he still finished with a very impactful game.",
+      "text_blocks": [],
+      "start_seconds": 17,
+      "end_seconds": 86,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says the Spurs were mindful of Victor Wembanyama's minutes tonight to ensure he played organically rather than trying to force his usual production into a shorter window",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama",
+          "Stephon Castle",
+          "Devin Vassell"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson explains the decision to manage the minutes of Victor Wembanyama, Stephon Castle, and Devin Vassell during the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:15",
+      "summary_phrase": "Dylan Windler's talent and need for continued conditioning",
+      "names_mentioned": [
+        "Dylan Windler"
+      ],
+      "excerpt": "he's very talented and good to have him back.",
+      "quote": "Again, just so naturally talented in so many ways. Obviously he's got to continue to get back in better shape and be sharp on some little things, but yeah, he's very talented and good to have him back.",
+      "text_blocks": [],
+      "start_seconds": 75,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on Dylan Windler: He is naturally talented in so many ways but needs to continue to get back in better shape and sharpen up on the little things",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan Windler"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the talent and conditioning status of Dylan Windler.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:36",
+      "summary_phrase": "Spurs' young players showing growth and comfort playing together",
+      "names_mentioned": [],
+      "excerpt": "they're not only just eating up minutes but they're playing good, functional basketball, executing what we want.",
+      "quote": "I'm just happy with the whole everybody that played tonight. You look down the line in terms of the guys are eating up a bunch of minutes and then they're not only just eating up minutes but they're playing good, functional basketball, executing what we want. And next thing you know, all these guys are talented, even the young guys, they're just getting more comfortable, more confident. You see them playing together, making plays, and it's just a fun group to be a part of. We're just trying to continue to get better and all these games are different opportunities for different things to take on different personalities. So very, very pleased with where the energy and approach has been recently.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 143,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson is pleased with the Spurs' recent energy and approach noting that the young players are getting more comfortable and confident playing functional basketball together",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson shares his satisfaction with the team's overall energy and the growth of the younger players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:37",
+      "summary_phrase": "Victor Wembanyama's growth in mental balance and contentment",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I think he is in a very balanced head space regardless of whatever is going on in the game.",
+      "quote": "I think he's content. I think he is in a very balanced head space regardless of whatever is going on in the game for the most part. I think that's probably the biggest area that I've seen him improve is just regardless of what's happened, he's really gotten to this space, in my words, but just in this content where there's nothing that speeds him up for the most part, there's nothing that he needs to get outside of himself or try to overdo. And he's so dang talented that that doesn't mean he doesn't throw the cape on every now and then, but I think that's a huge area of growth that I've experienced.",
+      "text_blocks": [],
+      "start_seconds": 157,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Mitch Johnson says the biggest area of growth for Victor Wembanyama is his mental balance: He is in a content head space where nothing speeds him up or forces him to overdo it",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson describes the mental growth and increased composure he has observed in Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:37",
+      "summary_phrase": "Victor Wembanyama's hunger for learning and creativity",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "his hunger for learning and evolving and his creativity.",
+      "quote": "The same thing as always. He's just his hunger for learning and evolving and his creativity. So there's always a why. And so we have to all make sure that we are as sharp as him and then push him as well at times, and to make sure that we all have a thoroughness to everything that we study. Doesn't mean we're always right, but there's nothing that we do that's just happenstance.",
+      "text_blocks": [],
+      "start_seconds": 217,
+      "end_seconds": 245,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on coaching Victor Wembanyama: His hunger for learning and creativity is the same as always and we have to make sure we are as sharp as him",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses Victor Wembanyama's ongoing desire to learn and evolve as a player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "04:14",
+      "summary_phrase": "Victor Wembanyama's defensive discipline and impact",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "he's that good when he's disciplined and is in the right spots.",
+      "quote": "That's him being in a stance ready to play and then playing probably very disciplined. And then when he does that, there's so many plays for him to make, it can feel like that. And so that's where he doesn't need to chase that. He doesn't need to try to go make four blocks in two minutes. He's that good when he's disciplined and is in the right spots and doesn't need to try to color too far outside the lines, he's still able to have those wow moments that feel like he's putting the cape on.",
+      "text_blocks": [],
+      "start_seconds": 254,
+      "end_seconds": 291,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson says Victor Wembanyama is at his best when he stays disciplined and does not try to chase stats: He does not need to try to go make four blocks in two minutes",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains how Victor Wembanyama's defensive discipline leads to impactful plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "7GEDUjTsIRI",
+  "url": "https://www.youtube.com/watch?v=7GEDUjTsIRI",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-17T05:27:58Z",
+  "duration_seconds": 295,
+  "processed_at": "2026-12-17T05:47:12Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}
