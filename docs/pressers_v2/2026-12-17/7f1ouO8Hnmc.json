@@ -1,0 +1,272 @@
+{
+  "video_title": "Lakers vs Wolves | Postgame Interviews x Highlights: December 16, 2026",
+  "speakers_seen": [
+    "Walker Kessler",
+    "JJ Redick",
+    "Austin Reaves",
+    "Quentin Grimes",
+    "Luka Doncic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Walker Kessler",
+      "timestamp": "00:00",
+      "summary_phrase": "Walker Kessler on the Lakers' defensive communication and trust",
+      "names_mentioned": [
+        "Walker Kessler"
+      ],
+      "excerpt": "he said he got to trust me. Let's get a stop.",
+      "quote": "He said he got to trust me. Let's get a stop. You know, we were kind of switching on and off ball, just talking through it. You know, I think we did a good job of covering everything. Yeah, he just said trust me and pull through.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 18,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Walker Kessler on the defensive communication against the Lakers: We were switching on and off ball and just talking through it. He said trust me and pull through.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Walker Kessler discusses the defensive communication and trust between teammates during the game against the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "06:08",
+      "summary_phrase": "JJ Redick on the decision not to foul up three",
+      "names_mentioned": [],
+      "excerpt": "We have failed up three in every single one of those situations. They did not have any timeouts.",
+      "quote": "We have failed up three in every single one of those situations. They did not have any timeouts, we had two. I think there was a couple factors in there, and it was going on gut and instinct. I felt like we could get a stop. That was one, really confident that we could do that. Second thing is, and I told the guys this, against this team in particular, inbounding the ball, we've obviously had some miscues recently, but even going back to Game 4 of the 2025 playoffs in this building. So, I felt like they would go quick, and if they made a three, we would get the last shot and I'd feel really comfortable about that.",
+      "text_blocks": [],
+      "start_seconds": 368,
+      "end_seconds": 414,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "JJ Redick explains why he chose not to foul up three: It was gut and instinct. I felt like we could get a stop and if they made a three we would get the last shot and I would feel really comfortable about that.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick explains his tactical decision not to foul while leading by three points in the final moments of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "JJ Redick",
+      "timestamp": "08:44",
+      "summary_phrase": "JJ Redick on the elite speed of Ayo Dosunmu",
+      "names_mentioned": [
+        "Ayo Dosunmu"
+      ],
+      "excerpt": "I really feel he's the fastest player alive. His end-to-end speed is is unbelievable.",
+      "quote": "I really feel that way about Ayo Dosunmu. I really feel he's the fastest player alive. His end-to-end speed is is unbelievable.",
+      "text_blocks": [],
+      "start_seconds": 524,
+      "end_seconds": 532,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "JJ Redick is high on Ayo Dosunmu: I really feel he is the fastest player alive. His end to end speed is unbelievable.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ayo Dosunmu"
+        ],
+        "teams": [
+          "LAL",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "JJ Redick praises the speed of opposing player Ayo Dosunmu during his postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Austin Reaves",
+      "timestamp": "14:53",
+      "summary_phrase": "Austin Reaves on the Lakers' team-first mentality",
+      "names_mentioned": [],
+      "excerpt": "I don't play to, you know, I want to win as a team and all the individual stuff's cool.",
+      "quote": "I don't play to, you know, I want to win as a team and all the individual stuff's cool, but at the end of the day, it's not it's not why I play basketball. I don't play to, you know, I want to win as a team and and do that at the highest level.",
+      "text_blocks": [],
+      "start_seconds": 893,
+      "end_seconds": 914,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Austin Reaves on his approach to the game: I want to win as a team and all the individual stuff is cool but at the end of the day it is not why I play basketball.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves talks about his team-first mentality and focus on winning rather than individual statistics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Quentin Grimes",
+      "timestamp": "18:38",
+      "summary_phrase": "Quentin Grimes on the need to stop blowing leads",
+      "names_mentioned": [],
+      "excerpt": "kind of showed that we need to stop blowing leads like that when we get that much.",
+      "quote": "Kind of showed that we need to stop blowing leads like that when we get that much for sure. That happens really every game. We got to figure out what we're doing wrong because we can't come playoff time, come in the season, we can't keep having let us fight that for sure, because then that'll come back to to bite it bite us in the ass for sure. So we got to clean that up, but like you said, we didn't then we didn't break. We bend a little bit, but we just got to find a way to clean that up so teams ain't walking us down every single game.",
+      "text_blocks": [],
+      "start_seconds": 1118,
+      "end_seconds": 1161,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Quentin Grimes on the team blowing leads: We have to figure out what we are doing wrong because we cannot keep having leads like that. It will come back to bite us in the ass for sure.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Quentin Grimes addresses the team's recurring issue of blowing leads during games and the need for improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Luka Doncic",
+      "timestamp": "20:16",
+      "summary_phrase": "Luka Doncic on the importance of team cohesion",
+      "names_mentioned": [],
+      "excerpt": "we've kind of just stick together, you know, everybody in the same page.",
+      "quote": "We've kind of just stick together, you know, everybody in the same page. We got some stops, we score some, and that's how we won the game.",
+      "text_blocks": [],
+      "start_seconds": 1216,
+      "end_seconds": 1226,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Luka Doncic on the key to the win: We just stuck together and everybody was on the same page. We got some stops and we scored some and that is how we won the game.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Luka Doncic reflects on the importance of team cohesion and staying on the same page to secure the win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Luka Doncic",
+      "timestamp": "21:11",
+      "summary_phrase": "Luka Doncic on Austin Reaves' All-Star case",
+      "names_mentioned": [
+        "Austin Reaves"
+      ],
+      "excerpt": "he's proven every game since start of the season why he should be an All-Star.",
+      "quote": "He's proven every game since start of the season why he should be an All-Star. We believe he's an All-Star and hopefully that he'll he'll definitely get in, no question about it.",
+      "text_blocks": [],
+      "start_seconds": 1271,
+      "end_seconds": 1283,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Luka Doncic is campaigning for his teammate: Austin Reaves has proven every game since the start of the season why he should be an All Star. We believe he is an All Star and he will definitely get in no question about it.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Austin Reaves"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Luka Doncic expresses his belief that teammate Austin Reaves deserves to be an All-Star this season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Luka Doncic",
+      "timestamp": "23:55",
+      "summary_phrase": "Luka Doncic on seeing his banner in Los Angeles",
+      "names_mentioned": [
+        "Kobe Bryant",
+        "Magic Johnson"
+      ],
+      "excerpt": "it's to be Kobe up there, you know, Bron and Magic, you know all these greats.",
+      "quote": "It's to be Kobe up there, you know, Bron and Magic, you know all these greats, and that I get my own, it's it's pretty special and I can't wait to see it honestly.",
+      "text_blocks": [],
+      "start_seconds": 1435,
+      "end_seconds": 1448,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 8,
+      "social_post": "Luka Doncic on seeing his banner in Los Angeles: To be up there with Kobe and Bron and Magic and all these greats and that I get my own it is pretty special and I cannot wait to see it.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kobe Bryant",
+          "LeBron James",
+          "Magic Johnson"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Luka Doncic shares his feelings about seeing his own banner hanging alongside Lakers legends in the arena.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "7f1ouO8Hnmc",
+  "url": "https://www.youtube.com/watch?v=7f1ouO8Hnmc",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-17T07:15:07Z",
+  "duration_seconds": 1515,
+  "processed_at": "2026-12-17T08:23:26Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

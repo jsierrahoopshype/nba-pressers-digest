@@ -56,7 +56,15 @@ Dusty May: "It tightened up on him and we're going to be very cautious with it. 
 
 From: [Dusty May Postgame Press Conference \| Dallas Mavericks at Brooklyn Nets](https://www.youtube.com/watch?v=nJ_7Gscv1Ws) · *Dallas Mavericks*
 
-**7. Cooper Flagg — "I probably wouldn't believe it. I always believe in myself, but I think when I was 13 I didn't really have a clear understanding of what I was capable of." — Cooper Flagg on being compared to LeBron James as a teenager** [02:00](https://www.youtube.com/watch?v=TcGA2pSBfdw&t=120s)
+**7. Luka Doncic — "it's to be Kobe up there, you know, Bron and Magic, you know all these greats." — Luka Doncic on seeing his banner in Los Angeles** [23:55](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1435s)
+
+Luka Doncic: "It's to be Kobe up there, you know, Bron and Magic, you know all these greats, and that I get my own, it's it's pretty special and I can't wait to see it honestly."
+
+[https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1435s](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1435s)
+
+From: [Lakers vs Wolves \| Postgame Interviews x Highlights: December 16, 2026](https://www.youtube.com/watch?v=7f1ouO8Hnmc) · *Los Angeles Lakers*
+
+**8. Cooper Flagg — "I probably wouldn't believe it. I always believe in myself, but I think when I was 13 I didn't really have a clear understanding of what I was capable of." — Cooper Flagg on being compared to LeBron James as a teenager** [02:00](https://www.youtube.com/watch?v=TcGA2pSBfdw&t=120s)
 
 **Unidentified speaker:** "You're often being compared to him, obviously when he was a teenager. So how would 13-year-old Cooper Flagg, your first year as a teenager, if I was to tell you that you'd be up there with LeBron as the greatest teenager to ever play this game?"
 
@@ -66,7 +74,7 @@ From: [Dusty May Postgame Press Conference \| Dallas Mavericks at Brooklyn Nets]
 
 From: [Cooper Flagg Postgame Interview \| Dallas Mavericks at Brooklyn Nets](https://www.youtube.com/watch?v=TcGA2pSBfdw) · *Dallas Mavericks*
 
-**8. Tyronn Lue — "more fight, more toughness, more mental toughness" — Tyronn Lue demands more mental toughness from his starting lineup** [00:57](https://www.youtube.com/watch?v=cpr3t0pPxLE&t=57s)
+**9. Tyronn Lue — "more fight, more toughness, more mental toughness" — Tyronn Lue demands more mental toughness from his starting lineup** [00:57](https://www.youtube.com/watch?v=cpr3t0pPxLE&t=57s)
 
 Tyronn Lue: "More fight, more toughness, more mental toughness. It was a one-point game at halftime and the third quarter again was a disaster. Just bringing other guys along, I got to be better, they got to be better, but collectively all together, we just got to bring more energy to the game than what we did tonight."
 
@@ -76,7 +84,7 @@ From: [Postgame Interviews \| Dec. 16, 2026 \| LA Clippers](https://www.youtube.
 
 <small>[Clip it](presserclips://clip?v=cpr3t0pPxLE&t=57&q=2) · [Send to Slack](presserclips://clip?v=cpr3t0pPxLE&t=57&q=2&slack=1)</small>
 
-**9. Michael Porter Jr. — "I need to find a balance of spacing and also trying to be involved and be aggressive." — Michael Porter Jr. on finding balance playing with Zion Williamson** [01:44](https://www.youtube.com/watch?v=KkzF793_Nm4&t=104s)
+**10. Michael Porter Jr. — "I need to find a balance of spacing and also trying to be involved and be aggressive." — Michael Porter Jr. on finding balance playing with Zion Williamson** [01:44](https://www.youtube.com/watch?v=KkzF793_Nm4&t=104s)
 
 Michael Porter Jr.: "I'm coming to a new team. Zion has obviously been here a long time. We want the ball in his hands in the fourth quarter a lot. So I need to find a balance of spacing and also trying to be involved and be aggressive and be in the two-man action with Zion so that they have to pick their poison and either load up to him or stay home with me."
 
@@ -86,7 +94,7 @@ From: [Michael Porter Jr. \| Pelicans vs. Knicks Postgame Interview 12/16/2026](
 
 <small>[Clip it](presserclips://clip?v=KkzF793_Nm4&t=104&q=3) · [Send to Slack](presserclips://clip?v=KkzF793_Nm4&t=104&q=3&slack=1)</small>
 
-**10. Victor Wembanyama — "It's always so heartbreaking to see guys going down and especially the pain he was in." — Victor Wembanyama on Scotty Barnes' injury and player health** [02:21](https://www.youtube.com/watch?v=RcGN3d7rPUQ&t=141s)
+**11. Victor Wembanyama — "It's always so heartbreaking to see guys going down and especially the pain he was in." — Victor Wembanyama on Scotty Barnes' injury and player health** [02:21](https://www.youtube.com/watch?v=RcGN3d7rPUQ&t=141s)
 
 Victor Wembanyama: "I didn't say anything to him. He looked in such pain that I don't think he could have heard anyways. It's always so heartbreaking to see guys going down and especially the pain he was in was very hard to see. I want the guys I compete against to be healthy, especially the guys who are good and who offer great competition and great challenges. I'm very empathetic towards that, so it's very sad to see."
 
@@ -96,7 +104,7 @@ From: [Victor Wembanyama on Spurs Having Fun in Different Ways During Win Streak
 
 <small>[Clip it](presserclips://clip?v=RcGN3d7rPUQ&t=141&q=4) · [Send to Slack](presserclips://clip?v=RcGN3d7rPUQ&t=141&q=4&slack=1)</small>
 
-**11. Buddy Hield — "This comes with the game, you got to be professional." — Buddy Hield on professionalism and adapting to role changes** [04:06](https://www.youtube.com/watch?v=XRO1yt2Y15Q&t=246s)
+**12. Buddy Hield — "This comes with the game, you got to be professional." — Buddy Hield on professionalism and adapting to role changes** [04:06](https://www.youtube.com/watch?v=XRO1yt2Y15Q&t=246s)
 
 Buddy Hield: "This comes with the game, you got to be professional. I had a starting role the past few weeks. We know **Norm** is our guy and we going to ride with him. He came back and no question, I'm back to the bench. No matter how I'm playing, **Norm** is our guy and we got to keep trusting us, trusting our group, and trusting Tiago with whatever decision he make."
 
@@ -104,7 +112,15 @@ Buddy Hield: "This comes with the game, you got to be professional. I had a star
 
 From: [INSIDE THE LOCKER ROOM: Tiago Splitter & Buddy Hield Celebrate Bulls' BLOWOUT Win Over Utah](https://www.youtube.com/watch?v=XRO1yt2Y15Q) · *Chicago Bulls*
 
-**12. Naji Marshall — "LeBron is a GOAT, bro. This is my seventh year in the NBA." — Naji Marshall on preparing to face LeBron James** [04:11](https://www.youtube.com/watch?v=J9GMJqz2Cg8&t=251s)
+**13. Quentin Grimes — "kind of showed that we need to stop blowing leads like that when we get that much." — Quentin Grimes on the need to stop blowing leads** [18:38](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1118s)
+
+Quentin Grimes: "Kind of showed that we need to stop blowing leads like that when we get that much for sure. That happens really every game. We got to figure out what we're doing wrong because we can't come playoff time, come in the season, we can't keep having let us fight that for sure, because then that'll come back to to bite it bite us in the ass for sure. So we got to clean that up, but like you said, we didn't then we didn't break. We bend a little bit, but we just got to find a way to clean that up so teams ain't walking us down every single game."
+
+[https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1118s](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1118s)
+
+From: [Lakers vs Wolves \| Postgame Interviews x Highlights: December 16, 2026](https://www.youtube.com/watch?v=7f1ouO8Hnmc) · *Los Angeles Lakers*
+
+**14. Naji Marshall — "LeBron is a GOAT, bro. This is my seventh year in the NBA." — Naji Marshall on preparing to face LeBron James** [04:11](https://www.youtube.com/watch?v=J9GMJqz2Cg8&t=251s)
 
 Naji Marshall: "LeBron is a GOAT, bro. This is my seventh year in the NBA. I haven't played him 30-plus times. I'm just trying to get a win. But all respect to LeBron, what he's done for the game, who he is, he's a GOAT, man. So of course, but now, I'm trying to get a W tomorrow."
 
@@ -112,7 +128,7 @@ Naji Marshall: "LeBron is a GOAT, bro. This is my seventh year in the NBA. I hav
 
 From: [Naji Marshall Postgame Interview \| Dallas Mavericks at Brooklyn Nets](https://www.youtube.com/watch?v=J9GMJqz2Cg8) · *Dallas Mavericks*
 
-**13. LaMelo Ball — "No one can stop Jalen Williams. When he gets to going, he a track star." — LaMelo Ball on the difficulty of stopping Jalen Williams** [01:21](https://www.youtube.com/watch?v=U2_dan7fAtE&t=81s)
+**15. LaMelo Ball — "No one can stop Jalen Williams. When he gets to going, he a track star." — LaMelo Ball on the difficulty of stopping Jalen Williams** [01:21](https://www.youtube.com/watch?v=U2_dan7fAtE&t=81s)
 
 LaMelo Ball: "No one can stop **Jalen Williams**. When he gets to going, he a track star. Just when he get out and go, it's hard to stop him."
 
@@ -122,7 +138,7 @@ From: [“We Will Be Ready To Bounce Back Against Them Next Game” \| LaMelo Ba
 
 <small>[Clip it](presserclips://clip?v=U2_dan7fAtE&t=81&q=4) · [Send to Slack](presserclips://clip?v=U2_dan7fAtE&t=81&q=4&slack=1)</small>
 
-**14. Jalen Green — "Obviously got to do a better job closing. I feel like we got a good look." — Jalen Green on the team's need to improve closing games** [00:43](https://www.youtube.com/watch?v=aykCzpIMj1w&t=43s)
+**16. Jalen Green — "Obviously got to do a better job closing. I feel like we got a good look." — Jalen Green on the team's need to improve closing games** [00:43](https://www.youtube.com/watch?v=aykCzpIMj1w&t=43s)
 
 Jalen Green: "Obviously got to do a better job closing. I feel like we got a good look. I mean, I have made that shot a million times, been playing basketball forever, so just short. I think it was a good look overall, but we got to close."
 
@@ -132,7 +148,7 @@ From: [Jalen Green \| Pelicans vs. Knicks Postgame Interview 12/16/2026](https:/
 
 <small>[Clip it](presserclips://clip?v=aykCzpIMj1w&t=43&q=3) · [Send to Slack](presserclips://clip?v=aykCzpIMj1w&t=43&q=3&slack=1)</small>
 
-**15. Mike Conley — "Obviously just wishing all was well with him, but for us as players it was just looking around." — Mike Conley on the sudden absence of teammates before the game** [00:06](https://www.youtube.com/watch?v=IMEJDcR_zH0&t=6s)
+**17. Mike Conley — "Obviously just wishing all was well with him, but for us as players it was just looking around." — Mike Conley on the sudden absence of teammates before the game** [00:06](https://www.youtube.com/watch?v=IMEJDcR_zH0&t=6s)
 
 Mike Conley: "I knew **D. White** wasn't playing a little bit before I got to the arena. **Payton** was here up until the layup line and all that, so that was a late shock for all of us. Obviously just wishing all was well with him, but for us as players it was just looking around like, 'Hey, we got to figure this out.' Devin got the start and probably wasn't expecting to play at all, so credit to him, credit to all the guys just sticking with it and staying ready."
 
@@ -140,7 +156,7 @@ Mike Conley: "I knew **D. White** wasn't playing a little bit before I got to th
 
 From: [Mike Conley on CLUTCH Play at End of Game \| Celtics vs Wizards Postgame](https://www.youtube.com/watch?v=IMEJDcR_zH0) · *Boston Celtics*
 
-**16. Cam Spencer — "I think it motivates the rest of the team to obviously see if he's playing through something." — Cam Spencer on Chris Murray playing through injury** [03:16](https://www.youtube.com/watch?v=c5pIvH_EHAk&t=196s)
+**18. Cam Spencer — "I think it motivates the rest of the team to obviously see if he's playing through something." — Cam Spencer on Chris Murray playing through injury** [03:16](https://www.youtube.com/watch?v=c5pIvH_EHAk&t=196s)
 
 Cam Spencer: "I think it motivates the rest of the team to obviously see if he's playing through something. It makes you want to play hard for him. If he's going to lay his put his body on the line for the team and the organization, I think that is contagious for the other guys. So credit to him, he plays his butt off. It's been great for us all year, especially on the defensive end, he's incredible, so big fan of **Chris Murray**."
 
@@ -150,7 +166,7 @@ From: [Cam Spencer Press Conference \| Grizzlies vs. Heat](https://www.youtube.c
 
 <small>[Clip it](presserclips://clip?v=c5pIvH_EHAk&t=196&q=5) · [Send to Slack](presserclips://clip?v=c5pIvH_EHAk&t=196&q=5&slack=1)</small>
 
-**17. Ajay Mitchell — "Toppin's a great player, very smart, very high IQ and can really read the game" — Ajay Mitchell on the value of having a healthy Toppin back** [01:54](https://www.youtube.com/watch?v=c9K3PV_RFKQ&t=114s)
+**19. Ajay Mitchell — "Toppin's a great player, very smart, very high IQ and can really read the game" — Ajay Mitchell on the value of having a healthy Toppin back** [01:54](https://www.youtube.com/watch?v=c9K3PV_RFKQ&t=114s)
 
 Ajay Mitchell: "**Toppin**'s a great player, very smart, very high IQ and can really read the game. It definitely helps to just have him out there and see him make plays. First of all, I'm really excited for him to be back on the court healthy and having fun. It's really cool to see, but we need him and it's great to have him on the court and it helps all of us."
 
@@ -160,7 +176,7 @@ From: [Ajay Mitchell on Competing Together \| Postgame Media \| December 16, 202
 
 <small>[Clip it](presserclips://clip?v=c9K3PV_RFKQ&t=114&q=3) · [Send to Slack](presserclips://clip?v=c9K3PV_RFKQ&t=114&q=3&slack=1)</small>
 
-**18. Jakob Poeltl — "it's very similar to when you play other elite players, you just have to put in" — Jakob Poeltl on the team effort required to defend Victor Wembanyama** [00:12](https://www.youtube.com/watch?v=08RRelrqVpo&t=12s)
+**20. Jakob Poeltl — "it's very similar to when you play other elite players, you just have to put in" — Jakob Poeltl on the team effort required to defend Victor Wembanyama** [00:12](https://www.youtube.com/watch?v=08RRelrqVpo&t=12s)
 
 Jakob Poeltl: "It's very similar to when you play other elite players, you just have to put in a team effort to stop them. It's usually not going to be one guy that can stop them. With him specifically, honestly, just try to get him to settle, try to get him out the paint, where get him away from those pick-and-roll lobs where it's pretty much a 100% shot. So, just trying to make it as hard as possible."
 
@@ -170,7 +186,7 @@ From: [Jakob Poeltl \| Post Game vs Spurs \| December 16, 2026](https://www.yout
 
 <small>[Clip it](presserclips://clip?v=08RRelrqVpo&t=12&q=1) · [Send to Slack](presserclips://clip?v=08RRelrqVpo&t=12&q=1&slack=1)</small>
 
-**19. Grayson Allen — "he's been really, really good defensively and taking the challenge of guarding some bigger guys" — Grayson Allen praises defensive impact of Brandon Miller and Dennis Smith Jr.** [00:43](https://www.youtube.com/watch?v=64lxym7Yg2o&t=43s)
+**21. Grayson Allen — "he's been really, really good defensively and taking the challenge of guarding some bigger guys" — Grayson Allen praises defensive impact of Brandon Miller and Dennis Smith Jr.** [00:43](https://www.youtube.com/watch?v=64lxym7Yg2o&t=43s)
 
 Grayson Allen: "Especially that lineup when him and **Dennis** are both in there, they're both picking up full and pressuring and making their ball handlers turn a few times before they cross half court, making them run their offense with less time on the shot clock or run it further out towards half court. So it's really disruptive and it's been a good change of pace when they both come in. But man, he's been really, really good defensively and taking the challenge of guarding some bigger guys, which is huge for a guy in his rookie year to be able to do that as a smaller guard."
 
@@ -180,7 +196,7 @@ From: [Grayson Allen Talks About Team Defensive Effort in Win vs. Clippers \| 12
 
 <small>[Clip it](presserclips://clip?v=64lxym7Yg2o&t=43&q=2) · [Send to Slack](presserclips://clip?v=64lxym7Yg2o&t=43&q=2&slack=1)</small>
 
-**20. Ayo Dosunmu — "we don't accept moral victories. We had an opportunity to win this game." — Ayo Dosunmu on the team's resilience after a tough loss** [01:32](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=92s)
+**22. Ayo Dosunmu — "we don't accept moral victories. We had an opportunity to win this game." — Ayo Dosunmu on the team's resilience after a tough loss** [01:32](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=92s)
 
 Ayo Dosunmu: "We don't accept moral victories. We had an opportunity to win this game. Of course, we can't spot a team 11 points. We understand the significance of this game in terms of the standings and things of that nature, so it's a bummer to not get this win, especially when you fight so hard."
 
@@ -190,7 +206,7 @@ From: [“The Team Fought Back, But Ultimately Couldn’t Pull It Off” \| Ayo 
 
 <small>[Clip it](presserclips://clip?v=D6lRxT3Qm08&t=92&q=4) · [Send to Slack](presserclips://clip?v=D6lRxT3Qm08&t=92&q=4&slack=1)</small>
 
-**21. Desmond Bane — "I didn't think that we had the appropriate edge tonight." — Desmond Bane on team preparation and slow start** [04:42](https://www.youtube.com/watch?v=G4MsbDw0o3s&t=282s)
+**23. Desmond Bane — "I didn't think that we had the appropriate edge tonight." — Desmond Bane on team preparation and slow start** [04:42](https://www.youtube.com/watch?v=G4MsbDw0o3s&t=282s)
 
 Desmond Bane: "I think it's a complementary game. I didn't think that we had the appropriate edge tonight, and started this morning in the shootaround, just our preparation wasn't the same as it always is. I felt like that lingered into the game as well. We started the game off with a few turnovers. They got going, scored 32 points in the first quarter. So it was a start to finish, I didn't feel like we ever established our foot on the game."
 
@@ -200,7 +216,7 @@ From: [POSTGAME SOUND: CLEVELAND CAVALIERS VS. ORLANDO MAGIC \| COACH SWEENEY & 
 
 <small>[Clip it](presserclips://clip?v=G4MsbDw0o3s&t=282&q=5) · [Send to Slack](presserclips://clip?v=G4MsbDw0o3s&t=282&q=5&slack=1)</small>
 
-**22. James Harden — "He's unbelievable on both ends of the floor" — James Harden on Evan Mobley's consistent two-way performance** [00:24](https://www.youtube.com/watch?v=RKOhurQylrM&t=24s)
+**24. James Harden — "He's unbelievable on both ends of the floor" — James Harden on Evan Mobley's consistent two-way performance** [00:24](https://www.youtube.com/watch?v=RKOhurQylrM&t=24s)
 
 James Harden: "Like we talked about, we need it consistently. He's unbelievable on both ends of the floor. And, you know, when he plays like that, it's going to be a lot of wins for us, so it was big time."
 
@@ -210,7 +226,7 @@ From: [Cavs at Magic \| James Harden & Craig Porter Jr. Post Game \| 12.16.2026]
 
 <small>[Clip it](presserclips://clip?v=RKOhurQylrM&t=24&q=2) · [Send to Slack](presserclips://clip?v=RKOhurQylrM&t=24&q=2&slack=1)</small>
 
-**23. AJ Dybantsa — "there's a lot of love out here. Even on the loss, both losses, coming out back to the locker room." — AJ Dybantsa on the support from Boston fans during his homecoming** [00:41](https://www.youtube.com/watch?v=SYWO7SOccB0&t=41s)
+**25. AJ Dybantsa — "there's a lot of love out here. Even on the loss, both losses, coming out back to the locker room." — AJ Dybantsa on the support from Boston fans during his homecoming** [00:41](https://www.youtube.com/watch?v=SYWO7SOccB0&t=41s)
 
 AJ Dybantsa: "There's a lot of love out here. Even on the loss, both losses, coming out back to the locker room, a lot of people were showing love, screaming my name. I saw a lot of fours in the crowd, which says a lot because Boston is a super die-hard Celtics fan base. So, it means a lot."
 
@@ -218,7 +234,7 @@ AJ Dybantsa: "There's a lot of love out here. Even on the loss, both losses, com
 
 From: [AJ Dybantsa on RETURNING to Boston \| Celtics vs Wizards Postgame](https://www.youtube.com/watch?v=SYWO7SOccB0) · *Boston Celtics*
 
-**24. Cedric Coward — "the way to break the zone is you want to get it to the middle" — Cedric Coward on the team's strategy for breaking zone defenses** [00:15](https://www.youtube.com/watch?v=p-9J5zmnzII&t=15s)
+**26. Cedric Coward — "the way to break the zone is you want to get it to the middle" — Cedric Coward on the team's strategy for breaking zone defenses** [00:15](https://www.youtube.com/watch?v=p-9J5zmnzII&t=15s)
 
 Cedric Coward: "It is something we work on every day in practice, understanding where to be. The way to break the zone is you want to get it to the middle, make the big have indecision, especially when we have **Zach Edey** back there, the big steps up with the lob all day. Honestly, they were doing a good job at first because they were more in a tandem instead of an actual two-three, it was more like a one-one-three. But as soon as we figured out setting that screen for **Cameron Spencer** or **Jaren Jackson Jr.** or whoever the point guard was, and I was able to get under and seal them off and get it in a comfortable spot, we were all good."
 
@@ -228,7 +244,7 @@ From: [Cedric Coward Press Conference \| Grizzlies vs. Heat](https://www.youtube
 
 <small>[Clip it](presserclips://clip?v=p-9J5zmnzII&t=15&q=1) · [Send to Slack](presserclips://clip?v=p-9J5zmnzII&t=15&q=1&slack=1)</small>
 
-**25. Jared McCain — "He's such an elite player and he's been through so much" — Jared McCain praises the elite play of teammate Nikola Topic** [01:02](https://www.youtube.com/watch?v=tkXT1ynRN5Y&t=62s)
+**27. Jared McCain — "He's such an elite player and he's been through so much" — Jared McCain praises the elite play of teammate Nikola Topic** [01:02](https://www.youtube.com/watch?v=tkXT1ynRN5Y&t=62s)
 
 Jared McCain: "He's such an elite player and he's been through so much, so just for him to be able to go out there and contribute to the team like he is doing right now, it's awesome. It's awesome to see how hard he works and I see him in the gym at night going back and just getting up shots. It's really cool to see it all come out and he's an awesome player. There's a reason why he was a first-round pick, so I'm excited to see what comes for him."
 
@@ -238,7 +254,7 @@ From: [Jared McCain on Energy and Effort \| Postgame Media \| December 16, 2026]
 
 <small>[Clip it](presserclips://clip?v=tkXT1ynRN5Y&t=62&q=2) · [Send to Slack](presserclips://clip?v=tkXT1ynRN5Y&t=62&q=2&slack=1)</small>
 
-**26. Anthony Davis — "He's going to play the guys who's out there competing and doing the right things defensively." — Anthony Davis on Adam Caporn's impact on team defense** [00:55](https://www.youtube.com/watch?v=lwlGtrwwyPc&t=55s)
+**28. Anthony Davis — "He's going to play the guys who's out there competing and doing the right things defensively." — Anthony Davis on Adam Caporn's impact on team defense** [00:55](https://www.youtube.com/watch?v=lwlGtrwwyPc&t=55s)
 
 **Unidentified reporter:** "What kind of impact is **Adam Caporn** having on this group of the team and on the focus on defense?"
 
@@ -248,7 +264,7 @@ From: [Jared McCain on Energy and Effort \| Postgame Media \| December 16, 2026]
 
 From: [Anthony Davis on Trade Rumors: "No Comment" \| Celtics vs Wizards Postgame](https://www.youtube.com/watch?v=lwlGtrwwyPc) · *Boston Celtics*
 
-**27. Neemias Queta — "Joe's message was pretty simple, just find a way to get your guy next to you" — Joe Mazzulla's message to the team during the game** [00:37](https://www.youtube.com/watch?v=L12DaNPW82I&t=37s)
+**29. Neemias Queta — "Joe's message was pretty simple, just find a way to get your guy next to you" — Joe Mazzulla's message to the team during the game** [00:37](https://www.youtube.com/watch?v=L12DaNPW82I&t=37s)
 
 Neemias Queta: "Joe's message was pretty simple, just find a way to get your guy next to you to get more five more percent. And I think that's what we did. It wasn't perfect, but we found a way to step up for each other and that's what good teams do. No matter who's in or out, we step up and find a way to win."
 
@@ -256,7 +272,7 @@ Neemias Queta: "Joe's message was pretty simple, just find a way to get your guy
 
 From: [Neemias Queta PRAISES Mitchell Robinson After Wizards 'Hack-A-Mitch' \| Celtics vs Wizards Postgame](https://www.youtube.com/watch?v=L12DaNPW82I) · *Boston Celtics*
 
-**28. Craig Porter Jr. — "Evan's the type of player, he can affect the game in almost any way" — Craig Porter Jr. on Evan Mobley's versatility and team impact** [02:48](https://www.youtube.com/watch?v=RKOhurQylrM&t=168s)
+**30. Craig Porter Jr. — "Evan's the type of player, he can affect the game in almost any way" — Craig Porter Jr. on Evan Mobley's versatility and team impact** [02:48](https://www.youtube.com/watch?v=RKOhurQylrM&t=168s)
 
 Craig Porter Jr.: "I mean he's taking and making shots. He's confident and that's how we need him to be because, you know, Evan's the type of player, he can affect the game in almost any way and he doesn't need to shoot the ball to do that. But, you know, that's just such a plus and the type of player and person he is, I mean he's going to be just such a team guy and I mean you couldn't ask anything more."
 
@@ -265,16 +281,6 @@ Craig Porter Jr.: "I mean he's taking and making shots. He's confident and that'
 From: [Cavs at Magic \| James Harden & Craig Porter Jr. Post Game \| 12.16.2026](https://www.youtube.com/watch?v=RKOhurQylrM) · *Cleveland Cavaliers*
 
 <small>[Clip it](presserclips://clip?v=RKOhurQylrM&t=168&q=8) · [Send to Slack](presserclips://clip?v=RKOhurQylrM&t=168&q=8&slack=1)</small>
-
-**29. Will Riley — "Nothing's really guaranteed, so you really got to earn your minutes." — Will Riley on earning minutes through defensive effort** [11:02](https://www.youtube.com/watch?v=Up_Lyw_QaSQ&t=662s)
-
-Will Riley: "Nothing's really guaranteed, so you really got to earn your minutes. You really got to show on the defensive end what's important and be in the right spots and then offense will come after that."
-
-[https://www.youtube.com/watch?v=Up_Lyw_QaSQ&t=662s](https://www.youtube.com/watch?v=Up_Lyw_QaSQ&t=662s)
-
-From: [Media Availability: Coach Caporn, AJ Dybantsa, Anthony Davis, and Will Riley \| 12.16.26](https://www.youtube.com/watch?v=Up_Lyw_QaSQ) · *Washington Wizards*
-
-<small>[Clip it](presserclips://clip?v=Up_Lyw_QaSQ&t=662&q=14) · [Send to Slack](presserclips://clip?v=Up_Lyw_QaSQ&t=662&q=14&slack=1)</small>
 
 ---
 
@@ -427,6 +433,62 @@ Mitch Johnson: "That's him being in a stance ready to play and then playing prob
 [https://www.youtube.com/watch?v=7GEDUjTsIRI&t=254s](https://www.youtube.com/watch?v=7GEDUjTsIRI&t=254s)
 
 <small>[Clip it](presserclips://clip?v=7GEDUjTsIRI&t=254&q=6) · [Send to Slack](presserclips://clip?v=7GEDUjTsIRI&t=254&q=6&slack=1)</small>
+
+---
+
+## Lakers vs Wolves | Postgame Interviews x Highlights: December 16, 2026 — *Los Angeles Lakers*
+
+Source: [https://www.youtube.com/watch?v=7f1ouO8Hnmc](https://www.youtube.com/watch?v=7f1ouO8Hnmc)
+
+_Speakers identified: Walker Kessler, JJ Redick, Austin Reaves, Quentin Grimes, Luka Doncic_
+
+**1. Walker Kessler — "he said he got to trust me. Let's get a stop." — Walker Kessler on the Lakers' defensive communication and trust** [00:00](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=0s)
+
+Walker Kessler: "He said he got to trust me. Let's get a stop. You know, we were kind of switching on and off ball, just talking through it. You know, I think we did a good job of covering everything. Yeah, he just said trust me and pull through."
+
+[https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=0s](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=0s)
+
+**2. JJ Redick — "We have failed up three in every single one of those situations. They did not have any timeouts." — JJ Redick on the decision not to foul up three** [06:08](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=368s)
+
+JJ Redick: "We have failed up three in every single one of those situations. They did not have any timeouts, we had two. I think there was a couple factors in there, and it was going on gut and instinct. I felt like we could get a stop. That was one, really confident that we could do that. Second thing is, and I told the guys this, against this team in particular, inbounding the ball, we've obviously had some miscues recently, but even going back to Game 4 of the 2025 playoffs in this building. So, I felt like they would go quick, and if they made a three, we would get the last shot and I'd feel really comfortable about that."
+
+[https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=368s](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=368s)
+
+**3. JJ Redick — "I really feel he's the fastest player alive. His end-to-end speed is is unbelievable." — JJ Redick on the elite speed of Ayo Dosunmu** [08:44](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=524s)
+
+JJ Redick: "I really feel that way about **Ayo Dosunmu**. I really feel he's the fastest player alive. His end-to-end speed is is unbelievable."
+
+[https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=524s](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=524s)
+
+**4. Austin Reaves — "I don't play to, you know, I want to win as a team and all the individual stuff's cool." — Austin Reaves on the Lakers' team-first mentality** [14:53](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=893s)
+
+Austin Reaves: "I don't play to, you know, I want to win as a team and all the individual stuff's cool, but at the end of the day, it's not it's not why I play basketball. I don't play to, you know, I want to win as a team and and do that at the highest level."
+
+[https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=893s](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=893s)
+
+**5. Quentin Grimes — "kind of showed that we need to stop blowing leads like that when we get that much." — Quentin Grimes on the need to stop blowing leads** [18:38](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1118s)
+
+Quentin Grimes: "Kind of showed that we need to stop blowing leads like that when we get that much for sure. That happens really every game. We got to figure out what we're doing wrong because we can't come playoff time, come in the season, we can't keep having let us fight that for sure, because then that'll come back to to bite it bite us in the ass for sure. So we got to clean that up, but like you said, we didn't then we didn't break. We bend a little bit, but we just got to find a way to clean that up so teams ain't walking us down every single game."
+
+[https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1118s](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1118s)
+
+**6. Luka Doncic — "we've kind of just stick together, you know, everybody in the same page." — Luka Doncic on the importance of team cohesion** [20:16](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1216s)
+
+Luka Doncic: "We've kind of just stick together, you know, everybody in the same page. We got some stops, we score some, and that's how we won the game."
+
+[https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1216s](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1216s)
+
+**7. Luka Doncic — "he's proven every game since start of the season why he should be an All-Star." — Luka Doncic on Austin Reaves' All-Star case** [21:11](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1271s)
+
+Luka Doncic: "He's proven every game since start of the season why he should be an All-Star. We believe he's an All-Star and hopefully that he'll he'll definitely get in, no question about it."
+
+[https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1271s](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1271s)
+
+**8. Luka Doncic — "it's to be Kobe up there, you know, Bron and Magic, you know all these greats." — Luka Doncic on seeing his banner in Los Angeles** [23:55](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1435s)
+
+Luka Doncic: "It's to be Kobe up there, you know, Bron and Magic, you know all these greats, and that I get my own, it's it's pretty special and I can't wait to see it honestly."
+
+[https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1435s](https://www.youtube.com/watch?v=7f1ouO8Hnmc&t=1435s)
 
 ---
 
