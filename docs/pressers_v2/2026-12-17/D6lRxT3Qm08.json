@@ -8,17 +8,17 @@
       "rank": 1,
       "speaker": "Ayo Dosunmu",
       "timestamp": "00:00",
-      "summary_phrase": "Ayo Dosunmu on defending high-caliber offensive players",
+      "summary_phrase": "Ayo Dosunmu on the defensive challenge of guarding high-caliber offensive players",
       "names_mentioned": [],
       "excerpt": "when you got a caliber offensive player like that, you understand that he can make tough shots.",
-      "quote": "You know, after he got hot in the first quarter, we did a pretty good job on him for the rest of the game. But when you got a caliber offensive player like that, you understand that he can make tough shots. So it's all about just finding a way to make it tough on him.",
-      "text_blocks": [],
+      "quote": "After he got hot in the first quarter, we did a pretty good job on him for the rest of the game. But when you got a caliber offensive player like that, you understand that he can make tough shots. So it's all about just finding a way to make it tough on him.",
+      "verbatim_original_language": "",
       "start_seconds": 0,
-      "end_seconds": 22,
+      "end_seconds": 21,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Ayo Dosunmu on defending elite scorers: When you have a caliber offensive player like that, you understand they can make tough shots. It is all about just finding a way to make it tough on them.",
+      "social_post": "Ayo Dosunmu on the defensive challenge of guarding elite scorers: When you have a player of that caliber, you understand they can make tough shots. It is all about finding a way to make it tough on them.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -27,7 +27,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Ayo Dosunmu discusses the team's defensive approach against a high-scoring opponent after the game.",
+        "context": "Ayo Dosunmu discusses the challenge of defending a high-scoring opponent after a loss.",
         "best": false,
         "prompt": "47544341"
       }
@@ -35,31 +35,31 @@
     {
       "rank": 2,
       "speaker": "Ayo Dosunmu",
-      "timestamp": "00:16",
-      "summary_phrase": "Ayo Dosunmu on offensive execution and zone defense struggles",
+      "timestamp": "00:30",
+      "summary_phrase": "Ayo Dosunmu on the Timberwolves' struggles against the zone defense",
       "names_mentioned": [
         "Melo"
       ],
-      "excerpt": "Ultimately, we just didn't make enough plays down the stretch.",
-      "quote": "We got some great looks. I think I got a great look in transition, we got the rebound, Melo got a great shot, I got a great floater. For the most part, the end of the fourth, they were in zone, so we got to do a better job of maybe attacking the gaps. But we still found ways to get some baskets, got some back cuts. Ultimately, we just didn't make enough plays down the stretch.",
-      "text_blocks": [],
-      "start_seconds": 16,
-      "end_seconds": 46,
+      "excerpt": "the end of the fourth they were in zone, so we got to do a better job.",
+      "quote": "For the most part, the end of the fourth they were in zone, so we got to do a better job of maybe attacking the gaps. But we still found ways to get some baskets, got some back cuts. Ultimately, we just didn't make enough plays down the stretch. Melo got a great shot, I got a great floater.",
+      "verbatim_original_language": "",
+      "start_seconds": 30,
+      "end_seconds": 53,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Ayo Dosunmu on the late game offensive struggles: We got some great looks but they were in zone so we have to do a better job of attacking the gaps. Ultimately we just did not make enough plays down the stretch.",
+      "social_post": "Ayo Dosunmu says the team needs to do a better job attacking the gaps against zone defenses after falling short down the stretch tonight.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "LaMelo Ball"
+          "Melo"
         ],
         "teams": [
           "MIN"
         ],
         "topics": [],
-        "context": "Ayo Dosunmu analyzes the team's offensive execution and struggles against a zone defense in the fourth quarter.",
+        "context": "Ayo Dosunmu reflects on the team's offensive execution against a zone defense late in the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -67,32 +67,33 @@
     {
       "rank": 3,
       "speaker": "Ayo Dosunmu",
-      "timestamp": "00:54",
-      "summary_phrase": "Ayo Dosunmu on navigating Dereck Lively II's rim protection",
+      "timestamp": "01:00",
+      "summary_phrase": "Ayo Dosunmu on the defensive impact of Dereck Lively II",
       "names_mentioned": [
-        "Dereck Lively II"
+        "Trey"
       ],
-      "excerpt": "he is one of the best shot blockers in the league.",
-      "quote": "I wouldn't say he's that great of a defender in terms of us having to overly worry about him. But at the same time, he is 7'2, he is one of the best shot blockers in the league. So we are aware of him, but like I said, in the second half, they pretty much went zone.",
-      "text_blocks": [],
-      "start_seconds": 54,
-      "end_seconds": 76,
+      "excerpt": "he is one of the best shot blockers in the league, so we are aware of him.",
+      "quote": "I wouldn't say he is that great of a defender in terms of us having to overly worry about him. But at the same time, he is 7'2, he is one of the best shot blockers in the league, so we are aware of him. But like I said, in the second half they pretty much went zone, and in the third quarter we did a great job when Trey was out there of spreading them out and getting some great looks.",
+      "verbatim_original_language": "",
+      "start_seconds": 60,
+      "end_seconds": 92,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 4,
-      "social_post": "Ayo Dosunmu on Dereck Lively II: I would not say he is that great of a defender in terms of us having to overly worry about him. But he is 7 foot 2 and one of the best shot blockers in the league so we are aware of him.",
+      "social_score": 3,
+      "social_post": "Ayo Dosunmu on Dereck Lively II: I would not say he is that great of a defender in terms of us having to overly worry about him, but he is 7'2 and one of the best shot blockers in the league so we are aware of him.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "Dereck Lively II"
+          "Dereck Lively II",
+          "Trey"
         ],
         "teams": [
           "MIN",
           "DAL"
         ],
         "topics": [],
-        "context": "Ayo Dosunmu comments on the defensive presence of Dereck Lively II during the postgame press conference.",
+        "context": "Ayo Dosunmu evaluates the defensive threat posed by Dereck Lively II and the team's offensive adjustments.",
         "best": false,
         "prompt": "47544341"
       }
@@ -101,17 +102,17 @@
       "rank": 4,
       "speaker": "Ayo Dosunmu",
       "timestamp": "01:32",
-      "summary_phrase": "Ayo Dosunmu on team resilience after a tough loss",
+      "summary_phrase": "Ayo Dosunmu on the team's resilience after a tough loss",
       "names_mentioned": [],
-      "excerpt": "we don't accept moral victories.",
+      "excerpt": "we don't accept moral victories. We had an opportunity to win this game.",
       "quote": "We don't accept moral victories. We had an opportunity to win this game. Of course, we can't spot a team 11 points. We understand the significance of this game in terms of the standings and things of that nature, so it's a bummer to not get this win, especially when you fight so hard.",
-      "text_blocks": [],
+      "verbatim_original_language": "",
       "start_seconds": 92,
       "end_seconds": 113,
       "speaker_confidence": "named",
-      "news_score": 5,
+      "news_score": 6,
       "social_score": 3,
-      "social_post": "Ayo Dosunmu on the loss: We do not accept moral victories. We had an opportunity to win this game. We understand the significance of this game in terms of the standings so it is a bummer to not get this win.",
+      "social_post": "Ayo Dosunmu on the loss: We do not accept moral victories. We had an opportunity to win this game and we understand the significance of this game in terms of the standings, so it is a bummer to not get this win.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -120,7 +121,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Ayo Dosunmu reflects on the team's disappointment following a hard-fought loss that impacted the standings.",
+        "context": "Ayo Dosunmu shares his frustration regarding the team's loss and its impact on the standings.",
         "best": false,
         "prompt": "47544341"
       }
@@ -128,21 +129,21 @@
     {
       "rank": 5,
       "speaker": "Ayo Dosunmu",
-      "timestamp": "02:09",
-      "summary_phrase": "Ayo Dosunmu on perimeter defense and defensive intensity",
+      "timestamp": "02:08",
+      "summary_phrase": "Ayo Dosunmu on the importance of perimeter defense in the comeback",
       "names_mentioned": [
         "Luka",
         "Reeves"
       ],
-      "excerpt": "Once we pick up the physicality, we didn't allow Luka and Reeves to go where they want.",
-      "quote": "Once we pick up the physicality, we didn't allow Luka and Reeves to go where they want. But it's kind of tough sometimes too also when you feel like you're playing great defense and you got to worry about playing great defense, then you got to worry about the guys in the stripes calling calls.",
-      "text_blocks": [],
-      "start_seconds": 129,
-      "end_seconds": 150,
+      "excerpt": "once we pick up the physicality, we didn't allow Luka and Reeves to go where they want.",
+      "quote": "Once we pick up the physicality, we didn't allow Luka and Reeves to go where they want. It's kind of tough sometimes too also when you feel like you're playing great defense, then you got to worry about playing great defense, then you got to worry about the guys in the stripes calling calls. But we got to find a way to navigate that.",
+      "verbatim_original_language": "",
+      "start_seconds": 128,
+      "end_seconds": 153,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 5,
-      "social_post": "Ayo Dosunmu on the officiating: It is tough when you feel like you are playing great defense and you have to worry about playing great defense then you have to worry about the guys in the stripes calling calls.",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Ayo Dosunmu on the officiating: It is tough when you feel like you are playing great defense and then you have to worry about the guys in the stripes calling calls. We have to find a way to navigate that.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -152,11 +153,10 @@
         ],
         "teams": [
           "MIN",
-          "DAL",
           "LAL"
         ],
         "topics": [],
-        "context": "Ayo Dosunmu discusses the challenges of perimeter defense and officiating during the postgame availability.",
+        "context": "Ayo Dosunmu discusses the team's defensive physicality and frustrations with officiating.",
         "best": false,
         "prompt": "47544341"
       }
@@ -165,32 +165,30 @@
       "rank": 6,
       "speaker": "Ayo Dosunmu",
       "timestamp": "02:43",
-      "summary_phrase": "Ayo Dosunmu on LaMelo Ball's playmaking and pace",
+      "summary_phrase": "Ayo Dosunmu on the playmaking and pace set by Melo",
       "names_mentioned": [
-        "LaMelo Ball"
+        "Melo"
       ],
-      "excerpt": "LaMelo did a great job of just putting the ball where it needs to be.",
-      "quote": "LaMelo did a great job of just putting the ball where it needs to be, pushing the pace. I think that after that first quarter when we went down like 20 points, we figured out that most of them pretty much wanted to play offense, so just trying to get them to play defense also. LaMelo did a great job of just pushing the pace and putting them in rotation to make them guard.",
-      "text_blocks": [],
+      "excerpt": "he did a great job of just putting the ball where it needs to be.",
+      "quote": "He did a great job of just putting the ball where it needs to be, pushing the pace. I think that after that first quarter when we went down 20 points, we figured out that most of them pretty much wanted to play offense, so just trying to get them to play defense also. Melo did a great job of just pushing the pace and putting them in rotation to make them guard.",
+      "verbatim_original_language": "",
       "start_seconds": 163,
       "end_seconds": 191,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 3,
       "social_score": 2,
-      "social_post": "Ayo Dosunmu credits LaMelo Ball for pushing the pace: LaMelo did a great job of just putting the ball where it needs to be. We figured out they wanted to play offense so we tried to get them to play defense.",
+      "social_post": "Ayo Dosunmu credits Melo for pushing the pace and forcing the opposition to defend after the team fell behind early.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "LaMelo Ball"
+          "Melo"
         ],
         "teams": [
           "MIN"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Ayo Dosunmu praises LaMelo Ball for his playmaking and ability to push the pace after a slow start.",
+        "topics": [],
+        "context": "Ayo Dosunmu praises Melo for his playmaking and ability to push the pace during the comeback attempt.",
         "best": false,
         "prompt": "47544341"
       }
@@ -199,32 +197,29 @@
       "rank": 7,
       "speaker": "Ayo Dosunmu",
       "timestamp": "03:33",
-      "summary_phrase": "Ayo Dosunmu on defensive adjustments against Luka Doncic",
+      "summary_phrase": "Ayo Dosunmu on the team's defensive pride against high-scoring opponents",
       "names_mentioned": [
         "Luka",
         "Jaden"
       ],
-      "excerpt": "It's about pride. It's about doing whatever it takes not to let him continue to get going.",
-      "quote": "I think we just, in the end, it's about pride. When you look up there and you see a guy have so much points, it gets to a point where it's our pride. It's about doing whatever it takes not to let him continue to get going, not allow him to go in the history books. And that's pretty much what it was, just turning up the physicality.",
-      "text_blocks": [],
+      "excerpt": "it gets to a point where it's our pride. It's about doing whatever it takes.",
+      "quote": "I think we just, at the end of the day, it's about pride. When you look up there and you see a guy have so much points, it gets to a point where it's our pride. It's about doing whatever it takes not to let him continue to get going, not allow him to go in the history books. We turned up the physicality. That's why I'm excited for Friday. From the get-go, we have to have that mindset.",
+      "verbatim_original_language": "",
       "start_seconds": 213,
-      "end_seconds": 239,
+      "end_seconds": 243,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "Ayo Dosunmu on the defensive mindset against Luka Doncic: It is about pride. When you see a guy have so many points it is about doing whatever it takes not to let him continue to get going and not allow him to go in the history books.",
+      "social_post": "Ayo Dosunmu on defensive pride: When you see a guy have so many points, it gets to a point where it is about our pride. It is about doing whatever it takes not to let him continue to get going.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
-        "subjects": [
-          "Luka Doncic"
-        ],
+        "subjects": [],
         "teams": [
-          "MIN",
-          "DAL"
+          "MIN"
         ],
         "topics": [],
-        "context": "Ayo Dosunmu explains the team's shift to increased physical play to contain Luka Doncic.",
+        "context": "Ayo Dosunmu emphasizes the importance of defensive pride and physicality heading into the next game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -233,19 +228,19 @@
       "rank": 8,
       "speaker": "Ayo Dosunmu",
       "timestamp": "04:14",
-      "summary_phrase": "Ayo Dosunmu on Jalen Carter's return to the lineup",
+      "summary_phrase": "Ayo Dosunmu on the return of Jalen Carter to the lineup",
       "names_mentioned": [
-        "Jalen Carter"
+        "JC"
       ],
-      "excerpt": "His physicality was missed. He made a timely shot, got an and-one.",
+      "excerpt": "his physicality was missed. He made a timely shot, got an and-one.",
       "quote": "His physicality was missed. He made a timely shot, got an and-one. So yeah, it was great definitely having him back.",
-      "text_blocks": [],
+      "verbatim_original_language": "",
       "start_seconds": 254,
       "end_seconds": 262,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "Ayo Dosunmu on Jalen Carter returning to the lineup: His physicality was missed. He made a timely shot and got an and one. It was great definitely having him back.",
+      "social_post": "Ayo Dosunmu on the return of Jalen Carter: His physicality was missed. He made a timely shot and got an and-one. It was great definitely having him back.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -256,10 +251,9 @@
           "MIN"
         ],
         "topics": [
-          "injuries",
-          "teammates"
+          "injuries"
         ],
-        "context": "Ayo Dosunmu reacts to Jalen Carter returning to the lineup after an absence.",
+        "context": "Ayo Dosunmu comments on the impact of Jalen Carter returning to the lineup after an absence.",
         "best": true,
         "prompt": "47544341"
       }
@@ -275,7 +269,7 @@
   "channel_team": "Minnesota Timberwolves",
   "published": "2026-12-17T07:01:58Z",
   "duration_seconds": 269,
-  "processed_at": "2026-12-17T07:23:07Z",
+  "processed_at": "2026-12-17T07:31:14Z",
   "run_id": "2026-12-17-overnight",
   "is_one_off": false
 }

@@ -10,15 +10,15 @@
       "timestamp": "00:00",
       "summary_phrase": "Chris Finch on the Timberwolves' defensive effort and resilience",
       "names_mentioned": [],
-      "excerpt": "Super proud of the guys' effort.",
-      "quote": "We had to fight back to keep figuring out a way to hang around in the game till we could make a run. Played defense, I thought we did a really good job once we settled into the game. Super proud of the guys' effort.",
-      "verbatim_original_language": "",
+      "excerpt": "I thought we did a really good job once we settled into the game.",
+      "quote": "We had to fight back to keep figuring out a way to hang around in the game till we could make a run. We played defense. I thought we did a really good job once we settled into the game. I am super proud of the guys' effort.",
+      "text_blocks": [],
       "start_seconds": 0,
-      "end_seconds": 17,
+      "end_seconds": 18,
       "speaker_confidence": "named",
-      "news_score": 3,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Chris Finch on the Timberwolves resilience after a slow start tonight: We had to fight back to keep figuring out a way to hang around in the game till we could make a run. Super proud of the guys effort.",
+      "social_post": "Chris Finch on the Timberwolves resilience after a slow start: We had to fight back to keep figuring out a way to hang around in the game till we could make a run. I am super proud of the guys effort.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "coach",
@@ -35,46 +35,31 @@
     {
       "rank": 2,
       "speaker": "Chris Finch",
-      "speakers": [
-        "Unidentified reporter",
-        "Chris Finch"
-      ],
-      "timestamp": "00:22",
-      "summary_phrase": "Chris Finch on Jaden McDaniels' defensive impact on Luka Doncic",
+      "timestamp": "00:37",
+      "summary_phrase": "Chris Finch on Jaden McDaniels' defensive impact and physicality",
       "names_mentioned": [
-        "Luka Doncic",
         "Jaden McDaniels"
       ],
       "excerpt": "He closed the gap, got into him, was able to be a little more physical.",
-      "text_blocks": [
-        {
-          "speaker": "Unidentified reporter",
-          "text": "Luka Doncic has 31 in the first but then slows down and Jaden McDaniels in particular, I don't think Luka Doncic scored on him the rest of the game. What did you like out of Jaden McDaniels and his effort tonight?"
-        },
-        {
-          "speaker": "Chris Finch",
-          "text": "He closed the gap, got into him, was able to be a little more physical, navigate screens, blow up some stuff, contested everything. We were too loose of course to start and we paid for it."
-        }
-      ],
-      "start_seconds": 22,
-      "end_seconds": 52,
+      "quote": "He closed the gap, got into him, was able to be a little more physical, navigate screens, blow up some stuff, and contested everything. We were too loose, of course, to start and we paid for it.",
+      "text_blocks": [],
+      "start_seconds": 37,
+      "end_seconds": 51,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 6,
-      "social_post": "Chris Finch praised Jaden McDaniels defensive effort on Luka Doncic after the first quarter: He closed the gap, got into him, was able to be a little more physical, navigate screens, blow up some stuff, contested everything.",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch on Jaden McDaniels defensive impact: He closed the gap, got into him, was able to be a little more physical, navigate screens, blow up some stuff, and contested everything.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
-          "Jaden McDaniels",
-          "Luka Doncic"
+          "Jaden McDaniels"
         ],
         "teams": [
-          "MIN",
-          "DAL"
+          "MIN"
         ],
         "topics": [],
-        "context": "Chris Finch evaluates Jaden McDaniels' defensive performance against Luka Doncic after the game.",
+        "context": "Chris Finch evaluates Jaden McDaniels' defensive performance and physicality against the opponent.",
         "best": false,
         "prompt": "47544341"
       }
@@ -82,32 +67,20 @@
     {
       "rank": 3,
       "speaker": "Chris Finch",
-      "speakers": [
-        "Unidentified reporter",
-        "Chris Finch"
-      ],
-      "timestamp": "00:59",
-      "summary_phrase": "Chris Finch on Luka Doncic's hot start and defensive adjustments",
+      "timestamp": "01:03",
+      "summary_phrase": "Chris Finch on Luka Doncic's hot start and defensive challenges",
       "names_mentioned": [
         "Luka Doncic"
       ],
-      "excerpt": "If he has the left step-back going, it's unguardable.",
-      "text_blocks": [
-        {
-          "speaker": "Unidentified reporter",
-          "text": "Did you see anything other than just amazing shot-making from Luka Doncic in that first quarter?"
-        },
-        {
-          "speaker": "Chris Finch",
-          "text": "Obviously he came out on a heater, but we were just a little too loose, a little too comfortable. We weren't up where we needed to be. If he has the left step-back going, it's unguardable. It was an incredible way to start the game of course."
-        }
-      ],
-      "start_seconds": 59,
-      "end_seconds": 83,
+      "excerpt": "If he has the left step-back going, it is unguardable.",
+      "quote": "Obviously, he came out on fire, but we were a little too loose, a little too comfortable. We were not up where we needed to be. If he has the left step-back going, it is unguardable. It was an incredible way to start the game, of course.",
+      "text_blocks": [],
+      "start_seconds": 63,
+      "end_seconds": 81,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "Chris Finch on trying to contain Luka Doncic: If he has the left step back going, it is unguardable. It was an incredible way to start the game of course.",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Chris Finch on trying to stop Luka Doncic: If he has the left step back going, it is unguardable. It was an incredible way to start the game.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "coach",
@@ -119,7 +92,7 @@
           "DAL"
         ],
         "topics": [],
-        "context": "Chris Finch explains the defensive adjustments made after Luka Doncic's high-scoring first quarter.",
+        "context": "Chris Finch explains the defensive challenges posed by Luka Doncic during his strong start to the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -127,32 +100,20 @@
     {
       "rank": 4,
       "speaker": "Chris Finch",
-      "speakers": [
-        "Unidentified reporter",
-        "Chris Finch"
-      ],
-      "timestamp": "01:24",
-      "summary_phrase": "Chris Finch on Karl-Anthony Towns' versatility at the five position",
+      "timestamp": "01:32",
+      "summary_phrase": "Chris Finch on Karl-Anthony Towns' versatile performance at the five",
       "names_mentioned": [
         "Karl-Anthony Towns"
       ],
-      "excerpt": "He made shots, he got a block, he rebounded, he's super smart defensively.",
-      "text_blocks": [
-        {
-          "speaker": "Unidentified reporter",
-          "text": "To be able to go to Karl-Anthony Towns at the five there, what did you see from the lift that he gave you?"
-        },
-        {
-          "speaker": "Chris Finch",
-          "text": "It was incredible at both ends like he always is. He made shots, he got a block, he rebounded, he's super smart defensively, makes all kinds of connective plays. He was incredible."
-        }
-      ],
-      "start_seconds": 84,
+      "excerpt": "He made shots, he got a block, he rebounded, he is super smart defensively.",
+      "quote": "It was incredible at both ends, like he always is. He made shots, he got a block, he rebounded, he is super smart defensively, makes all kinds of connective plays. He was incredible.",
+      "text_blocks": [],
+      "start_seconds": 92,
       "end_seconds": 105,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "Chris Finch on Karl Anthony Towns playing the five: It was incredible at both ends like he always is. He made shots, he got a block, he rebounded, he is super smart defensively, makes all kinds of connective plays.",
+      "social_post": "Chris Finch on Karl Anthony Towns performance: It was incredible at both ends, like he always is. He made shots, he got a block, he rebounded, he is super smart defensively, makes all kinds of connective plays.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "coach",
@@ -163,7 +124,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Chris Finch praises Karl-Anthony Towns' versatility and impact while playing the center position.",
+        "context": "Chris Finch praises Karl-Anthony Towns for his versatile performance and defensive intelligence.",
         "best": false,
         "prompt": "47544341"
       }
@@ -171,32 +132,52 @@
     {
       "rank": 5,
       "speaker": "Chris Finch",
-      "speakers": [
-        "Unidentified reporter",
-        "Chris Finch"
+      "timestamp": "02:17",
+      "summary_phrase": "Chris Finch on Karl-Anthony Towns' playmaking and court vision",
+      "names_mentioned": [
+        "Karl-Anthony Towns"
       ],
-      "timestamp": "02:04",
-      "summary_phrase": "Chris Finch on Karl-Anthony Towns' conditioning and paint presence",
+      "excerpt": "He was able to get to the cracks of the defense, and 17 assists was incredible.",
+      "quote": "I thought he did a really good job of adjusting to the game. He came out in search of his three, a lot of rushed threes, and then he was able to get to the cracks of the defense, and 17 assists was incredible. That is what we needed. They were giving us driving lanes and we had to take them.",
+      "text_blocks": [],
+      "start_seconds": 137,
+      "end_seconds": 160,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Chris Finch on Karl Anthony Towns 17 assist night: He was able to get to the cracks of the defense, and 17 assists was incredible. That is what we needed. They were giving us driving lanes and we had to take them.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch highlights Karl-Anthony Towns' playmaking ability and his adjustment to the defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "02:54",
+      "summary_phrase": "Chris Finch on Karl-Anthony Towns' physical conditioning and availability",
       "names_mentioned": [
         "Karl-Anthony Towns"
       ],
       "excerpt": "His fitness looks really good for being off.",
-      "text_blocks": [
-        {
-          "speaker": "Unidentified reporter",
-          "text": "What have you seen from Karl-Anthony Towns, especially tonight, in being able to get into the paint and constantly look for others?"
-        },
-        {
-          "speaker": "Chris Finch",
-          "text": "His fitness looks really good for being off. I noticed that the other day. Right now we're down numbers so every minute he gives us has been precious. He's looked good coming back in."
-        }
-      ],
-      "start_seconds": 124,
-      "end_seconds": 146,
+      "quote": "His fitness looks really good for being off. I noticed that the other day. Right now we are down numbers, so every minute he gives us has been precious. He has looked good coming back in.",
+      "text_blocks": [],
+      "start_seconds": 174,
+      "end_seconds": 188,
       "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 2,
-      "social_post": "Chris Finch on Karl Anthony Towns conditioning: His fitness looks really good for being off. Right now we are down numbers so every minute he gives us has been precious.",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch on Karl Anthony Towns conditioning: His fitness looks really good for being off. Right now we are down numbers, so every minute he gives us has been precious.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "coach",
@@ -209,38 +190,26 @@
         "topics": [
           "injuries"
         ],
-        "context": "Chris Finch comments on Karl-Anthony Towns' conditioning and performance upon returning from injury.",
+        "context": "Chris Finch comments on Karl-Anthony Towns' physical conditioning and availability following his return from time off.",
         "best": true,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "speaker": "Chris Finch",
-      "speakers": [
-        "Unidentified reporter",
-        "Chris Finch"
-      ],
       "timestamp": "03:16",
-      "summary_phrase": "Chris Finch on the strategic decision to go small",
+      "summary_phrase": "Chris Finch on the tactical decision to play small-ball",
       "names_mentioned": [],
-      "excerpt": "We had to switch as much as we can, just kind of slow them down.",
-      "text_blocks": [
-        {
-          "speaker": "Unidentified reporter",
-          "text": "Were there reasons to go small on both ends of the court, both offensively and defensively, do you think?"
-        },
-        {
-          "speaker": "Chris Finch",
-          "text": "Yeah, absolutely. At one point we just had to switch as much as we can, just kind of slow them down, turn it into an ISO game and try to have them make shots over top of us."
-        }
-      ],
+      "excerpt": "At one point we just had to switch as much as we can, slow them down.",
+      "quote": "At one point we just had to switch as much as we can, slow them down, turn it into an ISO game, and try to have them make shots over top of us.",
+      "text_blocks": [],
       "start_seconds": 196,
-      "end_seconds": 218,
+      "end_seconds": 209,
       "speaker_confidence": "named",
-      "news_score": 5,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Chris Finch on the decision to go small: At one point we just had to switch as much as we can, just kind of slow them down, turn it into an ISO game and try to have them make shots over top of us.",
+      "social_post": "Chris Finch on the decision to play small ball: At one point we just had to switch as much as we can, slow them down, turn it into an ISO game, and try to have them make shots over top of us.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "coach",
@@ -251,52 +220,35 @@
         "topics": [
           "coaching decisions"
         ],
-        "context": "Chris Finch explains the strategic reasoning behind the decision to play a smaller lineup.",
+        "context": "Chris Finch explains the tactical decision to switch to a small-ball defensive strategy during the game.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "speaker": "Chris Finch",
-      "speakers": [
-        "Unidentified reporter",
-        "Chris Finch"
-      ],
-      "timestamp": "04:34",
-      "summary_phrase": "Chris Finch on the team's resilience despite Luka Doncic's performance",
-      "names_mentioned": [
-        "Luka Doncic"
-      ],
-      "excerpt": "The only baskets they had coming down the stretch were free throws.",
-      "text_blocks": [
-        {
-          "speaker": "Unidentified reporter",
-          "text": "What's your message to the team when Luka Doncic is having the type of day he had in the first quarter?"
-        },
-        {
-          "speaker": "Chris Finch",
-          "text": "Lots of game left, try to make him miss, ride it out. Great players do great things. Tip your hat to him, he had a great start, but a lot of game left. The only baskets they had coming down the stretch were free throws."
-        }
-      ],
-      "start_seconds": 274,
-      "end_seconds": 299,
+      "timestamp": "04:37",
+      "summary_phrase": "Chris Finch on the team's resilience despite the loss",
+      "names_mentioned": [],
+      "excerpt": "We fought, we gave ourselves a chance.",
+      "quote": "We fought, we gave ourselves a chance. The only baskets they had coming down the stretch were free throws. There is lots of game left. Try to make them miss, ride it out. Great players do great things and you tip your hat to them.",
+      "text_blocks": [],
+      "start_seconds": 277,
+      "end_seconds": 294,
       "speaker_confidence": "named",
-      "news_score": 3,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Chris Finch on his message to the team during Luka Doncic hot start: Lots of game left, try to make him miss, ride it out. Great players do great things. Tip your hat to him.",
+      "social_post": "Chris Finch on the team effort: We fought, we gave ourselves a chance. The only baskets they had coming down the stretch were free throws. Great players do great things and you tip your hat to them.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "coach",
-        "subjects": [
-          "Luka Doncic"
-        ],
+        "subjects": [],
         "teams": [
-          "MIN",
-          "DAL"
+          "MIN"
         ],
         "topics": [],
-        "context": "Chris Finch describes the message he gave the team after Luka Doncic's dominant start to the game.",
+        "context": "Chris Finch reflects on the team's resilience and effort despite the eventual loss.",
         "best": false,
         "prompt": "47544341"
       }
@@ -312,7 +264,7 @@
   "channel_team": "Minnesota Timberwolves",
   "published": "2026-12-17T06:53:13Z",
   "duration_seconds": 325,
-  "processed_at": "2026-12-17T07:23:19Z",
+  "processed_at": "2026-12-17T07:31:14Z",
   "run_id": "2026-12-17-overnight",
   "is_one_off": false
 }

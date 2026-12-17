@@ -16,9 +16,9 @@
       "start_seconds": 0,
       "end_seconds": 15,
       "speaker_confidence": "named",
-      "news_score": 6,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Trey Lyles on how the Timberwolves beat a zone defense: Constant movement and getting to open spots is the key. He says it is something you learn as early as sixth grade.",
+      "social_post": "Trey Lyles on beating zone defenses: You learn in sixth grade how to play against a zone, so moving and getting to the open spots is the key.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -27,7 +27,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Trey Lyles explains how constant movement is used to break down zone defenses.",
+        "context": "Trey Lyles explains the fundamental strategy of using constant movement to effectively break down a zone defense.",
         "best": false,
         "prompt": "47544341"
       }
@@ -35,18 +35,18 @@
     {
       "rank": 2,
       "speaker": "Trey Lyles",
-      "timestamp": "00:29",
-      "summary_phrase": "Trey Lyles on the importance of winning every game",
+      "timestamp": "00:11",
+      "summary_phrase": "Trey Lyles on the importance of winning back-to-back games",
       "names_mentioned": [],
       "excerpt": "we know that these are important games, the Western Conference team, we're ahead of us in the standings",
-      "quote": "We know that these are important games, the Western Conference team, we're ahead of us in the standings right now, and we want to win as many games as possible. It's important for us to pick up these wins, no matter who it's against.",
+      "quote": "We know that these are important games. The Western Conference team, we're ahead of us in the standings right now and we want to win as many games as possible. So it's important for us to pick up these wins no matter who it's against.",
       "text_blocks": [],
-      "start_seconds": 29,
-      "end_seconds": 46,
+      "start_seconds": 11,
+      "end_seconds": 28,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Trey Lyles on the importance of the current stretch: We know these are important games against Western Conference teams ahead of us in the standings. We want to win as many as possible.",
+      "social_post": "Trey Lyles on the importance of the current stretch: We know that these are important games. We want to win as many games as possible. So it is important for us to pick up these wins no matter who it is against.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -55,7 +55,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Trey Lyles discusses the importance of winning games against Western Conference opponents in the standings.",
+        "context": "Trey Lyles discusses the importance of winning games against Western Conference opponents to improve their position in the standings.",
         "best": false,
         "prompt": "47544341"
       }
@@ -64,30 +64,26 @@
       "rank": 3,
       "speaker": "Trey Lyles",
       "timestamp": "00:47",
-      "summary_phrase": "Trey Lyles on his aggressive shot selection against Rudy Gobert",
-      "names_mentioned": [
-        "Rudy Gobert"
-      ],
-      "excerpt": "I think they're just more open shots, you know, going against a shot blocker like Rudy Gobert",
-      "quote": "I think they're just more open shots, you know, going against a shot blocker like Rudy Gobert that's used to being in the paint. It gives me a little bit more open opportunities.",
+      "summary_phrase": "Trey Lyles on being more aggressive against shot blockers",
+      "names_mentioned": [],
+      "excerpt": "they're just more open shots, you know, when you're going against a shot blocker",
+      "quote": "They're just more open shots, you know, when you're going against a shot blocker, a big that's used to being in the paint. So it just gives me a little bit more open opportunities.",
       "text_blocks": [],
       "start_seconds": 47,
       "end_seconds": 60,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 4,
-      "social_post": "Trey Lyles says playing against a shot blocker like Rudy Gobert actually creates more open opportunities for him on the perimeter.",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Trey Lyles on facing shot blockers: They are just more open shots when you are going against a big that is used to being in the paint. It gives me a little bit more open opportunities.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
-        "subjects": [
-          "Rudy Gobert"
-        ],
+        "subjects": [],
         "teams": [
           "MIN"
         ],
         "topics": [],
-        "context": "Trey Lyles explains how his shot selection changes when playing against a rim protector like Rudy Gobert.",
+        "context": "Trey Lyles describes how playing against rim-protecting big men creates better offensive opportunities for him.",
         "best": false,
         "prompt": "47544341"
       }
@@ -96,20 +92,20 @@
       "rank": 4,
       "speaker": "Trey Lyles",
       "timestamp": "01:05",
-      "summary_phrase": "Trey Lyles on how spacing benefits the Timberwolves offense",
+      "summary_phrase": "Trey Lyles on offensive spacing and team floor balance",
       "names_mentioned": [
-        "LaMelo Ball",
-        "Jaden McDaniels"
+        "LaMelo",
+        "Jaden"
       ],
-      "excerpt": "more space for LaMelo, more space for Jaden to get downhill without having a big standing in there",
-      "quote": "More space for LaMelo, more space for Jaden to get downhill without having a big standing in there, or not clogging the paint, but just in the area. It gives us more space and more looks offensively.",
+      "excerpt": "just more space, more space for LaMelo, more space for Jaden to get downhill",
+      "quote": "Just more space, more space for LaMelo, more space for Jaden to get downhill without having a big standing in there or not clogging the paint. We're just in the area, so this gives us more space and more looks offensively.",
       "text_blocks": [],
       "start_seconds": 65,
-      "end_seconds": 79,
+      "end_seconds": 81,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 3,
-      "social_post": "Trey Lyles explains how spacing helps LaMelo and Jaden get downhill: It gives us more space and more looks offensively without having a big clogging the paint.",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Trey Lyles on offensive spacing: We are just in the area, so this gives us more space and more looks offensively for LaMelo and Jaden to get downhill without having a big clogging the paint.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -120,8 +116,10 @@
         "teams": [
           "MIN"
         ],
-        "topics": [],
-        "context": "Trey Lyles describes how offensive spacing helps his teammates create scoring opportunities.",
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trey Lyles explains how spacing the floor helps LaMelo Ball and Jaden McDaniels attack the basket more effectively.",
         "best": false,
         "prompt": "47544341"
       }
@@ -130,17 +128,17 @@
       "rank": 5,
       "speaker": "Trey Lyles",
       "timestamp": "01:24",
-      "summary_phrase": "Trey Lyles on the keys to rebounding while playing small",
+      "summary_phrase": "Trey Lyles on maintaining physicality and rebounding when playing small",
       "names_mentioned": [],
       "excerpt": "being physical, hitting first, just trying to get those big guys out of the way",
-      "quote": "Being physical, hitting first, just trying to get those big guys out of the way, and all five rebounding. It's something we talked about in the huddle, when we go small, that everybody has to rebound.",
+      "quote": "Being physical, hitting first, just trying to get those big guys out of the way and all five rebounding. It's something we talked about in the huddle, when we go small, that everybody has to rebound. So we were cognitive of that tonight and we managed to have it.",
       "text_blocks": [],
       "start_seconds": 84,
-      "end_seconds": 98,
+      "end_seconds": 103,
       "speaker_confidence": "named",
-      "news_score": 5,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Trey Lyles on rebounding while playing small: It is all about being physical, hitting first, and making sure all five guys are crashing the glass.",
+      "social_post": "Trey Lyles on rebounding while playing small: It is something we talked about in the huddle, when we go small, that everybody has to rebound. So we were cognitive of that tonight.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -149,7 +147,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Trey Lyles explains the team strategy for rebounding when playing with a smaller lineup.",
+        "context": "Trey Lyles discusses the team's emphasis on collective rebounding and physicality when playing a smaller lineup.",
         "best": false,
         "prompt": "47544341"
       }
@@ -168,7 +166,7 @@
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "Trey Lyles on the Timberwolves mindset: We hold ourselves to a high standard. We are a playoff team, we want to win a championship, so we have to play to a championship standard level.",
+      "social_post": "Trey Lyles on team expectations: We hold ourselves to a high standard. We are a playoff team, we want to win a championship, so we have to play to a championship standard level.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -177,7 +175,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Trey Lyles reflects on the championship expectations the team sets for itself.",
+        "context": "Trey Lyles emphasizes the high championship-level standards the team sets for themselves.",
         "best": false,
         "prompt": "47544341"
       }
@@ -186,17 +184,17 @@
       "rank": 7,
       "speaker": "Trey Lyles",
       "timestamp": "02:07",
-      "summary_phrase": "Trey Lyles on his leadership role with young players",
+      "summary_phrase": "Trey Lyles on his leadership role in the locker room",
       "names_mentioned": [],
       "excerpt": "definitely just trying to be a positive, a positive vet for these guys",
-      "quote": "Definitely just trying to be a positive, a positive vet for these guys. A lot of young ones, just try to talk to them and keep them positive, keep them locked in the game.",
+      "quote": "Definitely just trying to be a positive, a positive vet for these guys and a lot of young ones. Just try to talk to them and keep them positive, keep them locked in the game.",
       "text_blocks": [],
       "start_seconds": 127,
       "end_seconds": 140,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 3,
       "social_score": 3,
-      "social_post": "Trey Lyles on his role as a veteran: I am just trying to be a positive vet for these guys. We have a lot of young ones, so I try to talk to them and keep them locked in.",
+      "social_post": "Trey Lyles on his veteran role: Definitely just trying to be a positive vet for these guys and a lot of young ones. Just try to talk to them and keep them positive, keep them locked in the game.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -205,7 +203,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Trey Lyles discusses his role as a veteran leader for the younger players on the roster.",
+        "context": "Trey Lyles describes his role as a veteran leader in mentoring the younger players on the roster.",
         "best": false,
         "prompt": "47544341"
       }
@@ -214,17 +212,17 @@
       "rank": 8,
       "speaker": "Trey Lyles",
       "timestamp": "02:17",
-      "summary_phrase": "Trey Lyles on defensive rotations and shot blocking",
+      "summary_phrase": "Trey Lyles on defensive rotations and shot contests",
       "names_mentioned": [],
       "excerpt": "that's just our rotations defensively, you know, as a low man, a lot of blocks come as low man",
-      "quote": "That's just our rotations defensively, you know, as a low man, a lot of blocks come as low man. So just rotating from my teammates and being there and just trying to get a good contest, and sometimes it leads to a block.",
+      "quote": "That's just our rotations defensively, you know, as a low man, a lot of blocks come as low man. So just rotating from our teammates and being there and just trying to get a good contest and sometimes it leads to a block.",
       "text_blocks": [],
       "start_seconds": 137,
       "end_seconds": 154,
       "speaker_confidence": "named",
-      "news_score": 5,
+      "news_score": 3,
       "social_score": 2,
-      "social_post": "Trey Lyles on his defensive impact: A lot of blocks come as the low man. It is just about rotating for my teammates and trying to get a good contest.",
+      "social_post": "Trey Lyles on defensive rotations: That is just our rotations defensively. As a low man, a lot of blocks come as low man. So just rotating from our teammates and being there.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -233,7 +231,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Trey Lyles explains his defensive approach and positioning as a low man to contest shots.",
+        "context": "Trey Lyles explains the defensive rotation process and how playing as the low man leads to shot-blocking opportunities.",
         "best": false,
         "prompt": "47544341"
       }
@@ -242,7 +240,7 @@
       "rank": 9,
       "speaker": "Trey Lyles",
       "timestamp": "02:39",
-      "summary_phrase": "Trey Lyles on his experience in the NBA",
+      "summary_phrase": "Trey Lyles on maintaining verticality on defense",
       "names_mentioned": [],
       "excerpt": "11 years in the NBA, so just something that they teach from a very young age",
       "quote": "11 years in the NBA, so just something that they teach from a very young age. So just paying attention to that and trying to go out there and do it as best as I can.",
@@ -252,7 +250,7 @@
       "speaker_confidence": "named",
       "news_score": 3,
       "social_score": 2,
-      "social_post": "Trey Lyles reflects on his 11 years in the NBA: It is just about paying attention to the details they teach from a young age and trying to do it as best as I can.",
+      "social_post": "Trey Lyles on defensive verticality: 11 years in the NBA, so just something that they teach from a very young age. So just paying attention to that and trying to go out there and do it as best as I can.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -261,7 +259,7 @@
           "MIN"
         ],
         "topics": [],
-        "context": "Trey Lyles reflects on his 11 years of NBA experience and applying fundamental basketball knowledge.",
+        "context": "Trey Lyles reflects on his 11-year NBA career and the importance of maintaining proper verticality on defense.",
         "best": false,
         "prompt": "47544341"
       }
@@ -277,7 +275,7 @@
   "channel_team": "Minnesota Timberwolves",
   "published": "2026-12-17T06:55:29Z",
   "duration_seconds": 189,
-  "processed_at": "2026-12-17T07:23:03Z",
+  "processed_at": "2026-12-17T07:31:02Z",
   "run_id": "2026-12-17-overnight",
   "is_one_off": false
 }

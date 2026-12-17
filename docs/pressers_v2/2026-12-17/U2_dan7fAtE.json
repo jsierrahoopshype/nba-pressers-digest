@@ -13,14 +13,14 @@
         "Luka Doncic"
       ],
       "excerpt": "Luka is a real great first-quarter player, that's what he do in first quarters, he be getting to it.",
-      "quote": "I know Luka is a real great first-quarter player, that's what he do in first quarters, he be getting to it. So, we just got to be more locked in, I feel like, and just know what's that task.",
+      "quote": "I know Luka is a real great first-quarter player, that's what he do in first quarters, he be getting to it. We just got to be more locked in, I feel like, and just know what's that task.",
       "text_blocks": [],
       "start_seconds": 0,
       "end_seconds": 15,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 5,
       "social_score": 3,
-      "social_post": "LaMelo Ball on Luka Doncic starting fast: I know Luka is a real great first quarter player. We just got to be more locked in and know what is the task.",
+      "social_post": "LaMelo Ball on Luka Doncic's early scoring: I know Luka is a real great first quarter player. We just got to be more locked in and know what the task is.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -32,7 +32,7 @@
           "DAL"
         ],
         "topics": [],
-        "context": "LaMelo Ball discusses the defensive challenge posed by Luka Doncic during the first quarter of the game.",
+        "context": "LaMelo Ball discusses Luka Doncic's ability to dominate the first quarter during a postgame media availability.",
         "best": false,
         "prompt": "47544341"
       }
@@ -40,32 +40,27 @@
     {
       "rank": 2,
       "speaker": "LaMelo Ball",
-      "timestamp": "01:21",
-      "summary_phrase": "LaMelo Ball on the difficulty of stopping Kyrie Irving",
-      "names_mentioned": [
-        "Kyrie Irving"
-      ],
-      "excerpt": "When he gets to going, he a track star. When he get out and go, it's hard to stop him.",
-      "quote": "When he gets to going, he a track star. When he get out and go, it's hard to stop him.",
+      "timestamp": "00:21",
+      "summary_phrase": "LaMelo Ball on his playmaking performance and finding gaps",
+      "names_mentioned": [],
+      "excerpt": "I felt good. I know I stepped out on one of them, but that was a big play.",
+      "quote": "I felt good. I know I stepped out on one of them, but that was a big play right there. A couple other ones I think we could have got them. But yeah, it was cool.",
       "text_blocks": [],
-      "start_seconds": 81,
-      "end_seconds": 89,
+      "start_seconds": 21,
+      "end_seconds": 35,
       "speaker_confidence": "named",
       "news_score": 3,
-      "social_score": 5,
-      "social_post": "LaMelo Ball on trying to defend Kyrie Irving: When he gets to going he a track star. When he get out and go it is hard to stop him.",
+      "social_score": 2,
+      "social_post": "LaMelo Ball on his playmaking performance: I felt good. I know I stepped out on one of them but that was a big play right there. A couple other ones I think we could have got them.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
-        "subjects": [
-          "Kyrie Irving"
-        ],
+        "subjects": [],
         "teams": [
-          "MIN",
-          "DAL"
+          "MIN"
         ],
         "topics": [],
-        "context": "LaMelo Ball comments on the difficulty of defending Kyrie Irving when he is playing in transition.",
+        "context": "LaMelo Ball reflects on his own playmaking performance and missed opportunities during the game.",
         "best": false,
         "prompt": "47544341"
       }
@@ -73,20 +68,109 @@
     {
       "rank": 3,
       "speaker": "LaMelo Ball",
-      "timestamp": "02:44",
-      "summary_phrase": "LaMelo Ball on defensive strategy against Luka Doncic",
+      "timestamp": "00:46",
+      "summary_phrase": "LaMelo Ball on the team's disappointment following a loss",
+      "names_mentioned": [],
+      "excerpt": "I'm always disappointed after a L, so for sure that.",
+      "quote": "I'm always disappointed after a L, so for sure that. For sure they are going to say good, good fight back and all that, you know, the little media talk, but we lost at the end of the day. So get to playing them again and hopefully come out ready that next game, you know. I feel like we got hit in the mouth today.",
+      "text_blocks": [],
+      "start_seconds": 46,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "LaMelo Ball on the loss: I am always disappointed after a L. They are going to say good fight back and all that, the little media talk, but we lost at the end of the day. We got hit in the mouth today.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball expresses his disappointment following the team's loss and looks ahead to the next matchup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "LaMelo Ball",
+      "timestamp": "01:21",
+      "summary_phrase": "LaMelo Ball on the difficulty of stopping Jalen Williams",
+      "names_mentioned": [
+        "Jalen Williams"
+      ],
+      "excerpt": "No one can stop Jalen Williams. When he gets to going, he a track star.",
+      "quote": "No one can stop Jalen Williams. When he gets to going, he a track star. Just when he get out and go, it's hard to stop him.",
+      "text_blocks": [],
+      "start_seconds": 81,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "LaMelo Ball on Jalen Williams: No one can stop Jalen Williams. When he gets to going, he a track star. Just when he get out and go, it is hard to stop him.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Williams"
+        ],
+        "teams": [
+          "MIN",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball comments on the difficulty of defending Jalen Williams when he is playing aggressively.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "LaMelo Ball",
+      "timestamp": "01:52",
+      "summary_phrase": "LaMelo Ball on the need for better execution against the zone",
+      "names_mentioned": [],
+      "excerpt": "I think we just need to be more, just know what we doing.",
+      "quote": "I don't think so, but I think we just need to be more, just know what we doing. I feel like it was some a lot of stuff we could have got to easily, but we just kind of lollygagging.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "LaMelo Ball on the team's execution: I feel like it was a lot of stuff we could have got to easily, but we just kind of lollygagging.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball discusses the team's need for better execution and focus when facing a zone defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "LaMelo Ball",
+      "timestamp": "02:12",
+      "summary_phrase": "LaMelo Ball on Luka Doncic's tendency to let the game come to him",
       "names_mentioned": [
         "Luka Doncic"
       ],
-      "excerpt": "Just sitting on his moves that he likes.",
-      "quote": "Just sitting on his moves that he likes.",
+      "excerpt": "If you watch Luka, he do the first quarters and then after that he kind of let the game come to him.",
+      "quote": "If you watch Luka, he do the first quarters and then after that he kind of let the game come to him. But yeah, I feel like that first quarter you got to stay locked in and then take that throughout the game.",
       "text_blocks": [],
-      "start_seconds": 164,
-      "end_seconds": 169,
+      "start_seconds": 132,
+      "end_seconds": 149,
       "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 2,
-      "social_post": "LaMelo Ball on the defensive plan for Luka Doncic: Just sitting on his moves that he likes.",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "LaMelo Ball on Luka Doncic: If you watch Luka, he does the first quarters and then after that he kind of let the game come to him. You have to stay locked in.",
       "team": "Minnesota Timberwolves",
       "structured": {
         "speaker_role": "player",
@@ -98,7 +182,74 @@
           "DAL"
         ],
         "topics": [],
-        "context": "LaMelo Ball explains the defensive approach the team is taking to contain Luka Doncic.",
+        "context": "LaMelo Ball analyzes Luka Doncic's playing style and the importance of maintaining defensive focus throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "LaMelo Ball",
+      "timestamp": "02:33",
+      "summary_phrase": "LaMelo Ball on Rudy Gobert's engagement from the bench",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "Rudy knows. Right, he's a great dude. I feel like anybody in that position should play like that.",
+      "quote": "Rudy knows. Right, he's a great dude. I feel like anybody in that position should play like that. So yeah, props to Rudy, and hopefully next game, you know, we use him and can use him.",
+      "text_blocks": [],
+      "start_seconds": 153,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "LaMelo Ball on Rudy Gobert: Rudy knows. He is a great dude. I feel like anybody in that position should play like that. Props to Rudy, hopefully next game we can use him.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "LaMelo Ball praises Rudy Gobert for his engagement and support from the bench during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "LaMelo Ball",
+      "timestamp": "02:45",
+      "summary_phrase": "LaMelo Ball on defensive strategy against Luka Doncic",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "Just sitting on his moves that he likes, you know what I'm saying?",
+      "quote": "Just sitting on his moves that he likes, you know what I'm saying?",
+      "text_blocks": [],
+      "start_seconds": 165,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "LaMelo Ball on defensive strategy against Luka Doncic: Just sitting on his moves that he likes, you know what I am saying?",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "MIN",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball explains the defensive strategy used to try and contain Luka Doncic's preferred moves.",
         "best": false,
         "prompt": "47544341"
       }
@@ -114,7 +265,7 @@
   "channel_team": "Minnesota Timberwolves",
   "published": "2026-12-17T06:58:54Z",
   "duration_seconds": 180,
-  "processed_at": "2026-12-17T07:23:00Z",
+  "processed_at": "2026-12-17T07:31:01Z",
   "run_id": "2026-12-17-overnight",
   "is_one_off": false
 }

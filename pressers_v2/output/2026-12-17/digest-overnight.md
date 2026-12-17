@@ -112,7 +112,17 @@ Naji Marshall: "LeBron is a GOAT, bro. This is my seventh year in the NBA. I hav
 
 From: [Naji Marshall Postgame Interview \| Dallas Mavericks at Brooklyn Nets](https://www.youtube.com/watch?v=J9GMJqz2Cg8) · *Dallas Mavericks*
 
-**13. Jalen Green — "Obviously got to do a better job closing. I feel like we got a good look." — Jalen Green on the team's need to improve closing games** [00:43](https://www.youtube.com/watch?v=aykCzpIMj1w&t=43s)
+**13. LaMelo Ball — "No one can stop Jalen Williams. When he gets to going, he a track star." — LaMelo Ball on the difficulty of stopping Jalen Williams** [01:21](https://www.youtube.com/watch?v=U2_dan7fAtE&t=81s)
+
+LaMelo Ball: "No one can stop **Jalen Williams**. When he gets to going, he a track star. Just when he get out and go, it's hard to stop him."
+
+[https://www.youtube.com/watch?v=U2_dan7fAtE&t=81s](https://www.youtube.com/watch?v=U2_dan7fAtE&t=81s)
+
+From: [“We Will Be Ready To Bounce Back Against Them Next Game” \| LaMelo Ball Postgame Sound \| 12.16.26](https://www.youtube.com/watch?v=U2_dan7fAtE) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=U2_dan7fAtE&t=81&q=4) · [Send to Slack](presserclips://clip?v=U2_dan7fAtE&t=81&q=4&slack=1)</small>
+
+**14. Jalen Green — "Obviously got to do a better job closing. I feel like we got a good look." — Jalen Green on the team's need to improve closing games** [00:43](https://www.youtube.com/watch?v=aykCzpIMj1w&t=43s)
 
 Jalen Green: "Obviously got to do a better job closing. I feel like we got a good look. I mean, I have made that shot a million times, been playing basketball forever, so just short. I think it was a good look overall, but we got to close."
 
@@ -122,7 +132,7 @@ From: [Jalen Green \| Pelicans vs. Knicks Postgame Interview 12/16/2026](https:/
 
 <small>[Clip it](presserclips://clip?v=aykCzpIMj1w&t=43&q=3) · [Send to Slack](presserclips://clip?v=aykCzpIMj1w&t=43&q=3&slack=1)</small>
 
-**14. Mike Conley — "Obviously just wishing all was well with him, but for us as players it was just looking around." — Mike Conley on the sudden absence of teammates before the game** [00:06](https://www.youtube.com/watch?v=IMEJDcR_zH0&t=6s)
+**15. Mike Conley — "Obviously just wishing all was well with him, but for us as players it was just looking around." — Mike Conley on the sudden absence of teammates before the game** [00:06](https://www.youtube.com/watch?v=IMEJDcR_zH0&t=6s)
 
 Mike Conley: "I knew **D. White** wasn't playing a little bit before I got to the arena. **Payton** was here up until the layup line and all that, so that was a late shock for all of us. Obviously just wishing all was well with him, but for us as players it was just looking around like, 'Hey, we got to figure this out.' Devin got the start and probably wasn't expecting to play at all, so credit to him, credit to all the guys just sticking with it and staying ready."
 
@@ -130,7 +140,7 @@ Mike Conley: "I knew **D. White** wasn't playing a little bit before I got to th
 
 From: [Mike Conley on CLUTCH Play at End of Game \| Celtics vs Wizards Postgame](https://www.youtube.com/watch?v=IMEJDcR_zH0) · *Boston Celtics*
 
-**15. Cam Spencer — "I think it motivates the rest of the team to obviously see if he's playing through something." — Cam Spencer on Chris Murray playing through injury** [03:16](https://www.youtube.com/watch?v=c5pIvH_EHAk&t=196s)
+**16. Cam Spencer — "I think it motivates the rest of the team to obviously see if he's playing through something." — Cam Spencer on Chris Murray playing through injury** [03:16](https://www.youtube.com/watch?v=c5pIvH_EHAk&t=196s)
 
 Cam Spencer: "I think it motivates the rest of the team to obviously see if he's playing through something. It makes you want to play hard for him. If he's going to lay his put his body on the line for the team and the organization, I think that is contagious for the other guys. So credit to him, he plays his butt off. It's been great for us all year, especially on the defensive end, he's incredible, so big fan of **Chris Murray**."
 
@@ -140,7 +150,7 @@ From: [Cam Spencer Press Conference \| Grizzlies vs. Heat](https://www.youtube.c
 
 <small>[Clip it](presserclips://clip?v=c5pIvH_EHAk&t=196&q=5) · [Send to Slack](presserclips://clip?v=c5pIvH_EHAk&t=196&q=5&slack=1)</small>
 
-**16. Ajay Mitchell — "Toppin's a great player, very smart, very high IQ and can really read the game" — Ajay Mitchell on the value of having a healthy Toppin back** [01:54](https://www.youtube.com/watch?v=c9K3PV_RFKQ&t=114s)
+**17. Ajay Mitchell — "Toppin's a great player, very smart, very high IQ and can really read the game" — Ajay Mitchell on the value of having a healthy Toppin back** [01:54](https://www.youtube.com/watch?v=c9K3PV_RFKQ&t=114s)
 
 Ajay Mitchell: "**Toppin**'s a great player, very smart, very high IQ and can really read the game. It definitely helps to just have him out there and see him make plays. First of all, I'm really excited for him to be back on the court healthy and having fun. It's really cool to see, but we need him and it's great to have him on the court and it helps all of us."
 
@@ -150,7 +160,7 @@ From: [Ajay Mitchell on Competing Together \| Postgame Media \| December 16, 202
 
 <small>[Clip it](presserclips://clip?v=c9K3PV_RFKQ&t=114&q=3) · [Send to Slack](presserclips://clip?v=c9K3PV_RFKQ&t=114&q=3&slack=1)</small>
 
-**17. Jakob Poeltl — "it's very similar to when you play other elite players, you just have to put in" — Jakob Poeltl on the team effort required to defend Victor Wembanyama** [00:12](https://www.youtube.com/watch?v=08RRelrqVpo&t=12s)
+**18. Jakob Poeltl — "it's very similar to when you play other elite players, you just have to put in" — Jakob Poeltl on the team effort required to defend Victor Wembanyama** [00:12](https://www.youtube.com/watch?v=08RRelrqVpo&t=12s)
 
 Jakob Poeltl: "It's very similar to when you play other elite players, you just have to put in a team effort to stop them. It's usually not going to be one guy that can stop them. With him specifically, honestly, just try to get him to settle, try to get him out the paint, where get him away from those pick-and-roll lobs where it's pretty much a 100% shot. So, just trying to make it as hard as possible."
 
@@ -160,7 +170,7 @@ From: [Jakob Poeltl \| Post Game vs Spurs \| December 16, 2026](https://www.yout
 
 <small>[Clip it](presserclips://clip?v=08RRelrqVpo&t=12&q=1) · [Send to Slack](presserclips://clip?v=08RRelrqVpo&t=12&q=1&slack=1)</small>
 
-**18. Grayson Allen — "he's been really, really good defensively and taking the challenge of guarding some bigger guys" — Grayson Allen praises defensive impact of Brandon Miller and Dennis Smith Jr.** [00:43](https://www.youtube.com/watch?v=64lxym7Yg2o&t=43s)
+**19. Grayson Allen — "he's been really, really good defensively and taking the challenge of guarding some bigger guys" — Grayson Allen praises defensive impact of Brandon Miller and Dennis Smith Jr.** [00:43](https://www.youtube.com/watch?v=64lxym7Yg2o&t=43s)
 
 Grayson Allen: "Especially that lineup when him and **Dennis** are both in there, they're both picking up full and pressuring and making their ball handlers turn a few times before they cross half court, making them run their offense with less time on the shot clock or run it further out towards half court. So it's really disruptive and it's been a good change of pace when they both come in. But man, he's been really, really good defensively and taking the challenge of guarding some bigger guys, which is huge for a guy in his rookie year to be able to do that as a smaller guard."
 
@@ -170,17 +180,17 @@ From: [Grayson Allen Talks About Team Defensive Effort in Win vs. Clippers \| 12
 
 <small>[Clip it](presserclips://clip?v=64lxym7Yg2o&t=43&q=2) · [Send to Slack](presserclips://clip?v=64lxym7Yg2o&t=43&q=2&slack=1)</small>
 
-**19. Ayo Dosunmu — "Once we pick up the physicality, we didn't allow Luka and Reeves to go where they want." — Ayo Dosunmu on perimeter defense and defensive intensity** [02:09](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=129s)
+**20. Ayo Dosunmu — "we don't accept moral victories. We had an opportunity to win this game." — Ayo Dosunmu on the team's resilience after a tough loss** [01:32](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=92s)
 
-Ayo Dosunmu: "Once we pick up the physicality, we didn't allow **Luka** and **Reeves** to go where they want. But it's kind of tough sometimes too also when you feel like you're playing great defense and you got to worry about playing great defense, then you got to worry about the guys in the stripes calling calls."
+Ayo Dosunmu: "We don't accept moral victories. We had an opportunity to win this game. Of course, we can't spot a team 11 points. We understand the significance of this game in terms of the standings and things of that nature, so it's a bummer to not get this win, especially when you fight so hard."
 
-[https://www.youtube.com/watch?v=D6lRxT3Qm08&t=129s](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=129s)
+[https://www.youtube.com/watch?v=D6lRxT3Qm08&t=92s](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=92s)
 
 From: [“The Team Fought Back, But Ultimately Couldn’t Pull It Off” \| Ayo Dosunmu Postgame Sound \| 12.16.26](https://www.youtube.com/watch?v=D6lRxT3Qm08) · *Minnesota Timberwolves*
 
-<small>[Clip it](presserclips://clip?v=D6lRxT3Qm08&t=129&q=5) · [Send to Slack](presserclips://clip?v=D6lRxT3Qm08&t=129&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=D6lRxT3Qm08&t=92&q=4) · [Send to Slack](presserclips://clip?v=D6lRxT3Qm08&t=92&q=4&slack=1)</small>
 
-**20. Desmond Bane — "I didn't think that we had the appropriate edge tonight." — Desmond Bane on team preparation and slow start** [04:42](https://www.youtube.com/watch?v=G4MsbDw0o3s&t=282s)
+**21. Desmond Bane — "I didn't think that we had the appropriate edge tonight." — Desmond Bane on team preparation and slow start** [04:42](https://www.youtube.com/watch?v=G4MsbDw0o3s&t=282s)
 
 Desmond Bane: "I think it's a complementary game. I didn't think that we had the appropriate edge tonight, and started this morning in the shootaround, just our preparation wasn't the same as it always is. I felt like that lingered into the game as well. We started the game off with a few turnovers. They got going, scored 32 points in the first quarter. So it was a start to finish, I didn't feel like we ever established our foot on the game."
 
@@ -190,7 +200,7 @@ From: [POSTGAME SOUND: CLEVELAND CAVALIERS VS. ORLANDO MAGIC \| COACH SWEENEY & 
 
 <small>[Clip it](presserclips://clip?v=G4MsbDw0o3s&t=282&q=5) · [Send to Slack](presserclips://clip?v=G4MsbDw0o3s&t=282&q=5&slack=1)</small>
 
-**21. James Harden — "He's unbelievable on both ends of the floor" — James Harden on Evan Mobley's consistent two-way performance** [00:24](https://www.youtube.com/watch?v=RKOhurQylrM&t=24s)
+**22. James Harden — "He's unbelievable on both ends of the floor" — James Harden on Evan Mobley's consistent two-way performance** [00:24](https://www.youtube.com/watch?v=RKOhurQylrM&t=24s)
 
 James Harden: "Like we talked about, we need it consistently. He's unbelievable on both ends of the floor. And, you know, when he plays like that, it's going to be a lot of wins for us, so it was big time."
 
@@ -200,23 +210,13 @@ From: [Cavs at Magic \| James Harden & Craig Porter Jr. Post Game \| 12.16.2026]
 
 <small>[Clip it](presserclips://clip?v=RKOhurQylrM&t=24&q=2) · [Send to Slack](presserclips://clip?v=RKOhurQylrM&t=24&q=2&slack=1)</small>
 
-**22. AJ Dybantsa — "there's a lot of love out here. Even on the loss, both losses, coming out back to the locker room." — AJ Dybantsa on the support from Boston fans during his homecoming** [00:41](https://www.youtube.com/watch?v=SYWO7SOccB0&t=41s)
+**23. AJ Dybantsa — "there's a lot of love out here. Even on the loss, both losses, coming out back to the locker room." — AJ Dybantsa on the support from Boston fans during his homecoming** [00:41](https://www.youtube.com/watch?v=SYWO7SOccB0&t=41s)
 
 AJ Dybantsa: "There's a lot of love out here. Even on the loss, both losses, coming out back to the locker room, a lot of people were showing love, screaming my name. I saw a lot of fours in the crowd, which says a lot because Boston is a super die-hard Celtics fan base. So, it means a lot."
 
 [https://www.youtube.com/watch?v=SYWO7SOccB0&t=41s](https://www.youtube.com/watch?v=SYWO7SOccB0&t=41s)
 
 From: [AJ Dybantsa on RETURNING to Boston \| Celtics vs Wizards Postgame](https://www.youtube.com/watch?v=SYWO7SOccB0) · *Boston Celtics*
-
-**23. Trey Lyles — "constant movement obviously is one of the ways that you can beat a zone like that" — Trey Lyles on using constant movement to beat zone defenses** [00:00](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=0s)
-
-Trey Lyles: "Constant movement obviously is one of the ways that you can beat a zone like that. You learn in sixth grade how to play against a zone, so moving and getting to the open spots is the key."
-
-[https://www.youtube.com/watch?v=YU0T3WdMVAw&t=0s](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=0s)
-
-From: [“Gotta Keep A Positive Mindset For The Next One.” \| Trey Lyles Postgame Sound \| 12.16.26](https://www.youtube.com/watch?v=YU0T3WdMVAw) · *Minnesota Timberwolves*
-
-<small>[Clip it](presserclips://clip?v=YU0T3WdMVAw&t=0&q=1) · [Send to Slack](presserclips://clip?v=YU0T3WdMVAw&t=0&q=1&slack=1)</small>
 
 **24. Cedric Coward — "the way to break the zone is you want to get it to the middle" — Cedric Coward on the team's strategy for breaking zone defenses** [00:15](https://www.youtube.com/watch?v=p-9J5zmnzII&t=15s)
 
@@ -266,15 +266,15 @@ From: [Cavs at Magic \| James Harden & Craig Porter Jr. Post Game \| 12.16.2026]
 
 <small>[Clip it](presserclips://clip?v=RKOhurQylrM&t=168&q=8) · [Send to Slack](presserclips://clip?v=RKOhurQylrM&t=168&q=8&slack=1)</small>
 
-**29. LaMelo Ball — "When he gets to going, he a track star. When he get out and go, it's hard to stop him." — LaMelo Ball on the difficulty of stopping Kyrie Irving** [01:21](https://www.youtube.com/watch?v=U2_dan7fAtE&t=81s)
+**29. Will Riley — "Nothing's really guaranteed, so you really got to earn your minutes." — Will Riley on earning minutes through defensive effort** [11:02](https://www.youtube.com/watch?v=Up_Lyw_QaSQ&t=662s)
 
-LaMelo Ball: "When he gets to going, he a track star. When he get out and go, it's hard to stop him."
+Will Riley: "Nothing's really guaranteed, so you really got to earn your minutes. You really got to show on the defensive end what's important and be in the right spots and then offense will come after that."
 
-[https://www.youtube.com/watch?v=U2_dan7fAtE&t=81s](https://www.youtube.com/watch?v=U2_dan7fAtE&t=81s)
+[https://www.youtube.com/watch?v=Up_Lyw_QaSQ&t=662s](https://www.youtube.com/watch?v=Up_Lyw_QaSQ&t=662s)
 
-From: [“We Will Be Ready To Bounce Back Against Them Next Game” \| LaMelo Ball Postgame Sound \| 12.16.26](https://www.youtube.com/watch?v=U2_dan7fAtE) · *Minnesota Timberwolves*
+From: [Media Availability: Coach Caporn, AJ Dybantsa, Anthony Davis, and Will Riley \| 12.16.26](https://www.youtube.com/watch?v=Up_Lyw_QaSQ) · *Washington Wizards*
 
-<small>[Clip it](presserclips://clip?v=U2_dan7fAtE&t=81&q=2) · [Send to Slack](presserclips://clip?v=U2_dan7fAtE&t=81&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=Up_Lyw_QaSQ&t=662&q=14) · [Send to Slack](presserclips://clip?v=Up_Lyw_QaSQ&t=662&q=14&slack=1)</small>
 
 ---
 
@@ -516,31 +516,31 @@ Source: [https://www.youtube.com/watch?v=D6lRxT3Qm08](https://www.youtube.com/wa
 
 _Speakers identified: Ayo Dosunmu_
 
-**1. Ayo Dosunmu — "when you got a caliber offensive player like that, you understand that he can make tough shots." — Ayo Dosunmu on defending high-caliber offensive players** [00:00](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=0s)
+**1. Ayo Dosunmu — "when you got a caliber offensive player like that, you understand that he can make tough shots." — Ayo Dosunmu on the defensive challenge of guarding high-caliber offensive players** [00:00](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=0s)
 
-Ayo Dosunmu: "You know, after he got hot in the first quarter, we did a pretty good job on him for the rest of the game. But when you got a caliber offensive player like that, you understand that he can make tough shots. So it's all about just finding a way to make it tough on him."
+Ayo Dosunmu: "After he got hot in the first quarter, we did a pretty good job on him for the rest of the game. But when you got a caliber offensive player like that, you understand that he can make tough shots. So it's all about just finding a way to make it tough on him."
 
 [https://www.youtube.com/watch?v=D6lRxT3Qm08&t=0s](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=0s)
 
 <small>[Clip it](presserclips://clip?v=D6lRxT3Qm08&t=0&q=1) · [Send to Slack](presserclips://clip?v=D6lRxT3Qm08&t=0&q=1&slack=1)</small>
 
-**2. Ayo Dosunmu — "Ultimately, we just didn't make enough plays down the stretch." — Ayo Dosunmu on offensive execution and zone defense struggles** [00:16](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=16s)
+**2. Ayo Dosunmu — "the end of the fourth they were in zone, so we got to do a better job." — Ayo Dosunmu on the Timberwolves' struggles against the zone defense** [00:30](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=30s)
 
-Ayo Dosunmu: "We got some great looks. I think I got a great look in transition, we got the rebound, **Melo** got a great shot, I got a great floater. For the most part, the end of the fourth, they were in zone, so we got to do a better job of maybe attacking the gaps. But we still found ways to get some baskets, got some back cuts. Ultimately, we just didn't make enough plays down the stretch."
+Ayo Dosunmu: "For the most part, the end of the fourth they were in zone, so we got to do a better job of maybe attacking the gaps. But we still found ways to get some baskets, got some back cuts. Ultimately, we just didn't make enough plays down the stretch. **Melo** got a great shot, I got a great floater."
 
-[https://www.youtube.com/watch?v=D6lRxT3Qm08&t=16s](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=16s)
+[https://www.youtube.com/watch?v=D6lRxT3Qm08&t=30s](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=30s)
 
-<small>[Clip it](presserclips://clip?v=D6lRxT3Qm08&t=16&q=2) · [Send to Slack](presserclips://clip?v=D6lRxT3Qm08&t=16&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=D6lRxT3Qm08&t=30&q=2) · [Send to Slack](presserclips://clip?v=D6lRxT3Qm08&t=30&q=2&slack=1)</small>
 
-**3. Ayo Dosunmu — "he is one of the best shot blockers in the league." — Ayo Dosunmu on navigating Dereck Lively II's rim protection** [00:54](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=54s)
+**3. Ayo Dosunmu — "he is one of the best shot blockers in the league, so we are aware of him." — Ayo Dosunmu on the defensive impact of Dereck Lively II** [01:00](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=60s)
 
-Ayo Dosunmu: "I wouldn't say he's that great of a defender in terms of us having to overly worry about him. But at the same time, he is 7'2, he is one of the best shot blockers in the league. So we are aware of him, but like I said, in the second half, they pretty much went zone."
+Ayo Dosunmu: "I wouldn't say he is that great of a defender in terms of us having to overly worry about him. But at the same time, he is 7'2, he is one of the best shot blockers in the league, so we are aware of him. But like I said, in the second half they pretty much went zone, and in the third quarter we did a great job when **Trey** was out there of spreading them out and getting some great looks."
 
-[https://www.youtube.com/watch?v=D6lRxT3Qm08&t=54s](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=54s)
+[https://www.youtube.com/watch?v=D6lRxT3Qm08&t=60s](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=60s)
 
-<small>[Clip it](presserclips://clip?v=D6lRxT3Qm08&t=54&q=3) · [Send to Slack](presserclips://clip?v=D6lRxT3Qm08&t=54&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=D6lRxT3Qm08&t=60&q=3) · [Send to Slack](presserclips://clip?v=D6lRxT3Qm08&t=60&q=3&slack=1)</small>
 
-**4. Ayo Dosunmu — "we don't accept moral victories." — Ayo Dosunmu on team resilience after a tough loss** [01:32](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=92s)
+**4. Ayo Dosunmu — "we don't accept moral victories. We had an opportunity to win this game." — Ayo Dosunmu on the team's resilience after a tough loss** [01:32](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=92s)
 
 Ayo Dosunmu: "We don't accept moral victories. We had an opportunity to win this game. Of course, we can't spot a team 11 points. We understand the significance of this game in terms of the standings and things of that nature, so it's a bummer to not get this win, especially when you fight so hard."
 
@@ -548,31 +548,31 @@ Ayo Dosunmu: "We don't accept moral victories. We had an opportunity to win this
 
 <small>[Clip it](presserclips://clip?v=D6lRxT3Qm08&t=92&q=4) · [Send to Slack](presserclips://clip?v=D6lRxT3Qm08&t=92&q=4&slack=1)</small>
 
-**5. Ayo Dosunmu — "Once we pick up the physicality, we didn't allow Luka and Reeves to go where they want." — Ayo Dosunmu on perimeter defense and defensive intensity** [02:09](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=129s)
+**5. Ayo Dosunmu — "once we pick up the physicality, we didn't allow Luka and Reeves to go where they want." — Ayo Dosunmu on the importance of perimeter defense in the comeback** [02:08](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=128s)
 
-Ayo Dosunmu: "Once we pick up the physicality, we didn't allow **Luka** and **Reeves** to go where they want. But it's kind of tough sometimes too also when you feel like you're playing great defense and you got to worry about playing great defense, then you got to worry about the guys in the stripes calling calls."
+Ayo Dosunmu: "Once we pick up the physicality, we didn't allow **Luka** and **Reeves** to go where they want. It's kind of tough sometimes too also when you feel like you're playing great defense, then you got to worry about playing great defense, then you got to worry about the guys in the stripes calling calls. But we got to find a way to navigate that."
 
-[https://www.youtube.com/watch?v=D6lRxT3Qm08&t=129s](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=129s)
+[https://www.youtube.com/watch?v=D6lRxT3Qm08&t=128s](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=128s)
 
-<small>[Clip it](presserclips://clip?v=D6lRxT3Qm08&t=129&q=5) · [Send to Slack](presserclips://clip?v=D6lRxT3Qm08&t=129&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=D6lRxT3Qm08&t=128&q=5) · [Send to Slack](presserclips://clip?v=D6lRxT3Qm08&t=128&q=5&slack=1)</small>
 
-**6. Ayo Dosunmu — "LaMelo did a great job of just putting the ball where it needs to be." — Ayo Dosunmu on LaMelo Ball's playmaking and pace** [02:43](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=163s)
+**6. Ayo Dosunmu — "he did a great job of just putting the ball where it needs to be." — Ayo Dosunmu on the playmaking and pace set by Melo** [02:43](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=163s)
 
-Ayo Dosunmu: "LaMelo did a great job of just putting the ball where it needs to be, pushing the pace. I think that after that first quarter when we went down like 20 points, we figured out that most of them pretty much wanted to play offense, so just trying to get them to play defense also. LaMelo did a great job of just pushing the pace and putting them in rotation to make them guard."
+Ayo Dosunmu: "He did a great job of just putting the ball where it needs to be, pushing the pace. I think that after that first quarter when we went down 20 points, we figured out that most of them pretty much wanted to play offense, so just trying to get them to play defense also. **Melo** did a great job of just pushing the pace and putting them in rotation to make them guard."
 
 [https://www.youtube.com/watch?v=D6lRxT3Qm08&t=163s](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=163s)
 
 <small>[Clip it](presserclips://clip?v=D6lRxT3Qm08&t=163&q=6) · [Send to Slack](presserclips://clip?v=D6lRxT3Qm08&t=163&q=6&slack=1)</small>
 
-**7. Ayo Dosunmu — "It's about pride. It's about doing whatever it takes not to let him continue to get going." — Ayo Dosunmu on defensive adjustments against Luka Doncic** [03:33](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=213s)
+**7. Ayo Dosunmu — "it gets to a point where it's our pride. It's about doing whatever it takes." — Ayo Dosunmu on the team's defensive pride against high-scoring opponents** [03:33](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=213s)
 
-Ayo Dosunmu: "I think we just, in the end, it's about pride. When you look up there and you see a guy have so much points, it gets to a point where it's our pride. It's about doing whatever it takes not to let him continue to get going, not allow him to go in the history books. And that's pretty much what it was, just turning up the physicality."
+Ayo Dosunmu: "I think we just, at the end of the day, it's about pride. When you look up there and you see a guy have so much points, it gets to a point where it's our pride. It's about doing whatever it takes not to let him continue to get going, not allow him to go in the history books. We turned up the physicality. That's why I'm excited for Friday. From the get-go, we have to have that mindset."
 
 [https://www.youtube.com/watch?v=D6lRxT3Qm08&t=213s](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=213s)
 
 <small>[Clip it](presserclips://clip?v=D6lRxT3Qm08&t=213&q=7) · [Send to Slack](presserclips://clip?v=D6lRxT3Qm08&t=213&q=7&slack=1)</small>
 
-**8. Ayo Dosunmu — "His physicality was missed. He made a timely shot, got an and-one." — Ayo Dosunmu on Jalen Carter's return to the lineup** [04:14](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=254s)
+**8. Ayo Dosunmu — "his physicality was missed. He made a timely shot, got an and-one." — Ayo Dosunmu on the return of Jalen Carter to the lineup** [04:14](https://www.youtube.com/watch?v=D6lRxT3Qm08&t=254s)
 
 Ayo Dosunmu: "His physicality was missed. He made a timely shot, got an and-one. So yeah, it was great definitely having him back."
 
@@ -832,73 +832,69 @@ Source: [https://www.youtube.com/watch?v=IlSK87lDYVY](https://www.youtube.com/wa
 
 _Speakers identified: Chris Finch_
 
-**1. Chris Finch — "Super proud of the guys' effort." — Chris Finch on the Timberwolves' defensive effort and resilience** [00:00](https://www.youtube.com/watch?v=IlSK87lDYVY&t=0s)
+**1. Chris Finch — "I thought we did a really good job once we settled into the game." — Chris Finch on the Timberwolves' defensive effort and resilience** [00:00](https://www.youtube.com/watch?v=IlSK87lDYVY&t=0s)
 
-Chris Finch: "We had to fight back to keep figuring out a way to hang around in the game till we could make a run. Played defense, I thought we did a really good job once we settled into the game. Super proud of the guys' effort."
+Chris Finch: "We had to fight back to keep figuring out a way to hang around in the game till we could make a run. We played defense. I thought we did a really good job once we settled into the game. I am super proud of the guys' effort."
 
 [https://www.youtube.com/watch?v=IlSK87lDYVY&t=0s](https://www.youtube.com/watch?v=IlSK87lDYVY&t=0s)
 
 <small>[Clip it](presserclips://clip?v=IlSK87lDYVY&t=0&q=1) · [Send to Slack](presserclips://clip?v=IlSK87lDYVY&t=0&q=1&slack=1)</small>
 
-**2. Chris Finch — "He closed the gap, got into him, was able to be a little more physical." — Chris Finch on Jaden McDaniels' defensive impact on Luka Doncic** [00:22](https://www.youtube.com/watch?v=IlSK87lDYVY&t=22s)
+**2. Chris Finch — "He closed the gap, got into him, was able to be a little more physical." — Chris Finch on Jaden McDaniels' defensive impact and physicality** [00:37](https://www.youtube.com/watch?v=IlSK87lDYVY&t=37s)
 
-**Unidentified reporter:** "**Luka Doncic** has 31 in the first but then slows down and **Jaden McDaniels** in particular, I don't think **Luka Doncic** scored on him the rest of the game. What did you like out of **Jaden McDaniels** and his effort tonight?"
+Chris Finch: "He closed the gap, got into him, was able to be a little more physical, navigate screens, blow up some stuff, and contested everything. We were too loose, of course, to start and we paid for it."
 
-**Chris Finch:** "He closed the gap, got into him, was able to be a little more physical, navigate screens, blow up some stuff, contested everything. We were too loose of course to start and we paid for it."
+[https://www.youtube.com/watch?v=IlSK87lDYVY&t=37s](https://www.youtube.com/watch?v=IlSK87lDYVY&t=37s)
 
-[https://www.youtube.com/watch?v=IlSK87lDYVY&t=22s](https://www.youtube.com/watch?v=IlSK87lDYVY&t=22s)
+<small>[Clip it](presserclips://clip?v=IlSK87lDYVY&t=37&q=2) · [Send to Slack](presserclips://clip?v=IlSK87lDYVY&t=37&q=2&slack=1)</small>
 
-<small>[Clip it](presserclips://clip?v=IlSK87lDYVY&t=22&q=2) · [Send to Slack](presserclips://clip?v=IlSK87lDYVY&t=22&q=2&slack=1)</small>
+**3. Chris Finch — "If he has the left step-back going, it is unguardable." — Chris Finch on Luka Doncic's hot start and defensive challenges** [01:03](https://www.youtube.com/watch?v=IlSK87lDYVY&t=63s)
 
-**3. Chris Finch — "If he has the left step-back going, it's unguardable." — Chris Finch on Luka Doncic's hot start and defensive adjustments** [00:59](https://www.youtube.com/watch?v=IlSK87lDYVY&t=59s)
+Chris Finch: "Obviously, he came out on fire, but we were a little too loose, a little too comfortable. We were not up where we needed to be. If he has the left step-back going, it is unguardable. It was an incredible way to start the game, of course."
 
-**Unidentified reporter:** "Did you see anything other than just amazing shot-making from **Luka Doncic** in that first quarter?"
+[https://www.youtube.com/watch?v=IlSK87lDYVY&t=63s](https://www.youtube.com/watch?v=IlSK87lDYVY&t=63s)
 
-**Chris Finch:** "Obviously he came out on a heater, but we were just a little too loose, a little too comfortable. We weren't up where we needed to be. If he has the left step-back going, it's unguardable. It was an incredible way to start the game of course."
+<small>[Clip it](presserclips://clip?v=IlSK87lDYVY&t=63&q=3) · [Send to Slack](presserclips://clip?v=IlSK87lDYVY&t=63&q=3&slack=1)</small>
 
-[https://www.youtube.com/watch?v=IlSK87lDYVY&t=59s](https://www.youtube.com/watch?v=IlSK87lDYVY&t=59s)
+**4. Chris Finch — "He made shots, he got a block, he rebounded, he is super smart defensively." — Chris Finch on Karl-Anthony Towns' versatile performance at the five** [01:32](https://www.youtube.com/watch?v=IlSK87lDYVY&t=92s)
 
-<small>[Clip it](presserclips://clip?v=IlSK87lDYVY&t=59&q=3) · [Send to Slack](presserclips://clip?v=IlSK87lDYVY&t=59&q=3&slack=1)</small>
+Chris Finch: "It was incredible at both ends, like he always is. He made shots, he got a block, he rebounded, he is super smart defensively, makes all kinds of connective plays. He was incredible."
 
-**4. Chris Finch — "He made shots, he got a block, he rebounded, he's super smart defensively." — Chris Finch on Karl-Anthony Towns' versatility at the five position** [01:24](https://www.youtube.com/watch?v=IlSK87lDYVY&t=84s)
+[https://www.youtube.com/watch?v=IlSK87lDYVY&t=92s](https://www.youtube.com/watch?v=IlSK87lDYVY&t=92s)
 
-**Unidentified reporter:** "To be able to go to **Karl-Anthony Towns** at the five there, what did you see from the lift that he gave you?"
+<small>[Clip it](presserclips://clip?v=IlSK87lDYVY&t=92&q=4) · [Send to Slack](presserclips://clip?v=IlSK87lDYVY&t=92&q=4&slack=1)</small>
 
-**Chris Finch:** "It was incredible at both ends like he always is. He made shots, he got a block, he rebounded, he's super smart defensively, makes all kinds of connective plays. He was incredible."
+**5. Chris Finch — "He was able to get to the cracks of the defense, and 17 assists was incredible." — Chris Finch on Karl-Anthony Towns' playmaking and court vision** [02:17](https://www.youtube.com/watch?v=IlSK87lDYVY&t=137s)
 
-[https://www.youtube.com/watch?v=IlSK87lDYVY&t=84s](https://www.youtube.com/watch?v=IlSK87lDYVY&t=84s)
+Chris Finch: "I thought he did a really good job of adjusting to the game. He came out in search of his three, a lot of rushed threes, and then he was able to get to the cracks of the defense, and 17 assists was incredible. That is what we needed. They were giving us driving lanes and we had to take them."
 
-<small>[Clip it](presserclips://clip?v=IlSK87lDYVY&t=84&q=4) · [Send to Slack](presserclips://clip?v=IlSK87lDYVY&t=84&q=4&slack=1)</small>
+[https://www.youtube.com/watch?v=IlSK87lDYVY&t=137s](https://www.youtube.com/watch?v=IlSK87lDYVY&t=137s)
 
-**5. Chris Finch — "His fitness looks really good for being off." — Chris Finch on Karl-Anthony Towns' conditioning and paint presence** [02:04](https://www.youtube.com/watch?v=IlSK87lDYVY&t=124s)
+<small>[Clip it](presserclips://clip?v=IlSK87lDYVY&t=137&q=5) · [Send to Slack](presserclips://clip?v=IlSK87lDYVY&t=137&q=5&slack=1)</small>
 
-**Unidentified reporter:** "What have you seen from **Karl-Anthony Towns**, especially tonight, in being able to get into the paint and constantly look for others?"
+**6. Chris Finch — "His fitness looks really good for being off." — Chris Finch on Karl-Anthony Towns' physical conditioning and availability** [02:54](https://www.youtube.com/watch?v=IlSK87lDYVY&t=174s)
 
-**Chris Finch:** "His fitness looks really good for being off. I noticed that the other day. Right now we're down numbers so every minute he gives us has been precious. He's looked good coming back in."
+Chris Finch: "His fitness looks really good for being off. I noticed that the other day. Right now we are down numbers, so every minute he gives us has been precious. He has looked good coming back in."
 
-[https://www.youtube.com/watch?v=IlSK87lDYVY&t=124s](https://www.youtube.com/watch?v=IlSK87lDYVY&t=124s)
+[https://www.youtube.com/watch?v=IlSK87lDYVY&t=174s](https://www.youtube.com/watch?v=IlSK87lDYVY&t=174s)
 
-<small>[Clip it](presserclips://clip?v=IlSK87lDYVY&t=124&q=5) · [Send to Slack](presserclips://clip?v=IlSK87lDYVY&t=124&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=IlSK87lDYVY&t=174&q=6) · [Send to Slack](presserclips://clip?v=IlSK87lDYVY&t=174&q=6&slack=1)</small>
 
-**6. Chris Finch — "We had to switch as much as we can, just kind of slow them down." — Chris Finch on the strategic decision to go small** [03:16](https://www.youtube.com/watch?v=IlSK87lDYVY&t=196s)
+**7. Chris Finch — "At one point we just had to switch as much as we can, slow them down." — Chris Finch on the tactical decision to play small-ball** [03:16](https://www.youtube.com/watch?v=IlSK87lDYVY&t=196s)
 
-**Unidentified reporter:** "Were there reasons to go small on both ends of the court, both offensively and defensively, do you think?"
-
-**Chris Finch:** "Yeah, absolutely. At one point we just had to switch as much as we can, just kind of slow them down, turn it into an ISO game and try to have them make shots over top of us."
+Chris Finch: "At one point we just had to switch as much as we can, slow them down, turn it into an ISO game, and try to have them make shots over top of us."
 
 [https://www.youtube.com/watch?v=IlSK87lDYVY&t=196s](https://www.youtube.com/watch?v=IlSK87lDYVY&t=196s)
 
-<small>[Clip it](presserclips://clip?v=IlSK87lDYVY&t=196&q=6) · [Send to Slack](presserclips://clip?v=IlSK87lDYVY&t=196&q=6&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=IlSK87lDYVY&t=196&q=7) · [Send to Slack](presserclips://clip?v=IlSK87lDYVY&t=196&q=7&slack=1)</small>
 
-**7. Chris Finch — "The only baskets they had coming down the stretch were free throws." — Chris Finch on the team's resilience despite Luka Doncic's performance** [04:34](https://www.youtube.com/watch?v=IlSK87lDYVY&t=274s)
+**8. Chris Finch — "We fought, we gave ourselves a chance." — Chris Finch on the team's resilience despite the loss** [04:37](https://www.youtube.com/watch?v=IlSK87lDYVY&t=277s)
 
-**Unidentified reporter:** "What's your message to the team when **Luka Doncic** is having the type of day he had in the first quarter?"
+Chris Finch: "We fought, we gave ourselves a chance. The only baskets they had coming down the stretch were free throws. There is lots of game left. Try to make them miss, ride it out. Great players do great things and you tip your hat to them."
 
-**Chris Finch:** "Lots of game left, try to make him miss, ride it out. Great players do great things. Tip your hat to him, he had a great start, but a lot of game left. The only baskets they had coming down the stretch were free throws."
+[https://www.youtube.com/watch?v=IlSK87lDYVY&t=277s](https://www.youtube.com/watch?v=IlSK87lDYVY&t=277s)
 
-[https://www.youtube.com/watch?v=IlSK87lDYVY&t=274s](https://www.youtube.com/watch?v=IlSK87lDYVY&t=274s)
-
-<small>[Clip it](presserclips://clip?v=IlSK87lDYVY&t=274&q=7) · [Send to Slack](presserclips://clip?v=IlSK87lDYVY&t=274&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=IlSK87lDYVY&t=277&q=8) · [Send to Slack](presserclips://clip?v=IlSK87lDYVY&t=277&q=8&slack=1)</small>
 
 ---
 
@@ -1532,27 +1528,67 @@ _Speakers identified: LaMelo Ball_
 
 **1. LaMelo Ball — "Luka is a real great first-quarter player, that's what he do in first quarters, he be getting to it." — LaMelo Ball on Luka Doncic's first-quarter dominance** [00:00](https://www.youtube.com/watch?v=U2_dan7fAtE&t=0s)
 
-LaMelo Ball: "I know Luka is a real great first-quarter player, that's what he do in first quarters, he be getting to it. So, we just got to be more locked in, I feel like, and just know what's that task."
+LaMelo Ball: "I know Luka is a real great first-quarter player, that's what he do in first quarters, he be getting to it. We just got to be more locked in, I feel like, and just know what's that task."
 
 [https://www.youtube.com/watch?v=U2_dan7fAtE&t=0s](https://www.youtube.com/watch?v=U2_dan7fAtE&t=0s)
 
 <small>[Clip it](presserclips://clip?v=U2_dan7fAtE&t=0&q=1) · [Send to Slack](presserclips://clip?v=U2_dan7fAtE&t=0&q=1&slack=1)</small>
 
-**2. LaMelo Ball — "When he gets to going, he a track star. When he get out and go, it's hard to stop him." — LaMelo Ball on the difficulty of stopping Kyrie Irving** [01:21](https://www.youtube.com/watch?v=U2_dan7fAtE&t=81s)
+**2. LaMelo Ball — "I felt good. I know I stepped out on one of them, but that was a big play." — LaMelo Ball on his playmaking performance and finding gaps** [00:21](https://www.youtube.com/watch?v=U2_dan7fAtE&t=21s)
 
-LaMelo Ball: "When he gets to going, he a track star. When he get out and go, it's hard to stop him."
+LaMelo Ball: "I felt good. I know I stepped out on one of them, but that was a big play right there. A couple other ones I think we could have got them. But yeah, it was cool."
+
+[https://www.youtube.com/watch?v=U2_dan7fAtE&t=21s](https://www.youtube.com/watch?v=U2_dan7fAtE&t=21s)
+
+<small>[Clip it](presserclips://clip?v=U2_dan7fAtE&t=21&q=2) · [Send to Slack](presserclips://clip?v=U2_dan7fAtE&t=21&q=2&slack=1)</small>
+
+**3. LaMelo Ball — "I'm always disappointed after a L, so for sure that." — LaMelo Ball on the team's disappointment following a loss** [00:46](https://www.youtube.com/watch?v=U2_dan7fAtE&t=46s)
+
+LaMelo Ball: "I'm always disappointed after a L, so for sure that. For sure they are going to say good, good fight back and all that, you know, the little media talk, but we lost at the end of the day. So get to playing them again and hopefully come out ready that next game, you know. I feel like we got hit in the mouth today."
+
+[https://www.youtube.com/watch?v=U2_dan7fAtE&t=46s](https://www.youtube.com/watch?v=U2_dan7fAtE&t=46s)
+
+<small>[Clip it](presserclips://clip?v=U2_dan7fAtE&t=46&q=3) · [Send to Slack](presserclips://clip?v=U2_dan7fAtE&t=46&q=3&slack=1)</small>
+
+**4. LaMelo Ball — "No one can stop Jalen Williams. When he gets to going, he a track star." — LaMelo Ball on the difficulty of stopping Jalen Williams** [01:21](https://www.youtube.com/watch?v=U2_dan7fAtE&t=81s)
+
+LaMelo Ball: "No one can stop **Jalen Williams**. When he gets to going, he a track star. Just when he get out and go, it's hard to stop him."
 
 [https://www.youtube.com/watch?v=U2_dan7fAtE&t=81s](https://www.youtube.com/watch?v=U2_dan7fAtE&t=81s)
 
-<small>[Clip it](presserclips://clip?v=U2_dan7fAtE&t=81&q=2) · [Send to Slack](presserclips://clip?v=U2_dan7fAtE&t=81&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=U2_dan7fAtE&t=81&q=4) · [Send to Slack](presserclips://clip?v=U2_dan7fAtE&t=81&q=4&slack=1)</small>
 
-**3. LaMelo Ball — "Just sitting on his moves that he likes." — LaMelo Ball on defensive strategy against Luka Doncic** [02:44](https://www.youtube.com/watch?v=U2_dan7fAtE&t=164s)
+**5. LaMelo Ball — "I think we just need to be more, just know what we doing." — LaMelo Ball on the need for better execution against the zone** [01:52](https://www.youtube.com/watch?v=U2_dan7fAtE&t=112s)
 
-LaMelo Ball: "Just sitting on his moves that he likes."
+LaMelo Ball: "I don't think so, but I think we just need to be more, just know what we doing. I feel like it was some a lot of stuff we could have got to easily, but we just kind of lollygagging."
 
-[https://www.youtube.com/watch?v=U2_dan7fAtE&t=164s](https://www.youtube.com/watch?v=U2_dan7fAtE&t=164s)
+[https://www.youtube.com/watch?v=U2_dan7fAtE&t=112s](https://www.youtube.com/watch?v=U2_dan7fAtE&t=112s)
 
-<small>[Clip it](presserclips://clip?v=U2_dan7fAtE&t=164&q=3) · [Send to Slack](presserclips://clip?v=U2_dan7fAtE&t=164&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=U2_dan7fAtE&t=112&q=5) · [Send to Slack](presserclips://clip?v=U2_dan7fAtE&t=112&q=5&slack=1)</small>
+
+**6. LaMelo Ball — "If you watch Luka, he do the first quarters and then after that he kind of let the game come to him." — LaMelo Ball on Luka Doncic's tendency to let the game come to him** [02:12](https://www.youtube.com/watch?v=U2_dan7fAtE&t=132s)
+
+LaMelo Ball: "If you watch Luka, he do the first quarters and then after that he kind of let the game come to him. But yeah, I feel like that first quarter you got to stay locked in and then take that throughout the game."
+
+[https://www.youtube.com/watch?v=U2_dan7fAtE&t=132s](https://www.youtube.com/watch?v=U2_dan7fAtE&t=132s)
+
+<small>[Clip it](presserclips://clip?v=U2_dan7fAtE&t=132&q=6) · [Send to Slack](presserclips://clip?v=U2_dan7fAtE&t=132&q=6&slack=1)</small>
+
+**7. LaMelo Ball — "Rudy knows. Right, he's a great dude. I feel like anybody in that position should play like that." — LaMelo Ball on Rudy Gobert's engagement from the bench** [02:33](https://www.youtube.com/watch?v=U2_dan7fAtE&t=153s)
+
+LaMelo Ball: "Rudy knows. Right, he's a great dude. I feel like anybody in that position should play like that. So yeah, props to Rudy, and hopefully next game, you know, we use him and can use him."
+
+[https://www.youtube.com/watch?v=U2_dan7fAtE&t=153s](https://www.youtube.com/watch?v=U2_dan7fAtE&t=153s)
+
+<small>[Clip it](presserclips://clip?v=U2_dan7fAtE&t=153&q=7) · [Send to Slack](presserclips://clip?v=U2_dan7fAtE&t=153&q=7&slack=1)</small>
+
+**8. LaMelo Ball — "Just sitting on his moves that he likes, you know what I'm saying?" — LaMelo Ball on defensive strategy against Luka Doncic** [02:45](https://www.youtube.com/watch?v=U2_dan7fAtE&t=165s)
+
+LaMelo Ball: "Just sitting on his moves that he likes, you know what I'm saying?"
+
+[https://www.youtube.com/watch?v=U2_dan7fAtE&t=165s](https://www.youtube.com/watch?v=U2_dan7fAtE&t=165s)
+
+<small>[Clip it](presserclips://clip?v=U2_dan7fAtE&t=165&q=8) · [Send to Slack](presserclips://clip?v=U2_dan7fAtE&t=165&q=8&slack=1)</small>
 
 ---
 
@@ -1824,33 +1860,33 @@ Trey Lyles: "Constant movement obviously is one of the ways that you can beat a 
 
 <small>[Clip it](presserclips://clip?v=YU0T3WdMVAw&t=0&q=1) · [Send to Slack](presserclips://clip?v=YU0T3WdMVAw&t=0&q=1&slack=1)</small>
 
-**2. Trey Lyles — "we know that these are important games, the Western Conference team, we're ahead of us in the standings" — Trey Lyles on the importance of winning every game** [00:29](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=29s)
+**2. Trey Lyles — "we know that these are important games, the Western Conference team, we're ahead of us in the standings" — Trey Lyles on the importance of winning back-to-back games** [00:11](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=11s)
 
-Trey Lyles: "We know that these are important games, the Western Conference team, we're ahead of us in the standings right now, and we want to win as many games as possible. It's important for us to pick up these wins, no matter who it's against."
+Trey Lyles: "We know that these are important games. The Western Conference team, we're ahead of us in the standings right now and we want to win as many games as possible. So it's important for us to pick up these wins no matter who it's against."
 
-[https://www.youtube.com/watch?v=YU0T3WdMVAw&t=29s](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=29s)
+[https://www.youtube.com/watch?v=YU0T3WdMVAw&t=11s](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=11s)
 
-<small>[Clip it](presserclips://clip?v=YU0T3WdMVAw&t=29&q=2) · [Send to Slack](presserclips://clip?v=YU0T3WdMVAw&t=29&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=YU0T3WdMVAw&t=11&q=2) · [Send to Slack](presserclips://clip?v=YU0T3WdMVAw&t=11&q=2&slack=1)</small>
 
-**3. Trey Lyles — "I think they're just more open shots, you know, going against a shot blocker like Rudy Gobert" — Trey Lyles on his aggressive shot selection against Rudy Gobert** [00:47](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=47s)
+**3. Trey Lyles — "they're just more open shots, you know, when you're going against a shot blocker" — Trey Lyles on being more aggressive against shot blockers** [00:47](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=47s)
 
-Trey Lyles: "I think they're just more open shots, you know, going against a shot blocker like **Rudy Gobert** that's used to being in the paint. It gives me a little bit more open opportunities."
+Trey Lyles: "They're just more open shots, you know, when you're going against a shot blocker, a big that's used to being in the paint. So it just gives me a little bit more open opportunities."
 
 [https://www.youtube.com/watch?v=YU0T3WdMVAw&t=47s](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=47s)
 
 <small>[Clip it](presserclips://clip?v=YU0T3WdMVAw&t=47&q=3) · [Send to Slack](presserclips://clip?v=YU0T3WdMVAw&t=47&q=3&slack=1)</small>
 
-**4. Trey Lyles — "more space for LaMelo, more space for Jaden to get downhill without having a big standing in there" — Trey Lyles on how spacing benefits the Timberwolves offense** [01:05](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=65s)
+**4. Trey Lyles — "just more space, more space for LaMelo, more space for Jaden to get downhill" — Trey Lyles on offensive spacing and team floor balance** [01:05](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=65s)
 
-Trey Lyles: "More space for LaMelo, more space for Jaden to get downhill without having a big standing in there, or not clogging the paint, but just in the area. It gives us more space and more looks offensively."
+Trey Lyles: "Just more space, more space for **LaMelo**, more space for **Jaden** to get downhill without having a big standing in there or not clogging the paint. We're just in the area, so this gives us more space and more looks offensively."
 
 [https://www.youtube.com/watch?v=YU0T3WdMVAw&t=65s](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=65s)
 
 <small>[Clip it](presserclips://clip?v=YU0T3WdMVAw&t=65&q=4) · [Send to Slack](presserclips://clip?v=YU0T3WdMVAw&t=65&q=4&slack=1)</small>
 
-**5. Trey Lyles — "being physical, hitting first, just trying to get those big guys out of the way" — Trey Lyles on the keys to rebounding while playing small** [01:24](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=84s)
+**5. Trey Lyles — "being physical, hitting first, just trying to get those big guys out of the way" — Trey Lyles on maintaining physicality and rebounding when playing small** [01:24](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=84s)
 
-Trey Lyles: "Being physical, hitting first, just trying to get those big guys out of the way, and all five rebounding. It's something we talked about in the huddle, when we go small, that everybody has to rebound."
+Trey Lyles: "Being physical, hitting first, just trying to get those big guys out of the way and all five rebounding. It's something we talked about in the huddle, when we go small, that everybody has to rebound. So we were cognitive of that tonight and we managed to have it."
 
 [https://www.youtube.com/watch?v=YU0T3WdMVAw&t=84s](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=84s)
 
@@ -1864,23 +1900,23 @@ Trey Lyles: "We hold ourselves to a high standard. We're a playoff team, we want
 
 <small>[Clip it](presserclips://clip?v=YU0T3WdMVAw&t=104&q=6) · [Send to Slack](presserclips://clip?v=YU0T3WdMVAw&t=104&q=6&slack=1)</small>
 
-**7. Trey Lyles — "definitely just trying to be a positive, a positive vet for these guys" — Trey Lyles on his leadership role with young players** [02:07](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=127s)
+**7. Trey Lyles — "definitely just trying to be a positive, a positive vet for these guys" — Trey Lyles on his leadership role in the locker room** [02:07](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=127s)
 
-Trey Lyles: "Definitely just trying to be a positive, a positive vet for these guys. A lot of young ones, just try to talk to them and keep them positive, keep them locked in the game."
+Trey Lyles: "Definitely just trying to be a positive, a positive vet for these guys and a lot of young ones. Just try to talk to them and keep them positive, keep them locked in the game."
 
 [https://www.youtube.com/watch?v=YU0T3WdMVAw&t=127s](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=127s)
 
 <small>[Clip it](presserclips://clip?v=YU0T3WdMVAw&t=127&q=7) · [Send to Slack](presserclips://clip?v=YU0T3WdMVAw&t=127&q=7&slack=1)</small>
 
-**8. Trey Lyles — "that's just our rotations defensively, you know, as a low man, a lot of blocks come as low man" — Trey Lyles on defensive rotations and shot blocking** [02:17](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=137s)
+**8. Trey Lyles — "that's just our rotations defensively, you know, as a low man, a lot of blocks come as low man" — Trey Lyles on defensive rotations and shot contests** [02:17](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=137s)
 
-Trey Lyles: "That's just our rotations defensively, you know, as a low man, a lot of blocks come as low man. So just rotating from my teammates and being there and just trying to get a good contest, and sometimes it leads to a block."
+Trey Lyles: "That's just our rotations defensively, you know, as a low man, a lot of blocks come as low man. So just rotating from our teammates and being there and just trying to get a good contest and sometimes it leads to a block."
 
 [https://www.youtube.com/watch?v=YU0T3WdMVAw&t=137s](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=137s)
 
 <small>[Clip it](presserclips://clip?v=YU0T3WdMVAw&t=137&q=8) · [Send to Slack](presserclips://clip?v=YU0T3WdMVAw&t=137&q=8&slack=1)</small>
 
-**9. Trey Lyles — "11 years in the NBA, so just something that they teach from a very young age" — Trey Lyles on his experience in the NBA** [02:39](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=159s)
+**9. Trey Lyles — "11 years in the NBA, so just something that they teach from a very young age" — Trey Lyles on maintaining verticality on defense** [02:39](https://www.youtube.com/watch?v=YU0T3WdMVAw&t=159s)
 
 Trey Lyles: "11 years in the NBA, so just something that they teach from a very young age. So just paying attention to that and trying to go out there and do it as best as I can."
 
