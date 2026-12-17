@@ -3146,5 +3146,66 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "BPqyEE7kENc": {
+   "channel": "ESPN",
+   "clip_count": 8,
+   "content_type": "oneoff",
+   "date": "2026-12-17",
+   "is_one_off": true,
+   "queued_at": "2026-12-17T14:30:35Z",
+   "run_id": "2026-12-17-overnight",
+   "run_slot": "overnight",
+   "slot_date": "2026-12-17",
+   "speaker": "Shams Charania",
+   "title": "Sizing up Anthony Davis trade destinations + Luka Doncic to return TONIGHT | NBA Countdown",
+   "top_quote": "Rival NBA executives expect that this will end in a trade outcome with Anthony Davis and the Washington Wizards. There are no active extension conversations going on right now. There is not expected to be any meaningful conversations between now and the February 11th NBA trade deadline, and that is important because he is essentially on an expiring deal right now. You think about the teams that will be at the forefront for this: the Warriors, the Hawks, and the Raptors. It is very well that Anthony Davis could be donning his fourth uniform in just under two years as teams probe his availability.",
+   "video_id": "BPqyEE7kENc"
+  },
+  "BXrmDP_GENI": {
+   "channel": "Yossi Gozlan",
+   "clip_count": 30,
+   "content_type": "oneoff",
+   "date": "2026-12-17",
+   "is_one_off": true,
+   "queued_at": "2026-12-17T14:30:35Z",
+   "run_id": "2026-12-17-overnight",
+   "run_slot": "overnight",
+   "slot_date": "2026-12-17",
+   "speaker": "Yossi Gozlan",
+   "title": "Aaron Gordon Traded to the Clippers, Fake Jamal Murray Trades, & Nuggets/Nikola Jokic Pressure",
+   "top_quote": "The Denver Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick, and a 2032 second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr., and Chris Dunn.",
+   "video_id": "BXrmDP_GENI"
+  },
+  "Nh1mnudBB74": {
+   "channel": "DNVR Sports",
+   "clip_count": 22,
+   "content_type": "oneoff",
+   "date": "2026-12-17",
+   "is_one_off": true,
+   "queued_at": "2026-12-17T14:30:35Z",
+   "run_id": "2026-12-17-overnight",
+   "run_slot": "overnight",
+   "slot_date": "2026-12-17",
+   "speaker": "Adam Mares",
+   "title": "BREAKING: Aaron Gordon traded to the LA Clippers for Rui Hachimura, Derrick Jones Jr., and Kris Dunn",
+   "top_quote": "What a weird feeling this is. The Denver Nuggets officially end the Mr. Nugget era here in Denver as Aaron Gordon is headed to the Clippers along with Zeke Nnaji, a first-round pick that was acquired from the Cavs just months ago, and a second-round pick. In return, the Nuggets are getting Rui Hachimura, Chris Dunn, and Derrick Jones Jr. We have been talking about those guys for so long and it is finally happened.",
+   "video_id": "Nh1mnudBB74"
+  },
+  "QEPDvGqY2-g": {
+   "channel": "NBA on ESPN",
+   "clip_count": 4,
+   "content_type": "oneoff",
+   "date": "2026-12-17",
+   "is_one_off": true,
+   "queued_at": "2026-12-17T14:30:35Z",
+   "run_id": "2026-12-17-overnight",
+   "run_slot": "overnight",
+   "slot_date": "2026-12-17",
+   "speaker": "Bobby Marks",
+   "title": "Bobby Marks breaks down the Nuggets trading Aaron Gordon to the Clippers | NBA on ESPN",
+   "top_quote": "Aaron Gordon right now has not outplayed his contract. He basically has a minus $17 million. He is basically playing as a $15 million player and I think that is going to be an interesting thing to watch as we get closer to the trade deadline. I have gotten multiple texts from teams saying, where do you think Aaron Gordon is going? And I am like, well, what are you attaching with him to get off that money? He has three years left on his deal.",
+   "video_id": "QEPDvGqY2-g"
+  }
+ }
 }
