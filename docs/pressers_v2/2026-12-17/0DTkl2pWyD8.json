@@ -1,0 +1,348 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Practice | December 17, 2026",
+  "speakers_seen": [
+    "Scottie Barnes",
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Scottie Barnes",
+      "timestamp": "00:03",
+      "summary_phrase": "Scottie Barnes on his injury status and upcoming MRI",
+      "names_mentioned": [],
+      "excerpt": "It hurts right now. I'm going to do some MRIs later, so we'll see how it goes.",
+      "quote": "I've just been doing treatment and I feel, mentally, I feel great. My leg, it hurts right now. I'm going to do some MRIs later, so we'll see how it goes.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 15,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Scottie Barnes says he is undergoing an MRI today after suffering a knee injury last night. He says his leg feels better than expected but the team is taking precautions.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Scottie Barnes discusses his current injury status and the need for an MRI on his leg.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Scottie Barnes",
+      "timestamp": "00:44",
+      "summary_phrase": "Scottie Barnes describes the moment of his leg injury",
+      "names_mentioned": [],
+      "excerpt": "I think my leg kind of got stuck in his and it just felt pain in my whole knee.",
+      "quote": "When I was just going through that moment, it just felt crazy. I think my leg kind of got stuck in his and it just felt pain in my whole knee. I was just praying that it wasn't the worst that happened, but I think I think it'll be better, for sure. My body kind of heals a little bit faster, and it definitely feels better than what I was expecting it to feel.",
+      "text_blocks": [],
+      "start_seconds": 44,
+      "end_seconds": 72,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Scottie Barnes describes the moment his knee injury happened against his opponent. He says it felt crazy and he was praying it was not the worst case scenario.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Scottie Barnes describes the physical sensation of his knee injury during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Scottie Barnes",
+      "timestamp": "01:32",
+      "summary_phrase": "Scottie Barnes credits teammates for protecting him from further injury",
+      "names_mentioned": [
+        "Darko Rajakovic",
+        "Bobby Webster"
+      ],
+      "excerpt": "Shout out to Darko, shout out to Bobby, shout out to Rayhan for not putting me back out there.",
+      "quote": "Shout out to Darko, shout out to Bobby, shout out to Rayhan for not putting me back out there just to protect me. I wanted to get out there, give it a try, give it a go. I felt like I can sustain the pain for that moment. I was going to see how I feel in the morning, but shout out to them protecting me, not letting me get in my own way. I definitely shouldn't have been out there.",
+      "text_blocks": [],
+      "start_seconds": 92,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "Scottie Barnes credits Darko Rajakovic and the Raptors staff for protecting him from himself after his injury. He admits he wanted to go back in but says he definitely should not have been out there.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darko Rajakovic"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Scottie Barnes thanks his coach and staff for keeping him out of the game to protect him from further injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Scottie Barnes",
+      "timestamp": "02:57",
+      "summary_phrase": "Scottie Barnes praises Jamal Shead's leadership and impact",
+      "names_mentioned": [
+        "Jamal Shead"
+      ],
+      "excerpt": "I think he's the heart and soul of our team.",
+      "quote": "Shout out to Jamal Shead. I think he's the heart and soul of our team. What he brings to our team is just so important, taking up for guys, being able to guide that people can talk to. Shout out to him for doing that. I think I had zero points at that point, and I got two from the free throw line, and it started to get me going.",
+      "text_blocks": [],
+      "start_seconds": 177,
+      "end_seconds": 204,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Scottie Barnes calls Jamal Shead the heart and soul of the Raptors. He says Shead has been vital for the team's leadership and guiding players on the floor.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jamal Shead"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Scottie Barnes praises Jamal Shead for his leadership and impact on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Scottie Barnes",
+      "timestamp": "05:22",
+      "summary_phrase": "Scottie Barnes on how teams are defending him differently",
+      "names_mentioned": [],
+      "excerpt": "You can just see how he just changes the game from a defensive standpoint.",
+      "quote": "You can just see how he just changes the game from a defensive standpoint. Not being able to get to the rim as much as you want. I feel like I've definitely been seeing people try to load up on the weak side when I try to get my post-ups. They have a dude in the middle, a dude in front of me, and him being on the back side just makes it obviously way tougher.",
+      "text_blocks": [],
+      "start_seconds": 322,
+      "end_seconds": 351,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Scottie Barnes discusses how opposing defenses are loading up on him in the post. He says teams are using multiple defenders to make his life tougher in the paint.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes explains how opposing defenses are adjusting their coverage to stop his post-up game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Scottie Barnes",
+      "timestamp": "08:51",
+      "summary_phrase": "Scottie Barnes on the difficulty of executing set plays in games",
+      "names_mentioned": [],
+      "excerpt": "Some defense will pre-rotate as soon as they see I'm going right to the post-up.",
+      "quote": "I think we definitely try to work on it in practice from what the coaches see, but in game, it's a totally different story. The pieces don't really move like how they should. Some defense will pre-rotate as soon as they see I'm going right to the post-up and the ball's in the air. They're already right there. I don't know if we're kind of on the same page where people are pre-rotating with their man so that I can get an easy pass off or easy cut.",
+      "text_blocks": [],
+      "start_seconds": 531,
+      "end_seconds": 565,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Scottie Barnes says the Raptors are struggling to execute set plays in games compared to practice. He notes that opposing defenses are pre rotating to stop his post ups before the ball even arrives.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Scottie Barnes discusses the difficulty of executing set plays against aggressive defensive rotations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "11:36",
+      "summary_phrase": "Darko Rajakovic provides injury update on Scottie Barnes",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "I had to make a decision last night as an adult not to bring him back.",
+      "quote": "I told him he owes me a hug because I had to make a decision last night as an adult not to bring him back in the game, even if he had a desire to be back. I respect that a ton because his competitive is as it gets. His knee is a little bit stiff this morning, so he's going to do an MRI this afternoon and see where we at and just to be sure. But he's moving, he's walking, but his knee is stiff today.",
+      "text_blocks": [],
+      "start_seconds": 696,
+      "end_seconds": 730,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 4,
+      "social_post": "Darko Rajakovic confirms Scottie Barnes has a stiff knee and will undergo an MRI today. He says he had to make an adult decision to keep Barnes out of the game despite the player wanting to return.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Darko Rajakovic provides an update on Scottie Barnes' knee injury and confirms he will undergo an MRI.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "13:07",
+      "summary_phrase": "Darko Rajakovic on the challenge of managing multiple injuries",
+      "names_mentioned": [
+        "Colin Murray-Boyles",
+        "RJ Barrett"
+      ],
+      "excerpt": "The problem is that it's not just one player, it's multiple injuries and it's constantly repeating.",
+      "quote": "The problem becomes it's not as simple as yes or no. The problem is that it's not just one player, it's multiple injuries and it's constantly repeating. We have Colin Murray-Boyles that starts the season and he gets injured, he gets out, he comes back, he needs a couple of games to find rhythm, then he gets re-injured. It goes in cycles. RJ Barrett misses 20 days. He's human. You don't expect him to come back and to be in great conditioning and get rhythm and everything else. A team is a living organism, it's constantly changing.",
+      "text_blocks": [],
+      "start_seconds": 787,
+      "end_seconds": 824,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Darko Rajakovic discusses the difficulty of managing a team with recurring injuries. He says a team is a living organism and it is hard to find rhythm when players are constantly in and out of the lineup.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Colin Murray-Boyles",
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Darko Rajakovic discusses the challenge of managing a rotation affected by multiple recurring injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "17:23",
+      "summary_phrase": "Darko Rajakovic on team unity and Jamal Shead's leadership",
+      "names_mentioned": [
+        "Jamal Shead",
+        "Scottie Barnes"
+      ],
+      "excerpt": "That was instant, there was nothing fake about that. It was instant reaction to hard play.",
+      "quote": "That was instant, there was nothing fake about that. It was instant reaction to hard play against Scottie and I absolutely love how Jamal and other guys on the court stepped up for Scottie.",
+      "text_blocks": [],
+      "start_seconds": 1043,
+      "end_seconds": 1056,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Darko Rajakovic praises the team for standing up for Scottie Barnes after a hard play. He says there was nothing fake about the instant reaction from Jamal Shead and the rest of the group.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamal Shead",
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic praises the team for standing up for Scottie Barnes after a hard play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "18:01",
+      "summary_phrase": "Darko Rajakovic defends the team's rebounding efforts",
+      "names_mentioned": [
+        "Kawhi Leonard"
+      ],
+      "excerpt": "Trust me, we're the team, nobody works more on box outs and rebounding that more than us.",
+      "quote": "Trust me, we're the team, nobody works more on box outs and rebounding that more than us. I'll share a small anecdote with you. I talked to Kawhi the other day and asking, what did you guys do with San Antonio with Coach Pop rebounding drills? And he was looking at me like, we didn't do any rebounding drills. So we're really putting a lot of emphasis on it, a lot of effort, a lot of video, a lot of reminders for our guys and it's just work.",
+      "text_blocks": [],
+      "start_seconds": 1081,
+      "end_seconds": 1115,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Darko Rajakovic shares a funny story about asking Kawhi Leonard about rebounding drills in San Antonio. He says Kawhi told him they did not do any, despite the Raptors putting massive emphasis on it.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kawhi Leonard"
+        ],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the team's emphasis on rebounding drills and shares an anecdote about his conversation with Kawhi Leonard.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "0DTkl2pWyD8",
+  "url": "https://www.youtube.com/watch?v=0DTkl2pWyD8",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-17T22:37:43Z",
+  "duration_seconds": 1136,
+  "processed_at": "2026-12-17T23:39:00Z",
+  "run_id": "2026-12-17T2337Z-20utc",
+  "is_one_off": false
+}

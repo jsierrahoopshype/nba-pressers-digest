@@ -1,0 +1,257 @@
+{
+  "video_title": "Dusty May Pregame Press Conference | Dallas Mavericks at Philadelphia 76ers",
+  "speakers_seen": [
+    "Dusty May"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:10",
+      "summary_phrase": "Dusty May on the Mavericks' offensive identity and ball movement",
+      "names_mentioned": [],
+      "excerpt": "Is that what you are talking about?",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "About two weeks ago, someone asked you the identity of the team and on the offensive side, you mentioned passing. You want to be known as a great passing team. You guys had 13 assists in the first quarter last night, the ball was moving."
+        },
+        {
+          "speaker": "Dusty May",
+          "text": "Is that what you are talking about? Are you guys getting closer to what you envision for this team to look offensively? I wouldn't go that far. We still have a ways to go. When you take away the transition baskets and our ability to score off turnovers, our offensive efficiency, we haven't executed really well yet. We are passing the ball better, we are finding the windows to make ourselves available. Last night, there were a couple instances when we could have turned down a good one for a great one and we didn't. So we are still striving, but we are making progress."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Dusty May"
+      ],
+      "reporter_split": true,
+      "start_seconds": 10,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May says the Mavericks are still striving for offensive consistency despite recent progress in ball movement: We still have a ways to go. When you take away the transition baskets, our offensive efficiency, we haven't executed really well yet.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the current state of the Mavericks' offensive execution and progress in ball movement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "01:51",
+      "summary_phrase": "Dusty May on Dereck Lively II's unique playmaking and court vision",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "Is there anything else unique about his passing, his playmaking ability that you see?",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You recently spoke on Dereck Lively II being a very good lob threat for what this kind of run of passing he's on."
+        },
+        {
+          "speaker": "Dusty May",
+          "text": "Is there anything else unique about his passing, his playmaking ability that you see? I think he sees the plays in advance and that's probably the most unique other than just his overall court vision and ability to anticipate. Just to see his growth, he throws them into the spots before he's open. I think that's just a unique gift of having that connection with their teammates where the non-verbal communication of a ball fake to send them here, an eye fake to send them there, he's doing those things and doing them at a high level. To see him figure out and find solutions in real time is pretty impressive."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Dusty May"
+      ],
+      "reporter_split": true,
+      "start_seconds": 111,
+      "end_seconds": 163,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May on Dereck Lively II: He sees the plays in advance. To see him figure out and find solutions in real time is pretty impressive.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May explains the unique playmaking abilities and court vision displayed by Dereck Lively II.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "02:40",
+      "summary_phrase": "Dusty May on Dereck Lively II's maturity and team-oriented play",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "He's such a team-oriented guy.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "There has been a lot of talk about Dereck Lively II being one game away from joining LeBron James and Magic Johnson with the most 30-point games as a teenager."
+        },
+        {
+          "speaker": "Dusty May",
+          "text": "Do you get into that conversation with him? Not at all. Not at all. I'm sure it's impossible for these guys not to see and hear those things, but that's another one of the real quality traits of Dereck Lively II. He's such a team-oriented guy. If he was on 28 points and he had a breakaway and the right play was to pass off for an assist and turn down the opportunity to do whatever the milestone is, I'm sure he would turn it down to make the right basketball play. Hopefully, he's in a position to break it. That means he had a really good game for us tonight on the road."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Dusty May"
+      ],
+      "reporter_split": true,
+      "start_seconds": 160,
+      "end_seconds": 215,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Dusty May on Dereck Lively II potentially joining LeBron and Magic in the record books: If he had a breakaway and the right play was to pass for an assist, I am sure he would turn down the milestone to make the right basketball play.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II",
+          "LeBron James",
+          "Magic Johnson"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May comments on Dereck Lively II's team-oriented mindset regarding potential scoring milestones.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "03:22",
+      "summary_phrase": "Dusty May on LeBron James's longevity and physical competitiveness",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "I think we can all relate to Father Time being pretty good at what he does.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Speaking of LeBron James, 41 years old, you are 24 and still producing at such a high level against his competition."
+        },
+        {
+          "speaker": "Dusty May",
+          "text": "What is that like as you game plan for a player like that? Oh wow. I mean, the fact of, you know, I think we can all relate to Father Time being pretty good at what he does. And just to see him still competing and I'm new to the NBA and to see how physically taxing, not only a game or season in, but an individual possession, and to see him do what he does, it's something that you marvel at. Obviously, they've had highs and lows and when you take a step back and just look at their body of work, they still have one of the best records in the league. They are one of the most dangerous teams in the NBA and so we are going to have to play really, really well to have an opportunity to be competitive tonight."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Dusty May"
+      ],
+      "reporter_split": true,
+      "start_seconds": 202,
+      "end_seconds": 266,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Dusty May on game planning for LeBron James: We can all relate to Father Time being pretty good at what he does. To see him still competing and to see how physically taxing an individual possession is, it is something you marvel at.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "LeBron James"
+        ],
+        "teams": [
+          "DAL",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Dusty May reflects on the physical longevity and competitiveness of LeBron James ahead of a game against the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "05:27",
+      "summary_phrase": "Dusty May on his initial impressions of Zach Edey's development",
+      "names_mentioned": [
+        "Zach Edey"
+      ],
+      "excerpt": "My first impression was just a young player who had a lot of talent.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "I'm wondering what your first impression of Zach Edey was when you guys first acquired him and where have you seen him maybe make progress in the time since then?"
+        },
+        {
+          "speaker": "Dusty May",
+          "text": "My first impression was just a young player who had a lot of talent. He looked like a baby, he looked like a young basketball player that did a little bit of everything. When we studied him, his shooting was something that we thought was impressive and his physicality for a skinny guy. He wasn't afraid of contact, he didn't shy away from contact or confrontation. And so those were the things that we thought we were getting. We didn't know that we call him the Cyborg because he just runs for days and he never gets tired. We didn't know we were getting a Cyborg. We didn't know we were getting a guy that was determined to be an all-defensive, all-NBA type of defensive player. That's his goals and aspirations. He hasn't shot it as well as he's capable of. He had a big one for us last night and so we just want him to settle in, let the game come to him, but also make sure he knows how much we appreciate all the dirty work he's doing for us."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Dusty May"
+      ],
+      "reporter_split": true,
+      "start_seconds": 327,
+      "end_seconds": 409,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Dusty May on Zach Edey: We call him the Cyborg because he just runs for days and he never gets tired. We did not know we were getting a guy that was determined to be an all-defensive, all-NBA type of defensive player.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach Edey"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May shares his initial impressions and observations on the development of Zach Edey.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "OaR_I-X1ZBQ",
+  "url": "https://www.youtube.com/watch?v=OaR_I-X1ZBQ",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-17T23:10:43Z",
+  "duration_seconds": 422,
+  "processed_at": "2026-12-17T23:38:54Z",
+  "run_id": "2026-12-17T2337Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,472 @@
+{
+  "video_title": "Busy trade season due for Knicks? Is Jalen Brunson back? | The Putback with Ian Begley",
+  "speakers_seen": [
+    "Ian Begley",
+    "Dexter Henry",
+    "Matthew Spendley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dexter Henry",
+      "timestamp": "01:08",
+      "summary_phrase": "Karl-Anthony Towns' impressive double-double streak for the Knicks",
+      "names_mentioned": [
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "This double-double streak that we're seeing from him now at 25 games is really impressive.",
+      "quote": "I don't think it was his best game, Ian. We've seen better from him this season. He was the best Knick this season. He's allowed to have an off game, if we want to say that. I do think this double-double streak that we're seeing from him now at 25 games is really impressive. As you know from being around the team as well, KAT is just in a good place mentally and also physically. Despite everything that's going on with the talks about his contract, I think he's looked really, really good.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dexter Henry on Karl-Anthony Towns: KAT is in a good place mentally and physically despite the contract noise, and his 25-game double-double streak is really impressive.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Dexter Henry discusses Karl-Anthony Towns' performance and contract situation during a media analysis of the New York Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dexter Henry",
+      "timestamp": "03:15",
+      "summary_phrase": "Landry Shamet's performance and role as the Knicks' sixth man",
+      "names_mentioned": [
+        "Landry Shamet",
+        "Josh Hart",
+        "Mikal Bridges"
+      ],
+      "excerpt": "He's been the Knicks' second-best player, in my opinion. I agree with you 100%.",
+      "quote": "You've seen him respond. Even when he had a rough game against Miami, he responded back with another good shooting night in Houston and then you saw what he did last night with 17 points in 21 minutes against New Orleans. He's been the Knicks' second-best player, in my opinion. I agree with you 100%. He should be a leading candidate for Sixth Man of the Year. I think fans might get a little bit worried about him starting a bit too much, but no, he's been fantastic. Not just the shooting, his ability to fight through screens, point-of-attack defense, which you know Mike Brown trusts him. I think that's the biggest thing. We've seen him close games over a Josh Hart, over a Mikal Bridges at times when those guys haven't been as consistent.",
+      "text_blocks": [],
+      "start_seconds": 195,
+      "end_seconds": 247,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Dexter Henry makes the case for Landry Shamet as a Sixth Man of the Year candidate, noting his point-of-attack defense and ability to close games over established starters.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Landry Shamet",
+          "Josh Hart",
+          "Mikal Bridges"
+        ],
+        "teams": [
+          "NYK",
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dexter Henry evaluates Landry Shamet's performance and his role within the Knicks rotation compared to other teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dexter Henry",
+      "timestamp": "06:29",
+      "summary_phrase": "Knicks' need for a championship-caliber backup center",
+      "names_mentioned": [
+        "Mitchell Robinson",
+        "James Wiseman",
+        "Andre Drummond",
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "I'm not quite sure right now, Ian, that they have an NBA-ready championship-caliber backup big.",
+      "quote": "The replacements haven't worked, if we're being honest. You just gave those numbers and it's good and you see that Mike Brown is searching for answers. If you look at the last two games, he's gone with James Wiseman as the backup over Andre Drummond, but you gave those numbers and I believe it's a minus-22 when Wiseman is on the court and KAT is off. They're losing the minutes when Karl-Anthony Towns is off the court right now and that is troublesome for this team. I don't think it's the only reason that this team has struggled a little bit in their championship defense, but I do think it's part of the reason. And I think they're going to need a backup center because I'm not quite sure right now, Ian, that they have an NBA-ready championship-caliber backup big on this roster.",
+      "text_blocks": [],
+      "start_seconds": 389,
+      "end_seconds": 444,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "The Knicks have a backup center problem. Dexter Henry notes the team is losing minutes when KAT sits and questions if they currently have an NBA-ready championship-caliber backup big on the roster.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "James Wiseman",
+          "Andre Drummond",
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dexter Henry analyzes the Knicks' struggles with backup center production and the coaching staff's rotation choices.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dexter Henry",
+      "speakers": [
+        "Matthew Spendley",
+        "Dexter Henry"
+      ],
+      "timestamp": "12:58",
+      "summary_phrase": "Knicks' potential trade targets for backup center",
+      "names_mentioned": [
+        "Eve's Misi",
+        "Jaylen Smith",
+        "Musa Diabate"
+      ],
+      "excerpt": "Eve's Misi is probably the more attainable target for the Knicks.",
+      "text_blocks": [
+        {
+          "speaker": "Dexter Henry",
+          "text": "I think Eve's Misi is probably the more attainable target for the Knicks. And we'll see as, you know, we're hearing from more teams around the league and the Knicks and what they're going to do, but I think those two guys would be at the top of my list that I think could be gettable if you're the Knicks right now."
+        },
+        {
+          "speaker": "Matthew Spendley",
+          "text": "Yeah, you wonder the the sense of urgency, like you mentioned, given their situation. Obviously you're not going to make deals just for that, but contributes to the entire picture."
+        }
+      ],
+      "start_seconds": 778,
+      "end_seconds": 813,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Dexter Henry points to Eve's Misi as a potentially attainable trade target for the Knicks as they look to address their backup center depth.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Dexter Henry discusses potential trade targets for the Knicks to address their need for a backup center.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dexter Henry",
+      "timestamp": "15:13",
+      "summary_phrase": "Knicks' need to move a core piece to manage salary",
+      "names_mentioned": [
+        "Karl-Anthony Towns",
+        "Josh Hart",
+        "Duce McBride"
+      ],
+      "excerpt": "At some point this core as we know with the Knicks is no longer going to be here.",
+      "quote": "This is something I think the Knicks are going to have to face at some point. I just don't know if it's this season. At some point this core as we know with the Knicks is no longer going to be here and teams just get too expensive in this apron era. We saw this with the Boston Celtics recently and how they've had to retool after winning their title and the Knicks knocked them out the playoffs a couple years ago, then they traded away key pieces. I think at some point, if the Knicks are trying to resign KAT, and then we'll see what happens with Josh Hart, I do think they will have to move a key piece. And even if you want to call Duce McBride a key piece, he's a guy, you know, that if they're going to try to upgrade a backup center here by this deadline, he's probably a key piece that's gone.",
+      "text_blocks": [],
+      "start_seconds": 913,
+      "end_seconds": 975,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Dexter Henry suggests the Knicks may eventually have to move a key piece like Miles McBride to manage the salary cap and upgrade their roster in the apron era.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns",
+          "Josh Hart",
+          "Miles McBride"
+        ],
+        "teams": [
+          "NYK",
+          "BOS"
+        ],
+        "topics": [
+          "contracts",
+          "trades"
+        ],
+        "context": "Dexter Henry explains the financial challenges of the salary apron and the potential need to trade core players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dexter Henry",
+      "speakers": [
+        "Matthew Spendley",
+        "Dexter Henry"
+      ],
+      "timestamp": "22:06",
+      "summary_phrase": "Knicks' urgency to make a trade before the deadline",
+      "names_mentioned": [
+        "Leon Rose",
+        "James Dolan",
+        "Karl-Anthony Towns",
+        "Josh Hart"
+      ],
+      "text_blocks": [
+        {
+          "speaker": "Dexter Henry",
+          "text": "I think the Knicks are going to want to get something done soon, right? And I'm with Ian, right? It's all about the price and what happens there. We've seen Leon Rose be aggressive early in the season before. It's been a while since we've seen that. We haven't seen that since the OG trade, where he's made a December deal. I think it's probably more likely they get something done in early January. This is not me reporting that, I don't know that, but I just would think about that time."
+        },
+        {
+          "speaker": "Matthew Spendley",
+          "text": "You wonder the the sense of urgency, like you mentioned, given their situation. Obviously you're not going to make deals just for that, but contributes to the entire picture."
+        }
+      ],
+      "start_seconds": 1326,
+      "end_seconds": 1373,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Dexter Henry on potential Knicks trade timing: While Leon Rose has been aggressive in the past, an early January deal feels more likely than a December move.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Leon Rose",
+          "OG Anunoby"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Dexter Henry discusses the potential timing and urgency for the Knicks to make trades before the deadline.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dexter Henry",
+      "speakers": [
+        "Matthew Spendley",
+        "Dexter Henry"
+      ],
+      "timestamp": "24:54",
+      "summary_phrase": "Knicks' lack of size and depth on the bench",
+      "names_mentioned": [
+        "Mohamed Diarra",
+        "Pacome Dadiet",
+        "Mike Brown",
+        "Mitchell Robinson"
+      ],
+      "text_blocks": [
+        {
+          "speaker": "Dexter Henry",
+          "text": "It's funny because the Knicks have needed that wing, that backup wing for quite some time, because you can also, you know, look, Mohamed Diarra is out right now with a calf injury. He hasn't shot the ball that well this season. We saw Pacome Dadiet experiment from Mike Brown. They just don't really have that wing with some size off the bench that I think they really trust right now. I think ideally it would be nice if that guy could also handle the ball a little bit, maybe be a secondary creator with that bench unit."
+        },
+        {
+          "speaker": "Matthew Spendley",
+          "text": "And they've, you know, we've seen Mike Brown give those guys chances. Diarra, Dadiet, obviously they're so young, it's going to be inconsistent, but they've certainly got chances."
+        }
+      ],
+      "start_seconds": 1494,
+      "end_seconds": 1542,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dexter Henry notes the Knicks lack a wing with size off the bench that they can trust, noting the inconsistency of young players like Mohamed Diarra and Pacome Dadiet.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Mohamed Diarra",
+          "Pacome Dadiet"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dexter Henry discusses the Knicks' lack of wing depth and the current injury status of Mohamed Diarra.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Dexter Henry",
+      "timestamp": "25:36",
+      "summary_phrase": "Herb Jones as a potential trade target for the Knicks",
+      "names_mentioned": [
+        "Herb Jones"
+      ],
+      "excerpt": "A guy like a Herb Jones, that's an interesting name, Ian, because you know what he brings defensively.",
+      "quote": "A guy like a Herb Jones, that's an interesting name, Ian, because you know what he brings defensively for sure, as well too. Three-point shooting hasn't been as good as we saw a couple years ago, but he's a solid wing that can wreck havoc for you and he can help you win games in a playoff, in the playoffs. So, yeah, I think that I think it's definitely a need that that they're going to want to address as well too, or they need one of these guys. They need a Mohamed Diarra to step up and play a bit better than we saw from him last season.",
+      "text_blocks": [],
+      "start_seconds": 1536,
+      "end_seconds": 1578,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Herb Jones is an interesting trade target for the Knicks, according to Dexter Henry, who highlights his defensive impact as a potential difference-maker for a playoff run.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Herb Jones",
+          "Mohamed Diarra"
+        ],
+        "teams": [
+          "NYK",
+          "NOP"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Dexter Henry identifies Herb Jones as a potential trade target to address the Knicks' need for wing defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Dexter Henry",
+      "timestamp": "28:52",
+      "summary_phrase": "Knicks' pick-and-roll struggles and Mitchell Robinson's impact",
+      "names_mentioned": [
+        "Mitchell Robinson",
+        "Jalen Brunson",
+        "Mikal Bridges",
+        "OG Anunoby"
+      ],
+      "excerpt": "It was a luxury to have a Mitchell Robinson. I know we keep going back to that.",
+      "quote": "I have looked at those statistics with Mitchell Robinson and Brunson in the pick-and-roll and how Brunson even in pick-and-roll actions, how his numbers have been down. That some of that also is, you know, he just hasn't been Brunson in the way we've seen. But it also is the luxury of what we talked about with having Mitchell Robinson. This is a guy who's able to set solid screens. A guy who is a lob threat, which is so huge to this offense. So the second part of the question where he asked, should they start running more pick-and-rolls through Mikal or OG? OG, I think what we've seen from him this season is he's had the ball in his hands. He hasn't looked right either, 100%, but when he's had the ball in his hands, he's attacked the rim more, he's gotten to the line more than he ever has before, but still getting blocked at the rim more than we've seen from him ever before in his career. I don't really love the ball in his hands in pick-and-roll situations.",
+      "text_blocks": [],
+      "start_seconds": 1732,
+      "end_seconds": 1802,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dexter Henry breaks down the Knicks' pick-and-roll struggles, noting that OG Anunoby hasn't looked right with the ball in his hands and is getting blocked at the rim more than ever.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Jalen Brunson",
+          "Mitchell Robinson",
+          "Mikal Bridges",
+          "OG Anunoby"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dexter Henry analyzes the effectiveness of the Knicks' pick-and-roll offense with different personnel.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Dexter Henry",
+      "timestamp": "33:13",
+      "summary_phrase": "Knicks' championship-contention mindset and health concerns",
+      "names_mentioned": [
+        "Karl-Anthony Towns",
+        "Josh Hart",
+        "Mitchell Robinson"
+      ],
+      "excerpt": "It's about building good habits, developing the process. But when you're at this stage the Knicks are at.",
+      "quote": "I think it is. And the Knicks' big picture too is a little bit different in the fact that I think it's for all teams when you're in that championship contention stage. It's not that the, I don't ever like when people say the regular season's meaningless because that's not true. It's about building good habits, developing the process. But when you're at this stage the Knicks are at, they've been to the mountain top, they've won the whole thing. To your point, the lens they're looking at through it is a bit different. It's can we build good habits, can we be playing our best basketball by the time we get to April, and can we stay healthy? Because that is such a big part of it, right? The Knicks were healthy through most of the playoff run. Outside of OG's hamstring injury in the playoffs, they were pretty healthy and they were able to win while he rested. So that was huge for them as well too.",
+      "text_blocks": [],
+      "start_seconds": 1993,
+      "end_seconds": 2058,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Dexter Henry on the Knicks' mindset: At this stage of contention, the regular season is about building good habits and staying healthy for April.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "OG Anunoby"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dexter Henry discusses the Knicks' focus on health and building habits during the regular season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Dexter Henry",
+      "timestamp": "38:18",
+      "summary_phrase": "Nuggets' trade of Aaron Gordon to the Clippers",
+      "names_mentioned": [
+        "Aaron Gordon",
+        "Nikola Jokic",
+        "Jamal Murray",
+        "Derek Jones Jr."
+      ],
+      "excerpt": "I think it told me one they knew they what they needed to get better at defensively.",
+      "quote": "I think it told me one they knew they what they needed to get better at defensively, and that's defense. Aaron Gordon has not looked like the same player. You look at all his numbers, just, you know, he's had a lot of injuries. He was a key part of their championship team in 23, and he just hasn't been the same player on the defensive side of the ball and offensively as well too. His numbers actually turn to shooting the ball look very much like it did early in his career in Orlando. So I think they knew around Jokic, they've got to get better defensively. But Ian, the other thing with that deal too, if you're looking at it from the Denver side is, it saved them a ton of money, right? It got them out of the second apron, got them closer to the first apron. They could still make more moves and get below the first apron.",
+      "text_blocks": [],
+      "start_seconds": 2298,
+      "end_seconds": 2360,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Dexter Henry on the Nuggets trading Aaron Gordon: It was a move to improve defensively and a financial decision to get Denver out of the second apron.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Aaron Gordon",
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN",
+          "LAC",
+          "ORL"
+        ],
+        "topics": [
+          "trades",
+          "contracts"
+        ],
+        "context": "Dexter Henry analyzes the trade of Aaron Gordon from the Nuggets to the Clippers and its financial implications.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "content_type": "podcast",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "vLMrIJVD6sk",
+  "url": "https://www.youtube.com/watch?v=vLMrIJVD6sk",
+  "channel_team": "New York Knicks",
+  "published": "2026-12-17T21:00:04Z",
+  "duration_seconds": 2540,
+  "processed_at": "2026-12-17T23:39:07Z",
+  "run_id": "2026-12-17T2337Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
