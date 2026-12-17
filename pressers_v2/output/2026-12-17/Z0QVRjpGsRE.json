@@ -1,0 +1,190 @@
+{
+  "video_title": "Cedric Coward Walk-Off Interview | Grizzlies vs. Heat",
+  "speakers_seen": [
+    "Rob Fischer",
+    "Cedric Coward"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cedric Coward",
+      "speakers": [
+        "Unidentified reporter",
+        "Cedric Coward"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Cedric Coward on the Grizzlies' second-half defensive adjustments",
+      "names_mentioned": [],
+      "excerpt": "we just got back to our identity. First half we knew we missed a lot of shots",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Great game. It was close throughout. You guys battled in this one. You finally got the lead in that second half, held on to it. What was the difference down the stretch?"
+        },
+        {
+          "speaker": "Cedric Coward",
+          "text": "We started playing defense and we made shots in the second half. We just got back to our identity. First half we knew we missed a lot of shots that we usually make, me in particular. But we went to halftime, confidence never wavered and we do what we do."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cedric Coward on the Grizzlies second half turnaround against the Heat: We started playing defense and we made shots. We just got back to our identity.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Cedric Coward explains the defensive and offensive adjustments the Grizzlies made in the second half to secure the win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cedric Coward",
+      "speakers": [
+        "Unidentified reporter",
+        "Cedric Coward"
+      ],
+      "timestamp": "00:23",
+      "summary_phrase": "Cedric Coward credits teammates for his fourth-quarter scoring opportunities",
+      "names_mentioned": [],
+      "excerpt": "My teammates are getting me the ball in the spots I was comfortable with.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Offensively for you, it was tough early, but you had that huge fourth quarter tonight. What keyed those opportunities for you?"
+        },
+        {
+          "speaker": "Cedric Coward",
+          "text": "My teammates. My teammates are getting me the ball in the spots I was comfortable with. All credit goes to them. My job is easy, I just got to put it in the basket."
+        }
+      ],
+      "start_seconds": 23,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Cedric Coward on his fourth quarter scoring surge: My teammates are getting me the ball in the spots I was comfortable with. All credit goes to them.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cedric Coward credits his teammates for setting him up to score during his strong fourth-quarter performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cedric Coward",
+      "speakers": [
+        "Unidentified reporter",
+        "Cedric Coward"
+      ],
+      "timestamp": "00:36",
+      "summary_phrase": "Cedric Coward on managing fatigue during heavy fourth-quarter minutes",
+      "names_mentioned": [],
+      "excerpt": "Usually with all the stoppages and timeouts in the fourth, I'm good to go.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "12 minutes in the fourth quarter for two straight games now for you. Does coach even ask if you're tired?"
+        },
+        {
+          "speaker": "Cedric Coward",
+          "text": "No, not really. If I am, I let him know. But usually with all the stoppages and timeouts in the fourth, I'm good to go. I pride myself on this moment."
+        }
+      ],
+      "start_seconds": 36,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Cedric Coward on playing heavy fourth quarter minutes: I pride myself on this moment.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cedric Coward discusses how he manages fatigue while playing heavy minutes in the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cedric Coward",
+      "speakers": [
+        "Unidentified reporter",
+        "Cedric Coward"
+      ],
+      "timestamp": "00:48",
+      "summary_phrase": "Cedric Coward on the defensive strategy against Giannis Antetokounmpo",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "He's one of the greatest players in the world. Build a wall, you know, it's tough though.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You mentioned the defense, especially late in that game. What did you guys do well against Giannis all night?"
+        },
+        {
+          "speaker": "Cedric Coward",
+          "text": "Build a wall. He's one of the greatest players in the world. Build a wall, you know, it's tough though because he can take those long strides and get to the basket with ease. So our job was just make it tough on him, try to make him settle for jumpers and keep him out the paint as much as possible."
+        }
+      ],
+      "start_seconds": 48,
+      "end_seconds": 76,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cedric Coward on the defensive game plan against Giannis Antetokounmpo: Build a wall. Our job was just make it tough on him and keep him out the paint as much as possible.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MEM",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Cedric Coward describes the defensive strategy the Grizzlies used to limit Giannis Antetokounmpo throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "Z0QVRjpGsRE",
+  "url": "https://www.youtube.com/watch?v=Z0QVRjpGsRE",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-17T03:38:17Z",
+  "duration_seconds": 76,
+  "processed_at": "2026-12-17T04:01:41Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

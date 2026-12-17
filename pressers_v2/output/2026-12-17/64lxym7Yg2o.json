@@ -1,0 +1,211 @@
+{
+  "video_title": "Grayson Allen Talks About Team Defensive Effort in Win vs. Clippers | 12/16/26",
+  "speakers_seen": [
+    "Grayson Allen",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Grayson Allen",
+      "timestamp": "00:09",
+      "summary_phrase": "Grayson Allen credits defensive performance for Hornets' win",
+      "names_mentioned": [
+        "Brandon"
+      ],
+      "excerpt": "our defense was solid and kept us in the game",
+      "quote": "It was a good defensive performance. In the second quarter when we didn't score the ball at all, our defense was solid and kept us in the game. Second half, once we started making some shots, Brandon was big for us. So once we started hitting some shots, kept the defense solid, we were able to run away with it.",
+      "verbatim_original_language": "",
+      "start_seconds": 9,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Grayson Allen credits the Hornets defensive effort for keeping them in the game during a second quarter scoring drought against the Clippers",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Grayson Allen discusses the team defensive effort following a victory against the Los Angeles Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Grayson Allen",
+      "timestamp": "00:43",
+      "summary_phrase": "Grayson Allen praises defensive impact of Brandon Miller and Dennis Smith Jr.",
+      "names_mentioned": [
+        "Brandon",
+        "Dennis"
+      ],
+      "excerpt": "he's been really, really good defensively and taking the challenge of guarding some bigger guys",
+      "quote": "Especially that lineup when him and Dennis are both in there, they're both picking up full and pressuring and making their ball handlers turn a few times before they cross half court, making them run their offense with less time on the shot clock or run it further out towards half court. So it's really disruptive and it's been a good change of pace when they both come in. But man, he's been really, really good defensively and taking the challenge of guarding some bigger guys, which is huge for a guy in his rookie year to be able to do that as a smaller guard.",
+      "verbatim_original_language": "",
+      "start_seconds": 43,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Grayson Allen highlights the disruptive defensive impact of the Brandon Miller and Dennis Smith Jr backcourt pairing",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brandon Miller",
+          "Dennis Smith Jr."
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Grayson Allen explains how the defensive pressure applied by Brandon Miller and Dennis Smith Jr. disrupts opposing offenses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Grayson Allen",
+      "timestamp": "01:50",
+      "summary_phrase": "Grayson Allen discusses Duke's influence on his shooting development",
+      "names_mentioned": [],
+      "excerpt": "I felt very prepared for the NBA with like spacing concepts, moving, finding windows",
+      "quote": "The one thing I will say is the concepts of spacing and what your coach through there, I think really helps. I felt very prepared for the NBA with like spacing concepts, moving, finding windows and everything when I got to the league. So when you can get yourself open and get yourself easier ones, that helps.",
+      "verbatim_original_language": "",
+      "start_seconds": 110,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Grayson Allen says his time at Duke prepared him for the NBA by teaching him spacing concepts and how to find windows on the floor",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Grayson Allen reflects on how his college experience at Duke prepared him for NBA spacing concepts.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Grayson Allen",
+      "timestamp": "02:32",
+      "summary_phrase": "Grayson Allen on team's improved execution and consistency",
+      "names_mentioned": [
+        "Brandon"
+      ],
+      "excerpt": "our execution when the game slows down, we're walking the ball up, that's become it's getting better",
+      "quote": "We're keeping it solid throughout the game. Didn't need fourth quarter execution as much today, wasn't as close of a game down the stretch. But our execution when the game slows down, we're walking the ball up, we're not able to play in flow, play off a miss or turnover, that's become it's getting better and we're able to be a little more purposeful, get the matchups we want. And then when Brandon plays like he did tonight and like he has been, it's a huge boost for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 152,
+      "end_seconds": 186,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Grayson Allen notes that the Hornets are becoming more purposeful and better at executing in half court sets",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Brandon Miller"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Grayson Allen talks about the team's improved execution in half-court sets and the impact of Brandon Miller's performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Grayson Allen",
+      "timestamp": "03:25",
+      "summary_phrase": "Grayson Allen on Charles Lee's consistent coaching energy",
+      "names_mentioned": [
+        "Charles Lee"
+      ],
+      "excerpt": "he's always going to be positive, upbeat",
+      "quote": "He's always got the same energy. It's not I don't think it's fake with him. That's just how he is and he's always going to be positive, upbeat. The other part of that is like he's never tired. His level of excitement for coaching, his level of excitement for our film sessions, our practices, shootarounds, like whatever it is, he's always always bringing it. So it's huge and it sets the tone for the team in the locker room when you approach little stuff that you know might not be as important as the game, but is important for us and in the culture here and so he kind of sets the tone with that.",
+      "verbatim_original_language": "",
+      "start_seconds": 205,
+      "end_seconds": 249,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Grayson Allen praises head coach Charles Lee for his consistent energy and for setting the tone for the team culture",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Charles Lee"
+        ],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Grayson Allen describes the consistent energy and positive culture established by head coach Charles Lee.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Grayson Allen",
+      "timestamp": "04:31",
+      "summary_phrase": "Grayson Allen on building confidence through recent wins",
+      "names_mentioned": [],
+      "excerpt": "now that we're having good results, winning games, we can actually see like hey like the process",
+      "quote": "It feels good because it's tough after losses and you can sit up here and say, oh, we played well and our process was good and our execution was good and we're getting better. It's tough to say that and truly believe it when the results aren't good. But now that we're having good results, winning games, we can actually see like hey like the process that we've trusted for the last couple weeks and we thought we got better and now it's turning into winning games. So we just got to keep at it and keep building on this.",
+      "verbatim_original_language": "",
+      "start_seconds": 271,
+      "end_seconds": 303,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Grayson Allen says recent wins are validating the process the team has been trusting for the last few weeks",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Grayson Allen discusses how recent wins validate the team's process and build confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "64lxym7Yg2o",
+  "url": "https://www.youtube.com/watch?v=64lxym7Yg2o",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-17T03:29:25Z",
+  "duration_seconds": 303,
+  "processed_at": "2026-12-17T04:01:55Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

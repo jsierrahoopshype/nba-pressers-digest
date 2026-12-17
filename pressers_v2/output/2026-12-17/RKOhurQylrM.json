@@ -1,0 +1,313 @@
+{
+  "video_title": "Cavs at Magic | James Harden & Craig Porter Jr. Post Game | 12.16.2026",
+  "speakers_seen": [
+    "James Harden",
+    "Craig Porter Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "James Harden",
+      "timestamp": "00:07",
+      "summary_phrase": "James Harden on the team's collective energy and purpose",
+      "names_mentioned": [],
+      "excerpt": "even last night our energy and our purpose was together",
+      "quote": "It's good. I think even last night our energy and our purpose was together. I think just following up on that was definitely a positive for us, you know, and we'll just continue to build on it.",
+      "start_seconds": 7,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "James Harden on the Cavs recent performance: It is good. I think even last night our energy and our purpose was together. I think just following up on that was definitely a positive for us.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "James Harden discusses the team's collective energy and purpose following a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "James Harden",
+      "timestamp": "00:24",
+      "summary_phrase": "James Harden on Evan Mobley's consistent two-way performance",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "He's unbelievable on both ends of the floor",
+      "quote": "Like we talked about, we need it consistently. He's unbelievable on both ends of the floor. And, you know, when he plays like that, it's going to be a lot of wins for us, so it was big time.",
+      "start_seconds": 24,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "James Harden on Evan Mobley: He is unbelievable on both ends of the floor. When he plays like that, it is going to be a lot of wins for us.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "James Harden praises Evan Mobley for his consistent two-way performance during the post-game media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "James Harden",
+      "timestamp": "00:43",
+      "summary_phrase": "James Harden on the importance of effort and basketball IQ",
+      "names_mentioned": [],
+      "excerpt": "our effort and then just awareness, IQ on both ends of the ball",
+      "quote": "I think our effort and then just awareness, IQ on both ends of the ball, understanding what we're doing is very important. I think we did that consistently tonight, so some really good things to build on and we're looking forward to it in two days.",
+      "start_seconds": 43,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "James Harden says the key for the Cavs moving forward is effort and awareness: I think our effort and then just awareness, IQ on both ends of the ball, understanding what we are doing is very important.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "James Harden reflects on the importance of effort and basketball IQ in the team's recent performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "James Harden",
+      "timestamp": "01:00",
+      "summary_phrase": "James Harden on Sam Merrill's impact and reliability",
+      "names_mentioned": [
+        "Sam Merrill"
+      ],
+      "excerpt": "He just does all the little things that don't show up on a stat sheet",
+      "quote": "He just does all the little things that don't show up on a stat sheet. The deflections, obviously his shot-making ability is much needed and he's been playing with confidence. So, I think just getting him involved offensively and then defensively, he's just so solid, you know, and Mr. Reliable, honestly.",
+      "start_seconds": 60,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "James Harden calls Sam Merrill Mr. Reliable: He just does all the little things that do not show up on a stat sheet. The deflections, obviously his shot-making ability is much needed and he has been playing with confidence.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Sam Merrill"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "James Harden highlights the reliability and impact of Sam Merrill on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "James Harden",
+      "timestamp": "01:26",
+      "summary_phrase": "James Harden on his balanced approach as scorer and facilitator",
+      "names_mentioned": [
+        "Derek Allen",
+        "Evan Mobley"
+      ],
+      "excerpt": "me being aggressive offensively whether it's ISOs or pick and rolls",
+      "quote": "I think just being aggressive, and then the decisions will make itself. Me being aggressive offensively whether it's ISOs or pick and rolls, then, you know, just hitting the open player or, if I got a shot, I'm taking a shot. Something that I've been comfortable with my entire career. So, I think just now with the guys around me making sure they get easier looks is much more my focus.",
+      "start_seconds": 86,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "James Harden on his role: Me being aggressive offensively whether it is ISOs or pick and rolls, then just hitting the open player or, if I got a shot, I am taking a shot. My focus is making sure guys around me get easier looks.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "James Harden explains his balanced approach as both a scorer and a facilitator for his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Craig Porter Jr.",
+      "timestamp": "02:08",
+      "summary_phrase": "Craig Porter Jr. on the team's confidence and capability",
+      "names_mentioned": [],
+      "excerpt": "it just shows, not only us but everybody in the league what we're capable of",
+      "quote": "It just shows, not only us but everybody in the league what we're capable of and what we know this group can do. And, you know, it just instills a little bit of confidence as to just go out and keep doing what we did tonight.",
+      "start_seconds": 128,
+      "end_seconds": 146,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Craig Porter Jr. says the team is building confidence: It just shows, not only us but everybody in the league what we are capable of and what we know this group can do.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Craig Porter Jr. discusses the confidence the team gained following their performance against the Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Craig Porter Jr.",
+      "timestamp": "02:25",
+      "summary_phrase": "Craig Porter Jr. on the team's defensive performance",
+      "names_mentioned": [],
+      "excerpt": "the defense was just off the charts from start to finish",
+      "quote": "I think so, because, I mean, like you said, the defense was just off the charts from start to finish. You know, third quarter started that, we got off to a big start getting steals, deflections and keeping them off the offensive boards. So, just all the little things, I feel like we're starting to realize what's going to get us over this hump.",
+      "start_seconds": 145,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Craig Porter Jr. on the defensive effort: The defense was just off the charts from start to finish. We got off to a big start getting steals, deflections and keeping them off the offensive boards.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Craig Porter Jr. analyzes the team's defensive intensity and execution throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Craig Porter Jr.",
+      "timestamp": "02:48",
+      "summary_phrase": "Craig Porter Jr. on Evan Mobley's versatility and team impact",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "Evan's the type of player, he can affect the game in almost any way",
+      "quote": "I mean he's taking and making shots. He's confident and that's how we need him to be because, you know, Evan's the type of player, he can affect the game in almost any way and he doesn't need to shoot the ball to do that. But, you know, that's just such a plus and the type of player and person he is, I mean he's going to be just such a team guy and I mean you couldn't ask anything more.",
+      "start_seconds": 168,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Craig Porter Jr. on Evan Mobley: He is taking and making shots. He is confident and that is how we need him to be because he can affect the game in almost any way and he does not need to shoot the ball to do that.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Craig Porter Jr. comments on Evan Mobley's versatility and his impact on the team's success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Craig Porter Jr.",
+      "timestamp": "03:23",
+      "summary_phrase": "Craig Porter Jr. on his readiness and seizing opportunities",
+      "names_mentioned": [],
+      "excerpt": "you just got to be able to be ready when your moment is in front of you",
+      "quote": "I feel like my whole career even back to college and high school, I've kind of been in a stay ready position so that, you know, you just got to be able to be ready when your moment is in front of you. And it's one of those things where you just, when it comes, you have to take full advantage of it and it can change the outcome of the rest of the season or your rest of your career.",
+      "start_seconds": 203,
+      "end_seconds": 234,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Craig Porter Jr. on his mindset: I have kind of been in a stay ready position so that you just have to be able to be ready when your moment is in front of you. When it comes, you have to take full advantage of it.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Craig Porter Jr. speaks about his mindset regarding staying ready and seizing opportunities when they arise.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Craig Porter Jr.",
+      "timestamp": "03:45",
+      "summary_phrase": "Craig Porter Jr. on the importance of trusting teammates",
+      "names_mentioned": [],
+      "excerpt": "trust in each other. I feel like that's the biggest thing",
+      "quote": "Trust in each other. I feel like that's the biggest thing. I feel like we've always trusted each other, but once we double down on that and put even more trust into each other, whether it be the next pass or knowing that somebody's going to help you on defense, I feel like that gives individually us confidence to make certain plays and just play a little bit harder.",
+      "start_seconds": 225,
+      "end_seconds": 244,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Craig Porter Jr. on the team chemistry: Trust in each other. I feel like that is the biggest thing. Once we double down on that, it gives us confidence to make certain plays and just play a little bit harder.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Craig Porter Jr. emphasizes the importance of trusting teammates to build confidence and play harder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "RKOhurQylrM",
+  "url": "https://www.youtube.com/watch?v=RKOhurQylrM",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-17T03:25:21Z",
+  "duration_seconds": 244,
+  "processed_at": "2026-12-17T04:02:02Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

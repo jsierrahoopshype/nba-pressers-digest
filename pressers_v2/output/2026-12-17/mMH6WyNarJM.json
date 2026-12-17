@@ -1,0 +1,254 @@
+{
+  "video_title": "Darko Rajakovic | Post Game vs Spurs | December 16, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:11",
+      "summary_phrase": "Darko Rajakovic on Raptors' high turnover count and poor transition defense",
+      "names_mentioned": [],
+      "excerpt": "we turned the ball over quite a bit tonight and those were also bad timing",
+      "quote": "We turned the ball over quite a bit tonight and those were also bad timing of those turnovers. We had several of those in transition, several of those live ball turnovers that really led to their transition. That is why they scored 22 points on those, and we struggled with our rebounding tonight alongside with our shooting around the rim. Victor Wembanyama with eight blocks, them as a team 11 blocks, they really changed the game and they deterred us from going to the rim.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic points to live ball turnovers and poor transition defense as the primary reasons for the Raptors loss against the Spurs tonight.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the Raptors' high turnover count and poor transition defense against the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:51",
+      "summary_phrase": "Victor Wembanyama's defensive impact on the entire league",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "he is changing shots, he is blocking shots, and their defense is such they going to be super aggressive",
+      "quote": "He is changing shots, he is blocking shots, and their defense is such they going to be super aggressive, try to blow up everything. And once the ball is going towards the rim, they just continue to build out, so it is not easy to find outlets there as well. Their defense when he is on the floor is constructed in such a way that they super protect the paint with his presence there.",
+      "text_blocks": [],
+      "start_seconds": 51,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on the defensive impact of Victor Wembanyama: He is changing shots and blocking shots, and the Spurs defense is constructed to super protect the paint with his presence.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic explains the defensive impact Victor Wembanyama has on the Spurs and how his presence affects opposing offenses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:27",
+      "summary_phrase": "Decision to keep Scottie Barnes out after his fall",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "RJ Barrett"
+      ],
+      "excerpt": "it was ultimately my decision there at the end having in mind how much time we got",
+      "quote": "That was super scary to see him fall down like that and he was in a lot of pain. He wanted to come back, that tells a lot what kind of competitor he is. It was ultimately my decision there at the end having in mind how much time we got and also minute restriction for RJ Barrett and trying to get him there out of the game. At the end, it was my decision not to risk tonight and to not put him back in the game.",
+      "text_blocks": [],
+      "start_seconds": 87,
+      "end_seconds": 121,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "Darko Rajakovic explains his decision to keep Scottie Barnes out of the game after his scary fall: It was my decision not to risk tonight and to not put him back in the game.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries",
+          "coaching decisions"
+        ],
+        "context": "Darko Rajakovic explains his decision to keep Scottie Barnes out of the game following a fall and mentions RJ Barrett's minute restriction.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:02",
+      "summary_phrase": "Raptors' struggles with ball pressure and size disadvantage",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "with their size, it is much easier for them to see the floor",
+      "quote": "We made it hard on them, you know, they also had 15 turnovers for our 20 points there. It is just like with their size, it is much easier for them to see the floor and it is much easier to play over the top of defense. With certain lineups that we had over there, we were not super big, so they were able to take advantage in some of those situations.",
+      "text_blocks": [],
+      "start_seconds": 122,
+      "end_seconds": 150,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic notes the Raptors struggled with size against the Spurs, making it easier for San Antonio to see the floor and play over the top of the defense.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the Raptors' struggles with ball pressure and the size disadvantage they faced against the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:34",
+      "summary_phrase": "Raptors' ball handling and lack of offensive continuity",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "we had moments where we did really good job and we had moments where we were overdribbling",
+      "quote": "We had moments where we did really good job and we had moments where we were overdribbling because there is no outlets. Like they pressure the ball so much, they are sending you towards the rim and everybody else starts to build out. So that was kind of like we were trying to find a way how to get to the paint and to play make. We were getting some floaters, we had some success there and they adjusted. They started to bring even more Victor Wembanyama higher to take away those shots.",
+      "text_blocks": [],
+      "start_seconds": 154,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says the Raptors were overdribbling against the Spurs pressure, noting that the Spurs adjusted by bringing Victor Wembanyama higher to take away floaters.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic explains the Raptors' difficulties with ball handling and offensive continuity against the Spurs' defensive pressure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "03:20",
+      "summary_phrase": "Lack of continuity in Raptors' rotation due to injuries",
+      "names_mentioned": [
+        "Kelly Olynyk",
+        "RJ Barrett"
+      ],
+      "excerpt": "there are so many guys that we don't have any continuity",
+      "quote": "It is so hard in a sense because we did not have any continuity. Even tonight, look at Kelly Olynyk, he comes in, he plays a couple of games, finds the rhythm, we find something with him in the second unit, then he goes down. RJ Barrett missed three weeks. There are so many guys that we don't have any continuity, not with starters, not with the second unit. What needs to happen for us is to knock on wood to get some good health and with God's help, when we have good health, those things will be clicking for us.",
+      "text_blocks": [],
+      "start_seconds": 200,
+      "end_seconds": 239,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic on the Raptors injury struggles: It is so hard because we did not have any continuity. We need to knock on wood to get some good health and when we have good health, those things will be clicking for us.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kelly Olynyk",
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Darko Rajakovic discusses the lack of continuity in the Raptors' rotation due to ongoing injuries to players like Kelly Olynyk and RJ Barrett.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "03:59",
+      "summary_phrase": "Jakob Poeltl's disciplined approach against Victor Wembanyama",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "obviously Victor Wembanyama is not a player that you going to stop",
+      "quote": "Obviously Victor Wembanyama is not a player that you going to stop. I thought that he did a pretty good job of making it hard on Victor Wembanyama. He was pretty disciplined with what we were trying to do there and then offensively, you know, his floaters, feel around the rim to get in those pockets, he did really good job presenting himself to be an outlet for his teammates.",
+      "text_blocks": [],
+      "start_seconds": 239,
+      "end_seconds": 264,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic praises Jakob Poeltl for his disciplined approach against Victor Wembanyama, noting that he did a pretty good job of making it hard on the Spurs star.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jakob Poeltl",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic praises Jakob Poeltl for his disciplined defensive effort against Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "mMH6WyNarJM",
+  "url": "https://www.youtube.com/watch?v=mMH6WyNarJM",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-17T03:56:03Z",
+  "duration_seconds": 264,
+  "processed_at": "2026-12-17T04:01:31Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,158 @@
+{
+  "video_title": "Devin Booker Postgame On-Court Interview after Suns win against Detroit Pistons 120-108",
+  "speakers_seen": [
+    "Devin Booker",
+    "Mark Williams"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Mark Williams",
+        "Devin Booker",
+        "Mark Williams"
+      ],
+      "timestamp": "00:15",
+      "summary_phrase": "Devin Booker and Mark Williams wish Mark Williams a happy birthday",
+      "names_mentioned": [
+        "Mark Williams"
+      ],
+      "excerpt": "Can we get a happy birthday to Mark Williams?",
+      "text_blocks": [
+        {
+          "speaker": "Mark Williams",
+          "text": "Can we get a happy birthday to Mark Williams?"
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "Yeah, we did. We did."
+        },
+        {
+          "speaker": "Mark Williams",
+          "text": "Okay, okay. We gave him a shout out earlier. Telling him we gave him a happy 25th early on in the broadcast."
+        }
+      ],
+      "start_seconds": 15,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 1,
+      "social_score": 3,
+      "social_post": "Devin Booker takes a moment to wish Mark Williams a happy 25th birthday after the Suns win.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mark Williams"
+        ],
+        "teams": [
+          "PHX",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Devin Booker wishes Mark Williams a happy birthday during his postgame interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Devin Booker",
+      "timestamp": "00:51",
+      "summary_phrase": "Devin Booker on the Suns' defensive focus and rebounding",
+      "names_mentioned": [
+        "Miles Bridges"
+      ],
+      "excerpt": "We were able to get out in transition, get some plays at the rim with Miles",
+      "quote": "That's been the MO for us the whole season. After a slow start in that department, we brought it in after the first timeout and made a decision it wasn't going to be another night like that. Once we took care of that, we were able to get out in transition, get some plays at the rim with Miles, get some wide open threes. That's been the name of the game for us the whole season.",
+      "verbatim_original_language": "",
+      "start_seconds": 51,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Devin Booker on the Suns defensive turnaround after a slow start against Detroit: We made a decision it was not going to be another night like that.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker discusses the team's defensive focus and rebounding effort after a slow start against the Pistons.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Devin Booker",
+      "timestamp": "01:29",
+      "summary_phrase": "Devin Booker on the Suns' defensive possession and team identity",
+      "names_mentioned": [],
+      "excerpt": "We want to close possessions defensively so we can get out and run and play",
+      "quote": "We just want to control the possession game. That's the biggest department for us. I think our first shot defense has been good this year, but closing the possession has obviously been a problem. Not only do we want to go and get extra opportunities offensively, we want to close possessions defensively so we can get out and run and play Sun-style of basketball.",
+      "verbatim_original_language": "",
+      "start_seconds": 89,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Devin Booker says the Suns main focus is closing out defensive possessions to get out and run and play Sun style of basketball.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker explains the importance of controlling the possession game and closing out defensive stops.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Devin Booker",
+      "timestamp": "02:06",
+      "summary_phrase": "Devin Booker on his aggressive start and team spacing",
+      "names_mentioned": [],
+      "excerpt": "I don't want to start off 0-for-6 or 0-for-7 and still keep forcing it.",
+      "quote": "There's been the team putting me in proper situations to be able to do that, proper spacing. And then some shots are falling to start the game. I don't want to start off 0-for-6 or 0-for-7 and still keep forcing it. Been able to get to the free throw line too, that's a high percentage shot for us. Just trying to assert myself on offense and for sure.",
+      "verbatim_original_language": "",
+      "start_seconds": 126,
+      "end_seconds": 152,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Devin Booker on his aggressive start: I do not want to start off 0 for 6 or 0 for 7 and still keep forcing it. I am just trying to assert myself on offense.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker describes his offensive approach and the importance of proper floor spacing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "mBR0bn4fpEI",
+  "url": "https://www.youtube.com/watch?v=mBR0bn4fpEI",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-17T03:57:40Z",
+  "duration_seconds": 190,
+  "processed_at": "2026-12-17T04:01:29Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

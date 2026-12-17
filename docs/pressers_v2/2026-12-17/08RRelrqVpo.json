@@ -1,0 +1,148 @@
+{
+  "video_title": "Jakob Poeltl | Post Game vs Spurs | December 16, 2026",
+  "speakers_seen": [
+    "Jakob Poeltl"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "00:12",
+      "summary_phrase": "Jakob Poeltl on the team effort required to defend Victor Wembanyama",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "it's very similar to when you play other elite players, you just have to put in",
+      "quote": "It's very similar to when you play other elite players, you just have to put in a team effort to stop them. It's usually not going to be one guy that can stop them. With him specifically, honestly, just try to get him to settle, try to get him out the paint, where get him away from those pick-and-roll lobs where it's pretty much a 100% shot. So, just trying to make it as hard as possible.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jakob Poeltl on defending Victor Wembanyama: You have to make it as hard as possible and try to get him out of the paint where he gets those pick and roll lobs that are pretty much a 100 percent shot.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl discusses the defensive strategy required to contain Victor Wembanyama after playing against the San Antonio Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "00:57",
+      "summary_phrase": "Jakob Poeltl on finding offensive opportunities when playing alongside Victor Wembanyama",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I just try to find open space when our guards are driving and he's helping a lot",
+      "quote": "It depends on the team. For me personally, I just try to find open space when our guards are driving and he's helping a lot. Obviously, he's a presence there in the paint, so other teams try to stretch it out a little bit more, have shooters out there for me. I'm not really going to be at the three-point line, so I try to find space for floaters and stuff like that.",
+      "text_blocks": [],
+      "start_seconds": 57,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jakob Poeltl explains how he finds offensive space when playing against a rim protector like Wembanyama: I am not really going to be at the three point line so I try to find space for floaters and stuff like that.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl explains how he finds offensive space while playing against Victor Wembanyama's rim protection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "01:36",
+      "summary_phrase": "Jakob Poeltl on adjusting to unique defensive matchups like Victor Wembanyama",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "every matchup is a little bit different, you take a little bit of a different approach",
+      "quote": "Every matchup is a little bit different, you take a little bit of a different approach. You try to use your strengths and try to attack whatever you think their weaknesses are. There's not one size fits all type of thing. You look at every matchup individually and you try to figure out how you can stop them as effectively as possible.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jakob Poeltl on his defensive approach: There is not one size fits all type of thing. You look at every matchup individually and you try to figure out how you can stop them as effectively as possible.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl describes his general approach to adjusting his game for unique defensive matchups like Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "02:15",
+      "summary_phrase": "Jakob Poeltl on the team's defensive rebounding struggles",
+      "names_mentioned": [],
+      "excerpt": "defensive rebounding is something we got to clean up. We don't have amazing individual defensive rebounders",
+      "quote": "I think we just all work really hard, which works well on offense because you have individual guys flying in there. On defense, it's a little bit more of a controlled environment. You're more trying to box out. If you give up an offensive rebound, it's automatically a negative thing. If you're not getting an offensive rebound, it's more like, okay, we were supposed to get the defensive rebound. It looks a little bit worse than it is. Obviously, defensive rebounding is something we got to clean up. We don't have amazing individual defensive rebounders out there, so it's got to be a team effort for us. We got to make it scrappy, especially against tall teams, teams that crash a lot. It's an effort question at the end of the day.",
+      "text_blocks": [],
+      "start_seconds": 135,
+      "end_seconds": 186,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jakob Poeltl admits the Raptors struggle with defensive rebounding: We do not have amazing individual defensive rebounders out there so it has to be a team effort. It is an effort question at the end of the day.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl addresses the Toronto Raptors' ongoing struggles with defensive rebounding and the need for a collective team effort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "08RRelrqVpo",
+  "url": "https://www.youtube.com/watch?v=08RRelrqVpo",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-17T03:53:01Z",
+  "duration_seconds": 195,
+  "processed_at": "2026-12-17T04:01:30Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

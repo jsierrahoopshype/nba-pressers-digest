@@ -1,0 +1,339 @@
+{
+  "video_title": "Joe Mazzulla EXPLAINS Why Paul George Was Scratched Pregame | Celtics vs Wizards Postgame",
+  "speakers_seen": [
+    "Joe Mazzulla"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "00:17",
+      "summary_phrase": "Joe Mazzulla on the team's ability to handle adversity and grow",
+      "names_mentioned": [],
+      "excerpt": "every situation has to make us tougher, whether it's a positive situation, a negative situation.",
+      "quote": "Every situation has to make us tougher, whether it's a positive situation, a negative situation. And we've been able to use both winning and losing to make us better, and I think that's the true process. Wasn't our best performance tonight obviously, for a lot of different reasons, but to your point, I thought we just had better poise than we would have probably a month and a half ago.",
+      "text_blocks": [],
+      "start_seconds": 17,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla says the Celtics are using both wins and losses to build toughness, noting that the team showed better poise tonight than they did a month and a half ago.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla discusses the team's ability to handle adversity and grow from both wins and losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "01:25",
+      "summary_phrase": "Joe Mazzulla on the team's unique lineup and roster flexibility",
+      "names_mentioned": [
+        "Mike",
+        "Devin"
+      ],
+      "excerpt": "everyone has to be able to impact winning, everyone's got to be able to make plays.",
+      "quote": "It's just a unique situation with having both your point guards out and obviously you don't want to. Mike gave us everything he had tonight, but you don't know what you're going to need. And so starting with Devin, just eating some minutes for us. But no, it was really just kind of taking advantage of the guys that we had eligible. We always talk about having to validate the roster. Everyone has to be able to impact winning, everyone's got to be able to make plays. Everyone has to know that when their name is called, they got to put us in position to win and play with the process.",
+      "text_blocks": [],
+      "start_seconds": 85,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "With point guards sidelined, Joe Mazzulla says the Celtics are focused on roster flexibility and ensuring everyone is ready to impact winning when their name is called.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mike Muscala",
+          "Devin"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Joe Mazzulla explains the team's lineup adjustments due to point guards being unavailable.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "02:22",
+      "summary_phrase": "Joe Mazzulla on Mike Muscala's veteran leadership and self-regulation",
+      "names_mentioned": [
+        "Mike",
+        "Jason"
+      ],
+      "excerpt": "his ability to self-regulate and his ability to just kind of gather the troops.",
+      "quote": "Mike is a pure point guard, 20-year vet. He's probably been in that situation hundreds of times. And to me, it says more, he wasn't great at the start of the fourth quarter, but his experience and his ability to self-regulate and his ability to just kind of gather the troops and didn't play well in certain stretches and then just picked it up at the end. That to me is the win there.",
+      "text_blocks": [],
+      "start_seconds": 142,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla praised Mike Muscala for his veteran leadership tonight, highlighting his ability to self-regulate and gather the team after a slow start to the fourth quarter.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mike Muscala"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla praises veteran Mike Muscala for his ability to self-regulate during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "04:06",
+      "summary_phrase": "Joe Mazzulla on the team's resilience against a talented Washington team",
+      "names_mentioned": [
+        "Anthony Davis"
+      ],
+      "excerpt": "that team just has too much talent.",
+      "quote": "Regardless of how well we played, it was going to go the way that it did. That team just has too much talent. And the other two times that we played them, they went obviously the way that they went. And so you're coming into a situation like that, there is no way that wasn't going to go any other way. And so that's why I was actually surprised we were winning at halftime. I thought we would have been down earlier, just because of really the type of talent that Washington has and the bounce back.",
+      "text_blocks": [],
+      "start_seconds": 246,
+      "end_seconds": 283,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla admitted he was surprised the Celtics were leading at halftime against Washington, citing the talent level of the Wizards as a major challenge.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla reflects on the talent level of the Washington Wizards and the difficulty of the matchup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "06:33",
+      "summary_phrase": "Joe Mazzulla on the coaching value of dealing with roster uncertainty",
+      "names_mentioned": [],
+      "excerpt": "I love situations like that. Those are fun. To me, that's what coaching's about.",
+      "quote": "I love situations like that. Those are fun. To me, that's what coaching's about. You obviously want to try to have as many constants as you can, but I think sometimes the more variables, the more fun that it is. And we need games like this to to toughen us psychologically, mentally, emotionally.",
+      "text_blocks": [],
+      "start_seconds": 393,
+      "end_seconds": 413,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla says he enjoys the variables of coaching through roster uncertainty, noting that games like tonight are necessary to toughen the team psychologically.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla shares his perspective on the value of coaching through roster uncertainty.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "07:08",
+      "summary_phrase": "Joe Mazzulla on the contributions of Jalen, Ron, and Mitch",
+      "names_mentioned": [
+        "Devin",
+        "Ron",
+        "Mitch"
+      ],
+      "excerpt": "Mitch's free throws kind of won us the game.",
+      "quote": "I thought Devin was good in the stretch that he had, especially in the second half. I thought Ron was good. And to me, Mitch's free throws kind of won us the game. And there was a stretch there where I thought we were we came together tougher. Mitch making those free throws and I thought we kind of kept control of that run by him doing that and us becoming together as a team.",
+      "text_blocks": [],
+      "start_seconds": 428,
+      "end_seconds": 457,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla credited Mitch for his clutch free throws, saying they helped the Celtics maintain control during a key stretch of the game.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin",
+          "Ron",
+          "Mitch"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla highlights the contributions of specific players during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "07:47",
+      "summary_phrase": "Joe Mazzulla on the team's response to crowd boos",
+      "names_mentioned": [
+        "Kemba"
+      ],
+      "excerpt": "there was about an eight possession stretch where we deserved to get booed.",
+      "quote": "There was about an eight possession stretch where we deserved to get booed. So I think that has to make you better by saying, yeah, you're right. We got to be better. So to me, that's constructive criticism, and I thought that's how we took it. There was a few possessions there where it was like, yeah, I hear you. And I thought our guys responded very well to that.",
+      "text_blocks": [],
+      "start_seconds": 467,
+      "end_seconds": 494,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Joe Mazzulla on the crowd booing the Celtics tonight: There was an eight possession stretch where we deserved to get booed. I thought our guys responded very well to that constructive criticism.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla reacts to the home crowd booing the team during a poor stretch of play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "08:53",
+      "summary_phrase": "Joe Mazzulla on Paul George's pregame scratch",
+      "names_mentioned": [
+        "Paul"
+      ],
+      "excerpt": "he had a little stiffness and then we were just very cautious with him.",
+      "quote": "He had a little stiffness and then we were just very cautious with him and we just told him, don't have to push it today. So it was more caution than anything else from from our medical staff.",
+      "text_blocks": [],
+      "start_seconds": 533,
+      "end_seconds": 548,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Joe Mazzulla confirms Paul George was a late scratch due to stiffness, stating the team was just being cautious with him.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Paul George"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Joe Mazzulla explains that Paul George was scratched from the lineup due to stiffness as a precaution.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "09:38",
+      "summary_phrase": "Joe Mazzulla on the team's commitment to becoming tougher",
+      "names_mentioned": [],
+      "excerpt": "if we need to lose six out of seven to become psychologically tougher, sign me up.",
+      "quote": "If we need to lose six out of seven to become psychologically tougher, sign me up. If we need to win how many ever games in a row to be tougher, sign me up. If we have to go through games like this, sign me up. The key is tomorrow to have the humility to know we won and we played poorly. So how do we get better and we move forward.",
+      "text_blocks": [],
+      "start_seconds": 578,
+      "end_seconds": 606,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Joe Mazzulla on the team's growth: If we need to lose six out of seven to become psychologically tougher, sign me up. The key is having the humility to know we won and played poorly.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla discusses the team's commitment to developing mental toughness regardless of game outcomes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "10:06",
+      "summary_phrase": "Joe Mazzulla on the team's comfort in half-court defensive situations",
+      "names_mentioned": [
+        "JT"
+      ],
+      "excerpt": "we're more comfortable playing in that situation than another team is.",
+      "quote": "We're more comfortable playing in that situation than another team is. When we're at our best, which we weren't defensively tonight obviously, but if you're going to do that to us and let us set our half-court defense and play against our half-court defense, I'll take that because when we're at our best, we're stingy and we're a great defensive team. And then we kind of extended JT's minutes there at the in the middle of the first quarter, which preserved a little bit of the game.",
+      "text_blocks": [],
+      "start_seconds": 606,
+      "end_seconds": 639,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla says he is confident in the Celtics half-court defense, noting that when they are at their best, they are a stingy defensive team.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla comments on the team's defensive comfort in half-court situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "bPcwZ4DP8V4",
+  "url": "https://www.youtube.com/watch?v=bPcwZ4DP8V4",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-17T03:31:27Z",
+  "duration_seconds": 666,
+  "processed_at": "2026-12-17T04:01:49Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

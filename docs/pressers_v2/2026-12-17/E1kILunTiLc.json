@@ -1,0 +1,238 @@
+{
+  "video_title": "Rick Carlisle, Kelly Oubre Jr. & Obi Toppin Break Down Big Win Over Warriors | Media Availability",
+  "speakers_seen": [
+    "Rick Carlisle",
+    "Kelly Oubre Jr.",
+    "Obi Toppin"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:24",
+      "summary_phrase": "Tyrese Haliburton's hamstring injury status and upcoming MRI",
+      "names_mentioned": [
+        "Tyrese Haliburton",
+        "TJ McConnell"
+      ],
+      "excerpt": "Tyrese felt the left hamstring again, so he'll be in an MRI in a couple of days.",
+      "quote": "Tyrese felt the left hamstring again, so he'll be in an MRI in a couple of days. You wait a couple of days to make sure you can get an accurate reading. No idea of any kind of timetable. Every once in a while these things can be a lot less severe than you think, similar to what happened with TJ last time. It turned out it was something maybe a slight nerve thing and he was back in a week. That would be wonderful, but we won't know until Friday what's going to happen.",
+      "text_blocks": [],
+      "start_seconds": 24,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Rick Carlisle says Tyrese Haliburton will undergo an MRI in a couple of days to evaluate his left hamstring. The team has no timetable for his return yet but is hopeful for a quick recovery.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyrese Haliburton",
+          "T.J. McConnell"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rick Carlisle provides an update on Tyrese Haliburton's hamstring injury and mentions T.J. McConnell's previous recovery timeline.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "01:25",
+      "summary_phrase": "Kelly Oubre Jr.'s impact as the primary bench scorer",
+      "names_mentioned": [
+        "Kelly Oubre Jr."
+      ],
+      "excerpt": "We have committed to him as our main guy off the bench.",
+      "quote": "The key thing has been that we have committed to him as our main guy off the bench. He is a professional. The more he's on the court and fresh, he's a rhythm player like every NBA player will tell you. He's gotten into a good rhythm with our guys. He does things that are unique. As I've mentioned many times, he's a guy you don't ever have to run a play for and he'll find a way to go out there and impact the game.",
+      "text_blocks": [],
+      "start_seconds": 85,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Rick Carlisle on Kelly Oubre Jr coming off the bench: The key has been committing to him as the main guy in that role. He is a rhythm player who does things that are unique and you do not ever have to run a play for him to impact the game.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kelly Oubre Jr."
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle discusses the role and impact of Kelly Oubre Jr. as a bench player for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rick Carlisle",
+      "timestamp": "03:36",
+      "summary_phrase": "The strategic decision to utilize Kelly Oubre Jr. off the bench",
+      "names_mentioned": [
+        "Kelly Oubre Jr."
+      ],
+      "excerpt": "It started with the first Washington game. We had gone back and forth with some different things.",
+      "quote": "It started with the first Washington game. We had gone back and forth with some different things with the lineup, and it just hit me. I thought about his career and how he's played in Philly the last couple years because we played them a lot in the regular season. Every NBA player will tell you that they need to be on the floor, but there's some real proof. He never said that to me, but it just seemed like he was the kind of guy that we can trust to play within the system, not do anything haywire and play to his strengths.",
+      "text_blocks": [],
+      "start_seconds": 216,
+      "end_seconds": 256,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rick Carlisle explains the decision to move Kelly Oubre Jr to the bench: It started against Washington. I looked at his career and how he played in Philly and realized he is a guy we can trust to play within the system and play to his strengths.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kelly Oubre Jr."
+        ],
+        "teams": [
+          "IND",
+          "PHI",
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Rick Carlisle explains the strategic reasoning behind moving Kelly Oubre Jr. to the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kelly Oubre Jr.",
+      "speakers": [
+        "Kelly Oubre Jr.",
+        "Obi Toppin"
+      ],
+      "timestamp": "07:06",
+      "summary_phrase": "Obi Toppin's seamless integration into the Pacers' second unit",
+      "names_mentioned": [
+        "Obi Toppin",
+        "TJ McConnell"
+      ],
+      "excerpt": "He fits in very well. Obviously, it's no secret what he can do out there on the floor.",
+      "text_blocks": [
+        {
+          "speaker": "Kelly Oubre Jr.",
+          "text": "He fits in very well. Obviously, it's no secret what he can do out there on the floor. He's a huge part of this team and we need him every second out there, so super excited he gets to be on our team now and we need to get a lot more wins."
+        },
+        {
+          "speaker": "Obi Toppin",
+          "text": "I mean, he fits in very well. Obviously, it's no secret what he can do out there on the floor. He's a huge part of this team and we need him every second out there, so super excited he gets to be on our team now and we need to get a lot more wins."
+        }
+      ],
+      "start_seconds": 426,
+      "end_seconds": 468,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kelly Oubre Jr on Obi Toppin: He fits in very well. It is no secret what he can do on the floor. He is a huge part of this team and we need him every second out there.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Obi Toppin"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kelly Oubre Jr. praises Obi Toppin's integration and importance to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kelly Oubre Jr.",
+      "timestamp": "07:33",
+      "summary_phrase": "Kelly Oubre Jr.'s reaction to Obi Toppin's East Bay dunk",
+      "names_mentioned": [
+        "Obi Toppin"
+      ],
+      "excerpt": "At first, it was my first time seeing it in person and I'm just like, the balls.",
+      "quote": "At first, it was my first time seeing it in person and I'm just like, the balls on this guy, man. That's very tough to do in general, even if the guys are in the gym with nobody there, but to do it at the highest level in basketball, I think he's a one-of-one individual for sure.",
+      "text_blocks": [],
+      "start_seconds": 453,
+      "end_seconds": 475,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "Kelly Oubre Jr on Obi Toppin's East Bay dunk: I am just like the balls on this guy man. That is very tough to do at the highest level in basketball. I think he is a one of one individual for sure.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Obi Toppin"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Kelly Oubre Jr. reacts to seeing Obi Toppin perform an East Bay dunk during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kelly Oubre Jr.",
+      "timestamp": "10:54",
+      "summary_phrase": "The team's improved chemistry and rhythm during recent winning streak",
+      "names_mentioned": [],
+      "excerpt": "I just felt like we're all in sync. I feel like we found that rhythm.",
+      "quote": "I just felt like we're all in sync. I feel like we found that rhythm that we've been looking for. From the beginning of the season, we got a bunch of new guys who are still trying to figure things out, but I'm starting to see that everybody's figuring out their role. Having TJ back is super easy for everybody because it puts them in their set roles and you don't have to go out of character a bunch of times. You play your role to the best of your ability.",
+      "text_blocks": [],
+      "start_seconds": 654,
+      "end_seconds": 689,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kelly Oubre Jr on the team's recent rhythm: We are all in sync. Having TJ back is super easy for everybody because it puts everyone in their set roles and you do not have to go out of character a bunch of times.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "T.J. McConnell"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kelly Oubre Jr. discusses the team's improved chemistry and the impact of T.J. McConnell's return.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "E1kILunTiLc",
+  "url": "https://www.youtube.com/watch?v=E1kILunTiLc",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-12-17T03:33:14Z",
+  "duration_seconds": 734,
+  "processed_at": "2026-12-17T04:01:49Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}
