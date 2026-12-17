@@ -295,6 +295,12 @@
    "run_id": "2026-12-05-overnight",
    "slot_date": "2026-12-05"
   },
+  "6AjsJMvJiZA": {
+   "at": "2026-12-17T01:26:44Z",
+   "quote": "they ve had their injuries but they re still solid you just mention shai that s all you got to say he makes players around him so much better and mitchell mccain it just goes on the big fellow played ",
+   "run_id": "2026-12-17T0125Z-20utc",
+   "slot_date": "2026-12-16"
+  },
   "6Ba88rddI8w": {
    "at": "2026-12-05T18:09:15Z",
    "quote": "going back to last year i think stephen curry and dylan windler both but stephen curry just because you asked i think he s done a phenomenal job of putting the work in first and foremost in season out",
@@ -674,6 +680,12 @@
    "run_id": "2026-12-12T0703Z-14utc",
    "slot_date": "2026-12-11"
   },
+  "EkA4yqmaQPg": {
+   "at": "2026-12-17T01:26:44Z",
+   "quote": "they know you know knowing coach brown they know they re the hunted now everybody s coming after them you re going to get everyone s best game coming out and so they re prepared that way both offensiv",
+   "run_id": "2026-12-17T0125Z-20utc",
+   "slot_date": "2026-12-16"
+  },
   "EtaRAHBWcBg": {
    "at": "2026-12-06T01:41:45Z",
    "quote": "steph will be listed as questionable but he practiced today made through everything fine so we ll have him as questionable but he ll be on the flight with us tomorrow and then we ll make a determinati",
@@ -902,6 +914,12 @@
    "quote": "we know that the kroenke family they operate their teams with restraint due to spending i say their teams you can look across the nhl the mls the nba he just bought the los angeles angels i assume tha",
    "run_id": "2026-12-05-overnight",
    "slot_date": "2026-12-05"
+  },
+  "KN-8w92kNKg": {
+   "at": "2026-12-17T01:26:44Z",
+   "quote": "i want to give a quick injury update on pj washington he recently underwent further testing on his finger and an mri confirmed a left fourth finger spring he ll be re evaluated in seven to 10 days",
+   "run_id": "2026-12-17T0125Z-20utc",
+   "slot_date": "2026-12-16"
   },
   "KNGdMeF8R0E": {
    "at": "2026-12-14T05:01:50Z",
@@ -1888,6 +1906,12 @@
    "run_id": "2026-12-13T0536Z-14utc",
    "slot_date": "2026-12-12"
   },
+  "fi8RmMeb0S8": {
+   "at": "2026-12-17T01:26:44Z",
+   "quote": "i have doctors and people who are above me that think that i should take my time so i m just listening to them and gathering the knowledge that they give to me and letting that guide me in my return t",
+   "run_id": "2026-12-17T0125Z-20utc",
+   "slot_date": "2026-12-16"
+  },
   "fqed3gpLN6I": {
    "at": "2026-12-16T22:12:04Z",
    "quote": "for me it started with baseball i played baseball early on that was my main sport from probably six until thirteen it was my first love i was really good at it something that i worked at but living in",
@@ -2396,6 +2420,12 @@
    "run_id": "2026-12-11T0706Z-14utc",
    "slot_date": "2026-12-10"
   },
+  "q8Vojr_rdMk": {
+   "at": "2026-12-17T01:26:44Z",
+   "quote": "i really think it s the chair she s sitting in that s also you know a little carpeted that chair so i think every time she gets up and feels the friction she takes that with her and then her superpowe",
+   "run_id": "2026-12-17T0125Z-20utc",
+   "slot_date": "2026-12-16"
+  },
   "q9zIniyvWto": {
    "at": "2026-12-05T09:17:58Z",
    "quote": "i take three for three every single night he s put a lot of time working on it i think he shot the right ones certain nights that shot is going to present itself and he took advantage and made them wh",
@@ -2808,86 +2838,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "6AjsJMvJiZA": {
-   "channel": "Sacramento Kings",
-   "clip_count": 6,
-   "content_type": "presser",
-   "date": "2026-12-16",
-   "is_one_off": false,
-   "queued_at": "2026-12-17T01:26:44Z",
-   "run_id": "2026-12-17T0125Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-16",
-   "speaker": "Mike Woodson",
-   "title": "Mike Woodson believes winning can ‘cure’ Kings’ problems | NBC Sports California",
-   "top_quote": "They've had their injuries, but they're still solid. You just mention Shai, that's all you got to say. He makes players around him so much better, and Mitchell, McCain, it just goes on. The big fellow played well against us back at home, so that's a problem. They're solid.",
-   "video_id": "6AjsJMvJiZA"
-  },
-  "EkA4yqmaQPg": {
-   "channel": "New Orleans Pelicans",
-   "clip_count": 9,
-   "content_type": "presser",
-   "date": "2026-12-16",
-   "is_one_off": false,
-   "queued_at": "2026-12-17T01:26:44Z",
-   "run_id": "2026-12-17T0125Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-16",
-   "speaker": "Jamahl Mosley",
-   "title": "LIVE: Pelicans vs. Knicks Pregame w/ Jamahl Mosley 12/16/2026",
-   "top_quote": "They know, you know, knowing Coach Brown, they know they're the hunted now. Everybody's coming after them. You're going to get everyone's best game coming out. And so they're prepared that way, both offensively and defensively. The guys know their roles, they understand who they are as a team. So they don't take it lightly, I can see, and they're trying to do everything they can to repeat. But also, the level of detail and attention that they have to have every single night because teams are coming after them.",
-   "video_id": "EkA4yqmaQPg"
-  },
-  "KN-8w92kNKg": {
-   "channel": "Dallas Mavericks",
-   "clip_count": 10,
-   "content_type": "presser",
-   "date": "2026-12-16",
-   "is_one_off": false,
-   "queued_at": "2026-12-17T01:26:44Z",
-   "run_id": "2026-12-17T0125Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-16",
-   "speaker": "Dusty May",
-   "title": "Dusty May Pregame Press Conference | Dallas Mavericks at Brooklyn Nets",
-   "top_quote": "I want to give a quick injury update on PJ Washington. He recently underwent further testing on his finger and an MRI confirmed a left fourth finger spring. He'll be re-evaluated in seven to 10 days.",
-   "video_id": "KN-8w92kNKg"
-  },
-  "fi8RmMeb0S8": {
-   "channel": "Chicago Bulls",
-   "clip_count": 17,
-   "content_type": "presser",
-   "date": "2026-12-16",
-   "is_one_off": false,
-   "queued_at": "2026-12-17T01:26:44Z",
-   "run_id": "2026-12-17T0125Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-16",
-   "speaker": "Caleb Wilson",
-   "title": "PRESS CONFERENCE: Caleb Wilson INJURY UPDATE & Tiago Splitter on Bulls News & More!",
-   "top_quote": "I have doctors and people who are above me that think that I should take my time. So I'm just listening to them and gathering the knowledge that they give to me and letting that guide me in my return to play.",
-   "video_id": "fi8RmMeb0S8"
-  },
-  "q8Vojr_rdMk": {
-   "channel": "Chicago Bulls",
-   "clip_count": 7,
-   "content_type": "presser",
-   "date": "2026-12-16",
-   "is_one_off": false,
-   "queued_at": "2026-12-17T01:26:44Z",
-   "run_id": "2026-12-17T0125Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-16",
-   "speaker": "Pack",
-   "title": "BULLS PREGAME: Caleb Wilson NEARS RETURN as Chicago Takes on Lauri Markkanen & Jazz | CHGO Bulls",
-   "top_quote": "I really think it's the chair she's sitting in. That's also, you know, a little carpeted. That chair. So I think every time she gets up and feels the friction, she takes that with her and then her superpowers continue to kick in.",
-   "video_id": "q8Vojr_rdMk"
-  }
- }
+ "pending": {}
 }
