@@ -1,0 +1,270 @@
+{
+  "video_title": "Chris Finch Pregame Interview With Alan Horton | 12.16.26",
+  "speakers_seen": [
+    "Alan Horton",
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Alan Horton",
+        "Chris Finch"
+      ],
+      "timestamp": "00:04",
+      "summary_phrase": "Chris Finch on D'Angelo Russell's return and performance against Utah",
+      "names_mentioned": [
+        "D'Angelo Russell"
+      ],
+      "excerpt": "I think the connection with Jaden down the stretch was good to see that back.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "Coach, you got D'Angelo Russell back in the last game against Utah, a win. Your thoughts on his performance? 29 points, 7 assists, shot the ball well. I imagine you're very pleased with what you saw, and it feels like he hadn't been out there in a long time."
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "Very pleased. He looked great. Maybe ran out of gas a little bit, he played right at the edge of his minutes restriction, which was 30 minutes going into that game. But I love the way he started, love the way he gave our offense a lot of pace, really moved the ball, everyone found easy shots. And then his connection with Jaden down the stretch was good to see that back."
+        }
+      ],
+      "start_seconds": 4,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch was pleased with D'Angelo Russell's return against Utah, noting he gave the offense a lot of pace and helped everyone find easy shots.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "D'Angelo Russell"
+        ],
+        "teams": [
+          "MIN",
+          "UTA"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch discusses D'Angelo Russell's return to the lineup and his performance against the Utah Jazz.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Alan Horton",
+        "Chris Finch"
+      ],
+      "timestamp": "00:41",
+      "summary_phrase": "Chris Finch on the chemistry between D'Angelo Russell and Jaden McDaniels",
+      "names_mentioned": [
+        "D'Angelo Russell",
+        "Jaden McDaniels"
+      ],
+      "excerpt": "D'Angelo can hit him at all angles and Jaden can catch and make the next play.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "That connection was my next question. You said you expected D'Angelo to help a lot of guys, and one of those guys was Jaden. And boy, did he respond with 21 points, 13 rebounds, 7 assists. Their combination in the fourth quarter was special. Why do you think that impacted Jaden in particular so much?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "We use Jaden as a roller in pick-and-roll, and he's such a good decision-maker in the pocket. He's a big target with great hands, and he and D'Angelo have really kind of found that chemistry. D'Angelo can hit him at all angles and Jaden can catch and make the next play, really slow the game down. It's given us an outstanding closing tool. We were doing a lot of it before he got hurt."
+        }
+      ],
+      "start_seconds": 41,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Chris Finch on the D'Angelo Russell and Jaden McDaniels connection: They have found real chemistry and it has become an outstanding closing tool for the Timberwolves.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "D'Angelo Russell",
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch explains the chemistry between D'Angelo Russell and Jaden McDaniels in the pick-and-roll.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "01:30",
+      "summary_phrase": "Chris Finch on the Timberwolves' fourth-quarter pick-and-roll execution",
+      "names_mentioned": [],
+      "excerpt": "We don't always direct the offense every time down. I think that's one.",
+      "quote": "There are a lot of other things we like to do. We like to get other people involved. We like to play with flow. We don't always direct the offense every time down. I think that's one. Two, rotation-wise, D'Angelo was out after six, Jaden ran a long time, and when D'Angelo came back in, Jaden wasn't necessarily on the floor. So you know they're going to be out there for the beginning of the game and they're going to be out there for the end of the game.",
+      "verbatim_original_language": "",
+      "start_seconds": 90,
+      "end_seconds": 124,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch on rotation management: D'Angelo Russell and Jaden McDaniels are going to be out there for the beginning of the game and they are going to be out there for the end of the game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Chris Finch discusses the team's offensive flow and rotation management regarding D'Angelo Russell and Jaden McDaniels.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "02:03",
+      "summary_phrase": "Chris Finch on addressing third-quarter lapses and maintaining leads",
+      "names_mentioned": [],
+      "excerpt": "I don't expect 20 to go to 30, but I don't expect it to go to 10 either.",
+      "quote": "We addressed it. We talked about it. We talked about it post-game, we talked about it again this morning, recognizing that we can't get complacent. We've played some really good basketball to put ourselves in that position. All three games on that road trip we built big leads and all three times we kind of gave it back. I thought it was more about us than it was about them in giving it back. I don't expect 20 to go to 30, but I don't expect it to go to 10 either.",
+      "verbatim_original_language": "",
+      "start_seconds": 123,
+      "end_seconds": 158,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Chris Finch says the Timberwolves have addressed their recent habit of blowing big leads, admitting it was more about them getting complacent than anything the opponents did.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch addresses the team's tendency to lose large leads during the third quarter of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "02:41",
+      "summary_phrase": "Chris Finch on defensive transition and opponent three-point shooting",
+      "names_mentioned": [],
+      "excerpt": "Teams are just kind of getting loose from the three-point line in transition.",
+      "quote": "I think teams are also really trying to play fast against us to stay out of the half-court game against the defense. But yeah, just teams are just kind of getting loose from the three-point line in transition is mostly where you see that. I'm okay with that, like some of the numbers will be inflated because of threes.",
+      "verbatim_original_language": "",
+      "start_seconds": 161,
+      "end_seconds": 184,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch on defensive transition: Teams are trying to play fast against us to stay out of the half court game, and I am okay with some of the defensive numbers being inflated by threes.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch comments on the defensive challenges of stopping transition three-pointers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "03:14",
+      "summary_phrase": "Chris Finch on the upcoming Lakers matchup as a measuring stick",
+      "names_mentioned": [],
+      "excerpt": "These are the games that you really want to play as you go through the season.",
+      "quote": "We're looking forward to this game. We know this is a really good team, driven by those two guys who have the ball in their hands and account for about 75% of their offense, whether it be scoring or assisted. We're going to have our hands full. These are the games that you really want to play as you go through the course of the season to get a feel for who they really are, because we haven't seen them yet, and also where we stack up against them.",
+      "verbatim_original_language": "",
+      "start_seconds": 194,
+      "end_seconds": 228,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch looks ahead to the Lakers matchup as a measuring stick game to see where the Timberwolves stack up against a team driven by their two stars.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Chris Finch previews the upcoming game against the Los Angeles Lakers as a measuring stick for his team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Chris Finch",
+      "timestamp": "03:55",
+      "summary_phrase": "Chris Finch on Austin Reaves' playing style and defensive challenges",
+      "names_mentioned": [
+        "Luka Dončić",
+        "Austin Reaves"
+      ],
+      "excerpt": "He plays a lot like Luka honestly. Very aggressive in the pick-and-roll, can score from all ranges.",
+      "quote": "He plays a lot like Luka honestly. Very aggressive in the pick-and-roll, can score from all ranges, gets to the free-throw line at a high level, plays with a lot of shiftiness. He has a bit of a more craftiness to his game than he does explosion. Right now that's kind of being rewarded. If you look around the league, these guys that play with a jerky momentum to them, living at the free-throw line, so we got to make sure we take that piece out.",
+      "verbatim_original_language": "",
+      "start_seconds": 235,
+      "end_seconds": 268,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 8,
+      "social_post": "Chris Finch compares Austin Reaves to Luka Doncic, noting his craftiness and ability to live at the free throw line: He plays with a jerky momentum to him.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Austin Reaves",
+          "Luka Doncic"
+        ],
+        "teams": [
+          "MIN",
+          "LAL",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Chris Finch analyzes the playing style of Austin Reaves and how the team plans to defend him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "yi1SBCTZllA",
+  "url": "https://www.youtube.com/watch?v=yi1SBCTZllA",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-17T02:02:24Z",
+  "duration_seconds": 287,
+  "processed_at": "2026-12-17T02:17:58Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

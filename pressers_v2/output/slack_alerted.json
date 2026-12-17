@@ -2838,5 +2838,22 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "yi1SBCTZllA": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-17",
+   "is_one_off": false,
+   "queued_at": "2026-12-17T02:17:59Z",
+   "run_id": "2026-12-17-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-17",
+   "speaker": "Chris Finch",
+   "title": "Chris Finch Pregame Interview With Alan Horton | 12.16.26",
+   "top_quote": "Coach, you got D'Angelo Russell back in the last game against Utah, a win. Your thoughts on his performance? 29 points, 7 assists, shot the ball well. I imagine you're very pleased with what you saw, and it feels like he hadn't been out there in a long time. Very pleased. He looked great. Maybe ran out of gas a little bit, he played right at the edge of his minutes restriction, which was 30 minutes going into that game. But I love the way he started, love the way he gave our offense a lot of pace, really moved the ball, everyone found easy shots. And then his connection with Jaden down the stretch was good to see that back.",
+   "video_id": "yi1SBCTZllA"
+  }
+ }
 }
