@@ -1,0 +1,140 @@
+{
+  "video_title": "Postgame Interviews | Dec. 16, 2026 | LA Clippers",
+  "speakers_seen": [
+    "Tyronn Lue",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:05",
+      "summary_phrase": "Tyronn Lue on Clippers' lack of transition offense and pace",
+      "names_mentioned": [],
+      "excerpt": "we don't get out in transition, we don't get early basket, easy baskets, we're not running the floor",
+      "quote": "Throughout the course of the game, I thought our second unit came in and gave us a lift, only giving up four points in the seven-minute span. We don't play fast enough. Our first unit, we get stops, we don't get out in transition, we don't get early basket, easy baskets, we're not running the floor. If we're going to play a half-court, grind-it-out game, it's hard to do nowadays. We talk about it, we want to play with pace, we want to push it, and it's just not there right now.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Tyronn Lue says the Clippers are struggling to play with pace. We don't play fast enough. If we're going to play a half-court, grind-it-out game, it's hard to do nowadays.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue discusses the team's inability to play with pace and transition offense during a postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:57",
+      "summary_phrase": "Tyronn Lue demands more mental toughness from his starting lineup",
+      "names_mentioned": [],
+      "excerpt": "more fight, more toughness, more mental toughness",
+      "quote": "More fight, more toughness, more mental toughness. It was a one-point game at halftime and the third quarter again was a disaster. Just bringing other guys along, I got to be better, they got to be better, but collectively all together, we just got to bring more energy to the game than what we did tonight.",
+      "text_blocks": [],
+      "start_seconds": 57,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Tyronn Lue calls out his starting lineup after another poor third quarter. He says the team needs more fight and mental toughness to turn things around.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue addresses the media regarding the starting lineup's lack of energy and mental toughness following a poor third quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Unidentified speaker",
+      "timestamp": "01:27",
+      "summary_phrase": "Unidentified player on his performance and missed opportunities",
+      "names_mentioned": [],
+      "excerpt": "I think I was getting to my spots, being down into the paint",
+      "quote": "I think I was getting to my spots, being down into the paint and I got to the free throw line, we got a good amount. I missed I think there was three of them, just got to make them. But I think I was under control, I got to the spots and I had some open threes too that I need to make and I'm just going to stay confident with them and keep shooting it.",
+      "text_blocks": [],
+      "start_seconds": 87,
+      "end_seconds": 117,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "An unidentified Clippers player reflects on missed opportunities tonight. He says he was getting to his spots and getting to the line, but he just has to make the shots.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "An unidentified Clippers player reflects on his individual performance, missed free throws, and missed three-point attempts after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Unidentified speaker",
+      "timestamp": "02:10",
+      "summary_phrase": "Unidentified player on the challenge of bringing energy off the bench",
+      "names_mentioned": [
+        "Tyronn Lue"
+      ],
+      "excerpt": "we always got to be ready whenever our name's called",
+      "quote": "We always got to be ready whenever our name's called. Tyronn Lue tonight didn't play the first half and then he started the second half. So we always got to be ready and with starters, they play a lot of minutes, so it's hard to have all that energy every game. But I just think that coming off the bench, we just got to be prepared and bring a lot of energy and make sure that we're ready whenever we get called on.",
+      "text_blocks": [],
+      "start_seconds": 130,
+      "end_seconds": 162,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "An unidentified Clippers player discusses the challenge of staying ready off the bench. He says the bench unit has to bring energy because it is hard for the starters to maintain it every single game.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyronn Lue"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "An unidentified player discusses the challenge of maintaining energy off the bench and mentions Tyronn Lue's rotation decisions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "cpr3t0pPxLE",
+  "url": "https://www.youtube.com/watch?v=cpr3t0pPxLE",
+  "channel_team": "LA Clippers",
+  "published": "2026-12-17T04:14:17Z",
+  "duration_seconds": 198,
+  "processed_at": "2026-12-17T04:55:05Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

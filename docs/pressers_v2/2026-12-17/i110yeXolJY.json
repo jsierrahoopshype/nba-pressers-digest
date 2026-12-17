@@ -1,0 +1,268 @@
+{
+  "video_title": "Jamahl Mosley | Pelicans vs. Knicks Postgame Interview 12/16/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:10",
+      "summary_phrase": "Jamahl Mosley on the final offensive play of the game",
+      "names_mentioned": [
+        "Z",
+        "JG"
+      ],
+      "excerpt": "Z made the right play to pass to the corner because they plugged off of it.",
+      "quote": "We had some time left on the clock, so I didn't necessarily want to go into the foul game right away. We actually had enough time on the clock to get the stop, come up with the stop, get the timeout, get a play, get Z downhill. They did a pretty good job blowing it up, but then JG got a great look at it at the end. Z made the right play to pass to the corner because they plugged off of it. The shot doesn't go down, and a lot of times we say it's those moments that it's the game, but it's not. It's previous parts of the game, taking care of the ball, the turnovers, communication in the pick-and-roll here and there.",
+      "start_seconds": 10,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the final play: We had enough time to get a stop and a look. Z made the right play to pass to the corner. The shot does not go down, but it is not just that moment. It is the turnovers and communication throughout the game.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "NYK"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Head coach Jamahl Mosley explains his strategic decision-making during the final offensive possession of the game against the Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:11",
+      "summary_phrase": "Jamahl Mosley on the team's opportunity to compete at a high level",
+      "names_mentioned": [],
+      "excerpt": "It's an opportunity every time you step on the floor, an opportunity to go out and compete.",
+      "quote": "It's an opportunity every time you step on the floor, an opportunity to go out and compete at the highest level. And that's what these guys know they're capable of doing because if you're that close, then it's a tweaking one or two things here and there where that ball drops. I think that's what these guys know and understand, that you're right in the game, so you have to stick with the process of what we've been doing, and now just finding the small things that get you over that hump.",
+      "start_seconds": 71,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley on the team's growth: It is an opportunity every time you step on the floor to compete at the highest level. We are right in the game, so we have to stick with the process and find the small things that get us over that hump.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the team's mindset and the need to improve small details after a close loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:02",
+      "summary_phrase": "Jamahl Mosley on Mike's spacing and offensive role",
+      "names_mentioned": [
+        "Mike"
+      ],
+      "excerpt": "Mike, being able to space the floor and communicate that is big as well.",
+      "quote": "A lot of what they were doing was they were blowing up the screens that he was setting. And so his ability to space the floor the right way, because they hug, and now that, if you looked at it, we got downhill a ton. And that's what he creates by having that space. Being able to draw handoffs for him and get him around the corner, they were blowing that up, so being able to get a clean look is tough. But again, Mike, being able to space the floor and communicate that is big as well.",
+      "start_seconds": 122,
+      "end_seconds": 160,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the offensive spacing: A lot of what they were doing was blowing up the screens. Mike's ability to space the floor is big, and that is what he creates by having that space.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mike"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley evaluates the offensive spacing and screening performance of Mike during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:35",
+      "summary_phrase": "Jamahl Mosley on building on the team's recent performance",
+      "names_mentioned": [],
+      "excerpt": "To build on the good things from tonight, clean up the things that we know we need.",
+      "quote": "To build on the good things from tonight, clean up the things that we know we need to clean up. But again, building on what this group has done and what they've shown in these last three games. Again, a brand new team in a lot of ways, new starting lineup, and guys stepping into different roles in these moments. But just being able to establish that, to communicate that, watch on film, clean it up, and then keep moving forward from there.",
+      "start_seconds": 155,
+      "end_seconds": 187,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley on the team's recent stretch: We have a brand new team in a lot of ways with a new starting lineup. Guys are stepping into different roles, and we just need to watch the film, clean it up, and keep moving forward.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jamahl Mosley reflects on the team's recent performance and the process of integrating a new starting lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:11",
+      "summary_phrase": "Jamahl Mosley on Jaylen Brunson's aggressive play",
+      "names_mentioned": [
+        "Jaylen Brunson"
+      ],
+      "excerpt": "I thought he was aggressive. I thought he took on the challenge of guarding Jaylen Brunson.",
+      "quote": "I thought he was aggressive. I thought he took on the challenge of guarding Jaylen Brunson early on. I thought that was very good. He's taking on those challenges. His aggressive level was good for us. I think getting downhill, attacking the basket, throughout the one time he really went and got hit, but they didn't call it. I think our ability to get downhill, 48 points in the paint, like we're attacking and getting down there, but again, our ability to finish is going to be huge, and then, you know, got to get that whistle to blow a little bit more in those moments.",
+      "start_seconds": 191,
+      "end_seconds": 232,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the team's physicality: We had 48 points in the paint. We are attacking and getting downhill, but our ability to finish is going to be huge, and we have to get that whistle to blow a little bit more in those moments.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "NOP",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley praises an unnamed player for his defensive effort against Jalen Brunson and discusses the team's paint scoring.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:52",
+      "summary_phrase": "Jamahl Mosley on the Knicks' defensive switch on Jaylen Brunson",
+      "names_mentioned": [
+        "Jaylen Brunson",
+        "Z"
+      ],
+      "excerpt": "Jaylen Brunson being smart as he is, we're switching to come back and get it out of his hands.",
+      "quote": "It was a tough shot. We come down, we were going switching, and Jaylen Brunson being smart as he is, we're switching to come back and get it out of his hands. But by the time you turn to go back and get it, he's downhill to his right, steps back and hits a tough, roll, small bounce in the basket. But that's why he does, that's what he does in the fourth quarter. So we were trying to get it out of his hands, but by the time he rejected and got downhill, he had a tough one over Z.",
+      "start_seconds": 232,
+      "end_seconds": 271,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on defending Jaylen Brunson: We were trying to get it out of his hands, but he is smart. By the time we switched to get back, he was already downhill. That is what he does in the fourth quarter.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "NOP",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the defensive scheme used to try and contain Jalen Brunson during a critical fourth-quarter play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:23",
+      "summary_phrase": "Jamahl Mosley on Bryce McGowens' return to the lineup",
+      "names_mentioned": [
+        "Bryce McGowens",
+        "Herb"
+      ],
+      "excerpt": "Just because needed defenders out there that are going to guard, we were switching a lot.",
+      "quote": "Just because needed defenders out there that are going to guard, we were switching a lot of the pick-and-rolls and a lot of actions and he can sit down and guard. I think mixing and Herb did such a great job early on that that's what, you know, he stays on the floor because that's what he's capable of doing for us. And then they had the big cut to the basket, those small things. But Bryce, being able to bump in and bump out at times and in the end the game needing to get a stop, he's one that you want on the floor.",
+      "start_seconds": 263,
+      "end_seconds": 304,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on Bryce McGowens: We needed defenders out there who are going to guard. We were switching a lot of pick and rolls, and he can sit down and guard. When you need to get a stop at the end of the game, he is one you want on the floor.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bryce McGowens"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jamahl Mosley explains the rationale behind inserting Bryce McGowens into the lineup for his defensive capabilities.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:52",
+      "summary_phrase": "Jamahl Mosley on Knicks fans and free throw shooting",
+      "names_mentioned": [],
+      "excerpt": "Knicks fans travel. That's what they do.",
+      "quote": "Knicks fans travel. That's what they do. I mean, that's kind of that's who they are, that's who they've been. You watch the playoffs last year and some of their arenas are louder with Knicks fans than some of the home arenas. But again, our guys being able to step in and for the most part 80% from the free throw line is what you want. Can we take a couple more? Absolutely, because those are the small margins within a game.",
+      "start_seconds": 292,
+      "end_seconds": 324,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on Knicks fans: They travel. That is who they are. You watch the playoffs last year and some of their arenas are louder with Knicks fans than some of the home arenas.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley comments on the presence of Knicks fans at the arena and the team's overall free throw shooting performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "i110yeXolJY",
+  "url": "https://www.youtube.com/watch?v=i110yeXolJY",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-17T04:45:42Z",
+  "duration_seconds": 340,
+  "processed_at": "2026-12-17T04:53:32Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

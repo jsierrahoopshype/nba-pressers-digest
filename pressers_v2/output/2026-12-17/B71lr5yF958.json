@@ -1,0 +1,117 @@
+{
+  "video_title": "Taylor Jenkins Postgame Press Conference | 12.16.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:15",
+      "summary_phrase": "Taylor Jenkins on Rockets' physicality and defensive pressure",
+      "names_mentioned": [],
+      "excerpt": "The Rockets heck of a team, lot of great size, physicality. I felt our defense was pretty solid.",
+      "quote": "Great challenge. The Rockets heck of a team, lot of great size, physicality. I felt our defense was pretty solid. It is just the offense really hurt us, getting a shot blocked. They were leaking out against our three-point shooting. We were not aggressive with our offensive rebounding enough. I do not think we got enough there even though we ended up with 16 offensive rebounds. A lot of those came a little bit later in the game. But give them credit, they attacked us in transition, their physicality on the defensive side, shots at the rim. We were not getting any two-pointers, layups. They had guys in rotation, they did a good job staying home, but they had a great game plan and it really hurt us.",
+      "text_blocks": [],
+      "start_seconds": 15,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins credits the Rockets for their physicality and defensive pressure after the loss noting that the Grizzlies struggled to generate offense at the rim and failed to execute on screen setting",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the defensive and offensive challenges posed by the Houston Rockets during a postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:13",
+      "summary_phrase": "Taylor Jenkins on Grizzlies' offensive stagnation against Rockets",
+      "names_mentioned": [
+        "Thompson",
+        "Jabari Smith",
+        "Durant"
+      ],
+      "excerpt": "We got stagnant at times too. Those guys putting some tough positions with some of the matchups.",
+      "quote": "We got stagnant at times too. Those guys putting some tough positions with some of the matchups that they had. A lot of length, physicality, Thompson, Jabari Smith, even Durant when those guys switch off. We did not help those guys with our screen setting. We did not help those guys with being ourselves available. We got stagnant when we were in our neutral, we did not get to the next action. We had some good moments in the first half but way too many of just one-on-one, allowing them to release their pressure. To their credit, when we did get off the ball, we were trying to finish at the rim, they did a great job making some plays there.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says the Grizzlies offense got stagnant against the Rockets length and physicality admitting the team failed to help their ball handlers with proper screen setting and movement",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Amen Thompson",
+          "Jabari Smith Jr.",
+          "Kevin Durant"
+        ],
+        "teams": [
+          "MEM",
+          "HOU"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Taylor Jenkins explains how the length and defensive pressure of specific Houston Rockets players caused the Grizzlies offense to become stagnant.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "02:12",
+      "summary_phrase": "Taylor Jenkins on team development and building culture",
+      "names_mentioned": [],
+      "excerpt": "We are building. That is what we said from day one. Maybe a little rough at times.",
+      "quote": "Just focus on teaching and trying to help this team every single day, each individual grow. Our coaching staff does a phenomenal job. We are building. That is what we said from day one. Maybe a little rough at times, but I think the competitive spirit is in there. We do go through ways at times, but our guys love coming into work and trying to get better. Whether it is vets, it is rookies, when we block out all the outside noise, all we control is what we control every single day in our habits. Our guys show up every single day, positive spirit.",
+      "text_blocks": [],
+      "start_seconds": 132,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says the Grizzlies are focused on teaching and individual growth emphasizing that the team continues to block out outside noise and maintain a positive spirit despite a rough stretch",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins reflects on the team's ongoing development and the importance of maintaining a positive culture and daily habits.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "B71lr5yF958",
+  "url": "https://www.youtube.com/watch?v=B71lr5yF958",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-17T04:39:05Z",
+  "duration_seconds": 180,
+  "processed_at": "2026-12-17T04:53:52Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

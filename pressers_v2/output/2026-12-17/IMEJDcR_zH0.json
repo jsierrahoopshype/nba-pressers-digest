@@ -1,0 +1,218 @@
+{
+  "video_title": "Mike Conley on CLUTCH Play at End of Game | Celtics vs Wizards Postgame",
+  "speakers_seen": [
+    "Mike Conley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Conley",
+      "timestamp": "00:06",
+      "summary_phrase": "Mike Conley on the sudden absence of teammates before the game",
+      "names_mentioned": [
+        "D. White",
+        "Payton"
+      ],
+      "excerpt": "Obviously just wishing all was well with him, but for us as players it was just looking around.",
+      "quote": "I knew D. White wasn't playing a little bit before I got to the arena. Payton was here up until the layup line and all that, so that was a late shock for all of us. Obviously just wishing all was well with him, but for us as players it was just looking around like, 'Hey, we got to figure this out.' Devin got the start and probably wasn't expecting to play at all, so credit to him, credit to all the guys just sticking with it and staying ready.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mike Conley says the team was caught off guard by Payton Pritchard being a late scratch before the game saying it was a late shock for all of us",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Derrick White",
+          "Payton Pritchard",
+          "Devin Carter"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mike Conley discusses the late-notice absences of his teammates and the impact on the team rotation.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Conley",
+      "timestamp": "01:20",
+      "summary_phrase": "Mike Conley describes the final play to find Jayson Tatum",
+      "names_mentioned": [
+        "Trey",
+        "J.T."
+      ],
+      "excerpt": "I saw Trey looking that way and I snuck around and tried to use my quickness.",
+      "quote": "I just noticed the ball was being tossed around underneath the basket and I figured I could hide behind in the shadows a little bit and see if it makes its way my way. I saw Trey looking that way and I snuck around and I tried to use my quickness to get to it and was able to find it. Luckily our J.T. and those guys were ready to receive the pass. I had to find somebody to throw it to, so they made the play.",
+      "text_blocks": [],
+      "start_seconds": 80,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Conley breaks down the final play of the game saying he tried to hide in the shadows and use his quickness to find the ball",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Trey Murphy III",
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mike Conley explains his thought process during the final play of the game to find Jayson Tatum.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Conley",
+      "timestamp": "01:55",
+      "summary_phrase": "Mike Conley on how his experience helps in tough game situations",
+      "names_mentioned": [],
+      "excerpt": "Just knowing that I've probably been in that situation a lot, you know, where it's been a rough game.",
+      "quote": "I think it's very helpful. Just knowing that I've probably been in that situation a lot, you know, where it's been a rough game and you've had some rough moments and it's looking like this one might not be our night, and then something like that happens. Something that you don't expect, something that you just got to know that can happen. Just sticking with it, just being ready, and finding those opportunities to make a play.",
+      "text_blocks": [],
+      "start_seconds": 115,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mike Conley on the value of veteran experience in tight games saying you have to know that something you do not expect can happen",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mike Conley reflects on how his veteran experience helps him navigate difficult game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Conley",
+      "timestamp": "02:26",
+      "summary_phrase": "Mike Conley on settling down after early fourth-quarter turnovers",
+      "names_mentioned": [
+        "Baylor",
+        "J.T."
+      ],
+      "excerpt": "We found a few actions we like to get J.T. the ball, try to find mismatches.",
+      "quote": "A couple of them were just miscommunications and stupid stuff that we know that we're better than. So it was like, 'Hey, let's calm down and get into what we want to get to.' I had a couple, and I know Baylor, J.T., all of us did. We found a few actions we like to get J.T. the ball, try to find mismatches, try to find guys who can attack and get downhill and make plays, and J.T. made some great plays finding Nimi at big moments, finding opportunities for himself. He made the game a lot easier for us.",
+      "text_blocks": [],
+      "start_seconds": 146,
+      "end_seconds": 184,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Conley on the fourth quarter turnovers saying they were just miscommunications and stupid stuff that we know we are better than",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum",
+          "Neemias Queta"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Mike Conley describes how the team settled down after early turnovers to execute better in the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Conley",
+      "timestamp": "03:04",
+      "summary_phrase": "Mike Conley on the physicality and challenge of playing Washington",
+      "names_mentioned": [
+        "Mitch"
+      ],
+      "excerpt": "They're going to try something different, obviously with fouling Mitch early and kind of junking up the game.",
+      "quote": "You could tell, obviously having beat them the last couple of times and playing the same team a third time in three, four weeks, they're going to try something different, obviously with fouling Mitch early and kind of junking up the game and then their physicality, the way that they were picking up and playing physical. They really wanted to win this one, and we were down some guys, we had a lot going on on our side, but that's why this win is one of the better ones, regardless of how pretty it was or ugly it was, because we still found a way to figure it out against a team that was being physical, a team that kind of amped up their pressure and changed the way they play.",
+      "text_blocks": [],
+      "start_seconds": 184,
+      "end_seconds": 234,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Conley says the win over Washington was one of the better ones because they found a way to figure it out against a team that was being physical and amped up their pressure",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mitchell Robinson"
+        ],
+        "teams": [
+          "BOS",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Mike Conley discusses the physical nature of the game against Washington and the team's ability to overcome adversity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mike Conley",
+      "timestamp": "03:57",
+      "summary_phrase": "Mike Conley on his comfort level with being a pinch hitter",
+      "names_mentioned": [],
+      "excerpt": "Every day I'm coming prepared as if I'm playing, so it makes it easier that way.",
+      "quote": "I had a little bit of that experience in Minnesota last year and I told them I'm comfortable with it. You don't have to tell me the day before the game I'm playing, you don't have to tell me an hour before. Start me if you want 30 minutes before the game. Every day I'm coming prepared as if I'm playing, so it makes it easier that way. It makes it easy on me, allows me to be ready to go when my name is called, and I'll always be able to be trusted I think for whenever he needs me or the team needs me.",
+      "text_blocks": [],
+      "start_seconds": 237,
+      "end_seconds": 278,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Mike Conley on his role as a pinch hitter saying you do not have to tell me the day before the game I am playing because I am coming prepared every day",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Mike Conley explains his comfort level with being a flexible rotation player based on his previous experience in Minnesota.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "IMEJDcR_zH0",
+  "url": "https://www.youtube.com/watch?v=IMEJDcR_zH0",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-17T04:12:56Z",
+  "duration_seconds": 280,
+  "processed_at": "2026-12-17T04:55:18Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

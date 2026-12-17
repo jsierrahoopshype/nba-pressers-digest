@@ -1,0 +1,111 @@
+{
+  "video_title": "Mike Woodson admits Kings ‘dropped the rope’ vs. Thunder | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:00",
+      "summary_phrase": "Mike Woodson on the team's inability to compete for 48 minutes",
+      "names_mentioned": [],
+      "excerpt": "I got to help us figure out how to compete for 48 minutes.",
+      "quote": "We got to figure out how to, and I got to help us figure out how to compete for 48 minutes. You know, I mean, end of the quarters 27-27 on the road, you got to be feeling good about yourself. At the two-minute mark of the second quarter, we just dropped the rope, and they go on like I think a 10 to 12-0 run right before the half within that two-minute span.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mike Woodson says the team dropped the rope during a critical two minute stretch before halftime against the Thunder and needs to learn how to compete for all 48 minutes",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the team's failure to maintain competitive intensity for the full duration of the game against the Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:30",
+      "summary_phrase": "Mike Woodson criticizes the team's late-game decision-making against the Thunder",
+      "names_mentioned": [],
+      "excerpt": "It's an eight-point game with three minutes to go and we foul a three-point shooter.",
+      "quote": "We come out with good intentions in the third quarter and it's an eight-point game with three minutes to go and we foul a three-point shooter, their best player, and never recovered from that point on. So, you know, I mean, our bench was better tonight I thought, gave us some positive minutes, but I got to get guys understanding it's still okay to win, man, and they just we're not there yet, you know, we're just not. So we just got to keep working our way through it.",
+      "text_blocks": [],
+      "start_seconds": 30,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Mike Woodson on the team's late game struggles against Oklahoma City: I have to get guys understanding it is still okay to win and we are just not there yet",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson reflects on late-game mistakes and the team's overall struggle to secure wins against the Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:06",
+      "summary_phrase": "Mike Woodson on defensive struggles and paint protection",
+      "names_mentioned": [],
+      "excerpt": "My biggest concern is how we compete defensively.",
+      "quote": "He played all right. I mean I thought A-Cuff struggled a little bit to shoot the ball, but offense comes and goes. You know, my biggest concern is how we compete defensively. You know, we gave 60 points up in the paint and we knew this was a great paint team in terms of scoring the ball, and our whole setup going into this game was to try to keep them out of the paint and make jump shots, and we were awful in defending off the bounce and that's something we got to get better at.",
+      "text_blocks": [],
+      "start_seconds": 66,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mike Woodson says his biggest concern is the team's defensive effort after giving up 60 points in the paint to the Thunder",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "A-Cuff"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson evaluates the performance of A-Cuff and expresses concern regarding the team's defensive struggles in the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "L_qDB1I0gqA",
+  "url": "https://www.youtube.com/watch?v=L_qDB1I0gqA",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-17T04:20:30Z",
+  "duration_seconds": 101,
+  "processed_at": "2026-12-17T04:54:36Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,181 @@
+{
+  "video_title": "Head Coach Jordan Ott Postgame Media Availability | 12-16-26",
+  "speakers_seen": [
+    "Jordan Ott"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:03",
+      "summary_phrase": "Jordan Ott on Dejounte Murray's first start with the team",
+      "names_mentioned": [
+        "Dejounte Murray"
+      ],
+      "excerpt": "There's a level of comfort I already have with him.",
+      "quote": "He's just been through it. There's a level of comfort I already have with him. He's able to go out, organize, defend at a level that you know the game plan mistakes aren't going to happen. It's great to see him out there. You can feel his length every time, even on those contests. Offensively, he helps us.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jordan Ott on Dejounte Murray's first start with the Suns: He is able to go out, organize, and defend at a level where you know the game plan mistakes are not going to happen.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dejounte Murray"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Jordan Ott discusses Dejounte Murray making his first start for the Phoenix Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:45",
+      "summary_phrase": "Dejounte Murray's impact on setting the team's offensive tone",
+      "names_mentioned": [
+        "Dejounte Murray"
+      ],
+      "excerpt": "When he's able to set the tone like that on the offensive end, everything else follows.",
+      "quote": "When he's able to set the tone like that on the offensive end, everything else follows. We follow his lead. He really had it going in that first quarter in different ways. He's able to score at all the levels, get to the free throw line to settle us down, then help our defense. When he starts off like that, you know they're going to adjust.",
+      "text_blocks": [],
+      "start_seconds": 45,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott says the Suns follow Dejounte Murray's lead offensively: When he is able to set the tone like that on the offensive end, everything else follows.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dejounte Murray"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott explains how Dejounte Murray sets the offensive tone for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Ott",
+      "timestamp": "01:18",
+      "summary_phrase": "Jordan Ott on managing Dylan's technical fouls",
+      "names_mentioned": [
+        "Dylan"
+      ],
+      "excerpt": "We need him on the floor. Love his edge, love his competitive spirit.",
+      "quote": "We need him on the floor. Love his edge, love his competitive spirit. Rock with him every night. Happy he's on our team, but we need him on the floor.",
+      "text_blocks": [],
+      "start_seconds": 78,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Jordan Ott on Dylan's technical fouls: We need him on the floor. I love his edge and his competitive spirit, but we need him on the floor.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dylan"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott addresses the need for Dylan to remain on the floor despite his technical fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Ott",
+      "timestamp": "02:32",
+      "summary_phrase": "Jordan Ott on the team's mental toughness on the road",
+      "names_mentioned": [],
+      "excerpt": "When you're on the road, it's just you, just those guys in the locker room.",
+      "quote": "When you're on the road, it's just you, just those guys in the locker room. We love playing on the road, especially a team like this that we have a lot of respect for, the way they play, how hard they play, the toughness they play with. That's what we carry ourselves with. We need to get back to that defensive identity. This was a good start to that trip.",
+      "text_blocks": [],
+      "start_seconds": 152,
+      "end_seconds": 179,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the team's road mentality: When you are on the road, it is just you and those guys in the locker room. We need to get back to that defensive identity.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses the team's mental toughness and defensive identity during road games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:17",
+      "summary_phrase": "Jordan Ott on individual performances sparking the road trip",
+      "names_mentioned": [
+        "Bouye",
+        "Osos"
+      ],
+      "excerpt": "We had a bunch of individual performances that really kick-started this road trip.",
+      "quote": "We had a bunch of individual performances that really kick-started this road trip. Bouye throwing out there, Osos's activity. That's what we're asking them to do. I thought the way we rebounded after that start, again, it's another physical opponent that the men had to go against. That's the way we've got to start every game, and now as we go on this road trip, we've got to continue to improve.",
+      "text_blocks": [],
+      "start_seconds": 197,
+      "end_seconds": 224,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jordan Ott credits individual efforts from Bouye and Osos for sparking the road trip: That is what we are asking them to do. We have to continue to improve.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bouye",
+          "Osos"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott highlights individual performances from Bouye and Osos during the start of a road trip.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "qbSL17Xx08I",
+  "url": "https://www.youtube.com/watch?v=qbSL17Xx08I",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-17T04:24:40Z",
+  "duration_seconds": 229,
+  "processed_at": "2026-12-17T04:54:24Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

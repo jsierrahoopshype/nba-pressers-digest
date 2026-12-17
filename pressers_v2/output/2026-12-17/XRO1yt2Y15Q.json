@@ -1,0 +1,254 @@
+{
+  "video_title": "INSIDE THE LOCKER ROOM: Tiago Splitter & Buddy Hield Celebrate Bulls' BLOWOUT Win Over Utah",
+  "speakers_seen": [
+    "Tiago Splitter",
+    "Buddy Hield"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tiago Splitter",
+      "timestamp": "00:08",
+      "summary_phrase": "Tiago Splitter on the Bulls' consistent intensity and bench production",
+      "names_mentioned": [],
+      "excerpt": "I think those both units were on point, we brought physicality, we brought speed, pace to the game.",
+      "quote": "Not being satisfied. On the bench, sometimes we say don't get bored on doing the right thing. I think those both units were on point, we brought physicality, we brought speed, pace to the game, aggressiveness on both ends. By doing that, we kept increasing our advantage.",
+      "verbatim_original_language": "",
+      "start_seconds": 8,
+      "end_seconds": 26,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tiago Splitter on the Bulls maintaining intensity during their blowout win: We tell the bench to not get bored doing the right thing. We brought physicality and pace to keep increasing our advantage.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHI",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter discusses the team's consistent intensity and bench production following a blowout win against Utah.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tiago Splitter",
+      "timestamp": "00:41",
+      "summary_phrase": "Tiago Splitter on the team's balanced rotation and player confidence",
+      "names_mentioned": [],
+      "excerpt": "We share the minutes a lot, everybody has an opportunity to play, we try to keep everybody alive.",
+      "quote": "It has been like this the whole year. We share the minutes a lot, everybody has an opportunity to play, we try to keep everybody alive and with confidence. Nights like this, you can see the reward and win a good game.",
+      "verbatim_original_language": "",
+      "start_seconds": 41,
+      "end_seconds": 57,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tiago Splitter on the Bulls rotation: It has been like this the whole year. We share the minutes a lot, everybody has an opportunity to play, we try to keep everybody alive and with confidence.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter reflects on the team's balanced rotation and player confidence throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Buddy Hield",
+      "timestamp": "02:53",
+      "summary_phrase": "Buddy Hield on the team's chemistry and unselfish play",
+      "names_mentioned": [
+        "Trae Young",
+        "Nick",
+        "Pat"
+      ],
+      "excerpt": "It starts with the head of the snake with our group, with Trae Young, we feeding off of him.",
+      "quote": "Talent in the group too, but I think it starts with the head of the snake with our group, with Trae Young, we feeding off of him and him dicing up defense and pushing the pace. When he pushes the pace, we got to follow his face. Nick, doing his job, very unselfish, screening, rolling, blocking shots, quarterbacking down there. And you got Pat coming in with us too. We all have our timely spurts of making plays and having our moments, but collectively, we know when it's not going for the first unit, we got to come in with energy.",
+      "verbatim_original_language": "",
+      "start_seconds": 173,
+      "end_seconds": 212,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Buddy Hield on the Bulls chemistry: It starts with the head of the snake with Trae Young. We are feeding off him and him dicing up defense and pushing the pace. When he pushes the pace, we got to follow his face.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Trae Young"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Buddy Hield praises the team's chemistry and unselfish play, highlighting the leadership of Trae Young.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Buddy Hield",
+      "timestamp": "04:06",
+      "summary_phrase": "Buddy Hield on professionalism and adapting to role changes",
+      "names_mentioned": [
+        "Tiago Splitter",
+        "Norm"
+      ],
+      "excerpt": "This comes with the game, you got to be professional.",
+      "quote": "This comes with the game, you got to be professional. I had a starting role the past few weeks. We know Norm is our guy and we going to ride with him. He came back and no question, I'm back to the bench. No matter how I'm playing, Norm is our guy and we got to keep trusting us, trusting our group, and trusting Tiago with whatever decision he make.",
+      "verbatim_original_language": "",
+      "start_seconds": 246,
+      "end_seconds": 273,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Buddy Hield on moving back to the bench: We know Norm is our guy and we going to ride with him. He came back and no question, I am back to the bench. No matter how I am playing, Norm is our guy and we got to keep trusting our group.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Norm"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Buddy Hield discusses his professionalism regarding his move back to the bench to accommodate Norm's return.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Buddy Hield",
+      "timestamp": "05:25",
+      "summary_phrase": "Buddy Hield on his memories of Jason Terry",
+      "names_mentioned": [
+        "Jason Terry"
+      ],
+      "excerpt": "I grew up watching him a lot, big fan of him and his being a spark plug.",
+      "quote": "I remember him in the finals, him and the heart, him and the spark plug. I grew up watching him a lot, big fan of him and his being a spark plug, playing the game with a lot of energy and a lot of getting after it. He played the game with a lot of passion, and every time he scored, you can feel his energy.",
+      "verbatim_original_language": "",
+      "start_seconds": 325,
+      "end_seconds": 350,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Buddy Hield on growing up watching Jason Terry: I remember him in the finals, him and the heart, him and the spark plug. I grew up watching him a lot, big fan of him playing the game with a lot of energy.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jason Terry"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Buddy Hield shares his childhood memories and admiration for Jason Terry's playing style.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Buddy Hield",
+      "timestamp": "06:12",
+      "summary_phrase": "Buddy Hield on his relationships with Brazilian teammates",
+      "names_mentioned": [
+        "Mion",
+        "Tiago"
+      ],
+      "excerpt": "I like Mion better, I know they a great group of men.",
+      "quote": "Mion, I like Mion better. I know they a great group of men. Mion is one of my best teammates when I was in Golden State. We played one-on-one every day to get ready, stay ready group, so I have been able to form a formal relationship with him. I was grateful for them, man, and I keep telling them they keep inviting me to Brazil, but I'm waiting on my invite to go.",
+      "verbatim_original_language": "",
+      "start_seconds": 372,
+      "end_seconds": 400,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Buddy Hield on his relationship with his Brazilian teammates: I keep telling them they keep inviting me to Brazil, but I am waiting on my invite to go.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mion"
+        ],
+        "teams": [
+          "CHI",
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Buddy Hield talks about his relationship with his former Golden State teammate Mion.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Buddy Hield",
+      "timestamp": "07:05",
+      "summary_phrase": "Buddy Hield on Trey Jones' impact as a floor general",
+      "names_mentioned": [
+        "Trey Jones"
+      ],
+      "excerpt": "The way he just pushes the pace, he's the floor general, makes the right read.",
+      "quote": "His speed, his tenacity. I know he can be a starting point guard, but I saw a tweet that he's one of the best backups and arguably he can be a starter too. The way he just pushes the pace, he's the floor general, makes the right read, and he's solid. He comes to compete and what you like with a point guard, comes to compete and he picks up energy and he lifts everybody up.",
+      "verbatim_original_language": "",
+      "start_seconds": 425,
+      "end_seconds": 454,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Buddy Hield on Trey Jones: I know he can be a starting point guard. The way he just pushes the pace, he is the floor general, makes the right read, and he is solid. He comes to compete and he picks up energy and he lifts everybody up.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Trey Jones"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Buddy Hield praises Trey Jones for his impact as a floor general and his potential as a starting point guard.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "XRO1yt2Y15Q",
+  "url": "https://www.youtube.com/watch?v=XRO1yt2Y15Q",
+  "channel_team": "Chicago Bulls",
+  "published": "2026-12-17T04:50:44Z",
+  "duration_seconds": 459,
+  "processed_at": "2026-12-17T04:53:33Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

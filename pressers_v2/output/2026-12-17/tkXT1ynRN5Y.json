@@ -1,0 +1,175 @@
+{
+  "video_title": "Jared McCain on Energy and Effort | Postgame Media | December 16, 2026",
+  "speakers_seen": [
+    "Jared McCain"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jared McCain",
+      "timestamp": "00:14",
+      "summary_phrase": "Jared McCain on the team's commitment to high-energy play",
+      "names_mentioned": [],
+      "excerpt": "I think coach does a good job of telling us how hard it is to win",
+      "quote": "I think coach does a good job of telling us how hard it is to win in the NBA in general, and I think when we're able to understand that and go out every night and play with energy and effort and just compete, then I think that allows us to play connected, it allows the transition to work, and everything that we're working on to come out on the game.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jared McCain says the Thunder focus on playing with energy and effort to stay connected on the court because it is hard to win in the NBA every night.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain discusses the team's emphasis on playing with high energy and effort during his postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jared McCain",
+      "timestamp": "01:02",
+      "summary_phrase": "Jared McCain praises the elite play of teammate Nikola Topic",
+      "names_mentioned": [
+        "Nikola Topic"
+      ],
+      "excerpt": "He's such an elite player and he's been through so much",
+      "quote": "He's such an elite player and he's been through so much, so just for him to be able to go out there and contribute to the team like he is doing right now, it's awesome. It's awesome to see how hard he works and I see him in the gym at night going back and just getting up shots. It's really cool to see it all come out and he's an awesome player. There's a reason why he was a first-round pick, so I'm excited to see what comes for him.",
+      "text_blocks": [],
+      "start_seconds": 62,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "Jared McCain on Nikola Topic: He is an elite player who works incredibly hard. It is awesome to see his talent come out and there is a reason he was a first round pick.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Topic"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jared McCain praises the work ethic and contributions of his teammate Nikola Topic after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jared McCain",
+      "timestamp": "01:30",
+      "summary_phrase": "Jared McCain discusses the impact of Adama Sanogo's post-up game",
+      "names_mentioned": [
+        "Adama Sanogo"
+      ],
+      "excerpt": "He's awesome with his footwork and his touch",
+      "quote": "I feel like he made every ISO bucket he had. It definitely gives us another look. He's awesome with his footwork and his touch, so being able to go to that at end of shot clock or just if the plays broken down, it's going to help us out definitely in the long run for sure.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jared McCain praises Adama Sanogo for his post game and footwork saying his ability to score in isolation is going to help the team in the long run.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Adama Sanogo"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jared McCain explains how Adama Sanogo's post-up scoring ability provides the team with an effective offensive option.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jared McCain",
+      "timestamp": "02:26",
+      "summary_phrase": "Jared McCain on the team's serious approach to professional development",
+      "names_mentioned": [],
+      "excerpt": "A lot of people don't get to see how serious we take our job",
+      "quote": "A lot of people don't get to see how serious we take our job. Obviously they see it on the court, they see it in the games, but there's so much more that goes into it, whether it's treatment, going through injuries and trying to do everything you can to get back. Just doing that and then also putting in work on top of it, it just speaks to how much it means to him and all of us out there on the court.",
+      "text_blocks": [],
+      "start_seconds": 146,
+      "end_seconds": 178,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jared McCain says fans do not see the full extent of the work players put in behind the scenes with treatment and recovery to stay ready for games.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jared McCain highlights the professional dedication of his teammates regarding treatment and injury recovery.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jared McCain",
+      "timestamp": "03:19",
+      "summary_phrase": "Jared McCain on maintaining focus against struggling opponents",
+      "names_mentioned": [],
+      "excerpt": "That's that ego that you can't have and you can never have that as a team",
+      "quote": "This is the NBA. It's the most elite basketball players in the world and to go out there and even feel like you have something given to you to the game, that's that ego that you can't have and you can never have that as a team, as a player. Going out in every game, no matter what the situation is, you go out there and compete and play your hardest because you never know, anybody can get hot in the NBA. It doesn't matter who it is and that speaks to the maturity of this team.",
+      "text_blocks": [],
+      "start_seconds": 199,
+      "end_seconds": 235,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jared McCain on maintaining focus against any opponent: You can never have an ego in the NBA because anybody can get hot on any given night.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain discusses the importance of maintaining focus and maturity regardless of the opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "tkXT1ynRN5Y",
+  "url": "https://www.youtube.com/watch?v=tkXT1ynRN5Y",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-17T04:44:39Z",
+  "duration_seconds": 235,
+  "processed_at": "2026-12-17T04:53:39Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

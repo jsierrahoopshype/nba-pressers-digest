@@ -1,0 +1,236 @@
+{
+  "video_title": "AJ Dybantsa on RETURNING to Boston | Celtics vs Wizards Postgame",
+  "speakers_seen": [
+    "AJ Dybantsa"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "00:03",
+      "summary_phrase": "AJ Dybantsa on the team's defensive improvement and rebounding focus",
+      "names_mentioned": [],
+      "excerpt": "we wanted to make a bigger defensive impact this game and focus on rebounding a lot more.",
+      "quote": "From everybody on both sides of the basketball, we wanted to make a bigger defensive impact this game and focus on rebounding a lot more. I think we did a great job of that. I mean, we took it down to the wire, a couple careless mistakes at the end which can be super fixable. But yeah, I think we took a big step forward.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "AJ Dybantsa says the team made a big step forward defensively tonight despite the loss, noting that the late game mistakes are super fixable.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa discusses the team's defensive performance and rebounding effort following the game against the Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "00:41",
+      "summary_phrase": "AJ Dybantsa on the support from Boston fans during his homecoming",
+      "names_mentioned": [],
+      "excerpt": "there's a lot of love out here. Even on the loss, both losses, coming out back to the locker room.",
+      "quote": "There's a lot of love out here. Even on the loss, both losses, coming out back to the locker room, a lot of people were showing love, screaming my name. I saw a lot of fours in the crowd, which says a lot because Boston is a super die-hard Celtics fan base. So, it means a lot.",
+      "text_blocks": [],
+      "start_seconds": 41,
+      "end_seconds": 63,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "AJ Dybantsa on the Boston crowd showing him love during his homecoming: I saw a lot of fours in the crowd, which says a lot because Boston is a super die-hard Celtics fan base. It means a lot.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa reflects on the support he received from Boston fans during his return to the city.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "01:07",
+      "summary_phrase": "AJ Dybantsa on pursuing professional dreams regardless of the field",
+      "names_mentioned": [],
+      "excerpt": "go perfect your craft and any dream is possible. Don't let anybody say you can't dream too big.",
+      "quote": "Anything is possible. If it's basketball, if it's nursing, if it's being a dentist, go focus on your craft, go perfect your craft and any dream is possible. Don't let anybody say you can't dream too big.",
+      "text_blocks": [],
+      "start_seconds": 67,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "AJ Dybantsa shares some life advice: Go focus on your craft, go perfect your craft and any dream is possible. Don't let anybody say you can't dream too big.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa offers advice to fans about pursuing their professional dreams and perfecting their craft.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "01:26",
+      "summary_phrase": "AJ Dybantsa on the challenges of playing against a well-coached team",
+      "names_mentioned": [],
+      "excerpt": "it's a tough team, a tough team to stay alive. They're always well-coached no matter who it is.",
+      "quote": "It's a tough team, a tough team to stay alive. They're always well-coached no matter who it is. They get you defensively and they run a lot of actions off-ball. Keep showing your toes, and that's been the way that it has been for years. Just a tough team to play against.",
+      "text_blocks": [],
+      "start_seconds": 86,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "AJ Dybantsa on facing a well-coached team: They get you defensively and they run a lot of actions off-ball. Keep showing your toes, and that's been the way that it has been for years.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "AJ Dybantsa describes the challenges of playing against a well-coached team that runs complex off-ball actions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "02:15",
+      "summary_phrase": "AJ Dybantsa on the late-game defensive sequence and turnover",
+      "names_mentioned": [
+        "Jayson Tatum",
+        "Mike Conley"
+      ],
+      "excerpt": "Jayson Tatum kind of lost the ball on a rebound. I would say it's bad luck.",
+      "quote": "Jayson Tatum kind of lost the ball on a rebound. I would say it's bad luck and then Trey had to save it and I got it. Mike Conley was right behind me, I didn't see him. It was kind of wrong place at the wrong time. You can say if he secured the rebound, yeah we wouldn't be in that position, but stuff happens.",
+      "text_blocks": [],
+      "start_seconds": 135,
+      "end_seconds": 160,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "AJ Dybantsa breaks down the late game turnover: It was kind of wrong place at the wrong time. You can say if he secured the rebound we wouldn't be in that position, but stuff happens.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum",
+          "Trey Murphy III",
+          "Mike Conley"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa explains a specific late-game turnover involving Jayson Tatum and Mike Conley.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "03:00",
+      "summary_phrase": "AJ Dybantsa on his post-game conversation with Jason Kidd",
+      "names_mentioned": [
+        "Jason Kidd"
+      ],
+      "excerpt": "He told me welcome home. He didn't play last game, just welcome home. Super proud of me.",
+      "quote": "He told me welcome home. He didn't play last game, just welcome home. Super proud of me. He's known me for a while.",
+      "text_blocks": [],
+      "start_seconds": 180,
+      "end_seconds": 189,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "AJ Dybantsa on his postgame chat with Jason Kidd: He told me welcome home. He is super proud of me. He has known me for a while.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jason Kidd"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa shares what Jason Kidd said to him during their post-game conversation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "03:13",
+      "summary_phrase": "AJ Dybantsa on the impact of defensive pressure and coaching",
+      "names_mentioned": [],
+      "excerpt": "getting us to do a lot more defensively, asking for defense from everybody from top to bottom.",
+      "quote": "Getting us to do a lot more defensively, asking for defense from everybody from top to bottom. Just trying to set that foundation. If you see, I was pressuring right off the half court today. He told me I should be taking a big step defensively, not picking up guys at the three-point line, just picking up guys at half court, using my length, trying to get deflections.",
+      "text_blocks": [],
+      "start_seconds": 193,
+      "end_seconds": 215,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "AJ Dybantsa on his defensive assignment: He told me I should be taking a big step defensively, not picking up guys at the three-point line, just picking up guys at half court, using my length, trying to get deflections.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "AJ Dybantsa details the defensive adjustments and expectations set by his coach for his individual performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "SYWO7SOccB0",
+  "url": "https://www.youtube.com/watch?v=SYWO7SOccB0",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-17T04:06:48Z",
+  "duration_seconds": 215,
+  "processed_at": "2026-12-17T04:55:34Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,111 @@
+{
+  "video_title": "Devin Booker Postgame Media Availability | 12-16-26",
+  "speakers_seen": [
+    "Devin Booker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Devin Booker",
+      "timestamp": "00:45",
+      "summary_phrase": "Devin Booker on integrating rookie Zylan Cheatham into the rotation",
+      "names_mentioned": [
+        "Zylan Cheatham"
+      ],
+      "excerpt": "He is getting his feet underneath him. We are still trying to get him up to speed.",
+      "quote": "He is getting his feet underneath him. We are still trying to get him up to speed as far as the plays going, but we are just trying to gear him up to just play basketball. He has the instincts, he knows what to do out there. So, we are just trying to make everything easier for him from a communication standpoint, play calls, and names of plays.",
+      "text_blocks": [],
+      "start_seconds": 45,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Booker on integrating rookie Zylan Cheatham into the rotation: He is getting his feet underneath him and we are just trying to make everything easier for him from a communication standpoint.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zylan Cheatham"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Devin Booker discusses the process of integrating rookie Zylan Cheatham into the team rotation.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Devin Booker",
+      "timestamp": "01:16",
+      "summary_phrase": "Devin Booker on defensive lapses and rebounding issues",
+      "names_mentioned": [],
+      "excerpt": "We were reverting back to letting them get second chance points and offensive rebounds.",
+      "quote": "I think early, we were reverting back to letting them get second chance points and offensive rebounds. But once we took care of that, it is night and day what we can do offensively and securing the rebound.",
+      "text_blocks": [],
+      "start_seconds": 76,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Devin Booker on the Suns defensive struggles: We were reverting back to letting them get second chance points and offensive rebounds. Once we took care of that it is night and day what we can do.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker reflects on the team's defensive rebounding performance during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Devin Booker",
+      "timestamp": "01:43",
+      "summary_phrase": "Devin Booker on his roots in West Michigan",
+      "names_mentioned": [],
+      "excerpt": "I have to reiterate I am from West Michigan, I am from Grand Rapids.",
+      "quote": "A lot of people, because I wear the Tigers hat a lot, think I am from Detroit, but I have to reiterate I am from West Michigan, I am from Grand Rapids. And to my family and friends that drove over two and a half hours, been supporting me for ten plus years, it means a lot.",
+      "text_blocks": [],
+      "start_seconds": 103,
+      "end_seconds": 125,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 5,
+      "social_post": "Devin Booker wants to set the record straight on his roots: A lot of people think I am from Detroit because I wear the Tigers hat, but I have to reiterate I am from West Michigan, I am from Grand Rapids.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker clarifies his hometown roots in West Michigan and acknowledges the support of his family and friends.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "UqmcJr7p3E8",
+  "url": "https://www.youtube.com/watch?v=UqmcJr7p3E8",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-17T04:22:07Z",
+  "duration_seconds": 126,
+  "processed_at": "2026-12-17T04:54:33Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

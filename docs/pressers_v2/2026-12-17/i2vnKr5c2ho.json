@@ -1,0 +1,135 @@
+{
+  "video_title": "Will Hardy talks on reintegrating injured players, understanding what we can control vs. Chicago",
+  "speakers_seen": [
+    "Will Hardy"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Will Hardy",
+      "timestamp": "01:52",
+      "summary_phrase": "Will Hardy on Utah's defensive struggles and lack of physical play",
+      "names_mentioned": [],
+      "excerpt": "we're not doing a very good job of connecting into the ball, not being physical",
+      "quote": "We're not doing a very good job of connecting into the ball, not being physical at the point of attack, to spread out on the weak side. We need to continue to maintain our defensive priorities. The connectivity of the group, especially on the weak side, needs to take a step back forward.",
+      "verbatim_original_language": "",
+      "start_seconds": 112,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Will Hardy says the Jazz are struggling with defensive connectivity and point of attack physicality. He notes the team needs to get back to their defensive priorities to improve.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy discusses the team's defensive struggles and the need for better physical play at the point of attack.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Will Hardy",
+      "timestamp": "02:58",
+      "summary_phrase": "Will Hardy emphasizes the need for urgency in every NBA possession",
+      "names_mentioned": [],
+      "excerpt": "This is the best basketball league in the world and it can be very unforgiving",
+      "quote": "There's an urgency necessary every night, every possession. This is the best basketball league in the world and it can be very unforgiving if you don't come with the appropriate urgency. And then I think continuing to build our resilience in a game of when it's not going our way, the team moving towards each other and not separating.",
+      "verbatim_original_language": "",
+      "start_seconds": 178,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Will Hardy on the state of the Jazz: This is the best basketball league in the world and it can be very unforgiving if you do not come with the appropriate urgency.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy emphasizes the importance of maintaining urgency and resilience during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Will Hardy",
+      "timestamp": "04:54",
+      "summary_phrase": "Will Hardy discusses the challenges of integrating new lineups and players",
+      "names_mentioned": [],
+      "excerpt": "there's some clunkiness there. It's some new lineups. It's everybody has a little bit of a different skill set.",
+      "quote": "There's some clunkiness there. It's some new lineups. It's everybody has a little bit of a different skill set. I think we are feeling some things that you may normally feel at the very beginning of a year. The other teams might be feeling those things at the same time and so it may hide them a little bit more. Right now we're playing against groups that have been playing together all year and have a little bit more of a rhythm to them.",
+      "verbatim_original_language": "",
+      "start_seconds": 294,
+      "end_seconds": 326,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Will Hardy admits there is some clunkiness with the current Jazz lineups. He notes they are feeling things you normally feel at the start of a year while playing against teams that already have a rhythm.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Will Hardy explains the challenges of integrating new lineups and the resulting lack of rhythm compared to opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Will Hardy",
+      "timestamp": "06:15",
+      "summary_phrase": "Will Hardy on the team's high care factor and accountability",
+      "names_mentioned": [],
+      "excerpt": "This is a team that has a really high care factor. They're just disappointed in themselves",
+      "quote": "This is a team that has a really high care factor. They're just disappointed in themselves when they play poorly. They're disappointed when they let each other down. And so again, it's about understanding the elements that we can control. This game counts for one. It will be loud and everybody will act like the sky is falling and it's not.",
+      "verbatim_original_language": "",
+      "start_seconds": 375,
+      "end_seconds": 398,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Will Hardy on the Jazz locker room: This is a team that has a really high care factor. They are disappointed in themselves when they play poorly and when they let each other down.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy comments on the team's accountability and their ability to stay focused despite external reactions to game results.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "i2vnKr5c2ho",
+  "url": "https://www.youtube.com/watch?v=i2vnKr5c2ho",
+  "channel_team": "Utah Jazz",
+  "published": "2026-12-17T04:16:34Z",
+  "duration_seconds": 601,
+  "processed_at": "2026-12-17T04:54:53Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

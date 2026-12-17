@@ -1,0 +1,258 @@
+{
+  "video_title": "Coach Daigneault on Energy on Both Ends of the Floor | Postgame Media | December 16, 2026",
+  "speakers_seen": [
+    "Mark Daigneault"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mark Daigneault",
+      "timestamp": "00:13",
+      "summary_phrase": "Mark Daigneault on defensive focus and offensive variance",
+      "names_mentioned": [],
+      "excerpt": "we got to the rim we didn't really turn it over and we got stops",
+      "quote": "Good energy, especially defensively. We shot 22% from three, we missed some free throws. It was one of those nights that you can't really rely on the offense in terms of the variance. But we got to the rim, we didn't really turn it over and we got stops, and that's a good recipe. It was good focus by the team. That's a team that's got firepower obviously at the top of their roster, and I thought we did a nice job keeping those guys in check.",
+      "verbatim_original_language": "",
+      "start_seconds": 13,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on the Thunder win despite shooting 22 percent from three: It was one of those nights you cannot rely on the offense, but we got to the rim and got stops. That is a good recipe.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault discusses the team's defensive performance and offensive struggles after a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mark Daigneault",
+      "timestamp": "00:54",
+      "summary_phrase": "Mark Daigneault on team defensive consistency and stops",
+      "names_mentioned": [],
+      "excerpt": "you can't play unsustainable defense and put runs on like that",
+      "quote": "We had some good stretches of the game tonight. I think it goes back to stops. You look at any run of 13-0 or 10-2 or whatever, and there's usually good defense mixed in there. You can't play unsustainable defense and put runs on like that. We got a nice little reset a few games ago on that end of the floor and continued that focus tonight and played really well for 48 minutes on that end of the floor.",
+      "verbatim_original_language": "",
+      "start_seconds": 54,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Mark Daigneault says the Thunder had a nice reset on the defensive end a few games ago and continued that focus tonight to play well for 48 minutes.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault explains the importance of defensive consistency and stops in generating scoring runs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mark Daigneault",
+      "timestamp": "01:33",
+      "summary_phrase": "Mark Daigneault on player development and G League experience",
+      "names_mentioned": [],
+      "excerpt": "the role that he's in and the position that he's in is tough",
+      "quote": "I was happy for him. He played well. He's a really good kid, he's a hard worker, and the role that he's in and the position that he's in is tough. It's tough to come to a team mid-season and play a narrow role in terms of minutes where you don't get to play through things. I think the blue times really helped him to be honest with you, just to let him breathe a little bit out there and play through some mistakes and play longer minutes. I think that's a valuable tool for us that we'll continue to use with him and everybody else.",
+      "verbatim_original_language": "",
+      "start_seconds": 93,
+      "end_seconds": 134,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on the value of G League assignments for young players: It is tough to come to a team mid-season and play a narrow role. The blue times really helped him to let him breathe and play through some mistakes.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault discusses the development of a player and the value of G League experience for mid-season additions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mark Daigneault",
+      "timestamp": "02:26",
+      "summary_phrase": "Mark Daigneault on player anticipation and pick-and-roll skills",
+      "names_mentioned": [],
+      "excerpt": "he's a great anticipatory player on both ends of the floor",
+      "quote": "He's a great anticipatory player on both ends of the floor. He sees things happen, he's going to anticipate what's going to happen before it does. And offensively, he's got great pick-and-roll feel, and he's got passing out of those, but he also scores out of those as we've seen. He's only 15, 20 games into his NBA career. He's probably not all the way there physically just because of what he's been through and then we've thrown him right in these games when he came back from his last setback. So, we think there's some runway there for him as well.",
+      "verbatim_original_language": "",
+      "start_seconds": 146,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Mark Daigneault on his young prospect: He is a great anticipatory player on both ends. He is only 15 to 20 games into his NBA career and is not all the way there physically yet, so we think there is some runway there for him.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault evaluates a young player's pick-and-roll skills and physical development early in his NBA career.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mark Daigneault",
+      "timestamp": "03:21",
+      "summary_phrase": "Mark Daigneault on player adjustment and post-up development",
+      "names_mentioned": [
+        "Sabonis"
+      ],
+      "excerpt": "he calibrated the Sabonis tonight I thought early Sabonis kind of got to his body",
+      "quote": "I thought he calibrated the Sabonis tonight. I thought early Sabonis kind of got to his body and got to his left hand, and he did a nice job of adjusting in the game, which is a skill in and of itself. And then the post-up stuff, early on in the season the ball was getting jarred from him on a lot of his catches, not only in the post but when we throw it to him like at the elbows, and he's gotten stronger securing it. We've talked a little bit about having some awareness of him on some of those random post-ups, but I think the amount that we threw it in tonight, that's the guys making that decision and I think that's pretty indicative that his teammates think he's pretty good.",
+      "verbatim_original_language": "",
+      "start_seconds": 201,
+      "end_seconds": 253,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on his player's development against Sabonis: He did a nice job of adjusting in the game, which is a skill in and of itself. He has gotten stronger securing the ball in the post.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Domantas Sabonis"
+        ],
+        "teams": [
+          "OKC",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault discusses a player's defensive adjustments against Domantas Sabonis and his improvement in securing the ball in the post.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mark Daigneault",
+      "timestamp": "04:33",
+      "summary_phrase": "Mark Daigneault on team reliance and offensive load distribution",
+      "names_mentioned": [
+        "AJ",
+        "Jared",
+        "Bennett",
+        "Shai"
+      ],
+      "excerpt": "we don't want to be a team that is overly reliant on one guy out there",
+      "quote": "AJ's built his base up and needs to continue to. He's another guy, he's 120 games into his career, so he doesn't have a ton of experience. He's still a young person, and so physically he'll evolve over time and be able to handle the load on both ends better and better. But yeah, I mean we don't want to be a team that is overly reliant on one guy out there, and I think Tope obviously takes pressure off those guys in terms of initiating, but Jared takes pressure in terms of creation, Bennett takes pressure off Shai. So, that's one of the strengths of the team right now is I think we can keep two to maybe three of those guys on the court at a time and spread the offensive load out a little bit.",
+      "verbatim_original_language": "",
+      "start_seconds": 273,
+      "end_seconds": 326,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on the Thunder offensive philosophy: We do not want to be a team that is overly reliant on one guy. One of the strengths of the team is that we can keep two to three creators on the court and spread the load out.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault discusses the team's strategy of distributing the offensive load across multiple players to avoid over-reliance on one individual.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mark Daigneault",
+      "timestamp": "05:35",
+      "summary_phrase": "Mark Daigneault on screening and defensive dilemmas",
+      "names_mentioned": [
+        "Jared",
+        "AJ"
+      ],
+      "excerpt": "he gets denied a lot and he gets like hawked up the floor by a lot of matchups",
+      "quote": "He's always been willing. He's got to have somebody to screen for that's a threat, and I think that kind of ties into the conversation of the secondary creation out there. You can screen for Jared and he's live, screen for AJ and he's live. And he gets denied a lot and he gets like hawked up the floor by a lot of matchups, and that takes a lot of energy out of him when he has to fight that pressure to get the ball, fight the pressure, you know, even when he's got the ball, getting it over half court. And so using him as a screener puts the defense in an immediate dilemma where they either have to switch a weaker matchup on to him or they have to navigate that initial screen and he's always been really good at it.",
+      "verbatim_original_language": "",
+      "start_seconds": 335,
+      "end_seconds": 390,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault explains the tactical benefit of using a star as a screener: It puts the defense in an immediate dilemma where they either have to switch a weaker matchup on to him or navigate the screen.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault explains the tactical benefits of using a player as a screener to create defensive dilemmas for the opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Mark Daigneault",
+      "timestamp": "06:46",
+      "summary_phrase": "Mark Daigneault on mental toughness and shot-making",
+      "names_mentioned": [],
+      "excerpt": "it takes mental toughness to be able to control what you can control",
+      "quote": "It was a little bit of a slog and some of that was our shot-making. We didn't make a lot of shots in the first half and that can be a rhythm killer. And it takes mental toughness to be able to control what you can control and grind into the game a little bit. I thought we did that at the end of the first half. And I thought it was stops, you know, like it was tied at 46 or 47 and then we opened up the lead down the stretch and I think it's because we were stacking stops together and that's the end of the floor that tends to be lower variance and more controllable.",
+      "verbatim_original_language": "",
+      "start_seconds": 406,
+      "end_seconds": 450,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on overcoming a poor shooting night: It was a bit of a slog and that can be a rhythm killer. It takes mental toughness to control what you can control and grind into the game.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault reflects on the team's mental toughness and ability to maintain defensive focus despite poor shooting in the first half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "LMWx8QqPpr4",
+  "url": "https://www.youtube.com/watch?v=LMWx8QqPpr4",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-17T04:39:59Z",
+  "duration_seconds": 450,
+  "processed_at": "2026-12-17T04:53:59Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

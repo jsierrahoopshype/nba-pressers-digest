@@ -1,0 +1,526 @@
+{
+  "video_title": "Full Mavericks Postgame | Dusty May, Cooper Flagg & Naji Marshall | Dec. 16, 2026",
+  "speakers_seen": [
+    "Dusty May",
+    "Cooper Flagg",
+    "Naji Marshall"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:48",
+      "summary_phrase": "Dusty May on Cooper Flagg's decision-making and court awareness",
+      "names_mentioned": [
+        "Cooper Flagg",
+        "Naji Marshall"
+      ],
+      "excerpt": "Cooper Flagg is able to make decisions on the fly, even when he gets stuck sometimes.",
+      "quote": "Cooper Flagg is able to make decisions on the fly, even when he gets stuck sometimes, and because of his athleticism and his overall court awareness, he finds Naji Marshall in the short corner late clock. Those are back-breaking plays for the defense because they have done such a good job forcing us into a tight space, and the teams that can finish the shot clock like that usually put themselves in a position to win.",
+      "text_blocks": [],
+      "start_seconds": 48,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May on Cooper Flagg's late clock playmaking: Those are back-breaking plays for the defense because they have done such a good job forcing us into a tight space",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg",
+          "Naji Marshall"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Dusty May explains how Cooper Flagg's court awareness allows him to find Naji Marshall for key late-clock plays.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "nJ_7Gscv1Ws",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "01:23",
+      "summary_phrase": "Dusty May on Kyrie Irving's injury status",
+      "names_mentioned": [
+        "Kyrie Irving"
+      ],
+      "excerpt": "It tightened up on him and we're going to be very, very cautious with it.",
+      "quote": "It tightened up on him and we're going to be very, very cautious with it.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 10,
+      "social_score": 3,
+      "social_post": "Dusty May says Kyrie Irving's injury tightened up on him and the team is going to be very cautious with his status",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Head coach Dusty May provides an update on Kyrie Irving's injury status following the game.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "nJ_7Gscv1Ws",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "03:37",
+      "summary_phrase": "Dusty May on Naji Marshall's performance",
+      "names_mentioned": [
+        "Naji Marshall"
+      ],
+      "excerpt": "Naji Marshall's performance was unbelievable, defensively, offensively, loose basketballs, he got to the line eight times.",
+      "quote": "Naji Marshall's performance was unbelievable, defensively, offensively, loose basketballs, he got to the line eight times himself. Like I said, those late shot-clock possessions, he had a couple of daggers late, but overall just his overall floor game, and when you look at a lot of our big wins this year on the road, he's been a major part of it, and he did it again tonight.",
+      "text_blocks": [],
+      "start_seconds": 217,
+      "end_seconds": 243,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May on Naji Marshall's performance: He had a couple of daggers late but overall just his overall floor game and when you look at a lot of our big wins this year on the road he's been a major part of it",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Naji Marshall"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Head coach Dusty May praises Naji Marshall for his all-around performance and impact on the team's road wins.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "nJ_7Gscv1Ws",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "04:25",
+      "summary_phrase": "Dusty May on Cooper Flagg's historical significance",
+      "names_mentioned": [
+        "Cooper Flagg",
+        "LeBron James"
+      ],
+      "excerpt": "I've said repeatedly how impressive Cooper Flagg is for a 19-year-old, not even the performances.",
+      "quote": "I've said repeatedly how impressive Cooper Flagg is for a 19-year-old, not even the performances, and to be shucked in with LeBron James as far as these accolades and historical numbers, but just the way he carries himself and how great of a teammate he is, how enjoyable he is to be around every single day. His family and his circle have done a great job with him as a human being, and he deserves all this.",
+      "text_blocks": [],
+      "start_seconds": 265,
+      "end_seconds": 295,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Dusty May on Cooper Flagg being mentioned alongside LeBron James: It is not even the performances but just the way he carries himself and how great of a teammate he is",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg",
+          "LeBron James"
+        ],
+        "teams": [
+          "DAL",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Head coach Dusty May discusses Cooper Flagg's maturity and historical comparisons to LeBron James.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "nJ_7Gscv1Ws",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cooper Flagg",
+      "timestamp": "09:51",
+      "summary_phrase": "Cooper Flagg on facing LeBron James",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "He's one of, if not the greatest player of all time, so conversations with his name is cool.",
+      "quote": "He's one of, if not the greatest player of all time, so conversations with his name is cool, and it's something that I don't take for granted.",
+      "text_blocks": [],
+      "start_seconds": 591,
+      "end_seconds": 601,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Cooper Flagg on being compared to LeBron James: He is one of if not the greatest player of all time so conversations with his name is cool and it is something that I do not take for granted",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LeBron James"
+        ],
+        "teams": [
+          "DAL",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg reflects on being mentioned in the same conversation as LeBron James.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "TcGA2pSBfdw",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Cooper Flagg",
+      "timestamp": "10:19",
+      "summary_phrase": "Cooper Flagg on handling late-game pressure",
+      "names_mentioned": [],
+      "excerpt": "Using my gravity, they were kind of sending the double late, so just getting our spacing.",
+      "quote": "Using my gravity, they were kind of sending the double late, so just getting our spacing, getting guys in the right spots, and you know it's a handle the pressure and get good looks out of it. I thought we did a pretty good job down the stretch and we were able to close it up.",
+      "text_blocks": [],
+      "start_seconds": 619,
+      "end_seconds": 641,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on closing out games: Using my gravity they were kind of sending the double late so just getting our spacing and getting guys in the right spots",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg describes how he handled late-game defensive pressure and spacing.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "TcGA2pSBfdw",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Cooper Flagg",
+      "timestamp": "11:42",
+      "summary_phrase": "Cooper Flagg on his early career expectations",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "I think at 13 I didn't really have a clear understanding of what I was capable of.",
+      "quote": "I think at 13 I didn't really have a clear understanding of what I was capable of or where I could get to. I was just working hard every single day and believing in myself, but I never really thought it was a true reality. It was still just a dream, so it would be pretty cool to be able to say that.",
+      "text_blocks": [],
+      "start_seconds": 702,
+      "end_seconds": 726,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Cooper Flagg on his journey to the NBA: At 13 I did not really have a clear understanding of what I was capable of or where I could get to. It was still just a dream",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg reflects on his early career aspirations and his journey to the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "TcGA2pSBfdw",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Cooper Flagg",
+      "timestamp": "12:24",
+      "summary_phrase": "Cooper Flagg on maintaining team standards",
+      "names_mentioned": [],
+      "excerpt": "No matter who it is, I think just keeping the standard the same.",
+      "quote": "No matter who it is, I think just keeping the standard the same and trying to come out with the same fire, the same toughness, and physicality, and holding our level up to the standard that we set, no matter who the opponent is, and just competing every single night.",
+      "text_blocks": [],
+      "start_seconds": 744,
+      "end_seconds": 763,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on team consistency: No matter who it is I think just keeping the standard the same and trying to come out with the same fire and toughness",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg discusses the importance of maintaining team standards and competitive intensity every night.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "TcGA2pSBfdw",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Cooper Flagg",
+      "timestamp": "13:00",
+      "summary_phrase": "Cooper Flagg on maintaining his physical health",
+      "names_mentioned": [],
+      "excerpt": "Sticking to my routine, being comfortable with what I do and recovering.",
+      "quote": "Sticking to my routine, being comfortable with what I do and recovering and getting my body in a good spot to be ready every single night, and trying to be a real professional. Obviously, some of these injuries guys can't control, things are going to happen and guys are going to go out, so God willing I haven't been fortunate to not have any injuries.",
+      "text_blocks": [],
+      "start_seconds": 780,
+      "end_seconds": 805,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on staying healthy: Sticking to my routine and being comfortable with what I do and recovering and getting my body in a good spot to be ready every single night",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Cooper Flagg explains his routine for physical health and recovery to remain available for games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Cooper Flagg",
+      "timestamp": "16:12",
+      "summary_phrase": "Cooper Flagg on his relationship with Danny Wolf",
+      "names_mentioned": [
+        "Danny Wolf"
+      ],
+      "excerpt": "Danny Wolf and I have gotten really close, he's one of my good friends.",
+      "quote": "Danny Wolf and I have gotten really close, he's one of my good friends, so he actually came out to Maine this summer and was working out, and Danny can shoot it. It's not really a huge surprise, he's doing that at a super high level right now, knocking down shots and doing a little bit of everything.",
+      "text_blocks": [],
+      "start_seconds": 972,
+      "end_seconds": 994,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on teammate Danny Wolf: Danny Wolf and I have gotten really close and he actually came out to Maine this summer and was working out",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Danny Wolf"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cooper Flagg discusses his close friendship with teammate Danny Wolf and his shooting ability.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "TcGA2pSBfdw",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Naji Marshall",
+      "timestamp": "18:07",
+      "summary_phrase": "Naji Marshall on his career-high performance",
+      "names_mentioned": [],
+      "excerpt": "I'm just trusting my work tonight, I don't know where I was at mentally.",
+      "quote": "I'm just trusting my work tonight, I don't know where I was at mentally, but just feel like the old Naji. That's what I expect out of myself. It feels good, and I have my teammates, the rough season, haven't given up on me, they still trust me, and hopefully I can just carry this on to the next game.",
+      "text_blocks": [],
+      "start_seconds": 1087,
+      "end_seconds": 1110,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Naji Marshall after his big night: I am just trusting my work tonight I do not know where I was at mentally but just feel like the old Naji",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Naji Marshall reflects on his performance and the support he has received from his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "J9GMJqz2Cg8",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Naji Marshall",
+      "timestamp": "20:06",
+      "summary_phrase": "Naji Marshall on Cooper Flagg's development",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "Every game he gets better and now it just proves to the pudding.",
+      "quote": "Every game he gets better and now it just proves to the pudding. Guy does something amazing every game, and I'm just proud of him, and like I've told you before, I just hope that I have to continue to be right next to him as he just creates history.",
+      "text_blocks": [],
+      "start_seconds": 1206,
+      "end_seconds": 1225,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Naji Marshall on Cooper Flagg: Every game he gets better and now it just proves to the pudding. I just hope that I have to continue to be right next to him as he just creates history",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Naji Marshall praises Cooper Flagg's development and his historical impact as a rookie.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "J9GMJqz2Cg8",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Naji Marshall",
+      "timestamp": "20:39",
+      "summary_phrase": "Naji Marshall on Cooper Flagg's impact as a rookie",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "He's just a dog, man. Every game he finds a way to contribute.",
+      "quote": "He's just a dog, man. Every game he finds a way to contribute, every game he learns something new and gets better at it. I think he's just getting better and better as the season goes on, and just those different experience like starting the night, a player may not be out or just coming off the bench, I think it's good for him and his development.",
+      "text_blocks": [],
+      "start_seconds": 1239,
+      "end_seconds": 1265,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Naji Marshall on Cooper Flagg: He is just a dog man. Every game he finds a way to contribute and every game he learns something new and gets better at it",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Naji Marshall discusses Cooper Flagg's growth and ability to contribute in different roles.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "J9GMJqz2Cg8",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Naji Marshall",
+      "timestamp": "22:24",
+      "summary_phrase": "Naji Marshall on facing LeBron James",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "LeBron James is a GOAT, bro, but this is my seventh year in the NBA.",
+      "quote": "LeBron James is a GOAT, bro, but this is my seventh year in the NBA, I've played him 30 plus times, I'm just trying to get a win. But all respect to LeBron, what he's done for the game, who he is, he's a GOAT, man. Of course, but now I'm trying to get a W tomorrow.",
+      "text_blocks": [],
+      "start_seconds": 1344,
+      "end_seconds": 1366,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Naji Marshall on facing LeBron James: LeBron James is a GOAT bro but this is my seventh year in the NBA I have played him 30 plus times I am just trying to get a win",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LeBron James"
+        ],
+        "teams": [
+          "DAL",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Naji Marshall shares his respect for LeBron James while focusing on the upcoming game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "J9GMJqz2Cg8",
+        "rank": 5
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "w46zCNfCaks",
+  "url": "https://www.youtube.com/watch?v=w46zCNfCaks",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-17T04:27:24Z",
+  "duration_seconds": 1385,
+  "processed_at": "2026-12-17T04:54:24Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

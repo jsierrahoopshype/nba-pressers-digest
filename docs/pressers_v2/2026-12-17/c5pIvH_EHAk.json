@@ -1,0 +1,176 @@
+{
+  "video_title": "Cam Spencer Press Conference | Grizzlies vs. Heat",
+  "speakers_seen": [
+    "Cam Spencer",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cam Spencer",
+      "timestamp": "00:16",
+      "summary_phrase": "Cam Spencer on the Grizzlies' team chemistry and growth",
+      "names_mentioned": [],
+      "excerpt": "I think we've just been really connected on both sides of the ball.",
+      "quote": "I think we've just been really connected on both sides of the ball. Even when things aren't going our way, I feel like we've responded well to the adversity that we've faced, and credit to the coaching staff for always getting us on the same page. I think we have a really good feel for when we're playing the way we want to play and then when we're not, we know what we need to fix pretty quickly, and I think tonight from the first half to the second half is a great example of that.",
+      "verbatim_original_language": "",
+      "start_seconds": 16,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cam Spencer on the Grizzlies' recent growth: We have a really good feel for when we are playing the way we want to play and when we are not, we know what we need to fix pretty quickly.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Cam Spencer discusses the team's ability to stay connected and respond to adversity during the game against the Heat.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cam Spencer",
+      "timestamp": "01:03",
+      "summary_phrase": "Cam Spencer on balancing competitive fire and focus",
+      "names_mentioned": [],
+      "excerpt": "I try to play with passion and that fire I always have from a young age.",
+      "quote": "I try to play with passion and that fire I always have from a young age, and I feel like that just elevates my level of focus. There are times where it might get me in trouble a little bit, maybe losing the focus for half a second, but I always feel like it's made me a better player. So definitely have the balance of just playing with that energy and adrenaline, but being able to channel it in the right way for the team to help us win.",
+      "verbatim_original_language": "",
+      "start_seconds": 63,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Cam Spencer on his playing style: I try to play with passion and that fire I always have from a young age. There are times where it might get me in trouble a little bit, but I always feel like it has made me a better player.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cam Spencer explains how he manages his competitive energy and focus during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cam Spencer",
+      "timestamp": "01:42",
+      "summary_phrase": "Cam Spencer on the Grizzlies' fourth-quarter growth and experience",
+      "names_mentioned": [],
+      "excerpt": "I feel like the more reps we get in those situations, the better we've gotten throughout the year.",
+      "quote": "I feel like the more reps we get in those situations, the better we've gotten throughout the year. Credit to all the players top to bottom, but also to the staff for again getting us on the same page and making sure we're organized down the stretch of games. I feel like I've seen we've seen a lot of growth from game one to whatever it is game 28 now in the fourth quarter and down the stretch, so credit to everybody for getting the job done.",
+      "verbatim_original_language": "",
+      "start_seconds": 102,
+      "end_seconds": 135,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cam Spencer says the Grizzlies have shown significant growth in fourth quarter execution: I feel like I have seen a lot of growth from game one to whatever it is game 28 now in the fourth quarter and down the stretch.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Cam Spencer reflects on the team's improvement in executing during the fourth quarter throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cam Spencer",
+      "timestamp": "02:30",
+      "summary_phrase": "Cam Spencer on his routine of standing with the bench",
+      "names_mentioned": [
+        "Ty"
+      ],
+      "excerpt": "I love the bench mob, man. Those are my guys.",
+      "quote": "I love the bench mob, man. Those are my guys. I'd say when Ty is back, I typically come off the bench, so just from a routine standpoint, that's just where I stand and I obviously like to get some more shots up as much as I can before the game. So just got to stay over there and dap my teammates up, but I love the bench mob for sure.",
+      "verbatim_original_language": "",
+      "start_seconds": 150,
+      "end_seconds": 177,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Cam Spencer on his pregame routine and connection with his teammates: I love the bench mob, man. Those are my guys. I just got to stay over there and dap my teammates up, but I love the bench mob for sure.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ty"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cam Spencer explains his pre-game routine of standing with the bench players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cam Spencer",
+      "timestamp": "03:16",
+      "summary_phrase": "Cam Spencer on Chris Murray playing through injury",
+      "names_mentioned": [
+        "Chris Murray"
+      ],
+      "excerpt": "I think it motivates the rest of the team to obviously see if he's playing through something.",
+      "quote": "I think it motivates the rest of the team to obviously see if he's playing through something. It makes you want to play hard for him. If he's going to lay his put his body on the line for the team and the organization, I think that is contagious for the other guys. So credit to him, he plays his butt off. It's been great for us all year, especially on the defensive end, he's incredible, so big fan of Chris Murray.",
+      "verbatim_original_language": "",
+      "start_seconds": 196,
+      "end_seconds": 226,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Cam Spencer on Chris Murray playing through injury: If he is going to put his body on the line for the team and the organization, I think that is contagious for the other guys. Big fan of Chris Murray.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chris Murray"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Cam Spencer praises Chris Murray for his defensive effort and willingness to play through an injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "c5pIvH_EHAk",
+  "url": "https://www.youtube.com/watch?v=c5pIvH_EHAk",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-17T04:25:46Z",
+  "duration_seconds": 226,
+  "processed_at": "2026-12-17T04:54:13Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

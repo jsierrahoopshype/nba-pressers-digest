@@ -1,0 +1,352 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Post Game vs Spurs | December 16, 2026",
+  "speakers_seen": [
+    "Jakob Poeltl",
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:12",
+      "summary_phrase": "Raptors struggle with turnovers and transition defense against Spurs",
+      "names_mentioned": [
+        "Wembanyama"
+      ],
+      "excerpt": "We turned the ball over quite a bit tonight and those were also bad timing of those turnovers.",
+      "quote": "We turned the ball over quite a bit tonight and those were also bad timing of those turnovers. We had several of those in transition, several of those live-ball turnovers that really led to their transition. That's why they scored 22 points on those. We struggled with our rebounding tonight alongside with our shooting around the rim. Wembanyama with eight blocks, them as a team 11 blocks, they really changed the game and they turned us from going to the rim.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "The Raptors struggled with turnovers and transition defense against the Spurs tonight, giving up 22 points off live ball turnovers.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "The Raptors coach discusses the team's struggles with turnovers and transition defense during a post-game press conference against the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "mMH6WyNarJM",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:51",
+      "summary_phrase": "Wembanyama's defensive impact on the league",
+      "names_mentioned": [
+        "Wembanyama"
+      ],
+      "excerpt": "He is changing drastically for everybody, not just for our guys, for everybody in the league.",
+      "quote": "He is changing drastically for everybody, not just for our guys, for everybody in the league. He is changing shots, he is blocking shots, and their defense is such they are going to be super aggressive, try to blow up everything. Once the ball is going towards the rim, they just continue to build out, so it's not easy to find outlets there as well. Their defense when he is on the floor is constructed in such a way that they super protect the paint with his presence there.",
+      "text_blocks": [],
+      "start_seconds": 51,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Victor Wembanyama is changing the game for everyone in the league, not just us. His defensive presence and ability to protect the paint is unlike anything else.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "The Raptors coach describes the defensive impact Victor Wembanyama has on the entire league during a post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "mMH6WyNarJM",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:27",
+      "summary_phrase": "Decision to keep Scottie Barnes out after injury",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "RJ Barrett"
+      ],
+      "excerpt": "It was super scary to see him fall down like that and he was in a lot of pain.",
+      "quote": "It was super scary to see him fall down like that and he was in a lot of pain. He wanted to come back, that tells a lot what kind of competitor he is. It was ultimately my decision there at the end, having in mind how much time we got and also minute restriction for RJ and trying to get him there out of the game at the end. It was my decision not to risk tonight and to not put him back in the game.",
+      "text_blocks": [],
+      "start_seconds": 87,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "It was my decision to keep Scottie Barnes out after his fall. He wanted to come back, but I did not want to risk it tonight.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "The Raptors coach explains his decision to keep Scottie Barnes out of the game following an injury.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "mMH6WyNarJM",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:02",
+      "summary_phrase": "Raptors' ball pressure and rebounding challenges against Spurs",
+      "names_mentioned": [
+        "Wembanyama"
+      ],
+      "excerpt": "With their size, it's much easier for them to see the floor and it's much easier to play.",
+      "quote": "We made it hard on them. They also had 15 turnovers for our 20 points there. Just like with their size, it's much easier for them to see the floor and it's much easier to play over the top of defense. With certain lineups that we had over there, we were not super big, so they were able to take advantage in some of those situations. They were able to extend their shell out with their own pressure and the athleticism there.",
+      "text_blocks": [],
+      "start_seconds": 122,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "We made it hard on them, but their size allowed them to play over the top of our defense and take advantage of our smaller lineups.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "The Raptors coach analyzes the team's ball pressure and rebounding challenges against the Spurs' size.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "mMH6WyNarJM",
+        "rank": 4
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "03:21",
+      "summary_phrase": "Lack of team continuity due to injuries",
+      "names_mentioned": [
+        "Kelly Olynyk",
+        "RJ Barrett"
+      ],
+      "excerpt": "It's so hard to look in a sense because we did not have any continuity.",
+      "quote": "It's so hard to look in a sense because we did not have any continuity. Even tonight, look at Kelly Olynyk, he comes in, he plays a couple of games, finds the rhythm, we find something with him in the second unit, then he goes down. RJ missed three weeks. There are so many guys that we don't have any continuity, not with starters, not with the second unit. What needs to happen for us is to knock on wood to get some good health and with God's help, when we have good health, those things will be clicking for us.",
+      "text_blocks": [],
+      "start_seconds": 201,
+      "end_seconds": 240,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "It is hard to find rhythm when we have no continuity. Between Kelly Olynyk and RJ Barrett missing time, we just need to get healthy so things can start clicking.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kelly Olynyk",
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "The Raptors coach discusses the lack of team continuity caused by various player injuries throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "mMH6WyNarJM",
+        "rank": 6
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 6,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "04:33",
+      "summary_phrase": "Defending Wembanyama requires a collective team effort",
+      "names_mentioned": [
+        "Wembanyama"
+      ],
+      "excerpt": "Honestly, it's very similar to when you play other like elite players, like you just kind of have to.",
+      "quote": "Honestly, it's very similar to when you play other like elite players, like you just kind of have to put in the team effort to to stop them. It's usually not going to be one guy that can stop them and with him specifically, honestly, like just try to get him to settle, try to get him out the paint where like get him away from those like pick and roll lobs where like it's a like pretty much a 100% shot. So yeah, just trying to make it as hard as possible.",
+      "text_blocks": [],
+      "start_seconds": 273,
+      "end_seconds": 309,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jakob Poeltl on defending Wembanyama: You have to put in a team effort to stop him. It is not going to be one guy. You have to try to get him away from those pick and roll lobs.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl explains the team effort required to defend Victor Wembanyama during a post-game media availability.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "08RRelrqVpo",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "05:19",
+      "summary_phrase": "Poeltl's role in finding space when guards drive",
+      "names_mentioned": [
+        "Wembanyama"
+      ],
+      "excerpt": "For me personally, like I just try to like find open space when our guards are driving.",
+      "quote": "For me personally, like I just try to like find open space when our guards are driving and he's helping a lot. Obviously like he's a he's a presence there in the paint, so other teams try to like stretch it out a little bit more, have shooters out there. For me, like I'm not really going to be at the three-point line, so I try to find like space for floaters and stuff like that.",
+      "text_blocks": [],
+      "start_seconds": 319,
+      "end_seconds": 348,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jakob Poeltl on his role: I just try to find open space when our guards are driving and Wembanyama is helping in the paint.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "TOR",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl describes his role in finding open space on offense when playing against the defensive presence of Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "08RRelrqVpo",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "05:57",
+      "summary_phrase": "Adjusting to different matchups in the NBA",
+      "names_mentioned": [],
+      "excerpt": "I think every matchup is like a little bit different and you take a little bit of a.",
+      "quote": "I think every matchup is like a little bit different and you take a little bit of a different approach. Like you try to use your strengths and like try to attack like what whatever you think their their weaknesses are. So there's not like a one size fits all type of thing, you know. Like just you look at every matchup individually and you you try to figure out like how you can stop them as effectively as possible.",
+      "text_blocks": [],
+      "start_seconds": 357,
+      "end_seconds": 388,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jakob Poeltl on game planning: Every matchup is different. There is no one size fits all approach, you just look at every opponent individually and try to figure out how to stop them.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl discusses the importance of adjusting his approach to different individual matchups in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "08RRelrqVpo",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jakob Poeltl",
+      "timestamp": "06:37",
+      "summary_phrase": "Need for better defensive rebounding and team effort",
+      "names_mentioned": [],
+      "excerpt": "I think we we just we just all work really hard which works well on offense.",
+      "quote": "I think we we just we just all work really hard which works well on offense because you have individual guys flying in there. On defense, it's a little bit more of a controlled environment. You're more like trying to box out. I guess like on defense, if you if you give up an offensive rebound, it's automatically like a negative thing. If you're not getting an offensive rebound, it's more like okay, like it's like a wash, they were supposed to get the defensive rebound. So like I think it just it looks a little bit worse than it is. Obviously like defensive rebounding is something we got to clean up.",
+      "text_blocks": [],
+      "start_seconds": 397,
+      "end_seconds": 440,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jakob Poeltl admits the Raptors need to clean up their defensive rebounding: If you give up an offensive rebound, it is automatically a negative thing.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Jakob Poeltl addresses the need for the Raptors to improve their defensive rebounding efforts.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "08RRelrqVpo",
+        "rank": 4
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "Q7uQA4e-HPA",
+  "url": "https://www.youtube.com/watch?v=Q7uQA4e-HPA",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-17T04:12:49Z",
+  "duration_seconds": 456,
+  "processed_at": "2026-12-17T04:55:22Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

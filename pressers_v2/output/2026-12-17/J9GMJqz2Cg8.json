@@ -1,0 +1,180 @@
+{
+  "video_title": "Naji Marshall Postgame Interview | Dallas Mavericks at Brooklyn Nets",
+  "speakers_seen": [
+    "Naji Marshall"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Naji Marshall",
+      "timestamp": "00:06",
+      "summary_phrase": "Naji Marshall on his mindset during his 24-point performance",
+      "names_mentioned": [],
+      "excerpt": "Just trusting my work tonight. I don't know where I was at mentally, but just felt like the old Naji.",
+      "quote": "Just trusting my work tonight. I don't know where I was at mentally, but just felt like the old Naji. That's what I expect out of myself. It feels good. Glad my teammates, you know, the rough season, haven't given up on me yet. Still trust me, and hopefully I can just carry this on to the next game.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Naji Marshall on his 24 point night and finding his rhythm again: I just felt like the old Naji. That is what I expect out of myself.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Naji Marshall reflects on his 24-point performance and his mindset during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Naji Marshall",
+      "timestamp": "01:06",
+      "summary_phrase": "Naji Marshall on the importance of trusting his work",
+      "names_mentioned": [],
+      "excerpt": "Just have to trust your work, the work you put in. Here for a reason.",
+      "quote": "It's basketball. It's ups and downs, no matter who you are, how good you are. Just have to trust your work, the work you put in. Here for a reason, and it's going to be okay. Just got to grind it out. I think I did that tonight and just hopefully, like I said, I can just keep it going.",
+      "text_blocks": [],
+      "start_seconds": 66,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Naji Marshall on navigating the ups and downs of an NBA season: Just have to trust your work, the work you put in. Here for a reason, and it is going to be okay.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Naji Marshall discusses the importance of maintaining confidence and trusting his work through the ups and downs of an NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Naji Marshall",
+      "timestamp": "01:59",
+      "summary_phrase": "Naji Marshall on Dereck Lively II's development as a playmaker",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "I just remember when last year I asked him like, what's my favorite thing about him.",
+      "quote": "I just remember when last year I asked him like, what's my favorite thing about him and I kept saying how much he evolves and how much every game he gets better. It just proves to the pudding. Guy does something amazing every game. I'm just proud of him, and like I told you before, I just hope that I can continue to be right next to him as he just creates history.",
+      "text_blocks": [],
+      "start_seconds": 119,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Naji Marshall on Dereck Lively II: The guy does something amazing every game. I am just proud of him, and I hope that I can continue to be right next to him as he just creates history.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Naji Marshall praises Dereck Lively II for his consistent improvement and playmaking development.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Naji Marshall",
+      "timestamp": "02:33",
+      "summary_phrase": "Naji Marshall on Olivier-Maxence Prosper's first NBA start",
+      "names_mentioned": [
+        "Olivier-Maxence Prosper"
+      ],
+      "excerpt": "Just a dog, man. Every game he finds a way to contribute.",
+      "quote": "Just a dog, man. Every game he finds a way to contribute. Every game he learns something new and gets better at it. I think he's just getting better and better as the season goes on and just those different experience like starting the night, a player may not be out or just coming off the bench, I think it's good for him and his development.",
+      "text_blocks": [],
+      "start_seconds": 153,
+      "end_seconds": 178,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Naji Marshall on Olivier Maxence Prosper after his first NBA start: Just a dog, man. Every game he finds a way to contribute. Every game he learns something new and gets better at it.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Olivier-Maxence Prosper"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Naji Marshall comments on Olivier-Maxence Prosper's performance and development after his first NBA start.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Naji Marshall",
+      "timestamp": "04:11",
+      "summary_phrase": "Naji Marshall on preparing to face LeBron James",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "LeBron is a GOAT, bro. This is my seventh year in the NBA.",
+      "quote": "LeBron is a GOAT, bro. This is my seventh year in the NBA. I haven't played him 30-plus times. I'm just trying to get a win. But all respect to LeBron, what he's done for the game, who he is, he's a GOAT, man. So of course, but now, I'm trying to get a W tomorrow.",
+      "text_blocks": [],
+      "start_seconds": 251,
+      "end_seconds": 273,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 7,
+      "social_post": "Naji Marshall on facing LeBron James: LeBron is a GOAT, bro. I am just trying to get a win. But all respect to LeBron, what he has done for the game, who he is, he is a GOAT, man.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LeBron James"
+        ],
+        "teams": [
+          "DAL",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Naji Marshall shares his respect for LeBron James ahead of the upcoming game against the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "J9GMJqz2Cg8",
+  "url": "https://www.youtube.com/watch?v=J9GMJqz2Cg8",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-17T04:16:05Z",
+  "duration_seconds": 305,
+  "processed_at": "2026-12-17T04:54:59Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,537 @@
+{
+  "video_title": "Media Availability: Coach Caporn, AJ Dybantsa, Anthony Davis, and Will Riley | 12.16.26",
+  "speakers_seen": [
+    "Adam Caporn",
+    "AJ Dybantsa",
+    "Anthony Davis",
+    "Will Riley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:00",
+      "summary_phrase": "Adam Caporn on the Wizards' late-game execution against the Celtics",
+      "names_mentioned": [
+        "Trey",
+        "AD"
+      ],
+      "excerpt": "I thought our execution down the stretch was pretty good.",
+      "quote": "I thought we got the ball in the right spot. It was close. We were playing through Trey and AD, looking to give Trey a chance to get right and find AD on the elbow. So that's what we were looking to do. We got close to that and made a big shot. I thought our execution down the stretch was pretty good.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 24,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Adam Caporn on the Wizards late game execution against the Celtics: We got the ball in the right spot and were looking to give Trey a chance to get right and find AD on the elbow. Our execution down the stretch was pretty good.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS",
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Adam Caporn discusses the Wizards' late-game offensive execution against the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:38",
+      "summary_phrase": "Adam Caporn on defensive adjustments and ball pressure against Boston",
+      "names_mentioned": [],
+      "excerpt": "I thought the ball pressure is critical so they can't find their three-point shooters.",
+      "quote": "We were just staying vigilant on the things we had at the start of the game. I thought we did a pretty good job in the first half. We reiterated the same game plan. We just wanted to disrupt them more. I thought the ball pressure is critical so they can't find their three-point shooters off all those flare screens. The number of deflections we had on the ball and just slowing up their offense, I thought that was really key.",
+      "verbatim_original_language": "",
+      "start_seconds": 38,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Adam Caporn on defensive adjustments against Boston: The ball pressure is critical so they cannot find their three point shooters off all those flare screens. The number of deflections we had and slowing up their offense was key.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Adam Caporn explains the defensive game plan and the importance of ball pressure against the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Adam Caporn",
+      "timestamp": "01:13",
+      "summary_phrase": "Adam Caporn on slowing momentum and Jayson Tatum's impact",
+      "names_mentioned": [
+        "Tatum"
+      ],
+      "excerpt": "Slowing the momentum was part of it. I believe Tatum was in when we did it.",
+      "quote": "Slowing the momentum was part of it. I believe Tatum was in when we did it, so it felt like an option where we would get to play lots of offense in possessions, keep the ball out of Tatum's hands, and give ourselves a chance to rest the momentum back. He obviously went seven out of ten, so I wouldn't say it worked perfectly, but especially in this building, the runs that they can put on you is really challenging to deal with.",
+      "verbatim_original_language": "",
+      "start_seconds": 73,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Adam Caporn on Jayson Tatum: We wanted to keep the ball out of his hands to rest the momentum back. He obviously went seven out of ten so I would not say it worked perfectly but the runs they put on you are challenging to deal with.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "WAS",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Adam Caporn discusses the strategy to slow down the Celtics and limit Jayson Tatum's impact.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Adam Caporn",
+      "timestamp": "02:33",
+      "summary_phrase": "Adam Caporn on AJ Dybantsa's growth and defensive impact",
+      "names_mentioned": [
+        "AJ"
+      ],
+      "excerpt": "But as the way he impacted the game all around, he's defending key players.",
+      "quote": "Really impressive game. Obviously 19 points in this building, but as the way he impacted the game all around, he's defending key players. I thought he did a great job putting pressure on the rim and touching the paint in the first half. In the second half, I thought his passing as he got a feel for where they are made a lot of good subtle plays for us starting the offense. I couldn't speak more highly of him and I just love how he's aggressive down the stretch.",
+      "verbatim_original_language": "",
+      "start_seconds": 153,
+      "end_seconds": 187,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Adam Caporn on AJ Dybantsa: I could not speak more highly of him. He did a great job putting pressure on the rim and his passing as he got a feel for where they are made a lot of good subtle plays for us.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "AJ Dybantsa"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Adam Caporn praises AJ Dybantsa for his defensive impact and offensive growth during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Adam Caporn",
+      "timestamp": "03:17",
+      "summary_phrase": "Adam Caporn on Will Riley's development and rebounding",
+      "names_mentioned": [
+        "Will"
+      ],
+      "excerpt": "He's a real strength. As he's got stronger, that's become more of a factor.",
+      "quote": "We've been playing Will. I believe in him. As he's improved as a defender and got stronger, his rebounding is a real strength. As he's got stronger, that's become more of a factor. A lot of his confidence, a lot of his work ethic, and pretty basically, I think he's a really good player. He's young, and getting stronger, but he's a good player. He was playing really well, and we had our rotation, but he was playing well, so in the second half, we just went to him more.",
+      "verbatim_original_language": "",
+      "start_seconds": 197,
+      "end_seconds": 232,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Adam Caporn on Will Riley: I believe in him. As he has improved as a defender and got stronger his rebounding is a real strength. He was playing really well so in the second half we just went to him more.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Will Riley"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Adam Caporn explains his decision to increase Will Riley's minutes due to his improved defense and rebounding.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "06:06",
+      "summary_phrase": "AJ Dybantsa on defensive focus and rebounding against Boston",
+      "names_mentioned": [],
+      "excerpt": "We wanted to make a bigger defensive impact this game and wanted to focus on rebounding.",
+      "quote": "We wanted to make a bigger defensive impact this game and wanted to focus on rebounding a lot more. I think we did a great job of that. I mean, we took it down to the wire, a couple of careless mistakes at the end, which can be, which are super fixable. But yeah, I think we took a big step forward. I don't like moral victories, so I'm not going to say like we played good. Yeah, that, a loss is a loss.",
+      "verbatim_original_language": "",
+      "start_seconds": 366,
+      "end_seconds": 398,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "AJ Dybantsa on the loss to Boston: I do not like moral victories so I am not going to say we played good. A loss is a loss.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa reflects on the team's defensive effort and rebounding performance in the loss to the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "07:03",
+      "summary_phrase": "AJ Dybantsa on the message to youth from his performance",
+      "names_mentioned": [],
+      "excerpt": "Anything is possible. Basketball, if it's nursing, if it's being a dentist, like go focus on your craft.",
+      "quote": "Anything is possible. Basketball, if it's nursing, if it's being a dentist, like go focus on your craft. Go perfect your craft and any dream is possible. Don't let anybody say you can't dream too big.",
+      "verbatim_original_language": "",
+      "start_seconds": 423,
+      "end_seconds": 437,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "AJ Dybantsa on his message to youth: Go focus on your craft. Go perfect your craft and any dream is possible. Do not let anybody say you cannot dream too big.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa shares an inspirational message about focusing on one's craft and pursuing dreams.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "08:38",
+      "summary_phrase": "AJ Dybantsa on the impact of free throws on game rhythm",
+      "names_mentioned": [],
+      "excerpt": "You guys think that definitely played a factor into why you guys were down at halftime as it eventually picked",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "During that first half, there was quite a bit of downtime due to the amount of free throws being shot. It was hard for both offenses to start to get into a groove in the game."
+        },
+        {
+          "speaker": "AJ Dybantsa",
+          "text": "You guys think that definitely played a factor into why you guys were down at halftime as it eventually picked back up in the second half? Maybe, but at the end of the day, it's basketball. Got to hit shots, find a way to get in a rhythm."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "AJ Dybantsa"
+      ],
+      "reporter_split": true,
+      "start_seconds": 518,
+      "end_seconds": 550,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "AJ Dybantsa on the game rhythm: During that first half there was quite a bit of downtime due to the amount of free throws. At the end of the day it is basketball. Got to hit shots, find a way to get in a rhythm.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa responds to a question about whether frequent free throws disrupted the team's offensive rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "09:13",
+      "summary_phrase": "AJ Dybantsa on Adam Caporn's coaching impact",
+      "names_mentioned": [
+        "Adam Caporn"
+      ],
+      "excerpt": "A big impact. Getting us to do a lot more defensively, asking for defense from everybody.",
+      "quote": "A big impact. Getting us to do a lot more defensively, asking for defense from everybody from top to bottom. Just trying to set that foundation. If you seen like I was pressuring right off of half court today. He told me I should be taking a big step defensively, not picking up guys at the three-point line, just picking up guys at half court, use my length, try to get deflections.",
+      "verbatim_original_language": "",
+      "start_seconds": 553,
+      "end_seconds": 581,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "AJ Dybantsa on Adam Caporn: He told me I should be taking a big step defensively, not picking up guys at the three point line, just picking up guys at half court, use my length, try to get deflections.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Adam Caporn"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "AJ Dybantsa discusses how Adam Caporn is pushing him to be more aggressive defensively.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Anthony Davis",
+      "timestamp": "09:37",
+      "summary_phrase": "Anthony Davis on rebounding and late-game execution",
+      "names_mentioned": [
+        "Trey",
+        "Mike Conley",
+        "Jayson Tatum"
+      ],
+      "excerpt": "Get the rebound, we probably win the game.",
+      "quote": "That rebound, we missed the rebound. Trey shot, you know, save it. Mike Conley gets it to Jayson Tatum for a three. Get the rebound, we probably win the game.",
+      "verbatim_original_language": "",
+      "start_seconds": 577,
+      "end_seconds": 589,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Anthony Davis on the late game breakdown: That rebound, we missed the rebound. Trey shot, save it. Mike Conley gets it to Jayson Tatum for a three. Get the rebound, we probably win the game.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Trey",
+          "Jayson Tatum",
+          "Mike Conley"
+        ],
+        "teams": [
+          "WAS",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Anthony Davis breaks down a critical missed rebound that led to a Jayson Tatum three-pointer.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Anthony Davis",
+      "timestamp": "10:05",
+      "summary_phrase": "Anthony Davis on playing harder to improve team position",
+      "names_mentioned": [],
+      "excerpt": "Just play hard. Play much harder than we did on Monday.",
+      "quote": "Just play hard. Play much harder than we did on Monday. We competed, both teams on the floor, rebounded better. I think that was the difference.",
+      "verbatim_original_language": "",
+      "start_seconds": 605,
+      "end_seconds": 615,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Anthony Davis on the team effort: Just play hard. Play much harder than we did on Monday. We competed, both teams on the floor, rebounded better. I think that was the difference.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Anthony Davis explains that playing harder and rebounding better were the keys to the team's performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Anthony Davis",
+      "timestamp": "10:28",
+      "summary_phrase": "Anthony Davis on Adam Caporn's coaching style",
+      "names_mentioned": [
+        "Adam Caporn"
+      ],
+      "excerpt": "Just having us compete. You mess up, he'll pull you off the game.",
+      "quote": "Just having us compete. You mess up, he'll pull you off the game. You know, he's going to play the guys who's out there competing and doing it right there defensively.",
+      "verbatim_original_language": "",
+      "start_seconds": 628,
+      "end_seconds": 640,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Anthony Davis on Adam Caporn: You mess up, he will pull you off the game. You know, he is going to play the guys who are out there competing and doing it right there defensively.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Adam Caporn"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Anthony Davis describes Adam Caporn's coaching style and his emphasis on competitive effort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Will Riley",
+      "timestamp": "10:45",
+      "summary_phrase": "Will Riley on team progress and rebounding performance",
+      "names_mentioned": [],
+      "excerpt": "I feel like we made big progress from last game, especially on the glass.",
+      "quote": "Obviously it wasn't the outcome that we wanted, but I feel like we made big progress from last game, especially on the glass. We were attacking well and driving and kicking. And yeah, it was a good flow.",
+      "verbatim_original_language": "",
+      "start_seconds": 645,
+      "end_seconds": 660,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Will Riley on team progress: Obviously it was not the outcome that we wanted, but I feel like we made big progress from last game, especially on the glass. We were attacking well and driving and kicking.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Will Riley assesses the team's progress and rebounding performance following the game against Boston.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Will Riley",
+      "timestamp": "11:02",
+      "summary_phrase": "Will Riley on earning minutes through defensive effort",
+      "names_mentioned": [],
+      "excerpt": "Nothing's really guaranteed, so you really got to earn your minutes.",
+      "quote": "Nothing's really guaranteed, so you really got to earn your minutes. You really got to show on the defensive end what's important and be in the right spots and then offense will come after that.",
+      "verbatim_original_language": "",
+      "start_seconds": 662,
+      "end_seconds": 675,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Will Riley on earning minutes: Nothing is really guaranteed, so you really have to earn your minutes. You really have to show on the defensive end what is important and be in the right spots and then offense will come after that.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Will Riley discusses the necessity of earning playing time through defensive effort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Will Riley",
+      "timestamp": "11:41",
+      "summary_phrase": "Will Riley on his defensive improvements",
+      "names_mentioned": [
+        "Adam"
+      ],
+      "excerpt": "Ball pressure, shift spot, being the help man, boxing out, all that.",
+      "quote": "Ball pressure, shift spot, being the help man, boxing out, all that. Adam said my defense is much improved.",
+      "verbatim_original_language": "",
+      "start_seconds": 701,
+      "end_seconds": 708,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Will Riley on his development: Ball pressure, shift spot, being the help man, boxing out, all that. Adam said my defense is much improved.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Adam Caporn"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Will Riley notes that Adam Caporn has acknowledged his defensive improvements.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Will Riley",
+      "timestamp": "11:55",
+      "summary_phrase": "Will Riley on bringing energy to the game",
+      "names_mentioned": [],
+      "excerpt": "I brought energy, kind of my energy on both ends of the floor.",
+      "quote": "I brought energy, kind of my energy on both ends of the floor. And I'm thankful that the guys were able to see that and give me opportunities, and they were they were doing their thing like always.",
+      "verbatim_original_language": "",
+      "start_seconds": 715,
+      "end_seconds": 730,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Will Riley on his performance: I brought energy, kind of my energy on both ends of the floor. And I am thankful that the guys were able to see that and give me opportunities.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Will Riley reflects on the energy he brought to the game and his appreciation for his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "Up_Lyw_QaSQ",
+  "url": "https://www.youtube.com/watch?v=Up_Lyw_QaSQ",
+  "channel_team": "Washington Wizards",
+  "published": "2026-12-17T04:40:33Z",
+  "duration_seconds": 738,
+  "processed_at": "2026-12-17T04:53:57Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

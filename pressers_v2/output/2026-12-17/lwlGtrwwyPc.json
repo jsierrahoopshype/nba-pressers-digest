@@ -1,0 +1,160 @@
+{
+  "video_title": "Anthony Davis on Trade Rumors: \"No Comment\" | Celtics vs Wizards Postgame",
+  "speakers_seen": [
+    "Anthony Davis",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Anthony Davis",
+      "speakers": [
+        "Unidentified reporter",
+        "Anthony Davis"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Anthony Davis on the factors deciding the close game",
+      "names_mentioned": [
+        "Mike Conley",
+        "Jayson Tatum"
+      ],
+      "excerpt": "Get the rebound, we probably win the game.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Close game, close finish. What do you think made the difference tonight?"
+        },
+        {
+          "speaker": "Anthony Davis",
+          "text": "The rebound. Missed the rebound. Trey tried to, you know, save it. Mike Conley gets it, hits Jayson Tatum for a three. Get the rebound, we probably win the game."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 16,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Anthony Davis points to the missed rebound as the deciding factor in the loss to the Celtics. He says if they had secured that board, they probably win the game.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Trey Murphy III",
+          "Mike Conley",
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Anthony Davis explains to a reporter that a missed rebound leading to a Jayson Tatum three-pointer was the deciding factor in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Anthony Davis",
+      "speakers": [
+        "Unidentified reporter",
+        "Anthony Davis"
+      ],
+      "timestamp": "00:22",
+      "summary_phrase": "Anthony Davis on team performance and competitive effort",
+      "names_mentioned": [],
+      "excerpt": "Play much harder than we did on Monday.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What did you guys do to put yourselves in a better position tonight, regardless of the end result?"
+        },
+        {
+          "speaker": "Anthony Davis",
+          "text": "Just play hard. Play much harder than we did on Monday. We competed both ends of the floor, rebounded better. I think that was the difference."
+        }
+      ],
+      "start_seconds": 22,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Anthony Davis says the team effort was much better tonight compared to Monday. He credits the improved rebounding and competitive energy on both ends of the floor for keeping them in the game.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Anthony Davis discusses the team's improved competitive effort and rebounding compared to their previous game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Anthony Davis",
+      "speakers": [
+        "Unidentified reporter",
+        "Anthony Davis"
+      ],
+      "timestamp": "00:55",
+      "summary_phrase": "Anthony Davis on Adam Caporn's impact on team defense",
+      "names_mentioned": [
+        "Adam Caporn"
+      ],
+      "excerpt": "He's going to play the guys who's out there competing and doing the right things defensively.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What kind of impact is Adam Caporn having on this group of the team and on the focus on defense?"
+        },
+        {
+          "speaker": "Anthony Davis",
+          "text": "On defense? Just having us compete. You mess up, he'll pull you off the game. He's going to play the guys who's out there competing and doing the right things defensively."
+        }
+      ],
+      "start_seconds": 55,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Anthony Davis on Adam Caporn's defensive coaching style: If you mess up, he will pull you out of the game. He is prioritizing the guys who are out there competing and doing the right things.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Adam Caporn"
+        ],
+        "teams": [
+          "BOS",
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Anthony Davis describes how assistant coach Adam Caporn emphasizes defensive effort and holds players accountable by benching those who do not compete.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "lwlGtrwwyPc",
+  "url": "https://www.youtube.com/watch?v=lwlGtrwwyPc",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-17T04:01:44Z",
+  "duration_seconds": 76,
+  "processed_at": "2026-12-17T04:55:35Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,135 @@
+{
+  "video_title": "Ousmane Dieng Postgame Media Availability | 12.16.26",
+  "speakers_seen": [
+    "Ousmane Dieng"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ousmane Dieng",
+      "timestamp": "00:15",
+      "summary_phrase": "Ousmane Dieng on Houston's transition offense and defensive challenges",
+      "names_mentioned": [],
+      "excerpt": "they made a lot of points on the fast break, so just transition defense, we got to get back",
+      "quote": "It's a great team. They made a lot of points on the fast break, so just transition defense, we got to get back or attack up. We got to do something and yeah.",
+      "text_blocks": [],
+      "start_seconds": 15,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Ousmane Dieng on the defensive struggles against Houston: We have to get back on transition defense or attack up. We have to do something.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ousmane Dieng discusses the defensive challenges posed by the Houston Rockets during their transition offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ousmane Dieng",
+      "timestamp": "00:45",
+      "summary_phrase": "Ousmane Dieng on offensive struggles against Houston's pressure",
+      "names_mentioned": [],
+      "excerpt": "they put pressure on the first action and we just got to keep moving the ball",
+      "quote": "Especially in the first half, they put pressure on the first action and we just got to keep moving the ball and get to the other side, get the second action, third action, and that's when we can hurt them. That's what we did a little bit at the end of the third and fourth quarter.",
+      "text_blocks": [],
+      "start_seconds": 45,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ousmane Dieng says the key to beating Houston pressure is moving the ball to get to the second and third actions: That is when we can hurt them.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ousmane Dieng explains how the team struggled against Houston's defensive pressure in the first half.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ousmane Dieng",
+      "timestamp": "01:08",
+      "summary_phrase": "Ousmane Dieng on his gratitude for playing in the NBA",
+      "names_mentioned": [],
+      "excerpt": "I'm grateful, living the dream, playing in the NBA",
+      "quote": "I'm grateful, living the dream, playing in the NBA. Basketball is my whole life, so I'm just grateful for that.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 76,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 5,
+      "social_post": "Ousmane Dieng on his mindset: I am grateful, living the dream, playing in the NBA. Basketball is my whole life.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ousmane Dieng expresses his personal gratitude for the opportunity to play in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ousmane Dieng",
+      "timestamp": "01:34",
+      "summary_phrase": "Ousmane Dieng on the importance of consistent effort",
+      "names_mentioned": [],
+      "excerpt": "everybody played hard until the last buzzer, so that was good",
+      "quote": "I think just reps. Some of us are not always on the floor, so it's always a way to show what they can bring to the team. Everybody played hard until the last buzzer, so that was good. We got to play like that the whole game.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ousmane Dieng on the team effort: Everybody played hard until the last buzzer, so that was good. We have to play like that the whole game.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ousmane Dieng emphasizes the need for consistent effort from all players throughout the entire game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "fFAkvNvtI3Q",
+  "url": "https://www.youtube.com/watch?v=fFAkvNvtI3Q",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-17T04:48:42Z",
+  "duration_seconds": 121,
+  "processed_at": "2026-12-17T04:53:26Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

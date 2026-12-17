@@ -1,0 +1,117 @@
+{
+  "video_title": "Ajay Mitchell on Competing Together | Postgame Media | December 16, 2026",
+  "speakers_seen": [
+    "Ajay Mitchell"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "00:13",
+      "summary_phrase": "Ajay Mitchell on the team's aggressive and competitive identity",
+      "names_mentioned": [],
+      "excerpt": "it's great to see ourselves be ourselves, be aggressive, competing together and just having fun out there",
+      "quote": "It's great to see ourselves be ourselves, be aggressive, competing together and just having fun out there. That's who we are and when we do that, we're in a good spot.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell on the Thunder identity: It is great to see ourselves be ourselves, be aggressive, competing together and just having fun out there. That is who we are and when we do that, we are in a good spot.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ajay Mitchell discusses the team's identity and competitive mindset following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "00:58",
+      "summary_phrase": "Ajay Mitchell on the importance of post-up play for the Thunder",
+      "names_mentioned": [
+        "Adai"
+      ],
+      "excerpt": "being able to post up, create for himself, kind of unlocks something for us",
+      "quote": "You want to find different ways to score and affect the game. Obviously our guard play has been really good and our bigs are great players and have done a great job. When you see guys like Adai being able to post up, create for himself, it kind of unlocks something for us. Finding those situations where we can get the ball in there with him, not only him obviously all our bigs, but tonight it was him. He's done a great job just being aggressive and it opens up for everyone.",
+      "text_blocks": [],
+      "start_seconds": 58,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ajay Mitchell says the ability of the Thunder bigs to post up and create for themselves really unlocks the offense for everyone else on the floor.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Adai"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ajay Mitchell explains the tactical advantage of utilizing post-up plays for the team's big men.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ajay Mitchell",
+      "timestamp": "01:54",
+      "summary_phrase": "Ajay Mitchell on the value of having a healthy Toppin back",
+      "names_mentioned": [
+        "Toppin"
+      ],
+      "excerpt": "Toppin's a great player, very smart, very high IQ and can really read the game",
+      "quote": "Toppin's a great player, very smart, very high IQ and can really read the game. It definitely helps to just have him out there and see him make plays. First of all, I'm really excited for him to be back on the court healthy and having fun. It's really cool to see, but we need him and it's great to have him on the court and it helps all of us.",
+      "text_blocks": [],
+      "start_seconds": 114,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ajay Mitchell on the return of Toppin: It is really cool to see him back on the court healthy and having fun. We need him and it is great to have him out there because he is a very smart player who can really read the game.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Toppin"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Ajay Mitchell expresses his thoughts on having Toppin back on the court after returning from an injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "c9K3PV_RFKQ",
+  "url": "https://www.youtube.com/watch?v=c9K3PV_RFKQ",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-17T04:42:37Z",
+  "duration_seconds": 146,
+  "processed_at": "2026-12-17T04:53:43Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

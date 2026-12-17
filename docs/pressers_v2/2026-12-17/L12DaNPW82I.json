@@ -1,0 +1,226 @@
+{
+  "video_title": "Neemias Queta PRAISES Mitchell Robinson After Wizards 'Hack-A-Mitch' | Celtics vs Wizards Postgame",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Neemias Queta"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Neemias Queta",
+      "speakers": [],
+      "timestamp": "00:07",
+      "summary_phrase": "Neemias Queta on Mitchell Robinson's improved free throw shooting",
+      "names_mentioned": [
+        "Mitchell Robinson"
+      ],
+      "excerpt": "he's just stepping into the line with confidence. Over the years, I think he's been over on his head",
+      "quote": "I think he's just stepping into the line with confidence. Over the years, I think he's been over on his head on it and I think it's just he just got more comfortable. I feel like, you know, I'm shooting it with confidence, we can empower him to shoot it with confidence, we trust him in the shot and he's going to go down there and knock those down.",
+      "start_seconds": 7,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Neemias Queta on Mitchell Robinson's improved free throw shooting: I think he is just stepping into the line with confidence. We trust him in the shot and he is going to go down there and knock those down.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mitchell Robinson"
+        ],
+        "teams": [
+          "BOS",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Neemias Queta discusses Mitchell Robinson's improved confidence and performance at the free throw line following the game against the Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Neemias Queta",
+      "speakers": [],
+      "timestamp": "00:37",
+      "summary_phrase": "Joe Mazzulla's message to the team during the game",
+      "names_mentioned": [
+        "Joe Mazzulla"
+      ],
+      "excerpt": "Joe's message was pretty simple, just find a way to get your guy next to you",
+      "quote": "Joe's message was pretty simple, just find a way to get your guy next to you to get more five more percent. And I think that's what we did. It wasn't perfect, but we found a way to step up for each other and that's what good teams do. No matter who's in or out, we step up and find a way to win.",
+      "start_seconds": 37,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Neemias Queta shares Joe Mazzulla's simple message to the team: Just find a way to get your guy next to you to get five more percent. It was not perfect, but we found a way to step up for each other.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Mazzulla"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Neemias Queta explains the message head coach Joe Mazzulla delivered to the team during the game to encourage better collective effort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Neemias Queta",
+      "speakers": [],
+      "timestamp": "01:10",
+      "summary_phrase": "Neemias Queta on reading the game with Jayson Tatum",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "understanding the advantage is created right away, whether it's initially as the defender is already off his body",
+      "quote": "Understanding the advantage is created right away, whether it's initially as the defender is already off his body, whether it's more defenders trying to be the one pressuring him and just being able to dive early on. Understanding those those nuances, seeing whose hips opening up first and stuff like that can go a long way. So I think we executed really well down the stretch.",
+      "start_seconds": 70,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Neemias Queta on the nuances of playing with Jayson Tatum: Understanding the advantage is created right away, seeing whose hips opening up first and stuff like that can go a long way.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Neemias Queta describes the process of reading the game and creating advantages while playing alongside Jayson Tatum.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Neemias Queta",
+      "speakers": [],
+      "timestamp": "01:45",
+      "summary_phrase": "Neemias Queta on Mike Muscala's veteran presence",
+      "names_mentioned": [
+        "Mike Muscala"
+      ],
+      "excerpt": "Mike's amazing. He's been great for us. I think he's just his ability, he's just one of the best",
+      "quote": "Mike's amazing. He's been great for us. I think he's just his ability, he's just one of the best vets around. Stays ready and he's been around the league for so long, he's seen pretty much all types of coverages. So anytime you see him on the court, I don't think he gets surprised or overwhelmed and that's that's key.",
+      "start_seconds": 105,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Neemias Queta on Mike Muscala: He is just one of the best vets around. Anytime you see him on the court, I do not think he gets surprised or overwhelmed and that is key.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike Muscala"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Neemias Queta praises the veteran presence and composure of teammate Mike Muscala on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Neemias Queta",
+      "speakers": [],
+      "timestamp": "02:29",
+      "summary_phrase": "Neemias Queta on Mitchell Robinson's impact on the team",
+      "names_mentioned": [
+        "Mitchell Robinson"
+      ],
+      "excerpt": "Mitchell is huge. I think we're a better team when he's on the court than when he's not",
+      "quote": "Mitchell is huge. I think we're a better team when he's on the court than when he's not. So there's there's that. Whenever he's on there, he makes us better. Just with his gravity, his ability to rebound, protect the rim, and just being a big presence down there. I think he started off the year not as he wanted to or how we wished to do, but I think we stuck to signing him and let him get comfortable around us and get going.",
+      "start_seconds": 149,
+      "end_seconds": 182,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Neemias Queta on Mitchell Robinson: I think we are a better team when he is on the court than when he is not. Whenever he is on there, he makes us better just with his gravity, his ability to rebound, and protect the rim.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mitchell Robinson"
+        ],
+        "teams": [
+          "BOS",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Neemias Queta discusses the overall impact Mitchell Robinson has on the team's performance when he is on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Neemias Queta",
+      "speakers": [],
+      "timestamp": "03:17",
+      "summary_phrase": "Neemias Queta on the team's collective mindset",
+      "names_mentioned": [
+        "Joe Mazzulla"
+      ],
+      "excerpt": "when Joe instills that that mindset of having us be more more communicative, getting out of our shells",
+      "quote": "When Joe instills that that mindset of having us be more more communicative, getting out of our shells and demanding what we need out of each other night in and night out, gets us closer to winning, gets us more together for our goal that that is winning as well. So I think we're all in the same page once he says stuff like that and we get the understanding why he says stuff like that because when we do it, we look so much better.",
+      "start_seconds": 197,
+      "end_seconds": 230,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Neemias Queta on the Celtics mindset: When Joe instills that mindset of having us be more communicative and demanding what we need out of each other, it gets us closer to winning.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Mazzulla"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Neemias Queta reflects on the team's collective mindset and communication as encouraged by head coach Joe Mazzulla.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "L12DaNPW82I",
+  "url": "https://www.youtube.com/watch?v=L12DaNPW82I",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-17T04:25:08Z",
+  "duration_seconds": 266,
+  "processed_at": "2026-12-17T04:54:27Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

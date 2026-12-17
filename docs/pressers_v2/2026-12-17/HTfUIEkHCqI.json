@@ -1,0 +1,302 @@
+{
+  "video_title": "Jayson Tatum Tells HILARIOUS Mike Conley Story 😂 | Celtics vs Wizards Postgame",
+  "speakers_seen": [
+    "Jayson Tatum"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jayson Tatum",
+      "timestamp": "00:12",
+      "summary_phrase": "Jayson Tatum on the Celtics' next-man-up mentality",
+      "names_mentioned": [],
+      "excerpt": "never a dull moment in the NBA. There's always something.",
+      "quote": "Never a dull moment in the NBA. There's always something. Yeah, but just sometimes it's how it goes, whether it's health, whether it's personal reasons, just the next-man-up mentality. If we talk about our depth all the time, we really have to lean into it and not make excuses. Ugly game, but find the joy in those moments and figure it out. That's what we talked about in the fourth quarter, like, man, we just got to win this game, by any means necessary.",
+      "verbatim_original_language": "",
+      "start_seconds": 12,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jayson Tatum on the Celtics next man up mentality: If we talk about our depth all the time we really have to lean into it and not make excuses. Ugly game but find the joy in those moments and figure it out.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jayson Tatum discusses the Celtics' next-man-up mentality during a postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jayson Tatum",
+      "timestamp": "01:10",
+      "summary_phrase": "Jayson Tatum on Mike Muscala's clutch play",
+      "names_mentioned": [
+        "Mike Muscala"
+      ],
+      "excerpt": "Mike made an incredible play. So I just felt like I had to knock one of those down.",
+      "quote": "It was an incredible play. I missed the three, we crashed, and Mike made an incredible play. So I just felt like I had to knock one of those down.",
+      "verbatim_original_language": "",
+      "start_seconds": 70,
+      "end_seconds": 82,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jayson Tatum on Mike Muscala after a clutch play: It was an incredible play. I missed the three we crashed and Mike made an incredible play. So I just felt like I had to knock one of those down.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike Muscala"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jayson Tatum reacts to a clutch play made by Mike Muscala during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jayson Tatum",
+      "timestamp": "02:16",
+      "summary_phrase": "Jayson Tatum on Washington's increased defensive intensity",
+      "names_mentioned": [],
+      "excerpt": "I think they amped up their ball pressure, a lot more physical.",
+      "quote": "I think they amped up their ball pressure, a lot more physical. I felt like they were rotating guys a little more frequently. They got a bunch of young wings. So I didn't play the other night, but I could tell the difference in their intensity from that time we played them in DC.",
+      "verbatim_original_language": "",
+      "start_seconds": 136,
+      "end_seconds": 157,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jayson Tatum on the Wizards defensive intensity: I think they amped up their ball pressure a lot more physical. I felt like they were rotating guys a little more frequently.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Jayson Tatum describes the increased defensive intensity displayed by the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jayson Tatum",
+      "timestamp": "04:10",
+      "summary_phrase": "Joe Mazzulla's challenge to Jayson Tatum's leadership",
+      "names_mentioned": [
+        "Joe Mazzulla"
+      ],
+      "excerpt": "Joe just challenged me. He was like, man, I need your personality tonight.",
+      "quote": "One of those at halftime and one of those timeouts in the second half, Joe just challenged me. He was like, man, I need your personality tonight. He was like, the team needs it, this building needs it. He was like, you need to find it. And you know, long season, and I acknowledge my personality, I wasn't as vocal in those things to start the game and in moments, and Joe just challenged me to find my personality and let it come out, let it show.",
+      "verbatim_original_language": "",
+      "start_seconds": 250,
+      "end_seconds": 283,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jayson Tatum reveals Joe Mazzulla challenged his leadership during the game: Joe just challenged me. He was like man I need your personality tonight. The team needs it this building needs it.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Mazzulla"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jayson Tatum explains how head coach Joe Mazzulla challenged him to be more vocal during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jayson Tatum",
+      "timestamp": "04:58",
+      "summary_phrase": "Jayson Tatum on Mike Muscala's impact and personality",
+      "names_mentioned": [
+        "Mike Muscala"
+      ],
+      "excerpt": "Mike is one of the funniest people I ever met.",
+      "quote": "Mike is one of the funniest people I ever met. Mike pulled me to the side late in the fourth quarter or after the game. Mike was like, yo, he was like, you nice. But Mike was like, I'm cold. He was like, what I'm able to do, maybe not play for a week, come right in. I was like, I ain't going to lie, Mike, you are. To have the ability to maybe not play for a couple of games, guys last minute get called out, and what he brings, his quickness, his IQ, we joke, we feel like Mike hasn't missed a shot since the season started. And that's tough, right? Basketball is a lot about rhythm, and for him to just come in, obviously his leadership to the team and mentoring guys and being that calming voice, he's an incredible teammate. But Mike can still play. I guess people think he's a lot older, we just view him as this super old guy. I mean, he has been playing for a long time, but Mike still can play at a really high level, and it's shown recently.",
+      "verbatim_original_language": "",
+      "start_seconds": 298,
+      "end_seconds": 371,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 9,
+      "social_post": "Jayson Tatum shares a funny moment with Mike Muscala: Mike pulled me to the side and was like yo you nice. But Mike was like I am cold. We joke we feel like Mike has not missed a shot since the season started.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike Muscala"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jayson Tatum praises Mike Muscala for his personality and his ability to contribute despite inconsistent playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jayson Tatum",
+      "timestamp": "07:19",
+      "summary_phrase": "Jayson Tatum on Mike Muscala's accountability",
+      "names_mentioned": [
+        "Mike Muscala"
+      ],
+      "excerpt": "Mike wants to be held accountable. He says all the time, he's like, yo, if I'm not doing XYZ, tell me.",
+      "quote": "Mike wants to be held accountable. He says all the time, he's like, yo, if I'm not doing XYZ, tell me. Tell me. And we talk about it all the time, like we need him. He's a huge part of this team, so we need him to be at his best, and when he is, he really just makes us that much better.",
+      "verbatim_original_language": "",
+      "start_seconds": 439,
+      "end_seconds": 463,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jayson Tatum on Mike Muscala: Mike wants to be held accountable. He says all the time he is like yo if I am not doing XYZ tell me. We need him. He is a huge part of this team.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike Muscala"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jayson Tatum discusses the importance of holding Mike Muscala accountable to ensure he performs at his best.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jayson Tatum",
+      "timestamp": "08:05",
+      "summary_phrase": "Jayson Tatum on building for the playoffs",
+      "names_mentioned": [],
+      "excerpt": "Think tonight was a great showing of that.",
+      "quote": "Think tonight was a great showing of that. You think about a playoff series, the first two times blow a team out, third time, going on the road, it's not going to be the same, right? They're going to play better, they're going to have some pride about themselves, and it might not be pretty. You just got to figure out a way to win. And so just whether it's the cup game, whether it's those Detroit and Atlanta, simulating a road playoff game winner-go-home type of thing. So when we get to the playoffs, as a unit, all of us have kind of been there individually on different teams, but for this group, reflecting on when we get in those moments, like, oh, we've been here before, we've been in these type of moments, and I think it'll be beneficial for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 485,
+      "end_seconds": 540,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jayson Tatum on simulating playoff intensity: You just have to figure out a way to win. Whether it is the cup game or those Detroit and Atlanta games simulating a road playoff game winner go home type of thing.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jayson Tatum reflects on how difficult road games help the team prepare for the postseason.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jayson Tatum",
+      "timestamp": "09:05",
+      "summary_phrase": "Jayson Tatum's message to Al Horford",
+      "names_mentioned": [
+        "Al Horford"
+      ],
+      "excerpt": "Just to keep going. Happy for him.",
+      "quote": "Just to keep going. Happy for him. I think he's been playing playing really well. I think as the season progresses, he's going to continue to get better, and just, you know, happy for him, which is nothing but the best going forward, stay healthy, things like that.",
+      "verbatim_original_language": "",
+      "start_seconds": 545,
+      "end_seconds": 563,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jayson Tatum on Al Horford: Just to keep going. Happy for him. I think he has been playing really well. I think as the season progresses he is going to continue to get better.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Al Horford"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jayson Tatum offers encouragement to Al Horford regarding his recent performance and health.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jayson Tatum",
+      "timestamp": "09:54",
+      "summary_phrase": "Jayson Tatum on the value of overcoming adversity",
+      "names_mentioned": [],
+      "excerpt": "Having the awareness of a couple things can be true. We're not playing well enough to win.",
+      "quote": "Having the awareness of a couple things can be true. We're not playing well enough to win. It's not as bad as it seems. A lot of those were on the road, a lot of those were one-possession games, a couple of those were back-to-backs where guys were sitting out. So having the awareness of like a couple things can be true. We're not playing well enough to win. It's not as bad as it seems, and it sucks in the moment, but how can we use this if we say we want to be the most connected team, if we say we want to be special. It's easy to say it in training camp when we haven't been through anything. It's easy to say it when we're winning. Can our true character come out in moments when shit isn't really going the way that we wanted to, and how can we use this to come closer as a unit, how can we use this to be honest with each other and respectfully call one another out and say the things that we need from your teammate.",
+      "verbatim_original_language": "",
+      "start_seconds": 594,
+      "end_seconds": 666,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jayson Tatum on the Celtics facing adversity: Can our true character come out in moments when shit is not really going the way that we wanted to and how can we use this to come closer as a unit.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jayson Tatum discusses the importance of maintaining perspective and team connection during challenging stretches of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "HTfUIEkHCqI",
+  "url": "https://www.youtube.com/watch?v=HTfUIEkHCqI",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-17T04:29:35Z",
+  "duration_seconds": 715,
+  "processed_at": "2026-12-17T04:54:13Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
