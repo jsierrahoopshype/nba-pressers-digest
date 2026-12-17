@@ -1,0 +1,165 @@
+{
+  "video_title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs. Suns   12.16.26 #NBA",
+  "speakers_seen": [
+    "J.B. Bickerstaff"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:07",
+      "summary_phrase": "J.B. Bickerstaff on the Pistons' early game shooting struggles",
+      "names_mentioned": [],
+      "excerpt": "we missed some open shots, missed some layups, I think that took a little bit of the wind",
+      "quote": "We did some really good things early. We missed some open shots, missed some layups, I think that took a little bit of the wind out of us. From that point we were just trying to search, trying to find it, catch that rhythm again and just weren't able to do it for long enough stretches.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on the Pistons early shooting struggles: We missed some open shots and layups and that took the wind out of us. We were just trying to find that rhythm again and were not able to do it for long enough stretches.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff discusses the Detroit Pistons' offensive struggles and missed shots during their game against the Phoenix Suns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:26",
+      "summary_phrase": "J.B. Bickerstaff on addressing self-inflicted wounds with the team",
+      "names_mentioned": [],
+      "excerpt": "we have the conversations, we hold each other accountable to those things, and we know what we're capable of",
+      "quote": "It's just that. We have the conversations, we hold each other accountable to those things, and we know what we're capable of. That's the best part about this group is the belief that we have in them, and we know what we are capable of. Patches happen, stretches happen, it's a long season, but we'll be just fine.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on the Pistons recent struggles: We have the conversations and hold each other accountable. Patches happen and stretches happen in a long season but we will be just fine.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff addresses the team's accountability and belief in their potential despite recent performance stretches.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:00",
+      "summary_phrase": "J.B. Bickerstaff evaluates the performance of a returning player",
+      "names_mentioned": [],
+      "excerpt": "it's going to take a minute to get the rhythm back, get his wind back a little bit",
+      "quote": "He got to his minutes, and I thought he was good. Again, it's going to take a minute to get the rhythm back, get his wind back a little bit, but I thought he did what he does for us.",
+      "text_blocks": [],
+      "start_seconds": 60,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on a returning player: It is going to take a minute to get the rhythm and wind back but I thought he did what he does for us.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "J.B. Bickerstaff evaluates the performance of a player returning to the lineup after an absence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:22",
+      "summary_phrase": "J.B. Bickerstaff addresses the team's high turnover performance",
+      "names_mentioned": [],
+      "excerpt": "the intent is good, the execution of it just hasn't been where we would like",
+      "quote": "I think we're moving well without the ball. You look at some of the passes we threw tonight and they just were errant passes. The intent is good, the execution of it just hasn't been where we would like.",
+      "text_blocks": [],
+      "start_seconds": 82,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on the Pistons turnovers: The intent is good but the execution has not been where we would like. We are moving well without the ball but we threw some errant passes tonight.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff explains the team's turnover issues as a result of poor execution on otherwise well-intended passes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:50",
+      "summary_phrase": "J.B. Bickerstaff on a player's first career game with two three-pointers",
+      "names_mentioned": [],
+      "excerpt": "all the things considered that he's been through and what it looks like, I thought he did a great job",
+      "quote": "All the things considered that he's been through and what it looks like, missing a couple of months of NBA basketball, I thought he did a great job. It's just going to take some time. His stretches will get longer, his wind will get better, his rhythm will catch up to him, the speed of the game will catch up to him, but we know what he's capable of and we're happy to have him back.",
+      "text_blocks": [],
+      "start_seconds": 110,
+      "end_seconds": 139,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "JB Bickerstaff on a player returning after missing two months: All things considered I thought he did a great job. It will take time for the rhythm and speed of the game to catch up but we are happy to have him back.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "J.B. Bickerstaff praises a player for his performance in his first game back after missing two months of action.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "9or5ZkPy_A8",
+  "url": "https://www.youtube.com/watch?v=9or5ZkPy_A8",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-17T02:52:06Z",
+  "duration_seconds": 151,
+  "processed_at": "2026-12-17T03:09:29Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

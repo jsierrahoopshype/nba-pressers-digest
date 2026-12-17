@@ -1,0 +1,212 @@
+{
+  "video_title": "Cavs at Magic | Kenny Atkinson Post Game | 12.16.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:09",
+      "summary_phrase": "Kenny Atkinson on the team's defensive effort after a tough loss",
+      "names_mentioned": [],
+      "excerpt": "I just loved our defensive force, our disciplined defensively. This is a hard team to keep out of the paint.",
+      "quote": "We showed a lot of pride. You never know how it goes after a tough loss against San Antonio. I just loved our defensive force, our disciplined defensively. This is a hard team to keep out of the paint. We kept them out of the paint, we rebounded, it all started there.",
+      "verbatim_original_language": "",
+      "start_seconds": 9,
+      "end_seconds": 29,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson praised the defensive effort against Orlando after a tough loss to San Antonio saying he loved the team's defensive force and discipline in keeping them out of the paint.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the team's defensive performance following a previous loss to San Antonio.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:34",
+      "summary_phrase": "Kenny Atkinson on the team's ability to play consistent defense",
+      "names_mentioned": [],
+      "excerpt": "This team is capable of playing defense like that and we got to find a way to do it more consistently.",
+      "quote": "It's a mentality. This team is capable of playing defense like that and we got to find a way to do it more consistently.",
+      "verbatim_original_language": "",
+      "start_seconds": 34,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavs defensive performance is a mentality and the challenge for the group is to find a way to do it more consistently.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson comments on the team's need for consistent defensive effort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:01",
+      "summary_phrase": "Kenny Atkinson on the team's need to build on this win",
+      "names_mentioned": [],
+      "excerpt": "There's no celebrations here and no one's. It was a needed win, a must win, if you will.",
+      "quote": "There's no celebrations here and no one's. It was a needed win, a must win, if you will. Now, the question with this group, can we sustain it? That's the question.",
+      "verbatim_original_language": "",
+      "start_seconds": 61,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson on the win over the Magic: There is no celebration here. It was a needed win, but the question with this group is can we sustain it.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson reflects on the importance of the win and the team's ability to sustain their performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:32",
+      "summary_phrase": "Kenny Atkinson on James Harden's impact on his teammates",
+      "names_mentioned": [
+        "James Harden"
+      ],
+      "excerpt": "The best thing about James, he makes others better. I think that's what the great ones do.",
+      "quote": "What's great about James, the best thing about James, he makes others better. I think that's what the great ones do. He's obviously a great scorer, great player, but he makes others better.",
+      "verbatim_original_language": "",
+      "start_seconds": 92,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Kenny Atkinson on James Harden: The best thing about James is he makes others better. I think that is what the great ones do.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "James Harden"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kenny Atkinson praises James Harden for his ability to elevate the play of his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:02",
+      "summary_phrase": "Kenny Atkinson on the team's unselfishness and balanced scoring",
+      "names_mentioned": [
+        "Evan Mobley",
+        "James Harden",
+        "Donovan"
+      ],
+      "excerpt": "We got an unselfish team. They understand the balance. They understand what the game calls for.",
+      "quote": "It's a good problem to have when you got so many talented guys. We got an unselfish team. They understand the balance. They understand what the game calls for. Each game is different. Sometimes we need Evan to be a high usage guy, other nights it's James, other nights it's Donovan. Of course, James in the pick and roll is always there, but like I said, good problem to have.",
+      "verbatim_original_language": "",
+      "start_seconds": 122,
+      "end_seconds": 149,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson says the Cavs have a good problem with so many talented players, noting that the team understands the balance and unselfishness required to win.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley",
+          "James Harden",
+          "Donovan Mitchell"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kenny Atkinson discusses the team's unselfishness and the balance of usage between key players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:41",
+      "summary_phrase": "Kenny Atkinson on the importance of Evan Mobley's development",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "Him raising his game raises our game. He's our ceiling.",
+      "quote": "We need him. Obviously he's been out for a while, but that's going to be our next step. Him raising his game raises our game. He's our ceiling.",
+      "verbatim_original_language": "",
+      "start_seconds": 161,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Kenny Atkinson on Evan Mobley: Him raising his game raises our game. He is our ceiling.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Kenny Atkinson emphasizes the importance of Evan Mobley's development and return to the lineup for the team's success.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "dyuqaSUQZSU",
+  "url": "https://www.youtube.com/watch?v=dyuqaSUQZSU",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-17T02:53:18Z",
+  "duration_seconds": 183,
+  "processed_at": "2026-12-17T03:09:40Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}

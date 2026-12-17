@@ -1,0 +1,319 @@
+{
+  "video_title": "POSTGAME SOUND: CLEVELAND CAVALIERS VS. ORLANDO MAGIC | COACH SWEENEY & DESMOND BANE",
+  "speakers_seen": [
+    "Coach Sweeney",
+    "Desmond Bane"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:07",
+      "summary_phrase": "Coach Sweeney on defensive struggles against Sam Merrill and Malik Thomas",
+      "names_mentioned": [
+        "Sam Merrill",
+        "Malik Thomas",
+        "Harden",
+        "Mitchell"
+      ],
+      "excerpt": "I thought we were slow to cover the three-point line early and throughout the night.",
+      "quote": "I thought we were slow to cover the three-point line early and throughout the night. Guys like Sam Merrill got it going from three, lost him a couple times. Malik Thomas came in, knocked a couple down. He's been a great shooter as a rookie already. Harden, all-time great, played a great game throughout, offensively dictated in the pick-and-roll and in the ISO, fouled him on a three, fouled Mitchell on a three. Some things that definitely personnel-wise could clean up there. And then some turnovers early especially led to them getting out and going a little bit. So a number of areas that can definitely be cleaned up.",
+      "verbatim_original_language": "",
+      "start_seconds": 7,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Sweeney says the Magic need to clean up defensive personnel errors after struggling to cover the three point line against Sam Merrill and Malik Thomas tonight.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Sam Merrill",
+          "Malik Thomas",
+          "James Harden",
+          "Donovan Mitchell"
+        ],
+        "teams": [
+          "ORL",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney discusses the defensive lapses and personnel challenges faced by the Magic against the Cavaliers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:05",
+      "summary_phrase": "Coach Sweeney on defensive awareness and perimeter coverage",
+      "names_mentioned": [
+        "James",
+        "Harden",
+        "Mitchell"
+      ],
+      "excerpt": "I think just in general the awareness of the shooters has to be better and it will be.",
+      "quote": "When it came to James, he made a couple of tough ones in the pick-and-rolls, second half in front of their bench, double contest, great player making a really tough shot. I think just in general the awareness of the shooters has to be better and it will be.",
+      "verbatim_original_language": "",
+      "start_seconds": 65,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on the defensive game plan against James Harden and the Cavs shooters: The awareness of the shooters has to be better and it will be.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "James Harden"
+        ],
+        "teams": [
+          "ORL",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney reflects on the defensive awareness required to guard James Harden during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:52",
+      "summary_phrase": "Coach Sweeney on managing rotations without Franz Wagner",
+      "names_mentioned": [
+        "Franz"
+      ],
+      "excerpt": "Any time an all-star caliber player is out, it changes how things work.",
+      "quote": "Any time an all-star caliber player is out, it changes how things work. But for us, that's less of the issue and it's more about doing a good job creating advantages, doing a good job making decisions. When the read presents itself to make the right play, pass to a teammate, got to make it. Guys like Tristan have some good looks, we know he's going to knock those in. Some other guys had some good looks, so sometimes you miss them, but we didn't really do a good job on the offensive boards either.",
+      "verbatim_original_language": "",
+      "start_seconds": 112,
+      "end_seconds": 149,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Sweeney addresses the Magic offense without Franz Wagner: It is less about the missing player and more about doing a better job creating advantages and making the right decisions.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Franz Wagner",
+          "Tristan Thompson"
+        ],
+        "teams": [
+          "ORL",
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Coach Sweeney explains how the absence of Franz Wagner affects the team's offensive execution and rotation.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Coach Sweeney",
+      "timestamp": "03:40",
+      "summary_phrase": "Coach Sweeney on size disadvantage and defensive rebounding",
+      "names_mentioned": [
+        "Mobley",
+        "Allen",
+        "Thomas",
+        "Bryant"
+      ],
+      "excerpt": "Their size presents a problem regardless of who's out there.",
+      "quote": "Their size presents a problem regardless of who's out there. Mobley and Allen, and then they played Thomas Bryant with Mobley in that second unit a little bit to really emphasize having more size out there. So for us on the rebounding aspect of it, it really makes you go turn and hit that guy when he's crashing and then multiple guys have to come in and help rebound. And then the defensive end, guarding the basketball, if you do have a little bit of a size disadvantage but you have a quickness advantage, it's better that you try to get into the basketball a little bit more and make it a little bit harder to get down the floor into the paint.",
+      "verbatim_original_language": "",
+      "start_seconds": 220,
+      "end_seconds": 267,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Sweeney on the rebounding battle against the Cavs size: It makes you go turn and hit that guy when he is crashing and then multiple guys have to come in and help rebound.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley",
+          "Jarrett Allen",
+          "Thomas Bryant"
+        ],
+        "teams": [
+          "ORL",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney analyzes the size disadvantage the Magic faced against the Cavaliers frontcourt.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Desmond Bane",
+      "timestamp": "04:42",
+      "summary_phrase": "Desmond Bane on team preparation and slow start",
+      "names_mentioned": [],
+      "excerpt": "I didn't think that we had the appropriate edge tonight.",
+      "quote": "I think it's a complementary game. I didn't think that we had the appropriate edge tonight, and started this morning in the shootaround, just our preparation wasn't the same as it always is. I felt like that lingered into the game as well. We started the game off with a few turnovers. They got going, scored 32 points in the first quarter. So it was a start to finish, I didn't feel like we ever established our foot on the game.",
+      "verbatim_original_language": "",
+      "start_seconds": 282,
+      "end_seconds": 313,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Desmond Bane admits the Magic lacked their usual edge tonight: I did not think that we had the appropriate edge tonight and started this morning in the shootaround our preparation was not the same as it always is.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Desmond Bane evaluates the team's poor preparation and slow start against the Cavaliers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Desmond Bane",
+      "timestamp": "05:33",
+      "summary_phrase": "Desmond Bane on human nature and maintaining team standards",
+      "names_mentioned": [],
+      "excerpt": "I think it's human nature. We just beat a good team twice, home and away.",
+      "quote": "I think it's human nature. We just beat a good team twice, home and away. Good teams in this league, great teams in this league, you can't tell if you come in the building whether or not they've won the last five or lost the last five. Our attitude and our preparation is all we have and we got to protect that and make sure that that standard is being met every opportunity we get.",
+      "verbatim_original_language": "",
+      "start_seconds": 333,
+      "end_seconds": 362,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Desmond Bane on the Magic letting up after recent wins: Great teams in this league you cannot tell if you come in the building whether or not they have won the last five or lost the last five. Our attitude is all we have.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Desmond Bane discusses the importance of maintaining professional standards regardless of recent game results.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Desmond Bane",
+      "timestamp": "06:22",
+      "summary_phrase": "Desmond Bane on defensive discipline and allowing opponent shots",
+      "names_mentioned": [
+        "Merrill",
+        "James",
+        "Mobley"
+      ],
+      "excerpt": "I think it was some of it was game plan and discipline, allowing guys like Merrill, James Harden.",
+      "quote": "I think some of it was game plan and discipline, allowing guys like Merrill, James Harden, guys that we talked about, having to get inside the three-point line, making threes. Mobley making some shots. Give them credit, they made shots, but our defense is better and we could do a better job deterring some of that.",
+      "verbatim_original_language": "",
+      "start_seconds": 382,
+      "end_seconds": 404,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Desmond Bane says the Magic defensive discipline was lacking tonight: We could do a better job deterring some of that.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Sam Merrill",
+          "James Harden",
+          "Evan Mobley"
+        ],
+        "teams": [
+          "ORL",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Desmond Bane critiques the team's defensive discipline in allowing specific Cavaliers players to score.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Desmond Bane",
+      "timestamp": "06:48",
+      "summary_phrase": "Desmond Bane on the difficulty of making opponents uncomfortable",
+      "names_mentioned": [],
+      "excerpt": "The way you start quarters, the way you end quarters says a lot about your team.",
+      "quote": "The way you start quarters, the way you end quarters says a lot about your team. I think we've done a good job of that in stretches this year, really coming out and playing with energy, other teams calling the first timeout. But it seemed like every time somebody was calling a timeout, it was us tonight trying to regroup, so we didn't set the tone.",
+      "verbatim_original_language": "",
+      "start_seconds": 408,
+      "end_seconds": 433,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Desmond Bane on the Magic failing to set the tone: It seemed like every time somebody was calling a timeout it was us tonight trying to regroup so we did not set the tone.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Desmond Bane comments on the team's inability to set the tone and force timeouts from the opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Desmond Bane",
+      "timestamp": "07:41",
+      "summary_phrase": "Desmond Bane on maintaining team mentality despite shooting struggles",
+      "names_mentioned": [],
+      "excerpt": "The mentality has to stay the same, the process has to stay the same.",
+      "quote": "I think that you can't waver. Great game the game before, not so great game tonight, the mentality has to stay the same, the process has to stay the same, your attitude has to stay the same. Those are the conversations that we have all the time, about playing for the feeling, next play mentality, do what you can to win, put your energy in the right places. And when you do that and we do that as a collective, we usually can live with the result and have good results.",
+      "verbatim_original_language": "",
+      "start_seconds": 461,
+      "end_seconds": 496,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Desmond Bane on maintaining consistency: The mentality has to stay the same the process has to stay the same your attitude has to stay the same.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Desmond Bane emphasizes the need for a consistent team mentality following a poor performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "G4MsbDw0o3s",
+  "url": "https://www.youtube.com/watch?v=G4MsbDw0o3s",
+  "channel_team": "Orlando Magic",
+  "published": "2026-12-17T02:57:42Z",
+  "duration_seconds": 513,
+  "processed_at": "2026-12-17T03:10:11Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}
