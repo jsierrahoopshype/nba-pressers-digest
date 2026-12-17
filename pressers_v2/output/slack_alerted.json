@@ -55,6 +55,12 @@
    "run_id": "2026-12-17-overnight",
    "slot_date": "2026-12-17"
   },
+  "0DTkl2pWyD8": {
+   "at": "2026-12-17T23:39:20Z",
+   "quote": "i ve just been doing treatment and i feel mentally i feel great my leg it hurts right now i m going to do some mris later so we ll see how it goes",
+   "run_id": "2026-12-17T2337Z-20utc",
+   "slot_date": "2026-12-17"
+  },
   "0FtBX1zg6IQ": {
    "at": "2026-12-04T09:52:23Z",
    "quote": "sometimes shots just fall and the more aggressive you are the better the outcome at that point nobody was hitting nobody had anything rolling but i feel like i took it upon myself to just lock in on t",
@@ -258,6 +264,12 @@
    "quote": "it s early wemby ain t got loose yet he out there stepped on somebody s foot already he out there with them 25s but i told you before when boston is shooting that three well which they re doing right ",
    "run_id": "2026-12-15T1124Z-14utc",
    "slot_date": "2026-12-14"
+  },
+  "5iji0fX6sc0": {
+   "at": "2026-12-17T23:39:20Z",
+   "quote": "what is the process like of trying to defend luka dončić when he is in that zone for me i am super competitive when i see two shots in a row going in i start trying to pick the pressure up when i play",
+   "run_id": "2026-12-17T2337Z-20utc",
+   "slot_date": "2026-12-17"
   },
   "64lxym7Yg2o": {
    "at": "2026-12-17T09:15:05Z",
@@ -638,6 +650,12 @@
    "run_id": "2026-12-13T0536Z-14utc",
    "slot_date": "2026-12-12"
   },
+  "DjKmoXhLQp0": {
+   "at": "2026-12-17T23:39:20Z",
+   "quote": "the talent now is extraordinary the young kids coming through the professionalism of it has taken a massive leap i was joking with someone not long ago when i was 13 14 15 i wasn t going to the weight",
+   "run_id": "2026-12-17T2337Z-20utc",
+   "slot_date": "2026-12-17"
+  },
   "Dl9BDKDB09U": {
    "at": "2026-12-08T03:31:15Z",
    "quote": "it makes me happy it s funny we were going through the scout this morning and he s a guy that has actually played against these guys in the playoffs so he brought up a couple things and points that th",
@@ -874,6 +892,12 @@
    "run_id": "2026-12-13-overnight",
    "slot_date": "2026-12-13"
   },
+  "JfaGqeF659o": {
+   "at": "2026-12-17T23:39:20Z",
+   "quote": "no major changes on this side last night was interesting because when you look at the clippers nuggets deal some kings fans were looking at that construction and going why couldn t we do that a handfu",
+   "run_id": "2026-12-17T2337Z-20utc",
+   "slot_date": "2026-12-17"
+  },
   "JiINvwwUf1U": {
    "at": "2026-12-05T21:53:56Z",
    "quote": "i think it s very useful to work out our kinks get our rhythm figure out our principles and just talk through some things that we see on the court so i think it s very useful",
@@ -1101,6 +1125,18 @@
    "quote": "he was chirping all game was letting it slide i m not going to give him no attention security did what they needed to do listen obviously fans can do what they want they paid money to be at the game a",
    "run_id": "2026-12-06-overnight",
    "slot_date": "2026-12-06"
+  },
+  "OGtBsuKZZhE": {
+   "at": "2026-12-17T23:39:20Z",
+   "quote": "any time you add teams it s significant and it s something the league hasn t done for a very long time in part because people understand how valuable these franchises have become they continue to not ",
+   "run_id": "2026-12-17T2337Z-20utc",
+   "slot_date": "2026-12-17"
+  },
+  "OaR_I-X1ZBQ": {
+   "at": "2026-12-17T23:39:20Z",
+   "quote": "about two weeks ago someone asked you the identity of the team and on the offensive side you mentioned passing you want to be known as a great passing team you guys had 13 assists in the first quarter",
+   "run_id": "2026-12-17T2337Z-20utc",
+   "slot_date": "2026-12-17"
   },
   "OoXep4d75gU": {
    "at": "2026-12-11T07:11:03Z",
@@ -1571,6 +1607,12 @@
    "quote": "this has been a heck of a 24 hours you won the nba cup i m sure people are hitting you up for extra christmas presents now thanks to that bonus i noticed even dylan asked for it but what has it been l",
    "run_id": "2026-12-15T1124Z-14utc",
    "slot_date": "2026-12-14"
+  },
+  "WqEat_hc8b8": {
+   "at": "2026-12-17T23:39:20Z",
+   "quote": "the breaks in the schedule have adversely affected the team and i think we will get into that a little bit here as well",
+   "run_id": "2026-12-17T2337Z-20utc",
+   "slot_date": "2026-12-17"
   },
   "WtG4ks73fts": {
    "at": "2026-12-07T09:36:08Z",
@@ -2856,113 +2898,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "0DTkl2pWyD8": {
-   "channel": "Toronto Raptors",
-   "clip_count": 10,
-   "content_type": "presser",
-   "date": "2026-12-17",
-   "is_one_off": false,
-   "queued_at": "2026-12-17T23:39:20Z",
-   "run_id": "2026-12-17T2337Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-17",
-   "speaker": "Scottie Barnes",
-   "title": "Toronto Raptors Full Media Availability | Practice | December 17, 2026",
-   "top_quote": "I've just been doing treatment and I feel, mentally, I feel great. My leg, it hurts right now. I'm going to do some MRIs later, so we'll see how it goes.",
-   "video_id": "0DTkl2pWyD8"
-  },
-  "5iji0fX6sc0": {
-   "channel": "Yahoo! Sports",
-   "clip_count": 7,
-   "content_type": "oneoff",
-   "date": "2026-12-17",
-   "is_one_off": true,
-   "queued_at": "2026-12-17T23:39:20Z",
-   "run_id": "2026-12-17T2337Z-20utc",
-   "run_slot": "20utc",
-   "slot_date": "2026-12-17",
-   "speaker": "Jaden McDaniels",
-   "title": "Jaden McDaniels on guarding Luka Dončić and playing with LaMelo Ball",
-   "top_quote": "What is the process like of trying to defend Luka Dončić when he is in that zone? For me, I am super competitive. When I see two shots in a row going in, I start trying to pick the pressure up. When I play and guard these guys like Luka, I try not to let the tough shots get me off my game. I know he is going to make tough shots. As long as I contest and use my length, I feel like I am playing pretty good defense. You just have to give credit to him, he makes tough shots.",
-   "video_id": "5iji0fX6sc0"
-  },
-  "DjKmoXhLQp0": {
-   "channel": "Ball Magnets",
-   "clip_count": 20,
-   "content_type": "oneoff",
-   "date": "2026-12-16",
-   "is_one_off": true,
-   "queued_at": "2026-12-17T23:39:20Z",
-   "run_id": "2026-12-17T2337Z-20utc",
-   "run_slot": "20utc",
-   "slot_date": "2026-12-17",
-   "speaker": "Joe Ingles",
-   "title": "Joe Ingles: Kobe's Final Game, NBA Superstars & the New Guard.",
-   "top_quote": "The talent now is extraordinary. The young kids coming through, the professionalism of it has taken a massive leap. I was joking with someone not long ago, when I was 13, 14, 15, I wasn't going to the weight room. I wasn't worried about my nutrition and diet. Now it's a big thing. Guys are professionally, the professionalism of it has obviously taken a massive leap, and I'm sure that's the same in a lot of sports. I think out of anything, the drive, the competitiveness that they've got. Talent-wise, they're both super, super high-level compared to what I was at that early 20s.",
-   "video_id": "DjKmoXhLQp0"
-  },
-  "JfaGqeF659o": {
-   "channel": "Sactown Sports 1140",
-   "clip_count": 8,
-   "content_type": "oneoff",
-   "date": "2026-12-17",
-   "is_one_off": true,
-   "queued_at": "2026-12-17T23:39:20Z",
-   "run_id": "2026-12-17T2337Z-20utc",
-   "run_slot": "20utc",
-   "slot_date": "2026-12-17",
-   "speaker": "Sam Amick",
-   "title": "Sam Amick on the Sacramento Kings’ Trade Reality: Sabonis, LaVine & Monk",
-   "top_quote": "No major changes on this side. Last night was interesting because when you look at the Clippers-Nuggets deal, some Kings fans were looking at that construction and going, why couldn't we do that? A handful of players that the team didn't want for a guy in Aaron Gordon. The Kings were legitimately interested in Aaron Gordon, his timeline is not on De'Aaron Fox's timeline, and the money is apples to oranges compared to what the Kings are trying to get off of compared to what the Nuggets or the Clippers rather got off of. We'll see, this was just a weird uptick because yesterday was the last day that if you trade for a guy, you can repurpose him before the trade deadline and re-aggregate him in a deal.",
-   "video_id": "JfaGqeF659o"
-  },
-  "OGtBsuKZZhE": {
-   "channel": "Iconic Sonics",
-   "clip_count": 5,
-   "content_type": "oneoff",
-   "date": "2026-12-16",
-   "is_one_off": true,
-   "queued_at": "2026-12-17T23:39:20Z",
-   "run_id": "2026-12-17T2337Z-20utc",
-   "run_slot": "20utc",
-   "slot_date": "2026-12-17",
-   "speaker": "David Aldridge",
-   "title": "David Aldridge Provides the Latest on Sonics’ Return, Ownership Groups & Expansion Timeline",
-   "top_quote": "Any time you add teams, it's significant, and it's something the league hasn't done for a very long time. In part because people understand how valuable these franchises have become. They continue to not only sell tickets at a high rate, their media rights deals continue to get bigger and bigger. I think a lot of people, including the NFL, were surprised by how big the last media rights deal was with the new partners with Amazon and with bringing NBC back and Peacock. For them to almost triple their previous rights deal, I think got everybody's attention that the NBA is still an extremely viable, valuable product, commodity, with global reach now. There's nothing but hedge fund people investing in teams, billionaires. You can't Mark Cuban got out for a reason. Mark Cuban is really rich, but it's a different kind of rich now. It's a different level of wealth that's required to properly run an NBA franchise these days.",
-   "video_id": "OGtBsuKZZhE"
-  },
-  "OaR_I-X1ZBQ": {
-   "channel": "Dallas Mavericks",
-   "clip_count": 5,
-   "content_type": "presser",
-   "date": "2026-12-17",
-   "is_one_off": false,
-   "queued_at": "2026-12-17T23:39:20Z",
-   "run_id": "2026-12-17T2337Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-17",
-   "speaker": "Dusty May",
-   "title": "Dusty May Pregame Press Conference | Dallas Mavericks at Philadelphia 76ers",
-   "top_quote": "About two weeks ago, someone asked you the identity of the team and on the offensive side, you mentioned passing. You want to be known as a great passing team. You guys had 13 assists in the first quarter last night, the ball was moving. Is that what you are talking about? Are you guys getting closer to what you envision for this team to look offensively? I wouldn't go that far. We still have a ways to go. When you take away the transition baskets and our ability to score off turnovers, our offensive efficiency, we haven't executed really well yet. We are passing the ball better, we are finding the windows to make ourselves available. Last night, there were a couple instances when we could have turned down a good one for a great one and we didn't. So we are still striving, but we are making progress.",
-   "video_id": "OaR_I-X1ZBQ"
-  },
-  "WqEat_hc8b8": {
-   "channel": "The Philadelphia Inquirer",
-   "clip_count": 10,
-   "content_type": "oneoff",
-   "date": "2026-12-15",
-   "is_one_off": true,
-   "queued_at": "2026-12-17T23:39:20Z",
-   "run_id": "2026-12-17T2337Z-20utc",
-   "run_slot": "20utc",
-   "slot_date": "2026-12-17",
-   "speaker": "Chris Hine",
-   "title": "As NBA trade season opens, what are the Sixers going to be looking for? | Sixers Extra",
-   "top_quote": "The breaks in the schedule have adversely affected the team, and I think we will get into that a little bit here as well.",
-   "video_id": "WqEat_hc8b8"
-  }
- }
+ "pending": {}
 }
