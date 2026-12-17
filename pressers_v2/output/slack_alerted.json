@@ -452,12 +452,6 @@
    "run_id": "2026-12-05T0225Z-20utc",
    "slot_date": "2026-12-04"
   },
-  "90Lc4QVTISQ": {
-   "at": "2026-12-02T22:49:26Z",
-   "quote": "we talked about the fight to get back in it even though it doesn t feel great all the time we were able to close the gap tied up i think twice there at 90 and then 92 it was similar to the other night",
-   "run_id": "2026-12-02-overnight",
-   "slot_date": "2026-12-02"
-  },
   "94gokR9a-tU": {
    "at": "2026-12-15T15:01:58Z",
    "quote": "this is just more of just being precautionary i m not sure what s going to happen but i don t think we ll know until game day for sure",
@@ -584,12 +578,6 @@
    "run_id": "2026-12-11-overnight",
    "slot_date": "2026-12-11"
   },
-  "CCudjzKwlqw": {
-   "at": "2026-12-02T22:49:26Z",
-   "quote": "really helpful that s pretty much all we watch just the game from last game so just learn from our mistakes switching up coverages stuff like that so yeah pretty simple",
-   "run_id": "2026-12-02-overnight",
-   "slot_date": "2026-12-02"
-  },
   "CDZPe1kI-hk": {
    "at": "2026-12-11T07:11:03Z",
    "quote": "this game seemed to flow based on which team was controlling the glass and you guys really did that the entire second half what was the key between you and isaiah hartenstein making sure that the rebo",
@@ -692,12 +680,6 @@
    "run_id": "2026-12-06T0140Z-20utc",
    "slot_date": "2026-12-05"
   },
-  "F5EGsQHJo6U": {
-   "at": "2026-12-02T22:49:26Z",
-   "quote": "a lot of people thought with the teams that were tanking last year that toronto overachieved they had 46 wins or so so there was a question of whether there would be some form of a regression to the m",
-   "run_id": "2026-12-02-overnight",
-   "slot_date": "2026-12-02"
-  },
   "F8QHzguTKnQ": {
    "at": "2026-12-09T09:17:13Z",
    "quote": "i am told that the wizards and anthony davis are not expected to have any conversations about a contract extension moving forward that is why league sources believe that the wizards and anthony davis ",
@@ -733,12 +715,6 @@
    "quote": "i just try to breathe through it all talk to craig we do a lot of work and i m just being prepared for the moment before the moment even comes i ve said it last night it s just about will has prepared",
    "run_id": "2026-12-12T0703Z-14utc",
    "slot_date": "2026-12-11"
-  },
-  "GEi4UJ-iEf0": {
-   "at": "2026-12-02T22:49:26Z",
-   "quote": "it s going to come three ball is going to go down as long as we keep getting downhill to the basket getting the open shots and we re taking open shots and everybody s shooting them in rhythm you see u",
-   "run_id": "2026-12-02-overnight",
-   "slot_date": "2026-12-02"
   },
   "GLHFqx-PBcE": {
    "at": "2026-12-10T05:04:02Z",
@@ -1834,12 +1810,6 @@
    "run_id": "2026-12-15T1458Z-20utc",
    "slot_date": "2026-12-14"
   },
-  "dk2K4G8XvkQ": {
-   "at": "2026-12-02T22:49:26Z",
-   "quote": "where did this game get away from you guys third quarter you know the first two quarters we were good great energy bad start to the third and then you know it kind of snowballed from there siakam just",
-   "run_id": "2026-12-02-overnight",
-   "slot_date": "2026-12-02"
-  },
   "ds6bmsM8TOE": {
    "at": "2026-12-09T00:43:28Z",
    "quote": "within the bounds of the game teams are being more physical they re grabbing they re pulling and they re trying to see what they can get away with as a point of emphasis do you lose ground as a team i",
@@ -1899,12 +1869,6 @@
    "quote": "i m just trying to help in any way i can like you said i m getting opportunities so just trying to make the most of it and trying to make an impact on the game offensively defensively just anyway i ca",
    "run_id": "2026-12-13T0536Z-14utc",
    "slot_date": "2026-12-12"
-  },
-  "f8lMv6V-hjU": {
-   "at": "2026-12-02T22:49:26Z",
-   "quote": "it feels good obviously being this early into the season and finding chemistry with a new group of guys obviously a new coach and it s just a new feeling in dallas so i think for us it s great obvious",
-   "run_id": "2026-12-02-overnight",
-   "slot_date": "2026-12-02"
   },
   "f9WLHae_jCc": {
    "at": "2026-12-10T05:04:02Z",
@@ -2535,12 +2499,6 @@
    "run_id": "2026-12-12T0703Z-14utc",
    "slot_date": "2026-12-11"
   },
-  "sO3sIPw3wRc": {
-   "at": "2026-12-02T22:49:26Z",
-   "quote": "the max you got they helped out what you mean you know you don t want them to have ptsd kicking in later on in life just play man i appreciate everything you did all the rebounds you got all the littl",
-   "run_id": "2026-12-02-overnight",
-   "slot_date": "2026-12-02"
-  },
   "sOUejol6si8": {
    "at": "2026-12-11T09:48:35Z",
    "quote": "looking back at our last game their size and physicality they took advantage of that they made a ton of shots 23 made threes that last game 50 points in the paint we turned it over 16 times for 23 poi",
@@ -2850,5 +2808,86 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "6AjsJMvJiZA": {
+   "channel": "Sacramento Kings",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-16",
+   "is_one_off": false,
+   "queued_at": "2026-12-17T01:26:44Z",
+   "run_id": "2026-12-17T0125Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-16",
+   "speaker": "Mike Woodson",
+   "title": "Mike Woodson believes winning can ‘cure’ Kings’ problems | NBC Sports California",
+   "top_quote": "They've had their injuries, but they're still solid. You just mention Shai, that's all you got to say. He makes players around him so much better, and Mitchell, McCain, it just goes on. The big fellow played well against us back at home, so that's a problem. They're solid.",
+   "video_id": "6AjsJMvJiZA"
+  },
+  "EkA4yqmaQPg": {
+   "channel": "New Orleans Pelicans",
+   "clip_count": 9,
+   "content_type": "presser",
+   "date": "2026-12-16",
+   "is_one_off": false,
+   "queued_at": "2026-12-17T01:26:44Z",
+   "run_id": "2026-12-17T0125Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-16",
+   "speaker": "Jamahl Mosley",
+   "title": "LIVE: Pelicans vs. Knicks Pregame w/ Jamahl Mosley 12/16/2026",
+   "top_quote": "They know, you know, knowing Coach Brown, they know they're the hunted now. Everybody's coming after them. You're going to get everyone's best game coming out. And so they're prepared that way, both offensively and defensively. The guys know their roles, they understand who they are as a team. So they don't take it lightly, I can see, and they're trying to do everything they can to repeat. But also, the level of detail and attention that they have to have every single night because teams are coming after them.",
+   "video_id": "EkA4yqmaQPg"
+  },
+  "KN-8w92kNKg": {
+   "channel": "Dallas Mavericks",
+   "clip_count": 10,
+   "content_type": "presser",
+   "date": "2026-12-16",
+   "is_one_off": false,
+   "queued_at": "2026-12-17T01:26:44Z",
+   "run_id": "2026-12-17T0125Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-16",
+   "speaker": "Dusty May",
+   "title": "Dusty May Pregame Press Conference | Dallas Mavericks at Brooklyn Nets",
+   "top_quote": "I want to give a quick injury update on PJ Washington. He recently underwent further testing on his finger and an MRI confirmed a left fourth finger spring. He'll be re-evaluated in seven to 10 days.",
+   "video_id": "KN-8w92kNKg"
+  },
+  "fi8RmMeb0S8": {
+   "channel": "Chicago Bulls",
+   "clip_count": 17,
+   "content_type": "presser",
+   "date": "2026-12-16",
+   "is_one_off": false,
+   "queued_at": "2026-12-17T01:26:44Z",
+   "run_id": "2026-12-17T0125Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-16",
+   "speaker": "Caleb Wilson",
+   "title": "PRESS CONFERENCE: Caleb Wilson INJURY UPDATE & Tiago Splitter on Bulls News & More!",
+   "top_quote": "I have doctors and people who are above me that think that I should take my time. So I'm just listening to them and gathering the knowledge that they give to me and letting that guide me in my return to play.",
+   "video_id": "fi8RmMeb0S8"
+  },
+  "q8Vojr_rdMk": {
+   "channel": "Chicago Bulls",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-16",
+   "is_one_off": false,
+   "queued_at": "2026-12-17T01:26:44Z",
+   "run_id": "2026-12-17T0125Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-16",
+   "speaker": "Pack",
+   "title": "BULLS PREGAME: Caleb Wilson NEARS RETURN as Chicago Takes on Lauri Markkanen & Jazz | CHGO Bulls",
+   "top_quote": "I really think it's the chair she's sitting in. That's also, you know, a little carpeted. That chair. So I think every time she gets up and feels the friction, she takes that with her and then her superpowers continue to kick in.",
+   "video_id": "q8Vojr_rdMk"
+  }
+ }
 }

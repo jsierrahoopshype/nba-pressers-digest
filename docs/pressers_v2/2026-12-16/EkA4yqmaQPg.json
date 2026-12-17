@@ -1,0 +1,327 @@
+{
+  "video_title": "LIVE: Pelicans vs. Knicks Pregame w/ Jamahl Mosley 12/16/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "05:34",
+      "summary_phrase": "Jamahl Mosley on the mindset of defending champions",
+      "names_mentioned": [
+        "Brown"
+      ],
+      "excerpt": "they know they're the hunted now. Everybody's coming after them. You're going to get everyone's best game",
+      "quote": "They know, you know, knowing Coach Brown, they know they're the hunted now. Everybody's coming after them. You're going to get everyone's best game coming out. And so they're prepared that way, both offensively and defensively. The guys know their roles, they understand who they are as a team. So they don't take it lightly, I can see, and they're trying to do everything they can to repeat. But also, the level of detail and attention that they have to have every single night because teams are coming after them.",
+      "verbatim_original_language": "",
+      "start_seconds": 334,
+      "end_seconds": 369,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the challenge of facing the defending champions: They know they are the hunted now. Everybody is coming after them. They do not take it lightly and they are trying to do everything they can to repeat.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Brown"
+        ],
+        "teams": [
+          "NOP",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Pelicans head coach Jamahl Mosley discusses the mindset of the defending champion Knicks ahead of their game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "06:21",
+      "summary_phrase": "Jamahl Mosley on the defensive strengths of the Knicks",
+      "names_mentioned": [
+        "OG",
+        "Bridges",
+        "Brunson",
+        "Hart",
+        "Cat"
+      ],
+      "excerpt": "they're extremely handsy. And any time you attack the paint, they're going to collapse",
+      "quote": "They've got great handsy defenders. You talk about OG, what he's able to do, Bridges, what he's able to do. Brunson does a great job taking charges, being in the right position. Cat, active hands on the basketball. Hart, getting defensive rebounds, taking charges, all the little things. But they're extremely handsy. And any time you attack the paint, they're going to collapse, they're going to swipe, they're going to reach and hole, reach at the basketball. So we've got to take care of it and make sure we've got our spacing right and when we get to that paint, we've got to make sure we're willing to spray it to the perimeter and don't hold and if you're open, you've got to let it fly.",
+      "verbatim_original_language": "",
+      "start_seconds": 381,
+      "end_seconds": 429,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the Knicks defensive intensity: They are extremely handsy. Any time you attack the paint they are going to collapse, swipe, and reach at the basketball. We have to take care of it and make sure our spacing is right.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "OG Anunoby",
+          "Mikal Bridges",
+          "Jalen Brunson",
+          "Karl-Anthony Towns",
+          "Josh Hart"
+        ],
+        "teams": [
+          "NOP",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley describes the defensive strengths of the New York Knicks roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "07:12",
+      "summary_phrase": "Jamahl Mosley on Jeremiah's development and recent shooting",
+      "names_mentioned": [
+        "Jeremiah",
+        "Sham",
+        "RG"
+      ],
+      "excerpt": "trying to find that navigate the times of being super aggressive versus distributing",
+      "quote": "He and I have talked about it. I think he puts all the work in. Trying to find that navigate the times of being super aggressive versus distributing and using his speed to the advantage to get early baskets. I think those are all pieces that he's putting together more and more as we've changed the team, changed guys. I think he's just continuing to figure that out. So we'll watch film, we'll sit down and talk about it. But for him to be able to knock shots down, he put the work in the night before, he's getting in the gym, he's working with Sham and RG, making sure he's getting his game right and I think that's very important for him to see the ball go through the hoop.",
+      "verbatim_original_language": "",
+      "start_seconds": 432,
+      "end_seconds": 482,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on Jeremiah's development: He is trying to navigate the times of being super aggressive versus distributing and using his speed to his advantage. He is putting the work in and continuing to figure that out.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jeremiah"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the development and shooting performance of his player Jeremiah.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "08:19",
+      "summary_phrase": "Jamahl Mosley on MPJ's impact on the Pelicans",
+      "names_mentioned": [
+        "MPJ"
+      ],
+      "excerpt": "a professionalism about him, knowing he's won a championship, knows how to get his shot at any time",
+      "quote": "A professionalism about him, knowing he's won a championship, knows how to get his shot at any time, knows the spacing on the floor, his communication about the things that he sees, how teams are guarding him, how he can open up the floor for other people on the floor. I think he was willing to do that. If his shot's not falling, he's willing to take a different role in that scenario to space the floor to provide for others.",
+      "verbatim_original_language": "",
+      "start_seconds": 499,
+      "end_seconds": 530,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on MPJ: He has a professionalism about him. He knows how to get his shot at any time and knows the spacing on the floor. If his shot is not falling he is willing to take a different role to provide for others.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Michael Porter Jr."
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the impact and professionalism Michael Porter Jr. brings to the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "10:22",
+      "summary_phrase": "Jamahl Mosley on potential facility upgrades and team environment",
+      "names_mentioned": [
+        "Benson"
+      ],
+      "excerpt": "if there's a possibility to upgrade facilities and things of that nature, you welcome it",
+      "quote": "First, that's above my pay grade. So what I focus on is our team and in the locker room and who we have here. But you know, you know that if there's a possibility to upgrade facilities and things of that nature, you welcome it. And I have all the trust in Mrs. Benson and what she's going to do to make this the best environment that we can be in.",
+      "verbatim_original_language": "",
+      "start_seconds": 622,
+      "end_seconds": 649,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on potential facility upgrades: That is above my pay grade. If there is a possibility to upgrade facilities you welcome it. I have all the trust in Mrs. Benson to make this the best environment we can be in.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Gayle Benson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley responds to a question regarding potential facility upgrades for the Pelicans organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "10:55",
+      "summary_phrase": "Jamahl Mosley on his professional relationship with Jordan",
+      "names_mentioned": [
+        "Jordan"
+      ],
+      "excerpt": "Jordan and I are great. Like professionally, personally, that's what it is",
+      "quote": "I only know the things that are in our locker room, the people that I come in contact with and Jordan and I are great. Like professionally, personally, that's what it is. I don't go off of things that people are saying on the outside with the noise and what not. I focus on our organization, how we can continue to grow, how we can put each one of these guys in the best position to be successful both on and off the court. But relationship is great.",
+      "verbatim_original_language": "",
+      "start_seconds": 655,
+      "end_seconds": 689,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jamahl Mosley addresses rumors regarding his relationship with Jordan: I do not go off of things that people are saying on the outside with the noise. I focus on our organization. Our relationship is great.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jordan"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley addresses media speculation regarding his professional relationship with Jordan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "12:11",
+      "summary_phrase": "Jamahl Mosley on Zion's All-Star candidacy",
+      "names_mentioned": [
+        "Zion"
+      ],
+      "excerpt": "he should be walking into that All-Star vote for sure",
+      "quote": "I have not talked about it a ton, but I'm glad you brought it up because he's just focused on night in and night out just playing his best basketball. But I think he should be walking into that All-Star vote for sure. There's not, I mean, he's playing some some great basketball for us. And the way he's been working, the way his attitude has been, the way his approach to every single game has been has just been fantastic. So he definitely, definitely deserves that All-Star nod.",
+      "verbatim_original_language": "",
+      "start_seconds": 731,
+      "end_seconds": 765,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Jamahl Mosley is backing Zion Williamson for an All-Star spot: He should be walking into that All-Star vote for sure. The way he has been working, his attitude, and his approach to every single game has been fantastic.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley advocates for Zion Williamson to receive an All-Star selection based on his recent performance.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "12:50",
+      "summary_phrase": "Jamahl Mosley on defensive strategy against three-point shooters",
+      "names_mentioned": [
+        "Jaylen",
+        "OG",
+        "Hart"
+      ],
+      "excerpt": "guys that are just pure knockdown three-point shooters, you got to get to their body",
+      "quote": "A little bit, but guys are shooting it so well. Like there, these guards like Jaylen is putting guys in position. Like OG shooting 40 plus from the corners. So you got to know exactly how you close out on him, which is get him off the line. You know, not a fly by, but get him making put the basketball on the floor. Hart shooting the ball better. And I think you just got to know who you're closing out and how you're closing out. The guys that are just pure knockdown three-point shooters, you got to get to their body and make them put the ball on the floor. Guys that can create a little bit off the dribble, you got to be a little bit more calculated.",
+      "verbatim_original_language": "",
+      "start_seconds": 770,
+      "end_seconds": 820,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley on defensive strategy against shooters: You have to know exactly how you close out. The guys that are pure knockdown shooters you have to get to their body and make them put the ball on the floor.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaylen Brunson",
+          "OG Anunoby",
+          "Josh Hart"
+        ],
+        "teams": [
+          "NOP",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the defensive strategy for closing out on Knicks shooters.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "13:34",
+      "summary_phrase": "Jamahl Mosley on Jaylen's growth as a player",
+      "names_mentioned": [
+        "Jaylen"
+      ],
+      "excerpt": "he's always been a winner. He's always been a great teammate. He's always been a leader",
+      "quote": "So happy for him. You know, knowing him, I've known Jaylen since high school. And so he's always been a winner. He's always been a great teammate. He's always been a leader. I mean, just watching him win a championship for the city, I mean, that's just what he does. He finds ways to win. I think it's excited for him, excited for his family, just because of what he's able to do and he never let drafted, undrafted, never get to him. He just continued to put his head down and work and I think that says so much about him and his family.",
+      "verbatim_original_language": "",
+      "start_seconds": 814,
+      "end_seconds": 854,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on Jaylen: I have known him since high school and he has always been a winner. He never let being drafted or undrafted get to him. He just continued to put his head down and work.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaylen Brunson"
+        ],
+        "teams": [
+          "NOP",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley reflects on his long-term relationship with Jaylen Brunson and his growth as a player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "EkA4yqmaQPg",
+  "url": "https://www.youtube.com/watch?v=EkA4yqmaQPg",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-16T23:31:04Z",
+  "duration_seconds": 884,
+  "processed_at": "2026-12-17T01:26:43Z",
+  "run_id": "2026-12-17T0125Z-20utc",
+  "is_one_off": false
+}

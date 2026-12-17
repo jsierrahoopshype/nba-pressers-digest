@@ -1,0 +1,332 @@
+{
+  "video_title": "BULLS PREGAME: Caleb Wilson NEARS RETURN as Chicago Takes on Lauri Markkanen & Jazz | CHGO Bulls",
+  "speakers_seen": [
+    "Pack",
+    "Big Dave",
+    "Caleb Wilson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Pack",
+      "speakers": [
+        "Pack",
+        "Big Dave"
+      ],
+      "timestamp": "02:00",
+      "summary_phrase": "The impact of the chair on Sarah Bear's performance",
+      "names_mentioned": [
+        "Sarah Bear"
+      ],
+      "excerpt": "I really think it's the chair she's sitting in. That's also, you know, a little carpeted.",
+      "text_blocks": [
+        {
+          "speaker": "Pack",
+          "text": "I really think it's the chair she's sitting in."
+        },
+        {
+          "speaker": "Big Dave",
+          "text": "That's also, you know, a little carpeted. That chair. So I think every time she gets up and feels the friction, she takes that with her and then her superpowers continue to kick in."
+        }
+      ],
+      "start_seconds": 120,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 1,
+      "social_score": 2,
+      "social_post": "Pack shares a strange theory that Sarah Bear's performance is tied to the friction of the carpeted chair she sits in.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Pack discusses the performance of a person named Sarah Bear in relation to the chair she is sitting in.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Pack",
+      "speakers": [
+        "Pack",
+        "Big Dave"
+      ],
+      "timestamp": "03:10",
+      "summary_phrase": "The evolving dynamic between Lauri Markkanen and Jalen Hope",
+      "names_mentioned": [
+        "Lauri Markkanen",
+        "Jalen Hope"
+      ],
+      "excerpt": "The logic and hope are starting to meet each other and hang out a little bit.",
+      "text_blocks": [
+        {
+          "speaker": "Pack",
+          "text": "The logic and hope are starting to meet each other and hang out a little bit. They are starting to flirt with each other."
+        },
+        {
+          "speaker": "Big Dave",
+          "text": "You know what I mean? Logic and hope are starting to, you know, flirt with each other. You know, Hope has always been trying to flirt with Logic. Logic is like, 'Man, you don't get away from me,' you know, with all that. But now, Logic and Hope are starting to, you know, flirt with each other."
+        }
+      ],
+      "start_seconds": 190,
+      "end_seconds": 221,
+      "speaker_confidence": "named",
+      "news_score": 1,
+      "social_score": 2,
+      "social_post": "Pack describes the evolving dynamic between Lauri Markkanen and Jalen Hope by saying logic and hope are starting to flirt with each other.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Lauri Markkanen",
+          "Jalen Hope"
+        ],
+        "teams": [
+          "CHI",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Pack comments on the evolving dynamic between Lauri Markkanen and Jalen Hope.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Pack",
+      "timestamp": "04:12",
+      "summary_phrase": "Darryn Peterson's injury status and recovery timeline",
+      "names_mentioned": [
+        "Darryn Peterson",
+        "Caleb Wilson",
+        "Josh Green"
+      ],
+      "excerpt": "He will be re-evaluated in roughly 10 days dealing with an adductor strain will not play tonight.",
+      "quote": "Darryn Peterson, number two pick from this 2026 draft class, two spots ahead of Caleb Wilson, who has played 27 and started 27 for the Jazz so far this season, left their game on Monday night early after playing just 10 minutes and is now on the injury report. The team issued an update earlier today. He will be re-evaluated in roughly 10 days dealing with an adductor strain will not play tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 252,
+      "end_seconds": 280,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Darryn Peterson is out tonight and will be re-evaluated in 10 days due to an adductor strain.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darryn Peterson",
+          "Caleb Wilson"
+        ],
+        "teams": [
+          "CHI",
+          "UTA"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Pack provides an update on the injury status of Darryn Peterson who will be re-evaluated in ten days due to an adductor strain.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Caleb Wilson",
+      "timestamp": "09:48",
+      "summary_phrase": "Caleb Wilson on his recovery process and return to play",
+      "names_mentioned": [
+        "Caleb Wilson",
+        "Thiago"
+      ],
+      "excerpt": "I have doctors and people who are above me that think that I should take my time.",
+      "quote": "I feel great, you know, I was able to play, get some up and down running and then also just get back in the drills and also play some defense, so it was a great time. I have doctors and people who are above me that think that I should take my time, so I'm just listening to them and gathering the knowledge that they give to me and kind of letting that guide me in my return to play. I trust the process and I know when I come back, I'll be great.",
+      "verbatim_original_language": "",
+      "start_seconds": 588,
+      "end_seconds": 624,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Caleb Wilson says he feels great and is trusting the medical staff's process regarding his return to play.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI",
+          "UTA"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Caleb Wilson discusses his recovery process and his trust in the medical staff regarding his return to play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Caleb Wilson",
+      "timestamp": "12:40",
+      "summary_phrase": "Caleb Wilson on learning from watching other NBA players",
+      "names_mentioned": [
+        "Caleb Wilson",
+        "Giannis Antetokounmpo",
+        "Shai Gilgeous-Alexander",
+        "Franz Wagner",
+        "Jayson Tatum",
+        "Jared Vanderbilt",
+        "Jaden McDaniels"
+      ],
+      "excerpt": "Just watching film of other great players in the NBA, seeing things they do well.",
+      "quote": "First of all, just watching film of other great players in the NBA, seeing things they do well and kind of learn from that. And then also learn from my teammates and also learn about the players we're playing, like just watching Giannis Antetokounmpo play, how Shai Gilgeous-Alexander played the other night, and just seeing things that they do and the habits they have and the way they're able to get to their shots and play defense is all things that I've been able to take into account. I watch a lot of people, honestly. Jaden McDaniels is a really good defender, just people that I feel like I can take a little bits and pieces off of to make myself better.",
+      "verbatim_original_language": "",
+      "start_seconds": 760,
+      "end_seconds": 807,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Caleb Wilson says he is studying film of players like Giannis Antetokounmpo, Shai Gilgeous-Alexander, and Jaden McDaniels to improve his own habits and defensive play.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Shai Gilgeous-Alexander",
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Caleb Wilson explains how he learns by watching film of other NBA players to improve his own game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Pack",
+      "speakers": [
+        "Pack",
+        "Big Dave"
+      ],
+      "timestamp": "24:50",
+      "summary_phrase": "Analysis of the Utah Jazz offseason trades and signings",
+      "names_mentioned": [
+        "Darryn Peterson",
+        "Walker Kessler",
+        "John Konchar",
+        "Cody Williams",
+        "Josh Green",
+        "Keyonte George",
+        "Jusuf Nurkic",
+        "Jaxson Hayes",
+        "Josh Okogie",
+        "Mo Bamba"
+      ],
+      "excerpt": "They traded their big man, your guy Walker Kessler, to the Lakers who paid up big.",
+      "text_blocks": [
+        {
+          "speaker": "Pack",
+          "text": "They traded their big man, your guy Walker Kessler, to the Lakers who paid up big in that sign and trade deal. It was a sign and trade, so he signed with Utah, four years, 129.5 million, and then got sent to LA for two first-round picks and two first-round pick swaps. They also made a secondary trade sending Konchar and Cody Williams to Minnesota for Josh Green and cash. They resigned their current leading scorer Keyonte George on a five-year 155.5 million dollar extension. Also brought back the vet Jusuf Nurkic for two years and 22. In free agency, they signed Jaxson Hayes to a two-year deal, Josh Okogie to a two-year deal, and Mo Bamba also on a two-year deal, rounding out their depth of their frontcourt."
+        },
+        {
+          "speaker": "Big Dave",
+          "text": "He's been solid for them."
+        }
+      ],
+      "start_seconds": 1490,
+      "end_seconds": 1542,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Pack breaks down the Utah Jazz offseason moves, including the Walker Kessler sign and trade to the Lakers and the extension for Keyonte George.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Walker Kessler",
+          "Konchar",
+          "Cody Williams",
+          "Josh Green",
+          "Keyonte George",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Okogie",
+          "Mo Bamba"
+        ],
+        "teams": [
+          "CHI",
+          "UTA",
+          "LAL",
+          "MIN"
+        ],
+        "topics": [
+          "contracts",
+          "trades"
+        ],
+        "context": "Pack summarizes various offseason trades and contract extensions involving the Utah Jazz and other NBA teams.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Pack",
+      "timestamp": "29:46",
+      "summary_phrase": "Pregame betting picks for Keyonte George and Josh Giddey",
+      "names_mentioned": [
+        "Keyonte George",
+        "Darryn Peterson",
+        "Matas Buzelis",
+        "Josh Giddey"
+      ],
+      "excerpt": "I like Keyonte George to have a 20 piece tonight, especially with the absence of Darryn Peterson.",
+      "quote": "Keyonte George is averaging just over 21 points a game and you're getting plus 100 odds on Keyonte George scoring 20 tonight, especially with the absence of Darryn Peterson. All the more reason for Keyonte George to get up buckets, so I like Keyonte George to have a 20 piece tonight. Matas Buzelis did not have a good shooting night on Monday. I like Matas to knock down a few threes tonight. Three or more made threes from Matas at plus 150, solid value there. And then how about this, Josh Giddey getting 10 or more dimes tonight at plus 135. I think he will have some success finding those spots where he can pick this Jazz team apart on defense.",
+      "verbatim_original_language": "",
+      "start_seconds": 1786,
+      "end_seconds": 1833,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Pack likes Keyonte George to score 20 points, Matas Buzelis to hit three or more threes, and Josh Giddey to record 10 or more assists in tonight's matchup against the Jazz.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Keyonte George",
+          "Darryn Peterson",
+          "Matas Buzelis",
+          "Josh Giddey"
+        ],
+        "teams": [
+          "CHI",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Pack provides pregame betting analysis and predictions for Keyonte George, Matas Buzelis, and Josh Giddey.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "q8Vojr_rdMk",
+  "url": "https://www.youtube.com/watch?v=q8Vojr_rdMk",
+  "channel_team": "Chicago Bulls",
+  "published": "2026-12-17T01:08:50Z",
+  "duration_seconds": 1940,
+  "processed_at": "2026-12-17T01:26:19Z",
+  "run_id": "2026-12-17T0125Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

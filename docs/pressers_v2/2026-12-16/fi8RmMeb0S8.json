@@ -1,0 +1,558 @@
+{
+  "video_title": "PRESS CONFERENCE: Caleb Wilson INJURY UPDATE & Tiago Splitter on Bulls News & More!",
+  "speakers_seen": [
+    "Caleb Wilson",
+    "Tiago Splitter"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Caleb Wilson",
+      "timestamp": "00:25",
+      "summary_phrase": "Caleb Wilson on his recovery process and trusting medical staff",
+      "names_mentioned": [],
+      "excerpt": "I have doctors and people who are above me that think that I should take my time.",
+      "quote": "I have doctors and people who are above me that think that I should take my time. So I'm just listening to them and gathering the knowledge that they give to me and letting that guide me in my return to play.",
+      "text_blocks": [],
+      "start_seconds": 25,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Caleb Wilson on his injury recovery: I have doctors and people who are above me that think that I should take my time. So I am just listening to them and gathering the knowledge that they give to me and letting that guide me.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Caleb Wilson discusses his recovery process and following medical advice regarding his return to play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Caleb Wilson",
+      "timestamp": "00:57",
+      "summary_phrase": "Caleb Wilson on managing contact and physical play during recovery",
+      "names_mentioned": [],
+      "excerpt": "You can't really control it too much, but just like free-game accident plays, just try to monitor that.",
+      "quote": "You can't really control it too much, but just like free-game accident plays, like going up for dunks and things like that, just try to monitor that and try to keep away from those.",
+      "text_blocks": [],
+      "start_seconds": 57,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Caleb Wilson on managing contact during his recovery: You cannot really control it too much, but just like free game accident plays, like going up for dunks and things like that, just try to monitor that and try to keep away from those.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Caleb Wilson explains how he is managing physical contact and avoiding risky plays during his recovery.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Caleb Wilson",
+      "timestamp": "02:31",
+      "summary_phrase": "Caleb Wilson on team chemistry and his role in winning",
+      "names_mentioned": [],
+      "excerpt": "We're playing together much better, we're having fun out there and more than anything we're starting to win.",
+      "quote": "We're playing together much better, we're having fun out there and more than anything we're starting to win some games. So it's my job to come back here and help us win some more.",
+      "text_blocks": [],
+      "start_seconds": 151,
+      "end_seconds": 164,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Caleb Wilson on the Bulls recent momentum: We are playing together much better, we are having fun out there and more than anything we are starting to win some games. It is my job to come back here and help us win some more.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Caleb Wilson reflects on the team's recent winning streak and his desire to contribute upon his return.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Caleb Wilson",
+      "timestamp": "03:20",
+      "summary_phrase": "Caleb Wilson on players he studies to improve his game",
+      "names_mentioned": [
+        "Franz Wagner",
+        "Jayson Tatum",
+        "Jalen McDaniels"
+      ],
+      "excerpt": "I like Franz Wagner a lot, plays really well in the paint, plays off two feet well.",
+      "quote": "I like Franz Wagner a lot, plays really well in the paint, plays off two feet well. I watch a lot of Jayson Tatum, we have some similarities even though he went to Duke. I watch a lot of guys that are just bigger guards and then even defensively I watch a lot of people. Jalen McDaniels is a really good defender, just people that I feel like I can take little bits and pieces off of to make myself better.",
+      "text_blocks": [],
+      "start_seconds": 200,
+      "end_seconds": 231,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Caleb Wilson on his player inspirations: I watch a lot of Jayson Tatum, we have some similarities. I watch a lot of guys that are just bigger guards and then even defensively I watch a lot of people like Jalen McDaniels.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Franz Wagner",
+          "Jayson Tatum",
+          "Jalen McDaniels"
+        ],
+        "teams": [
+          "CHI",
+          "ORL",
+          "BOS",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Caleb Wilson lists various NBA players he studies to improve his own game and defensive skills.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Caleb Wilson",
+      "timestamp": "03:51",
+      "summary_phrase": "Caleb Wilson on learning from Giannis Antetokounmpo and Kevin Durant",
+      "names_mentioned": [
+        "Giannis Antetokounmpo",
+        "Kevin Durant"
+      ],
+      "excerpt": "I don't look at learning moves and individual things they do, I just look at their approach.",
+      "quote": "I don't look at learning moves and individual things they do, I just look at their approach to the game. How they gather their guys when we go on a run, their body language when things happen, how they approach the game to being a leader and also just their ability to control the games with and without the ball.",
+      "text_blocks": [],
+      "start_seconds": 231,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Caleb Wilson on what he learns from stars like Giannis and KD: I do not look at learning moves and individual things they do, I just look at their approach to the game, their body language, and how they lead.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Kevin Durant"
+        ],
+        "teams": [
+          "CHI",
+          "MIL",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Caleb Wilson explains what he learns from observing the leadership and approach of Giannis Antetokounmpo and Kevin Durant.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tiago Splitter",
+      "timestamp": "05:28",
+      "summary_phrase": "Tiago Splitter on Caleb Wilson's progress and integration into the team",
+      "names_mentioned": [
+        "Caleb Wilson"
+      ],
+      "excerpt": "Getting used to be there with the guys and kind of instead of being one on zero.",
+      "quote": "Getting used to be there with the guys and kind of instead of being one on zero, but react to different players. Still being careful, but first step, which is good.",
+      "text_blocks": [],
+      "start_seconds": 328,
+      "end_seconds": 340,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tiago Splitter on Caleb Wilson's progress: Getting used to be there with the guys and kind of instead of being one on zero, but react to different players. Still being careful, but first step, which is good.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb Wilson"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tiago Splitter provides an update on Caleb Wilson's progress as he integrates back into team activities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Tiago Splitter",
+      "timestamp": "06:17",
+      "summary_phrase": "Tiago Splitter on plans for Caleb Wilson during the road trip",
+      "names_mentioned": [
+        "Caleb Wilson"
+      ],
+      "excerpt": "We want to take him, we want him around the team also.",
+      "quote": "We want to take him, we want him around the team also. I know we have a lot of games coming up, but like, you're around the team and work with our guys whenever he can.",
+      "text_blocks": [],
+      "start_seconds": 377,
+      "end_seconds": 391,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tiago Splitter on Caleb Wilson joining the road trip: We want to take him, we want him around the team also. I know we have a lot of games coming up, but you are around the team and work with our guys whenever he can.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb Wilson"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter explains the plan to have Caleb Wilson travel with the team during the upcoming road trip.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Tiago Splitter",
+      "timestamp": "06:34",
+      "summary_phrase": "Tiago Splitter on the timeline for Caleb Wilson's return",
+      "names_mentioned": [
+        "Caleb Wilson"
+      ],
+      "excerpt": "Sometimes that we got to wait and see how he react to everything that we are doing.",
+      "quote": "Sometimes that we got to wait and see how he react to everything that we are doing, getting shaped, getting his strength back in the hand. But you know, he's healed and he's feeling good, he wants to play, but you know, he got to respect also the timeline of what we are doing.",
+      "text_blocks": [],
+      "start_seconds": 394,
+      "end_seconds": 415,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Tiago Splitter on Caleb Wilson's return timeline: Sometimes that we got to wait and see how he react to everything that we are doing. He is healed and he is feeling good, he wants to play, but you got to respect the timeline.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb Wilson"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tiago Splitter addresses the timeline for Caleb Wilson's return, emphasizing the need to monitor his physical reaction to training.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Tiago Splitter",
+      "timestamp": "09:06",
+      "summary_phrase": "Tiago Splitter on Caleb Wilson's performance against San Antonio",
+      "names_mentioned": [
+        "Caleb Wilson"
+      ],
+      "excerpt": "I think the last game he played against San Antonio he was playing great.",
+      "quote": "I think the last game he played against San Antonio he was playing great. He was doing exactly like what we were asking him to do. He was playing quick, point five, quick decision, drive to kick, sharing the ball, moving the ball side to side on offense, defending contesting shots. I think that game is pretty much the way we want him to play.",
+      "text_blocks": [],
+      "start_seconds": 546,
+      "end_seconds": 571,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tiago Splitter on Caleb Wilson's performance against San Antonio: He was doing exactly like what we were asking him to do. He was playing quick, point five, quick decision, drive to kick, sharing the ball.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb Wilson"
+        ],
+        "teams": [
+          "CHI",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter evaluates Caleb Wilson's performance in a previous game against the San Antonio Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Tiago Splitter",
+      "timestamp": "09:57",
+      "summary_phrase": "Tiago Splitter on the challenge of developing young players",
+      "names_mentioned": [],
+      "excerpt": "It takes time first to understand who you have as a player in your team.",
+      "quote": "It takes time first to understand who you have as a player in your team. Takes time for them to understand the way you want to play. Sometimes you feel good about practice, but then when the games come, a lot of bad habits or old habits, let's say, comes back. So then you got to teach them and change them throughout the season.",
+      "text_blocks": [],
+      "start_seconds": 597,
+      "end_seconds": 622,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tiago Splitter on the challenge of coaching young players: It takes time for them to understand the way you want to play. Sometimes you feel good about practice, but then when the games come, a lot of bad habits come back.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tiago Splitter discusses the challenges of developing young players and correcting bad habits throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Tiago Splitter",
+      "timestamp": "10:27",
+      "summary_phrase": "Tiago Splitter on the team's defensive improvement",
+      "names_mentioned": [],
+      "excerpt": "The way I want them to play is play fast, quick decisions, share the ball side to side.",
+      "quote": "The way I want them to play is play fast, quick decisions, share the ball side to side on offense, defending contesting shots. I think we got better. We've started the season very bad, and I think the last 10 or 15 games we are top, if I'm not mistaken, at least we top 10 on defense.",
+      "text_blocks": [],
+      "start_seconds": 627,
+      "end_seconds": 649,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tiago Splitter on the Bulls defensive turnaround: We started the season very bad, and I think the last 10 or 15 games we are top 10 on defense.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter notes the team's defensive improvement over the last 10 to 15 games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Tiago Splitter",
+      "timestamp": "11:47",
+      "summary_phrase": "Tiago Splitter on the importance of connectivity and urgency",
+      "names_mentioned": [],
+      "excerpt": "The moment of those four quarters bring us a bigger sense of urgency.",
+      "quote": "The moment of those four quarters bring us a bigger sense of urgency. You're more focused, you're ready to help. We know that we're not going to do anything like one-on-one on both ends, so we got to do it collectively, and those four quarters are showing that.",
+      "text_blocks": [],
+      "start_seconds": 707,
+      "end_seconds": 725,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tiago Splitter on team urgency: We know that we are not going to do anything like one-on-one on both ends, so we have to do it collectively.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter emphasizes the importance of collective effort and urgency on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Tiago Splitter",
+      "timestamp": "12:34",
+      "summary_phrase": "Tiago Splitter on the value of one-on-one practice",
+      "names_mentioned": [],
+      "excerpt": "I think it's good, you got to play one-on-one here and there.",
+      "quote": "I think it's good, you got to play one-on-one here and there. Honestly, yes, we did some one-on-one, not a lot because I think the game is five-on-five, so there's more things to the game. But I think it's important one-on-one, I think it's important two-on-two, those connections, those chemistry between like pick-and-roll players or whatever we working on.",
+      "text_blocks": [],
+      "start_seconds": 754,
+      "end_seconds": 777,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tiago Splitter on practice habits: I think it is good, you have to play one-on-one here and there. Honestly, yes, we did some one-on-one, not a lot because I think the game is five-on-five.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tiago Splitter explains his philosophy on using one-on-one practice versus five-on-five team drills.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Tiago Splitter",
+      "timestamp": "14:02",
+      "summary_phrase": "Tiago Splitter on Caleb Wilson's need to improve off-ball defense",
+      "names_mentioned": [
+        "Caleb Wilson"
+      ],
+      "excerpt": "He should be learning more about that. I think he's also aware of you can't disconnect.",
+      "quote": "He should be learning more about that. I think he's also aware of you can't disconnect from the game when you're not on the ball. I think this is like something that a lot of young guys do. I'm not guarding the ball, I'm good. NBA is too hard to just disconnect. You got to be able to focus the whole possession and know what's going on.",
+      "text_blocks": [],
+      "start_seconds": 842,
+      "end_seconds": 868,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tiago Splitter on Caleb Wilson's defensive growth: He is also aware of you cannot disconnect from the game when you are not on the ball. NBA is too hard to just disconnect. You have to be able to focus the whole possession.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb Wilson"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter identifies off-ball defense as a key area where Caleb Wilson needs to improve his focus.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Tiago Splitter",
+      "timestamp": "15:22",
+      "summary_phrase": "Tiago Splitter on Caleb Wilson's personality and love for basketball",
+      "names_mentioned": [
+        "Caleb Wilson"
+      ],
+      "excerpt": "He's a 20-year-old kid, wants to have fun, enjoy basketball, can't wait to play.",
+      "quote": "He's a 20-year-old kid, wants to have fun, enjoy basketball, can't wait to play. He's the one that wants to play the most here. You know, if he could he would play tonight, but you know, he loves basketball, loves hoops, loves to watch basketball, and he's almost like begging to play.",
+      "text_blocks": [],
+      "start_seconds": 922,
+      "end_seconds": 942,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 7,
+      "social_post": "Tiago Splitter on Caleb Wilson: He is a 20-year-old kid, wants to have fun, enjoy basketball, can not wait to play. He is the one that wants to play the most here. He is almost like begging to play.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb Wilson"
+        ],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter describes Caleb Wilson's personality and his eagerness to return to playing basketball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Tiago Splitter",
+      "timestamp": "16:01",
+      "summary_phrase": "Tiago Splitter on the importance of shot clock management",
+      "names_mentioned": [],
+      "excerpt": "We trying to create advantage as soon as we can.",
+      "quote": "We trying to create advantage as soon as we can. It's been beneficial for our roster and our players. The longer we go into the shot clock, the toughest and the, you know, more set is the defense. So you playing against a set defense, you playing half-court basketball, it's harder to score, I think in in any level.",
+      "text_blocks": [],
+      "start_seconds": 961,
+      "end_seconds": 984,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tiago Splitter on shot clock management: We trying to create advantage as soon as we can. The longer we go into the shot clock, the toughest and the more set is the defense.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter explains the team's strategy regarding shot clock management and creating offensive advantages early.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Tiago Splitter",
+      "timestamp": "17:08",
+      "summary_phrase": "Tiago Splitter on the value of his coaching staff",
+      "names_mentioned": [],
+      "excerpt": "I have a lot of good coaches, guys that were patient throughout this, you know, that tough stretch.",
+      "quote": "I have a lot of good coaches, guys that were patient throughout this, you know, that tough stretch at the beginning, because you have to, you know, you got to be patient sometimes to the learning, to the losing. It's not easy to lose that much, but also the knowledge and the, you know, good vibes that we have in our staff, so I think that's important as well.",
+      "text_blocks": [],
+      "start_seconds": 1028,
+      "end_seconds": 1055,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tiago Splitter on his coaching staff: I have a lot of good coaches, guys that were patient throughout this tough stretch at the beginning. It is not easy to lose that much, but the good vibes that we have in our staff is important.",
+      "team": "Chicago Bulls",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Tiago Splitter praises the patience and positive environment maintained by his coaching staff during the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "fi8RmMeb0S8",
+  "url": "https://www.youtube.com/watch?v=fi8RmMeb0S8",
+  "channel_team": "Chicago Bulls",
+  "published": "2026-12-17T01:06:57Z",
+  "duration_seconds": 1082,
+  "processed_at": "2026-12-17T01:26:43Z",
+  "run_id": "2026-12-17T0125Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
