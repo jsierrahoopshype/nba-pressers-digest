@@ -1,0 +1,120 @@
+{
+  "video_title": "“We Will Be Ready To Bounce Back Against Them Next Game” | LaMelo Ball Postgame Sound | 12.16.26",
+  "speakers_seen": [
+    "LaMelo Ball"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "LaMelo Ball",
+      "timestamp": "00:00",
+      "summary_phrase": "LaMelo Ball on Luka Doncic's first-quarter dominance",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "Luka is a real great first-quarter player, that's what he do in first quarters, he be getting to it.",
+      "quote": "I know Luka is a real great first-quarter player, that's what he do in first quarters, he be getting to it. So, we just got to be more locked in, I feel like, and just know what's that task.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 15,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "LaMelo Ball on Luka Doncic starting fast: I know Luka is a real great first quarter player. We just got to be more locked in and know what is the task.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "MIN",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball discusses the defensive challenge posed by Luka Doncic during the first quarter of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "LaMelo Ball",
+      "timestamp": "01:21",
+      "summary_phrase": "LaMelo Ball on the difficulty of stopping Kyrie Irving",
+      "names_mentioned": [
+        "Kyrie Irving"
+      ],
+      "excerpt": "When he gets to going, he a track star. When he get out and go, it's hard to stop him.",
+      "quote": "When he gets to going, he a track star. When he get out and go, it's hard to stop him.",
+      "text_blocks": [],
+      "start_seconds": 81,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "LaMelo Ball on trying to defend Kyrie Irving: When he gets to going he a track star. When he get out and go it is hard to stop him.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "MIN",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball comments on the difficulty of defending Kyrie Irving when he is playing in transition.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "LaMelo Ball",
+      "timestamp": "02:44",
+      "summary_phrase": "LaMelo Ball on defensive strategy against Luka Doncic",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "Just sitting on his moves that he likes.",
+      "quote": "Just sitting on his moves that he likes.",
+      "text_blocks": [],
+      "start_seconds": 164,
+      "end_seconds": 169,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "LaMelo Ball on the defensive plan for Luka Doncic: Just sitting on his moves that he likes.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "MIN",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball explains the defensive approach the team is taking to contain Luka Doncic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "U2_dan7fAtE",
+  "url": "https://www.youtube.com/watch?v=U2_dan7fAtE",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-17T06:58:54Z",
+  "duration_seconds": 180,
+  "processed_at": "2026-12-17T07:23:00Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}
