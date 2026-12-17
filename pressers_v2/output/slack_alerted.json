@@ -452,6 +452,12 @@
    "run_id": "2026-12-15T1458Z-20utc",
    "slot_date": "2026-12-14"
   },
+  "9UF_p41gNeg": {
+   "at": "2026-12-17T19:00:16Z",
+   "quote": "we need to get off to good starts everybody just being on one accord and playing the game playing hard and playing smart and playing together i think it s that simple we ve had some bad starts and i t",
+   "run_id": "2026-12-17T1859Z-14utc",
+   "slot_date": "2026-12-17"
+  },
   "9iIbBf9vzSQ": {
    "at": "2026-12-07T09:36:08Z",
    "quote": "that play was that drawn up in the huddle it looked like it was a well executed play that is exactly what we wanted we wanted the ball in rudy s hands we trust him in at the end of the game so he did ",
@@ -2946,22 +2952,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "9UF_p41gNeg": {
-   "channel": "Philadelphia 76ers",
-   "clip_count": 7,
-   "content_type": "presser",
-   "date": "2026-12-17",
-   "is_one_off": false,
-   "queued_at": "2026-12-17T19:00:16Z",
-   "run_id": "2026-12-17T1859Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-17",
-   "speaker": "Anfernee Simons",
-   "title": "Philadelphia 76ers Practice Media Availability 🎙️ | Anfernee Simons | 12.17.26",
-   "top_quote": "We need to get off to good starts, everybody just being on one accord and playing the game, playing hard and playing smart and playing together. I think it's that simple. We've had some bad starts, and I think it starts in the first and second unit. We've been coming in and came out a little flat. As long as I think if we get off to a good start, first and second unit, I think we give ourselves a better chance.",
-   "video_id": "9UF_p41gNeg"
-  }
- }
+ "pending": {}
 }
