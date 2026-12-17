@@ -1,0 +1,356 @@
+{
+  "video_title": "Full Spurs at Raptors Postgame Media Availability: Stephon Castle, Victor Wembanyama, Mitch Johnson",
+  "speakers_seen": [
+    "Stephon Castle",
+    "Mitch Johnson",
+    "Victor Wembanyama"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Stephon Castle",
+      "timestamp": "00:15",
+      "summary_phrase": "Stephon Castle on the Spurs' team standards and collective effort",
+      "names_mentioned": [],
+      "excerpt": "I just think we all know the standard that we have with this team.",
+      "quote": "I just think we all know the standard that we have with this team and on every given night, no matter where we are, you know how tired we are, I feel like those five guys on the court are trying to do their best to uphold that, and I think we did a good job of that tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 15,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Stephon Castle says the Spurs are focused on upholding their team standards every single night regardless of the circumstances.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Stephon Castle discusses the team standards and collective effort during the postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Stephon Castle",
+      "timestamp": "00:45",
+      "summary_phrase": "Stephon Castle on Victor Wembanyama's patience and dominant play",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I feel like for the most part, he let the game come to him.",
+      "quote": "I feel like for the most part, he let the game come to him. I know obviously most of the time we are running the offense through him, and I feel like when he was in those spots, he wasn't forcing it, he was making the right play and also being dominant, and that's who we need him to be every day.",
+      "verbatim_original_language": "",
+      "start_seconds": 45,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Stephon Castle praises Victor Wembanyama for his patience on offense saying he is not forcing shots and is making the right plays.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephon Castle comments on Victor Wembanyama's patience and dominant play during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:58",
+      "summary_phrase": "Mitch Johnson on Victor Wembanyama's efficiency and patience",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "Stephon Castle",
+        "Devin Vassell"
+      ],
+      "excerpt": "I thought he, Steph, and Devin all three of those guys just played the game.",
+      "quote": "I thought he, Steph, and Devin all three of those guys just played the game. I think sometimes when you're used to playing a certain amount of minutes, you can try to now take that and fit it into whatever minutes you're giving, and that can make you play differently or just not organically let the game unfold naturally, and I thought he just did a great job of being very efficient, being very patient, and finding his spots and still in his dominant way, but just allowed the game to really kind of evolve organically.",
+      "verbatim_original_language": "",
+      "start_seconds": 178,
+      "end_seconds": 215,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says Victor Wembanyama and his teammates are doing a great job of letting the game evolve organically rather than forcing their play.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama",
+          "Stephon Castle",
+          "Devin Vassell"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson discusses the efficiency and patience shown by Victor Wembanyama, Stephon Castle, and Devin Vassell.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "7GEDUjTsIRI",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "05:17",
+      "summary_phrase": "Mitch Johnson on Victor Wembanyama's growth in mental balance",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I think he is in a very balanced head space regardless of whatever is going on.",
+      "quote": "I think he is in a very balanced head space regardless of whatever is going on in the game for the most part. I think that's probably the biggest area that I've seen him improve is just regardless of what's happened, he's really gotten to this space in this content where there's nothing that speeds him up for the most part, there's nothing that he needs to get outside of himself or try to overdo.",
+      "verbatim_original_language": "",
+      "start_seconds": 317,
+      "end_seconds": 346,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson notes that Victor Wembanyama has improved his mental balance and is no longer letting the game speed him up.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson observes the improvement in Victor Wembanyama's mental balance and composure during games.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "7GEDUjTsIRI",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 5,
+      "speakers": [
+        "Unidentified reporter",
+        "Victor Wembanyama"
+      ],
+      "timestamp": "07:42",
+      "summary_phrase": "Victor Wembanyama discusses managing his body and playing through challenges",
+      "names_mentioned": [
+        "Mitch Johnson"
+      ],
+      "excerpt": "It's not the worst. Been through it before and it's that time of the season.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Victor, Mitch talked about you being very patient with the limited minutes. Is that difficult to do or is it just a case of letting things happen organically?"
+        },
+        {
+          "speaker": "Victor Wembanyama",
+          "text": "Not too difficult. Been through it before and it's that time of the season where we get to take care of our bodies and we're just going through different kind of challenges, but it's not the worst."
+        }
+      ],
+      "start_seconds": 462,
+      "end_seconds": 487,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama says managing limited minutes is not too difficult and is just part of the process of taking care of his body during the season.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Victor Wembanyama responds to a question about managing his body and playing through limited minutes.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "RcGN3d7rPUQ",
+        "rank": 1
+      },
+      "speaker": "Victor Wembanyama",
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 6,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "13:16",
+      "summary_phrase": "Victor Wembanyama on learning to manage his own body and workload",
+      "names_mentioned": [],
+      "excerpt": "I have to figure out my own answers. Literally nobody knows what it feels like.",
+      "quote": "At the end of the day, I have to figure out my own answers. Literally nobody knows what it feels like to have a body like mine and to do what I do, so I'm taking the info left and right, taking the insight, experimenting, and figuring out my own answers.",
+      "verbatim_original_language": "",
+      "start_seconds": 796,
+      "end_seconds": 816,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Victor Wembanyama on managing his unique body: Nobody knows what it feels like to have a body like mine so I am taking insight and figuring out my own answers.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama explains his process of learning to manage his unique physical workload.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "RcGN3d7rPUQ",
+        "rank": 8
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "13:51",
+      "summary_phrase": "Victor Wembanyama on balancing aggression with smart shot selection",
+      "names_mentioned": [],
+      "excerpt": "Being aggressive should be constant regardless of who we're talking about.",
+      "quote": "Being aggressive should be constant regardless of who we're talking about. Shots at the rim are the most effective, but then you know, once you if I could go to the rim every time I would of course, but teams are saying do not let him go to the rim, so it's easy said than done going to the rim.",
+      "verbatim_original_language": "",
+      "start_seconds": 831,
+      "end_seconds": 854,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama says he wants to be aggressive at the rim every time but notes that opposing teams are specifically game planning to prevent him from getting there.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama discusses the challenges of maintaining aggression and shot selection against opposing defenses.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "RcGN3d7rPUQ",
+        "rank": 9
+      }
+    },
+    {
+      "rank": 8,
+      "speakers": [
+        "Unidentified speaker",
+        "Victor Wembanyama"
+      ],
+      "timestamp": "16:04",
+      "summary_phrase": "Victor Wembanyama explains his late-game offensive aggression",
+      "names_mentioned": [],
+      "excerpt": "C'est quelque chose qui est absolument à faire pendant le match parce que oui, évidemment.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "On a vu au match hier contre Cleveland et certains matchs cette saison où des premières parties du jeu offensivement tu n'es pas impliqué à marquer beaucoup plus de points, mais au quatrième quart-temps on voit que tu prends vraiment en charge l'attaque de l'équipe. Est-ce que c'est intentionnel ou bien ça fait partie du game plan ?"
+        },
+        {
+          "speaker": "Victor Wembanyama",
+          "text": "J'ai déjà fait l'erreur par le passé de pas forcément impliquer mes coéquipiers assez et c'est quelque chose qui est absolument à faire pendant le match parce que oui, évidemment, je pourrais prendre la balle à chaque possession et essayer de marquer, faire des isolations tout simplement, mais ça n'aide pas mes coéquipiers en rythme, ça travaille pas la défense, ça travaille pas les différentes options, ça les pousse pas à aller chercher leur plan B, leur plan C, etc. Et même dans une idée de développement et de conservation d'énergie aussi, il faut impliquer tout le monde. Donc après, il y a des moments comme dans le quatrième quart-temps où je choisis de marquer, peu importe la manière."
+        }
+      ],
+      "verbatim_original_language": "J'ai déjà fait l'erreur par le passé de pas forcément impliquer mes coéquipiers assez et c'est quelque chose qui est absolument à faire pendant le match parce que oui, évidemment, je pourrais prendre la balle à chaque possession et essayer de marquer, faire des isolations tout simplement, mais ça n'aide pas mes coéquipiers en rythme, ça travaille pas la défense, ça travaille pas les différentes options, ça les pousse pas à aller chercher leur plan B, leur plan C, etc. Et même dans une idée de développement et de conservation d'énergie aussi, il faut impliquer tout le monde. Donc après, il y a des moments comme dans le quatrième quart-temps où je choisis de marquer, peu importe la manière.",
+      "start_seconds": 964,
+      "end_seconds": 1032,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Victor Wembanyama explains his late game aggression: I could take the ball every possession but that does not help my teammates get in rhythm or work the defense.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama explains his decision-making process regarding when to involve teammates versus taking over offensively in the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "RcGN3d7rPUQ",
+        "rank": 11
+      },
+      "speaker": "Victor Wembanyama",
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 9,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "17:28",
+      "summary_phrase": "Victor Wembanyama on managing energy during back-to-back games",
+      "names_mentioned": [],
+      "excerpt": "Je me sentirai pas forcément bien à chaque match, peu importe ce que je fais.",
+      "quote": "Je me sentirai pas forcément bien à chaque match, peu importe ce que je fais. Et parfois en fait, on fait, je dirais même trop d'efforts à l'échauffement et dans la préparation, ce qui fait qu'en fait on va plus perdre de l'énergie. À des moments, il vaut mieux conserver son énergie, s'échauffer plus doucement, moins longtemps. Après, la vraie clé comme d'habitude c'est le sommeil, surtout dans un back-to-back, et arriver à 9h du matin à l'hôtel, faut dormir direct, faut pas traîner, faut pas aller sur son téléphone.",
+      "verbatim_original_language": "Je me sentirai pas forcément bien à chaque match, peu importe ce que je fais. Et parfois en fait, on fait, je dirais même trop d'efforts à l'échauffement et dans la préparation, ce qui fait qu'en fait on va plus perdre de l'énergie. À des moments, il vaut mieux conserver son énergie, s'échauffer plus doucement, moins longtemps. Après, la vraie clé comme d'habitude c'est le sommeil, surtout dans un back-to-back, et arriver à 9h du matin à l'hôtel, faut dormir direct, faut pas traîner, faut pas aller sur son téléphone.",
+      "start_seconds": 1048,
+      "end_seconds": 1083,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Victor Wembanyama shares his back to back recovery secret: The real key is sleep and when you arrive at the hotel at 9 am you have to sleep immediately and stay off your phone.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama discusses his strategies for managing energy and recovery during back-to-back games.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "RcGN3d7rPUQ",
+        "rank": 12
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "R-JaUVw8y-U",
+  "url": "https://www.youtube.com/watch?v=R-JaUVw8y-U",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-17T06:12:12Z",
+  "duration_seconds": 1132,
+  "processed_at": "2026-12-17T06:39:09Z",
+  "run_id": "2026-12-17-overnight",
+  "is_one_off": false
+}
