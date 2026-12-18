@@ -1,0 +1,323 @@
+{
+  "video_title": "Rick Carlisle, Pascal Siakam & Aaron Nesmith On Game Against the Trail Blazers | Media Availability",
+  "speakers_seen": [
+    "Rick Carlisle",
+    "Pascal Siakam",
+    "Aaron Nesmith"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:00",
+      "summary_phrase": "Rick Carlisle on the Pacers' slow start and rebounding struggles",
+      "names_mentioned": [],
+      "excerpt": "The slow start certainly was a problem. The rebounding was a problem.",
+      "quote": "The slow start certainly was a problem. The rebounding was a problem. Us being second night I think was a problem. They are a good team and they were ready and very motivated, having dropped a few games. Give them credit. We got better as the game went on, but just didn't, obviously, couldn't quite sustain anything. When we did get traction, it seemed like we almost invariably would miss a rebound, they would kick it out and get a three or get a layup or an and-one.",
+      "start_seconds": 0,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rick Carlisle says the Pacers slow start and rebounding struggles were the primary factors in tonight loss to Portland",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle discusses the Pacers' slow start and rebounding struggles in their game against the Portland Trail Blazers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:53",
+      "summary_phrase": "Rick Carlisle provides injury update on Aaron Nesmith's ankle",
+      "names_mentioned": [
+        "Aaron Nesmith"
+      ],
+      "excerpt": "Aaron slightly turned his ankle. I think he is going to be okay.",
+      "quote": "Aaron slightly turned his ankle. I think he is going to be okay.",
+      "start_seconds": 53,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Rick Carlisle provides a brief update on Aaron Nesmith after he turned his ankle tonight saying he thinks he is going to be okay",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aaron Nesmith"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rick Carlisle provides an update on Aaron Nesmith after he turned his ankle during the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rick Carlisle",
+      "timestamp": "01:14",
+      "summary_phrase": "Rick Carlisle on the Pacers' offensive struggles against Portland's size",
+      "names_mentioned": [],
+      "excerpt": "They are big, they are physical. It looked like we eased into the game.",
+      "quote": "They are big, they are physical. It looked like we eased into the game, but it was simply a matter of their size and level of physicality, something we haven't seen in a while. It just had us on our heels and we needed to do better, and when we had open shots, they just weren't going down.",
+      "start_seconds": 74,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rick Carlisle notes that Portland size and physicality had the Pacers on their heels early in the game",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle explains the Pacers' offensive struggles against the size and physicality of the Portland Trail Blazers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rick Carlisle",
+      "timestamp": "02:40",
+      "summary_phrase": "Rick Carlisle on the importance of depth and Tyrese Haliburton's availability",
+      "names_mentioned": [
+        "Tyrese Haliburton"
+      ],
+      "excerpt": "Depth is something that is really critical to our team. Having Tyrese available was a big deal.",
+      "quote": "Depth is something that is really critical to our team. It always is critical to our team. Having Tyrese available was a big deal for us tonight. It gave us a chance. We started Braden, a little bit unfair to throw him into this mess with that kind of team and that kind of size and speed and athleticism, but he battles.",
+      "start_seconds": 160,
+      "end_seconds": 184,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rick Carlisle discusses the importance of depth and having Tyrese Haliburton available for the Pacers tonight",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyrese Haliburton",
+          "Braden Smith"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle discusses the importance of team depth and the impact of Tyrese Haliburton returning to the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Pascal Siakam",
+      "timestamp": "06:24",
+      "summary_phrase": "Pascal Siakam on the team's lack of energy and slow start",
+      "names_mentioned": [],
+      "excerpt": "We just didn't have a lot of energy. We can't start the game like that.",
+      "quote": "We just didn't have a lot of energy. We can't start the game like that. We got to be better at that and I think again that's the probably the only quarter where they really got ahead of us and from there we just kept fighting back and forth but couldn't get some momentum.",
+      "start_seconds": 384,
+      "end_seconds": 405,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Pascal Siakam says the Pacers lacked energy to start the game against Portland",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Pascal Siakam reflects on the team's lack of energy and slow start against the Portland Trail Blazers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Pascal Siakam",
+      "timestamp": "07:59",
+      "summary_phrase": "Pascal Siakam on Aaron Nesmith's recent performance and confidence",
+      "names_mentioned": [
+        "Aaron Nesmith"
+      ],
+      "excerpt": "We know what he can do. He works hard and that's what happens, man.",
+      "quote": "We know what he can do. He works hard and that's what happens, man. It's basketball, sometimes you miss some shots and I'm glad that he is able to make some shots there. But I think more importantly just the confidence, just playing both sides of the ball and obviously we need him, he is a big part of what we do.",
+      "start_seconds": 479,
+      "end_seconds": 503,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Pascal Siakam emphasizes the importance of Aaron Nesmith to the team saying he is a big part of what they do",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Aaron Nesmith"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Pascal Siakam discusses Aaron Nesmith's performance and the importance of his confidence to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Pascal Siakam",
+      "timestamp": "08:35",
+      "summary_phrase": "Pascal Siakam on the challenge of managing player fatigue and injuries",
+      "names_mentioned": [],
+      "excerpt": "It's not the only person. People get injured all the time in the league.",
+      "quote": "It's not the only person. People get injured all the time in the league, around the league. That happens in the season. A lot of guys in and out. We just got to have next-man-up mentality. We got to be ready. I think for him, he just got to, obviously, get healthy. He is coming, I think we all forget that he is coming from something very traumatic and something very hard and he is fighting to get back and he wants to help us.",
+      "start_seconds": 515,
+      "end_seconds": 548,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Pascal Siakam discusses the next man up mentality regarding injuries and notes that players are dealing with difficult recoveries",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Pascal Siakam discusses the team's next-man-up mentality regarding player injuries and fatigue.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Aaron Nesmith",
+      "timestamp": "11:10",
+      "summary_phrase": "Aaron Nesmith on the challenge of adjusting to different team lineups",
+      "names_mentioned": [
+        "Tyrese Haliburton"
+      ],
+      "excerpt": "Finding that balance and figuring out how to be able to bounce back and forth.",
+      "quote": "Finding that balance and figuring out how to be able to bounce back and forth between those two different styles. I thought we honestly did a decent job today. That's a good team, they play hard, they are a good defensive team, made life difficult.",
+      "start_seconds": 670,
+      "end_seconds": 687,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Aaron Nesmith says the Pacers did a decent job adjusting to the different styles of play against a tough Portland defense",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Aaron Nesmith discusses the challenge of adjusting to different team styles while facing the Portland Trail Blazers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Aaron Nesmith",
+      "timestamp": "12:12",
+      "summary_phrase": "Aaron Nesmith on the team's offensive adjustments after the first quarter",
+      "names_mentioned": [],
+      "excerpt": "Moving the ball side to side, moving, causing confusion, not holding on to the ball too long.",
+      "quote": "Moving the ball side to side, moving, causing confusion, not holding on to the ball too long.",
+      "start_seconds": 732,
+      "end_seconds": 739,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Aaron Nesmith explains the Pacers offensive adjustments after the first quarter involved moving the ball side to side to cause confusion",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Aaron Nesmith explains the offensive adjustments the team made after the first quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Aaron Nesmith",
+      "timestamp": "13:17",
+      "summary_phrase": "Aaron Nesmith on Jalen Slawson's positive impact off the bench",
+      "names_mentioned": [
+        "Jalen Slawson"
+      ],
+      "excerpt": "He plays hard, he knows his role, he knows what we need from him.",
+      "quote": "He plays hard, he knows his role, he knows what we need from him, and he is just getting better and better every night. He is bringing the right spark off the bench to help us get us through some rough patches in the game.",
+      "start_seconds": 797,
+      "end_seconds": 814,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Aaron Nesmith praises Jalen Slawson for the spark he brings off the bench",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Slawson"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Aaron Nesmith praises Jalen Slawson for his positive impact and energy off the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "bvjoxT49iW4",
+  "url": "https://www.youtube.com/watch?v=bvjoxT49iW4",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-12-18T03:42:34Z",
+  "duration_seconds": 823,
+  "processed_at": "2026-12-18T06:43:57Z",
+  "run_id": "2026-12-18-overnight",
+  "is_one_off": false
+}

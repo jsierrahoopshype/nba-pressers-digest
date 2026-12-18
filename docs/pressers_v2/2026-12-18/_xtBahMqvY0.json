@@ -1,0 +1,248 @@
+{
+  "video_title": "Philadelphia 76ers Postgame Media Availability 🎙️ | Coach Nurse | 12.17.26",
+  "speakers_seen": [
+    "Coach Nick Nurse"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Nick Nurse",
+      "timestamp": "00:15",
+      "summary_phrase": "Joel Embiid's active defensive performance and offensive variety",
+      "names_mentioned": [
+        "Joel Embiid"
+      ],
+      "excerpt": "I just thought Joel again was much more active defensively",
+      "quote": "I just thought Joel again was much more active defensively. We had a game plan for Flag and he was a big part of that and needed a good job executing it. I think that got him going. I thought he fought hard on that end. Obviously, he got a variety of shots tonight. I think that was good.",
+      "text_blocks": [],
+      "start_seconds": 15,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Nick Nurse praised Joel Embiid for his defensive activity tonight saying he was a big part of the game plan and that his effort on that end helped him get going offensively.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Joel Embiid"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Coach Nick Nurse discusses Joel Embiid's defensive activity and offensive performance following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Nick Nurse",
+      "timestamp": "00:48",
+      "summary_phrase": "Tyrese Maxey's early foul trouble and second half recovery",
+      "names_mentioned": [
+        "Tyrese Maxey"
+      ],
+      "excerpt": "I think maybe the early fouls got Tyrese going a little early foul trouble",
+      "quote": "I think maybe the early fouls got Tyrese going a little early foul trouble. I just got to sit over there for a little bit and kind of watch how the game was unfolding and then he got going again and had a big second half.",
+      "text_blocks": [],
+      "start_seconds": 48,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Nick Nurse believes the early foul trouble actually helped Tyrese Maxey settle in and observe the game before he found his rhythm for a big second half.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyrese Maxey"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Coach Nick Nurse explains how Tyrese Maxey's early foul trouble impacted his rhythm during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Nick Nurse",
+      "timestamp": "01:26",
+      "summary_phrase": "Jalen Brunson's return and rust removal",
+      "names_mentioned": [
+        "Jalen Brunson"
+      ],
+      "excerpt": "I'm just glad he got out there and got 25 minutes in and got a chunk of rust off",
+      "quote": "I'm just glad he got out there and got 25 minutes in and got a chunk of rust off. That right there is important and we'll just go from there. I think it's really important that he got out there. It's been close to a month. Get some of the cobwebs and rust off and he'll be ready to go for the next one I think.",
+      "text_blocks": [],
+      "start_seconds": 86,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Nick Nurse is just glad to see his player back on the floor after nearly a month out saying it was important to get some of the cobwebs and rust off in his 25 minutes of action.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "PHI",
+          "NYK"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Coach Nick Nurse comments on Jalen Brunson returning to the court after a month-long absence.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Coach Nick Nurse",
+      "timestamp": "02:02",
+      "summary_phrase": "Nick Anthony's defensive effort and rebounding",
+      "names_mentioned": [
+        "Nick Anthony"
+      ],
+      "excerpt": "I still like his activity and speed and the effort he's given on the defensive end",
+      "quote": "I still like his activity and speed and the effort he's given on the defensive end. I do think that he is trying to be a part of the defensive rebounding problem. He gets fouls sometimes, but at least he'll go in there and throw his body around a little bit. We just got to find a way to get him a little bit more comfortable.",
+      "text_blocks": [],
+      "start_seconds": 122,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nick Nurse says he likes the effort and speed Nick Anthony is bringing to the defensive end and rebounding despite the occasional foul trouble.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nick Anthony"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Coach Nick Nurse evaluates the defensive effort and rebounding struggles of Nick Anthony.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Coach Nick Nurse",
+      "timestamp": "03:16",
+      "summary_phrase": "Need for extended possessions and better rebounding",
+      "names_mentioned": [],
+      "excerpt": "that's got to get extended through possessions",
+      "quote": "I think as everybody was watching the game, we've got to continue, that's got to get extended through possessions. I think we did some really, really good stuff in the half court and we just didn't rebound well enough to let our defense pay off. Because when we do secure the rebounds, we're out and we're up and it's helping our offense.",
+      "text_blocks": [],
+      "start_seconds": 196,
+      "end_seconds": 220,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Nick Nurse says the team needs to extend possessions through better rebounding because failing to secure the ball is negating their defensive effort.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Coach Nick Nurse addresses the team's need to improve rebounding to sustain defensive possessions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Coach Nick Nurse",
+      "timestamp": "04:54",
+      "summary_phrase": "Team energy levels and Maxey's impact",
+      "names_mentioned": [
+        "Maxey"
+      ],
+      "excerpt": "It doesn't seem to come more than when Maxey's making shots",
+      "quote": "It doesn't seem to come more than when Maxey's making shots. I think energy comes when the ball's going through the basket. I think a lot and for him, obviously, it helps. In this situation tonight, I think he probably felt it a little extra because it hasn't been going in for him.",
+      "text_blocks": [],
+      "start_seconds": 294,
+      "end_seconds": 314,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Nick Nurse notes that the team energy levels seem to rise whenever Tyrese Maxey is hitting shots saying it helps him feel it a little extra when the ball is going through the basket.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyrese Maxey"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Coach Nick Nurse discusses how Tyrese Maxey's shot-making influences the team's overall energy levels.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Coach Nick Nurse",
+      "timestamp": "06:00",
+      "summary_phrase": "Decision to pull Joe and rely on bench depth",
+      "names_mentioned": [
+        "Joe",
+        "Bona"
+      ],
+      "excerpt": "I was looking for a little maybe Bona was going to be a spark in there",
+      "quote": "It was a tough one, but I think that we had to get Joe out. A lot of game left with five. I just didn't feel like, I think some of the other guys had gotten a chance and I just was looking for a little maybe Bona was going to be a spark in there. And I think he did make one really big play, almost made two, got called for goaltending on one, but he did make one really big play there defensively.",
+      "text_blocks": [],
+      "start_seconds": 360,
+      "end_seconds": 393,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nick Nurse explains his decision to pull Joe late in the game saying he was looking for a spark and felt Bona provided that defensively.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Joe",
+          "Bona"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Nick Nurse explains his decision to substitute Joe and utilize Bona for a spark off the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "_xtBahMqvY0",
+  "url": "https://www.youtube.com/watch?v=_xtBahMqvY0",
+  "channel_team": "Philadelphia 76ers",
+  "published": "2026-12-18T05:07:54Z",
+  "duration_seconds": 510,
+  "processed_at": "2026-12-18T06:43:40Z",
+  "run_id": "2026-12-18-overnight",
+  "is_one_off": false
+}

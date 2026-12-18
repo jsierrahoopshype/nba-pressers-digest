@@ -1,0 +1,118 @@
+{
+  "video_title": "Micah Nori Postgame Interview | Portland Trail Blazers 108, Indiana Pacers 100 | Dec. 17, 2026",
+  "speakers_seen": [
+    "Micah Nori"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Nori",
+      "timestamp": "00:01",
+      "summary_phrase": "Micah Nori on the importance of playing to team standards",
+      "names_mentioned": [],
+      "excerpt": "Regardless if you won four straight, you lost four straight, just play to our standards.",
+      "quote": "I think the one thing we've talked about is regardless of, you know, losing anytime you lose four straight, you're even more so, you've got that feel that you just need to win a basketball game and be locked in. But what we've talked about is regardless if you won four straight, you lost four straight, or whatever has happened, just playing to our standards and playing the basketball that, that's what we need to get back to.",
+      "verbatim_original_language": "",
+      "start_seconds": 1,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori says the Pacers need to get back to playing to their standards regardless of their recent losing streak.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses the team's need to return to their established standards following a four-game losing streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Nori",
+      "timestamp": "01:16",
+      "summary_phrase": "Micah Nori on the team's ball movement and late-game execution",
+      "names_mentioned": [
+        "Ja Morant",
+        "Denny"
+      ],
+      "excerpt": "We were fortunate that Denny got to the free throw line, Ja had a big one.",
+      "quote": "We had 18 assists in the first quarter, and then we always keep track of sprays. The sprays is getting into the paint and kicking it out. We had 19 of those in the first half. And then late in the game, it was just more, you know, we slowed the game down once we kind of got it under control those last five minutes and had about a four-possession lead. So we just went pick-and-roll and then just have Ja and those guys create for each other. And we were fortunate that Denny got to the free throw line, Ja had a big one, and then Denny made a big three.",
+      "verbatim_original_language": "",
+      "start_seconds": 76,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Micah Nori breaks down the late game execution against Portland noting they shifted to pick and roll to let Ja and the others create for each other.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ja",
+          "Denny"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori explains the team's offensive strategy and execution during the final minutes of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Nori",
+      "timestamp": "02:51",
+      "summary_phrase": "Micah Nori praises Jason Kent and Rob Williams' contributions",
+      "names_mentioned": [
+        "Jason Kent",
+        "Rob Williams"
+      ],
+      "excerpt": "Just shout out Jason Kent. The dude's on a two-way and starts and plays 34 minutes.",
+      "quote": "Just shout out Jason Kent. The dude's on a two-way and starts and plays 34 minutes of really good basketball and just happy for him, as for all the guys. And the other thing too, we just talked about, you know, we challenged Rob Williams who we need, who's going to be a big part of what we're doing. And he's another guy that tonight just came off the bench, he goes five for six with seven boards and finds a way to get four offensive rebounds.",
+      "verbatim_original_language": "",
+      "start_seconds": 171,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Micah Nori praises Jason Kent for his 34 minute effort on a two way contract and highlights Rob Williams for his impact off the bench with seven boards.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jason Kent",
+          "Rob Williams"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori praises the performance and contributions of Jason Kent and Rob Williams following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "UXWR17OmFsw",
+  "url": "https://www.youtube.com/watch?v=UXWR17OmFsw",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-18T03:16:04Z",
+  "duration_seconds": 201,
+  "processed_at": "2026-12-18T06:43:58Z",
+  "run_id": "2026-12-18-overnight",
+  "is_one_off": false
+}

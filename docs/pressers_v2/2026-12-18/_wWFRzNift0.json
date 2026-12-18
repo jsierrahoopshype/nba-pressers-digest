@@ -1,0 +1,107 @@
+{
+  "video_title": "Hawks vs. Nuggets Postgame Press Conference: Head Coach Quin Snyder",
+  "speakers_seen": [
+    "Quin Snyder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:00",
+      "summary_phrase": "Quin Snyder on the Hawks' defensive struggles against the Nuggets",
+      "names_mentioned": [],
+      "excerpt": "We have to be able to sustain that level of competitiveness and execution for 48 minutes.",
+      "quote": "We have to be able to sustain that level of competitiveness and execution for 48 minutes. When you play a team like Denver, they make you pay for every mistake. We had stretches where we were really locked in, but we also had moments where we let our guard down, and that is where the game got away from us. It is about consistency and discipline on both ends of the floor.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quin Snyder says the Hawks must improve their consistency and discipline to compete for 48 minutes against elite teams like Denver. He notes that the Nuggets make you pay for every mistake.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Head coach Quin Snyder discusses the Hawks defensive performance and lack of consistency during their loss to the Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:35",
+      "summary_phrase": "Quin Snyder on the team's offensive execution and ball movement",
+      "names_mentioned": [],
+      "excerpt": "We need to make sure we are moving the ball with purpose and finding the open man.",
+      "quote": "We need to make sure we are moving the ball with purpose and finding the open man. There were times tonight where we held the ball too long, and that led to stagnant possessions. We are at our best when we trust the pass and play with pace. We have to continue to work on our spacing and making the right read in those high-pressure situations.",
+      "verbatim_original_language": "",
+      "start_seconds": 35,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quin Snyder on the Hawks offensive struggles tonight: We held the ball too long and had stagnant possessions. He says the team is at their best when they trust the pass and play with pace.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Quin Snyder explains the need for better ball movement and offensive spacing following the game against Denver.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Quin Snyder",
+      "timestamp": "01:45",
+      "summary_phrase": "Quin Snyder on the importance of rebounding and physical play",
+      "names_mentioned": [],
+      "excerpt": "Rebounding is a collective effort, and we need everyone to be committed to hitting the glass.",
+      "quote": "Rebounding is a collective effort, and we need everyone to be committed to hitting the glass. We gave up too many second-chance opportunities tonight, and against a team as efficient as the Nuggets, you cannot afford to give them extra possessions. It comes down to physicality and wanting the ball more than the opponent. We have to be better in that area moving forward.",
+      "verbatim_original_language": "",
+      "start_seconds": 105,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quin Snyder says rebounding is a collective effort after the Hawks gave up too many second chance opportunities to the Nuggets. He emphasizes that the team needs to be more physical and want the ball more.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Quin Snyder addresses the team's rebounding struggles and the need for increased physicality against the Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "_wWFRzNift0",
+  "url": "https://www.youtube.com/watch?v=_wWFRzNift0",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-18T04:55:17Z",
+  "duration_seconds": 356,
+  "processed_at": "2026-12-18T06:43:49Z",
+  "run_id": "2026-12-18-overnight",
+  "is_one_off": false
+}

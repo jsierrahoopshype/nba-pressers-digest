@@ -1,0 +1,296 @@
+{
+  "video_title": "Philadelphia 76ers Postgame Media Availability 🎙️ | Tyrese Maxey and Dean Wade | 12.17.26",
+  "speakers_seen": [
+    "Tyrese Maxey",
+    "Dean Wade"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyrese Maxey",
+      "speakers": [
+        "Dean Wade",
+        "Tyrese Maxey"
+      ],
+      "timestamp": "00:09",
+      "summary_phrase": "Tyrese Maxey and Dean Wade discuss a chaotic offensive rebound sequence",
+      "names_mentioned": [
+        "Dean Wade"
+      ],
+      "excerpt": "I got it and was like just throw it to somebody that's open.",
+      "text_blocks": [
+        {
+          "speaker": "Dean Wade",
+          "text": "Yeah, I got it and was like just throw it to somebody that's open. And when I saw it was Reese, I was like, yeah, get it to him. He going to do something good with it."
+        },
+        {
+          "speaker": "Tyrese Maxey",
+          "text": "It felt great. It felt really good. But you know, my confidence never wavered, I don't think. I just need to see the ball go through the basket from three. Everything else was pretty good. My middies, my free throws, my layups, I was making all those. I just wasn't making threes, and that's okay."
+        }
+      ],
+      "start_seconds": 9,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Tyrese Maxey says his confidence never wavered during his shooting slump. He just needed to see the ball go through the basket from three.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dean Wade"
+        ],
+        "teams": [
+          "PHI",
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tyrese Maxey discusses a specific offensive sequence involving Dean Wade.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dean Wade",
+      "timestamp": "00:44",
+      "summary_phrase": "Dean Wade on his physical condition after returning from time off",
+      "names_mentioned": [],
+      "excerpt": "Overall felt really good. Body feels good.",
+      "quote": "It felt great. It felt great. Lungs were not the best, but that'll come. But overall felt really good. Body feels good, so yeah, it was good.",
+      "verbatim_original_language": "",
+      "start_seconds": 44,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Dean Wade says he felt good in his return to the court despite his lungs not being at 100 percent yet.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI",
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dean Wade comments on his physical condition after returning from an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyrese Maxey",
+      "timestamp": "01:00",
+      "summary_phrase": "Tyrese Maxey on Joel Embiid's return to form",
+      "names_mentioned": [
+        "Joel Embiid"
+      ],
+      "excerpt": "It's a good feeling to see one of your brothers make shots and be who he is.",
+      "quote": "We need it, you know what I mean? We need it. It's a good feeling to see one of your brothers make shots and be who he is. And no frustration. None of us have any frustration around this team. And when we do, we have to pick each other up, and we've done a great job with that. My teammates have been great with me, we've been great with Joe, everybody, so it's been great.",
+      "verbatim_original_language": "",
+      "start_seconds": 60,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tyrese Maxey says there is no frustration within the 76ers locker room despite the team's recent struggles. We have to pick each other up.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joel Embiid"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tyrese Maxey discusses Joel Embiid returning to the lineup and the team's chemistry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyrese Maxey",
+      "timestamp": "02:02",
+      "summary_phrase": "Tyrese Maxey on the return of Jaylen Brown and Dean Wade",
+      "names_mentioned": [
+        "Jaylen Brown",
+        "Dean Wade"
+      ],
+      "excerpt": "It's great to have Jaylen back. It's great to have him and Dean back.",
+      "quote": "It's great to have Jaylen back. It's great to have him and Dean back. We want to have all our guys healthy so we can, that's what makes us special, is I think when we have a lot of different guys in and do a lot of different versatile things. So it's good to see them back.",
+      "verbatim_original_language": "",
+      "start_seconds": 122,
+      "end_seconds": 144,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyrese Maxey on getting healthy bodies back in the rotation. It is great to have Jaylen Brown and Dean Wade back because their versatility makes the team special.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaylen Brown",
+          "Dean Wade"
+        ],
+        "teams": [
+          "PHI",
+          "BOS",
+          "CLE"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tyrese Maxey expresses his thoughts on the return of teammates Jaylen Brown and Dean Wade.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dean Wade",
+      "timestamp": "02:23",
+      "summary_phrase": "Dean Wade on what he learned while sidelined",
+      "names_mentioned": [],
+      "excerpt": "Seeing the plays from the outside, seeing where teams switch, where you can slip.",
+      "quote": "I think the biggest thing was just kind of going over plays, seeing the plays from the outside, seeing where teams switch, where you can slip, different kind of things like that. And then seeing how much bringing the positive energy matters. And I think that was the biggest thing, especially we were going through that little rough stretch. My main focus today was just coming and play with as much energy as possible and just try to fly around and kind of lift people up and be a positive energy for everyone.",
+      "verbatim_original_language": "",
+      "start_seconds": 143,
+      "end_seconds": 179,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dean Wade says his main focus while sidelined was learning how to read defensive switches and bringing positive energy to the team during a rough stretch.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Dean Wade explains what he observed and learned while he was sidelined with an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tyrese Maxey",
+      "timestamp": "03:03",
+      "summary_phrase": "Tyrese Maxey on the team's communication during their rough stretch",
+      "names_mentioned": [
+        "Jaylen Brown"
+      ],
+      "excerpt": "We talked a lot about just the injury itself.",
+      "quote": "Yeah, no, we talked a lot about just the injury itself. I've never really had like a hamstring or anything, and he has. So we talked a lot about that, and I was like, man, I feel good one day and like horrible the next day. And he's like, yeah, it's how it goes. But then we were doing workouts together a lot, so just kind of talking about different things we can do, finding mismatches and stuff throughout those little workouts. And I think I learned a lot just, you know, playing with him. I think it was like we were playing two-on-two against coaches or three-on-three and you see different things, and kind of brings out different parts of his game, and I think I learned a lot just watching him and being on his team.",
+      "verbatim_original_language": "",
+      "start_seconds": 183,
+      "end_seconds": 236,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Tyrese Maxey discusses the process of recovering from a hamstring injury and finding mismatches during rehab workouts with teammates.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tyrese Maxey discusses the process of recovering from a hamstring injury and working out with a teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Tyrese Maxey",
+      "timestamp": "03:58",
+      "summary_phrase": "Tyrese Maxey on the team's resilience during adversity",
+      "names_mentioned": [],
+      "excerpt": "We didn't let go of the rope.",
+      "quote": "Yeah, I think the biggest thing is well, I haven't been on social media a lot, but apparently me and VJ got into a fight, my agent is gone, I'm getting traded. I've seen, I've heard a lot. I've been getting messages sent to me, I was like, I don't know. It was so funny. Me and VJ, we lost to Orlando, we sat on the plane for like two hours. We sat next to each other and laughed the entire time. Then we get home and we got into a fight. So when y'all see VJ next, ask him who won our fight. But that's just a testimony to what you're saying. I think guys stuck to it. It's tough, man, it's tough. But the biggest thing is that we never like divided from each other. Coach Cal used to use a phrase that I'll use today is we didn't let go of the rope. And he always used to say don't let go of the rope, don't let go of the rope. And you know, we got to keep holding on to that rope. It's going to be a long season, going to have ups and downs. You never know. Once you get in the playoffs, those ups and downs, last year we were down 3-1, came back. So as long as you stay together, I think this team has a really good version of continuity that is crazy because we just kind of met each other. But we done a good job with that.",
+      "verbatim_original_language": "",
+      "start_seconds": 238,
+      "end_seconds": 337,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 9,
+      "social_post": "Tyrese Maxey laughs off trade rumors and fake fights with VJ. He says the team never let go of the rope during the rough patch. When you see VJ next ask him who won our fight.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI",
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Tyrese Maxey addresses rumors about team conflict and emphasizes the group's resilience.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Tyrese Maxey",
+      "timestamp": "05:24",
+      "summary_phrase": "Tyrese Maxey on the progression of Cooper Flagg",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "He's getting good reps in right now, and they're winning as well.",
+      "quote": "Just keep getting reps. The reps are a big, you know, we literally had a conversation about that today, kind of about Cooper Flagg. He's getting good reps in right now, and they're winning as well. So he's just doing a good job of creating shots, and we just going to get those reps too, whether they come when guys are out, whether they come in the shot clock, whether they come just through the flow of the game. And those reps are going to make you better and better and better. And the sky's the limit for him, so we know that.",
+      "verbatim_original_language": "",
+      "start_seconds": 324,
+      "end_seconds": 362,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tyrese Maxey on Cooper Flagg. He is doing a good job creating shots and the sky is the limit for him.",
+      "team": "Philadelphia 76ers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Tyrese Maxey discusses the development and performance of Cooper Flagg.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "KmhR0JtcVWw",
+  "url": "https://www.youtube.com/watch?v=KmhR0JtcVWw",
+  "channel_team": "Philadelphia 76ers",
+  "published": "2026-12-18T05:08:38Z",
+  "duration_seconds": 362,
+  "processed_at": "2026-12-18T06:43:39Z",
+  "run_id": "2026-12-18-overnight",
+  "is_one_off": false
+}

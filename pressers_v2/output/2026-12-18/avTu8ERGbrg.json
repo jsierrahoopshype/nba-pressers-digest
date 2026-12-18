@@ -1,0 +1,110 @@
+{
+  "video_title": "Ja Morant Walkoff Interview | Portland Trail Blazers 108, Indiana Pacers 100 | Dec. 17, 2026",
+  "speakers_seen": [
+    "Ja Morant",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ja Morant",
+      "timestamp": "00:05",
+      "summary_phrase": "Ja Morant on maintaining composure during late-game situations",
+      "names_mentioned": [],
+      "excerpt": "I feel like we've been in this situation our last couple games, you know, starting off good",
+      "quote": "I feel like we've been in this situation our last couple games, you know, starting off good in the first and then we have a drop-off. So, just trying to find that energy to be able to withstand that for 48 minutes. I feel like we did a decent job. We got some cleaning up minutes-wise to do, but I feel like all in all we grew today, we got better, and that's all that matters.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ja Morant says the team is focused on finding the energy to withstand a full 48 minutes after recent drop offs in performance. He notes that while there is cleaning up to do they grew and got better today.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Ja Morant discusses the team's need to maintain consistent energy throughout the entire game after their recent performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ja Morant",
+      "timestamp": "00:38",
+      "summary_phrase": "Ja Morant on his chemistry and understanding of teammates' tendencies",
+      "names_mentioned": [],
+      "excerpt": "I feel like all in all we grew today, we got better, and that's all that matters.",
+      "quote": "Just learning them, obviously getting more games under my belt with them, knowing the spots they like to be in, knowing what kind of looks we will receive on offense. A lot of it goes into studying my opponent too, the defensive coverages, so when I'm out there on the floor I know where to put guys and make sure they excel.",
+      "text_blocks": [],
+      "start_seconds": 38,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ja Morant on his growing chemistry with his new teammates: A lot of it goes into studying my opponent too, the defensive coverages, so when I am out there on the floor I know where to put guys and make sure they excel.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ja Morant explains how he is building chemistry with his new teammates and studying defensive coverages to improve his playmaking.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ja Morant",
+      "timestamp": "01:03",
+      "summary_phrase": "Ja Morant explains his mindset during a successful fast-break play",
+      "names_mentioned": [],
+      "excerpt": "I seen a wide open lane, Rob ran the floor, so that flattened the defense",
+      "quote": "I seen a wide open lane, Rob ran the floor, so that flattened the defense and I had a one-on-one opportunity and I just knew my move.",
+      "text_blocks": [],
+      "start_seconds": 63,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Ja Morant breaks down his mindset on a successful fast break: I seen a wide open lane, Rob ran the floor, so that flattened the defense and I had a one-on-one opportunity and I just knew my move.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Robert Williams III"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Ja Morant describes his decision-making process during a specific fast-break play involving his teammate Robert Williams III.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "avTu8ERGbrg",
+  "url": "https://www.youtube.com/watch?v=avTu8ERGbrg",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-18T02:57:22Z",
+  "duration_seconds": 85,
+  "processed_at": "2026-12-18T06:43:58Z",
+  "run_id": "2026-12-18-overnight",
+  "is_one_off": false
+}

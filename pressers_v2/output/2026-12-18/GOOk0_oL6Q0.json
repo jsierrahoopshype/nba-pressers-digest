@@ -1,0 +1,70 @@
+{
+  "video_title": "Victor Wembanyama on Scottie Barnes’ injury",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Victor Wembanyama"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "",
+      "speakers": [
+        "Unidentified speaker",
+        "Victor Wembanyama"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Victor Wembanyama reflects on Scottie Barnes' injury and competitive respect",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "It's always so heartbreaking to see guys going down and especially the pain obvious pain he was in",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You were right there when Scottie Barnes went down. I saw you went over and said a few words to him and pat him on the back. Did you mind me asking what you said to him and what have you seen from his game this season?"
+        },
+        {
+          "speaker": "Victor Wembanyama",
+          "text": "I didn't say anything to him. He looked in such pain that I don't think he could have heard anyways. It's always so heartbreaking to see guys going down and especially the pain obvious pain he was in was very hard to see. I want the guys I compete against to be healthy, especially the guys who are good and who offer great competition and great challenges. I'm very empathetic towards that. It's very sad to see."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 48,
+      "speaker_confidence": "inferred",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Victor Wembanyama on seeing Scottie Barnes go down with an injury: It is always so heartbreaking to see guys going down. I want the guys I compete against to be healthy, especially the guys who offer great competition and great challenges.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "SAS",
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Victor Wembanyama is asked about his reaction to seeing Scottie Barnes get injured during their game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "GOOk0_oL6Q0",
+  "url": "https://www.youtube.com/watch?v=GOOk0_oL6Q0",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-18T03:40:57Z",
+  "duration_seconds": 60,
+  "processed_at": "2026-12-18T06:43:49Z",
+  "run_id": "2026-12-18-overnight",
+  "is_one_off": false
+}
