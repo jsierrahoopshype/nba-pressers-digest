@@ -1,0 +1,55 @@
+{
+  "video_title": "Nikola Jokic on Aaron Gordon",
+  "speakers_seen": [
+    "Nikola Jokic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Nikola Jokic",
+      "timestamp": "00:00",
+      "summary_phrase": "Nikola Jokic on the impact of Aaron Gordon's departure",
+      "names_mentioned": [
+        "Aaron Gordon"
+      ],
+      "excerpt": "He's definitely going to be remembered by me and my family and hopefully the Nuggets fans",
+      "quote": "It's a business in the end and when we got the news I think everybody was a little bit shocked. I was actually talking to my brothers and they were like, he's definitely going to stay in our family and our surroundings just because he was such a great guy to be around. I have so many memories with him on and off the court. We had a really good connection on the court, we won a championship together and off the court he came to visit my hometown. We had a lot of good, funny memories. I talked to him and I actually said I'm not sure that I'm emotionally just a little bit sad. It's not like he's going to go out of nowhere, we're going to still see each other, but he's definitely going to be remembered by me and my family and hopefully the Nuggets fans because he did a lot of good things in this organization.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Nikola Jokic admits he was shocked by the Aaron Gordon news. Jokic says he told Gordon he is feeling emotionally sad about the move, noting that Gordon will always be part of his family and the Nuggets organization.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nikola Jokic discusses his reaction to Aaron Gordon leaving the Denver Nuggets organization.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "3KNe4uU6mJU",
+  "url": "https://www.youtube.com/watch?v=3KNe4uU6mJU",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-18T14:31:43Z",
+  "duration_seconds": 76,
+  "processed_at": "2026-12-18T18:52:11Z",
+  "run_id": "2026-12-18T1851Z-14utc",
+  "is_one_off": false
+}

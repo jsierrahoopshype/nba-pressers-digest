@@ -1,0 +1,49 @@
+{
+  "video_title": "Joel Embiid on trade rumors",
+  "speakers_seen": [
+    "Joel Embiid"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Joel Embiid",
+      "timestamp": "00:07",
+      "summary_phrase": "Joel Embiid on his commitment to the Philadelphia 76ers",
+      "names_mentioned": [],
+      "excerpt": "I've always said I want to play for one team.",
+      "quote": "I don't pay attention to it. I'm here. I've been here for a long time. I've always said I want to play for one team. We got a great opportunity to win it, so that's what I'm focused on. I had to get better every single day.",
+      "verbatim_original_language": "",
+      "start_seconds": 7,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Joel Embiid addresses trade rumors and his commitment to the 76ers: I have always said I want to play for one team. We have a great opportunity to win it so that is what I am focused on.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Joel Embiid addresses media speculation regarding potential trade rumors and reaffirms his commitment to the Philadelphia 76ers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "FiE8KbJmJcM",
+  "url": "https://www.youtube.com/watch?v=FiE8KbJmJcM",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-18T14:31:45Z",
+  "duration_seconds": 61,
+  "processed_at": "2026-12-18T18:52:11Z",
+  "run_id": "2026-12-18T1851Z-14utc",
+  "is_one_off": false
+}

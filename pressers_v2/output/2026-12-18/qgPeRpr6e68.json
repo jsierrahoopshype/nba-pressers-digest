@@ -1,0 +1,282 @@
+{
+  "video_title": "Shootaround Media Availability with Jaylin Williams & Nikola Topić | December 18, 2026 | OKC Thunder",
+  "speakers_seen": [
+    "Jaylin Williams",
+    "Nikola Topić"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jaylin Williams",
+      "timestamp": "00:11",
+      "summary_phrase": "Jaylin Williams on the importance of five-man defensive connectivity",
+      "names_mentioned": [],
+      "excerpt": "It's never one-on-one or two-on-two or three-on-three, it's always five guys against five guys",
+      "quote": "Just playing defense as five. It's never one-on-one or two-on-two or three-on-three, it's always five guys against five guys, and they probably are the same way out there. As long as we bring the Thunder aspect of defense where it's all five guys being out there connected, moving as one, and playing in sync, that puts us in the best position to get stops.",
+      "verbatim_original_language": "",
+      "start_seconds": 11,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jaylin Williams on the Thunder defensive identity: It is never one on one, it is always five guys against five guys. We have to be connected and moving as one to put ourselves in the best position to get stops.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jaylin Williams discusses the importance of defensive connectivity for the Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jaylin Williams",
+      "timestamp": "00:59",
+      "summary_phrase": "Jaylin Williams on the value of a teammate's hustle",
+      "names_mentioned": [],
+      "excerpt": "He's a roach, he's willing to do all the dirty work",
+      "quote": "He's a roach, he's willing to do all the dirty work. He plays hard regardless of the game that we're in, regardless of who we're playing against, or what his stats is, or anything. He's going to go out there, he's going to play the same game, he's going to play hard, do those right type of things. What he brings to the court is something that's controllable.",
+      "verbatim_original_language": "",
+      "start_seconds": 59,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Jaylin Williams has high praise for a teammate: He is a roach and he is willing to do all the dirty work. He plays hard regardless of the game or his stats. What he brings to the court is something that is controllable.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaylin Williams praises a teammate for his hustle and willingness to do dirty work.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jaylin Williams",
+      "timestamp": "01:30",
+      "summary_phrase": "Jaylin Williams on the development and confidence of a teammate",
+      "names_mentioned": [],
+      "excerpt": "A lot of development and confidence, confidence is one of the biggest things",
+      "quote": "A lot of development and confidence, confidence is one of the biggest things. Of course he's out there killing on offense and every time he posts up I want to throw the ball into him just because it's fun. It's fun to watch him go down there and go to work and on the defensive end it's fun as well. His confidence is growing on both sides of the ball and I feel like you can see it every single night.",
+      "verbatim_original_language": "",
+      "start_seconds": 90,
+      "end_seconds": 121,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jaylin Williams on his teammate's growth: Every time he posts up I want to throw the ball into him just because it is fun. His confidence is growing on both sides of the ball and you can see it every single night.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaylin Williams discusses the growing confidence and offensive development of a teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jaylin Williams",
+      "timestamp": "02:15",
+      "summary_phrase": "Jaylin Williams on building team chemistry through shared court time",
+      "names_mentioned": [],
+      "excerpt": "The more you play with guys, the better you are on the court together",
+      "quote": "The more you play with guys, the better you are on the court together. The more you can know where that guy is going to be if something happens. The chemistry is growing, it's growing between everybody and it's getting better as we go.",
+      "verbatim_original_language": "",
+      "start_seconds": 135,
+      "end_seconds": 152,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jaylin Williams on the ongoing process of building chemistry: The more you play with guys, the better you are on the court together. The chemistry is growing between everybody and it is getting better as we go.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaylin Williams explains how increased court time is improving team chemistry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jaylin Williams",
+      "timestamp": "02:47",
+      "summary_phrase": "Jaylin Williams on a teammate's willingness to sacrifice his body",
+      "names_mentioned": [],
+      "excerpt": "When you have a guy that's willing to put their body on the line for the team",
+      "quote": "When you have a guy that's willing to put their body on the line for the team, you want to go out there and go to war with them. He's a winner, he does it on both sides of the court, he plays the right type of basketball.",
+      "verbatim_original_language": "",
+      "start_seconds": 167,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Jaylin Williams on playing with teammates who sacrifice their bodies: When you have a guy that is willing to put their body on the line for the team, you want to go out there and go to war with them.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaylin Williams commends a teammate for his willingness to sacrifice his body for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Nikola Topić",
+      "timestamp": "03:30",
+      "summary_phrase": "Nikola Topić on the importance of competing together",
+      "names_mentioned": [],
+      "excerpt": "We competed together and we played really well together",
+      "quote": "Obviously first of all we got those wins and obviously that's the most important thing, but I think also we competed together and we played really well together. We had much needed rest during the NBA schedule and I think that was really needed for us in this moment just to kind of take a step back and look at everything we've done. I think we just competed really hard.",
+      "verbatim_original_language": "",
+      "start_seconds": 210,
+      "end_seconds": 237,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Nikola Topic on the recent stretch: We competed together and we played really well together. We had much needed rest during the schedule and I think that was really needed for us in this moment to take a step back and look at what we have done.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Nikola Topić reflects on the team's recent performance and the benefits of a rest period.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Nikola Topić",
+      "timestamp": "04:03",
+      "summary_phrase": "Nikola Topić on the defensive mindset of the team",
+      "names_mentioned": [],
+      "excerpt": "Defense is all about pride and willingness to do it",
+      "quote": "Everything starts on defensive end and as I said, I think we really just competed hard. Defense is all about pride and willingness to do it, so I think we were just wanting more than usual, which is always a great thing.",
+      "verbatim_original_language": "",
+      "start_seconds": 243,
+      "end_seconds": 259,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Nikola Topic on the defensive mindset: Everything starts on the defensive end. Defense is all about pride and willingness to do it, so I think we were just wanting it more than usual.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Nikola Topić emphasizes the importance of defensive pride and effort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Nikola Topić",
+      "timestamp": "05:16",
+      "summary_phrase": "Nikola Topić on his commitment to the team and city",
+      "names_mentioned": [],
+      "excerpt": "I want to give 200% back to this city and to this organization",
+      "quote": "I've done that all my life and for whoever I play, no matter what, I will always give my 150% for it. I'm really grateful that I'm part of this organization and I want to give 200% back to this city and to this organization because they've done a lot for me, so I think I'm doing that and I'm going to keep doing it.",
+      "verbatim_original_language": "",
+      "start_seconds": 316,
+      "end_seconds": 341,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Nikola Topic on his commitment to OKC: I am really grateful that I am part of this organization and I want to give 200 percent back to this city and to this organization because they have done a lot for me.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Nikola Topić expresses his commitment to the Thunder organization and the city of Oklahoma City.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Nikola Topić",
+      "timestamp": "05:57",
+      "summary_phrase": "Nikola Topić on his approach to attacking the rim",
+      "names_mentioned": [],
+      "excerpt": "I feel like as soon as I see some space opened up, I try to attack it",
+      "quote": "I feel like as soon as I see some space opened up, I try to attack it and try to do good things out of it. Also, I'm doing whatever defense gives me, I'm not trying to force anything. If I don't have the shot, I'm okay with that, I'm passing the ball and I'm trying to do the right play, so I think that's the right mentality.",
+      "verbatim_original_language": "",
+      "start_seconds": 357,
+      "end_seconds": 383,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Nikola Topic on his offensive approach: As soon as I see some space opened up, I try to attack it. I am doing whatever the defense gives me, I am not trying to force anything. If I do not have the shot, I am okay with passing the ball.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Nikola Topić describes his offensive approach when attacking the rim and reading the defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "qgPeRpr6e68",
+  "url": "https://www.youtube.com/watch?v=qgPeRpr6e68",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-18T18:07:58Z",
+  "duration_seconds": 393,
+  "processed_at": "2026-12-18T18:52:22Z",
+  "run_id": "2026-12-18T1851Z-14utc",
+  "is_one_off": false
+}
