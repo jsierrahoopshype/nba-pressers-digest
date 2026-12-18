@@ -262,8 +262,8 @@
       "team": "Road Trippin"
     }
   ],
-  "content_type": "podcast",
-  "content_type_source": "yt-quotes rotation",
+  "content_type": "oneoff",
+  "content_type_source": "yt-quotes one-off",
   "source": "hoopshype-yt-quotes",
   "format": "ytq-1",
   "video_id": "nmBZUmxH9mI",
@@ -273,5 +273,5 @@
   "duration_seconds": 3852,
   "processed_at": "2026-12-17T23:38:39Z",
   "run_id": "2026-12-17T2337Z-20utc",
-  "is_one_off": false
+  "is_one_off": true
 }

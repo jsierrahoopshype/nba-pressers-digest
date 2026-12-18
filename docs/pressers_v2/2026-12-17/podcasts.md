@@ -38,17 +38,7 @@ From: [Luka & Reaves Combine For 77 Points Vs Wolves! + Metta World Peace Joins!
 
 <small>[Clip it](presserclips://clip?v=5mubSq5l1Fs&t=2370&q=14) · [Send to Slack](presserclips://clip?v=5mubSq5l1Fs&t=2370&q=14&slack=1)</small>
 
-**4. Kendrick Perkins — "I wonder what the NBA PA is saying about this. Are y'all getting involved?" — The disconnect between Damian Lillard and reporting on his health status** [39:32](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=2372s)
-
-Kendrick Perkins: "I was on TV when **Shams** broke the news about **Damian Lillard** and the blood clots. And then Dame went on his social media and said, no one speaks for me, I'm perfectly fine. To me, it seemed like there's a disconnect there when it comes to Dame saying he's ready to play on the floor right now, but the NBA is saying no, you're going to have to wait for clearance. I wonder what the NBA PA is saying about this. Are y'all getting involved to help Dame out to speed up this process or is there nothing that the players association could do? I thought I found it very strange because **Shams** is not just pulling this out of his ass. Obviously, he's getting this information from somewhere. And then for Dame to come on his social minutes later to say, hey, no, I speak for myself, I'm perfectly fine and this is not the case."
-
-[https://www.youtube.com/watch?v=nmBZUmxH9mI&t=2372s](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=2372s)
-
-From: [The NBA’s Seattle Return, Vegas Expansion & Cooper Flagg’s MVP RISE](https://www.youtube.com/watch?v=nmBZUmxH9mI) · *Road Trippin*
-
-<small>[Clip it](presserclips://clip?v=nmBZUmxH9mI&t=2372&q=6) · [Send to Slack](presserclips://clip?v=nmBZUmxH9mI&t=2372&q=6&slack=1)</small>
-
-**5. Ian Begley — "I would not be surprised if the Knicks did something soon." — Knicks will likely make a trade before the February deadline** [21:58](https://www.youtube.com/watch?v=AfmWEmSiKwg&t=1318s)
+**4. Ian Begley — "I would not be surprised if the Knicks did something soon." — Knicks will likely make a trade before the February deadline** [21:58](https://www.youtube.com/watch?v=AfmWEmSiKwg&t=1318s)
 
 **Matthew Spenley:** "Do you think the Knicks will wait until February towards the deadline to make a deal, or will they want to get something done beforehand?"
 
@@ -58,7 +48,7 @@ From: [The NBA’s Seattle Return, Vegas Expansion & Cooper Flagg’s MVP RISE](
 
 From: [Busy trade season due for Knicks? Time to panic about Jalen Brunson? \| The Putback with Ian Begley](https://www.youtube.com/watch?v=AfmWEmSiKwg) · *New York Knicks*
 
-**6. Yaxel Lendeborg — "he said something about it in his interview like that I'm a big part of the Kyrie fan club" — Yaxel Lendeborg on his fandom for Kyrie Irving** [17:42](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1062s)
+**5. Yaxel Lendeborg — "he said something about it in his interview like that I'm a big part of the Kyrie fan club" — Yaxel Lendeborg on his fandom for Kyrie Irving** [17:42](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1062s)
 
 Yaxel Lendeborg: "He knows. He said something about it in his interview like that I'm a big part of the Kyrie fan club. I was like, he doesn't even know the half of it, man. Like, I play video games a lot, so all of my like usernames are like Kyrie Goat Junior, **Kyrie Irving**. It's a bunch of like crazy stuff like that, bro. I used to wear his number, switch up when he switches up. It was a lot of glazing going on, bro."
 
@@ -68,7 +58,7 @@ From: [Yaxel, E-40 & Gabby Williams On Representing The Bay](https://www.youtube
 
 <small>[Clip it](presserclips://clip?v=40fkg9ZqUZ0&t=1062&q=8) · [Send to Slack](presserclips://clip?v=40fkg9ZqUZ0&t=1062&q=8&slack=1)</small>
 
-**7. Cam Johnson — "whenever he messes a rep up, he restarts the entire thing." — Cam Johnson on Steph Curry's attention to detail and speed in workouts** [1:01:41](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=3701s)
+**6. Cam Johnson — "whenever he messes a rep up, he restarts the entire thing." — Cam Johnson on Steph Curry's attention to detail and speed in workouts** [1:01:41](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=3701s)
 
 Cam Johnson: "Well, his attention to detail and his speed in his workouts. I was a guy that always worked out very, very slow in a way, like never gained pace and he always gained pace. Whenever he messes a rep up, he restarts the entire thing. And something I just saw recently was like, he has people showing like different colored objects that mean different things. So say like red ball is going to be like a step back to his left hand, blue ball is like behind the back, behind the back step back. So it's kind of crazy that he does stuff like that to stimulate his mind while he's working out. I haven't added that yet because that's kind of crazy, but the other two things is something I definitely implemented."
 
@@ -78,7 +68,7 @@ From: [Yaxel, E-40 & Gabby Williams On Representing The Bay](https://www.youtube
 
 <small>[Clip it](presserclips://clip?v=40fkg9ZqUZ0&t=3701&q=23) · [Send to Slack](presserclips://clip?v=40fkg9ZqUZ0&t=3701&q=23&slack=1)</small>
 
-**8. Chandler Parsons — "I like the trade for them. I like the trade for them just because they get more depth." — Chandler Parsons on the Nuggets trading Aaron Gordon to the Clippers** [33:03](https://www.youtube.com/watch?v=5mubSq5l1Fs&t=1983s)
+**7. Chandler Parsons — "I like the trade for them. I like the trade for them just because they get more depth." — Chandler Parsons on the Nuggets trading Aaron Gordon to the Clippers** [33:03](https://www.youtube.com/watch?v=5mubSq5l1Fs&t=1983s)
 
 Chandler Parsons: "I like the trade for them. I like the trade for them just because they get more depth. **Aaron Gordon** is the heart and soul of this team. He did so much for this team. He's not the reason they're struggling though. So I do think that they, they get off him, they add more depth, they get better defensively, come bringing in a **Christian Braun**. This is a team that's struggling. I think they're 22nd or 23rd defensively. **Christian Braun** gives them like different look when **Jamal Murray** goes out. **Derek Jones Jr.**, a freak athlete that can also defend. And we know what Rui does. He's just a versatile solid player that can play small-ball four, can play the three. So it gives them more versatility, it gives them more depth."
 
@@ -88,7 +78,7 @@ From: [Luka & Reaves Combine For 77 Points Vs Wolves! + Metta World Peace Joins!
 
 <small>[Clip it](presserclips://clip?v=5mubSq5l1Fs&t=1983&q=11) · [Send to Slack](presserclips://clip?v=5mubSq5l1Fs&t=1983&q=11&slack=1)</small>
 
-**9. Lou Williams — "V.J. Edgecombe is a move that you hate to make, but it's necessary for where you are." — Lou Williams on the necessity of trading for Anthony Davis** [07:30](https://www.youtube.com/watch?v=BI5iBD69qpA&t=450s)
+**8. Lou Williams — "V.J. Edgecombe is a move that you hate to make, but it's necessary for where you are." — Lou Williams on the necessity of trading for Anthony Davis** [07:30](https://www.youtube.com/watch?v=BI5iBD69qpA&t=450s)
 
 Lou Williams: "I got **V.J. Edgecombe** right, I also got Maxey, I got **Jaylen Brown**. I'm pretty solid right there. I don't know how long I'm going to have a healthy LeBron. He's already 42. Do I go get AD? Do I look at this as a short-term move? I'm not mad at AD and **V.J. Edgecombe** is a move that you hate to make, but it's necessary for where you are. It allows him to go flourish and be the guy in Washington where he can be around other young talent where they can build something out too. I don't hate the idea of it when it comes to basketball. I think it makes sense for both sides. I love **V.J. Edgecombe** in Philadelphia, but I also love the idea of him being able to go and spread his wings a little bit because on this team, he kind of gets lost in the sauce sometimes. How top heavy they are, he gets lost in the sauce."
 
@@ -97,6 +87,16 @@ Lou Williams: "I got **V.J. Edgecombe** right, I also got Maxey, I got **Jaylen 
 From: [Are We CONCERNED About LeBron & Sixers STRUGGLES?!?](https://www.youtube.com/watch?v=BI5iBD69qpA) · *Run It Back*
 
 <small>[Clip it](presserclips://clip?v=BI5iBD69qpA&t=450&q=6) · [Send to Slack](presserclips://clip?v=BI5iBD69qpA&t=450&q=6&slack=1)</small>
+
+**9. Kendrick Perkins — "I don't think they give a damn. I think they're unserious." — Kendrick Perkins questions the Cavaliers' commitment to winning** [00:00](https://www.youtube.com/watch?v=ij2aKwsv--I&t=0s)
+
+Kendrick Perkins: "These guys in Cleveland will look back after they retire and regret this moment, this season, this opportunity that they have to actually go and do something. But they won't, because I don't actually think they give a damn, to be honest with you. I don't think they give a damn. I think they're unserious. I think they're a team that doesn't care, that basketball is second to them, or should I say winning is second to them. They don't have leadership. You can't have, and sometimes having come-to-Jesus moments after like what they did in Miami, they waited 90 minutes and they aired it out, and I'm glad nobody came to the podium because nobody wanted to hear their sweet nothings. I don't want to hear nothing from the Cavs, I don't want to hear nothing from **Donovan Mitchell**, I really don't want to hear nothing from **Kenny Atkinson**. I want to see it."
+
+[https://www.youtube.com/watch?v=ij2aKwsv--I&t=0s](https://www.youtube.com/watch?v=ij2aKwsv--I&t=0s)
+
+From: [Perk Says Cleveland Needs a Move NOW](https://www.youtube.com/watch?v=ij2aKwsv--I) · *Road Trippin*
+
+<small>[Clip it](presserclips://clip?v=ij2aKwsv--I&t=0&q=1) · [Send to Slack](presserclips://clip?v=ij2aKwsv--I&t=0&q=1&slack=1)</small>
 
 **10. Dexter Henry — "I think they are going to need a backup center because I am not quite sure right now." — Knicks need a backup center because current options are struggling** [07:32](https://www.youtube.com/watch?v=AfmWEmSiKwg&t=452s)
 
@@ -117,18 +117,6 @@ From: [Busy trade season due for Knicks? Time to panic about Jalen Brunson? \| T
 From: [Jalen & Josh Address Knicks’ Recent Slump](https://www.youtube.com/watch?v=gVPPJ62UgXY) · *Roommates Show*
 
 <small>[Clip it](presserclips://clip?v=gVPPJ62UgXY&t=866&q=4) · [Send to Slack](presserclips://clip?v=gVPPJ62UgXY&t=866&q=4&slack=1)</small>
-
-**12. Josh Hart — "sometimes you always have reality checks in an 82-game season, and we had one a little earlier." — Josh Hart explains the Knicks' recent struggles as a reality check** [19:10](https://www.youtube.com/watch?v=gVPPJ62UgXY&t=1150s)
-
-**Matt Hillman:** "If you had to distill the last eight games down to those reasons, what are those?"
-
-**Josh Hart:** "We had a couple of games where guys were in and out of the lineup. You're not healthy. But then, I think we kind of saw the teams that we were playing and subconsciously you kind of always, you know, they might be struggling and you kind of tend to relax a little bit, and it's human nature. We didn't come in with the proper energy and physicality that we needed from the jump. And then when sometimes you let, you can lose to anybody in the NBA, everyone's talented. So, if you don't have that tenacity, especially to start the game, then you allow teams to get comfortable, then it's an uphill battle. I think that's all it was with just we weren't as physical, we weren't as, I think that's just kind of what it was. And that's the human nature of an 82-game season. And sometimes you always have reality checks in an 82-game season, and we had one a little earlier than we liked."
-
-[https://www.youtube.com/watch?v=gVPPJ62UgXY&t=1150s](https://www.youtube.com/watch?v=gVPPJ62UgXY&t=1150s)
-
-From: [Jalen & Josh Address Knicks’ Recent Slump](https://www.youtube.com/watch?v=gVPPJ62UgXY) · *Roommates Show*
-
-<small>[Clip it](presserclips://clip?v=gVPPJ62UgXY&t=1150&q=5) · [Send to Slack](presserclips://clip?v=gVPPJ62UgXY&t=1150&q=5&slack=1)</small>
 
 ---
 
@@ -983,112 +971,6 @@ Draymond Green: "I know people have said like, oh no, **Joel Embiid** shouldn't 
 [https://www.youtube.com/watch?v=lOGpcc3U7rM&t=1697s](https://www.youtube.com/watch?v=lOGpcc3U7rM&t=1697s)
 
 <small>[Clip it](presserclips://clip?v=lOGpcc3U7rM&t=1697&q=14) · [Send to Slack](presserclips://clip?v=lOGpcc3U7rM&t=1697&q=14&slack=1)</small>
-
----
-
-## The NBA’s Seattle Return, Vegas Expansion & Cooper Flagg’s MVP RISE — *Road Trippin*
-
-Source: [https://www.youtube.com/watch?v=nmBZUmxH9mI](https://www.youtube.com/watch?v=nmBZUmxH9mI)
-
-_Speakers identified: Allie Clifton, Kendrick Perkins, Richard Jefferson_
-
-**1. Kendrick Perkins — "All of those guys that they got back for Aaron Gordon, checks all the boxes." — Kendrick Perkins' assessment of the Nuggets' trade for Aaron Gordon** [05:51](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=351s)
-
-Kendrick Perkins: "The Denver Nuggets, they check engine light was on. So they had to do something. They had to do some type of maintenance and take their vehicle to the dealership and figure out what was the problem. Do I love this trade for them? No. But do I like it? Yes, I do like it. One, it saved them $50 million in the tax bill, so it saved a lot of dollars. They got back depth, which they needed. And all of those guys that they got back for **Aaron Gordon**, checks all the boxes, meaning complimentary players that you can surround **Nikola Jokic** with. **Christian Braun** is a cutter, got to get out of transition, doesn't need the ball in his hands. **Peyton Watson**, he's the same way. A guy that can knock down three balls, great size, you can play him alongside **Nikola Jokic**, he rebounds pretty damn good, he can cut, great. And then they're addressed some of the problem that they have when it comes to perimeter defense by getting, you know, **Dario Saric** and **Russell Westbrook**. And so, was it like the whole, oh, **Nikola Jokic** pairing with these guys, they're going to go to the championship? No. But they did address a lot of problems. I'm not mad at it, I just don't love it."
-
-[https://www.youtube.com/watch?v=nmBZUmxH9mI&t=351s](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=351s)
-
-<small>[Clip it](presserclips://clip?v=nmBZUmxH9mI&t=351&q=1) · [Send to Slack](presserclips://clip?v=nmBZUmxH9mI&t=351&q=1&slack=1)</small>
-
-**2. Kendrick Perkins — "The biggest priority, first thing first, is getting Nikola Jokic to sign a contract extension." — Kendrick Perkins on the urgency of Nikola Jokic signing a contract extension** [10:03](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=603s)
-
-Kendrick Perkins: "The biggest priority, first thing first, is getting **Nikola Jokic** to sign a contract extension that he's been having on the table for about five months now. That's the biggest thing. What is holding him up from not signing this contract extension that's been on the table?"
-
-[https://www.youtube.com/watch?v=nmBZUmxH9mI&t=603s](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=603s)
-
-<small>[Clip it](presserclips://clip?v=nmBZUmxH9mI&t=603&q=2) · [Send to Slack](presserclips://clip?v=nmBZUmxH9mI&t=603&q=2&slack=1)</small>
-
-**3. Kendrick Perkins — "Best win of the season for the Lakers by far." — Kendrick Perkins on the Lakers' recent performance and Cooper Flagg's impact** [17:53](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=1073s)
-
-Kendrick Perkins: "Luka and the Lakers stole the show yesterday. Best win of the season for the Lakers by far. That was a we-hear moment, because to me, in this short season, they hadn't had a signature win yet. And I was waiting on that one signature win. It was just like the Celtics against the Spurs in the cup. It was like, oh yeah, okay, we go turn non-believers into believers and now everybody believe that the Celtics are legit title contenders. The big question has been around, are the Lakers legit title contenders? Now, I'm not going to sit up here and say that they are or they're not. I don't know yet. But what I will say is, one, we witnessed art from Luka. One of the greatest scores that the game has ever seen. And you and I were talking about this like, for the fatigue that he had late in the fourth quarter or whatever in the second half, I got to give him grace because he had 10 days off. Yep. Right? So in those 10 days, it ain't like he was scrimmaging and it was like none of that. He came out and he did what he has to do against, I think the number two defensive team in the league. But Austin Reaves, I believe should be an All-Star this year. Austin Reaves should be an All-Star this year. They have the second best backcourt in the NBA behind LaMelo and Ant."
-
-[https://www.youtube.com/watch?v=nmBZUmxH9mI&t=1073s](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=1073s)
-
-<small>[Clip it](presserclips://clip?v=nmBZUmxH9mI&t=1073&q=3) · [Send to Slack](presserclips://clip?v=nmBZUmxH9mI&t=1073&q=3&slack=1)</small>
-
-**4. Kendrick Perkins — "I think now, Cooper Flagg don't even need Kyrie Irving." — Kendrick Perkins on the Lakers' potential to be a title contender** [21:27](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=1287s)
-
-Kendrick Perkins: "I think now, **Cooper Flagg** don't even need Kyrie Irving. And I say this respectfully. He's ready to handle the organization by himself. Doesn't mean he doesn't need help, but what I'm saying is, I believe he has taken that jump now and taken that leap that you could trust on a night-to-night basis with him walking into an arena, that your team is going to either win or have a chance to win the game. Not in the postseason, in the regular season."
-
-[https://www.youtube.com/watch?v=nmBZUmxH9mI&t=1287s](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=1287s)
-
-<small>[Clip it](presserclips://clip?v=nmBZUmxH9mI&t=1287&q=4) · [Send to Slack](presserclips://clip?v=nmBZUmxH9mI&t=1287&q=4&slack=1)</small>
-
-**5. Kendrick Perkins — "I think it's one of the few things that everybody agrees on, trying to figure out." — Addressing the league-wide challenge of managing player injuries and health** [39:32](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=2372s)
-
-Kendrick Perkins: "I think it's one of the few things that everybody agrees on, teams, players, agents, medical, like everybody agrees on trying to figure out what's the best way for everybody to stay healthy. There's a lot of different factors that go into it and I don't think that you can blame it on one thing. This season shows we need to address our ramp-up process, whatever that means for training camp, leading up into the first part of the season. I think that's something we can handle. Can you get away from the catastrophic injuries? No, probably not. It's just a different game now, but there's certain things that we can be better at. We're in constant communication with the league on how we're going to address it. Starting with the ramp-up, the beginning of the season, some of the best practices for the teams and how do you build out a medical staff. It's so fractured. We don't share a lot of information in terms of when it comes to injuries."
-
-[https://www.youtube.com/watch?v=nmBZUmxH9mI&t=2372s](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=2372s)
-
-<small>[Clip it](presserclips://clip?v=nmBZUmxH9mI&t=2372&q=5) · [Send to Slack](presserclips://clip?v=nmBZUmxH9mI&t=2372&q=5&slack=1)</small>
-
-**6. Kendrick Perkins — "I wonder what the NBA PA is saying about this. Are y'all getting involved?" — The disconnect between Damian Lillard and reporting on his health status** [39:32](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=2372s)
-
-Kendrick Perkins: "I was on TV when **Shams** broke the news about **Damian Lillard** and the blood clots. And then Dame went on his social media and said, no one speaks for me, I'm perfectly fine. To me, it seemed like there's a disconnect there when it comes to Dame saying he's ready to play on the floor right now, but the NBA is saying no, you're going to have to wait for clearance. I wonder what the NBA PA is saying about this. Are y'all getting involved to help Dame out to speed up this process or is there nothing that the players association could do? I thought I found it very strange because **Shams** is not just pulling this out of his ass. Obviously, he's getting this information from somewhere. And then for Dame to come on his social minutes later to say, hey, no, I speak for myself, I'm perfectly fine and this is not the case."
-
-[https://www.youtube.com/watch?v=nmBZUmxH9mI&t=2372s](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=2372s)
-
-<small>[Clip it](presserclips://clip?v=nmBZUmxH9mI&t=2372&q=6) · [Send to Slack](presserclips://clip?v=nmBZUmxH9mI&t=2372&q=6&slack=1)</small>
-
-**7. Kendrick Perkins — "Instead of covering the game of basketball, basketball media is covering basketball media." — Basketball media is currently too focused on covering other media members** [53:15](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=3195s)
-
-Kendrick Perkins: "I feel like we have gotten to a point where basketball media is covering basketball media. Instead of covering the game of basketball, basketball media is covering basketball media. I feel like in the media space, everybody has their lane. Everybody has their lane on how they want to go about it. Until you find your exit, stay in your lane."
-
-[https://www.youtube.com/watch?v=nmBZUmxH9mI&t=3195s](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=3195s)
-
-<small>[Clip it](presserclips://clip?v=nmBZUmxH9mI&t=3195&q=7) · [Send to Slack](presserclips://clip?v=nmBZUmxH9mI&t=3195&q=7&slack=1)</small>
-
-**8. Kendrick Perkins — "You have to be fair when it comes to giving players flowers and critiquing players." — Television sports analysis requires balancing education with being entertaining for viewers** [53:15](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=3195s)
-
-Kendrick Perkins: "From a TV personality perspective, it is a lot that goes into television outside of just breaking down X's and O's. If you are on a show for an hour or two hours, yes, you have to educate the audience because you are there to talk about basketball. Yes, you have to be fair when it comes to giving players flowers and critiquing players, but the last and one of the most important things is, you have to be entertaining. You have to be entertaining to be able to hold an audience for two hours straight, where they are not turning the TV off, where they are locked in because you have their eyeballs."
-
-[https://www.youtube.com/watch?v=nmBZUmxH9mI&t=3195s](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=3195s)
-
-<small>[Clip it](presserclips://clip?v=nmBZUmxH9mI&t=3195&q=8) · [Send to Slack](presserclips://clip?v=nmBZUmxH9mI&t=3195&q=8&slack=1)</small>
-
-**9. Kendrick Perkins — "We have a hard time of getting the younger generation to even watch the game." — The challenge of engaging younger generations with basketball and tactical analysis** [53:15](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=3195s)
-
-Kendrick Perkins: "We are trying to find that way to get the younger generation to watch more X's and O's because they do not tune in. They are going to tune in to the highlights, they are going to tune in to the drama, they are going to tune in to the back and forth and drama talk. Debates. It is the same thing in barbershops and group messages. Are you taking **Patrick Mahomes** over **Josh Allen**? Are you taking **LeBron** over **Jordan**? We have to find the balance of continuing to be entertaining, but also try to find a way to get the younger generation to embrace, not force, but embrace them to go and watch X's and O's. We have a hard time of getting the younger generation to even watch the game of basketball now."
-
-[https://www.youtube.com/watch?v=nmBZUmxH9mI&t=3195s](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=3195s)
-
-<small>[Clip it](presserclips://clip?v=nmBZUmxH9mI&t=3195&q=9) · [Send to Slack](presserclips://clip?v=nmBZUmxH9mI&t=3195&q=9&slack=1)</small>
-
-**10. Kendrick Perkins — "Who are us to anybody to be judging somebody else's platform?" — Kendrick Perkins defends the right of media personalities to operate their own platforms** [2:00:00](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=7200s)
-
-**Kendrick Perkins:** "**Matt Barnes** stack five, all the smoke, my guys, they do it their fucking way. The Truth Hurts, do it their way. Everybody mind their own fucking business and do it your way. Some guys may want to drink tequila while they're on their show. Some guys may want to fire the blunt and smoke some weed while they're doing their show. Some guys do their cigar. Who are us to anybody to be judging somebody else's platform? If it's working for you, then continue to do it your way."
-
-**Richard Jefferson:** "Wait, wait, wait, wait, wait. I just, I can't, you just did nine points. Can I address one of the nine before you went to the next one? That's a conversation."
-
-[https://www.youtube.com/watch?v=nmBZUmxH9mI&t=7200s](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=7200s)
-
-<small>[Clip it](presserclips://clip?v=nmBZUmxH9mI&t=7200&q=10) · [Send to Slack](presserclips://clip?v=nmBZUmxH9mI&t=7200&q=10&slack=1)</small>
-
-**11. Richard Jefferson — "We just have to be aware of our impact that we are having on the basketball discourse." — Media personalities must recognize the impact of their basketball discourse** [02:54](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=174s)
-
-Richard Jefferson: "I'm not here to critique how you do it, but you also can't deny the impact that your voice and platform has. You sit in the seat and you are on NBA ESPN prime time. You're doing prime time games, you're covering the NBA Finals. I'm calling the NBA Finals. All of these platforms that we have, how we talk about players, how we talk about coaches, that has a huge impact because we can have an audience. What I say there has impact. How I say something has impact. So I'm not saying everyone can do their own thing, their own way. I am not here to judge. I talk about how I do it and then recognizing that the seats that you, me, all of those seats, they sat with **Barack Obama**, they sat with high-level people. So what I'm saying is their words have impact. So if they communicate, or we communicate, or others communicate, we just have to be aware of our impact that we are having on the basketball discourse. And it's a compliment to have that responsibility."
-
-[https://www.youtube.com/watch?v=nmBZUmxH9mI&t=174s](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=174s)
-
-<small>[Clip it](presserclips://clip?v=nmBZUmxH9mI&t=174&q=11) · [Send to Slack](presserclips://clip?v=nmBZUmxH9mI&t=174&q=11&slack=1)</small>
-
-**12. Kendrick Perkins — "My thing is that everybody's lane is different. Everybody is doing it their way." — Kendrick Perkins defends individual styles and lanes in sports media** [02:54](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=174s)
-
-Kendrick Perkins: "I agree to a certain extent. My thing is that everybody's lane is different. Everybody is doing it their way. We're doing it our way. We don't judge nobody. I want all of those guys to have success and to continue to have success. I just think every time I get on social media, it is police, it is they shouldn't be saying this, they shouldn't be covering it this way. Like who gives a fuck? At this point, people leave us out of it. I'm glad people leave us out of it."
-
-[https://www.youtube.com/watch?v=nmBZUmxH9mI&t=174s](https://www.youtube.com/watch?v=nmBZUmxH9mI&t=174s)
-
-<small>[Clip it](presserclips://clip?v=nmBZUmxH9mI&t=174&q=12) · [Send to Slack](presserclips://clip?v=nmBZUmxH9mI&t=174&q=12&slack=1)</small>
 
 ---
 

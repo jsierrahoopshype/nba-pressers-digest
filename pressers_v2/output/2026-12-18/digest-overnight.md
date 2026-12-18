@@ -1,5 +1,7 @@
 # NBA Pressers — 2026-12-18
 
+[One-offs](oneoffs-overnight.md)
+
 # Best of the best
 
 **1. Nikola Jokic — "He's definitely going to stay in our family and our surroundings just because he was such a great guy." — Nikola Jokic on the trade of Aaron Gordon** [15:41](https://www.youtube.com/watch?v=cepAVfQjnFE&t=941s)
