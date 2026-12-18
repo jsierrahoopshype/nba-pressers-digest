@@ -19,6 +19,12 @@
    "run_id": "2026-12-15T1458Z-20utc",
    "slot_date": "2026-12-14"
   },
+  "-d5YHyh8u4k": {
+   "at": "2026-12-18T13:59:50Z",
+   "quote": "i knew jj would be here i knew he would be an nba player and i knew he would do something special with his life because he was the most giving person he was the first person i ever been around outside",
+   "run_id": "2026-12-18-overnight",
+   "slot_date": "2026-12-18"
+  },
   "-ilwd9ZoBlg": {
    "at": "2026-12-16T22:12:04Z",
    "quote": "i think just making shots early and then it allowed me to get a longer leash just staying in the game and playing my game and catching rhythm",
@@ -54,6 +60,12 @@
    "quote": "i ve just been doing treatment and i feel mentally i feel great my leg it hurts right now i m going to do some mris later so we ll see how it goes",
    "run_id": "2026-12-17T2337Z-20utc",
    "slot_date": "2026-12-17"
+  },
+  "0cUMiodKekI": {
+   "at": "2026-12-18T13:59:50Z",
+   "quote": "la parte principal del equipo tiene menos de 23 entonces estamos ahí como un recurso más en caso de que necesiten la opinión de un exjugador que estuvo 16 años ahí y no es que estén en otra categoría ",
+   "run_id": "2026-12-18-overnight",
+   "slot_date": "2026-12-18"
   },
   "0cWbxDCVD-o": {
    "at": "2026-12-08T09:31:21Z",
@@ -343,6 +355,12 @@
    "quote": "what is this like for you getting up to speed with a new team trying to learn things on the fly it s not that bad a lot of these guys i ve known for a long time played against them for a long time dat",
    "run_id": "2026-12-14T0500Z-14utc",
    "slot_date": "2026-12-13"
+  },
+  "73VORnaicuA": {
+   "at": "2026-12-18T13:59:50Z",
+   "quote": "kyrie is extremely exceptionally talented but has been able to prove in his career that he s been able to play with players who are extremely ball dominant whether it s been lebron or kevin durant or ",
+   "run_id": "2026-12-18-overnight",
+   "slot_date": "2026-12-18"
   },
   "7DDYgbNBUqQ": {
    "at": "2026-12-08T09:31:21Z",
@@ -2862,51 +2880,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "-d5YHyh8u4k": {
-   "channel": "Nothing Silent Podcast",
-   "clip_count": 14,
-   "content_type": "oneoff",
-   "date": "2026-12-16",
-   "is_one_off": true,
-   "queued_at": "2026-12-18T13:59:50Z",
-   "run_id": "2026-12-18-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-18",
-   "speaker": "Jeff Teague",
-   "title": "Jeff Teague: From NBA Champion to Podcast King on Nothing Silent",
-   "top_quote": "I knew JJ would be here. I knew he would be an NBA player and I knew he would do something special with his life because he was the most giving person. He was the first person I ever been around outside my mom and dad that was just give. You were asking for anything, he could have two dollars and you like, 'JJ man, I need two dollars.' He like, 'I got you.' He might not have nothing else in his pocket, but he would give it to you to make sure you were all right and he would go figure it out. That was one thing me and my guy Gary Clark, we all came in as freshmen, JJ always held us down. For sure.",
-   "video_id": "-d5YHyh8u4k"
-  },
-  "0cUMiodKekI": {
-   "channel": "eltrece",
-   "clip_count": 13,
-   "content_type": "oneoff",
-   "date": "2026-12-18",
-   "is_one_off": true,
-   "queued_at": "2026-12-18T13:59:50Z",
-   "run_id": "2026-12-18-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-18",
-   "speaker": "Manu Ginóbili",
-   "title": "OTRO DÍA PERDIDO - Programa 17/12/26 - UNA DE LAS NOTAS CON MÁS ALTURA DEL AÑO: MANU GINÓBILI",
-   "top_quote": "La parte principal del equipo tiene menos de 23, entonces estamos ahí como un recurso más en caso de que necesiten la opinión de un exjugador que estuvo 16 años ahí. Y no es que estén en otra categoría jugando, están esperando su lugar para el equipo grande. Ya lo tienen el equipo. Ya son. Estos chicos son tres de los mejores jugadores, tienen 22, 21 y 20 y son superestrellas ya.",
-   "video_id": "0cUMiodKekI"
-  },
-  "73VORnaicuA": {
-   "channel": "NBA 2K League",
-   "clip_count": 5,
-   "content_type": "oneoff",
-   "date": "2026-12-17",
-   "is_one_off": true,
-   "queued_at": "2026-12-18T13:59:50Z",
-   "run_id": "2026-12-18-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-18",
-   "speaker": "Julius Randle",
-   "title": "Can Julius Randle Make Brooklyn the New Kings of NY? | MyGM Mode",
-   "top_quote": "Kyrie is extremely exceptionally talented, but has been able to prove in his career that he's been able to play with players who are extremely ball-dominant, whether it's been LeBron, or Kevin Durant, or Luka. He's complemented guys like that very well and it hasn't taken away from his game, so Kyrie loves the moment.",
-   "video_id": "73VORnaicuA"
-  }
- }
+ "pending": {}
 }
