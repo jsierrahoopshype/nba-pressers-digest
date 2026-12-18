@@ -2,7 +2,17 @@
 
 # Best of the best
 
-**1. Tyrese Maxey — "We didn't let go of the rope." — Tyrese Maxey on the team's resilience during adversity** [03:58](https://www.youtube.com/watch?v=KmhR0JtcVWw&t=238s)
+**1. Nikola Jokic — "He's definitely going to stay in our family and our surroundings just because he was such a great guy." — Nikola Jokic on the trade of Aaron Gordon** [15:41](https://www.youtube.com/watch?v=cepAVfQjnFE&t=941s)
+
+Nikola Jokic: "I mean it's a business in the end and when we got the news I think everybody was a little bit shocked. I was actually talking to my brothers and they were like he's definitely going to stay in our family and our surroundings just because he was such a great guy to be around and I have so many memories with him on and off the court. I don't know where to start. We had a really good connection on the court in the championship together and off the court he came to visit my hometown. We had a lot of good funny memories so it was definitely and I talked to him and I actually said I'm not sure that I'm emotionally, just a little bit sad. It's not like he's going to go in the middle of nowhere, we're going to still see each other, but he's definitely going to be remembered by me and my family and hopefully the Nuggets fans because he did a lot of good things in this organization."
+
+[https://www.youtube.com/watch?v=cepAVfQjnFE&t=941s](https://www.youtube.com/watch?v=cepAVfQjnFE&t=941s)
+
+From: [Full Denver Nuggets Postgame Media Availability vs. ATL🎙](https://www.youtube.com/watch?v=cepAVfQjnFE) · *Denver Nuggets*
+
+<small>[Clip it](presserclips://clip?v=cepAVfQjnFE&t=941&q=4) · [Send to Slack](presserclips://clip?v=cepAVfQjnFE&t=941&q=4&slack=1)</small>
+
+**2. Tyrese Maxey — "We didn't let go of the rope." — Tyrese Maxey on the team's resilience during adversity** [03:58](https://www.youtube.com/watch?v=KmhR0JtcVWw&t=238s)
 
 Tyrese Maxey: "Yeah, I think the biggest thing is well, I haven't been on social media a lot, but apparently me and VJ got into a fight, my agent is gone, I'm getting traded. I've seen, I've heard a lot. I've been getting messages sent to me, I was like, I don't know. It was so funny. Me and VJ, we lost to Orlando, we sat on the plane for like two hours. We sat next to each other and laughed the entire time. Then we get home and we got into a fight. So when y'all see VJ next, ask him who won our fight. But that's just a testimony to what you're saying. I think guys stuck to it. It's tough, man, it's tough. But the biggest thing is that we never like divided from each other. Coach Cal used to use a phrase that I'll use today is we didn't let go of the rope. And he always used to say don't let go of the rope, don't let go of the rope. And you know, we got to keep holding on to that rope. It's going to be a long season, going to have ups and downs. You never know. Once you get in the playoffs, those ups and downs, last year we were down 3-1, came back. So as long as you stay together, I think this team has a really good version of continuity that is crazy because we just kind of met each other. But we done a good job with that."
 
@@ -12,7 +22,7 @@ From: [Philadelphia 76ers Postgame Media Availability 🎙️ \| Tyrese Maxey an
 
 <small>[Clip it](presserclips://clip?v=KmhR0JtcVWw&t=238&q=7) · [Send to Slack](presserclips://clip?v=KmhR0JtcVWw&t=238&q=7&slack=1)</small>
 
-**2. LeBron James — "I did not expect anything like that to happen this soon in my golf career." — LeBron James on his reaction to his first hole-in-one** [04:45](https://www.youtube.com/watch?v=UpEGiTSQxJo&t=285s)
+**3. LeBron James — "I did not expect anything like that to happen this soon in my golf career." — LeBron James on his reaction to his first hole-in-one** [04:45](https://www.youtube.com/watch?v=UpEGiTSQxJo&t=285s)
 
 LeBron James: "I did not expect anything like that to happen this soon in my golf career. Obviously, if you saw from the video, I didn't really know how to react or how to act. I understand this is one of the most sought-after things to do in that particular sport, in that particular game. It's pretty awesome. It's kind of still surreal to be honest. A lot of my golf friends and buddies and even some of my golf pro professional golfer friends, everybody's just like, what the hell? How were you able to just do that? It's pretty cool. I'm super excited about it. Now I'm in for life now. I'm toast. The game has grabbed me by the throat and I am a golfer for the rest of my life."
 
@@ -22,7 +32,7 @@ From: [Philadelphia 76ers Postgame Media Availability 🎙️ \| LeBron James \|
 
 <small>[Clip it](presserclips://clip?v=UpEGiTSQxJo&t=285&q=10) · [Send to Slack](presserclips://clip?v=UpEGiTSQxJo&t=285&q=10&slack=1)</small>
 
-**3. Rick Carlisle — "Aaron slightly turned his ankle. I think he is going to be okay." — Rick Carlisle provides injury update on Aaron Nesmith's ankle** [00:53](https://www.youtube.com/watch?v=bvjoxT49iW4&t=53s)
+**4. Rick Carlisle — "Aaron slightly turned his ankle. I think he is going to be okay." — Rick Carlisle provides injury update on Aaron Nesmith's ankle** [00:53](https://www.youtube.com/watch?v=bvjoxT49iW4&t=53s)
 
 Rick Carlisle: "Aaron slightly turned his ankle. I think he is going to be okay."
 
@@ -32,7 +42,7 @@ From: [Rick Carlisle, Pascal Siakam & Aaron Nesmith On Game Against the Trail Bl
 
 <small>[Clip it](presserclips://clip?v=bvjoxT49iW4&t=53&q=2) · [Send to Slack](presserclips://clip?v=bvjoxT49iW4&t=53&q=2&slack=1)</small>
 
-**4. Pascal Siakam — "It's not the only person. People get injured all the time in the league." — Pascal Siakam on the challenge of managing player fatigue and injuries** [08:35](https://www.youtube.com/watch?v=bvjoxT49iW4&t=515s)
+**5. Pascal Siakam — "It's not the only person. People get injured all the time in the league." — Pascal Siakam on the challenge of managing player fatigue and injuries** [08:35](https://www.youtube.com/watch?v=bvjoxT49iW4&t=515s)
 
 Pascal Siakam: "It's not the only person. People get injured all the time in the league, around the league. That happens in the season. A lot of guys in and out. We just got to have next-man-up mentality. We got to be ready. I think for him, he just got to, obviously, get healthy. He is coming, I think we all forget that he is coming from something very traumatic and something very hard and he is fighting to get back and he wants to help us."
 
@@ -42,15 +52,15 @@ From: [Rick Carlisle, Pascal Siakam & Aaron Nesmith On Game Against the Trail Bl
 
 <small>[Clip it](presserclips://clip?v=bvjoxT49iW4&t=515&q=7) · [Send to Slack](presserclips://clip?v=bvjoxT49iW4&t=515&q=7&slack=1)</small>
 
-**5. Dean Wade — "Seeing the plays from the outside, seeing where teams switch, where you can slip." — Dean Wade on what he learned while sidelined** [02:23](https://www.youtube.com/watch?v=KmhR0JtcVWw&t=143s)
+**6. Jamal Murray — "I think they had a burst in the third quarter where we turned over a couple times." — Jamal Murray on rebounding and turnover issues** [08:18](https://www.youtube.com/watch?v=cepAVfQjnFE&t=498s)
 
-Dean Wade: "I think the biggest thing was just kind of going over plays, seeing the plays from the outside, seeing where teams switch, where you can slip, different kind of things like that. And then seeing how much bringing the positive energy matters. And I think that was the biggest thing, especially we were going through that little rough stretch. My main focus today was just coming and play with as much energy as possible and just try to fly around and kind of lift people up and be a positive energy for everyone."
+Jamal Murray: "I think they had a burst in the third quarter where we turned over a couple times and in those same possessions they got offensive rebounds. It's been a problem all year. Just the rebounding and giving the team extra shots. In the game, I can't watch the film right now, but it feels like we're playing solid defense and talking and rotating for each other and then rebound three and all that has been gone down the drain. So I think that's keeping a lot of teams in the game throughout the season. Tonight was just another showcase of that."
 
-[https://www.youtube.com/watch?v=KmhR0JtcVWw&t=143s](https://www.youtube.com/watch?v=KmhR0JtcVWw&t=143s)
+[https://www.youtube.com/watch?v=cepAVfQjnFE&t=498s](https://www.youtube.com/watch?v=cepAVfQjnFE&t=498s)
 
-From: [Philadelphia 76ers Postgame Media Availability 🎙️ \| Tyrese Maxey and Dean Wade \| 12.17.26](https://www.youtube.com/watch?v=KmhR0JtcVWw) · *Philadelphia 76ers*
+From: [Full Denver Nuggets Postgame Media Availability vs. ATL🎙](https://www.youtube.com/watch?v=cepAVfQjnFE) · *Denver Nuggets*
 
-<small>[Clip it](presserclips://clip?v=KmhR0JtcVWw&t=143&q=5) · [Send to Slack](presserclips://clip?v=KmhR0JtcVWw&t=143&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=cepAVfQjnFE&t=498&q=3) · [Send to Slack](presserclips://clip?v=cepAVfQjnFE&t=498&q=3&slack=1)</small>
 
 ---
 
@@ -481,3 +491,67 @@ Aaron Nesmith: "He plays hard, he knows his role, he knows what we need from him
 [https://www.youtube.com/watch?v=bvjoxT49iW4&t=797s](https://www.youtube.com/watch?v=bvjoxT49iW4&t=797s)
 
 <small>[Clip it](presserclips://clip?v=bvjoxT49iW4&t=797&q=10) · [Send to Slack](presserclips://clip?v=bvjoxT49iW4&t=797&q=10&slack=1)</small>
+
+---
+
+## Full Denver Nuggets Postgame Media Availability vs. ATL🎙 — *Denver Nuggets*
+
+Source: [https://www.youtube.com/watch?v=cepAVfQjnFE](https://www.youtube.com/watch?v=cepAVfQjnFE)
+
+_Speakers identified: Coach Adelman, Jamal Murray, Nikola Jokic, Julian Strawther, Demar Derozan, Cam Johnson_
+
+**1. Coach Adelman — "I thought we were way more consistent physically on the rebound, then you couple that with the turnovers." — Coach Adelman on team inconsistency and rebounding struggles** [00:07](https://www.youtube.com/watch?v=cepAVfQjnFE&t=7s)
+
+Coach Adelman: "I thought we were way more consistent physically on the rebound, then you couple that with the turnovers later. We took care of it early, we didn't late. Just the extra possessions we gave them throughout the night. They shot more shots again, we had that conversation. Seven more free throws. You don't make shots in the second half, that's going to happen, but you can't let them control the possession game. That's what they do well. They've had a really good defense this year, statistically, and they hit the glass. Shots eventually started falling for them, but yeah, we were not consistent enough for four quarters and it was a really, really disappointing third quarter."
+
+[https://www.youtube.com/watch?v=cepAVfQjnFE&t=7s](https://www.youtube.com/watch?v=cepAVfQjnFE&t=7s)
+
+<small>[Clip it](presserclips://clip?v=cepAVfQjnFE&t=7&q=1) · [Send to Slack](presserclips://clip?v=cepAVfQjnFE&t=7&q=1&slack=1)</small>
+
+**2. Coach Adelman — "Now it's Nikola's got 11, Jamal's got nine, other people have to win those battles." — Coach Adelman on the need for team-wide rebounding effort** [01:04](https://www.youtube.com/watch?v=cepAVfQjnFE&t=64s)
+
+Coach Adelman: "I thought they played their ass off. We just got beat in those physical areas. It's one thing to sit down, we had some really good possessions where, now it's Nikola's got 11, Jamal's got nine, other people have to win those battles. That's the bottom line. It's the guards, it's everybody that's got to get in there and fight and find a way to get a possession back. So I thought the effort flying around, peeling off, getting back to shooters, making them make extra passes, all the things we talked about doing better and we did in Portland, I thought we did, but we did not finish the possession."
+
+[https://www.youtube.com/watch?v=cepAVfQjnFE&t=64s](https://www.youtube.com/watch?v=cepAVfQjnFE&t=64s)
+
+<small>[Clip it](presserclips://clip?v=cepAVfQjnFE&t=64&q=2) · [Send to Slack](presserclips://clip?v=cepAVfQjnFE&t=64&q=2&slack=1)</small>
+
+**3. Jamal Murray — "I think they had a burst in the third quarter where we turned over a couple times." — Jamal Murray on rebounding and turnover issues** [08:18](https://www.youtube.com/watch?v=cepAVfQjnFE&t=498s)
+
+Jamal Murray: "I think they had a burst in the third quarter where we turned over a couple times and in those same possessions they got offensive rebounds. It's been a problem all year. Just the rebounding and giving the team extra shots. In the game, I can't watch the film right now, but it feels like we're playing solid defense and talking and rotating for each other and then rebound three and all that has been gone down the drain. So I think that's keeping a lot of teams in the game throughout the season. Tonight was just another showcase of that."
+
+[https://www.youtube.com/watch?v=cepAVfQjnFE&t=498s](https://www.youtube.com/watch?v=cepAVfQjnFE&t=498s)
+
+<small>[Clip it](presserclips://clip?v=cepAVfQjnFE&t=498&q=3) · [Send to Slack](presserclips://clip?v=cepAVfQjnFE&t=498&q=3&slack=1)</small>
+
+**4. Nikola Jokic — "He's definitely going to stay in our family and our surroundings just because he was such a great guy." — Nikola Jokic on the trade of Aaron Gordon** [15:41](https://www.youtube.com/watch?v=cepAVfQjnFE&t=941s)
+
+Nikola Jokic: "I mean it's a business in the end and when we got the news I think everybody was a little bit shocked. I was actually talking to my brothers and they were like he's definitely going to stay in our family and our surroundings just because he was such a great guy to be around and I have so many memories with him on and off the court. I don't know where to start. We had a really good connection on the court in the championship together and off the court he came to visit my hometown. We had a lot of good funny memories so it was definitely and I talked to him and I actually said I'm not sure that I'm emotionally, just a little bit sad. It's not like he's going to go in the middle of nowhere, we're going to still see each other, but he's definitely going to be remembered by me and my family and hopefully the Nuggets fans because he did a lot of good things in this organization."
+
+[https://www.youtube.com/watch?v=cepAVfQjnFE&t=941s](https://www.youtube.com/watch?v=cepAVfQjnFE&t=941s)
+
+<small>[Clip it](presserclips://clip?v=cepAVfQjnFE&t=941&q=4) · [Send to Slack](presserclips://clip?v=cepAVfQjnFE&t=941&q=4&slack=1)</small>
+
+**5. Nikola Jokic — "I think he can guard multiple positions defensively. Same as probably Aaron Gordon." — Nikola Jokic on the defensive versatility of Rui Hachimura** [20:24](https://www.youtube.com/watch?v=cepAVfQjnFE&t=1224s)
+
+Nikola Jokic: "I mean defensively, I think he can guard multiple positions defensively. Same as probably Aaron Gordon. Because I know he was guarding me in some point in previous matchups and he's a threat, he's a good shooter, solid body. Hopefully going to help us with the rebounding because seems like we have a problem with that. And Derrick Jones, I think they all going to help us defensively and give us that pressure to put pressure on them that we need to do."
+
+[https://www.youtube.com/watch?v=cepAVfQjnFE&t=1224s](https://www.youtube.com/watch?v=cepAVfQjnFE&t=1224s)
+
+<small>[Clip it](presserclips://clip?v=cepAVfQjnFE&t=1224&q=5) · [Send to Slack](presserclips://clip?v=cepAVfQjnFE&t=1224&q=5&slack=1)</small>
+
+**6. Cam Johnson — "Just got to hit a body. A lot of them are those tap outs that end up going." — Cam Johnson on the team's rebounding struggles** [28:58](https://www.youtube.com/watch?v=cepAVfQjnFE&t=1738s)
+
+Cam Johnson: "Just got to hit a body. We just got to hit a body. A lot of them are those tap outs that end up going their way or the long ones that kind of fall in their lap. Just got to stick with it, man."
+
+[https://www.youtube.com/watch?v=cepAVfQjnFE&t=1738s](https://www.youtube.com/watch?v=cepAVfQjnFE&t=1738s)
+
+<small>[Clip it](presserclips://clip?v=cepAVfQjnFE&t=1738&q=6) · [Send to Slack](presserclips://clip?v=cepAVfQjnFE&t=1738&q=6&slack=1)</small>
+
+**7. Cam Johnson — "As you get a little older and experience it and have days where you seem like you're going." — Cam Johnson on the experience of trade rumors** [31:36](https://www.youtube.com/watch?v=cepAVfQjnFE&t=1896s)
+
+Cam Johnson: "The first, initially when you're young, you've never seen anything like that. You've never felt anything like that. You've never experienced anything like that. And as you get a little older and experience it and have days where you seem like you're going to get traded and you don't, have days where you don't think you're going to get traded and you do, just exposes you to it. So you're better able to handle it and it's one of those things, if I had to answer this question a lot, it's like you keep your feelings out of it. Whatever happens, happens and you just keep it rolling and be thankful."
+
+[https://www.youtube.com/watch?v=cepAVfQjnFE&t=1896s](https://www.youtube.com/watch?v=cepAVfQjnFE&t=1896s)
+
+<small>[Clip it](presserclips://clip?v=cepAVfQjnFE&t=1896&q=7) · [Send to Slack](presserclips://clip?v=cepAVfQjnFE&t=1896&q=7&slack=1)</small>
