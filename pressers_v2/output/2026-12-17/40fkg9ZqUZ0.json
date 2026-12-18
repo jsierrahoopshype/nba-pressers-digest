@@ -46,8 +46,7 @@
       "news_score": 2,
       "social_score": 2,
       "social_post": "E-40 on the intensity at Levi Stadium: I never been to nowhere that loud. I am talking about to the point where you damn near got to cover your ears. I cover my ear because it is hella loud.",
-      "team": "The Old Man and The Three",
-      "non_nba": true
+      "team": "The Old Man and The Three"
     },
     {
       "rank": 3,
@@ -127,8 +126,7 @@
       "news_score": 2,
       "social_score": 3,
       "social_post": "E-40 on his courtside journey: I was invited to a World Series game by Tech N9ne and we won. My pops saw me on TV and I was like okay, I am going to start doing that. I am going to start being front row everything.",
-      "team": "The Old Man and The Three",
-      "non_nba": true
+      "team": "The Old Man and The Three"
     },
     {
       "rank": 7,
@@ -301,8 +299,7 @@
       "news_score": 2,
       "social_score": 5,
       "social_post": "E-40 on his slang: I am the first rapper ever saying hella and I am the first rapper that ever said slaps. When some music is really sounding good, it just slap.",
-      "team": "The Old Man and The Three",
-      "non_nba": true
+      "team": "The Old Man and The Three"
     },
     {
       "rank": 15,
@@ -321,8 +318,7 @@
       "news_score": 2,
       "social_score": 4,
       "social_post": "E-40 on the origin of slaps: My partner Darren the Beat Man used to put all the slapping in our trunk. So that come from him, but he is not a rapper.",
-      "team": "The Old Man and The Three",
-      "non_nba": true
+      "team": "The Old Man and The Three"
     },
     {
       "rank": 16,
@@ -344,8 +340,7 @@
       "news_score": 2,
       "social_score": 3,
       "social_post": "E-40 on his music career: When I made the song Captain Save-A-Hoe, that is what really brought everybody to bid over me. Every damn record label in the world wanted to sign Sick Wid It Records.",
-      "team": "The Old Man and The Three",
-      "non_nba": true
+      "team": "The Old Man and The Three"
     },
     {
       "rank": 17,
@@ -398,8 +393,7 @@
       "news_score": 3,
       "social_score": 6,
       "social_post": "E-40 on his verse for Big Sean: When Big Sean sent me the verse, he had his verse was already raw, but when he heard mine, he kind of like customized his verse. We made it a great song.",
-      "team": "The Old Man and The Three",
-      "non_nba": true
+      "team": "The Old Man and The Three"
     },
     {
       "speaker": "E-40",
@@ -419,8 +413,7 @@
       "news_score": 2,
       "social_score": 3,
       "social_post": "E-40 on his music process: I did not even like the beat at first. I am used to heavy bass, I never had a song like that. I just went in there and started gassing it.",
-      "team": "The Old Man and The Three",
-      "non_nba": true
+      "team": "The Old Man and The Three"
     },
     {
       "speaker": "E-40",
@@ -439,8 +432,7 @@
       "news_score": 2,
       "social_score": 4,
       "social_post": "E-40 on the phrase Sprinkle Me: My OG partner James Bailey used to always say let me sprinkle him. You got to sprinkle the youngster, like get game, that mean game them up.",
-      "team": "The Old Man and The Three",
-      "non_nba": true
+      "team": "The Old Man and The Three"
     },
     {
       "rank": 21,
@@ -632,8 +624,8 @@
       "team": "The Old Man and The Three"
     }
   ],
-  "content_type": "podcast",
-  "content_type_source": "yt-quotes rotation",
+  "content_type": "oneoff",
+  "content_type_source": "yt-quotes one-off",
   "source": "hoopshype-yt-quotes",
   "format": "ytq-1",
   "video_id": "40fkg9ZqUZ0",
@@ -643,5 +635,5 @@
   "duration_seconds": 4902,
   "processed_at": "2026-12-17T18:59:35Z",
   "run_id": "2026-12-17T1859Z-14utc",
-  "is_one_off": false
+  "is_one_off": true
 }

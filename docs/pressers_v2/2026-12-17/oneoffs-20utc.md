@@ -1,173 +1,153 @@
 # NBA One-offs — 2026-12-17
 
-[Press conferences](digest-20utc.md) · [Podcasts & shows](podcasts-20utc.md)
-
 # Best of the best
 
-**1. Sam Amick — "the one that has hurt their cause the most is Domantas Sabonis and his struggles this season" — Domantas Sabonis's struggles this season have hurt the Kings' cause** [05:40](https://www.youtube.com/watch?v=JfaGqeF659o&t=340s)
+**1. Stefan Bondy — "I do not expect Deuce McBride to get an extension at all" — Deuce McBride's contract status and injury concerns** [12:22](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=742s)
 
-Sam Amick: "The one that has hurt their cause the most is **Domantas Sabonis** and his struggles this season. If you look at **Anthony Davis** and **Domantas Sabonis** this year, they were in somewhat similar situations in terms of if you want out of town, remind everybody who you are and your value will go up and you're going to make it easier for the phones to ring and for something to go down. And **Anthony Davis** to this point has done that and the market for him is pretty healthy and **Domantas Sabonis** has not, he just hasn't played well."
+Stefan Bondy: "I do not expect **Deuce McBride** to get an extension at all. In fact, I would guess he would be traded by the trade deadline. The one big question mark with him right now is what is going on with his sports hernia. I reported and I heard from a source that he is dealing with soreness and he is evaluating options. This is from last week. So, obviously that is a concern. He had surgery in that area last season, it cost him a couple months, and still not better. Obviously he is now missing his third straight game because of it."
 
-[https://www.youtube.com/watch?v=JfaGqeF659o&t=340s](https://www.youtube.com/watch?v=JfaGqeF659o&t=340s)
+[https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=742s](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=742s)
 
-From: [Sam Amick on the Sacramento Kings’ Trade Reality: Sabonis, LaVine & Monk](https://www.youtube.com/watch?v=JfaGqeF659o) · *Sactown Sports 1140*
+From: [Stefan Bondy on Which Knicks Are Tradeable/Untradeable, PLUS: KAT EXTENSION UPDATE \| KFS BEAT REPORT](https://www.youtube.com/watch?v=1FlTdwIJ0DM) · *Knicks Film School*
 
-<small>[Clip it](presserclips://clip?v=JfaGqeF659o&t=340&q=2) · [Send to Slack](presserclips://clip?v=JfaGqeF659o&t=340&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=1FlTdwIJ0DM&t=742&q=4) · [Send to Slack](presserclips://clip?v=1FlTdwIJ0DM&t=742&q=4&slack=1)</small>
 
-**2. Jaden McDaniels — "When Anthony Edwards comes back, we are just going to take off." — Jaden McDaniels on the impact of Anthony Edwards' return** [07:04](https://www.youtube.com/watch?v=5iji0fX6sc0&t=424s)
+**2. Joe Vardon — "there was a time when the Cavs were concerned he had cancer" — LeBron James's health scare during his time with the Cavaliers** [00:22](https://www.youtube.com/watch?v=oKxepiYIvnQ&t=22s)
 
-Jaden McDaniels: "When **Anthony Edwards** comes back, I feel like we are just going to take off. You can plug him in anywhere on any team. He is not going to mess anything up. We all know this is **Anthony Edwards**' team. When he comes back, we are just going to take off. He is so good, his gravity that he carries makes the game way easier for all of us just him being out there."
+Joe Vardon: "There was a time when the Cavs were concerned he had cancer. They had found a tumor and he was overnighted at the Cleveland Clinic under observation for a health issue. These are things that were happening when he was a younger player."
 
-[https://www.youtube.com/watch?v=5iji0fX6sc0&t=424s](https://www.youtube.com/watch?v=5iji0fX6sc0&t=424s)
+[https://www.youtube.com/watch?v=oKxepiYIvnQ&t=22s](https://www.youtube.com/watch?v=oKxepiYIvnQ&t=22s)
 
-From: [Jaden McDaniels on guarding Luka Dončić and playing with LaMelo Ball](https://www.youtube.com/watch?v=5iji0fX6sc0) · *Yahoo! Sports*
+From: [The LeBron James stories you've never heard before](https://www.youtube.com/watch?v=oKxepiYIvnQ) · *Yahoo! Sports*
 
-<small>[Clip it](presserclips://clip?v=5iji0fX6sc0&t=424&q=4) · [Send to Slack](presserclips://clip?v=5iji0fX6sc0&t=424&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=oKxepiYIvnQ&t=22&q=1) · [Send to Slack](presserclips://clip?v=oKxepiYIvnQ&t=22&q=1&slack=1)</small>
 
-**3. Jaden McDaniels — "Hopefully that team comes back sooner, and hopefully they come before Vegas, man." — Jaden McDaniels on the potential return of an NBA team to Seattle** [08:58](https://www.youtube.com/watch?v=5iji0fX6sc0&t=538s)
+**3. Stefan Bondy — "he will not be traded and he will be a Knick for a long time" — Karl-Anthony Towns' contract extension and trade outlook** [13:08](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=788s)
 
-Jaden McDaniels: "I feel like for the city it is going to do well, just them being a good fan base. The Seahawks, if you have ever been to a game or heard, they are the loudest fans ever. It is going to be a surreal moment. Hopefully that team comes back sooner, and hopefully they come before Vegas, man. That is my plan, that is my goal."
+Stefan Bondy: "They are close enough and there is a desire from both sides to get something done where I do believe something will get done and he will not be traded and he will be a Knick for a long time. And then after that, then they can start figuring out Josh Hart's situation."
 
-[https://www.youtube.com/watch?v=5iji0fX6sc0&t=538s](https://www.youtube.com/watch?v=5iji0fX6sc0&t=538s)
+[https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=788s](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=788s)
 
-From: [Jaden McDaniels on guarding Luka Dončić and playing with LaMelo Ball](https://www.youtube.com/watch?v=5iji0fX6sc0) · *Yahoo! Sports*
+From: [Stefan Bondy on Which Knicks Are Tradeable/Untradeable, PLUS: KAT EXTENSION UPDATE \| KFS BEAT REPORT](https://www.youtube.com/watch?v=1FlTdwIJ0DM) · *Knicks Film School*
 
-<small>[Clip it](presserclips://clip?v=5iji0fX6sc0&t=538&q=6) · [Send to Slack](presserclips://clip?v=5iji0fX6sc0&t=538&q=6&slack=1)</small>
-
----
-
-## Jaden McDaniels on guarding Luka Dončić and playing with LaMelo Ball — *Yahoo! Sports*
-
-Source: [https://www.youtube.com/watch?v=5iji0fX6sc0](https://www.youtube.com/watch?v=5iji0fX6sc0)
-
-_Speakers identified: Jaden McDaniels, Host 1, Host 2_
-
-**1. Jaden McDaniels — "I try not to let the tough shots get me off my game." — Jaden McDaniels on the challenge of defending Luka Dončić** [00:36](https://www.youtube.com/watch?v=5iji0fX6sc0&t=36s)
-
-**Host 2:** "What is the process like of trying to defend **Luka Dončić** when he is in that zone?"
-
-**Jaden McDaniels:** "For me, I am super competitive. When I see two shots in a row going in, I start trying to pick the pressure up. When I play and guard these guys like Luka, I try not to let the tough shots get me off my game. I know he is going to make tough shots. As long as I contest and use my length, I feel like I am playing pretty good defense. You just have to give credit to him, he makes tough shots."
-
-[https://www.youtube.com/watch?v=5iji0fX6sc0&t=36s](https://www.youtube.com/watch?v=5iji0fX6sc0&t=36s)
-
-<small>[Clip it](presserclips://clip?v=5iji0fX6sc0&t=36&q=1) · [Send to Slack](presserclips://clip?v=5iji0fX6sc0&t=36&q=1&slack=1)</small>
-
-**2. Jaden McDaniels — "He is everything you see on the court, he is off the court." — Jaden McDaniels on LaMelo Ball's personality and impact** [04:04](https://www.youtube.com/watch?v=5iji0fX6sc0&t=244s)
-
-Jaden McDaniels: "LaMelo is exciting. He is everything you see on the court, he is off the court. He is always super positive and always smiling. I have never seen LaMelo mad, so that is a good thing. He always has a good vibe about him. Anytime he walks in the gym, he says hello to everybody. He is a great person. We love to have him on the team. He changes the flow of everything. Even just being in the locker room, it is a bunch of fun. You don't know what he is going to say or what is going to happen."
-
-[https://www.youtube.com/watch?v=5iji0fX6sc0&t=244s](https://www.youtube.com/watch?v=5iji0fX6sc0&t=244s)
-
-<small>[Clip it](presserclips://clip?v=5iji0fX6sc0&t=244&q=2) · [Send to Slack](presserclips://clip?v=5iji0fX6sc0&t=244&q=2&slack=1)</small>
-
-**3. Jaden McDaniels — "We can play three different styles of basketball with the versatility of the players we have." — Jaden McDaniels on the Timberwolves' team chemistry and versatility** [05:58](https://www.youtube.com/watch?v=5iji0fX6sc0&t=358s)
-
-Jaden McDaniels: "Our togetherness is what feels different. Even when **Anthony Edwards** went down or even when **Dante** went down last year, we always stay together. Knowing that we have a bunch of good guys on the team, we can play three different styles of basketball with the versatility of the players we have. We have been having this next-man-up mentality since last year and it has been working for us. There are guys that don't play that I talk to every day and tell them their opportunity is going to come. For example, **Zion Williamson**'s opportunity came and he is just running with it."
-
-[https://www.youtube.com/watch?v=5iji0fX6sc0&t=358s](https://www.youtube.com/watch?v=5iji0fX6sc0&t=358s)
-
-<small>[Clip it](presserclips://clip?v=5iji0fX6sc0&t=358&q=3) · [Send to Slack](presserclips://clip?v=5iji0fX6sc0&t=358&q=3&slack=1)</small>
-
-**4. Jaden McDaniels — "When Anthony Edwards comes back, we are just going to take off." — Jaden McDaniels on the impact of Anthony Edwards' return** [07:04](https://www.youtube.com/watch?v=5iji0fX6sc0&t=424s)
-
-Jaden McDaniels: "When **Anthony Edwards** comes back, I feel like we are just going to take off. You can plug him in anywhere on any team. He is not going to mess anything up. We all know this is **Anthony Edwards**' team. When he comes back, we are just going to take off. He is so good, his gravity that he carries makes the game way easier for all of us just him being out there."
-
-[https://www.youtube.com/watch?v=5iji0fX6sc0&t=424s](https://www.youtube.com/watch?v=5iji0fX6sc0&t=424s)
-
-<small>[Clip it](presserclips://clip?v=5iji0fX6sc0&t=424&q=4) · [Send to Slack](presserclips://clip?v=5iji0fX6sc0&t=424&q=4&slack=1)</small>
-
-**5. Jaden McDaniels — "People don't think Rudy Gobert is a worker, but I am with him every day." — Jaden McDaniels on Rudy Gobert's work ethic** [07:52](https://www.youtube.com/watch?v=5iji0fX6sc0&t=472s)
-
-Jaden McDaniels: "People don't think **Rudy Gobert** is a worker, but I am with him every day. I see him all the time. I always see him on the court and in the weight room, and that he is always working on his game. That is what I like to see because people go through slumps and social media has their own narratives. But when we are actually with the person and see them every day and see that they are working to try to get better, you kind of oversee those kinds of things. I am appreciative of Rudy. He is a Hall of Fame defender, and I am just glad to have him next to my side."
-
-[https://www.youtube.com/watch?v=5iji0fX6sc0&t=472s](https://www.youtube.com/watch?v=5iji0fX6sc0&t=472s)
-
-<small>[Clip it](presserclips://clip?v=5iji0fX6sc0&t=472&q=5) · [Send to Slack](presserclips://clip?v=5iji0fX6sc0&t=472&q=5&slack=1)</small>
-
-**6. Jaden McDaniels — "Hopefully that team comes back sooner, and hopefully they come before Vegas, man." — Jaden McDaniels on the potential return of an NBA team to Seattle** [08:58](https://www.youtube.com/watch?v=5iji0fX6sc0&t=538s)
-
-Jaden McDaniels: "I feel like for the city it is going to do well, just them being a good fan base. The Seahawks, if you have ever been to a game or heard, they are the loudest fans ever. It is going to be a surreal moment. Hopefully that team comes back sooner, and hopefully they come before Vegas, man. That is my plan, that is my goal."
-
-[https://www.youtube.com/watch?v=5iji0fX6sc0&t=538s](https://www.youtube.com/watch?v=5iji0fX6sc0&t=538s)
-
-<small>[Clip it](presserclips://clip?v=5iji0fX6sc0&t=538&q=6) · [Send to Slack](presserclips://clip?v=5iji0fX6sc0&t=538&q=6&slack=1)</small>
-
-**7. Jaden McDaniels — "It is kind of a full circle thing coming back to where I really should be." — Jaden McDaniels on his partnership with Adidas** [09:44](https://www.youtube.com/watch?v=5iji0fX6sc0&t=584s)
-
-Jaden McDaniels: "They brought me in with open arms. I was Adidas in high school once for like two years, and then when I went to UW, it was their first year of Adidas. It is kind of a full circle thing coming back to where I really should be as three stripes. I appreciate them for giving me this opportunity, and it has been good. Everyone on the team has been great helping me. Every day there is a box of Adidas at my house for my kids, my girl, and for my mom, so they are taking care of me."
-
-[https://www.youtube.com/watch?v=5iji0fX6sc0&t=584s](https://www.youtube.com/watch?v=5iji0fX6sc0&t=584s)
-
-<small>[Clip it](presserclips://clip?v=5iji0fX6sc0&t=584&q=7) · [Send to Slack](presserclips://clip?v=5iji0fX6sc0&t=584&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=1FlTdwIJ0DM&t=788&q=5) · [Send to Slack](presserclips://clip?v=1FlTdwIJ0DM&t=788&q=5&slack=1)</small>
 
 ---
 
-## Sam Amick on the Sacramento Kings’ Trade Reality: Sabonis, LaVine & Monk — *Sactown Sports 1140*
+## Stefan Bondy on Which Knicks Are Tradeable/Untradeable, PLUS: KAT EXTENSION UPDATE | KFS BEAT REPORT — *Knicks Film School*
 
-Source: [https://www.youtube.com/watch?v=JfaGqeF659o](https://www.youtube.com/watch?v=JfaGqeF659o)
+Source: [https://www.youtube.com/watch?v=1FlTdwIJ0DM](https://www.youtube.com/watch?v=1FlTdwIJ0DM)
 
-_Speakers identified: Carmichael Dave, Jason Ross, Sam Amick_
+_Speakers identified: Jonathan Macri, Stefan Bondy_
 
-**1. Sam Amick — "the Kings were legitimately interested in Aaron Gordon, his timeline is not on De'Aaron Fox's timeline" — Kings were legitimately interested in trading for Aaron Gordon** [01:35](https://www.youtube.com/watch?v=JfaGqeF659o&t=95s)
+**1. Stefan Bondy — "the championship put the fans and the media at ease a little bit" — Knicks' championship win has eased pressure on the team and media** [03:02](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=182s)
 
-Sam Amick: "No major changes on this side. Last night was interesting because when you look at the Clippers-Nuggets deal, some Kings fans were looking at that construction and going, why couldn't we do that? A handful of players that the team didn't want for a guy in **Aaron Gordon**. The Kings were legitimately interested in **Aaron Gordon**, his timeline is not on **De'Aaron Fox**'s timeline, and the money is apples to oranges compared to what the Kings are trying to get off of compared to what the Nuggets or the Clippers rather got off of. We'll see, this was just a weird uptick because yesterday was the last day that if you trade for a guy, you can repurpose him before the trade deadline and re-aggregate him in a deal."
+Stefan Bondy: "It has been up and down, certainly more downs than ups when you consider the expectations. But there is also this feeling with the team that has won a championship that you think, all right, either they are going to get it together. We have seen this team's capabilities and there is less of a panic. If this was last season, everybody would have been calling for a trade for Giannis, fire **Mike Budenholzer**. That is not happening yet. So I think that the championship put the fans and the media at ease a little bit."
 
-[https://www.youtube.com/watch?v=JfaGqeF659o&t=95s](https://www.youtube.com/watch?v=JfaGqeF659o&t=95s)
+[https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=182s](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=182s)
 
-<small>[Clip it](presserclips://clip?v=JfaGqeF659o&t=95&q=1) · [Send to Slack](presserclips://clip?v=JfaGqeF659o&t=95&q=1&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=1FlTdwIJ0DM&t=182&q=1) · [Send to Slack](presserclips://clip?v=1FlTdwIJ0DM&t=182&q=1&slack=1)</small>
 
-**2. Sam Amick — "the one that has hurt their cause the most is Domantas Sabonis and his struggles this season" — Domantas Sabonis's struggles this season have hurt the Kings' cause** [05:40](https://www.youtube.com/watch?v=JfaGqeF659o&t=340s)
+**2. Stefan Bondy — "Landry Shamet has probably been the second best player on this team after Karl-Anthony Towns" — Landry Shamet's impact on the Knicks' rotation** [06:27](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=387s)
 
-Sam Amick: "The one that has hurt their cause the most is **Domantas Sabonis** and his struggles this season. If you look at **Anthony Davis** and **Domantas Sabonis** this year, they were in somewhat similar situations in terms of if you want out of town, remind everybody who you are and your value will go up and you're going to make it easier for the phones to ring and for something to go down. And **Anthony Davis** to this point has done that and the market for him is pretty healthy and **Domantas Sabonis** has not, he just hasn't played well."
+Stefan Bondy: "If they started **Landry Shamet** instead of **Mikal Bridges** or **Josh Hart**, would I think there would be a huge drop off? No. **Landry Shamet** has been spectacular. **Landry Shamet** has probably been the second best player on this team after **Karl-Anthony Towns**. But what you do not want to obviously break up the what they put together in terms of chemistry, you would have confidence issues, you would have players pissed off if they were put to the bench. That is not something you want to mess with right now, especially just 25, 26 games into the season."
 
-[https://www.youtube.com/watch?v=JfaGqeF659o&t=340s](https://www.youtube.com/watch?v=JfaGqeF659o&t=340s)
+[https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=387s](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=387s)
 
-<small>[Clip it](presserclips://clip?v=JfaGqeF659o&t=340&q=2) · [Send to Slack](presserclips://clip?v=JfaGqeF659o&t=340&q=2&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=1FlTdwIJ0DM&t=387&q=2) · [Send to Slack](presserclips://clip?v=1FlTdwIJ0DM&t=387&q=2&slack=1)</small>
 
-**3. Sam Amick — "if you trade for him, you have to commit to such a heliocentric type system" — Domantas Sabonis requires a specific heliocentric offensive system to succeed** [06:33](https://www.youtube.com/watch?v=JfaGqeF659o&t=393s)
+**3. Stefan Bondy — "when he is doing the hustle stuff, he elevates this team's ceiling" — Josh Hart's hustle elevates the team's ceiling** [08:04](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=484s)
 
-Sam Amick: "The conversation around **Domantas Sabonis**, even at his best, was always like, kudos, All-Star level play, but if you trade for him, you have to commit to such a heliocentric type system where you run a lot of the offense through him that there's a lot of questions about the ceiling for any team that has **Domantas Sabonis** and that's when he's playing at his best. And so that has hurt them a lot."
+Stefan Bondy: "Everybody gives **Josh Hart** flag for his shot and when it does not go in it gets pretty ugly. But when he is doing the hustle stuff, he elevates this team's ceiling and they win games just off the strength of him grabbing a loose ball, crashing for an offensive rebound. He lifts the team's energy up in ways that I do not think anybody else on this roster does."
 
-[https://www.youtube.com/watch?v=JfaGqeF659o&t=393s](https://www.youtube.com/watch?v=JfaGqeF659o&t=393s)
+[https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=484s](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=484s)
 
-<small>[Clip it](presserclips://clip?v=JfaGqeF659o&t=393&q=3) · [Send to Slack](presserclips://clip?v=JfaGqeF659o&t=393&q=3&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=1FlTdwIJ0DM&t=484&q=3) · [Send to Slack](presserclips://clip?v=1FlTdwIJ0DM&t=484&q=3&slack=1)</small>
 
-**4. Sam Amick — "the 2031 first-rounder that they gave up via Cleveland is extremely valuable, it's not protected" — Kings gave up a valuable, unprotected first-round pick for expiring contracts** [08:06](https://www.youtube.com/watch?v=JfaGqeF659o&t=486s)
+**4. Stefan Bondy — "I do not expect Deuce McBride to get an extension at all" — Deuce McBride's contract status and injury concerns** [12:22](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=742s)
 
-Sam Amick: "Some of the anti-Nuggets sentiment was that the 2031 first-rounder that they gave up via Cleveland is extremely valuable, it's not protected. And so some people were like, my God, how could they give up that pick for three guys that are on expiring contracts? What if you don't resign them? And I get that, but you also got three playoff rotational players. **Derrick Jones Jr.**, **Chris Dunn**, **Rui Hachimura**, those are all impact players."
+Stefan Bondy: "I do not expect **Deuce McBride** to get an extension at all. In fact, I would guess he would be traded by the trade deadline. The one big question mark with him right now is what is going on with his sports hernia. I reported and I heard from a source that he is dealing with soreness and he is evaluating options. This is from last week. So, obviously that is a concern. He had surgery in that area last season, it cost him a couple months, and still not better. Obviously he is now missing his third straight game because of it."
 
-[https://www.youtube.com/watch?v=JfaGqeF659o&t=486s](https://www.youtube.com/watch?v=JfaGqeF659o&t=486s)
+[https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=742s](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=742s)
 
-<small>[Clip it](presserclips://clip?v=JfaGqeF659o&t=486&q=4) · [Send to Slack](presserclips://clip?v=JfaGqeF659o&t=486&q=4&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=1FlTdwIJ0DM&t=742&q=4) · [Send to Slack](presserclips://clip?v=1FlTdwIJ0DM&t=742&q=4&slack=1)</small>
 
-**5. Sam Amick — "they had asked for a first-rounder for Chris Dunn alone" — Clippers asked for a first-round pick for Chris Dunn alone** [08:53](https://www.youtube.com/watch?v=JfaGqeF659o&t=533s)
+**5. Stefan Bondy — "he will not be traded and he will be a Knick for a long time" — Karl-Anthony Towns' contract extension and trade outlook** [13:08](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=788s)
 
-Sam Amick: "I had reported recently that they wanted and had asked for a first for **Chris Dunn** alone. Now, this is what happens, they ask for the moon and then you have to compromise. They had asked for a first-rounder for **Brook Lopez** on his own."
+Stefan Bondy: "They are close enough and there is a desire from both sides to get something done where I do believe something will get done and he will not be traded and he will be a Knick for a long time. And then after that, then they can start figuring out Josh Hart's situation."
 
-[https://www.youtube.com/watch?v=JfaGqeF659o&t=533s](https://www.youtube.com/watch?v=JfaGqeF659o&t=533s)
+[https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=788s](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=788s)
 
-<small>[Clip it](presserclips://clip?v=JfaGqeF659o&t=533&q=5) · [Send to Slack](presserclips://clip?v=JfaGqeF659o&t=533&q=5&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=1FlTdwIJ0DM&t=788&q=5) · [Send to Slack](presserclips://clip?v=1FlTdwIJ0DM&t=788&q=5&slack=1)</small>
 
-**6. Sam Amick — "I've just never seen a player who is so good at figuring out his own exit strategy" — James Harden's contract and exit strategy are unique in the NBA** [12:28](https://www.youtube.com/watch?v=JfaGqeF659o&t=748s)
+**6. Stefan Bondy — "James Wiseman has not taken off the way that certainly Landry Shamet has" — James Wiseman's development and role on the team** [16:45](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=1005s)
 
-Sam Amick: "It's weird because it's always mildly cringy to talk about players as assets, but I've just never seen a player who is so good at figuring out his own exit strategy when he knows that the runway is coming to an end and convincing the next team to pay up. And he orchestrated with his agents this entire Clippers to Cleveland thing and he knew that deal was waiting for him once he got there and that's a party of one. I don't think anybody else in the NBA wants to take on that contract."
+Stefan Bondy: "**James Wiseman** has not taken off the way that certainly **Landry Shamet** has or the way that the Knicks had hoped. But I think he is going to he will have no problems playing **James Wiseman** as we move forward. And I think one thing I have a problem with with what Mike Brown is doing is just the rotation seems so scatterbrained at this point. It is like one day, Tyler Kolek is playing, one day, Jose Alvarado is playing."
 
-[https://www.youtube.com/watch?v=JfaGqeF659o&t=748s](https://www.youtube.com/watch?v=JfaGqeF659o&t=748s)
+[https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=1005s](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=1005s)
 
-<small>[Clip it](presserclips://clip?v=JfaGqeF659o&t=748&q=6) · [Send to Slack](presserclips://clip?v=JfaGqeF659o&t=748&q=6&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=1FlTdwIJ0DM&t=1005&q=6) · [Send to Slack](presserclips://clip?v=1FlTdwIJ0DM&t=1005&q=6&slack=1)</small>
 
-**7. Sam Amick — "the league wanted the Seattle number to be higher and they kept trying to bump that number" — League office pressured Seattle to increase their expansion fee** [14:50](https://www.youtube.com/watch?v=JfaGqeF659o&t=890s)
+**7. Stefan Bondy — "I literally saw him go from borderline All-Star one year to he is physically just beat up" — Gerald Wallace's physical decline and career trajectory** [18:33](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=1113s)
 
-Sam Amick: "There had been some fascinating league negotiating bullying tactics during the negotiations where like the league wanted the Seattle number to be higher and you could and they kept trying to bump that number up and even all the way down to the end where it seems like the deal is done now, even though people on the Seattle side say it's not. I'm very curious to see where that final number is."
+Stefan Bondy: "I covered **Gerald Wallace** and he was with the Nets and I literally saw him go from like all right, borderline All-Star one year to like he is physically just beat up his body so much that he cannot really play anymore. So, I get concerned about that with Josh Hart except for the fact that he does keep himself in impeccable condition."
 
-[https://www.youtube.com/watch?v=JfaGqeF659o&t=890s](https://www.youtube.com/watch?v=JfaGqeF659o&t=890s)
+[https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=1113s](https://www.youtube.com/watch?v=1FlTdwIJ0DM&t=1113s)
 
-<small>[Clip it](presserclips://clip?v=JfaGqeF659o&t=890&q=7) · [Send to Slack](presserclips://clip?v=JfaGqeF659o&t=890&q=7&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=1FlTdwIJ0DM&t=1113&q=7) · [Send to Slack](presserclips://clip?v=1FlTdwIJ0DM&t=1113&q=7&slack=1)</small>
 
-**8. Sam Amick — "it's eight, you can protect eight guys" — Expansion draft rules allow teams to protect eight players** [16:00](https://www.youtube.com/watch?v=JfaGqeF659o&t=960s)
+---
 
-Sam Amick: "I'm weirdly excited to get to the expansion roster part of the program where you start seeing it's eight, you can protect eight guys. And so it's and again, I barely caught the back end of that when Charlotte entered the league and you guys remember the whole **Jared Wallace** not getting protected by the Kings thing. Every team is going to have their version of that where the fans are going to say, oh, but I love that dude, why aren't you protecting him?"
+## The LeBron James stories you've never heard before — *Yahoo! Sports*
 
-[https://www.youtube.com/watch?v=JfaGqeF659o&t=960s](https://www.youtube.com/watch?v=JfaGqeF659o&t=960s)
+Source: [https://www.youtube.com/watch?v=oKxepiYIvnQ](https://www.youtube.com/watch?v=oKxepiYIvnQ)
 
-<small>[Clip it](presserclips://clip?v=JfaGqeF659o&t=960&q=8) · [Send to Slack](presserclips://clip?v=JfaGqeF659o&t=960&q=8&slack=1)</small>
+_Speakers identified: Josh Hart, Joe Vardon, Brian Windhorst_
+
+**1. Joe Vardon — "there was a time when the Cavs were concerned he had cancer" — LeBron James's health scare during his time with the Cavaliers** [00:22](https://www.youtube.com/watch?v=oKxepiYIvnQ&t=22s)
+
+Joe Vardon: "There was a time when the Cavs were concerned he had cancer. They had found a tumor and he was overnighted at the Cleveland Clinic under observation for a health issue. These are things that were happening when he was a younger player."
+
+[https://www.youtube.com/watch?v=oKxepiYIvnQ&t=22s](https://www.youtube.com/watch?v=oKxepiYIvnQ&t=22s)
+
+<small>[Clip it](presserclips://clip?v=oKxepiYIvnQ&t=22&q=1) · [Send to Slack](presserclips://clip?v=oKxepiYIvnQ&t=22&q=1&slack=1)</small>
+
+**2. Joe Vardon — "it goes back to Paul Pierce spitting at the Cavs bench during a preseason game" — The origins of the rivalry between Paul Pierce and LeBron James** [01:23](https://www.youtube.com/watch?v=oKxepiYIvnQ&t=83s)
+
+Joe Vardon: "It goes back to **Paul Pierce** spitting at the Cavs bench during a preseason game at Ohio State. Brian and I just happened to be in the hallway where the two auxiliary locker rooms at the arena in Columbus are just a couple feet apart. Both teams kind of spill out into the hallway and Gary Payton was holding **Paul Pierce** back. This was certainly the closest that LeBron has ever been to getting into a fight in the NBA."
+
+[https://www.youtube.com/watch?v=oKxepiYIvnQ&t=83s](https://www.youtube.com/watch?v=oKxepiYIvnQ&t=83s)
+
+<small>[Clip it](presserclips://clip?v=oKxepiYIvnQ&t=83&q=2) · [Send to Slack](presserclips://clip?v=oKxepiYIvnQ&t=83&q=2&slack=1)</small>
+
+**3. Joe Vardon — "the glory days of his Cavs tenure... he arrives in the summer of 2014" — The structure of The King James Bible book** [04:33](https://www.youtube.com/watch?v=oKxepiYIvnQ&t=273s)
+
+Joe Vardon: "The glory days of his Cavs tenure. He arrives in the summer of 2014 and he stays up until June of 2018. Brian has two bestsellers from those times. There was the Return of the King, which is all about his first two years back in Cleveland, culminating with the championship. And then there is something called LeBron Inc., which is more about how he built his business empire, but a lot of it took place around those times."
+
+[https://www.youtube.com/watch?v=oKxepiYIvnQ&t=273s](https://www.youtube.com/watch?v=oKxepiYIvnQ&t=273s)
+
+<small>[Clip it](presserclips://clip?v=oKxepiYIvnQ&t=273&q=3) · [Send to Slack](presserclips://clip?v=oKxepiYIvnQ&t=273&q=3&slack=1)</small>
+
+**4. Joe Vardon — "David Blatt tries to call a timeout he doesn't have and Ty Lue tackles him" — LeBron James's decision to take the final shot in 2015** [07:32](https://www.youtube.com/watch?v=oKxepiYIvnQ&t=452s)
+
+Joe Vardon: "**David Blatt** tries to call a timeout he doesn't have and **Ty Lue** tackles him at the last second to avoid a technical foul that would have given the Bulls the ball and a free throw at the end of the game. Not only that, but LeBron races down the other end and gets blocked and they had to review the play to get the time right, which gave the Cavs basically a free timeout to draw up a play. They draw up a play and it was for **JR Smith**, not LeBron. And so what does LeBron do? He overrides **David Blatt** and basically draws up the play for himself, gets the ball, makes the shot, everybody goes crazy."
+
+[https://www.youtube.com/watch?v=oKxepiYIvnQ&t=452s](https://www.youtube.com/watch?v=oKxepiYIvnQ&t=452s)
+
+<small>[Clip it](presserclips://clip?v=oKxepiYIvnQ&t=452&q=4) · [Send to Slack](presserclips://clip?v=oKxepiYIvnQ&t=452&q=4&slack=1)</small>
+
+**5. Joe Vardon — "LeBron's nickname for the entirety of his career, of course, has been King James" — The story behind the title of The King James Bible** [10:20](https://www.youtube.com/watch?v=oKxepiYIvnQ&t=620s)
+
+Joe Vardon: "LeBron's nickname for the entirety of his career, of course, has been King James. This is a 500-plus page volume, which is an enormous amount for a sports book for sure. He has chosen one on his back. So all of these things make sense to us. There was really not much debate or discussion, when the project began, that was the working title."
+
+[https://www.youtube.com/watch?v=oKxepiYIvnQ&t=620s](https://www.youtube.com/watch?v=oKxepiYIvnQ&t=620s)
+
+<small>[Clip it](presserclips://clip?v=oKxepiYIvnQ&t=620&q=5) · [Send to Slack](presserclips://clip?v=oKxepiYIvnQ&t=620&q=5&slack=1)</small>
+
+**6. Joe Vardon — "I notified the people closest to him over the summer that we were doing this" — LeBron James's reaction to the book project** [15:00](https://www.youtube.com/watch?v=oKxepiYIvnQ&t=900s)
+
+Joe Vardon: "I notified the people closest to him over the summer that we were doing this, and the reaction was positive. Generally speaking, he doesn't love the idea of people making money off of him without him being involved. HarperCollins paid us to do this and people are going to buy the book and LeBron's not going to see money from that, so that's all part of it. But again, if he reads it, he is going to see a very fair and very humanizing and just accurate account of his life and career."
+
+[https://www.youtube.com/watch?v=oKxepiYIvnQ&t=900s](https://www.youtube.com/watch?v=oKxepiYIvnQ&t=900s)
+
+<small>[Clip it](presserclips://clip?v=oKxepiYIvnQ&t=900&q=6) · [Send to Slack](presserclips://clip?v=oKxepiYIvnQ&t=900&q=6&slack=1)</small>

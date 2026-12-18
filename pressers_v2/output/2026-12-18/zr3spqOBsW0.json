@@ -1,0 +1,265 @@
+{
+  "video_title": "LIVE: Pelicans vs. Kings Pregame w/ Jamahl Mosley 12/18/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "05:43",
+      "summary_phrase": "Jamahl Mosley on the challenges of facing a familiar team",
+      "names_mentioned": [],
+      "excerpt": "The changing coaching, running different sets, playing a different style of basketball and some of the things they're running.",
+      "quote": "The changing coaching, running different sets, playing a different style of basketball and some of the things they're running. Just getting acclimated to that and not taking it for granted the games that happened before. You've got to continue to do the things that got you success in those earlier games and double down on it.",
+      "text_blocks": [],
+      "start_seconds": 343,
+      "end_seconds": 365,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on facing a familiar opponent: You have to continue to do the things that got you success in those earlier games and double down on it.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley discusses the challenges of preparing for a familiar opponent in the upcoming game against the Kings.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "06:09",
+      "summary_phrase": "Jamahl Mosley on Brandon Ingram's debut and movement",
+      "names_mentioned": [
+        "Brandon Ingram"
+      ],
+      "excerpt": "The way he moved without the basketball, then the other side of it was our guys getting downhill.",
+      "quote": "The way he moved without the basketball, then the other side of it was our guys getting downhill and finding him a little easier, creating space, creating openings. Some of the things that he did in Brooklyn and in Denver, we were able to put some of those things in and he was able to see the ball go through the hoop early, and I thought that was big for us.",
+      "text_blocks": [],
+      "start_seconds": 369,
+      "end_seconds": 396,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jamahl Mosley on Brandon Ingram's debut: The way he moved without the basketball and our guys finding him easier created space. It was big for us to see him see the ball go through the hoop early.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Brandon Ingram"
+        ],
+        "teams": [
+          "NOP",
+          "BKN",
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamahl Mosley discusses Brandon Ingram's movement and integration into the team offense following his recent debut.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "06:39",
+      "summary_phrase": "Jamahl Mosley on building team chemistry with new players",
+      "names_mentioned": [
+        "Jeremiah Fears"
+      ],
+      "excerpt": "Constant communication, practice schedule as much as you can, film sessions, just them communicating the things they see.",
+      "quote": "Constant communication, practice schedule as much as you can, film sessions, just them communicating the things they see. They've got to communicate with each other. I think that's how you continue to build it as best as you can with limited time. For Jeremiah Fears as being our starting point guard, being able to have those lines of communication with guys and have real conversations that allow him to know what they want and where he's looking to do things on the court as well.",
+      "text_blocks": [],
+      "start_seconds": 399,
+      "end_seconds": 432,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on building chemistry with Jeremiah Fears as the starting point guard: It is about having real conversations that allow him to know what guys want and where he is looking to do things on the court.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jeremiah Fears"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamahl Mosley explains the importance of communication and practice for building chemistry, specifically highlighting starting point guard Jeremiah Fears.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "07:22",
+      "summary_phrase": "Jamahl Mosley on addressing fourth-quarter defensive lapses",
+      "names_mentioned": [],
+      "excerpt": "That attention to detail in that fourth quarter, that's on myself as a coach to put these guys.",
+      "quote": "That attention to detail in that fourth quarter, that's on myself as a coach to put these guys in the right position, understanding coverages as we're doing it because teams are going into certain isolation situations. We've got to finish possessions more because we tend to switch a little bit more down the stretch. So our rebounding, our communication down the stretch has to be huge because guys are really looking to attack more, and then our offensive efficiency down the stretch as well. The shots we're taking are leading to a lot of these easy run-outs down the stretch.",
+      "text_blocks": [],
+      "start_seconds": 442,
+      "end_seconds": 480,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on fourth quarter defensive lapses: We have to finish possessions more because we tend to switch a little bit more down the stretch. Our rebounding and communication have to be huge.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jamahl Mosley addresses the team's defensive struggles and rebounding issues during the fourth quarter of recent games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "08:07",
+      "summary_phrase": "Jamahl Mosley on the ongoing process of defining roles",
+      "names_mentioned": [],
+      "excerpt": "Sometimes tends to be an ongoing process. We did that in training camp, then preseason trying to navigate.",
+      "quote": "Sometimes tends to be an ongoing process. We did that in training camp, then preseason trying to navigate those waters. But in these moments right now, we're trying to stick with this sample size of guys is where we are right now, yes.",
+      "text_blocks": [],
+      "start_seconds": 487,
+      "end_seconds": 504,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on defining roles: We are trying to stick with this sample size of guys right now.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the ongoing process of defining player roles within the current rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "08:38",
+      "summary_phrase": "Jamahl Mosley takes responsibility for late-game defensive breakdowns",
+      "names_mentioned": [],
+      "excerpt": "That's on me. And again, that's part of being able to give the directive game plan.",
+      "quote": "That's on me. And again, that's part of being able to give the directive game plan. When we start to switch coverages down the stretch, being able to communicate the right thing. Because being a defensive coach, understanding what we're trying to accomplish, our communication, those things got to be echoed from me on the sideline, but also that everybody takes the direction well and we echo it to each other to know exactly what we're doing in all of these moments.",
+      "text_blocks": [],
+      "start_seconds": 518,
+      "end_seconds": 550,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley takes accountability for late game defensive breakdowns: That is on me. When we start to switch coverages down the stretch, being able to communicate the right thing is something we have to echo to each other.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jamahl Mosley takes personal responsibility for late-game defensive breakdowns and communication errors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "09:14",
+      "summary_phrase": "Jamahl Mosley on improving reaction time to referee calls",
+      "names_mentioned": [],
+      "excerpt": "There have been a couple times the referees have tossed that ball in quick and we haven't.",
+      "quote": "There have been a couple times the referees have tossed that ball in quick and we haven't been able to get to it. I look at the jumbotron sometimes to try to get a quicker view, but again, we're going to work on speeding that up as well. There was a couple that we could have grabbed and I do know that, and those are situations in big games that we have to continue to be aware of. And that's the responsibility of myself and the staff to be able to make sure we're getting that done.",
+      "text_blocks": [],
+      "start_seconds": 554,
+      "end_seconds": 591,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the team needs to work on speeding up their reaction time to referee calls after missed opportunities to grab the ball.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the need for the team to improve their reaction time to referee ball resets during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "09:50",
+      "summary_phrase": "Jamahl Mosley on keys to success against the Kings",
+      "names_mentioned": [],
+      "excerpt": "Our ability to get downhill, attack the basket, we've done a really good job there.",
+      "quote": "Our ability to get downhill, attack the basket, we've done a really good job there. We've got to do a better job of getting out in transition, making sure we're pushing the pace, but just finding the right and easy open shot. We've been able to do that when the ball moves, the ball pops, being able to share it and move it has been the biggest key for us.",
+      "text_blocks": [],
+      "start_seconds": 590,
+      "end_seconds": 617,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on keys to success against the Kings: Our ability to get downhill and attack the basket has been good. When the ball moves and pops, being able to share it has been the biggest key for us.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley outlines the keys to success against the Kings, emphasizing transition play and ball movement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "zr3spqOBsW0",
+  "url": "https://www.youtube.com/watch?v=zr3spqOBsW0",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-18T23:23:48Z",
+  "duration_seconds": 655,
+  "processed_at": "2026-12-18T23:43:24Z",
+  "run_id": "2026-12-18T2342Z-20utc",
+  "is_one_off": false
+}

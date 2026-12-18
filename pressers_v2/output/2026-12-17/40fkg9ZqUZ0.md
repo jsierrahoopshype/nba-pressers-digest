@@ -12,6 +12,14 @@ Gabby Williams: "I think having the infrastructure of the Warriors helped a lot,
 
 <small>[Clip it](presserclips://clip?v=40fkg9ZqUZ0&t=267&q=1) · [Send to Slack](presserclips://clip?v=40fkg9ZqUZ0&t=267&q=1&slack=1)</small>
 
+**2. E-40 — "I never been to nowhere that loud where it's that loud" — E-40 on the intense atmosphere at Levi's Stadium for 49ers games** [05:13](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=313s)
+
+E-40: "Females have a built-in alarm system where their voices travel. There is a lot of females in there. It is men in there too, for real. But I am saying it, I never been to nowhere that loud where it's that loud. And I am talking about to the point where you damn near got to cover your ears. You know what I mean? You know how when I'm on the field a lot of times when the 49ers play, and then they got these three jets before the game when they singing the national anthem or whatever, right when the game finna start, and they come over the stadium, they hella loud. I'll be seeing everybody else put cover the ear, but my ears are sensitive or something because I cover my ear because it's hella loud. So that's how it is in there."
+
+[https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=313s](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=313s)
+
+<small>[Clip it](presserclips://clip?v=40fkg9ZqUZ0&t=313&q=2) · [Send to Slack](presserclips://clip?v=40fkg9ZqUZ0&t=313&q=2&slack=1)</small>
+
 **3. E-40 — "the authentic fans, and they are the authentic with y'all" — E-40 on the authenticity of Warriors and 49ers fans** [06:36](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=396s)
 
 E-40: "You get the authentic, authentic fans, and they are the authentic with y'all. With the Warriors, for a minute it took a minute because it was like more, you know, more people with more money to play and to come to the Chase Center and buy tickets. But the Oracle, it was people that just live check to check, just good old fans, just wanted to see the team win and you know, was the trenches up in that thing. That's why now they starting to come, but that's how Levi's Stadium was."
@@ -35,6 +43,14 @@ Gabby Williams: "My preparation is pretty much the same, but I really think abou
 [https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=689s](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=689s)
 
 <small>[Clip it](presserclips://clip?v=40fkg9ZqUZ0&t=689&q=5) · [Send to Slack](presserclips://clip?v=40fkg9ZqUZ0&t=689&q=5&slack=1)</small>
+
+**6. E-40 — "I became front row 40 in 2014. So, I really I was bit by the major sports bug" — E-40 on how he became a front-row fan in 2014** [13:39](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=819s)
+
+E-40: "I became front row 40 in 2014. So, I really I was bit by the major sports bug because I went to the Giants, the Kansas City Royals, World Series game. I was invited by Tech N9ne and my man Travis from Strange Music because they Kansas City natives. So I was like, okay, I'm pulling up, went to the game, was behind home plate, and we won that thing, you know what I'm saying? So ever since then I was like, man, when my daddy hit me, I'm like, what Pops doing texting me talking about I see you son? And he don't even like sports like that. He just like boxing, right? That's the only sport he like, right? I'm like, what you doing watching the World Series, right? He said he seen me on TV. I was like, everybody texting me and everything. I said, okay, I'm going to start doing that. I'm going to start being front row everything."
+
+[https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=819s](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=819s)
+
+<small>[Clip it](presserclips://clip?v=40fkg9ZqUZ0&t=819&q=6) · [Send to Slack](presserclips://clip?v=40fkg9ZqUZ0&t=819&q=6&slack=1)</small>
 
 **7. E-40 — "I paid $6,000 for my seats, 3,000 for me, 3,000 for wifey" — E-40 on his courtside seating at Warriors games** [14:39](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=879s)
 
@@ -94,6 +110,30 @@ E-40: "We got Samoans, we got Africans, we got, you know, Asians, we got, you kn
 
 <small>[Clip it](presserclips://clip?v=40fkg9ZqUZ0&t=1362&q=13) · [Send to Slack](presserclips://clip?v=40fkg9ZqUZ0&t=1362&q=13&slack=1)</small>
 
+**14. E-40 — "I'm the first rapper ever saying hella and I'm the first rapper that ever said slaps" — E-40 on his slang and influence on hip-hop** [23:40](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1420s)
+
+E-40: "I only learned hella and slaps. Slaps, I I coined that by the way. Okay, yeah, he's saying a lot of stuff that I've never heard in my life, so I'm kind of like, what does this mean, you know? But it's a lot, but it's it's awesome. Like you said, it's so much here and it's so many people that are like connect with and reach out to and find out different things about each other. I'm the first rapper ever saying hella and I'm the first rapper that ever said slaps. Like that's it's really, you know, when some music is really sounding good, you know, it's just slap like, oops, sorry, cuss. I cuss. I cuss too. It was okay. Yeah, it means like it's really, you know, that's the stomp, like that it's blapping, like slapping coming with blapping, the whole woo-wop. Like it's truck rattling, you know what I mean? So yeah, that's slap. That means it's one of them ones. Or if it's a song you like, that's slap."
+
+[https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1420s](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1420s)
+
+<small>[Clip it](presserclips://clip?v=40fkg9ZqUZ0&t=1420&q=14) · [Send to Slack](presserclips://clip?v=40fkg9ZqUZ0&t=1420&q=14&slack=1)</small>
+
+**15. E-40 — "slap actually so like I say, you know, being come from the being from the Bay Area" — E-40 on his 'slap' slang and its meaning** [25:15](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1515s)
+
+E-40: "Slap actually so like I say, you know, being come from the being from the Bay Area and you know, and I wasn't a four corners, I was all over the place like space like I say, I wasn't just four blocks, you know what I mean? Global not local, but you know, you pick up things here and there and so one of my partners put beat in your car. He the one who he he was the go-to guy to um when you want your trunk to sound right. And he go by the name of Darren the Beat Man. You feel me? So me, maybe Richie, me, Richie Rich, B-Legit, we used to all go get our cutlasses, he used to put all the the the slapping our trunk. So that's that that come from him, but he's not a rapper. But you know, it's but he he the one who you know what I'm saying brought it to to my attention. So I was like, you natural like a Afro, I'm going to put this in my raps, you know, this is how we really talk, so you know, we locked in."
+
+[https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1515s](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1515s)
+
+<small>[Clip it](presserclips://clip?v=40fkg9ZqUZ0&t=1515&q=15) · [Send to Slack](presserclips://clip?v=40fkg9ZqUZ0&t=1515&q=15&slack=1)</small>
+
+**16. E-40 — "we record our first um songs there called MVP, Most Valuable Player" — E-40 on his early studio sessions and connections** [27:14](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1634s)
+
+E-40: "We recorded our first um songs there called MVP, Most Valuable Player. One of the things that had me cracking up was we would see **MC Hammer** coming out of there. They did all the big records for Hammer in **Vallejo**. All the big records. So, you know, when I had the opportunity to put my music out, you know, and put and do it for six years independent without no major distribution or nothing, and then to get signed by Jive Records as a with a P&D, a president and distribution deal, that was my breakthrough when, you know, when I made the song Captain Save-A-Hoe, that's what really brought everybody to to bid over me, you know what I mean? Every damn record label in the world wanted to sign Sick Wid It Records, wanted to sign E-40 and the Click, so that was my breakthrough moment right there, you know what I mean? So."
+
+[https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1634s](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1634s)
+
+<small>[Clip it](presserclips://clip?v=40fkg9ZqUZ0&t=1634&q=16) · [Send to Slack](presserclips://clip?v=40fkg9ZqUZ0&t=1634&q=16&slack=1)</small>
+
 **17. E-40 — "teamwork make the dream work, you know what I mean? That's how I look at it" — E-40 on the importance of team collaboration in music** [28:21](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1701s)
 
 E-40: "Teamwork make the dream work, you know what I mean? That's how I look at it. It's kind of similar to the same thing, you know. I feel like, you know, with Steph, everybody Steph make everybody around him great. Not to say that they're not, but he just do, you know what I'm saying? But but they, you know, I'm sure they he get a he pick up a thing or two, you can pick up a thing or two from people that ain't even great yet, you know what I mean? So being around, having people around you, I think it's a plus, not a minus. If that's the answer I'm supposed to be coming with, you know what I mean? But yeah."
@@ -101,6 +141,30 @@ E-40: "Teamwork make the dream work, you know what I mean? That's how I look at 
 [https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1701s](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1701s)
 
 <small>[Clip it](presserclips://clip?v=40fkg9ZqUZ0&t=1701&q=17) · [Send to Slack](presserclips://clip?v=40fkg9ZqUZ0&t=1701&q=17&slack=1)</small>
+
+**18. E-40 — "we going to try to outdo each other with verses with our verses" — E-40 on the collaborative nature of music production** [29:48](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1788s)
+
+E-40: "We going to try to outdo each other with verses with our verses. And that's what makes a song great. When Big **Big Sean** sent me the diamond the now diamond song, I Don't F*** With You. When he sent me his verse and the beat was already blapping, I was like, I got to gas this. And I went there and gassed that thing, you feel me? And it made it even a greater song. Some people don't understand that it's game involved and sometimes it can go over their head like a shower nozzle because the way I rap is different patterns and pockets, you know what I'm saying? And so when **Big Sean** sent me the verse, he had his verse was already raw, but when he heard mine, he kind of like customized his verse, put a little part in there. Everything that I do is my first name, you know what I mean? On my way to Sacramento, that's how I, you know what I mean? That's what, you know, so he we made it a great song. So we 10 times diamond, but uh we let you finish talking."
+
+[https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1788s](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1788s)
+
+<small>[Clip it](presserclips://clip?v=40fkg9ZqUZ0&t=1788&q=18) · [Send to Slack](presserclips://clip?v=40fkg9ZqUZ0&t=1788&q=18&slack=1)</small>
+
+**19. E-40 — "I didn't even like the beat at first and then me and Sugar T was in there" — E-40 explains the creative process behind the beat for Sprinkle Me** [31:14](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1874s)
+
+E-40: "I didn't even like the beat at first and then me and Sugar T was in there, my sister. I'm Earl Stevens, she Tanina Stevens. **Mike Mosley** and **Sam Bostic** was in there and they making the beat. I'm used to heavy bass, I never had a song like that. I'm like, okay, let me see if I can find a groove. So I just went in there and started gassing it. And then Mike kind of started like you need a melody or something. That's when I was just like, big time, a time of 40 Water."
+
+[https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1874s](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1874s)
+
+<small>[Clip it](presserclips://clip?v=40fkg9ZqUZ0&t=1874&q=19) · [Send to Slack](presserclips://clip?v=40fkg9ZqUZ0&t=1874&q=19&slack=1)</small>
+
+**20. E-40 — "Sprinkle me is just giving game, you know what I mean?" — The origin and meaning of the phrase Sprinkle Me** [31:14](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1874s)
+
+E-40: "The word sprinkle me, I didn't come with that. My OG partner, he's passed away, his name is **James Bailey**. He's **San Quinn**'s stepdad. He used to always say, yeah man, let me sprinkle him. You got to sprinkle the youngster, like get game, that mean game them up, like teach them, let them be hip to what you trying to say. So, it's really just giving game. That's what sprinkle me is, it's just giving game. That's what we came with that and it became one of them ones."
+
+[https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1874s](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=1874s)
+
+<small>[Clip it](presserclips://clip?v=40fkg9ZqUZ0&t=1874&q=20) · [Send to Slack](presserclips://clip?v=40fkg9ZqUZ0&t=1874&q=20&slack=1)</small>
 
 **21. Gabby Williams — "she just wants it more and she's just a really good person to her core." — Gabby Williams on the secret to her success and coaching style** [1:00:23](https://www.youtube.com/watch?v=40fkg9ZqUZ0&t=3623s)
 

@@ -1,0 +1,530 @@
+{
+  "video_title": "Noah Eagle Talks Nets' New Look & Shares Memories of Growing Up a Nets Fan",
+  "speakers_seen": [
+    "Sarah Kustok",
+    "Noah Eagle"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Noah Eagle",
+      "timestamp": "01:05",
+      "summary_phrase": "Noah Eagle on Cam Thomas's 40-point game against Boston",
+      "names_mentioned": [
+        "Cam Thomas"
+      ],
+      "excerpt": "He's already had a 40 ball against Boston his first game against Boston, so maybe he can bring something",
+      "quote": "He's already had a 40 ball against Boston his first game against Boston, so maybe he can bring something that's extra special that requires the government name to be used. But no, I'm excited to see him on the court. I've loved his game.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 82,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Noah Eagle on Cam Thomas: He has already had a 40 ball against Boston in his first game against them, so maybe he can bring something extra special that requires the government name to be used.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Cam Thomas"
+        ],
+        "teams": [
+          "BKN",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Noah Eagle discusses Cam Thomas's performance against the Boston Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Noah Eagle",
+      "timestamp": "01:33",
+      "summary_phrase": "Noah Eagle on Cam Thomas's defensive versatility and athleticism",
+      "names_mentioned": [
+        "Cam Thomas"
+      ],
+      "excerpt": "The athleticism is probably what people undervalue in what he's brought to his NBA career",
+      "quote": "The athleticism is probably what people undervalue in what he's brought to his NBA career. His defensive versatility, his length, it just feels like he is a plug-and-play player pretty much anywhere he would have gone. And there's a reason that he was so heavily sought after in the NBA. There's a reason the asking price was as high as it was from New Orleans' perspective because he just fits into any system you want to play.",
+      "text_blocks": [],
+      "start_seconds": 93,
+      "end_seconds": 123,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Noah Eagle says Cam Thomas's defensive versatility and length make him a plug and play player in any system.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Cam Thomas"
+        ],
+        "teams": [
+          "BKN",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Noah Eagle analyzes the defensive versatility and value of Cam Thomas.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Noah Eagle",
+      "timestamp": "02:05",
+      "summary_phrase": "Noah Eagle on pairing Cam Thomas with Mikal Bridges",
+      "names_mentioned": [
+        "Cam Thomas",
+        "Mikal Bridges"
+      ],
+      "excerpt": "As a centerpiece moving forward for this franchise, pairing him with Mikal Bridges, it just makes so much sense",
+      "quote": "As a centerpiece moving forward for this franchise, pairing him with Mikal Bridges, it just makes so much sense to have somebody with that level of just different styles and differentiating versatility that he can bring to the Nets.",
+      "text_blocks": [],
+      "start_seconds": 125,
+      "end_seconds": 140,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Noah Eagle believes pairing Cam Thomas with Mikal Bridges makes sense for the Nets due to their differentiating versatility.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Cam Thomas",
+          "Mikal Bridges"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Noah Eagle explains the strategic fit of pairing Cam Thomas with Mikal Bridges.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Noah Eagle",
+      "timestamp": "03:06",
+      "summary_phrase": "Noah Eagle on Cam Thomas as a late bloomer",
+      "names_mentioned": [
+        "Cam Thomas"
+      ],
+      "excerpt": "We see this all the time in guys like him who are late bloomers",
+      "quote": "We see this all the time in guys like him who are late bloomers. This is somebody who was 5'8\" as a freshman in high school, which makes me feel even worse about myself as a vertically challenged man. But I think when you see the late bloomers like this, Anthony Davis is probably the best example of a guy who had guard skills because he was required to be a guard later into his life.",
+      "text_blocks": [],
+      "start_seconds": 186,
+      "end_seconds": 215,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Noah Eagle compares Cam Thomas to Anthony Davis as a late bloomer who developed guard skills later in life.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Anthony Davis"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Noah Eagle compares Cam Thomas's development as a late bloomer to Anthony Davis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Noah Eagle",
+      "timestamp": "03:42",
+      "summary_phrase": "Noah Eagle on CJ McCollum's growth at Lehigh",
+      "names_mentioned": [
+        "CJ McCollum"
+      ],
+      "excerpt": "CJ McCollum was somebody who didn't actually hit a growth spurt until he got to college",
+      "quote": "CJ McCollum was somebody who didn't actually hit a growth spurt until he got to college, which is why he was under-recruited. And Cam Thomas kind of fits into that mold, having to go to Rice before he got to Virginia because he didn't actually hit that growth spurt until he got to college. He was 6'4\" when he got to Rice, he's 6'8\" by the time he leaves Virginia.",
+      "text_blocks": [],
+      "start_seconds": 222,
+      "end_seconds": 249,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Noah Eagle notes that Cam Thomas's development path mirrors CJ McCollum, who also didn't hit a major growth spurt until college.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "CJ McCollum",
+          "Cam Thomas"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Noah Eagle draws parallels between the physical development of CJ McCollum and Cam Thomas.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Noah Eagle",
+      "timestamp": "04:16",
+      "summary_phrase": "Noah Eagle on the athletic prime of NBA players",
+      "names_mentioned": [],
+      "excerpt": "When you talk about athletic prime based on what the medical experts would say, it's 27 to 31",
+      "quote": "When you talk about athletic prime based on what the medical experts would say, it's 27 to 31, which means he hasn't even entered the prime of his NBA career. He's just starting to get into that.",
+      "text_blocks": [],
+      "start_seconds": 256,
+      "end_seconds": 270,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Noah Eagle points out that based on medical experts, Cam Thomas has not even entered the prime of his NBA career yet.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Cam Thomas"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Noah Eagle discusses the athletic prime of an NBA player in relation to Cam Thomas.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Noah Eagle",
+      "timestamp": "05:30",
+      "summary_phrase": "Noah Eagle on Jordan Poole's impact on the Warriors' championship",
+      "names_mentioned": [
+        "Jordan Poole",
+        "Stephen Curry"
+      ],
+      "excerpt": "It's crazy to me how quick we forget how much of an impact he truly had on that championship",
+      "quote": "It's crazy to me how quick we forget how much of an impact he truly had on that championship in Golden State. You could argue outside of Stephen Curry that he was as important as anybody else on that team, just as a spark plug, scoring punch. When Steph would go to the bench, you never dropped off on the court because he could initiate offense and he could handle the basketball.",
+      "text_blocks": [],
+      "start_seconds": 330,
+      "end_seconds": 358,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Noah Eagle on Jordan Poole's 2022 title run: You could argue outside of Stephen Curry that he was as important as anybody else on that team as a spark plug.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Jordan Poole",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Noah Eagle reflects on Jordan Poole's significant contributions to the Golden State Warriors' championship run.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Noah Eagle",
+      "timestamp": "06:02",
+      "summary_phrase": "Noah Eagle on Jordan Poole's career path",
+      "names_mentioned": [
+        "Jordan Poole"
+      ],
+      "excerpt": "His whole story and his path winding is kind of interesting as well",
+      "quote": "His whole story and his path winding is kind of interesting as well, of a guy that goes to Michigan and kind of bursts onto the scene, really second year especially. But he hits the huge shot in the tournament as a freshman and you see the the makings of it. And then he decides to leave, which I think surprised a lot of people.",
+      "text_blocks": [],
+      "start_seconds": 362,
+      "end_seconds": 387,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Noah Eagle reflects on Jordan Poole's path from Michigan to the NBA, noting that his decision to leave college surprised many.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Jordan Poole"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Noah Eagle comments on the career path and collegiate departure of Jordan Poole.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Noah Eagle",
+      "timestamp": "07:44",
+      "summary_phrase": "Noah Eagle on Jamal Crawford's career evolution",
+      "names_mentioned": [
+        "Jamal Crawford",
+        "Lou Williams"
+      ],
+      "excerpt": "I think of one of my teammates at NBC, Jamal Crawford, who early in his career goes to Chicago",
+      "quote": "I think of one of my teammates at NBC, Jamal Crawford, who early in his career goes to Chicago. By the time he's finished in Chicago, he's a 20-point per game guy. He goes to the Knicks, he's the number one option in New York. They're not a great team, and he evolves becoming one of the greatest six-man of all time. Lou Williams, same deal. These are guys who enter the league one way, and I'm just so interested to see how Jordan takes this journey.",
+      "text_blocks": [],
+      "start_seconds": 464,
+      "end_seconds": 497,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Noah Eagle compares Jordan Poole's potential career trajectory to Jamal Crawford and Lou Williams evolving into elite sixth men.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Jamal Crawford",
+          "Lou Williams",
+          "Jordan Poole"
+        ],
+        "teams": [
+          "CHI",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Noah Eagle compares the career evolution of Jordan Poole to Jamal Crawford and Lou Williams.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Noah Eagle",
+      "timestamp": "10:11",
+      "summary_phrase": "Noah Eagle on the Nets' defensive improvement",
+      "names_mentioned": [],
+      "excerpt": "The defensive numbers are astronomically better",
+      "quote": "The defensive numbers are astronomically better. And that comes with comfortability around each other, and it comes with a belief in kind of what you're doing. But more than anything, I think what I've seen is a lot more communication. You're not seeing the lapses that we saw early in the season. You're not giving up wide-open looks from the outside like they were early in the season.",
+      "text_blocks": [],
+      "start_seconds": 611,
+      "end_seconds": 637,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Noah Eagle says the Nets' defensive numbers are astronomically better due to improved communication and comfortability.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Noah Eagle observes improvements in the Brooklyn Nets' defensive communication and performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Noah Eagle",
+      "timestamp": "12:28",
+      "summary_phrase": "Noah Eagle on the importance of health for young players",
+      "names_mentioned": [],
+      "excerpt": "I don't think he's second-guessing whether or not he's going to be on the floor for a longer stretch",
+      "quote": "I don't think he's second-guessing whether or not he's going to be on the floor for a longer stretch. It just allows him to have a more rhythmic experience on the floor, which we've seen. And then you've mentioned it, the defensive side feels like the speed of the game is starting to slow down a little bit for him, recognizing things before they're happening.",
+      "text_blocks": [],
+      "start_seconds": 748,
+      "end_seconds": 773,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Noah Eagle notes that the speed of the game is starting to slow down for Cam Thomas as he recognizes things before they happen.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [],
+        "topics": [],
+        "context": "Noah Eagle discusses how health and experience help young players slow down the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Noah Eagle",
+      "timestamp": "13:45",
+      "summary_phrase": "Noah Eagle on the typical development timeline for rookies",
+      "names_mentioned": [
+        "Yegor",
+        "Cooper Flagg"
+      ],
+      "excerpt": "Usually right around that 20 to 30 game mark is when you start to see rookies pick things up",
+      "quote": "Usually right around that 20 to 30 game mark is when you start to see rookies pick things up. And we saw this last year. I look at that rookie class last year, and Yegor is a great example of that as well, of how much comfortable he got before the injury in the second half of the season. But Cooper Flagg is looked at as this generational prospect, and over the first half of the season last year as a rookie, everyone goes, 'Man, this turnover is and he's making mistakes here.'",
+      "text_blocks": [],
+      "start_seconds": 825,
+      "end_seconds": 861,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Noah Eagle says you usually start to see rookies pick things up around the 20 to 30 game mark.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "Noah Eagle explains the typical development timeline for NBA rookies using Cooper Flagg as an example.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Noah Eagle",
+      "timestamp": "15:20",
+      "summary_phrase": "Noah Eagle on the importance of toughness in a young team",
+      "names_mentioned": [
+        "Julius Randle",
+        "Mo Wagner",
+        "Keon Ellis",
+        "Draymond Sharp"
+      ],
+      "excerpt": "The biggest value is that he's an M-F-er",
+      "quote": "The biggest value is that he's an M-F-er. And you need those guys on a team, especially a younger team. And I know that they've got other vets, and Sean Marks talked about this with Mo Wagner and Keon Ellis. And even though Trey Murphy is 26 and Jordan Poole is 27, they've experienced a lot. Their veteran presence is now coming into this team, and certainly Draymond Sharp. I get all that. You need a guy like Julius Randle who not only has been around, but he's just tough.",
+      "text_blocks": [],
+      "start_seconds": 920,
+      "end_seconds": 955,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Noah Eagle on the Nets adding Julius Randle: The biggest value is that he is an M-F-er. You need those guys on a team, especially a younger team.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Sean Marks",
+          "Mo Wagner",
+          "Keon Ellis",
+          "Trey Murphy",
+          "Jordan Poole",
+          "Draymond Sharp",
+          "Julius Randle"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Noah Eagle emphasizes the importance of toughness and veteran presence on a young team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Noah Eagle",
+      "timestamp": "22:08",
+      "summary_phrase": "Noah Eagle on the history of the Nets franchise",
+      "names_mentioned": [
+        "Vince Carter",
+        "RJ",
+        "Kenyon Martin",
+        "Lucious Harris",
+        "Todd MacCulloch",
+        "Jason Kidd",
+        "Devin Harris",
+        "Brook Lopez",
+        "Terrence Williams",
+        "Yi Jianlian",
+        "Brian Scalabrine",
+        "Joe Johnson",
+        "Gerald Wallace",
+        "Paul Pierce"
+      ],
+      "excerpt": "It was what created the the joy and the passion of sports",
+      "quote": "For me, it's what created the the joy and the passion of sports. It was going to games at Continental Airlines Arena, which then turned to Izod Center, which then went to Prudential Center, which then became Barclays Center. It was going to all those games. It was watching on TV when they're on the road and and crazy things are happening. It's watching them go to back-to-back finals. It's then watching Vince Carter become my favorite player of all time because of what he could do on the court, or RJ, or Kenyon Martin, or Lucious Harris, or Todd MacCulloch, or Jason Kidd. Every team and every era of my entire life brought something different to my life.",
+      "text_blocks": [],
+      "start_seconds": 1328,
+      "end_seconds": 1374,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 4,
+      "social_post": "Noah Eagle shares memories of growing up a Nets fan, from the Continental Airlines Arena days to watching Vince Carter and Jason Kidd.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Vince Carter",
+          "Richard Jefferson",
+          "Kenyon Martin",
+          "Lucious Harris",
+          "Todd MacCulloch",
+          "Jason Kidd"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Noah Eagle recounts his personal history and favorite players as a lifelong Brooklyn Nets fan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Noah Eagle",
+      "timestamp": "26:44",
+      "summary_phrase": "Noah Eagle on his top five favorite NBA players as a child",
+      "names_mentioned": [
+        "Jason Kidd",
+        "Vince Carter",
+        "Allen Iverson",
+        "Shaq",
+        "Kobe Bryant"
+      ],
+      "excerpt": "At that time, I would tell you that Jason Kidd was was going to be at the top",
+      "quote": "At that time, I would tell you that Jason Kidd was was going to be at the top because I loved everything about Jason. I was trying to be Jason. I literally had a a, you know, sweatband that it was like a white sweatband that I took a Sharpie and I put the number five on because that's what he had. He had a number five on his sweatband. So I'm like, I gotta have this. I absolutely tore that thing up to shreds because I wore it to school every day. It was one of those. So he was always going to be at the top, especially early in my life. And then I mentioned Vince. Even before he got to the Nets, I loved watching Vince play in Toronto. He was just so special when he was at his peak and he's dunking on your head and he's winning the dunk contest in 2000. Those are seminal memories for sure. So those guys are going to be at the top, especially early in my life. And then Allen Iverson was a big deal for me, especially as a a little kid and as growing up as a little guy. And then that last spot as a kid is a tough one. I really liked Shaq a lot. As a kid I had a poster of Kobe and Shaq that I actually still have from their first championship together.",
+      "text_blocks": [],
+      "start_seconds": 1604,
+      "end_seconds": 1697,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 8,
+      "social_post": "Noah Eagle on his childhood idols: I literally had a white sweatband that I took a Sharpie to and put the number five on because that is what Jason Kidd had.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Jason Kidd",
+          "Vince Carter",
+          "Allen Iverson",
+          "Shaquille O'Neal"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Noah Eagle lists his top childhood NBA players and shares personal memories associated with them.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "gBUdqh-fd4c",
+  "url": "https://www.youtube.com/watch?v=gBUdqh-fd4c",
+  "channel_team": "Brooklyn Nets",
+  "published": "2026-12-18T20:11:53Z",
+  "duration_seconds": 1753,
+  "processed_at": "2026-12-18T23:43:30Z",
+  "run_id": "2026-12-18T2342Z-20utc",
+  "is_one_off": false
+}
