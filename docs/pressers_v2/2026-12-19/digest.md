@@ -1,5 +1,7 @@
 # NBA Pressers — 2026-12-19
 
+[Podcasts & shows](podcasts.md)
+
 # Best of the best
 
 **1. Immanuel Quickley — "I told him, 'Eff it, it's over. Next play, move on.'" — Immanuel Quickley on keeping teammates focused after mistakes** [02:21](https://www.youtube.com/watch?v=o6ndXaCd9lE&t=141s)
