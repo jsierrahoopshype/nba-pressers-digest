@@ -1,0 +1,218 @@
+{
+  "video_title": "Mike Woodson details Kings’ struggles in last game vs. Pelicans | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:10",
+      "summary_phrase": "Mike Woodson on the team's inability to sustain early game momentum",
+      "names_mentioned": [],
+      "excerpt": "I thought we got off to a great start and couldn't ask for a better start.",
+      "quote": "I thought we got off to a great start and couldn't ask for a better start, and we just couldn't sustain it.",
+      "verbatim_original_language": "",
+      "start_seconds": 10,
+      "end_seconds": 18,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson on the Kings failing to sustain their early momentum against the Pelicans: I thought we got off to a great start and couldn't ask for a better start, and we just couldn't sustain it.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the team's inability to maintain their early momentum during their recent game against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:25",
+      "summary_phrase": "Mike Woodson on the defensive challenge posed by Jordan Hawkins",
+      "names_mentioned": [
+        "Jordan Hawkins"
+      ],
+      "excerpt": "Seeing Jordan Hawkins for the first time with New Orleans, that was a nightmare.",
+      "quote": "Seeing Jordan Hawkins for the first time with New Orleans, that was a nightmare because he kind of had his way against our ball club. So we got to do a better job on him.",
+      "verbatim_original_language": "",
+      "start_seconds": 25,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Woodson admits Jordan Hawkins was a nightmare to defend in their last matchup: Seeing Jordan Hawkins for the first time with New Orleans, that was a nightmare because he kind of had his way against our ball club.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jordan Hawkins"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Mike Woodson reflects on the defensive difficulties the team faced while trying to contain Jordan Hawkins during their last matchup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:37",
+      "summary_phrase": "Mike Woodson on the need to contain Zion Williamson",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "Zion Williamson is who he is. He's talented enough that he's going to pretty much get his.",
+      "quote": "Zion Williamson is who he is. He's talented enough that he's going to pretty much get his. We just can't let him go off and have a big night. He's kind of had his way as well. So we got to do better on those two guys, which they're talented all across the board, but Zion is the guy that really makes them go.",
+      "verbatim_original_language": "",
+      "start_seconds": 37,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Woodson on the challenge of containing Zion Williamson: Zion Williamson is who he is. He is talented enough that he is going to pretty much get his. We just cannot let him go off and have a big night.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Mike Woodson explains the defensive strategy required to limit Zion Williamson's impact on the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:18",
+      "summary_phrase": "Mike Woodson on Darius Garland's late-game decision making",
+      "names_mentioned": [
+        "Darius Garland"
+      ],
+      "excerpt": "As of late, he's seeing two people on the ball now when you're running your pick and rolls.",
+      "quote": "As of late, he's seeing two people on the ball now when you're running your pick and rolls and we expect that. He's a talented kid that can score the ball and they kind of put two on him. They change it up sometimes, they drop, but most of the time they're putting pressure on him to make decisions and he's just got to be smarter about how he goes about it.",
+      "verbatim_original_language": "",
+      "start_seconds": 78,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson on Darius Garland facing increased defensive pressure: He is seeing two people on the ball now when you are running your pick and rolls and he is just got to be smarter about how he goes about it.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "SAC",
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson analyzes how opposing defenses are pressuring Darius Garland during pick and roll situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:10",
+      "summary_phrase": "Mike Woodson on the shooting ability of Jordan Hawkins",
+      "names_mentioned": [
+        "Jordan Hawkins"
+      ],
+      "excerpt": "The fact that he can shoot the ball. He's a big target. He's 6'10\".",
+      "quote": "The fact that he can shoot the ball. He's a big target. He's 6'10\" and that's a problem for most small forwards and power forwards that has to match up with him. And he shot it extremely well against us, so we got to really lock in on him tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 130,
+      "end_seconds": 149,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson on the defensive assignment against Jordan Hawkins: The fact that he can shoot the ball. He is a big target. He is 6'10 and that is a problem for most small forwards and power forwards that has to match up with him.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jordan Hawkins"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Mike Woodson highlights the physical and shooting challenges Jordan Hawkins presents to the team's defensive matchups.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mike Woodson",
+      "timestamp": "03:03",
+      "summary_phrase": "Mike Woodson on Zion Williamson's improved conditioning and skill set",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "He's moving a lot better. Just his ball handling skills has gotten a little better.",
+      "quote": "He's been solid across the board. He's moving a lot better. He always could jump and make plays around the rim, but just his ball handling skills has gotten a little better and he's complete now, I think, and it's kind of scary, but we got to deal with him tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 183,
+      "end_seconds": 203,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Woodson on the evolution of Zion Williamson: He is moving a lot better. He always could jump and make plays around the rim, but just his ball handling skills has gotten a little better and he is complete now, I think.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Mike Woodson evaluates the improvements in Zion Williamson's conditioning and ball handling skills.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "UKZAoWeSV3Y",
+  "url": "https://www.youtube.com/watch?v=UKZAoWeSV3Y",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-19T01:08:29Z",
+  "duration_seconds": 219,
+  "processed_at": "2026-12-19T08:11:12Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
