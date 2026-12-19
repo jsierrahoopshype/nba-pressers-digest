@@ -162,8 +162,8 @@
       "team": "Sports Illustrated"
     }
   ],
-  "content_type": "podcast",
-  "content_type_source": "yt-quotes rotation",
+  "content_type": "oneoff",
+  "content_type_source": "yt-quotes one-off",
   "source": "hoopshype-yt-quotes",
   "format": "ytq-1",
   "video_id": "YjGuJdmecZQ",
@@ -173,5 +173,5 @@
   "duration_seconds": 674,
   "processed_at": "2026-12-18T23:43:05Z",
   "run_id": "2026-12-18T2342Z-20utc",
-  "is_one_off": false
+  "is_one_off": true
 }
