@@ -1,0 +1,163 @@
+{
+  "video_title": "Brayden Burries Media Availability | 12.19.26",
+  "speakers_seen": [
+    "Brayden Burries"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Brayden Burries",
+      "timestamp": "00:44",
+      "summary_phrase": "Brayden Burries on team chemistry and late-game execution",
+      "names_mentioned": [],
+      "excerpt": "I think in the end of the games we just play as a team more together.",
+      "quote": "I think in the end of the games we just play as a team more together. We play more together and then we start seeing success and then we start getting stops and then we get it from 15 to 6 or 8 and then we get another stop. I think that is just we dig ourselves in such a deep hole in the first halves and then try to climb out of it in the second half and sometimes it has just been too big of a hole to come out.",
+      "text_blocks": [],
+      "start_seconds": 44,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Brayden Burries says the Bucks are struggling to overcome first half deficits because they are digging themselves into too deep of a hole to climb out of in the second half",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Brayden Burries discusses the team's struggles with slow starts and their ability to execute late in games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Brayden Burries",
+      "timestamp": "01:37",
+      "summary_phrase": "Brayden Burries on the importance of competing for 48 minutes",
+      "names_mentioned": [],
+      "excerpt": "I think it just boils down to competing and not just competing but competing to win.",
+      "quote": "I think it just boils down to competing and not just competing but competing to win. That is the main thing. And that is what I feel we have to do for a full 48 and just not like the fourth quarter or maybe the start of the third quarter are just bits and pieces of the game. But if we can do that for, you know, the whole 48 minutes then I feel like we have a great chance to win.",
+      "text_blocks": [],
+      "start_seconds": 97,
+      "end_seconds": 129,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Brayden Burries on the Bucks recent struggles: It boils down to competing to win for a full 48 minutes rather than just playing in bits and pieces",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Brayden Burries emphasizes the need for the team to compete consistently for the entire 48 minutes of a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Brayden Burries",
+      "timestamp": "02:14",
+      "summary_phrase": "Brayden Burries on physical and mental maintenance during the season",
+      "names_mentioned": [],
+      "excerpt": "The main thing is just continue to take care of your body.",
+      "quote": "The main thing is just continue to take care of your body. That is what I am trying to do. Just taking care of the body, mentally staying mentally afloat, never get too high, never get too low. I feel like that is what I am pretty good at. And then just being prepared, you know, a lot of games we have a back-to-back. I think it is our first one where we are here and then we fly to them, so that is going to be a little different. But just being prepared, you know, these games are coming quick, so just taking it one game at a time.",
+      "text_blocks": [],
+      "start_seconds": 134,
+      "end_seconds": 176,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Brayden Burries on managing the grind of the NBA season: The main thing is just continue to take care of your body and staying mentally afloat by never getting too high or too low",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Brayden Burries explains his approach to maintaining physical and mental health during a busy NBA schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Brayden Burries",
+      "timestamp": "03:03",
+      "summary_phrase": "Brayden Burries on hosting Aris and community engagement",
+      "names_mentioned": [
+        "Aris"
+      ],
+      "excerpt": "It brings me joy, being able to make people's days just from saying hi or spend time with them.",
+      "quote": "It brings me joy, being able to make people's days just from saying hi or spend time with them. It is pretty cool. And it also shows you a different perspective of people's lives and what other people are dealing with. Everybody is dealing with something, but some people's things are more bigger than other people. And doing stuff like that is pretty cool. I remember a few months ago we went to the children's hospital, spent some time over there, that was pretty cool too.",
+      "text_blocks": [],
+      "start_seconds": 183,
+      "end_seconds": 216,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Brayden Burries on his community work: It brings me joy being able to make people's days just from saying hi. It shows you a different perspective of people's lives and what others are dealing with",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Brayden Burries reflects on the personal satisfaction he gains from participating in community engagement and charity events.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Brayden Burries",
+      "timestamp": "04:16",
+      "summary_phrase": "Brayden Burries on his development as a playmaker",
+      "names_mentioned": [],
+      "excerpt": "I feel like I am at my best when I am getting downhill, in the paint.",
+      "quote": "I feel like I am at my best when I am getting downhill, in the paint and either finishing or playmaking. And then when we start to drive so much then they start to go under on screens then you have your three-pointers. But yeah, just getting a lot of paint touches, you know, when I get paint touches a lot of good things are going to happen. And if I make a mistake or have a turnover, just continue to be confident and consistent with making winning plays.",
+      "text_blocks": [],
+      "start_seconds": 256,
+      "end_seconds": 290,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Brayden Burries on his offensive approach: I feel like I am at my best when I am getting downhill in the paint and either finishing or playmaking. When I get paint touches a lot of good things are going to happen",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Brayden Burries describes his offensive playing style and his focus on creating opportunities through paint touches.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "0i7WXEDuLeI",
+  "url": "https://www.youtube.com/watch?v=0i7WXEDuLeI",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-19T20:53:27Z",
+  "duration_seconds": 290,
+  "processed_at": "2026-12-19T23:00:56Z",
+  "run_id": "2026-12-19T2300Z-20utc",
+  "is_one_off": false
+}

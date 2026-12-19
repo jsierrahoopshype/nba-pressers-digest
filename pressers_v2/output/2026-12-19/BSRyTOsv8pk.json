@@ -1,0 +1,156 @@
+{
+  "video_title": "Santi Aldama on Helping Cooper Flagg Against Double-Teams | Mavericks at 76ers Postgame",
+  "speakers_seen": [
+    "Santi Aldama"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Santi Aldama",
+      "timestamp": "00:45",
+      "summary_phrase": "Santi Aldama on the team's responsibility to help Cooper Flagg",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "He as the leader wants to take blame, but I think we all should make his life easier.",
+      "quote": "I think just understanding what we want to do and the other team obviously wants to do the opposite, so we got to beat them in that sense. They did a great job trapping Cooper Flagg and stuff, and we got to do a great job at spacing and making sure we give him outlets but also give him enough space to operate. It is a learning experience for all of us. He as the leader wants to take blame, but I think we all should make his life easier, and I don't think we did it throughout the whole game tonight.",
+      "text_blocks": [],
+      "start_seconds": 45,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Santi Aldama says the team needs to do a better job spacing the floor to help Cooper Flagg when he faces double teams. He admits they did not make his life easier tonight.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Santi Aldama discusses the team's need to better support Cooper Flagg when he faces double-teams from the opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Santi Aldama",
+      "timestamp": "01:23",
+      "summary_phrase": "Santi Aldama on Cooper Flagg's performance and versatility",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "I really haven't seen anything at that young age at his length and the ability he has.",
+      "quote": "He has been too close a lot of times. I mean I think he is great obviously, great scorer, but he finds the open guys. It is super fun to play with him, super easy to play with him too, and obviously he is a monster on the boards. Every time I am going for a board he is flying there, so I mean I really haven't seen anything at that young age at his length and the ability he has to do everything. I am surprised it is his first one honestly, that is the most surprising thing I have heard.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Santi Aldama is blown away by Cooper Flagg calling him a monster on the boards and saying he has never seen a player that young with his length and ability to do everything.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Santi Aldama praises the versatility and performance of his teammate Cooper Flagg.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Santi Aldama",
+      "timestamp": "01:55",
+      "summary_phrase": "Santi Aldama on missing Kyrie Irving and PJ Washington",
+      "names_mentioned": [
+        "Kyrie Irving",
+        "PJ Washington"
+      ],
+      "excerpt": "When you miss two guys like that it is tougher obviously.",
+      "quote": "I mean I think that spacing factor too when you have Kyrie Irving who is an elite shooter, PJ Washington who again can shoot, can dribble, can go inside, can exploit mismatches. I think when you miss two guys like that it is tougher obviously, but I think we had enough players to do the job. We just fell short.",
+      "text_blocks": [],
+      "start_seconds": 115,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Santi Aldama notes that missing Kyrie Irving and PJ Washington made spacing much tougher for the team tonight. He believes they had enough talent to win despite the absences.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kyrie Irving",
+          "PJ Washington"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Santi Aldama explains how the absences of Kyrie Irving and PJ Washington impacted the team's floor spacing.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Santi Aldama",
+      "timestamp": "02:30",
+      "summary_phrase": "Santi Aldama on lessons from the two-game road trip",
+      "names_mentioned": [],
+      "excerpt": "I think there is a lot of learning. I think we have played well.",
+      "quote": "I think there is a lot of learning. I think we have played well, especially this game. I think there is a lot of positives to take. Obviously not great, we won one, lost one. I think in general just understanding what we want to do as a team. I think execution sometimes is slow, I am not going to say bad, but sometimes slow, so we just get to our spots faster or just start the offense faster. I think sometimes we are too worried about getting to our spots and we just got to go, go, go. The more movement we create, the better it is going to be.",
+      "text_blocks": [],
+      "start_seconds": 150,
+      "end_seconds": 193,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Santi Aldama says the team needs to improve their offensive pace and execution. He believes they are sometimes too worried about getting to their spots and need to just go go go.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Santi Aldama reflects on the team's performance and areas for improvement following a two-game road trip.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "BSRyTOsv8pk",
+  "url": "https://www.youtube.com/watch?v=BSRyTOsv8pk",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-19T22:49:36Z",
+  "duration_seconds": 274,
+  "processed_at": "2026-12-19T23:00:53Z",
+  "run_id": "2026-12-19T2300Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

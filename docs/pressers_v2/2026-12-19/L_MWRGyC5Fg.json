@@ -1,0 +1,333 @@
+{
+  "video_title": "Taylor Jenkins Media Availability | 12.19.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:01",
+      "summary_phrase": "Injury update on team progress and return timelines",
+      "names_mentioned": [],
+      "excerpt": "limited in practice as he's still day-to-day, hopeful sometime next week he should be back.",
+      "quote": "limited in practice as he's still day-to-day, hopeful sometime next week he should be back.",
+      "text_blocks": [],
+      "start_seconds": 1,
+      "end_seconds": 7,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says an injured player is day to day and is hopeful he will be back sometime next week.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Taylor Jenkins provides an update on an injured player who is day-to-day and expected to return next week.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:08",
+      "summary_phrase": "Tyler's practice participation and recovery status",
+      "names_mentioned": [
+        "Tyler"
+      ],
+      "excerpt": "Tyler participant in practice today, we'll see how he responds tomorrow just with morning workout pregame.",
+      "quote": "Tyler participant in practice today, we'll see how he responds tomorrow just with morning workout pregame, but definitely trending in a good direction.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 17,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tyler participated in practice today and is trending in a good direction according to Taylor Jenkins.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyler"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Taylor Jenkins discusses Tyler's participation in practice and his recovery status.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:16",
+      "summary_phrase": "Caris's practice status and ongoing evaluation",
+      "names_mentioned": [
+        "Caris"
+      ],
+      "excerpt": "Caris day-to-day, not exactly sure, we're still more evaluation but he was in practice today.",
+      "quote": "Caris day-to-day, not exactly sure, we're still more evaluation but he was in practice today.",
+      "text_blocks": [],
+      "start_seconds": 16,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Caris is day to day and still under evaluation despite being in practice today per Taylor Jenkins.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caris"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Taylor Jenkins provides an update on Caris's practice status and ongoing evaluation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:22",
+      "summary_phrase": "Nate's practice status and return timeline",
+      "names_mentioned": [
+        "Nate"
+      ],
+      "excerpt": "Nate in practice, a little bit more limited, I'm hopeful sometime in this back-to-back.",
+      "quote": "Nate in practice, a little bit more limited, I'm hopeful sometime in this back-to-back, so it's within these upcoming three games before the holiday.",
+      "text_blocks": [],
+      "start_seconds": 22,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins is hopeful Nate will return to the lineup sometime during the upcoming back to back games.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nate"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Taylor Jenkins discusses Nate's practice status and his hopeful return timeline.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:42",
+      "summary_phrase": "Timeline for injured players returning to the rotation",
+      "names_mentioned": [
+        "Jaime"
+      ],
+      "excerpt": "within the next week we should have all those guys back in the fold.",
+      "quote": "I think within the next week we should have all those guys back in the fold.",
+      "text_blocks": [],
+      "start_seconds": 42,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins expects to have all the currently injured players back in the fold within the next week.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Taylor Jenkins gives a general timeline for when all injured players should return to the rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:09",
+      "summary_phrase": "Managing player workload and team practice during busy schedules",
+      "names_mentioned": [],
+      "excerpt": "everyone on the roster is going to need a little something different the day after a game.",
+      "quote": "Everyone on the roster is going to need a little something different the day after a game, but we still want to do something collective as a team, get on the floor together as a team, watch some film. We just have to be selective with how much you want to do day before a game and obviously tomorrow's game going into back-to-back.",
+      "text_blocks": [],
+      "start_seconds": 69,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Taylor Jenkins discusses the challenge of balancing team practice and film sessions with managing player workloads during a busy schedule.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins explains how the team manages player workload and collective practice during a busy schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "02:01",
+      "summary_phrase": "Team defensive consistency and execution over 48 minutes",
+      "names_mentioned": [],
+      "excerpt": "when we can commit to doing what we need to do on the defensive side, it's protecting paint.",
+      "quote": "When we can commit to doing what we need to do on the defensive side, it's protecting paint, it's finishing possessions with rebounds. Teams are starting to get to the free throw line a little bit too much right now because our individual and collective defense isn't consistent over 48 minutes.",
+      "text_blocks": [],
+      "start_seconds": 121,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says the team is struggling with defensive consistency and fouling too much because they are not playing well over 48 minutes.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins addresses the need for consistent defensive execution over the full 48 minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "03:13",
+      "summary_phrase": "Developing consistency for young players in the rotation",
+      "names_mentioned": [],
+      "excerpt": "how do you get that on repeat, we know where his presence can be on the defensive side.",
+      "quote": "How do you get that on repeat, we know where his presence can be on the defensive side, where it can be on the offensive side, and it's showing him. We watched some film and talked about, here's when you're doing, when you're not. Sometimes it's back-to-back possessions. You do it one time and not the next time.",
+      "text_blocks": [],
+      "start_seconds": 193,
+      "end_seconds": 215,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins on developing young players: the challenge is getting them to repeat good defensive and offensive habits on back to back possessions.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Taylor Jenkins discusses the process of developing consistency for young players through film study.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "05:09",
+      "summary_phrase": "Maintaining team spirit and culture through losing streaks",
+      "names_mentioned": [],
+      "excerpt": "spirit and energy is always been the case, whether we're struggling, we're winning.",
+      "quote": "Spirit and energy is always been the case, whether we're struggling, we're winning. That's got to be at our ethos, our DNA, so I'm still pressing upon that. That's not even just in the game, that's in our practices, our film session. It's the honesty, accountability, but then having fun along this journey.",
+      "text_blocks": [],
+      "start_seconds": 309,
+      "end_seconds": 329,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins says maintaining spirit and energy is part of the team DNA regardless of whether they are winning or struggling.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins speaks about maintaining team spirit and culture regardless of recent results.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "06:18",
+      "summary_phrase": "Welcoming Aris and his family to the organization",
+      "names_mentioned": [
+        "Aris"
+      ],
+      "excerpt": "It's awesome having Aris here, him and his family came all the way from Greece.",
+      "quote": "It's awesome having Aris here, him and his family came all the way from Greece. They've been touring the great city in Milwaukee, they're going to a Marquette basketball game tonight, coming to our game tomorrow, but he was a player/coach for the day, got to sign his contract with the same pen that all of our players sign their contracts with.",
+      "text_blocks": [],
+      "start_seconds": 378,
+      "end_seconds": 402,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Taylor Jenkins shares a cool moment about Aris visiting from Greece and signing his contract with the same pen as the rest of the players.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Aris"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Taylor Jenkins welcomes Aris and his family to the organization following the signing of his contract.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "L_MWRGyC5Fg",
+  "url": "https://www.youtube.com/watch?v=L_MWRGyC5Fg",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-19T20:51:25Z",
+  "duration_seconds": 455,
+  "processed_at": "2026-12-19T23:01:08Z",
+  "run_id": "2026-12-19T2300Z-20utc",
+  "is_one_off": false
+}

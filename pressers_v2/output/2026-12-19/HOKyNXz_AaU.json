@@ -1,0 +1,105 @@
+{
+  "video_title": "Ryan Rollins Media Availability | 12.19.26",
+  "speakers_seen": [
+    "Ryan Rollins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ryan Rollins",
+      "timestamp": "00:34",
+      "summary_phrase": "Ryan Rollins on Milwaukee's recent offensive and defensive inconsistencies",
+      "names_mentioned": [],
+      "excerpt": "I think it's just getting back to what we see success with.",
+      "quote": "The reason why behind that, I think it's a multitude of variables, but at the end of the day, I think it's just getting back to what we see success with. I think they're pressing that to us in a way. On offense, when we move the ball, everybody touches it, we get good looks and it's on cuts, three-pointers and fast break points. And on defense, just trying to cause a little bit more havoc. I think teams are honestly too comfortable playing against us, so we have to find ways to be better on the ball, be better in gaps off the ball, and just disrupt a little bit more.",
+      "text_blocks": [],
+      "start_seconds": 34,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Ryan Rollins says the Bucks need to be more disruptive on defense because teams are currently too comfortable playing against them",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins discusses the team's need to improve offensive ball movement and defensive intensity to address recent inconsistencies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ryan Rollins",
+      "timestamp": "01:24",
+      "summary_phrase": "Ryan Rollins on the challenge of defending talented NBA scorers",
+      "names_mentioned": [],
+      "excerpt": "We have people that are a lot of playing against a lot of people that can make tough shots.",
+      "quote": "It just comes with our personnel, our coverages. And I mean, it's the NBA too, so we have people that are a lot of playing against a lot of people that can make tough shots. So just taking a pride on the one-on-one, I think that's part of it as well, and just trying to take a pride and making it a thing to cut off somebody's water when they get going. I think both of those and just us being locked in on knowing who the personnel is, if he doesn't want to get off it or he is looking to pass, and just knowing personnel and just playing off their tendencies and what they like to do and trying to force them to do the opposite of that.",
+      "text_blocks": [],
+      "start_seconds": 84,
+      "end_seconds": 134,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ryan Rollins on the challenge of defending NBA scorers: you have to take pride in one on one defense and try to cut off their water when they get going",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins explains the defensive challenges of guarding talented NBA scorers and the importance of understanding opponent personnel.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ryan Rollins",
+      "timestamp": "02:52",
+      "summary_phrase": "Ryan Rollins on his playmaking and decision-making in the paint",
+      "names_mentioned": [],
+      "excerpt": "Especially me when I have the ball and I'm getting into the paint, I think that's just shows my playmaking.",
+      "quote": "Especially me when I have the ball and I'm getting into the paint, I think that's just shows my playmaking. So in those spots, I think it's just making the right decision and I think that's where I can be better is just consistently making the right decision. Sometimes it is going to be a shot, sometimes it's going to be a pass out, and so just making the right read when I get into that space. I think the whole thing with it of making the right read is just slowing down a bit for me personally. There's no need to rush. Whatever the play that's going to be made, sometimes it's the quick one, so just making the right read quickly when it's there, but sometimes it's when you get there, it's still taking the time.",
+      "text_blocks": [],
+      "start_seconds": 172,
+      "end_seconds": 225,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ryan Rollins says he needs to slow down when getting into the paint to consistently make the right read",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins reflects on his own playmaking development and the need to make better decisions when driving into the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "HOKyNXz_AaU",
+  "url": "https://www.youtube.com/watch?v=HOKyNXz_AaU",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-19T20:52:10Z",
+  "duration_seconds": 291,
+  "processed_at": "2026-12-19T23:01:03Z",
+  "run_id": "2026-12-19T2300Z-20utc",
+  "is_one_off": false
+}

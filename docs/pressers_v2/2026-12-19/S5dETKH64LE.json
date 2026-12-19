@@ -1,0 +1,400 @@
+{
+  "video_title": "Rick Carlisle, T.J. McConnell & Ivica Zubac Media Availability | December 19, 2026",
+  "speakers_seen": [
+    "Rick Carlisle",
+    "T.J. McConnell",
+    "Ivica Zubac"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:00",
+      "summary_phrase": "Rick Carlisle on signing Blake Wesley and team depth",
+      "names_mentioned": [
+        "Blake Wesley"
+      ],
+      "excerpt": "It's obvious we need depth at the guard position.",
+      "quote": "We signed Blake Wesley. He is joining us in LA. He was at the showcase, but we signed him and agreed to a deal before the first game of the showcase. It's obvious we need depth at the guard position.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 15,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Rick Carlisle confirms the Pacers have signed Blake Wesley to add depth at the guard position as the team heads to Los Angeles.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Blake Wesley"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Rick Carlisle announces the signing of Blake Wesley to provide depth at the guard position.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:23",
+      "summary_phrase": "Rick Carlisle on Tyrese Haliburton and Bennedict Mathurin injuries",
+      "names_mentioned": [
+        "Tyrese Haliburton",
+        "Bennedict Mathurin"
+      ],
+      "excerpt": "Bennedict Mathurin has a strained biceps tendon in his right arm or shoulder.",
+      "quote": "Tyrese Haliburton is in a situation for one. Second thing is Bennedict Mathurin has a strained biceps tendon in his right arm or shoulder, and he is going to be listed as questionable. He did not practice today. He is having trouble lifting the arm up and has a lot of difficulty shooting the ball.",
+      "verbatim_original_language": "",
+      "start_seconds": 23,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Bennedict Mathurin is questionable for the Pacers with a strained biceps tendon. Rick Carlisle notes Mathurin is having difficulty lifting his arm and shooting the ball.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyrese Haliburton",
+          "Bennedict Mathurin"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Rick Carlisle provides injury updates on Tyrese Haliburton and Bennedict Mathurin during his media availability.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rick Carlisle",
+      "timestamp": "01:08",
+      "summary_phrase": "Rick Carlisle on why the team signed Blake Wesley",
+      "names_mentioned": [
+        "Blake Wesley"
+      ],
+      "excerpt": "He is a hard-playing, high-energy, spirited guy that picks up full court.",
+      "quote": "Been watching him for a while. It's the profile of what we need. He is a hard-playing, high-energy, spirited guy that picks up full court, guards the ball, he busts over screens. He is a hard-playing dude, and we can't get enough of those kind of guys on our team.",
+      "verbatim_original_language": "",
+      "start_seconds": 68,
+      "end_seconds": 87,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Rick Carlisle on why the Pacers brought in Blake Wesley: He is a hard playing high energy spirited guy who picks up full court and busts over screens.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Blake Wesley"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle explains the specific playing style and energy that Blake Wesley brings to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rick Carlisle",
+      "timestamp": "03:05",
+      "summary_phrase": "Rick Carlisle on Brian Heiderscheit's expertise",
+      "names_mentioned": [
+        "Brian Heiderscheit"
+      ],
+      "excerpt": "He is devoted his career to the study of hamstrings and the muscle stuff in the legs.",
+      "quote": "Brian Heiderscheit is devoted his career to the study of hamstrings and the muscle stuff in the legs. He was actually in here last week for a day. He was here the day before the Golden State game. He is an absolute expert at this.",
+      "verbatim_original_language": "",
+      "start_seconds": 185,
+      "end_seconds": 202,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Rick Carlisle highlights the team's focus on injury prevention, noting that hamstring expert Brian Heiderscheit has been working with the Pacers.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Brian Heiderscheit"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle discusses the expertise of Brian Heiderscheit regarding muscle and hamstring injury research.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rick Carlisle",
+      "timestamp": "05:42",
+      "summary_phrase": "Rick Carlisle on the team's defensive progress",
+      "names_mentioned": [],
+      "excerpt": "We are a 1000th of a point from being 12th in the league in defense.",
+      "quote": "We are a 1000th of a point from being 12th in the league in defense. That's significant, and we just got to keep making the minor adjustments necessary to give ourselves a chance.",
+      "verbatim_original_language": "",
+      "start_seconds": 342,
+      "end_seconds": 355,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rick Carlisle says the Pacers are very close to being a top 12 defensive team in the league and just need to keep making minor adjustments.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle comments on the team's defensive progress and the need for minor adjustments.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "T.J. McConnell",
+      "timestamp": "07:45",
+      "summary_phrase": "T.J. McConnell on the team's mindset without Tyrese Haliburton",
+      "names_mentioned": [
+        "Tyrese Haliburton"
+      ],
+      "excerpt": "I said it maybe mentally as much as physically right now.",
+      "quote": "I was on the Pacers weekly this morning. Pat was asking me about adapting without Tyrese Haliburton. I said it maybe mentally as much as physically right now. As a veteran, you need to pick up everyone's spirits to just know you can get through this.",
+      "verbatim_original_language": "",
+      "start_seconds": 465,
+      "end_seconds": 483,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "TJ McConnell on navigating the Pacers season without Tyrese Haliburton: It is mentally as much as physically right now. As a veteran you need to pick up everyone's spirits.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Haliburton"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "T.J. McConnell discusses the team's mindset and the need to maintain spirits while playing without Tyrese Haliburton.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "T.J. McConnell",
+      "timestamp": "08:37",
+      "summary_phrase": "T.J. McConnell on the team's improved consistency",
+      "names_mentioned": [],
+      "excerpt": "I think we've done a better job of putting four quarters together.",
+      "quote": "In terms of when we didn't have them early, there was a quarter every game that we just lose it and throw up a dud. I think we've done a better job of putting four quarters together and that's what we need to do.",
+      "verbatim_original_language": "",
+      "start_seconds": 517,
+      "end_seconds": 534,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "TJ McConnell says the Pacers have improved their consistency by doing a better job of putting four quarters together instead of throwing up a dud in one quarter.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "T.J. McConnell reflects on the team's improved consistency in putting together four quarters of play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "T.J. McConnell",
+      "timestamp": "09:10",
+      "summary_phrase": "T.J. McConnell on the team's training staff",
+      "names_mentioned": [
+        "Josh"
+      ],
+      "excerpt": "Our training staff is amazing and they've done what's best for me.",
+      "quote": "Our training staff is amazing and they've done what's best for me and helped me get to this point. Especially Josh, he's been incredible and I credit him and our player development staff in getting my body prepared.",
+      "verbatim_original_language": "",
+      "start_seconds": 550,
+      "end_seconds": 565,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "TJ McConnell credits the Pacers training and player development staff for helping him get his body prepared to play.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "T.J. McConnell praises the Pacers training staff for their role in his physical preparation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "T.J. McConnell",
+      "timestamp": "09:28",
+      "summary_phrase": "T.J. McConnell on the importance of playing fast",
+      "names_mentioned": [
+        "Kelly"
+      ],
+      "excerpt": "It's important that we play fast on makes and misses.",
+      "quote": "It's important that we play fast on makes and misses. I think there's a chance for us to steal six, eight points on getting it out of the net and getting it out quick and getting it up to Kelly or someone to go make a play.",
+      "verbatim_original_language": "",
+      "start_seconds": 568,
+      "end_seconds": 586,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "TJ McConnell emphasizes the importance of playing fast on makes and misses to steal easy points in transition.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "IND"
+        ],
+        "topics": [],
+        "context": "T.J. McConnell explains the importance of playing at a fast pace to create scoring opportunities.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Ivica Zubac",
+      "timestamp": "13:09",
+      "summary_phrase": "Ivica Zubac on the upcoming game against the Clippers",
+      "names_mentioned": [],
+      "excerpt": "It's going to be a different kind of game playing a team that I spent a lot of time.",
+      "quote": "It's going to be a different kind of game playing a team that I spent a lot of time, a lot of games play for them. So it's going to be exciting.",
+      "verbatim_original_language": "",
+      "start_seconds": 789,
+      "end_seconds": 801,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ivica Zubac says it will be an exciting and different kind of game facing the Clippers, a team where he spent a lot of time.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Ivica Zubac shares his thoughts on playing against his former team, the Los Angeles Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Ivica Zubac",
+      "timestamp": "13:41",
+      "summary_phrase": "Ivica Zubac on his time in Los Angeles",
+      "names_mentioned": [
+        "GTA"
+      ],
+      "excerpt": "When I got drafted there, when I got there, all I could think of it's like GTA.",
+      "quote": "When I got drafted there, when I got there, all I could think of it's like GTA. A lot of GTA growing up, so it always from a day one it reminded me of that and it was good man. I still got a place there, I still got a lot of friends there.",
+      "verbatim_original_language": "",
+      "start_seconds": 821,
+      "end_seconds": 842,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 9,
+      "social_post": "Ivica Zubac on his first impressions of Los Angeles after being drafted: All I could think of is it is like GTA. It always reminded me of that from day one.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Ivica Zubac reflects on his early experiences and personal connections while living in Los Angeles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Ivica Zubac",
+      "timestamp": "14:33",
+      "summary_phrase": "Ivica Zubac on growing without Tyrese Haliburton",
+      "names_mentioned": [
+        "Tyrese Haliburton"
+      ],
+      "excerpt": "We had some reps without him now and I feel like we're in a better spot.",
+      "quote": "We had some reps without him now and I feel like we're in a better spot than the last time it happened. We kind of know we figured it out a bit how we can play without him, what we got to do to win games, how we got to play.",
+      "verbatim_original_language": "",
+      "start_seconds": 873,
+      "end_seconds": 893,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ivica Zubac feels the Pacers are in a better spot playing without Tyrese Haliburton now than they were earlier in the season: We kind of know we figured it out a bit.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Haliburton"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ivica Zubac discusses how the team has adjusted their play style to win games without Tyrese Haliburton.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "S5dETKH64LE",
+  "url": "https://www.youtube.com/watch?v=S5dETKH64LE",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-12-19T20:03:34Z",
+  "duration_seconds": 1092,
+  "processed_at": "2026-12-19T23:01:24Z",
+  "run_id": "2026-12-19T2300Z-20utc",
+  "is_one_off": false
+}

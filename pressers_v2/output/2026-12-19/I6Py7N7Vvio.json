@@ -1,0 +1,542 @@
+{
+  "video_title": "Rui Hachimura, Derrick Jones Jr., and Kris Dunn's First Media Availability as Denver Nuggets",
+  "speakers_seen": [
+    "Rui Hachimura",
+    "Derrick Jones Jr.",
+    "Kris Dunn"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rui Hachimura",
+      "timestamp": "00:00",
+      "summary_phrase": "Rui Hachimura on his mid-season transition to the Denver Nuggets",
+      "names_mentioned": [],
+      "excerpt": "It is part of the business. I am happy to be this organization.",
+      "quote": "It is a different, of course. It was from nowhere, middle of the season. It is different for me, it never happened to me. But it is part of the business. I am happy to be this organization, especially against Denver a lot of times this past two, three years, so I know what kind of team it is. I am excited to be here.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Rui Hachimura on his mid-season trade to Denver: It is a different, of course. It was from nowhere, middle of the season. It is different for me, it never happened to me. But it is part of the business.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Rui Hachimura discusses his mid-season trade to the Denver Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rui Hachimura",
+      "timestamp": "00:25",
+      "summary_phrase": "Rui Hachimura on his role and observing Aaron Gordon",
+      "names_mentioned": [
+        "Aaron Gordon"
+      ],
+      "excerpt": "I am trying to watch all those films, what he has done here.",
+      "quote": "I know you guys love Aaron Gordon here. I know Aaron Gordon a little bit, so his role, how he is kind of powerful, he is in the dunkers, he was shooting good the past year. I am trying to watch all those films, what he has done here. I think that is going to be really big for me to kind of see and watch what he has done here.",
+      "text_blocks": [],
+      "start_seconds": 25,
+      "end_seconds": 52,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Rui Hachimura says he is studying film of Aaron Gordon to understand his new role in Denver: I am trying to watch all those films, what he has done here. I think that is going to be really big for me.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Rui Hachimura explains he is studying film of Aaron Gordon to understand his new role.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rui Hachimura",
+      "timestamp": "01:11",
+      "summary_phrase": "Rui Hachimura on his history guarding Nikola Jokic",
+      "names_mentioned": [
+        "Nikola Jokic",
+        "Jamal Murray"
+      ],
+      "excerpt": "I was guarding him a lot, so I lost 10 pounds in the series.",
+      "quote": "I was guarding Nikola Jokic a lot. I remember that. Just hustling, pushing him the whole game. I remember that. After the series, I could not do anything for a whole week. That is the funny story. Nikola Jokic, he is going to get a lot of attention. Jamal Murray, he is going to get a lot of attention. That is going to be good for me to be as part of shooters.",
+      "text_blocks": [],
+      "start_seconds": 71,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 8,
+      "social_post": "Rui Hachimura on the physical toll of guarding Nikola Jokic: After the series, I could not do anything for a whole week. That is the funny story.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic",
+          "Jamal Murray"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Rui Hachimura reflects on his past experiences guarding Nikola Jokic and playing against the Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rui Hachimura",
+      "timestamp": "01:42",
+      "summary_phrase": "Rui Hachimura on his rebounding improvement with the Clippers",
+      "names_mentioned": [
+        "LeBron James",
+        "Anthony Davis",
+        "Luka Doncic"
+      ],
+      "excerpt": "I played with LeBron James, Anthony Davis, Luka Doncic, all these guys like to rebound.",
+      "quote": "I have been around with a lot of guys that like to rebound. I played with LeBron James, Anthony Davis, Luka Doncic, all these guys like to rebound. I just like more opportunities. This year I had to do it. That is why with the Clippers I was getting more rebounds. I want to keep continue that. With this group, I need to rebound still.",
+      "text_blocks": [],
+      "start_seconds": 102,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rui Hachimura on his rebounding growth: I played with LeBron James, Anthony Davis, Luka Doncic, all these guys like to rebound. I just like more opportunities. This year I had to do it.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LeBron James",
+          "Anthony Davis",
+          "Luka Doncic"
+        ],
+        "teams": [
+          "DEN",
+          "LAL",
+          "DAL",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Rui Hachimura discusses his rebounding development after playing with several star players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rui Hachimura",
+      "timestamp": "04:35",
+      "summary_phrase": "Rui Hachimura on being traded to the Denver Nuggets",
+      "names_mentioned": [],
+      "excerpt": "I just got grabbed by the GM from the Clippers and they said you are just going to stay.",
+      "quote": "I did not know anything. Literally, I just got grabbed by the GM from the Clippers and they said you are just going to stay here tonight because they traded us. That is all we have. We did not have any details, nothing. After I talked to my agent, they explained me everything.",
+      "text_blocks": [],
+      "start_seconds": 275,
+      "end_seconds": 295,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Rui Hachimura on the suddenness of his trade: I did not know anything. Literally, I just got grabbed by the GM from the Clippers and they said you are just going to stay here tonight because they traded us.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "LAC"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Rui Hachimura describes the sudden nature of being traded from the Clippers to the Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Derrick Jones Jr.",
+      "timestamp": "07:40",
+      "summary_phrase": "Derrick Jones Jr. on building chemistry with new teammates",
+      "names_mentioned": [],
+      "excerpt": "It is not like I don't know anybody on the team. I know everybody that is here.",
+      "quote": "It is good. Just already having some familiar faces coming in here with you. But this league is, everybody knows everybody. So it is not like I don't know anybody on the team. I know everybody that is here. We just don't have a personal relationship yet. So this is that time for us to build that relationship and get better with them.",
+      "text_blocks": [],
+      "start_seconds": 460,
+      "end_seconds": 484,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Derrick Jones Jr. on joining the Nuggets: This league is, everybody knows everybody. So it is not like I do not know anybody on the team. We just do not have a personal relationship yet.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Derrick Jones Jr. talks about building chemistry with his new teammates in Denver.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Derrick Jones Jr.",
+      "timestamp": "08:39",
+      "summary_phrase": "Derrick Jones Jr. on the most misunderstood part of his game",
+      "names_mentioned": [],
+      "excerpt": "I would say probably my offensive part. I worked hard for this my 11th season now.",
+      "quote": "I would say probably my offensive part. I worked hard for this my 11th season now. I just feel like my game right now is just at a part where I am real confident in everything that I do on the floor.",
+      "text_blocks": [],
+      "start_seconds": 519,
+      "end_seconds": 535,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Derrick Jones Jr. on his offensive development in his 11th season: I just feel like my game right now is just at a part where I am real confident in everything that I do on the floor.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Derrick Jones Jr. comments on his offensive game and confidence in his 11th season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Derrick Jones Jr.",
+      "timestamp": "09:20",
+      "summary_phrase": "Derrick Jones Jr. on playing against Nikola Jokic and Jamal Murray",
+      "names_mentioned": [
+        "Nikola Jokic",
+        "Jamal Murray"
+      ],
+      "excerpt": "Once they get the games slow down, get to their two-man game, that's one of the actions.",
+      "quote": "It is tough. Once they get the games slow down, get to their two-man game, that is one of the actions that is darn near impossible to stop. You got Nikola Jokic in the pocket, he gets his floater which is automatic. Jamal Murray get any type of daylight, it is going up. I believe it is going in. It was always tough going against it. Now I am just happy I am on the other side. I am right here with them now.",
+      "text_blocks": [],
+      "start_seconds": 560,
+      "end_seconds": 592,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Derrick Jones Jr. on the Jokic-Murray two-man game: That is one of the actions that is darn near impossible to stop. I am just happy I am on the other side. I am right here with them now.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic",
+          "Jamal Murray"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Derrick Jones Jr. discusses the difficulty of defending the two-man game of Nikola Jokic and Jamal Murray.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Derrick Jones Jr.",
+      "timestamp": "10:45",
+      "summary_phrase": "Derrick Jones Jr. on his defensive focus",
+      "names_mentioned": [
+        "Jamal Murray",
+        "Nikola Jokic"
+      ],
+      "excerpt": "Obviously on the defensive end, that is where I hang my hat on.",
+      "quote": "Obviously on the defensive end, that is where I hang my hat on. But offensively, I feel like just hitting open shots, just cutting to the basket, getting, just putting pressure on the rim as much as I can, and just being able to get Jamal Murray open shots and get Nikola Jokic his pocket, and just play free ball.",
+      "text_blocks": [],
+      "start_seconds": 645,
+      "end_seconds": 668,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Derrick Jones Jr. on his role in Denver: Obviously on the defensive end, that is where I hang my hat on. But offensively, I feel like just hitting open shots, just cutting to the basket.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jamal Murray",
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Derrick Jones Jr. outlines his expected role and defensive focus with the Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Derrick Jones Jr.",
+      "timestamp": "13:40",
+      "summary_phrase": "Derrick Jones Jr. on the personalities of Chris Dunn and Rui Hachimura",
+      "names_mentioned": [
+        "Chris Dunn",
+        "Rui Hachimura"
+      ],
+      "excerpt": "Chris is obnoxiously loud. He don't stop talking. That is my guy, that is my brother.",
+      "quote": "Chris Dunn is obnoxiously loud. He don't stop talking. That is my guy, that is my brother. One thing is, he keep talking, but it is all good energy, always good energy. And Rui Hachimura is quiet. He is not as quiet as he seems, but like he makes it seem like he don't like to talk, he don't like to be doing anything. But you can catch Rui on one of those days he won't be quiet. So both of them, they both some chatterboxes at times. So that is one thing you will learn about them.",
+      "text_blocks": [],
+      "start_seconds": 820,
+      "end_seconds": 858,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "Derrick Jones Jr. on his new teammates: Chris Dunn is obnoxiously loud. He does not stop talking. And Rui Hachimura is quiet. He makes it seem like he does not like to talk, but you can catch Rui on one of those days.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kris Dunn",
+          "Rui Hachimura"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Derrick Jones Jr. shares his impressions of the personalities of new teammates Kris Dunn and Rui Hachimura.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Kris Dunn",
+      "timestamp": "16:25",
+      "summary_phrase": "Kris Dunn on the chaotic nature of being traded",
+      "names_mentioned": [],
+      "excerpt": "It has been crazy. Moving from one place to another.",
+      "quote": "It has been crazy. Moving from one place to another. I still got all my clothes back at LA. The lucky thing is we go back there, so I can kind of pack up a little bit. But coming to a new organization, trying to figure out everybody, build some chemistry with my teammates. A lot of people hitting me up and just trying to get everybody's names down and stuff, it has been crazy.",
+      "text_blocks": [],
+      "start_seconds": 985,
+      "end_seconds": 1014,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kris Dunn on the logistics of his trade: It has been crazy. Moving from one place to another. I still got all my clothes back at LA. The lucky thing is we go back there, so I can kind of pack up a little bit.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "LAC"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Kris Dunn describes the chaotic experience of being traded and moving to a new organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Kris Dunn",
+      "timestamp": "17:03",
+      "summary_phrase": "Kris Dunn on his excitement to play with the Nuggets core",
+      "names_mentioned": [
+        "Nikola Jokic",
+        "Jamal Murray"
+      ],
+      "excerpt": "Especially Nikola Jokic, Jamal Murray, the guys that have been here since the start of it.",
+      "quote": "Really all of them honestly. Especially Nikola Jokic, Jamal Murray, the guys that have been here since the start of it. When we play against them, that is how they run it. Me, Derrick Jones Jr., Rui Hachimura, we trying to come in and try to help that, keep running well.",
+      "text_blocks": [],
+      "start_seconds": 1023,
+      "end_seconds": 1043,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kris Dunn on joining the Nuggets core: Especially Nikola Jokic, Jamal Murray, the guys that have been here since the start of it. Me, Derrick Jones Jr., Rui Hachimura, we trying to come in and try to help that.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic",
+          "Jamal Murray"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kris Dunn expresses excitement about playing with the core players of the Denver Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Kris Dunn",
+      "timestamp": "18:06",
+      "summary_phrase": "Kris Dunn on the process of learning to play with Nikola Jokic",
+      "names_mentioned": [
+        "Nikola Jokic"
+      ],
+      "excerpt": "It is an exciting process, honestly. Anybody that comes in, they should be excited.",
+      "quote": "It is an exciting process, honestly. Anybody that comes in, they should be excited. Nikola Jokic is unselfish, he pass the ball very well. He is a dynamic player on the offensive end. He got great hands defensively. He likes to run in transition. I mean, you got to be excited.",
+      "text_blocks": [],
+      "start_seconds": 1086,
+      "end_seconds": 1106,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kris Dunn on playing with Nikola Jokic: It is an exciting process. Nikola Jokic is unselfish, he pass the ball very well. He is a dynamic player on the offensive end. You got to be excited.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kris Dunn discusses the process of learning to play alongside Nikola Jokic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Kris Dunn",
+      "timestamp": "19:04",
+      "summary_phrase": "Kris Dunn on the fast-paced nature of the trade",
+      "names_mentioned": [
+        "Derrick Jones Jr.",
+        "Rui Hachimura"
+      ],
+      "excerpt": "We did single fly. I ain't see that one before. I woke up at 5:30 in the morning.",
+      "quote": "We did single fly. I ain't see that one before. I woke up at 5:30 in the morning. Derrick Jones Jr. was at 6:30 and I don't know when Rui Hachimura came in. But it was definitely fast-paced. I mean, I only got two hours of sleep that night.",
+      "text_blocks": [],
+      "start_seconds": 1144,
+      "end_seconds": 1163,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Kris Dunn on the trade deadline chaos: I woke up at 5:30 in the morning. It was definitely fast-paced. I mean, I only got two hours of sleep that night.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Derrick Jones Jr.",
+          "Rui Hachimura"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Kris Dunn details the fast-paced timeline of the trade process for himself and his new teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Kris Dunn",
+      "timestamp": "20:27",
+      "summary_phrase": "Kris Dunn on his leadership style",
+      "names_mentioned": [],
+      "excerpt": "I don't know how much of a vocal leader I was. I like to bring high energy.",
+      "quote": "I don't know how much of a vocal leader I was. I like to play around, I like to bring high energy. But I always tell people I am an action leader, honestly. I like to go out there and play my game and have fun when I am out there. I think when they mean vocal leader, I just come out with positive energy. I don't ever get too down on myself and I don't let my teammates get down.",
+      "text_blocks": [],
+      "start_seconds": 1227,
+      "end_seconds": 1258,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kris Dunn on his leadership style: I always tell people I am an action leader, honestly. I like to go out there and play my game and have fun when I am out there.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Kris Dunn explains his leadership style as an action-oriented player who brings positive energy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Kris Dunn",
+      "timestamp": "22:42",
+      "summary_phrase": "Kris Dunn on his role as an offensive outlet",
+      "names_mentioned": [],
+      "excerpt": "I just try to make plays. Somebody outlet it to me, I try to get in the paint.",
+      "quote": "I just try to make plays. Somebody outlet it to me, I try to get in the paint. Not necessarily go score for me. If it is open, I will take the shot. Trying to get others. I think about hitting the paint creates a lot of different offense for the team, so I just try to do that.",
+      "text_blocks": [],
+      "start_seconds": 1362,
+      "end_seconds": 1385,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kris Dunn on his offensive role: I just try to make plays. Somebody outlet it to me, I try to get in the paint. I think about hitting the paint creates a lot of different offense for the team.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Kris Dunn describes his role as an offensive playmaker and his approach to attacking the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "I6Py7N7Vvio",
+  "url": "https://www.youtube.com/watch?v=I6Py7N7Vvio",
+  "channel_team": "Denver Nuggets",
+  "published": "2026-12-19T20:11:02Z",
+  "duration_seconds": 1400,
+  "processed_at": "2026-12-19T23:01:20Z",
+  "run_id": "2026-12-19T2300Z-20utc",
+  "is_one_off": false
+}

@@ -1,0 +1,153 @@
+{
+  "video_title": "Cooper Flagg on His First NBA Triple-Double and Sixers Traps | Mavericks Postgame",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Cooper Flagg"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cooper Flagg",
+      "timestamp": "00:08",
+      "summary_phrase": "Cooper Flagg on managing defensive traps and learning from turnovers",
+      "names_mentioned": [],
+      "excerpt": "It will be actually really good for me to learn from this, watch the film and see the errors.",
+      "quote": "I think it started with me. Obviously they were trapping from the start of the game. I haven't seen a lot of that to that extent. Obviously I've been doubled a little bit, but it will be actually really good for me to learn from this, watch the film and see the errors I can grow in that. As a team we will be able to learn from it, and the more the teams do that, we will be able to counteract it a little bit better and I will clean up a lot of the turnovers.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on facing defensive traps for the first time: I have not seen a lot of that to that extent. It will be really good for me to learn from this, watch the film and see the errors I can grow in.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg discusses his performance and his team's struggles against defensive traps during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cooper Flagg",
+      "timestamp": "00:46",
+      "summary_phrase": "Cooper Flagg on the versatility of teammate Santi Aldama",
+      "names_mentioned": [
+        "Santi Aldama"
+      ],
+      "excerpt": "He's so versatile, floaters, threes, defense, rebounding, he does all the little stuff.",
+      "quote": "It was great. That's just Santi. He's so versatile, floaters, threes, defense, rebounding, he does all the little stuff and he's such a smart player. It's fun to play with and he makes everybody's life easier.",
+      "text_blocks": [],
+      "start_seconds": 46,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on Santi Aldama: He is so versatile, floaters, threes, defense, rebounding, he does all the little stuff and he is such a smart player. It is fun to play with and he makes everybody life easier.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Santi Aldama"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cooper Flagg praises the versatility and basketball IQ of his teammate Santi Aldama after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cooper Flagg",
+      "timestamp": "01:49",
+      "summary_phrase": "Cooper Flagg on LeBron James's commitment to making the right play",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "That's something he does at the highest level and he's done that for 20 years.",
+      "quote": "That's something he does at the highest level and he's done that for 20 years, just making the right play every single play and makes the game easier for everyone around him. That's why he's one of the greatest, if not the greatest of all time, and it's something that a lot of kids can learn from.",
+      "text_blocks": [],
+      "start_seconds": 109,
+      "end_seconds": 131,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Cooper Flagg on LeBron James: He has done that for 20 years, just making the right play every single play and makes the game easier for everyone around him. That is why he is one of the greatest, if not the greatest of all time.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LeBron James"
+        ],
+        "teams": [
+          "DAL",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg reflects on the playmaking ability and career longevity of LeBron James.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cooper Flagg",
+      "timestamp": "02:56",
+      "summary_phrase": "Cooper Flagg on the energy and consistency of Moussa Diabate",
+      "names_mentioned": [
+        "Moussa Diabate"
+      ],
+      "excerpt": "Moussa was great all night, his energy stayed ready, he's been really consistent with his work.",
+      "quote": "Moussa was great all night. His energy stayed ready, he's been really consistent with his work and I thought it showed tonight just with his energy and his approachness on the glass, keeping the ball alive, making plays, protecting the rim, catching lobs. It was really good for Moussa to get his opportunity and make the most out of it.",
+      "text_blocks": [],
+      "start_seconds": 176,
+      "end_seconds": 198,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cooper Flagg praises Moussa Diabate for his energy and consistency: His energy stayed ready, he has been really consistent with his work and I thought it showed tonight just with his energy and his approachness on the glass.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Moussa Diabate"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cooper Flagg commends the energy and performance of Moussa Diabate after he received an opportunity to play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "XVAO1D6S__k",
+  "url": "https://www.youtube.com/watch?v=XVAO1D6S__k",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-19T22:49:24Z",
+  "duration_seconds": 198,
+  "processed_at": "2026-12-19T23:00:52Z",
+  "run_id": "2026-12-19T2300Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
