@@ -1,0 +1,189 @@
+{
+  "video_title": "Mike Woodson lauds Precious Achiuwa after Kings’ win vs. Pelicans | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:00",
+      "summary_phrase": "Mike Woodson praises Precious Achiuwa's impact on the game's tone",
+      "names_mentioned": [
+        "Precious Achiuwa"
+      ],
+      "excerpt": "I thought Precious set the tone at the beginning of the game and was just solid all the way.",
+      "quote": "It was solid from the beginning to the end. They made their runs when they had to, but we answered the runs. I thought Precious set the tone at the beginning of the game and was just solid all the way through. It's probably the best game we played this season so far as a team. We finally found some offense and our defense was really good throughout the whole 48-minute ballgame.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mike Woodson says the win over the Pelicans was the best game the team has played so far this season, noting that Precious Achiuwa set the tone from the start.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Precious Achiuwa"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mike Woodson praises Precious Achiuwa for setting the tone during the Sacramento Kings win against the New Orleans Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:36",
+      "summary_phrase": "Mike Woodson on Zach LaVine's shot-making and team effort",
+      "names_mentioned": [
+        "Zach LaVine"
+      ],
+      "excerpt": "He made shots which he's supposed to. That's what we pay him to do.",
+      "quote": "He made shots which he's supposed to. That's what we pay him to do. He's got to make shots. But I just thought it's not just Zach, it was just a total team effort. Our bench was really good again tonight. We rebounded the ball well with them. Zion's a load, man.",
+      "verbatim_original_language": "",
+      "start_seconds": 36,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Mike Woodson on Zach LaVine scoring: He made shots which he is supposed to. That is what we pay him to do.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach LaVine",
+          "Zion Williamson"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mike Woodson discusses Zach LaVine's scoring performance and the challenge of defending Zion Williamson after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:04",
+      "summary_phrase": "Mike Woodson critiques defensive switches against Michael Porter Jr.",
+      "names_mentioned": [
+        "Michael Porter Jr."
+      ],
+      "excerpt": "We had some miscues on some of our switching that allowed him to make shots.",
+      "quote": "Porter, he had his way at home. I thought we did a better job with him. We had some miscues on some of our switching that allowed him to make shots. You can't give him that much room at all because he'll make you pay, and he did tonight. But for the most part, again, we were solid all the way throughout the ballgame on both sides of the ball.",
+      "verbatim_original_language": "",
+      "start_seconds": 64,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson on defensive miscues against Michael Porter Jr: You cannot give him that much room at all because he will make you pay.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Michael Porter Jr."
+        ],
+        "teams": [
+          "SAC",
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson critiques his team's defensive switching strategy when guarding Michael Porter Jr.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:06",
+      "summary_phrase": "Mike Woodson evaluates Domantas Sabonis's 22-point, 18-rebound performance",
+      "names_mentioned": [
+        "Domantas Sabonis"
+      ],
+      "excerpt": "When you look at the stat sheet, he's got 22 and 18 rebounds. That's a solid night.",
+      "quote": "When you look at the stat sheet, he's got 22 and 18 rebounds. That's a solid night. And we can get that most nights, we'll put ourselves in position to win. So this is one game on the trip. We got a big game coming up against Miami who played extremely well at our place and beat us. So we'll go and practice tomorrow and regroup and see what we made of.",
+      "verbatim_original_language": "",
+      "start_seconds": 126,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mike Woodson on Domantas Sabonis after a 22 point and 18 rebound night: When you look at the stat sheet, that is a solid night. If we can get that most nights, we will put ourselves in position to win.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Domantas Sabonis"
+        ],
+        "teams": [
+          "SAC",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Mike Woodson evaluates Domantas Sabonis's performance and looks ahead to the next game against the Miami Heat.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:35",
+      "summary_phrase": "Mike Woodson reflects on the team's recent defensive consistency",
+      "names_mentioned": [],
+      "excerpt": "Our defense has not been that bad here in the last four, five games.",
+      "quote": "Our defense has not been that bad here in the last four, five games. We just have had lapses, may it be three, four, five minutes, a quarter, that that kind of puts us behind. And I thought tonight our defense was solid all the way through. Even when they made runs, we countered it with our run, our runs, and then we got stops and we rebounded the ball when we had to.",
+      "verbatim_original_language": "",
+      "start_seconds": 155,
+      "end_seconds": 183,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson says the team defense has been solid over the last few games, noting that they have finally been able to counter opponent runs with stops and rebounding.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson reflects on the defensive consistency of the Sacramento Kings over their recent stretch of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "qgq_9CbeLxs",
+  "url": "https://www.youtube.com/watch?v=qgq_9CbeLxs",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-19T05:13:23Z",
+  "duration_seconds": 188,
+  "processed_at": "2026-12-19T06:25:22Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,195 @@
+{
+  "video_title": "Tuomas Iisalo Press Conference | Grizzlies vs. Rockets",
+  "speakers_seen": [
+    "Tuomas Iisalo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "00:19",
+      "summary_phrase": "Tuomas Iisalo on poor team performance against Houston",
+      "names_mentioned": [],
+      "excerpt": "I don't think we played particularly well on either end of the floor.",
+      "quote": "I don't think we played particularly well on either end of the floor. Defensively, we gave up a ton of leak-outs, open shots. Good lesson for us. If we don't show in body and mind, this will be the result. We've had a great week so far and guys have worked very hard. It's the NBA, it's 82 games. Sometimes this happens, we just got to bounce back.",
+      "text_blocks": [],
+      "start_seconds": 19,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo on the Grizzlies loss to the Rockets: If we do not show up in body and mind this will be the result. We just have to bounce back.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo reflects on his team's poor overall performance and lack of defensive focus during the loss to the Houston Rockets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "01:03",
+      "summary_phrase": "Tuomas Iisalo on Houston's physicality and presence",
+      "names_mentioned": [],
+      "excerpt": "It's not just outworking. I thought they had, they were more present.",
+      "quote": "It's not just outworking. I thought they had, they were more present. They were more present. They got to the loose balls faster, were able to still recover even in situations where it seemed like now we're going to score. They still made that extra effort and we've earned that. We've earned that respect from the opponents by the way that we played and this also will make us stronger. But it's also a reminder that as soon as we start, as soon as we stop doing the things that brought us here, the results will change very fast.",
+      "text_blocks": [],
+      "start_seconds": 63,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo says the Rockets were more present and earned their respect tonight. He notes that as soon as the team stops doing the things that brought them success the results will change very fast.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo explains that the Houston Rockets outworked his team and maintained a higher level of presence throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "01:52",
+      "summary_phrase": "Tuomas Iisalo on Houston's length and transition scoring",
+      "names_mentioned": [],
+      "excerpt": "It increased their shot quality a lot. They had a bunch of run-outs where they then scored.",
+      "quote": "It increased their shot quality a lot. They had a bunch of run-outs where they then scored easy baskets. So it's not just the fact that we couldn't get to our spots on certain occasions, but also they were able to then turn it into a transition bucket going the other way and then we're again going against a set defense. Even though it was, let's say, offensively difficult, especially the first quarter, looking during the game, actually our shooting percentages, relatively good, true shooting around 60. But the turnovers, 20% of the time, if you turn it over every fifth possession compared to theirs every tenth possession, it's going to be a hard game.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo breaks down the turnover disparity against Houston: If you turn it over every fifth possession compared to their every tenth it is going to be a hard game.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo discusses how turnovers and transition opportunities for the Houston Rockets negatively impacted his team's offensive efficiency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "03:32",
+      "summary_phrase": "Tuomas Iisalo on Houston forcing self-creation looks",
+      "names_mentioned": [],
+      "excerpt": "They switched a lot and we didn't really read the situations very well.",
+      "quote": "They switched a lot and we didn't really read the situations very well and it caused us to have that, let's say, paralysis by analysis. That look like it, that we are trying to find the solution, but it's something new, so now we are in search mode instead of action mode and that kind of crept into both ends. Second quarter on, their usual style, they're one of two teams in the league that really limit helps overall. So the quality of the, let's say, two-on-two playing the pick-and-rolls, you have to have very high quality for them to involve that third player, which they did from the beginning of the game in trying to, let's say, scram switch or triple switch those actions after cross-matching. We didn't move the ball well enough or punish that early enough and then it caused some indecision on our part and that slowed it down and then it leads to possessions where the ball handler dribbles a lot.",
+      "text_blocks": [],
+      "start_seconds": 212,
+      "end_seconds": 276,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo on the Grizzlies offensive struggles against the Rockets switch heavy defense: We did not read the situations very well and it caused us to have that paralysis by analysis.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "HOU"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tuomas Iisalo analyzes how the defensive switching schemes employed by the Houston Rockets caused his players to struggle with decision-making.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "04:54",
+      "summary_phrase": "Tuomas Iisalo on maintaining performance level after a loss",
+      "names_mentioned": [],
+      "excerpt": "We've had a great week, beating two extremely tough teams, losing to one of them.",
+      "quote": "We went through tomorrow's program and the fact that every day that we come into the building, we're looking to get better, whether it's in a practice environment or individual environment or recovery day. Every day we're looking to make headway. That's also for tomorrow. We've had not a good week, like you said, but a great week. We've had a great week, beating two extremely tough teams, losing to one of them. And I know that, let's say the expectations from the outside, you know, they grow as you start winning those games and suddenly, suddenly what, you know, going into this week, if I would have asked you gentlemen, for example, what constitutes a very good week, I would have figured that you guys would have said probably two out of three games would be a really good achievement right here. But now it feels different because this is the last game and because the expectations were so high because our level also in the past two games has been high.",
+      "text_blocks": [],
+      "start_seconds": 294,
+      "end_seconds": 361,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo on managing expectations: I know the expectations from the outside grow as you start winning games. If I asked you before the week if two out of three wins was a good achievement you would have said yes.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo addresses the team's recent performance and how external expectations have shifted following a week of high-level play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "07:02",
+      "summary_phrase": "Tuomas Iisalo on turning frustration into productive work",
+      "names_mentioned": [],
+      "excerpt": "If you can turn it into work and into productive work, you can use that.",
+      "quote": "I do remember the same feeling of frustration after the game, which is not a very fruitful emotion to have. But you, if you can turn it into work and into productive work, you can use that, you know, whether it's short or long-term. You can use those disappointments or frustration into something, into something positive, which is to take away, okay, we've talked about it in this room too about, okay, so this worked against us today, good, let's figure it out because that the fact that it hurts, okay, let's turn that into work and let's figure it out what it was exactly that we need to do better, do it better and try to avoid losing a game in the same way. So have one one less way of losing the game. Today was very all-encompassing. We had lost the finishing game, lost the presence of mind game and also got out-competed physically, so there's a there's a lot of levels we can be we can be better at, but there's no there's no recipe, if you're asking for that, you know.",
+      "text_blocks": [],
+      "start_seconds": 422,
+      "end_seconds": 493,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo on dealing with a tough loss: Frustration is not a very fruitful emotion to have. If you can turn it into productive work you can use those disappointments into something positive.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo discusses the importance of channeling the frustration from a multi-faceted loss into productive work for future improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "grhWItevHKI",
+  "url": "https://www.youtube.com/watch?v=grhWItevHKI",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-19T03:55:53Z",
+  "duration_seconds": 523,
+  "processed_at": "2026-12-19T06:26:59Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

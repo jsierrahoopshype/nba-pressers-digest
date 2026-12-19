@@ -1,0 +1,283 @@
+{
+  "video_title": "Lakers vs Wolves | Postgame Interviews x Highlights: December 18, 2026",
+  "speakers_seen": [
+    "JJ Redick",
+    "Adou Thiero",
+    "Luka Doncic",
+    "Austin Reaves",
+    "Collin Sexton"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "JJ Redick",
+      "timestamp": "00:13",
+      "summary_phrase": "JJ Redick on the Lakers' early game lack of organization",
+      "names_mentioned": [],
+      "excerpt": "We had 14 of those possessions in the first quarter alone, and then we had a bunch to start the second quarter.",
+      "quote": "Certainly showed some resiliency. I thought tonight, the start of the game was a little Monstar-esque for our guys. To give you guys some context of that, there is roughly 100 possessions in a game for the season. We have like an 85% unorganized rate. So, roughly 15 possessions we are going to be unorganized. That is spacing, screening, coming out of an ATO, not running the right play, calling a set, not running our set correctly. Those things happen, you are never going to be perfect with that. We had 14 of those possessions in the first quarter alone, and then we had a bunch to start the second quarter. Called that timeout with 3:45 to go, from that moment on we just put on an offensive clinic.",
+      "verbatim_original_language": "",
+      "start_seconds": 13,
+      "end_seconds": 63,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "JJ Redick on the Lakers' rough start against the Wolves: The first quarter was a little Monstar-esque. We had 14 unorganized possessions in the first quarter alone, but from the timeout on we just put on an offensive clinic.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick explains the Lakers' lack of offensive organization during the first half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "03:38",
+      "summary_phrase": "JJ Redick on Adou Thiero's development and defensive versatility",
+      "names_mentioned": [
+        "Adou Thiero"
+      ],
+      "excerpt": "He has spent a lot of time with our coaching staff, making sure that he knows that position.",
+      "quote": "Typically when we have him out there, they guard him with X5. He has spent a lot of time with our coaching staff, making sure that he knows that position. He never played five in his life. Whether that is the on-ball stuff, the off-ball stuff, some of the stuff that does not involve the five men, just knowing where to be and all that stuff, that is a real challenge. He has worked really hard. Zach and I talked to him before every game just to go through what the packaging will be for that night and making sure he knows some of the set plays. He really helped us be organized.",
+      "verbatim_original_language": "",
+      "start_seconds": 218,
+      "end_seconds": 261,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JJ Redick praises Adou Thiero for his defensive versatility: He never played five in his life, but he has worked really hard to learn the position and he really helped us be organized tonight.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Adou Thiero"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick discusses the development of Adou Thiero and his adjustment to playing the center position.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Adou Thiero",
+      "timestamp": "08:14",
+      "summary_phrase": "Adou Thiero on his role as a spark off the bench",
+      "names_mentioned": [],
+      "excerpt": "They just tell me, be a spark coming off the bench. Just trying to bring the team energy.",
+      "quote": "They just tell me, be a spark coming off the bench. Just trying to bring the team energy, and that is just what I am trying to do. Just trying to fit in. We are a winning team, a contending team, so just trying to get in where I fit in right now.",
+      "verbatim_original_language": "",
+      "start_seconds": 494,
+      "end_seconds": 514,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Adou Thiero on his role with the Lakers: They just tell me to be a spark coming off the bench. We are a contending team, so I am just trying to get in where I fit in right now.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Adou Thiero describes his mindset and role as an energy player coming off the bench for the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Luka Doncic",
+      "timestamp": "11:50",
+      "summary_phrase": "Luka Doncic on the chemistry between him and Austin Reaves",
+      "names_mentioned": [
+        "Austin Reaves"
+      ],
+      "excerpt": "We both just feed off each other. We bring a lot of intention.",
+      "quote": "We both just feed off each other. We bring a lot of intention, and sometimes we just feed off each other. But AR has been playing amazing, so that really helps my rhythm too.",
+      "verbatim_original_language": "",
+      "start_seconds": 710,
+      "end_seconds": 723,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Luka Doncic on playing with Austin Reaves: We both just feed off each other. AR has been playing amazing, so that really helps my rhythm too.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Austin Reaves"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Luka Doncic discusses the chemistry and rhythm he shares with teammate Austin Reaves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Luka Doncic",
+      "timestamp": "13:38",
+      "summary_phrase": "Luka Doncic on Austin Reaves' defensive impact",
+      "names_mentioned": [
+        "Austin Reaves"
+      ],
+      "excerpt": "He was very impactful on the defensive end, and he just has to keep going like this.",
+      "quote": "I think he is obviously a freak athlete, but the things he does on the court helps us a lot. I told him many times today that he did an amazing job. He scored 11 points, which is very, very good, and he was very impactful on the defensive end, and he just has to keep going like this, and we are very excited to play with him.",
+      "verbatim_original_language": "",
+      "start_seconds": 818,
+      "end_seconds": 844,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Luka Doncic on Austin Reaves: He is obviously a freak athlete. He was very impactful on the defensive end tonight, and we are very excited to play with him.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Austin Reaves"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Luka Doncic praises the defensive impact and overall performance of Austin Reaves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Austin Reaves",
+      "timestamp": "16:17",
+      "summary_phrase": "Austin Reaves on his chemistry with Luka Doncic",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "A good player makes me a good player, and it is fun to play alongside him.",
+      "quote": "A good player makes me a good player, and it is fun to play alongside him.",
+      "verbatim_original_language": "",
+      "start_seconds": 977,
+      "end_seconds": 983,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Austin Reaves on his chemistry with Luka Doncic: A good player makes me a good player, and it is fun to play alongside him.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Austin Reaves comments on the experience of playing alongside Luka Doncic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Collin Sexton",
+      "timestamp": "18:20",
+      "summary_phrase": "Collin Sexton on his role and confidence in the Lakers' offense",
+      "names_mentioned": [
+        "JJ Redick"
+      ],
+      "excerpt": "At the end of the day, just try to impact winning as much as possible.",
+      "quote": "For me, just a lot of confidence. At the end of the day, just try to impact winning as much as possible, and I felt like I did that down the stretch. There are some things that do not always show up in the stat sheet, but at least one thing that JJ wants me to make sure is get the team organized and get a good shot, get a good possession each time down, and I felt like I did that pretty well tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 1100,
+      "end_seconds": 1133,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Collin Sexton on his focus for the Lakers: JJ wants me to make sure I get the team organized and get a good shot each time down, and I felt like I did that pretty well tonight.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "JJ Redick"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Collin Sexton discusses his role in executing the offensive sets requested by JJ Redick.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Collin Sexton",
+      "timestamp": "19:37",
+      "summary_phrase": "Collin Sexton on the team's ability to correct mistakes",
+      "names_mentioned": [],
+      "excerpt": "Today was a big learning day and we were able to go and perform.",
+      "quote": "Everyone was just playing their role. Even last game down the stretch we had to clean up some things, and I felt like today was a big learning day and we were able to go and perform. It felt like a playoff game where you play again in the same city, so we had to really lock in and clean some things up, and I felt like down the stretch we continued to make little mistakes, but it was not multiple after multiple. We made one, okay now we corrected that and just continued to push forward.",
+      "verbatim_original_language": "",
+      "start_seconds": 1177,
+      "end_seconds": 1206,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Collin Sexton on the Lakers' performance: It felt like a playoff game. We made some mistakes, but we were able to correct them and just continued to push forward.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Collin Sexton reflects on the team's ability to correct mistakes and maintain focus during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "pSia0y9Ki24",
+  "url": "https://www.youtube.com/watch?v=pSia0y9Ki24",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-19T05:12:42Z",
+  "duration_seconds": 1206,
+  "processed_at": "2026-12-19T06:25:44Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

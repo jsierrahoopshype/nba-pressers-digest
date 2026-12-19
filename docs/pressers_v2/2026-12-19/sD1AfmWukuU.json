@@ -1,0 +1,145 @@
+{
+  "video_title": "Postgame Media Availability with Coach Daigneault and Jared McCain | OKC Thunder | December 18, 2026",
+  "speakers_seen": [
+    "Coach Daigneault",
+    "Jared McCain"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Daigneault",
+      "timestamp": "00:11",
+      "summary_phrase": "Coach Daigneault on team resilience during a challenging season",
+      "names_mentioned": [],
+      "excerpt": "it's obviously been a season that's tested our metal and our resilience and we will continue to",
+      "quote": "There's no message in the middle of it. There's nothing really to say other than to try to get the team present into the next possession. But yeah, I mean, it's obviously been a season that's tested our metal and our resilience and we will continue to. And there's no team I'd rather be coaching in that circumstance than these guys. We have great guys that are great professionals, that are great competitors, that see things as a challenge rather than a threat. So we'll have to continue to battle up, and we will. So we'll get ready for Atlanta.",
+      "start_seconds": 11,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Daigneault on the Thunder navigating a tough season: There is no team I would rather be coaching in this circumstance than these guys. We have great professionals who see things as a challenge rather than a threat.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Coach Daigneault discusses the team's resilience and mindset during a difficult season before their upcoming game against Atlanta.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Daigneault",
+      "timestamp": "01:59",
+      "summary_phrase": "Coach Daigneault on Jared McCain's development and pick-and-roll skills",
+      "names_mentioned": [
+        "Jared McCain"
+      ],
+      "excerpt": "he's got a great tempo out there. He's a great reader of the game",
+      "quote": "He's in his third year, but he's played less total games than our rookies, I think, if I had to guess. So he's got relatively low experience in the games and so he's still learning the pictures. But clearly has a great tempo out there. He's a great reader of the game, he's got great feel in the pick-and-roll game, and as a guy that's been guarded the way that he gets guarded for a long time, so he's got all the tricks to counter that. And he played well tonight.",
+      "start_seconds": 119,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Coach Daigneault on Jared McCain: He has great tempo and feel in the pick and roll game. He has been guarded a certain way for a long time so he has all the tricks to counter that.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jared McCain"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Coach Daigneault evaluates Jared McCain's development, noting his limited experience and his strong feel for the pick-and-roll game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jared McCain",
+      "timestamp": "06:12",
+      "summary_phrase": "Jared McCain on team unity during adversity",
+      "names_mentioned": [
+        "Jared McCain"
+      ],
+      "excerpt": "when AJ goes down, prayers to him. It's hard to, but you like, you have to find a way",
+      "quote": "It's definitely tough going through any adversity in any person's life. So I think for us, it's just like having to regroup, stay together. No matter what, I mean, when AJ goes down, prayers to him. It's hard to, but you like, you have to find a way. It's kind of the same thing like when Dub and Kesa went out, you have to continue to just stay together and try to take your mind off of it. But it's definitely tough going through adversity, especially like this season, definitely been like a major thing for us.",
+      "start_seconds": 372,
+      "end_seconds": 409,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jared McCain on the Thunder dealing with injuries: It is definitely tough going through adversity. When AJ goes down, prayers to him. You have to find a way to stay together and try to take your mind off of it.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "AJ",
+          "Dub",
+          "Kesa"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jared McCain discusses the importance of team unity while dealing with the adversity of multiple teammate injuries throughout the season.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jared McCain",
+      "timestamp": "09:59",
+      "summary_phrase": "Jared McCain on his growth as a starter",
+      "names_mentioned": [
+        "Jared McCain"
+      ],
+      "excerpt": "anytime any person can get any reps at something you're going to get better at it",
+      "quote": "Anytime any person can get any reps at something you're going to get better at it. And I think it was a struggle throughout the season, there's ups and downs throughout any season. So just trying to figure it out, figure out my shots being guarded by better better defenders, just figuring it out. And I think I really credit the coaching staff and my teammates, they allow me to to play through that and and get through that because there's always going to be down sometimes, no matter what happens, no matter what life throws at you.",
+      "start_seconds": 599,
+      "end_seconds": 637,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jared McCain on his development as a starter: Anytime you get reps you are going to get better. It was a struggle throughout the season with ups and downs, but I credit the coaching staff and my teammates for allowing me to play through that.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Jared McCain reflects on his growth as a starter and credits his coaching staff and teammates for supporting him through his struggles this season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "sD1AfmWukuU",
+  "url": "https://www.youtube.com/watch?v=sD1AfmWukuU",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-19T03:51:12Z",
+  "duration_seconds": 710,
+  "processed_at": "2026-12-19T06:26:57Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

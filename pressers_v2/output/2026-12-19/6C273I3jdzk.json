@@ -1,0 +1,114 @@
+{
+  "video_title": "Precious Achiuwa says how Kings can build on win vs. Pelicans | NBC Sports California",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Precious Achiuwa"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Precious Achiuwa",
+      "timestamp": "00:19",
+      "summary_phrase": "Precious Achiuwa on his defensive challenge against Zion Williamson",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "I just wanted to come out here and take the challenge.",
+      "quote": "I just wanted to come out here and take the challenge. Coach Wilson challenged me, coming into this game after the last game, just taking the challenge every night. I don't pay attention to it, but he also said some of the guys from the opposing team had some words to say after the last time we faced them in Sacramento. So, I just wanted to come out here, prove a point, and show them that we are a hell of a competitor. I love to compete at a high level, and it doesn't matter who it is on the other side. We are going to come out here, play hard, and that's the standard that we are trying to set here in Sacramento.",
+      "text_blocks": [],
+      "start_seconds": 19,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 6,
+      "social_post": "Precious Achiuwa says he took the challenge to guard Zion Williamson personally after hearing some words from the Pelicans. He wanted to prove a point and show that the Kings are a hell of a competitor.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Precious Achiuwa discusses his defensive mindset and motivation following a challenge from his coach regarding the previous game against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Precious Achiuwa",
+      "timestamp": "01:13",
+      "summary_phrase": "Precious Achiuwa on the team's collective effort to beat the Pelicans",
+      "names_mentioned": [],
+      "excerpt": "We played team basketball, came out here, played together, played the right way, trusting in each other.",
+      "quote": "We played team basketball, came out here, played together, played the right way, trusting in each other, moving the ball side to side. Guys were locked in on defense, everybody was locked in on the game plan. We trusted each other on both sides of the ball game and we came out here, played hard, and we were willing to live with the outcome. This is the outcome when we play hard and play together.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 102,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Precious Achiuwa on the Kings win over the Pelicans: We played team basketball, came out here, played together, played the right way, trusting in each other, moving the ball side to side.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Precious Achiuwa reflects on the team's collective performance and execution during their victory over the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Precious Achiuwa",
+      "timestamp": "01:45",
+      "summary_phrase": "Precious Achiuwa on building a winning culture in Sacramento",
+      "names_mentioned": [],
+      "excerpt": "This is how you build character, you build a winning mentality, winning culture.",
+      "quote": "This is a really, really good win. Today we were able to show ourselves things that we could do on both sides of the ball game, offensively, defensively. We just got to continue to build on those. Obviously, there are things that we got to continue to work on, get better at, but there's a lot of positive from this game that we could take on and move forward to the next game and continue to build on that. This is how you build character, you build a winning mentality, winning culture, and that's the goal we are trying to have here in Sacramento.",
+      "text_blocks": [],
+      "start_seconds": 105,
+      "end_seconds": 143,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Precious Achiuwa says the Kings are focused on building a winning mentality and culture in Sacramento after their win against New Orleans.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Precious Achiuwa discusses the importance of the win for building a winning culture and mentality within the Sacramento Kings organization.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "6C273I3jdzk",
+  "url": "https://www.youtube.com/watch?v=6C273I3jdzk",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-19T05:05:16Z",
+  "duration_seconds": 143,
+  "processed_at": "2026-12-19T06:25:43Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

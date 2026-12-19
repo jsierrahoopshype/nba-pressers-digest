@@ -1,0 +1,243 @@
+{
+  "video_title": "Victor Wembanyama on Spurs Performance Against the Chicago Bulls",
+  "speakers_seen": [
+    "Victor Wembanyama"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "00:13",
+      "summary_phrase": "Victor Wembanyama on the Spurs' slow start against the Bulls",
+      "names_mentioned": [],
+      "excerpt": "Maybe we underestimated them and I did.",
+      "quote": "Very slow, drowsy almost. Maybe we underestimated them and I did. I feel like I didn't prepare myself as well as usually I do before games. Just that feeling that we can just turn it on whenever, but it's not true. All teams are dangerous.",
+      "verbatim_original_language": "",
+      "start_seconds": 13,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Victor Wembanyama admits he underestimated the Bulls and failed to prepare properly. He says the Spurs had a drowsy start and mistakenly thought they could just turn it on whenever they wanted.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama discusses the Spurs' slow start and lack of preparation in their loss against the Chicago Bulls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "01:27",
+      "summary_phrase": "Victor Wembanyama on the Bulls' motivation and current form",
+      "names_mentioned": [],
+      "excerpt": "They were really looking for a win in Chicago and today they are rolling, they're playing well.",
+      "quote": "I think we caught them both times during a special time in their season. They were really looking for a win in Chicago and today they are rolling, they're playing well. They deserve to win for sure.",
+      "verbatim_original_language": "",
+      "start_seconds": 87,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama gives credit to the Bulls for their recent form, saying they are rolling and deserved to win.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama reflects on the Chicago Bulls' current form and their deserved victory over the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "01:57",
+      "summary_phrase": "Victor Wembanyama on the Spurs' lack of paint presence",
+      "names_mentioned": [
+        "Mitch"
+      ],
+      "excerpt": "On many levels the physical implication wasn't at our standard.",
+      "quote": "On many levels the physical implication wasn't at our standard. I think Mitch was talking about not getting into the paint enough tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 117,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Wembanyama notes that the Spurs failed to meet their standards for physical play and paint presence against Chicago.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mitch Johnson"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Victor Wembanyama mentions head coach Mitch Johnson's assessment regarding the team's lack of paint presence during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "02:14",
+      "summary_phrase": "Victor Wembanyama on Tobias's contribution to the Spurs",
+      "names_mentioned": [
+        "Tobias"
+      ],
+      "excerpt": "He does a lot of stuff that we need and I can't wait for him to get more minutes.",
+      "quote": "It's been fun, it's been really fun. He does a lot of stuff that we need and I can't wait for him to get more minutes, I know he's still restricted.",
+      "verbatim_original_language": "",
+      "start_seconds": 134,
+      "end_seconds": 146,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama is looking forward to seeing more from his teammate as he gets past his minutes restriction.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tobias"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Victor Wembanyama comments on the contributions of a teammate named Tobias and his current minutes restriction.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "02:47",
+      "summary_phrase": "Victor Wembanyama on the Spurs' growth and resilience",
+      "names_mentioned": [],
+      "excerpt": "We have more experience, we know more what we have to regulate at each match.",
+      "quote": "I think it's not just an impression. The basketball doesn't matter more than before, but I think we have more experience, we know more what we have to regulate at each match, at each victory, like at each defeat. It's like the suite is much more clear than before in fact. Especially when we take in comparison, for example, the rookie. When we lose the 10th match in a row, we don't know when it will be the next victory. Today, we know that we can rebound the next match.",
+      "verbatim_original_language": "",
+      "start_seconds": 167,
+      "end_seconds": 202,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Victor Wembanyama on the growth of the Spurs: We have more experience now and know we can rebound after a loss, unlike when we were rookies.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Victor Wembanyama explains how the team has gained more experience and resilience compared to his rookie season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "03:36",
+      "summary_phrase": "Victor Wembanyama on his relationship with Harrison Barnes",
+      "names_mentioned": [
+        "Harrison Barnes"
+      ],
+      "excerpt": "The principal that would be his openness of mind regarding the cultural level.",
+      "quote": "It's hard to find one single reason, but perhaps the principal that would be his openness of mind regarding the cultural level. His openness regarding the international also. He has a lot of experience, he is in philanthropy, he is very accomplished in his life in fact, not just as a basketball player. He has the experience and he is a super person, simply. He is one of my teammates in my life with whom I have the deepest discussions.",
+      "verbatim_original_language": "",
+      "start_seconds": 216,
+      "end_seconds": 247,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 8,
+      "social_post": "Victor Wembanyama calls Harrison Barnes one of the teammates he has the deepest discussions with, citing his openness and life experience.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Harrison Barnes"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama describes his close personal relationship and deep discussions with teammate Harrison Barnes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Victor Wembanyama",
+      "timestamp": "04:39",
+      "summary_phrase": "Victor Wembanyama on team chemistry and international players",
+      "names_mentioned": [
+        "Harrison Barnes"
+      ],
+      "excerpt": "We pass so much time together that to get along well outside the court is almost necessary.",
+      "quote": "It's an equilibrium to have. In fact, it's our job, but it matters to us so much more than a simple job. I feel a lot of love for my teammates and we pass so much time together that to get along well outside the court is almost necessary to have success. When we have the chance to have a team built like this, a collective built like this, and to have players with whom we get along well, it's super. I have had with this a bit more than three years passed here, a lot of affinity with several players, but notably the foreigners, because we find ourselves at the cultural level and at the level of openness of mind also. But it's not a rule. Because I get along super well with Harrison Barnes for example also. But it's true that the relationship, we understand each other a bit between foreigners in this country.",
+      "verbatim_original_language": "",
+      "start_seconds": 279,
+      "end_seconds": 339,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Wembanyama on team chemistry: I feel a lot of love for my teammates and we pass so much time together that to get along well outside the court is almost necessary to have success.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Harrison Barnes"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Victor Wembanyama discusses the importance of team chemistry and his personal connections with international and domestic teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "qACiBoYgwiQ",
+  "url": "https://www.youtube.com/watch?v=qACiBoYgwiQ",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-19T04:40:21Z",
+  "duration_seconds": 362,
+  "processed_at": "2026-12-19T06:25:57Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

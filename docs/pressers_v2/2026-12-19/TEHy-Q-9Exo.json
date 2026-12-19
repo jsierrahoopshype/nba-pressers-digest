@@ -1,0 +1,277 @@
+{
+  "video_title": "“We Lost Our Discipline & It Took Us Out Of The Game.” | Chris Finch Postgame Sound | 12.18.26",
+  "speakers_seen": [
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "timestamp": "00:05",
+      "summary_phrase": "Chris Finch on defensive breakdowns and lack of discipline",
+      "names_mentioned": [],
+      "excerpt": "We got a lot of breakdowns to give them wide-open shots like when the game was still.",
+      "quote": "Yeah, just making a mess. We got a lot of breakdowns to give them wide-open shots like when the game was still within a couple baskets. I think we got frustrated with our offense and lost our discipline and composure on defense and gave them some easy ones. Then they made tough ones too.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 26,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch says the Timberwolves lost their composure after offensive struggles led to defensive breakdowns. We got frustrated and lost our discipline and composure on defense and gave them some easy ones.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the team's lack of defensive discipline and composure during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "00:51",
+      "summary_phrase": "Chris Finch on Timberwolves' struggles against the zone defense",
+      "names_mentioned": [
+        "Kessler"
+      ],
+      "excerpt": "Couldn't finish in and around the basket when we had opportunities to do that, that certainly hurt us.",
+      "quote": "I mean just couldn't finish in and around the basket when we had opportunities to do that, that certainly hurt us. We did a good job of playing out of the corners when we did, that was really good for us, but we didn't get there enough. I think we just look for a lot of home run shots over top of it at times.",
+      "text_blocks": [],
+      "start_seconds": 51,
+      "end_seconds": 76,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch on the team struggling against the zone defense. We just look for a lot of home run shots over top of it at times instead of finishing in and around the basket.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch explains the team's struggles to score against the opponent's zone defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "01:15",
+      "summary_phrase": "Chris Finch on LaMelo Ball's aggressive play in the second half",
+      "names_mentioned": [
+        "LaMelo",
+        "Kessler"
+      ],
+      "excerpt": "We talked about getting to the middle of that zone with him on the dribble.",
+      "quote": "We talked about getting to the middle of that zone with him on the dribble. Some of the shots that he was making and some of those floaters up over Kessler are hard to consistently make.",
+      "text_blocks": [],
+      "start_seconds": 75,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch on defending LaMelo Ball. Some of the shots he was making and those floaters over Kessler are hard to consistently make.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "LaMelo Ball",
+          "Walker Kessler"
+        ],
+        "teams": [
+          "MIN",
+          "CHA",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Chris Finch analyzes LaMelo Ball's offensive performance against the Timberwolves' defense and Walker Kessler.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "01:37",
+      "summary_phrase": "Chris Finch on how to handle opposing shot blockers",
+      "names_mentioned": [
+        "Rudy"
+      ],
+      "excerpt": "We got to play around them instead of over top of them.",
+      "quote": "We got to play around them instead of over top of them. Use Rudy's gravity to either find him for the late play or when they crack back, make the play to the perimeter.",
+      "text_blocks": [],
+      "start_seconds": 97,
+      "end_seconds": 110,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Chris Finch on how the Timberwolves need to adjust against shot blockers. We got to play around them instead of over top of them and use Rudy's gravity to find the open man.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the offensive strategy for playing against opposing shot blockers using Rudy Gobert.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "01:57",
+      "summary_phrase": "Chris Finch on Jaden McDaniels and Rudy Gobert's pick-and-roll coverage",
+      "names_mentioned": [
+        "Jaden",
+        "Rudy",
+        "Luka"
+      ],
+      "excerpt": "I thought our pick-and-roll coverage was a lot better tonight.",
+      "quote": "Yeah, they were better tonight for sure. We gave up a couple shots here and there, but for the most part, I thought our pick-and-roll coverage was a lot better tonight in that regard.",
+      "text_blocks": [],
+      "start_seconds": 117,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Chris Finch says the pick and roll coverage from Jaden McDaniels and Rudy Gobert was a lot better tonight.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaden McDaniels",
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch evaluates the effectiveness of Jaden McDaniels and Rudy Gobert in pick-and-roll defensive coverage.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "02:16",
+      "summary_phrase": "Chris Finch on Rudy Gobert's aggressive play",
+      "names_mentioned": [
+        "Rudy"
+      ],
+      "excerpt": "He was super aggressive on both ends of the floor, going after rebounds, challenging everything.",
+      "quote": "He was super aggressive on both ends of the floor, going after rebounds, challenging everything, kind of up more in pick-and-roll. He tried to help whoever was on the ball to be able to stop them from just getting downhill and holding us on their back.",
+      "text_blocks": [],
+      "start_seconds": 136,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch praised Rudy Gobert for being super aggressive on both ends of the floor tonight, noting he was challenging everything and helping his teammates stop opponents from getting downhill.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch praises the aggressive play of Rudy Gobert on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Chris Finch",
+      "timestamp": "02:49",
+      "summary_phrase": "Chris Finch on Rudy Gobert's impact and the bench performance",
+      "names_mentioned": [
+        "Rudy"
+      ],
+      "excerpt": "We've won a ton of games here with Rudy and he's been the reason that we've won.",
+      "quote": "We've won a ton of games here with Rudy and he's been the reason that we've won a lot of games. Last night was just a situation where we're trying to dig ourselves out of a big hole. We went with the guys that were playing well. Our bench really wasn't that impactful, as it has been a lot recently, and I just figured I thought Rudy was doing good things out there. It wasn't Rudy's issue down the stretch.",
+      "text_blocks": [],
+      "start_seconds": 169,
+      "end_seconds": 200,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch defends Rudy Gobert after recent rotation questions. We have won a ton of games with Rudy and he has been the reason. It was not Rudy's issue down the stretch.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch addresses questions regarding Rudy Gobert's role and performance during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Chris Finch",
+      "timestamp": "03:43",
+      "summary_phrase": "Chris Finch on the pressure created by opposing shot-making",
+      "names_mentioned": [
+        "Reeves",
+        "Luka"
+      ],
+      "excerpt": "It puts an immense amount of pressure and you saw that come to the bear in the fourth quarter.",
+      "quote": "It puts an immense amount of pressure and you saw that come to the bear in the fourth quarter. We only scored 22 points. I thought we lost our willingness to move the ball a little bit on offense. We've been really good there and it's tough when they make those types of shots.",
+      "text_blocks": [],
+      "start_seconds": 223,
+      "end_seconds": 244,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch on the fourth quarter offensive struggles. We lost our willingness to move the ball a little bit on offense. It puts an immense amount of pressure on you when they make those types of shots.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses how the opponent's shot-making impacted the Timberwolves' offensive ball movement in the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "TEHy-Q-9Exo",
+  "url": "https://www.youtube.com/watch?v=TEHy-Q-9Exo",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-19T05:10:34Z",
+  "duration_seconds": 268,
+  "processed_at": "2026-12-19T06:25:36Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

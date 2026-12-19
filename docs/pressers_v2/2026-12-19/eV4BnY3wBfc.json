@@ -1,0 +1,380 @@
+{
+  "video_title": "Jordi Fernández + Mikel Brown Jr. Postgame Press Conferences vs. Orlando",
+  "speakers_seen": [
+    "Jordi Fernández",
+    "Mikel Brown Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordi Fernández",
+      "timestamp": "00:04",
+      "summary_phrase": "Jordi Fernández on defensive struggles against Jamahl Mosley's team",
+      "names_mentioned": [
+        "Jamahl Mosley"
+      ],
+      "excerpt": "giving up 48 points in the second half you give yourself a chance",
+      "quote": "He drove all night and we couldn't contain. Our stance was not good enough. We have a lot of work to do and to be better. Obviously, giving up 48 points in the second half you give yourself a chance. A lot of transition opportunities that we had that we didn't capitalize. A lot of wide-open shots that didn't go in. I just think that we need to go back and do it with purpose and energy, and we'll start seeing better things.",
+      "text_blocks": [],
+      "start_seconds": 4,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jordi Fernandez on the Nets defensive struggles against Orlando: He drove all night and we could not contain. Our stance was not good enough. We have a lot of work to do and to be better.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez discusses the team's defensive struggles and inability to contain drives against the Orlando Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordi Fernández",
+      "timestamp": "01:10",
+      "summary_phrase": "Jordi Fernández on team's poor shooting and paint production",
+      "names_mentioned": [],
+      "excerpt": "we scored 24 points in the paint and our paint decisions were not good",
+      "quote": "We got to keep shooting. The reality is I thought those shots were open. We scored 24 points in the paint and our paint decisions were not good. I got to keep giving these guys confidence to get to the paint and be able to make better decisions. Obviously, the free-throw line didn't help either. I know we can make free throws, I know we can make better decisions in the paint.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 98,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordi Fernandez on the Nets offensive struggles: We scored 24 points in the paint and our paint decisions were not good. I have to keep giving these guys confidence to get to the paint and be able to make better decisions.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez addresses the team's poor shooting performance and lack of effective decision-making in the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordi Fernández",
+      "timestamp": "01:55",
+      "summary_phrase": "Jordi Fernández on Mikel Brown Jr.'s development and shot selection",
+      "names_mentioned": [
+        "Mikel Brown Jr."
+      ],
+      "excerpt": "he's our guy and he's very special and he's going to learn how to get to his spots",
+      "quote": "He's our guy and he's very special and he's going to learn how to get to his spots and how to be efficient. Shots are going to keep coming to him and he's got to keep working to be that guy and take those shots in those moments.",
+      "text_blocks": [],
+      "start_seconds": 115,
+      "end_seconds": 133,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jordi Fernandez on Mikel Brown Jr: He is our guy and he is very special and he is going to learn how to get to his spots and how to be efficient. Shots are going to keep coming to him and he has to keep working.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mikel Brown Jr."
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez expresses confidence in Mikel Brown Jr.'s development and his role in the team's offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordi Fernández",
+      "timestamp": "02:25",
+      "summary_phrase": "Jordi Fernández takes responsibility for final minute defensive breakdown",
+      "names_mentioned": [
+        "Desmond Bane"
+      ],
+      "excerpt": "that was on me and I called it",
+      "quote": "That was on me and I called it. At times it worked for us, this time it didn't work. I told the guys that's definitely on me. We all own our mistakes and if that's the possession and the reason why, obviously I take it. A lot of work to do and a lot of higher expectations for all of us, including myself.",
+      "text_blocks": [],
+      "start_seconds": 145,
+      "end_seconds": 169,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Jordi Fernandez takes responsibility for the final minute defensive breakdown: That was on me and I called it. At times it worked for us, this time it did not work. I told the guys that is definitely on me.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jordi Fernandez accepts responsibility for a defensive breakdown that occurred during the final minute of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordi Fernández",
+      "timestamp": "03:17",
+      "summary_phrase": "Jordi Fernández on defensive assignment process and team connectivity",
+      "names_mentioned": [
+        "Keon Ellis",
+        "Danny Green"
+      ],
+      "excerpt": "as a team we were definitely not connected",
+      "quote": "You see how the game of basketball is played and teams can set screens to each other and change the matchup. They did a good job, but at times they attacked some of the smaller guys. Guys that I believe are pretty good at keeping guys in front like Keon and Danny. I have to rewatch it and I don't know who allowed more drives and so forth, but as a team we were definitely not connected. Our stance was not good, we opened up our stance and we allowed the paint.",
+      "text_blocks": [],
+      "start_seconds": 197,
+      "end_seconds": 232,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordi Fernandez on team connectivity: As a team we were definitely not connected. Our stance was not good, we opened up our stance and we allowed the paint.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keon Johnson",
+          "Danny Green"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez analyzes the team's defensive connectivity and the challenges of defending screens against the opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jordi Fernández",
+      "timestamp": "04:12",
+      "summary_phrase": "Jordi Fernández on team's poor shooting performance",
+      "names_mentioned": [],
+      "excerpt": "I felt like a lot of those shots were wide open and didn't go in",
+      "quote": "I felt like a lot of those shots were wide open and didn't go in. I don't know out of 54 how many, but if you combine the turnovers in transition or in the paint, the missed paint shots, we shot less than 50% in the paint, which is really poor. I'm not mad at shooting the threes. It's a game that you don't score from the free-throw line, you don't score from three, and you don't score in the paint, then you have a problem.",
+      "text_blocks": [],
+      "start_seconds": 252,
+      "end_seconds": 285,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordi Fernandez on the shooting slump: If you do not score from the free throw line, you do not score from three, and you do not score in the paint, then you have a problem.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Jordi Fernandez reflects on the team's overall poor shooting efficiency from the field, three-point line, and free-throw line.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mikel Brown Jr.",
+      "timestamp": "05:48",
+      "summary_phrase": "Mikel Brown Jr. on team's lack of collective effort",
+      "names_mentioned": [],
+      "excerpt": "we just wasn't a collective group and playing connected all 48 minutes",
+      "quote": "I just think we just wasn't a collective group and playing connected all 48 minutes. We gave them easy opportunities in the first half and you give any NBA player that type of confidence, those easy buckets early on, you know they got the rhythm going. It's going to be hard for us to stop them with just individually.",
+      "text_blocks": [],
+      "start_seconds": 348,
+      "end_seconds": 371,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mikel Brown Jr on the defensive effort: We were not a collective group and playing connected all 48 minutes. We gave them easy opportunities in the first half and you give any NBA player that type of confidence, it is hard to stop them.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Mikel Brown Jr. comments on the team's lack of collective effort and defensive focus throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Mikel Brown Jr.",
+      "timestamp": "07:03",
+      "summary_phrase": "Mikel Brown Jr. on team's failure to help the helper",
+      "names_mentioned": [],
+      "excerpt": "we didn't come together as a group and help the helper",
+      "quote": "Like I said before, I just think we didn't come together as a group and help the helper. That's something that we definitely could have done better. He took some tough twos, made some tough twos, credit to him, but I just think collectively we could have done a better job of being in our gaps, being in our shifts early, making them get off of it and just rotating and flying around.",
+      "text_blocks": [],
+      "start_seconds": 423,
+      "end_seconds": 451,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mikel Brown Jr on defensive rotations: We did not come together as a group and help the helper. That is something that we definitely could have done better.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Mikel Brown Jr. explains the team's failure to execute defensive rotations and help each other on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Mikel Brown Jr.",
+      "timestamp": "07:30",
+      "summary_phrase": "Mikel Brown Jr. on his confidence in taking big shots",
+      "names_mentioned": [],
+      "excerpt": "I'm fully confident in whatever shot I take and that's just going to take them to take them",
+      "quote": "I've done that all my life. I understand it's the NBA, but I've done it all my life. I've done it my high school career, college career, I take those shots. I work on those shots, so I'm fully confident in whatever shot I take and that's just going to take them to take them. So I felt like every single one of them were great looks.",
+      "text_blocks": [],
+      "start_seconds": 450,
+      "end_seconds": 476,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Mikel Brown Jr on his shot selection: I have done that all my life. I understand it is the NBA, but I have done it all my life. I am fully confident in whatever shot I take.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Mikel Brown Jr. discusses his confidence in taking high-pressure shots based on his experience throughout his career.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Mikel Brown Jr.",
+      "timestamp": "08:19",
+      "summary_phrase": "Mikel Brown Jr. on reading the game and attacking mismatches",
+      "names_mentioned": [],
+      "excerpt": "it's just reading the game and just trying to find the right matchups to attack",
+      "quote": "It's just reading the game and just trying to find the right matchups to attack when it comes to that stuff. If you have a long defender or somebody else, you got to attack somebody else or just be aggressive and go make a play. I think like I said, I feel like we all got great shots tonight. We were moving the ball, we all got open looks, it's just about us putting them in the hole and we just didn't do that tonight.",
+      "text_blocks": [],
+      "start_seconds": 499,
+      "end_seconds": 532,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mikel Brown Jr on attacking mismatches: It is just reading the game and trying to find the right matchups to attack. If you have a long defender or somebody else, you have to attack somebody else or just be aggressive.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Mikel Brown Jr. explains his approach to reading the game and identifying favorable matchups to attack.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Mikel Brown Jr.",
+      "timestamp": "09:01",
+      "summary_phrase": "Mikel Brown Jr. on collective leadership and team communication",
+      "names_mentioned": [
+        "Jordi Fernández"
+      ],
+      "excerpt": "it's a collective effort and it starts with the head of the snake",
+      "quote": "I feel like it's just a collective effort. Me just being that lead guard and controlling the team and talking to our vets, talking to Jordi all the time, hey we need to do this, this, this, we need to tell the team this. I feel like it's just a collective group. You got Mo on the sideline that's doing that as well. It's a collective effort and it starts with the head of the snake and it starts with me and it starts with Jordi as well.",
+      "text_blocks": [],
+      "start_seconds": 541,
+      "end_seconds": 575,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mikel Brown Jr on leadership: It is a collective effort and it starts with the head of the snake and it starts with me and it starts with Jordi as well.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jordi Fernández"
+        ],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Mikel Brown Jr. emphasizes the importance of collective leadership and communication between players and the coaching staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Mikel Brown Jr.",
+      "timestamp": "09:50",
+      "summary_phrase": "Mikel Brown Jr. on missed opportunities and team control",
+      "names_mentioned": [],
+      "excerpt": "regardless of if we're missing free throws, missing open shots, there's still other ways to win",
+      "quote": "Regardless of if we're missing free throws, missing open shots, there's still other ways to win the game and we didn't do that.",
+      "text_blocks": [],
+      "start_seconds": 590,
+      "end_seconds": 599,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mikel Brown Jr on the loss: Regardless of if we are missing free throws, missing open shots, there are still other ways to win the game and we did not do that.",
+      "team": "Brooklyn Nets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Mikel Brown Jr. notes that the team failed to find alternative ways to win despite struggling with shooting and free throws.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "eV4BnY3wBfc",
+  "url": "https://www.youtube.com/watch?v=eV4BnY3wBfc",
+  "channel_team": "Brooklyn Nets",
+  "published": "2026-12-19T05:53:01Z",
+  "duration_seconds": 610,
+  "processed_at": "2026-12-19T06:25:05Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false,
+  "third_party": true
+}

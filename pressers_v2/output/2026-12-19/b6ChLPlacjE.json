@@ -1,0 +1,136 @@
+{
+  "video_title": "Khaman Maluach Postgame On-Court Interview after Suns win against Milwaukee Bucks 119-113",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Khaman Maluach"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Khaman Maluach",
+      "timestamp": "00:25",
+      "summary_phrase": "Khaman Maluach on his ongoing development and learning process",
+      "names_mentioned": [],
+      "excerpt": "I'm learning game by game. I still have a lot to learn.",
+      "quote": "Obviously the game is slowing down and I'm gaining more experience. I'm learning game by game. I still have a lot to learn. I have some to learn from this game too. So for me it comes down to it all the time. It's a process for me and it's a learning process so I just got to keep getting better game by game.",
+      "verbatim_original_language": "",
+      "start_seconds": 25,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Khaman Maluach says the game is starting to slow down for him as he gains more experience. He emphasizes that his development is a constant learning process game by game.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Khaman Maluach discusses his ongoing development and learning process following the Phoenix Suns victory over the Milwaukee Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Khaman Maluach",
+      "timestamp": "00:43",
+      "summary_phrase": "Khaman Maluach on his improved activity around the basket",
+      "names_mentioned": [],
+      "excerpt": "I'm starting to know where the ball is going to go off and I'm just playing out there.",
+      "quote": "It comes with the experience as I said. I'm starting to know where the ball is going to go off and I'm just playing out there and following my instincts.",
+      "verbatim_original_language": "",
+      "start_seconds": 43,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Khaman Maluach credits his improved activity around the basket to experience and following his instincts on where the ball is going to go.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Khaman Maluach explains how his increased experience is helping him improve his activity around the basket.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Khaman Maluach",
+      "timestamp": "01:11",
+      "summary_phrase": "Khaman Maluach on the mentorship from his veteran teammates",
+      "names_mentioned": [],
+      "excerpt": "They've been good big brothers to me. They've been there with me in tough situations.",
+      "quote": "They've been good big brothers to me. They've been there with me in tough situations, good situations, and they have experience in this so they get to guide me day by day and I get to listen to them.",
+      "verbatim_original_language": "",
+      "start_seconds": 71,
+      "end_seconds": 86,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Khaman Maluach praises his veteran teammates for being good big brothers to him and guiding him through both the tough and good situations on the court.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Khaman Maluach describes the mentorship and guidance he receives from his veteran teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Khaman Maluach",
+      "timestamp": "01:31",
+      "summary_phrase": "Khaman Maluach on the importance of getting consistent playing minutes",
+      "names_mentioned": [],
+      "excerpt": "I'm getting to start and I'm getting to play a lot of minutes.",
+      "quote": "I get to look at it this way: last year this time I wasn't playing and last year this time I wasn't in the position I'm in today. I'm getting to start and I'm getting to play a lot of minutes which is coming with a lot of experience for me, so it's been good for me and it's a learning process.",
+      "verbatim_original_language": "",
+      "start_seconds": 91,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Khaman Maluach reflects on his growth from last year to now, noting that getting consistent minutes as a starter has been a major part of his development.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Khaman Maluach reflects on the importance of his increased playing time and starting role this season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "b6ChLPlacjE",
+  "url": "https://www.youtube.com/watch?v=b6ChLPlacjE",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-19T04:59:57Z",
+  "duration_seconds": 125,
+  "processed_at": "2026-12-19T06:25:44Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

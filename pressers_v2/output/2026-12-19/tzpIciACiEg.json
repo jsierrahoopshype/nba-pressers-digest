@@ -1,0 +1,334 @@
+{
+  "video_title": "“It's Just About Playing Better Defense.” | Jaden McDaniels Postgame Sound | 12.18.26",
+  "speakers_seen": [
+    "Jaden McDaniels"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "00:00",
+      "summary_phrase": "Jaden McDaniels on defensive challenges against screen-heavy offenses",
+      "names_mentioned": [],
+      "excerpt": "It wasn't like I saw last game where he was just going at me, he was using more screens.",
+      "quote": "It wasn't like I saw last game where he was just going at me, he was using more screens, but I don't know.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 9,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jaden McDaniels on the defensive challenges of screen heavy offenses: It was not like I saw last game where he was just going at me, he was using more screens, but I do not know.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels discusses defensive challenges against screen-heavy offenses following a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "00:33",
+      "summary_phrase": "Jaden McDaniels on the need to force opponents into uncomfortable shots",
+      "names_mentioned": [],
+      "excerpt": "When they start making them, we got to force them to do something they don't like to do.",
+      "quote": "Some shots they were making, we will live with them, taking them shots 100 times. But when they start making them, we got to force them to do something they don't like to do, make them uncomfortable. It was just too late in the game to try to do something drastically different.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jaden McDaniels on defensive adjustments: When they start making shots, we have to force them to do something they do not like to do. It was just too late in the game to try to do something drastically different.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels reflects on the team's defensive strategy and the need to make opponents uncomfortable.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "01:11",
+      "summary_phrase": "Jaden McDaniels on the defensive lapses allowing high-scoring performances",
+      "names_mentioned": [],
+      "excerpt": "You can't let two people have 40, and it's hard to win like that when they do.",
+      "quote": "We just got to play better defense. You can't let two people have 40, and it's hard to win like that when they do.",
+      "text_blocks": [],
+      "start_seconds": 71,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jaden McDaniels on the defensive lapses: We just have to play better defense. You cannot let two people have 40, and it is hard to win like that when they do.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels comments on the team's defensive lapses after allowing two opposing players to score 40 points.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "01:21",
+      "summary_phrase": "Jaden McDaniels on attacking the Lakers' zone defense",
+      "names_mentioned": [],
+      "excerpt": "Really just the zone, just getting in the middle of the zone or get to the corners.",
+      "quote": "Really just the zone, just getting in the middle of the zone or get to the corners. The corners were open, we would attack out the corners. I feel like we did a good job, just probably didn't do it in the right moments when we needed to.",
+      "text_blocks": [],
+      "start_seconds": 81,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jaden McDaniels on attacking the zone: We did a good job getting into the middle or the corners, just probably did not do it in the right moments when we needed to.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels explains the team's offensive approach against the Lakers' zone defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "01:39",
+      "summary_phrase": "Jaden McDaniels on the team's defensive identity",
+      "names_mentioned": [
+        "Austin Reaves"
+      ],
+      "excerpt": "We got to turn it to a defensive game. One person can have 40, but not two.",
+      "quote": "We got to turn it to a defensive game. One person can have 40, but not two. For instance, if Austin Reaves don't have 40, we still could win, easier to win. So, just turn it to a defensive game.",
+      "text_blocks": [],
+      "start_seconds": 99,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jaden McDaniels on defensive identity: We have to turn it to a defensive game. One person can have 40, but not two. If Austin Reaves does not have 40, it is easier to win.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Austin Reaves"
+        ],
+        "teams": [
+          "MIN",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels discusses the importance of defensive intensity and limiting individual scoring performances like that of Austin Reaves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "02:00",
+      "summary_phrase": "Jaden McDaniels on attacking the paint and utilizing Rudy Gobert",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "We got to bait them, try to get them out the paint. I know we got Rudy behind.",
+      "quote": "We got to bait them, try to get them out the paint. I know we got Rudy behind, so we got a safety just in case you get stuck. They do a good job of just keeping him down the floor. They kind of do like how the Spurs do Wembanyama a little bit, but just got to get to the corners and exploit it.",
+      "text_blocks": [],
+      "start_seconds": 120,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jaden McDaniels on spacing the floor: We have to bait them and get them out of the paint. I know we have Rudy Gobert behind us, so we have a safety just in case you get stuck.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "MIN",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels explains how the team utilizes Rudy Gobert as a defensive anchor while drawing opponents out of the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "02:30",
+      "summary_phrase": "Jaden McDaniels on LaMelo Ball's recovery and impact",
+      "names_mentioned": [
+        "LaMelo Ball"
+      ],
+      "excerpt": "He's been anxious since he went out probably. No one wants to sit out.",
+      "quote": "He's been anxious since he went out probably. No one wants to sit out. He love basketball, he a hard worker, so the stronger he's getting his leg gets and the closer he gets back, I feel like we're going to see the impact back. He's just out there having fun trying to help us win.",
+      "text_blocks": [],
+      "start_seconds": 150,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jaden McDaniels on LaMelo Ball: He has been anxious since he went out. No one wants to sit out. He loves basketball, he is a hard worker, and the closer he gets back, I feel like we are going to see the impact.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "MIN",
+          "CHA"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jaden McDaniels provides an update on LaMelo Ball's recovery process and his impact on the team.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "03:05",
+      "summary_phrase": "Jaden McDaniels on his chemistry with LaMelo Ball",
+      "names_mentioned": [
+        "LaMelo Ball"
+      ],
+      "excerpt": "It's just us playing together. We like to be on the court together.",
+      "quote": "It's just us playing together. We like to be on the court together. It's just us exploiting the mismatches. If they put a weaker defender on me, they usually don't want to switch, and so that's how I get open. And then even other way around, just me finding him so he don't got to work so hard with the ball.",
+      "text_blocks": [],
+      "start_seconds": 185,
+      "end_seconds": 208,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jaden McDaniels on his chemistry with LaMelo Ball: We like to be on the court together. It is just us exploiting the mismatches. If they put a weaker defender on me, they usually do not want to switch.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "MIN",
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaden McDaniels describes his on-court chemistry and playmaking relationship with LaMelo Ball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "03:20",
+      "summary_phrase": "Jaden McDaniels on LaMelo Ball's elite court vision",
+      "names_mentioned": [
+        "LaMelo Ball"
+      ],
+      "excerpt": "He's probably the best point guard I played with in my career.",
+      "quote": "Yeah, for sure. He told me his vision was something other than 20/20. He got vision for sure. He's probably the best point guard I played with in my career.",
+      "text_blocks": [],
+      "start_seconds": 200,
+      "end_seconds": 212,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Jaden McDaniels on LaMelo Ball: He told me his vision was something other than 20/20. He has vision for sure. He is probably the best point guard I played with in my career.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "MIN",
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jaden McDaniels praises LaMelo Ball's court vision and playmaking ability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jaden McDaniels",
+      "timestamp": "03:58",
+      "summary_phrase": "Jaden McDaniels on countering teams that pack the paint",
+      "names_mentioned": [],
+      "excerpt": "We got to get the ball to the corner, then that brings them out.",
+      "quote": "We got to get the ball to the corner, then that brings them out. They can't just sit there. If we get the ball to the corner and then they got to rotate out, we could drive pass or pass back, drive, and then by then, we're going to be at the cup while he's still in the corner.",
+      "text_blocks": [],
+      "start_seconds": 238,
+      "end_seconds": 258,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jaden McDaniels on countering teams that pack the paint: We have to get the ball to the corner, then that brings them out. They cannot just sit there.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaden McDaniels explains the tactical adjustment of passing to the corners to counter teams that pack the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "tzpIciACiEg",
+  "url": "https://www.youtube.com/watch?v=tzpIciACiEg",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-19T05:13:59Z",
+  "duration_seconds": 258,
+  "processed_at": "2026-12-19T06:25:21Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

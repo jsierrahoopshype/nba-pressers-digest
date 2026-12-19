@@ -1,0 +1,253 @@
+{
+  "video_title": "“We Need To Get On The Same Page.” | Rudy Gobert Postgame Sound | 12.18.26",
+  "speakers_seen": [
+    "Rudy Gobert"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rudy Gobert",
+      "timestamp": "00:11",
+      "summary_phrase": "Rudy Gobert on the need for team consistency and composure",
+      "names_mentioned": [],
+      "excerpt": "I think number one being on the same page, stay composed, keep trusting what we are doing.",
+      "quote": "I think number one being on the same page, stay composed, keep trusting what we are doing. Being on the same page and then just keep our mind. If they are going to hit a tough shot, just stay consistent with who we are and what we are trying to do more than anything. We know those guys are capable to sometimes make some really tough shots and I felt like we let that affect us too much tonight and then we gave everything away.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rudy Gobert says the Timberwolves need to stay composed and get on the same page after a tough loss. He emphasizes that the team let difficult shots from the opponent affect their focus too much.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert discusses the need for the team to maintain composure and consistency after a loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rudy Gobert",
+      "timestamp": "00:56",
+      "summary_phrase": "Rudy Gobert emphasizes defensive standards regardless of the opponent",
+      "names_mentioned": [],
+      "excerpt": "We got to be better than that defensively. We gave up 121 points, regardless of who we face.",
+      "quote": "We got to be better than that defensively. We gave up 121 points, regardless of who we face. That is not who we are, so we got to get back to our standards and that comes in a lot of ways. We are going to focus on picking roll and coverages and all that, but it comes in transition, it comes in unnecessary fouls, it comes in rebounds, IQ plays. All of these things I think we can be much better.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 87,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Rudy Gobert on the Timberwolves defensive struggles: We gave up 121 points and that is not who we are. He says the team needs to get back to their standards in transition and cut down on unnecessary fouls.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert addresses the team's defensive failures and the need to improve across multiple areas.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rudy Gobert",
+      "timestamp": "01:31",
+      "summary_phrase": "Rudy Gobert on maintaining team identity during tough matchups",
+      "names_mentioned": [],
+      "excerpt": "I just think we got to trust who we are, stick to who we are.",
+      "quote": "I don't know. I just think we got to trust who we are, stick to who we are and when it gets hard, just be better in those things. If we are all over the place, usually bad things happen. Great teams trust who they are and they stick to it.",
+      "text_blocks": [],
+      "start_seconds": 91,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rudy Gobert says great teams trust who they are and stick to it when things get hard. He believes the Timberwolves need to maintain their identity to avoid being all over the place.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert speaks on the importance of maintaining team identity during difficult stretches of a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rudy Gobert",
+      "timestamp": "02:04",
+      "summary_phrase": "Rudy Gobert evaluates team pick-and-roll coverage performance",
+      "names_mentioned": [
+        "Luka"
+      ],
+      "excerpt": "Throughout the game I felt like it was pretty good. Fourth quarter as well.",
+      "quote": "Throughout the game I felt like it was pretty good. Fourth quarter as well. But yeah, throughout the game, especially at the start, it was definitely better. Trying to give them a different look. But yeah, I think it was other aspects of the game that they were better than that day. I don't know how many transition points they got, but I felt like they were getting way too much. And then we let some of these other guys get way too much easy stuff when Luka was on the bench too. So yeah, we just have to be better defensively all over the board.",
+      "text_blocks": [],
+      "start_seconds": 124,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rudy Gobert breaks down the defensive issues against the Mavericks, noting that transition defense and allowing easy points while Luka Doncic was on the bench were major factors in the loss.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "MIN",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert evaluates the team's defensive performance against the opponent, specifically noting defensive lapses while Luka Doncic was on the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rudy Gobert",
+      "timestamp": "03:11",
+      "summary_phrase": "Rudy Gobert on the defensive challenges of playing high-level coverage",
+      "names_mentioned": [],
+      "excerpt": "It makes us vulnerable on the back line, so just trusting my teammates back there.",
+      "quote": "It makes us vulnerable on the back line, so just trusting my teammates back there more than anything. Try to affect the ball, try to get the ball out of the guys' hands, and then trust that we are going to do a good job on the low man and on the backside.",
+      "text_blocks": [],
+      "start_seconds": 191,
+      "end_seconds": 211,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Rudy Gobert explains the defensive challenges of high level coverage, noting that it makes the team vulnerable on the back line and requires trusting teammates to handle the low man and backside responsibilities.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert explains the defensive challenges and the necessity of trusting teammates when playing aggressive coverage.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Rudy Gobert",
+      "timestamp": "03:40",
+      "summary_phrase": "Rudy Gobert on his competitive mindset when not playing fourth quarters",
+      "names_mentioned": [],
+      "excerpt": "I am a competitor. I like to play in the fourth quarter and try to help my team win.",
+      "quote": "I am a competitor. I like to play in the fourth quarter and try to help my team win. So, of course I was frustrated, but I can only control what I can control and I can only show up, be there for my teammates when I am not on the court and show up, put the work, and be who I am. I just try to keep impacting winning when I am on the court and when I am off the court too.",
+      "text_blocks": [],
+      "start_seconds": 220,
+      "end_seconds": 252,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 9,
+      "social_post": "Rudy Gobert admits he was frustrated sitting out the fourth quarter. I am a competitor. I like to play in the fourth quarter and try to help my team win. He says he is focused on controlling what he can control.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert expresses his frustration regarding his lack of playing time in the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Rudy Gobert",
+      "timestamp": "04:17",
+      "summary_phrase": "Rudy Gobert on maintaining a long-term perspective during the season",
+      "names_mentioned": [],
+      "excerpt": "It is a long season and you got to see the bigger picture always.",
+      "quote": "It is a long season and you got to see the bigger picture always and try to always see the positive side of things. But yeah, it is hard, especially when you lose a game so close. As a competitor it is hard, but just always keep putting the work, keep trusting who you are and that is it. It is a long season.",
+      "text_blocks": [],
+      "start_seconds": 257,
+      "end_seconds": 282,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rudy Gobert on the long NBA season: It is hard, especially when you lose a game so close. He says the team must keep putting in the work and maintain a long term perspective.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert reflects on the difficulty of maintaining a positive outlook during a long NBA season after a close loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Rudy Gobert",
+      "timestamp": "05:23",
+      "summary_phrase": "Rudy Gobert on defending modern NBA centers",
+      "names_mentioned": [
+        "Wemby",
+        "Didi"
+      ],
+      "excerpt": "I think usually just play our game. Obviously the screening is important.",
+      "quote": "I think usually just play our game. Obviously the screening is important. When the big is back, when I screen, usually my teammates are going to have walk-up threes. All they have to bring is gap helps, which means like when we are screening the ball or when the guys cut, they are going to be open. And then when we attack, just a lot of two-on-ones, so it is just about making the right play, finding the drop-off or just finishing over the big, just putting pressure on them. And then yeah, I think we have done pretty good job overall. I see a lot of room to grow, but yeah, that is the way you attack.",
+      "text_blocks": [],
+      "start_seconds": 323,
+      "end_seconds": 368,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Rudy Gobert discusses the offensive approach against modern centers, emphasizing the importance of screening, making the right reads on gap help, and putting pressure on the rim.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert describes the team's offensive strategy for attacking opposing centers and creating open shots.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "w44l3kHD4Bg",
+  "url": "https://www.youtube.com/watch?v=w44l3kHD4Bg",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-19T05:12:28Z",
+  "duration_seconds": 411,
+  "processed_at": "2026-12-19T06:25:35Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

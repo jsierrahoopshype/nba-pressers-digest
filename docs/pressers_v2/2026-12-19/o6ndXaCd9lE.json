@@ -1,0 +1,186 @@
+{
+  "video_title": "Immanuel Quickley | Post Game vs Warriors | December 18, 2026",
+  "speakers_seen": [
+    "Immanuel Quickley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "01:07",
+      "summary_phrase": "Immanuel Quickley on the importance of having fun while playing",
+      "names_mentioned": [
+        "Darko Rajakovic"
+      ],
+      "excerpt": "Obviously you have to be serious and take the game serious, but the preparation is always serious.",
+      "quote": "I got a therapist, talk to my therapist about it. And pretty much just everybody, even Darko was talking to the team about having a little bit more fun. Everybody. Obviously you have to be serious and take the game serious, but the preparation is always serious. The film watching is always serious. The way you approach the game, the work is always serious. But when you get out there, just try to enjoy it.",
+      "text_blocks": [],
+      "start_seconds": 67,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Immanuel Quickley says the Raptors are focusing on having more fun on the court. He notes that while the preparation and film work remain serious, the team is trying to enjoy the game more once the ball is tipped.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darko Rajakovic"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Immanuel Quickley discusses the team's approach to maintaining a balance between serious preparation and enjoying the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "01:38",
+      "summary_phrase": "Immanuel Quickley on mentoring younger Raptors players",
+      "names_mentioned": [
+        "Jamal Shead",
+        "Stephen Curry"
+      ],
+      "excerpt": "I grab Jamal early in the game. Just try to encourage him. I try to encourage everybody.",
+      "quote": "It is huge. I grab Jamal early in the game. Just try to encourage him. I try to encourage everybody. Be hard on them, but also understand that a lot of this is new for a lot of guys. I thought our team just played great. The way Jamal and Kobe and all those guys guarded Curry, I thought our whole team just played a really collective team effort game. I was proud.",
+      "text_blocks": [],
+      "start_seconds": 98,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Immanuel Quickley praises the collective defensive effort of the Raptors young core against Steph Curry, highlighting the contributions of Jamal Shead and Kobe Brown in a strong team performance.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jamal Shead",
+          "Kobe Brown",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Immanuel Quickley praises his younger teammates for their defensive effort against Stephen Curry during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "02:21",
+      "summary_phrase": "Immanuel Quickley on keeping teammates focused after mistakes",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "I told him, 'Eff it, it's over. Next play, move on.'",
+      "quote": "I told him, 'Eff it, it's over. Next play, move on.' Because a lot of the young guys, when they make a mistake, they'll start complaining or complaining to the ref. I'm like, 'Bro, it's over. There's literally nothing you can do about it. You airball, who cares, bro.' Everybody's airball. Steph is airball, he's the greatest shooter of all time, so who cares, bro? Move on to the next play.",
+      "text_blocks": [],
+      "start_seconds": 141,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 9,
+      "social_post": "Immanuel Quickley on his advice to young teammates after a mistake: Eff it, it is over. Next play, move on. Even Steph Curry airballs, he is the greatest shooter of all time, so who cares.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Immanuel Quickley explains his advice to younger teammates about moving on quickly after making mistakes during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "02:51",
+      "summary_phrase": "Immanuel Quickley on his aggressive approach to shooting",
+      "names_mentioned": [
+        "Darko Rajakovic"
+      ],
+      "excerpt": "Darko kind of got on me about not shooting enough threes.",
+      "quote": "I feel like I've been aggressive. Some of my shots haven't been falling, but I feel like I've been aggressive. I made it a point again to just really try to touch the paint as much as I could. Darko kind of got on me about not shooting enough threes, especially he thought I was passing up some threes. So I tried to just be really aggressive, and I try to do that every night, honestly. If they put two on me, I'm going to find my teammates to score. So I just try to touch the paint as much as I can, honestly.",
+      "text_blocks": [],
+      "start_seconds": 171,
+      "end_seconds": 211,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Immanuel Quickley says Darko Rajakovic has been pushing him to be more aggressive with his three-point shooting. Quickley is focused on touching the paint to create opportunities for himself and his teammates.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darko Rajakovic"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Immanuel Quickley explains his aggressive offensive mindset and feedback he received from head coach Darko Rajakovic regarding his shot selection.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "03:47",
+      "summary_phrase": "Immanuel Quickley on the importance of work ethic and enjoyment",
+      "names_mentioned": [],
+      "excerpt": "The work is always the work. You always cherish the work as far as how hard you go.",
+      "quote": "It's really important. Like I said, the work is always the work. You always cherish the work as far as how hard you go in reps and honestly just trusting God. But the work is always the work, and then when you get on the floor, you got to really enjoy yourself. Because honestly, this game is, you get five years, mostly, people if you're lucky. Most of, I mean, people don't really play that long. Some people play for like 10, 15 years, but it goes by short and you really got to enjoy it. So I'm going to enjoy it.",
+      "text_blocks": [],
+      "start_seconds": 227,
+      "end_seconds": 266,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Immanuel Quickley reflects on the fleeting nature of an NBA career: This game goes by short and you really got to enjoy it. He emphasizes that while the work is always serious, players should cherish their time on the floor.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Immanuel Quickley reflects on the importance of maintaining a strong work ethic while appreciating the limited time players have in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "o6ndXaCd9lE",
+  "url": "https://www.youtube.com/watch?v=o6ndXaCd9lE",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-19T04:10:17Z",
+  "duration_seconds": 329,
+  "processed_at": "2026-12-19T06:26:43Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

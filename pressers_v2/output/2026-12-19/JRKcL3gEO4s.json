@@ -1,0 +1,205 @@
+{
+  "video_title": "Jamahl Mosley | Pelicans vs. Kings Postgame Interview 12/18/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:11",
+      "summary_phrase": "Jamahl Mosley on the team's lack of preparation against Sacramento",
+      "names_mentioned": [],
+      "excerpt": "you take it for granted that you think you can walk in and beat a team",
+      "quote": "And that's what it was. You take it for granted that you think you can walk in and beat a team that is playing better basketball that you've beaten three times before, and you take that for granted. And we didn't show up. You got to give them a ton of credit for how they came out, but we did not show up and put our best foot forward in any way, shape, or form.",
+      "verbatim_original_language": "",
+      "start_seconds": 11,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Jamahl Mosley did not mince words after the loss to Sacramento: We did not show up and put our best foot forward in any way, shape, or form.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the team's lack of preparation and effort in their loss against the Sacramento Kings.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:00",
+      "summary_phrase": "Jamahl Mosley on the team's lack of respect for opponents",
+      "names_mentioned": [],
+      "excerpt": "You respect every team that walks on this floor in the NBA because every night somebody is able",
+      "quote": "We are in no position to step into a game that way. You can't look at a team, their record, how many times you've beaten them. We are in no position to do that. You respect every team that walks on this floor in the NBA because every night somebody is able to kick your ass. And we did not wake up and show up with that mindset or the level of physicality to try to beat a team four times, and they responded the right way, and we did not.",
+      "verbatim_original_language": "",
+      "start_seconds": 60,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Jamahl Mosley on the Pelicans lack of focus: You respect every team that walks on this floor in the NBA because every night somebody is able to kick your ass.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains that the team failed to respect their opponent's physicality and mindset during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:24",
+      "summary_phrase": "Jamahl Mosley on the development process for young guards",
+      "names_mentioned": [],
+      "excerpt": "Year number two is usually the hardest year for guys just to be able to find the balance",
+      "quote": "I think with young guards it's always a balance. Year number two is usually the hardest year for guys just to be able to find the balance in what they're doing and how they're going, the ups and downs. But again, he's a guy that's going to continue to study film, he works his tail off, he wants to be great. All of those things are in play, and so it is a balance of deciding how much time in because he's running the unit and then deciding when to be aggressive, when to share, and all those things are part of the growth process.",
+      "verbatim_original_language": "",
+      "start_seconds": 144,
+      "end_seconds": 184,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the development of young guards: Year number two is usually the hardest year for guys just to be able to find the balance in what they are doing.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the challenges and growth process for young guards in their second NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:33",
+      "summary_phrase": "Jamahl Mosley on Herb Jones' defensive impact and shooting struggles",
+      "names_mentioned": [
+        "Herb Jones"
+      ],
+      "excerpt": "Herb has done a great job for us defensively, as he always does, picking up full court",
+      "quote": "Herb has done a great job for us defensively, as he always does, picking up full court, changing the game, being physical, making it tough on guys. The matchups that he had, he makes guys shoot tough shots. His physicality, his care factor, I think those are always big pieces of who Herb is for this team and us. The shooting, he continues to work. Again, drew up a couple things for him to get downhill, didn't get the calls on a few of them, and I think that plays a part in some of it, but his care factor is high.",
+      "verbatim_original_language": "",
+      "start_seconds": 213,
+      "end_seconds": 252,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on Herb Jones: Herb has done a great job for us defensively, as he always does, picking up full court, changing the game, being physical, making it tough on guys.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Herb Jones"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley evaluates Herb Jones' defensive performance and his ongoing efforts to improve his shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:20",
+      "summary_phrase": "Jamahl Mosley on integrating new offensive pieces and finding rhythm",
+      "names_mentioned": [
+        "Michael Porter Jr.",
+        "Jalen Green",
+        "Zion Williamson"
+      ],
+      "excerpt": "A lot of it is trying to think about what we did early on with the different units",
+      "quote": "A lot of it is trying to think about what we did early on with the different units and then balancing what we have now and trying to get everybody acclimated into the new rhythm, the new feel, the new flow of who's out there on the floor now. Four games in, they always say small sample size, but we've just got to keep getting better and the effort tonight was not anywhere indicative of what we want to do and how we want to play.",
+      "verbatim_original_language": "",
+      "start_seconds": 260,
+      "end_seconds": 293,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the team trying to find a new rhythm: A lot of it is trying to think about what we did early on with the different units and then balancing what we have now.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley addresses the difficulty of integrating new players and finding offensive rhythm early in the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "04:43",
+      "summary_phrase": "Jamahl Mosley on the team's lack of physicality against Domantas Sabonis",
+      "names_mentioned": [
+        "Domantas Sabonis",
+        "DeAndre"
+      ],
+      "excerpt": "We got our ass kicked. I mean, he at halftime had 18 and 12. They had 44 points",
+      "quote": "We got our ass kicked. I mean, he at halftime had 18 and 12. They had 44 points in the paint at halftime. And so they end up with 62 points in the paint. That's the level of physicality. That's a level of walking into a game thinking that he wasn't going to be pissed off by getting his shot blocked 10 times. The last time they got we had 10 blocks, I think the last time we were out there. And that was a game changer for them to understand that they had to go to the grim ultra aggressive, and that's what they did.",
+      "verbatim_original_language": "",
+      "start_seconds": 283,
+      "end_seconds": 324,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "Jamahl Mosley was blunt about the Pelicans defensive effort against the Kings: We got our ass kicked.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Domantas Sabonis"
+        ],
+        "teams": [
+          "NOP",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley reacts to the team being physically dominated by Domantas Sabonis and the Sacramento Kings in the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "JRKcL3gEO4s",
+  "url": "https://www.youtube.com/watch?v=JRKcL3gEO4s",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-19T04:30:14Z",
+  "duration_seconds": 457,
+  "processed_at": "2026-12-19T06:26:09Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

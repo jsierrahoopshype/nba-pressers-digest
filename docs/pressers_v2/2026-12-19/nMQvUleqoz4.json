@@ -1,0 +1,139 @@
+{
+  "video_title": "Dylan Harper on Spurs Focusing on the Details and Executing the Game Plan",
+  "speakers_seen": [
+    "Dylan Harper"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dylan Harper",
+      "timestamp": "00:08",
+      "summary_phrase": "Dylan Harper on Spurs' offensive execution and missed shots",
+      "names_mentioned": [],
+      "excerpt": "It just came down to us making or missing shots. I think we got whatever we wanted.",
+      "quote": "It just came down to us making or missing shots. I think we got whatever we wanted. We got to the paint, kickout threes, but I feel like shots just didn't go in. You're going to have nights where shots don't go in like that, but at the end we just got to execute and just get stops.",
+      "verbatim_original_language": "",
+      "start_seconds": 8,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dylan Harper on the Spurs offensive struggles tonight: It just came down to us making or missing shots. I think we got whatever we wanted. We got to the paint, kickout threes, but I feel like shots just didn't go in.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper discusses the team's offensive performance and inability to convert open shots during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dylan Harper",
+      "timestamp": "00:47",
+      "summary_phrase": "Dylan Harper on the impact of the Spurs' travel schedule",
+      "names_mentioned": [],
+      "excerpt": "It's the NBA. I feel like every team has a somewhat hectic schedule and traveling.",
+      "quote": "It's the NBA. I feel like every team has a somewhat hectic schedule and traveling. It's that time of year where you're going from city to city, might go to East Coast, come back, and go back in the same week. So the biggest thing for us is just to keep that composure and knowing that with the schedule we have, we have to be focused on the details and our execution.",
+      "verbatim_original_language": "",
+      "start_seconds": 47,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Dylan Harper on managing the Spurs hectic travel schedule: It is the NBA. Every team has a somewhat hectic schedule. The biggest thing for us is just to keep that composure and knowing that we have to be focused on the details and our execution.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper addresses how the team manages the physical and mental demands of the NBA travel schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dylan Harper",
+      "timestamp": "01:26",
+      "summary_phrase": "Dylan Harper on reducing turnovers and maintaining team focus",
+      "names_mentioned": [],
+      "excerpt": "Every turnover we had tonight, there was no selfish play in it.",
+      "quote": "For all of us, just slowing down, getting to our spots, getting to what exactly we want to get to. Every turnover we had tonight, there was no selfish play in it. It was all trying to get the best shot and get our teammates the best shot. Sometimes there's a fine line within searching for that and also you have to be secure with the ball.",
+      "verbatim_original_language": "",
+      "start_seconds": 86,
+      "end_seconds": 112,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dylan Harper on the Spurs turnover issues: There was no selfish play in it. It was all trying to get the best shot and get our teammates the best shot. Sometimes there is a fine line within searching for that and also being secure with the ball.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper explains the team's approach to reducing turnovers while maintaining an unselfish offensive playstyle.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dylan Harper",
+      "timestamp": "01:49",
+      "summary_phrase": "Dylan Harper on the veteran presence of Tobias Harris",
+      "names_mentioned": [
+        "Tobias Harris"
+      ],
+      "excerpt": "He gives us that experience and that stability. Obviously he's been in the league for a pretty long time.",
+      "quote": "He gives us that experience and that stability. Obviously he's been in the league for a pretty long time, so he understands the ins and outs, the runs, stuff of that nature more than we all do. But the biggest thing he gives us is just that confidence. When he gets on the court, he's going to make the right play over and over and over again. He's done everything he's supposed to plus more, especially on the defensive side, and now more so just connecting the puzzle.",
+      "verbatim_original_language": "",
+      "start_seconds": 109,
+      "end_seconds": 143,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dylan Harper on what Tobias Harris brings to the Spurs: He gives us that experience and that stability. When he gets on the court, he is going to make the right play over and over and over again. He has done everything he is supposed to plus more.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tobias Harris"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dylan Harper describes the veteran leadership and stability that Tobias Harris provides to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "nMQvUleqoz4",
+  "url": "https://www.youtube.com/watch?v=nMQvUleqoz4",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-19T04:46:41Z",
+  "duration_seconds": 153,
+  "processed_at": "2026-12-19T06:25:52Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

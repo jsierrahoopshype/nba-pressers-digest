@@ -1,0 +1,321 @@
+{
+  "video_title": "“We'll Learn From This Loss & Get Back On Track.” | LaMelo Ball Postgame Sound | 12.18.26",
+  "speakers_seen": [
+    "LaMelo Ball"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "LaMelo Ball",
+      "timestamp": "00:00",
+      "summary_phrase": "LaMelo Ball on the importance of team effort and defensive focus",
+      "names_mentioned": [],
+      "excerpt": "all five need to be locked in and engaged",
+      "quote": "These team efforts, all five need to be locked in and engaged. You got to know what they like, know their moves, and what they are trying to get to, and just stop it as best as you could.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 15,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "LaMelo Ball on the defensive mindset needed after a loss: All five guys need to be locked in and engaged to know what the opponent is trying to get to.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball discusses the team's need for better defensive focus and engagement after a loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "LaMelo Ball",
+      "timestamp": "00:18",
+      "summary_phrase": "LaMelo Ball identifies defensive execution as the key to offensive success",
+      "names_mentioned": [],
+      "excerpt": "I would say defensively probably. Yeah, probably defensively.",
+      "quote": "I would say defensively probably. Yeah, probably defensively.",
+      "verbatim_original_language": "",
+      "start_seconds": 18,
+      "end_seconds": 23,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "When asked what the team needs to focus on, LaMelo Ball keeps it simple: It is all about the defensive end.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball identifies defense as the primary area for improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "LaMelo Ball",
+      "timestamp": "00:29",
+      "summary_phrase": "LaMelo Ball on adjusting to the opponent's zone defense",
+      "names_mentioned": [],
+      "excerpt": "They play like a zone type of defense. It's real loose, so there's some gaps.",
+      "quote": "They play like a zone type of defense. It's real loose, so there's some gaps and I was just trying to create.",
+      "verbatim_original_language": "",
+      "start_seconds": 29,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "LaMelo Ball breaks down how he attacked the opposing zone defense: It is real loose, so there are gaps and I was just trying to create.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball explains his approach to attacking the opponent's zone defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "LaMelo Ball",
+      "timestamp": "00:43",
+      "summary_phrase": "LaMelo Ball on the lessons learned from back-to-back losses",
+      "names_mentioned": [],
+      "excerpt": "I feel like we learned a lot about ourselves, about them, about the future.",
+      "quote": "I feel like we learned a lot about ourselves, about them, about the future. Off of Ls, you can still learn a lot, honestly more than wins, but you don't want to really lose, especially back-to-back, but it happens.",
+      "verbatim_original_language": "",
+      "start_seconds": 43,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "LaMelo Ball on the recent back to back losses: You can learn a lot from Ls, honestly more than wins, but you do not want to lose.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball reflects on the lessons the team can take from suffering back-to-back losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "LaMelo Ball",
+      "timestamp": "01:07",
+      "summary_phrase": "LaMelo Ball on the team's process for bouncing back from losses",
+      "names_mentioned": [],
+      "excerpt": "pretty much just look at the film, go over it, talk about it tomorrow during practice",
+      "quote": "Pretty much just look at the film, go over it, talk about it tomorrow during practice and just learn from it and take that and go on about the season.",
+      "verbatim_original_language": "",
+      "start_seconds": 67,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "LaMelo Ball on the team process after a tough stretch: We look at the film, go over it, talk about it in practice and just learn from it.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball describes the team's process for reviewing film and preparing for the next practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "LaMelo Ball",
+      "timestamp": "01:23",
+      "summary_phrase": "LaMelo Ball on the impact of Jalen's off-ball movement",
+      "names_mentioned": [
+        "Jalen"
+      ],
+      "excerpt": "it creates gaps, it makes you open, make other people open",
+      "quote": "It helps a lot. It creates gaps, it makes you open, make other people open, and make the defense move, so it helps a lot.",
+      "verbatim_original_language": "",
+      "start_seconds": 83,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "LaMelo Ball on the impact of Jalen's off ball movement: It creates gaps, it makes you open, and it makes the defense move.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "LaMelo Ball explains how Jalen's off-ball movement benefits the team's offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "LaMelo Ball",
+      "timestamp": "01:41",
+      "summary_phrase": "LaMelo Ball on his chemistry and shared goals with Jalen",
+      "names_mentioned": [
+        "Jalen"
+      ],
+      "excerpt": "I love playing basketball with Jalen, so I feel like me and him give what we trying to do",
+      "quote": "When I seen him, he always did that. I love playing basketball with Jalen, so I feel like me and him give what we trying to do a lot, so I think it's nice.",
+      "verbatim_original_language": "",
+      "start_seconds": 101,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "LaMelo Ball on his chemistry with Jalen: I love playing basketball with Jalen. I feel like me and him give what we are trying to do a lot.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "LaMelo Ball discusses his chemistry and shared goals with teammate Jalen.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "LaMelo Ball",
+      "timestamp": "01:59",
+      "summary_phrase": "LaMelo Ball on the team's desire to have injured players back",
+      "names_mentioned": [],
+      "excerpt": "He calls my phone talking about it. I know he want to be out there.",
+      "quote": "Every day. He calls my phone talking about it. I know he want to be out there. We all want him out there, so we just can't wait, but everybody do their injury stuff the right way so you come back 100 and everything.",
+      "verbatim_original_language": "",
+      "start_seconds": 119,
+      "end_seconds": 136,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "LaMelo Ball says the team is eagerly awaiting the return of their injured teammates: He calls my phone talking about it. We all want him out there.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "LaMelo Ball discusses the team's anticipation for an injured player to return to the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "LaMelo Ball",
+      "timestamp": "02:23",
+      "summary_phrase": "LaMelo Ball on Rudy's response to missing games",
+      "names_mentioned": [
+        "Rudy"
+      ],
+      "excerpt": "pretty much just upset probably he didn't play, normal basketball type of things",
+      "quote": "Pretty much just upset probably he didn't play, normal basketball type of things, so pretty much put his energy to the right thing and came out hard, so I thought that was the right thing to do.",
+      "verbatim_original_language": "",
+      "start_seconds": 143,
+      "end_seconds": 157,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "LaMelo Ball on Rudy Gobert dealing with injury: He was upset he could not play, but he put his energy into the right things.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "LaMelo Ball comments on how Rudy Gobert handled the frustration of missing games due to injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "LaMelo Ball",
+      "timestamp": "03:03",
+      "summary_phrase": "LaMelo Ball on maintaining offensive approach against shot blockers",
+      "names_mentioned": [],
+      "excerpt": "I don't think it tries to change. You still just try to create and find what's open",
+      "quote": "I don't think it tries to change. You still just try to create and find what's open, but I mean, it's self-explanatory.",
+      "verbatim_original_language": "",
+      "start_seconds": 183,
+      "end_seconds": 191,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "LaMelo Ball on maintaining his offensive approach against shot blockers: You still just try to create and find what is open.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball explains that his offensive approach does not change when facing shot blockers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "k5xfjVHVvfg",
+  "url": "https://www.youtube.com/watch?v=k5xfjVHVvfg",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-19T05:15:37Z",
+  "duration_seconds": 232,
+  "processed_at": "2026-12-19T06:25:13Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

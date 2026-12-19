@@ -1,0 +1,250 @@
+{
+  "video_title": "Cavs at Pistons | Meleek Thomas & Peyton Watson Post Game | 12.18.2026",
+  "speakers_seen": [
+    "Meleek Thomas",
+    "Peyton Watson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Meleek Thomas",
+      "timestamp": "00:17",
+      "summary_phrase": "Meleek Thomas on Cavaliers' offensive execution and physicality",
+      "names_mentioned": [],
+      "excerpt": "I don't usually think that the offensive side is going to be the problem for us.",
+      "quote": "I think for the most part that we got to a lot of what we wanted offensively. We could have mastered our physicality a little bit, just a little bit more, but other than that, we got a ton of good looks, missed some open shots throughout the course of the game and I don't usually think that the offensive side is going to be the problem for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 17,
+      "end_seconds": 44,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Meleek Thomas says the Cavaliers offensive execution was solid despite the loss, noting that he does not believe the offensive side of the ball will be a long-term problem for the team.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Meleek Thomas discusses the Cavaliers' offensive performance and missed shots following the game against the Pistons.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Meleek Thomas",
+      "timestamp": "01:24",
+      "summary_phrase": "Meleek Thomas on team chemistry and positive direction",
+      "names_mentioned": [],
+      "excerpt": "I don't feel nobody on this team is selfish on the court, off the court.",
+      "quote": "We have great team camaraderie. We do everything for one another. I don't feel nobody on this team is selfish on the court, off the court, so definitely trending in the right direction, and that's why I'm a heavy advocate that everything is going to happen at the right time.",
+      "verbatim_original_language": "",
+      "start_seconds": 84,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Meleek Thomas on the state of the Cavaliers locker room: I do not feel anybody on this team is selfish on the court or off the court.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Meleek Thomas comments on the team's chemistry and camaraderie after the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Peyton Watson",
+      "timestamp": "02:13",
+      "summary_phrase": "Peyton Watson on defensive rebounding and team spirit",
+      "names_mentioned": [],
+      "excerpt": "It looked like we had the right spirit about ourselves to start.",
+      "quote": "I think that we did a good job of making multiple efforts tonight. We could have cleaned up some stuff early with our rebounding. I think we played defense really well a couple of possessions, but we bailed them out letting them get offensive rebounds. But it looked like we had the right spirit about ourselves to start.",
+      "verbatim_original_language": "",
+      "start_seconds": 133,
+      "end_seconds": 155,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Peyton Watson identifies defensive rebounding as a key area for improvement for the team, noting that they bailed out opponents with second-chance opportunities tonight.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson evaluates the team's defensive rebounding performance and overall spirit during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Peyton Watson",
+      "timestamp": "02:44",
+      "summary_phrase": "Peyton Watson on the team's offensive ball movement",
+      "names_mentioned": [],
+      "excerpt": "Offensively, we've been doing a better job of playing with that 0.5 mentality.",
+      "quote": "Offensively, we've been doing a better job of playing with that 0.5 mentality and swinging the ball and just kind of keeping that ball flying around, and I think that that's something that we got to continue to work on as time goes by because that's something that will pay off in the long run.",
+      "verbatim_original_language": "",
+      "start_seconds": 164,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Peyton Watson says the team is focusing on playing with a 0.5 mentality on offense to keep the ball moving and improve their long-term efficiency.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson discusses the team's progress in offensive ball movement and the 0.5 mentality.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Peyton Watson",
+      "timestamp": "03:11",
+      "summary_phrase": "Peyton Watson on team progress and winning culture",
+      "names_mentioned": [],
+      "excerpt": "Everybody here has a positive mentality towards shifting towards a winning culture.",
+      "quote": "Everybody here has a positive mentality towards shifting towards a winning culture. That's something that we've had here, but I think that we've got to continue to put down the right fundamentals and the right daily deposits until we get to where we want to go.",
+      "verbatim_original_language": "",
+      "start_seconds": 191,
+      "end_seconds": 209,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Peyton Watson on the team's development: We have to continue to put down the right fundamentals and the right daily deposits until we get to where we want to go.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson talks about the team's focus on building a winning culture through daily fundamentals.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Peyton Watson",
+      "timestamp": "04:18",
+      "summary_phrase": "Peyton Watson on his role and measuring team progress",
+      "names_mentioned": [],
+      "excerpt": "I'm somebody who I feel is very versatile and somebody who I feel in a lot of ways.",
+      "quote": "I think by how the team is playing, honestly. I think that I'm somebody who adds to whatever the team has going. I'm somebody who I feel is very versatile and somebody who I feel in a lot of ways I have a sacrificial role for this team, just sacrificing all my energy out there, playing hard, taking any tough matchup, doing whatever is asked of me. My main priority is trying to help the team win in any way that I can, regardless of what my role is, regardless if I come off the bench or if I start.",
+      "verbatim_original_language": "",
+      "start_seconds": 258,
+      "end_seconds": 296,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Peyton Watson describes his role with the Cavaliers as sacrificial, emphasizing that he is willing to take any tough matchup and give all his energy regardless of whether he starts or comes off the bench.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson explains his versatile role and his commitment to helping the team win regardless of his status.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Peyton Watson",
+      "timestamp": "05:12",
+      "summary_phrase": "Peyton Watson on coaching staff emphasizing team basketball",
+      "names_mentioned": [],
+      "excerpt": "As a collective group, players, coaches together, we've come together and we've kind of talked about these things.",
+      "quote": "As a collective group, players, coaches together, we've come together and we've kind of talked about these things and just utilizing what we have. We have a really talented team, and I think that you get the most out of that by playing that way and just involving everybody and playing as much team basketball as possible.",
+      "verbatim_original_language": "",
+      "start_seconds": 312,
+      "end_seconds": 334,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Peyton Watson says the Cavaliers coaching staff and players have aligned on a strategy to maximize their talent by playing team basketball and involving everyone in the offense.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Peyton Watson describes how players and coaches are working together to emphasize team basketball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Peyton Watson",
+      "timestamp": "05:41",
+      "summary_phrase": "Peyton Watson on willpower and imposing will on games",
+      "names_mentioned": [],
+      "excerpt": "I think a lot of out winning is willpower, going out there and saying we're not losing this game.",
+      "quote": "I think a lot of out winning is willpower, going out there and saying we're not losing this game no matter what. And I think that our spirit is in the right place, but we've got to continue to impose our will on the game and find ways to not only out-gameplan the other team, but also play harder than the other team, do what it takes more than the other team.",
+      "verbatim_original_language": "",
+      "start_seconds": 341,
+      "end_seconds": 369,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Peyton Watson says winning comes down to willpower, stating the team must focus on playing harder than the opposition and imposing their will on the game.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Peyton Watson reflects on the importance of willpower and playing harder than the opponent to secure wins.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "I_8GoWTcXE8",
+  "url": "https://www.youtube.com/watch?v=I_8GoWTcXE8",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-19T03:57:29Z",
+  "duration_seconds": 370,
+  "processed_at": "2026-12-19T06:26:50Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

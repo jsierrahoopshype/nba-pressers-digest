@@ -1,0 +1,222 @@
+{
+  "video_title": "Darko Rajakovic | Post Game vs Warriors | December 18, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:03",
+      "summary_phrase": "Jakob Poeltl's injury status following the game against the Warriors",
+      "names_mentioned": [
+        "Jakob Poeltl"
+      ],
+      "excerpt": "he was not able to get back in the game second half",
+      "quote": "He was not able to get back in the game second half, obviously as you guys could see. I just talked to him, he said he's feeling okay, but with those kind of things you got to see how he's going to feel in the morning.",
+      "verbatim_original_language": "",
+      "start_seconds": 3,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic says Jakob Poeltl was unable to return in the second half of tonight's game against the Warriors. The team is waiting to see how he feels in the morning regarding his injury status.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jakob Poeltl"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Head coach Darko Rajakovic provides an update on Jakob Poeltl after he left the game against the Warriors with an injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:36",
+      "summary_phrase": "Evaluating Jakob Poeltl's overall impact and performance during the game",
+      "names_mentioned": [
+        "Jakob Poeltl"
+      ],
+      "excerpt": "he made free throws, he was blocking shots, he had five steals",
+      "quote": "He made free throws, he was blocking shots, he had five steals, I would say another probably like 10 deflections. He was everywhere on the floor. He was able during the game to just offensively what he was doing in pick and rolls and how he was setting screens, he did a really good job. And Jakob is that he's ultimate competitor and winner, he's going to try to find a way to help the team win.",
+      "verbatim_original_language": "",
+      "start_seconds": 36,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic praised Jakob Poeltl for his impact against the Warriors, noting his five steals and constant activity. He called Poeltl an ultimate competitor who finds ways to help the team win.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jakob Poeltl"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the performance and impact of Jakob Poeltl during the game against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:09",
+      "summary_phrase": "Team defensive strategy and adjustments against Stephen Curry",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "guys were pretty disciplined on what we needed to do against him",
+      "quote": "A lot of teamwork, you know, guys were pretty disciplined on what we needed to do against him. We were constantly making adjustments throughout the course of the game depending who they had on the floor, who we had on the floor, just constantly trying to do different things of him just not to give him steady dose of anything.",
+      "verbatim_original_language": "",
+      "start_seconds": 69,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on the Raptors defensive strategy against Stephen Curry: We were constantly making adjustments throughout the game to ensure we did not give him a steady dose of anything.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic explains the defensive strategy the Raptors used to contain Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:49",
+      "summary_phrase": "The importance of team effort over size in the paint",
+      "names_mentioned": [
+        "Alen Smailagic",
+        "Jakob Poeltl"
+      ],
+      "excerpt": "it's not the size that you play, it's the size of the heart that you play",
+      "quote": "It's not the size that you play, it's the size of the heart that you play. And our guys did an outstanding job of competing over there. We got 15 offensive rebounds as well. We were just relentless on both ends of the floor.",
+      "verbatim_original_language": "",
+      "start_seconds": 109,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "It is not the size that you play, it is the size of the heart that you play. Darko Rajakovic credited the Raptors for being relentless on both ends of the floor and grabbing 15 offensive rebounds.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic praises the team's effort and rebounding performance after the game against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:14",
+      "summary_phrase": "Stephen Curry's aggressive play and impact on the game",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "when he's aggressive and when he's in that mode and we need him",
+      "quote": "When he's aggressive and when he's in that mode and we need him and we want him to be in that mode all the time, he's a heck of a player and he helps us so much. He took 12 threes tonight, that should be that he's something that he's doing every night. He got six assists there and also competed on defensive end really well.",
+      "verbatim_original_language": "",
+      "start_seconds": 134,
+      "end_seconds": 159,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic wants to see more aggression from his players, noting that taking 12 threes in a game should be a nightly occurrence for those in that mode.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic comments on the aggressive play of Stephen Curry during the matchup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:49",
+      "summary_phrase": "Jamal Shead's defensive performance and role in the team",
+      "names_mentioned": [
+        "Jamal Shead",
+        "Stephen Curry"
+      ],
+      "excerpt": "Jamal Shead he does really really good job on him",
+      "quote": "Some of the guys on our roster they already played against him. Jamal Shead he does really really good job on him as much as you can. That's why we started him tonight because he gave us he gave us a blueprint of how we need to guard and he did really good job there. And then some of the new guys we also wanted them to see what it looks like.",
+      "verbatim_original_language": "",
+      "start_seconds": 169,
+      "end_seconds": 197,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic explained that Jamal Shead earned the start tonight because of his defensive blueprint on how to guard opponents, adding that he wanted the new guys to see what that level of play looks like.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jamal Shead",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darko Rajakovic explains why he chose to start Jamal Shead to defend Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "6mwIj7eXFac",
+  "url": "https://www.youtube.com/watch?v=6mwIj7eXFac",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-19T04:10:06Z",
+  "duration_seconds": 217,
+  "processed_at": "2026-12-19T06:26:45Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

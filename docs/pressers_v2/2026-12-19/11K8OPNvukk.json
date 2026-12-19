@@ -1,0 +1,344 @@
+{
+  "video_title": "POSTGAME SOUND: ORLANDO MAGIC VS. BROOKLYN NETS | SUGGS & BITADZE",
+  "speakers_seen": [
+    "Jalen Suggs",
+    "Goga Bitadze"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jalen Suggs",
+      "timestamp": "00:06",
+      "summary_phrase": "Jalen Suggs on his career-high 45-point performance and team accountability",
+      "names_mentioned": [],
+      "excerpt": "I was a vessel tonight and I'm just blessed to be chosen to come out here",
+      "quote": "The Lord strengthens and empowers me every day, so I know that's where the most credit goes. Secondly, I got teammates that speak life into me every day, coaches that speak life into me every day, and that makes a big difference. All these games we play, they don't all look perfect, they're not all ideal, especially when you hold yourself to such a high standard. Every day, they make sure that I'm held accountable. They make sure that they're speaking life into me, giving me love, pouring into my cup as I pour into everybody else's. In an environment like that, I think it produces games like this. So, credit all around. I was a vessel tonight and I'm just blessed to be chosen to come out here, have a fun one and, most importantly, win the game.",
+      "verbatim_original_language": "",
+      "start_seconds": 6,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jalen Suggs on his career high 45 point night: I was a vessel tonight and I am just blessed to be chosen to come out here, have a fun one and, most importantly, win the game.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs reflects on his 45-point performance and the team's collective effort following a win against the Brooklyn Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jalen Suggs",
+      "timestamp": "01:14",
+      "summary_phrase": "Jalen Suggs on focusing on winning rather than his scoring total",
+      "names_mentioned": [],
+      "excerpt": "I really wasn't looking up there a whole lot to be honest. I kept looking at the score",
+      "quote": "I really wasn't looking up there a whole lot to be honest. I kept looking at the score because it really didn't go much higher than a six-point lead, five-point lead. So, that's really where I was at most of the night and just trying to continue to do my part on both ends of the floor to help get us a win. So, yeah, I don't know. It really wasn't a moment. I did know when I missed the two free throws that that stopped me from getting to the 40-piece, but yeah, like I said, all-around effort tonight and that was a really fun game.",
+      "verbatim_original_language": "",
+      "start_seconds": 74,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jalen Suggs says he was not focused on his scoring total during his 45 point performance: I really was not looking up there a whole lot to be honest. I kept looking at the score because it really did not go much higher than a six point lead.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs explains that he was focused on the game score and winning rather than his individual scoring total.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jalen Suggs",
+      "timestamp": "01:48",
+      "summary_phrase": "Jalen Suggs on the team's collective effort in the absence of key players",
+      "names_mentioned": [
+        "Wendell Carter Jr.",
+        "Goga Bitadze"
+      ],
+      "excerpt": "Vucevic did a great job in starting lineup and he was on the glass for us",
+      "quote": "Full team effort. They've been playing good basketball of late, Brooklyn has. New life, they're shooting a lot of threes and they're hitting at a high clip, especially today. They shot it pretty well, especially early. So, a lot of credit out to those guys, they fight every time we play them. But everybody had to step up. Vucevic did a great job in starting lineup and he was on the glass for us. He was a calm presence. Goga was amazing, per usual, catching lobs and killing the paint, helping us protect the rim, and the rest of the guys stayed in it and continued to do their part.",
+      "verbatim_original_language": "",
+      "start_seconds": 108,
+      "end_seconds": 150,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jalen Suggs on the Magic team effort: Full team effort. Everybody had to step up. Vucevic did a great job in starting lineup and he was on the glass for us. He was a calm presence.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Vucevic",
+          "Goga Bitadze"
+        ],
+        "teams": [
+          "ORL",
+          "BKN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Suggs praises the contributions of Nikola Vucevic and Goga Bitadze in the team's victory over the Brooklyn Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jalen Suggs",
+      "timestamp": "02:55",
+      "summary_phrase": "Jalen Suggs on maintaining aggression when key teammates are sidelined",
+      "names_mentioned": [],
+      "excerpt": "I'm not either one of those guys, so when they are out, just trying to continue",
+      "quote": "I mean a little bit for sure. I'd be lying if I said it's not at all, but I've talked about it, I'm not either one of those guys, so when they are out, just trying to continue to do my part to help us win games, whether that's this, whether it's I'm in the teens when I'm dishing out dimes and I'm helping our team, teammates getting involved, whoever has the hot hand that night, throwing lobs to my big fella who just walked in the room, big 35, or we're playing defense and getting stops. All the games look different every night, that's the beauty of the NBA and tonight was just one of these.",
+      "verbatim_original_language": "",
+      "start_seconds": 175,
+      "end_seconds": 220,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jalen Suggs on stepping up while teammates are out: I would be lying if I said it is not at all, but I have talked about it, I am not either one of those guys, so when they are out, just trying to continue to do my part to help us win.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Goga Bitadze"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Suggs discusses his mindset and role in helping the team win while key teammates are sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jalen Suggs",
+      "timestamp": "03:47",
+      "summary_phrase": "Jalen Suggs on his process for finding open shots in the paint",
+      "names_mentioned": [
+        "Goga Bitadze"
+      ],
+      "excerpt": "They were hitting, doubling on Dez. Found a gap, turned, they spread out to our shooters",
+      "quote": "They were hitting, doubling on Dez. Found a gap, turned, they spread out to our shooters. I was about to throw a lob to Goga, they run backed up and shot the floater. So, really just going through read progression. Dez, a good job being patient, getting me the ball in there, and then taking my time through the progressions and finishing.",
+      "verbatim_original_language": "",
+      "start_seconds": 227,
+      "end_seconds": 251,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jalen Suggs on his offensive process: Really just going through read progression. Dez, a good job being patient, getting me the ball in there, and then taking my time through the progressions and finishing.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Goga Bitadze"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs describes his decision-making process during a specific offensive play involving Goga Bitadze.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jalen Suggs",
+      "timestamp": "05:12",
+      "summary_phrase": "Jalen Suggs on his career-high 45 points and high school record",
+      "names_mentioned": [
+        "Arno"
+      ],
+      "excerpt": "I've beat this in high school against Arno, but it's been a long time",
+      "quote": "No, I've beat this in high school against Arno, but it's been a long time. In a long time, this is the most points I've had. Yeah, it was I think 51, 52.",
+      "verbatim_original_language": "",
+      "start_seconds": 312,
+      "end_seconds": 325,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Jalen Suggs notes his 45 points against the Nets is his career high in the NBA, but mentions he once scored 51 or 52 in a high school game.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs notes that his 45-point game is his highest scoring performance since his high school career.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Goga Bitadze",
+      "timestamp": "06:08",
+      "summary_phrase": "Goga Bitadze on Jalen Suggs' leadership and performance",
+      "names_mentioned": [
+        "Jalen Suggs"
+      ],
+      "excerpt": "We are more happy for him than he is for himself to be honest",
+      "quote": "Everybody's happy for him. We are more happy for him than he is for himself to be honest. We just see how much work he puts in, how much he cares, and to see him go off like this and get us this win, we needed somebody to lead us and I think he did a great job doing that. 45, 7 and 7 on efficient shooting, so he was out there just winning us the game to be honest.",
+      "verbatim_original_language": "",
+      "start_seconds": 368,
+      "end_seconds": 399,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Goga Bitadze on Jalen Suggs: Everybody is happy for him. We are more happy for him than he is for himself to be honest. We just see how much work he puts in, how much he cares.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Suggs"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Goga Bitadze expresses his happiness for Jalen Suggs after his career-high scoring performance in the win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Goga Bitadze",
+      "timestamp": "06:49",
+      "summary_phrase": "Goga Bitadze on Jalen Suggs' ability to step up and lead",
+      "names_mentioned": [
+        "Jalen Suggs"
+      ],
+      "excerpt": "He doesn't need us to tell him what to do, what team needs from him",
+      "quote": "I think he knows what he has to do, when to be aggressive, when to make plays for others. He doesn't need us to tell him what to do, what team needs from him and I think he made great plays today, great reads and defensively we know what he's going to do every single game. So, it was offense for him today and super, super happy for him.",
+      "verbatim_original_language": "",
+      "start_seconds": 409,
+      "end_seconds": 436,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Goga Bitadze on Jalen Suggs: He does not need us to tell him what to do, what team needs from him and I think he made great plays today, great reads and defensively we know what he is going to do every single game.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Suggs"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Goga Bitadze discusses Jalen Suggs' leadership and his ability to read the game effectively.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Goga Bitadze",
+      "timestamp": "07:21",
+      "summary_phrase": "Goga Bitadze on the team's collective effort to secure the win",
+      "names_mentioned": [
+        "Jalen Suggs",
+        "Vucevic",
+        "AB",
+        "Tristan"
+      ],
+      "excerpt": "Everybody knew that we were bodies down and it would take this kind of game",
+      "quote": "Everybody was really good. We held them to 97 points and they're a good team, they shoot a lot of threes, they've been scoring on other teams. So, I think everybody knew that we were bodies down and it would take this kind of game for us to win and everybody, Vucevic was huge for us, six offensive rebounds, hit a great shot in the fourth and just defensively I think he had a tough job guarding and sharp on the glass and he did amazing job on that. And just everybody out there, AB, Tristan, obviously not a great shooting night for most of us, but still we stayed with it, stuck together and grind out this win and it was huge for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 441,
+      "end_seconds": 489,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Goga Bitadze on the Magic defensive effort: Everybody knew that we were bodies down and it would take this kind of game for us to win and everybody, Vucevic was huge for us, six offensive rebounds.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Vucevic"
+        ],
+        "teams": [
+          "ORL",
+          "BKN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Goga Bitadze highlights the team's defensive effort and Nikola Vucevic's performance in the win against the Brooklyn Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Goga Bitadze",
+      "timestamp": "08:39",
+      "summary_phrase": "Goga Bitadze on his performance and team presence",
+      "names_mentioned": [
+        "Pain",
+        "Doctor Doom"
+      ],
+      "excerpt": "I look like Pain or Doctor Doom, so I got a little more aura",
+      "quote": "Vidjećemo kako osjećam, ovaj, ali dobro izgleda. Mislim, izgledam kao ovaj Pain ili Doctor Doom, tako da, da, malo više aura, vidjećemo.",
+      "verbatim_original_language": "Vidjećemo kako osjećam, ovaj, ali dobro izgleda. Mislim, izgledam kao ovaj Pain ili Doctor Doom, tako da, da, malo više aura, vidjećemo.",
+      "start_seconds": 519,
+      "end_seconds": 527,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Goga Bitadze on his current look: I look like Pain or Doctor Doom, so, yeah, a little bit more aura.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Goga Bitadze makes a lighthearted comment about his appearance while wearing protective gear.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "11K8OPNvukk",
+  "url": "https://www.youtube.com/watch?v=11K8OPNvukk",
+  "channel_team": "Orlando Magic",
+  "published": "2026-12-19T04:35:23Z",
+  "duration_seconds": 538,
+  "processed_at": "2026-12-19T06:26:03Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

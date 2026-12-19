@@ -1,0 +1,249 @@
+{
+  "video_title": "Collin Murray-Boyles | Post Game vs Warriors | December 18, 2026",
+  "speakers_seen": [
+    "Collin Murray-Boyles"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "00:05",
+      "summary_phrase": "Collin Murray-Boyles on team growth during injury-plagued stretch",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Kawhi Leonard"
+      ],
+      "excerpt": "everybody sees it as an opportunity to grow",
+      "quote": "I think everybody sees it as an opportunity to grow. Obviously, games are going to be harder with those two not on the court, that's just how it is. But we can't look at it as a negative. We all have something we're trying to get to, we're trying to get better individually and as a team. Us getting our chemistry without having them at the head of our offense, having to figure other things out, I feel that's a real big benefit for our growth and for our potential going forward. So I think this stretch is going to be really good for us.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Collin Murray-Boyles says the Raptors are using this injury-plagued stretch as an opportunity to grow and build chemistry without their primary offensive leaders.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Collin Murray-Boyles discusses how the Raptors are using a period of injury-related absences to develop team chemistry and growth.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "01:23",
+      "summary_phrase": "Collin Murray-Boyles on the difficulty of guarding off-ball movement",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "that off-ball movement is something dangerous",
+      "quote": "That off-ball movement is something dangerous. He's been doing this for who knows how long and it's still super hard to guard. Same getting off-ball, he's a very, very high IQ player, knows how to get guys open and knows how to create for them and for himself off of those situations. I think Malachi Flynn and Christian Koloko really did a good job putting pressure on him, trying to limit his catches as much as possible. So I attribute holding him to those two for real.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 116,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Collin Murray-Boyles credits Malachi Flynn and Christian Koloko for their defensive effort in limiting Stephen Curry's off-ball movement tonight.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry",
+          "Malachi Flynn",
+          "Christian Koloko"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Collin Murray-Boyles praises the defensive effort of his teammates against Stephen Curry's off-ball movement during the post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "02:03",
+      "summary_phrase": "Collin Murray-Boyles on defending Stephen Curry's off-ball motion",
+      "names_mentioned": [
+        "Gary Payton II",
+        "Stephen Curry"
+      ],
+      "excerpt": "regardless of it doesn't matter, you're always looking at where Steph is",
+      "quote": "Regardless of, it doesn't matter, you're always looking at where Steph is. Sometimes they're going to be open, that's just what it is. But our main goal is just don't let Steph take over the game. That was our biggest goal, so we accomplished that.",
+      "text_blocks": [],
+      "start_seconds": 123,
+      "end_seconds": 140,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Collin Murray-Boyles on the defensive game plan against the Warriors: Our main goal was just don't let Steph take over the game.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Collin Murray-Boyles explains the defensive game plan to limit Stephen Curry's impact on the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "02:35",
+      "summary_phrase": "Collin Murray-Boyles on IQ's impact on team offense",
+      "names_mentioned": [
+        "Immanuel Quickley"
+      ],
+      "excerpt": "him trying to orchestrate the offense, getting everybody in the right positions, calling his own shots",
+      "quote": "Him trying to orchestrate the offense, getting everybody in the right positions, calling his own shots and also calling plays for other people, I think him just keep taking on that point guard role and just excelling in that aspect is going to be very big. I think obviously with Scottie out now, he's going to have more of that on his plate, and this is just the start of what he's going to become. He's going to be a really good guard for us.",
+      "text_blocks": [],
+      "start_seconds": 155,
+      "end_seconds": 188,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Collin Murray-Boyles expects Immanuel Quickley to continue growing in his role as a point guard while Scottie Barnes is sidelined.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Collin Murray-Boyles discusses a teammate taking on a larger playmaking role following the injury to Scottie Barnes.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "03:12",
+      "summary_phrase": "Collin Murray-Boyles on his focus on aggressive rim attacks",
+      "names_mentioned": [],
+      "excerpt": "me just trying to get to the rim be aggressive",
+      "quote": "Obviously, I think the biggest emphasis was me just trying to get to the rim be aggressive. I feel like that's the biggest thing, and with that, free throws are going to come. So, you know, just try to stay in the gym with that, work on my shooting, and you know, everything, just to stay sharp as possible. And obviously this time off, I got a lot of chances to do that.",
+      "text_blocks": [],
+      "start_seconds": 192,
+      "end_seconds": 220,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Collin Murray-Boyles says his primary focus right now is being aggressive and attacking the rim to generate more free throw opportunities.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Collin Murray-Boyles explains his personal focus on being aggressive and attacking the rim to generate free throws.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "03:40",
+      "summary_phrase": "Collin Murray-Boyles on developing game speed and rhythm",
+      "names_mentioned": [],
+      "excerpt": "this is my first time doing this, so I'm not going to be nowhere near perfect",
+      "quote": "This is my first time doing this, so I'm not going to be nowhere near perfect. But getting the reps, watching the film, that's going to be the two things that I really just need to get right with. So it's going to be a process for sure. Like I said before, this stretch where we don't have Scottie or whoever else is injured, you know, just taking those opportunities to be aggressive and learn.",
+      "text_blocks": [],
+      "start_seconds": 220,
+      "end_seconds": 249,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Collin Murray-Boyles admits he is still learning the ropes of the NBA game: This is my first time doing this so I am not going to be nowhere near perfect.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Collin Murray-Boyles reflects on his personal development and the learning process while the team deals with injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "04:16",
+      "summary_phrase": "Collin Murray-Boyles on team growth and role identification",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "still trying to identify roles",
+      "quote": "We haven't been healthy the whole season, damn near. We always have a different lineup, different starting five. It is what it is. But you know, just having that, obviously practicing like that every day, just figuring out what each other likes to do, still trying to identify roles, you know, that's the part of grind. You're not going to have it figured out, especially with new pieces. Obviously, we have a scheme, but you know, just really trying to figure out what each person is like really, really good at and honing in on that. So yeah, that's going to be a big emphasis.",
+      "text_blocks": [],
+      "start_seconds": 256,
+      "end_seconds": 296,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Collin Murray-Boyles on the Raptors' constant lineup changes: We have not been healthy the whole season so we are still trying to identify roles.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Collin Murray-Boyles describes the challenge of identifying team roles while dealing with frequent lineup changes due to injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "OqTuhfeyXWg",
+  "url": "https://www.youtube.com/watch?v=OqTuhfeyXWg",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-19T04:10:34Z",
+  "duration_seconds": 314,
+  "processed_at": "2026-12-19T06:26:34Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

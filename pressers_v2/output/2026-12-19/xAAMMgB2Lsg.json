@@ -1,0 +1,94 @@
+{
+  "video_title": "Post Game Press Conference l Kevin Huerter l Pistons vs  Cavaliers   12.18.26 #NBA",
+  "speakers_seen": [
+    "Kevin Huerter"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kevin Huerter",
+      "timestamp": "00:27",
+      "summary_phrase": "Kevin Huerter on his evolving role and team identity",
+      "names_mentioned": [
+        "Kyle Korver"
+      ],
+      "excerpt": "I've been the opposite of Kyle Korver so far this year, so just trying to do my thing.",
+      "quote": "Just trying to buy into what the coaching staff is telling me here, the identity of this team. I've been the opposite of Kyle Korver so far this year, so just trying to do my thing, figure it out, just be impactful in the minutes I'm out there, figure out ways to affect the team in positive ways, and nights like tonight, it's obviously good to see them fall.",
+      "text_blocks": [],
+      "start_seconds": 27,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kevin Huerter on his adjustment to the Pistons system: I have been the opposite of Kyle Korver so far this year, so I am just trying to figure it out and be impactful in the minutes I am out there.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Kevin Huerter discusses his adjustment to his new role and team identity following the game against the Cavaliers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kevin Huerter",
+      "timestamp": "01:08",
+      "summary_phrase": "Kevin Huerter on the defensive development of Abuka Okorie",
+      "names_mentioned": [
+        "Abuka Okorie",
+        "Donovan Mitchell",
+        "DJ",
+        "Asar",
+        "Cade",
+        "Elijah"
+      ],
+      "excerpt": "He takes on challenges, he's not afraid to guard anybody.",
+      "quote": "I know honestly, I think everyone's been impressed by that. In some ways it started this summer, our team camps and our training camp, and us practicing, picking up full court, and he's turning and he's got DJ and in his mid, he's got Asar on him full court and Cade and Elijah picking up full court. In some ways I think the other guys in the building have rubbed off on him in a good way, and he's been willing to do that since really in training camp. Like a lot of guys on our team, he's fully capable, and he's stepped up every opportunity I think he's got, especially on that side of the floor. Everyone's been impressed with that. He takes on challenges, he's not afraid to guard anybody. His first time playing some of the All-Stars on that team tonight and he didn't blink.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 125,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Kevin Huerter on Abuka Okorie: He takes on challenges, he is not afraid to guard anybody. His first time playing some of the All-Stars on that team tonight and he did not blink.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Abuka Okorie",
+          "DJ",
+          "Asar",
+          "Cade Cunningham",
+          "Elijah"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kevin Huerter praises the defensive development and effort of teammate Abuka Okorie during the post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "xAAMMgB2Lsg",
+  "url": "https://www.youtube.com/watch?v=xAAMMgB2Lsg",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-19T03:43:32Z",
+  "duration_seconds": 132,
+  "processed_at": "2026-12-19T06:26:58Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

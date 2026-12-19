@@ -1,0 +1,161 @@
+{
+  "video_title": "Kel'el Ware Postgame Media Availability | 12.18.26",
+  "speakers_seen": [
+    "Kel'el Ware"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kel'el Ware",
+      "timestamp": "00:10",
+      "summary_phrase": "Kel'el Ware on his impact through positive energy and play",
+      "names_mentioned": [],
+      "excerpt": "it's honestly just coming out with the positive energy. I mean, just playing more, liking that attack.",
+      "quote": "It's honestly just coming out with the positive energy. I mean, just playing more, liking that attack. Also it comes with making shots too. But honestly, even on the defensive side too, just playing more with the energy, rebounding the ball, just talking more, I would say. It's a different shift.",
+      "text_blocks": [],
+      "start_seconds": 10,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kel'el Ware says his recent impact comes down to bringing positive energy and staying aggressive on both ends of the floor. He notes that making shots helps, but the defensive intensity and communication are what create a different shift.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware discusses his approach to bringing energy and defensive intensity to the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kel'el Ware",
+      "timestamp": "00:40",
+      "summary_phrase": "Kel'el Ware on the importance of communication and team execution",
+      "names_mentioned": [],
+      "excerpt": "I think it just still comes down to communicating and just going out there and just executing.",
+      "quote": "I think it just still comes down to communicating and just going out there and just executing and keeping the same game plan that we talked about in the shootaround. And just coming out there and competing. Still, everybody has to have that energy, you know, still just going out there and competing.",
+      "text_blocks": [],
+      "start_seconds": 40,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Kel'el Ware emphasizes the importance of team execution and sticking to the game plan discussed at shootaround to maintain consistency on the court.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware explains the importance of communication and executing the team game plan during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kel'el Ware",
+      "timestamp": "01:38",
+      "summary_phrase": "Kel'el Ware on the importance of getting easy baskets early",
+      "names_mentioned": [],
+      "excerpt": "whenever you can get an easy one first, it kind of sets it up for the game.",
+      "quote": "I feel like whenever you can get an easy one first, it kind of sets it up for the rest of the game. It kind of sets the tone up for the rest of the game. You know, you play with a different energy, I would say.",
+      "text_blocks": [],
+      "start_seconds": 98,
+      "end_seconds": 116,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Getting an easy basket early is key for Kel'el Ware. He says it sets the tone for the rest of the game and allows the team to play with a different energy.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware describes how scoring easy baskets early in the game helps set the tone for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kel'el Ware",
+      "timestamp": "02:16",
+      "summary_phrase": "Kel'el Ware on the importance of securing long rebounds",
+      "names_mentioned": [],
+      "excerpt": "I would say it's important that they get the long rebounds. Short rebounds, I need to get.",
+      "quote": "I would say it's important that they get the long rebounds. Short rebounds, I need to get out of the way so I can grab my rebound. But I feel like, yeah, I mean, but that's still good to overall, you know. I want to go grab rebounds. Obviously I feel some type of way if they come in taking my rebounds, the ones that are right there by me. But you know, at the end of the day, like I said, it's still good. But I feel like we still need to do a better job of grabbing the long rebounds, because those are the ones that the guards are, you know, supposed to get in our box out and be able to go, you know, attack those.",
+      "text_blocks": [],
+      "start_seconds": 136,
+      "end_seconds": 186,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Kel'el Ware admits he feels some type of way when teammates take rebounds that are right by him. He says while it is good for the team, he wants to grab those boards himself.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware talks about the team's need to improve at securing long rebounds.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kel'el Ware",
+      "timestamp": "02:46",
+      "summary_phrase": "Kel'el Ware on his development in being aggressive",
+      "names_mentioned": [],
+      "excerpt": "I feel like it comes with just finding like that rhythm and just getting more of the.",
+      "quote": "I feel like it comes with just finding like that rhythm and just getting more of the in-game situations and doing those moves in game and the way you get more comfortable with it.",
+      "text_blocks": [],
+      "start_seconds": 166,
+      "end_seconds": 179,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kel'el Ware on his development as an aggressive player: It comes with finding a rhythm and getting more comfortable by executing moves in live in-game situations.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kel'el Ware discusses his personal development and becoming more comfortable with aggressive moves in game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "vLGWJthSIoU",
+  "url": "https://www.youtube.com/watch?v=vLGWJthSIoU",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-19T04:27:30Z",
+  "duration_seconds": 201,
+  "processed_at": "2026-12-19T06:26:20Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

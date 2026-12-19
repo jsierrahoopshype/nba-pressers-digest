@@ -1,0 +1,363 @@
+{
+  "video_title": "Media Availability: Coach Caporn, Kyshawn George, and Alex Sarr | 12.19.26",
+  "speakers_seen": [
+    "Adam Caporn",
+    "Kyshawn George",
+    "Alex Sarr"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Adam Caporn",
+      "speakers": [],
+      "timestamp": "00:36",
+      "summary_phrase": "Adam Caporn on Anthony Davis's impact and team performance",
+      "names_mentioned": [
+        "Anthony Davis",
+        "Will Riley"
+      ],
+      "excerpt": "Anthony Davis has been a warrior for us and a great player, and I appreciate his efforts.",
+      "quote": "Anthony Davis has been a warrior for us and a great player, and I appreciate his efforts. It enabled us to play a bit faster, and with the lineup the Knicks put out there, we were able to start Will Riley and we match up well with them, I think. We have played that team well previously with Anthony Davis in the lineup and I think it just speaks to our depth.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 36,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Adam Caporn on the Wizards rotation and the impact of Anthony Davis: Anthony Davis has been a warrior for us and a great player, and I appreciate his efforts.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anthony Davis",
+          "Will Riley"
+        ],
+        "teams": [
+          "WAS",
+          "NYK"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Adam Caporn discusses the impact of Anthony Davis and the decision to start Will Riley against the Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Adam Caporn",
+      "speakers": [],
+      "timestamp": "01:30",
+      "summary_phrase": "Adam Caporn on Kyshawn George's defensive versatility",
+      "names_mentioned": [
+        "Kyshawn George"
+      ],
+      "excerpt": "Kyshawn George's ability to have an early hand and block that without fouling is a special talent.",
+      "quote": "Kyshawn George is a two-way player, and those moments, there is some learning there. I thought the switch was a little late, but his ability to have an early hand and block that without fouling is a special talent. His future as a two-way player is very bright.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Coach Adam Caporn on Kyshawn George: His ability to have an early hand and block that without fouling is a special talent. His future as a two-way player is very bright.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kyshawn George"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Coach Adam Caporn praises Kyshawn George for his defensive versatility and potential as a two-way player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Adam Caporn",
+      "speakers": [],
+      "timestamp": "02:11",
+      "summary_phrase": "Adam Caporn on the team's ability to play small-ball",
+      "names_mentioned": [
+        "Anthony Davis",
+        "Alex Sarr",
+        "Deandre Ayton"
+      ],
+      "excerpt": "It is encouraging that the team can go suddenly to a one-big lineup and successfully play that style.",
+      "quote": "It is encouraging that the team can go suddenly to a one-big lineup and successfully play that style. We start Alex Sarr and Anthony Davis together, and they play other minutes together, but we also play with one big at other times, so we are used to it. The biggest thing tonight was Deandre Ayton being ready to play. He has been working, he has had a great attitude, and I could not appreciate him more for that.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 131,
+      "end_seconds": 161,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Coach Adam Caporn praises Deandre Ayton for his readiness and attitude: He has been working, he has had a great attitude, and I could not appreciate him more for that.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Alex Sarr",
+          "Anthony Davis",
+          "Deandre Ayton"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coach Adam Caporn discusses the team's ability to play small-ball and praises Deandre Ayton for his readiness.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Adam Caporn",
+      "speakers": [],
+      "timestamp": "03:07",
+      "summary_phrase": "Adam Caporn on the team's focus on three-point shooting",
+      "names_mentioned": [
+        "AJ Moore"
+      ],
+      "excerpt": "It is something we have been talking about and focusing on that we want the catch-and-shoot three-point rate.",
+      "quote": "It is something we have been talking about and focusing on that we want the catch-and-shoot three-point rate to go up. We played through AJ Moore and his ability to touch the paint was a factor. I also think it has just been an emphasis and we have been making steps there. It was a strong emphasis today that this team is going to collapse as Boston did and we did not kick it out enough against Boston.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 187,
+      "end_seconds": 217,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Adam Caporn on the team's offensive focus: It is something we have been talking about and focusing on that we want the catch and shoot three point rate to go up.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "AJ Moore"
+        ],
+        "teams": [
+          "WAS",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Coach Adam Caporn explains the team's focus on three-point shooting and offensive execution against Boston.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kyshawn George",
+      "speakers": [],
+      "timestamp": "07:22",
+      "summary_phrase": "Kyshawn George on the team's success with a one-big lineup",
+      "names_mentioned": [
+        "Anthony Davis",
+        "Alex Sarr",
+        "Deandre Ayton"
+      ],
+      "excerpt": "I want to shout out Deandre Ayton, the way he came in and impacted the game.",
+      "quote": "First of all, I want to shout out Deandre Ayton, the way he came in and impacted the game with his rebounding and all that, I think it was big time. It allowed us to play fast, use our athleticism a little bit better on the wings when we run, and I think we did a great job of compensating the lack of rebounding and paint protection.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 442,
+      "end_seconds": 468,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kyshawn George on Deandre Ayton's impact: I want to shout out Deandre Ayton, the way he came in and impacted the game with his rebounding and all that, I think it was big time.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Deandre Ayton"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kyshawn George highlights the impact of Deandre Ayton on the team's rebounding and pace.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kyshawn George",
+      "speakers": [],
+      "timestamp": "08:45",
+      "summary_phrase": "Kyshawn George on his defensive impact and block record",
+      "names_mentioned": [],
+      "excerpt": "It is just a testament to my effort, just trying to be in the right spot right time.",
+      "quote": "It is just a testament to my effort, just trying to be in the right spot right time and anticipate the shot going up. I know I bit on a pump fake at the end of the game, so it is kind of got to be smart with that, but just being able to impact the game however I can.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 525,
+      "end_seconds": 548,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kyshawn George on his defensive approach: It is just a testament to my effort, just trying to be in the right spot right time and anticipate the shot going up.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Kyshawn George reflects on his defensive effort and the need to be smarter regarding pump fakes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Alex Sarr",
+      "speakers": [],
+      "timestamp": "11:33",
+      "summary_phrase": "Alex Sarr on his individual performance and team balance",
+      "names_mentioned": [],
+      "excerpt": "Mixing it up between the inside and outside, finishing the easy ones at the rim.",
+      "quote": "Mixing it up between the inside and outside, finishing the easy ones at the rim. I think just the whole team, us playing fast, us playing together, I feel like everyone gets their shot and obviously it was good for us today. We had a lot of guys in double figures, so it was a good game.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 693,
+      "end_seconds": 715,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Alex Sarr on the team's balanced scoring: We had a lot of guys in double figures, so it was a good game.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Alex Sarr discusses the team's balanced offensive performance and playing at a fast pace.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Alex Sarr",
+      "speakers": [],
+      "timestamp": "13:16",
+      "summary_phrase": "Alex Sarr on learning from high-stakes game environments",
+      "names_mentioned": [
+        "AJ Moore",
+        "Kyshawn George",
+        "Will Riley"
+      ],
+      "excerpt": "I feel like you can you can really feel it in the fourth quarter, end of the fourth quarter.",
+      "quote": "I feel like there is a lot we can learn from it. I would say definitely it is a possession game. I feel like you can you can really feel it in the fourth quarter, end of the fourth quarter how every possession matter, every rebound, every turnover is going to cost you. So yeah, just knowing how important the possessions are.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 796,
+      "end_seconds": 820,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Alex Sarr on the intensity of late-game situations: I feel like you can really feel it in the fourth quarter, end of the fourth quarter how every possession matter, every rebound, every turnover is going to cost you.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Alex Sarr talks about the importance of individual possessions in high-stakes fourth-quarter situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Alex Sarr",
+      "speakers": [],
+      "timestamp": "14:40",
+      "summary_phrase": "Alex Sarr on building momentum for the next game",
+      "names_mentioned": [],
+      "excerpt": "Rim protection, altering shots, I feel like that helps us get in transition fast.",
+      "quote": "Rim protection, altering shots, I feel like that helps us get in transition fast and help us, you know, pick our pace up.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 880,
+      "end_seconds": 889,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Alex Sarr on his defensive role: Rim protection, altering shots, I feel like that helps us get in transition fast and help us, you know, pick our pace up.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Alex Sarr explains how his rim protection helps the team transition into a faster offensive pace.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Alex Sarr",
+      "speakers": [],
+      "timestamp": "15:03",
+      "summary_phrase": "Alex Sarr on joining the NBPA board",
+      "names_mentioned": [],
+      "excerpt": "I'm around guys that have been doing it for a long time, so you know just me being in those meetings.",
+      "quote": "I am around guys that have been doing it for a long time, so you know just me being in those meetings, learning from them, I feel like it is a lot of interesting parts of the off-the-floor community work that I want to learn about and that puts me in a good position to learn about it.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 903,
+      "end_seconds": 925,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Alex Sarr on joining the NBPA board: I am around guys that have been doing it for a long time, so you know just me being in those meetings, learning from them, I feel like it is a lot of interesting parts of the off the floor community work.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Alex Sarr discusses his motivation for joining the NBPA board to learn about off-the-floor community work.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "rcrixqygrHo",
+  "url": "https://www.youtube.com/watch?v=rcrixqygrHo",
+  "channel_team": "Washington Wizards",
+  "published": "2026-12-19T05:42:31Z",
+  "duration_seconds": 971,
+  "processed_at": "2026-12-19T06:25:06Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

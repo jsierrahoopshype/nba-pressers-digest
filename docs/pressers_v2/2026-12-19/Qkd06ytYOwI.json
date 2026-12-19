@@ -1,0 +1,137 @@
+{
+  "video_title": "Tobias Harris on Spurs Taking Advantage of Their Momentum",
+  "speakers_seen": [
+    "Tobias Harris"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tobias Harris",
+      "timestamp": "00:19",
+      "summary_phrase": "Tobias Harris on the Spurs' inconsistent performance and momentum",
+      "names_mentioned": [],
+      "excerpt": "The game is about momentum and swings, and one thing that we will continue to experience and learn",
+      "quote": "A lot of it had to do with just the flow of the game, but obviously, 36 in the fourth, that's not our standard of basketball. The game is about momentum and swings, and one thing that we will continue to experience and learn is just when we do have that momentum, we have to take advantage of it, especially in a night like tonight. We had low scoring from us offensively early in the game, trying to figure it out and trying to crawl our way back and get stops the best we could. Obviously, that fourth quarter just wasn't our best.",
+      "verbatim_original_language": "",
+      "start_seconds": 19,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tobias Harris says giving up 36 points in the fourth quarter is not the standard of basketball they want to play and emphasized the need to capitalize on momentum swings.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tobias Harris discusses the team's defensive struggles and inability to maintain momentum during the fourth quarter against the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tobias Harris",
+      "timestamp": "01:36",
+      "summary_phrase": "Tobias Harris on finding energy through defense and transition",
+      "names_mentioned": [],
+      "excerpt": "We obviously want to fuel that through our defense, and find stops, get out in transition.",
+      "quote": "For us, it's just figuring out ways that we can garner some energy out there. We obviously want to fuel that through our defense, and find stops, get out in transition. For the most part, early on, we had good looks, just didn't fall. As the game trickled down in the second half, third, fourth quarter, we really have to figure out getting quality looks time after time and again that we can be okay with. We'll continue to figure that out as a group.",
+      "verbatim_original_language": "",
+      "start_seconds": 96,
+      "end_seconds": 129,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tobias Harris on the team offensive struggles saying they need to find energy through their defense and transition to get quality looks consistently.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tobias Harris explains the team's need to generate energy through defensive stops and transition play to improve offensive efficiency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tobias Harris",
+      "timestamp": "03:03",
+      "summary_phrase": "Tobias Harris on his physical health and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "I've been feeling good. Just figuring out my flow, my spots on the floor.",
+      "quote": "I've been feeling good. Just figuring out my flow, my spots on the floor, and really, I feel good health-wise, which is always the biggest factor right now. Conditioning is getting better, and so, game after game, just taking it one game at a time. I truly enjoy playing with this group, these guys, this coaching staff, and everybody included. I want to win more than anything. I'm always my toughest critic, and I'll go back and evaluate the game and figure out ways that I can be better for our group.",
+      "verbatim_original_language": "",
+      "start_seconds": 183,
+      "end_seconds": 218,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Tobias Harris says he is feeling good health wise and is focused on mastering his role as he continues to adjust to his new team.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tobias Harris provides an update on his physical health and his commitment to improving his performance for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tobias Harris",
+      "timestamp": "04:40",
+      "summary_phrase": "Tobias Harris on adjusting to his role off the bench",
+      "names_mentioned": [],
+      "excerpt": "I always look at how to master my role.",
+      "quote": "It is a little different, just from being used to going early. But just staying loose pretty much, and getting out there and getting ready to go. You always overthink it a little bit, so when I was out there early on, I was like, okay, you got to get going. You got to figure something out, some type of energy shift, and how you're going to play and what you're going to do out there to help the group. But the game is the game, and for me, in this role, it's always figuring out how I always look at how to master my role. With time and with games under my belt, I'll figure out different ways of being as productive as I can be for this group.",
+      "verbatim_original_language": "",
+      "start_seconds": 280,
+      "end_seconds": 330,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tobias Harris on adjusting to a bench role saying he is focused on how to master his role and find ways to be as productive as possible for the group.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tobias Harris reflects on the process of adjusting to his new role coming off the bench for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "Qkd06ytYOwI",
+  "url": "https://www.youtube.com/watch?v=Qkd06ytYOwI",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-19T04:34:39Z",
+  "duration_seconds": 345,
+  "processed_at": "2026-12-19T06:26:02Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

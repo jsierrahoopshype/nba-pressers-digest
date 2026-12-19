@@ -1,0 +1,299 @@
+{
+  "video_title": "Mike Woodson, Zach LaVine break down Kings’ win over Pelicans | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson",
+    "Zach LaVine"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:00",
+      "summary_phrase": "Mike Woodson on the Kings' team effort and defensive consistency",
+      "names_mentioned": [
+        "Precious"
+      ],
+      "excerpt": "I thought Precious set the tone at the beginning of the game and was just solid all the way.",
+      "quote": "It was solid from the beginning to the end. They made their runs when they had to, but we answered the runs. I thought Precious set the tone at the beginning of the game and was just solid all the way through. It's probably the best game we played this season so far as a team. Finally found some offense and our defense was really good throughout the whole 48-minute ball game.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mike Woodson calls the win over the Pelicans the best game the team has played so far this season, citing a total team effort and consistent defense throughout the full 48 minutes.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Precious Achiuwa"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the team's victory over the Pelicans and highlights the impact of Precious Achiuwa.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qgq_9CbeLxs",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:36",
+      "summary_phrase": "Mike Woodson on Zach LaVine's shot-making and team contribution",
+      "names_mentioned": [
+        "Zach"
+      ],
+      "excerpt": "He made shots, which he's supposed to. That's what we pay him to do.",
+      "quote": "He made shots, which he's supposed to. That's what we pay him to do. He's got to make shots. But I just thought it was not just Zach, it was a total team effort. Our bench was really good again tonight. We rebounded the ball well with them.",
+      "text_blocks": [],
+      "start_seconds": 36,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Woodson on Zach LaVine after the win: He made shots, which he is supposed to. That is what we pay him to do.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach LaVine"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson comments on Zach LaVine's performance and the team's collective effort in the win.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qgq_9CbeLxs",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:03",
+      "summary_phrase": "Mike Woodson on defensive lapses against Porter",
+      "names_mentioned": [
+        "Porter"
+      ],
+      "excerpt": "We had some miscues on some of our switching that allowed him to make shots.",
+      "quote": "Porter, he had his way at home. I thought we did a better job with him. We had some miscues on some of our switching that allowed him to make shots. You can't give him that much room at all, because he'll make you pay and he did tonight. But for the most part, we were just solid all the way through on both sides of the ball.",
+      "text_blocks": [],
+      "start_seconds": 63,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson admits the team had some defensive miscues on switches against Porter, noting you cannot give a player like that any room because he will make you pay.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Porter"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Mike Woodson addresses defensive lapses against Porter during the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qgq_9CbeLxs",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:29",
+      "summary_phrase": "Mike Woodson on the team's defensive improvement and consistency",
+      "names_mentioned": [],
+      "excerpt": "Our defense has not been that bad here in the last four or five games.",
+      "quote": "Our defense has not been that bad here in the last four or five games. We just have had lapses, maybe three, four, five minutes, a quarter, that puts us behind. I thought tonight our defense was solid all the way through. Even when they made runs, we countered it with our runs, and then we got stops and we rebounded the ball when we had to.",
+      "text_blocks": [],
+      "start_seconds": 89,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson says the team is finally cutting out the 3 to 5 minute defensive lapses that have plagued them in recent games.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson reflects on the team's recent defensive consistency and improvement.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qgq_9CbeLxs",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Zach LaVine",
+      "timestamp": "03:07",
+      "summary_phrase": "Zach LaVine on team chemistry and defensive focus",
+      "names_mentioned": [
+        "Woody"
+      ],
+      "excerpt": "Woody's been doing an incredible job since taking over and making guys really locked in.",
+      "quote": "We did a great job. Dudes were locked in. I think Woody's been doing an incredible job since taking over and making guys really locked in. We're going over stuff, being very attentive. Good game, bad game, I think we're stacking the right habits, and he's making sure people do it the right way, so you can do nothing but respect that.",
+      "text_blocks": [],
+      "start_seconds": 187,
+      "end_seconds": 211,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Zach LaVine credits Mike Woodson for the team's improved focus, saying he has been doing an incredible job since taking over and making sure guys are stacking the right habits.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mike Woodson"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Zach LaVine praises Mike Woodson for his leadership and the team's focus since he took over.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Zach LaVine",
+      "timestamp": "03:42",
+      "summary_phrase": "Zach LaVine on playing off-ball and Precious's impact",
+      "names_mentioned": [
+        "DA",
+        "Domas",
+        "Precious"
+      ],
+      "excerpt": "Precious had the game of the game, you know. He's the one that really helped us win.",
+      "quote": "First half was a little quiet. Obviously this year I'm playing a lot more off the ball and letting DA create. Domas was having a hell of a game. Precious had the game of the game, you know. He's the one that really helped us win. I've been doing this for long enough, I know how to score, and down the stretch I've never been scared to take shots. Once it finds me, I can find myself in a rhythm and try to help us win.",
+      "text_blocks": [],
+      "start_seconds": 222,
+      "end_seconds": 255,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Zach LaVine on his role this season: I am playing a lot more off the ball and letting DA create. I have been doing this for long enough, I know how to score, and down the stretch I have never been scared to take shots.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Precious Achiuwa"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Zach LaVine discusses his role playing off the ball and credits Precious Achiuwa for the win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Zach LaVine",
+      "timestamp": "04:15",
+      "summary_phrase": "Zach LaVine on Precious's leadership and defensive performance",
+      "names_mentioned": [
+        "Precious",
+        "Zion"
+      ],
+      "excerpt": "Precious set the standard. He came out there, he was guarding Zion, took on the challenge.",
+      "quote": "Precious is one of my, I've been with him now two years here, played against him in the Eastern Conference a lot. Great guy first off, great team dude, always encouraging, very competitive. But today he set the standard. He came out there, he was guarding Zion, took on the challenge, went up against him obviously and the other bigs. And offensively and defensively, he just had a hell of a game. Energy, talk, defensively, physicality, he had a hell of a game and I think that's the reason why we won.",
+      "text_blocks": [],
+      "start_seconds": 255,
+      "end_seconds": 290,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Zach LaVine says Precious Achiuwa had the game of the game against New Orleans, specifically highlighting his defensive effort guarding Zion Williamson as the reason the team won.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Precious Achiuwa",
+          "Zion Williamson"
+        ],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Zach LaVine praises Precious Achiuwa for his defensive effort against Zion Williamson.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Zach LaVine",
+      "timestamp": "04:52",
+      "summary_phrase": "Zach LaVine on the team's incremental progress",
+      "names_mentioned": [],
+      "excerpt": "We're just trying to incrementally get better and obviously give ourselves a chance to win.",
+      "quote": "I think we're going step by step. You're not going to win every game, obviously we know that, and we're just trying to incrementally get better and obviously give ourselves a chance to win each and every game. Take what we did good, look at the mistakes as well and try to improve on them, and just keep putting the work in every day and let's see where it goes.",
+      "text_blocks": [],
+      "start_seconds": 292,
+      "end_seconds": 314,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Zach LaVine on the team's progress: We are going step by step. We are just trying to incrementally get better and give ourselves a chance to win each and every game.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Zach LaVine discusses the team's incremental progress and focus on daily improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "CKI0Kw7mRos",
+  "url": "https://www.youtube.com/watch?v=CKI0Kw7mRos",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-19T05:14:41Z",
+  "duration_seconds": 314,
+  "processed_at": "2026-12-19T06:25:20Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,249 @@
+{
+  "video_title": "Head Coach Jordan Ott Postgame Media Availability | 12-18-26",
+  "speakers_seen": [
+    "Jordan Ott"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:00",
+      "summary_phrase": "Jordan Ott provides injury update on player's left knee",
+      "names_mentioned": [],
+      "excerpt": "No update, just left knee right now. We'll see what it looks like tomorrow.",
+      "quote": "No update, just left knee right now. We'll see what it looks like tomorrow.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 5,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Jordan Ott says there is no update on the player with the left knee injury. The team will reevaluate his status tomorrow.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Head coach Jordan Ott provides an update on a player's left knee injury following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:33",
+      "summary_phrase": "Jordan Ott on player's performance and rhythm in third quarter",
+      "names_mentioned": [],
+      "excerpt": "He hit massive shot after massive shot. That's what our superstar does.",
+      "quote": "With the big back and drop, those pockets are there. I thought he has the game, started to get a little close or tighten up there in the third quarter. He hit massive shot after massive shot. That's what our superstar does. He's in a really good rhythm right now.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 52,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jordan Ott on his superstar player after a big third quarter performance: He hit massive shot after massive shot. That is what our superstar does.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses a player's performance and shooting rhythm during the third quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Ott",
+      "timestamp": "01:06",
+      "summary_phrase": "Jordan Ott discusses player's versatility and offensive pressure",
+      "names_mentioned": [],
+      "excerpt": "He's just a versatile scorer. We can use his size and even getting to the offensive glass.",
+      "quote": "He's one of those guys for us that needs to continue to put pressure on the paint early in a possession. He has the ability then to find some matchups even throughout the possession. We try to get him in the closeouts the best we can. He's just a versatile scorer. We can use his size and even getting to the offensive glass at times. That's another option for him. We're trying to stay on him to crash more, to get in there more, just to not only get us extra possessions but he's one of the guys that once he gets that offensive rebound he can go up and score.",
+      "text_blocks": [],
+      "start_seconds": 66,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott on his offensive strategy for a versatile scorer: We are trying to stay on him to crash more to get in there more to not only get us extra possessions but he can go up and score.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott explains the offensive role and versatility expected from a specific player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Ott",
+      "timestamp": "01:51",
+      "summary_phrase": "Jordan Ott praises player's defensive impact and rim protection",
+      "names_mentioned": [],
+      "excerpt": "His ability to communicate really anchors our defense.",
+      "quote": "On top of the offense, it's the defense and the rim protection that he's able to give us. Just his size is hard to score over. His ability to communicate really anchors our defense. And then offensively we're just finding him a little bit more, but then again he can create his own offense by staying on that glass.",
+      "text_blocks": [],
+      "start_seconds": 111,
+      "end_seconds": 134,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott highlights the defensive impact of his big man: Just his size is hard to score over. His ability to communicate really anchors our defense.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott describes the defensive impact and rim protection provided by a player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordan Ott",
+      "timestamp": "02:11",
+      "summary_phrase": "Jordan Ott provides update on player's injury recovery",
+      "names_mentioned": [],
+      "excerpt": "He had a workout today, post-shootaround. Looks like he was moving better day after day.",
+      "quote": "He had a workout today, post-shootaround. Looks like he was moving better day after day. He seems to be headed in the right direction. I guess we'll see a little bit more tomorrow and then obviously know we have two more games on the trip. But based off of today, he wasn't moving at a ton of speed so we'll continue to monitor.",
+      "text_blocks": [],
+      "start_seconds": 131,
+      "end_seconds": 155,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Injury update from Jordan Ott: The recovering player had a workout today and is moving better day after day. He is headed in the right direction but the team will continue to monitor him.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jordan Ott gives an update on an injured player's recovery progress after a workout.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jordan Ott",
+      "timestamp": "02:47",
+      "summary_phrase": "Jordan Ott on team's need to improve in close games",
+      "names_mentioned": [],
+      "excerpt": "Play with the lead, got to take care of the basketball.",
+      "quote": "There will be some stuff that we can figure out there. Haven't been in a ton of close games. Yeah, play with the lead, got to take care of the basketball. Throwing the ball all over the place like we did in the second half, you got to value those possessions. Credit to them, they never gave up. They kept coming and kept coming and we were able to finally get a stop there and a rebound to finish it off.",
+      "text_blocks": [],
+      "start_seconds": 167,
+      "end_seconds": 198,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the team needing to value possessions in close games: Throwing the ball all over the place like we did in the second half, you got to value those possessions.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott reflects on the team's performance in close game situations and ball security.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:06",
+      "summary_phrase": "Jordan Ott on defensive turnovers and live ball situations",
+      "names_mentioned": [],
+      "excerpt": "I'll look down to steals and any of those live balls.",
+      "quote": "I'll look down to steals and any of those live balls. So there's only seven of those. I think we threw it around the gym a little bit tonight. Again, I think in that second half we didn't value every single possession there and then their pressure did increase. So credit to them that they were able to get after us. That's something that we've done pretty much all year, take care of it. So take a look at some of those. Thankfully they weren't all live ball.",
+      "text_blocks": [],
+      "start_seconds": 186,
+      "end_seconds": 220,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Jordan Ott on the team's turnover issues: I think we threw it around the gym a little bit tonight. We did not value every single possession in the second half.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott analyzes the team's turnovers and the opponent's defensive pressure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:35",
+      "summary_phrase": "Jordan Ott on team's focus on rebounding without key player",
+      "names_mentioned": [],
+      "excerpt": "We know where we're at. We know that's an area of focus for us.",
+      "quote": "It's been for us all year. The defensive glass, we know where we're at. We know that's an area of focus for us. And then offensive glass, we always talk about just getting extra possessions. We lost a possession game tonight because of our turnovers.",
+      "text_blocks": [],
+      "start_seconds": 215,
+      "end_seconds": 232,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Jordan Ott says the team lost the possession battle tonight due to turnovers and emphasizes the need to focus on the glass.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses the team's ongoing focus on rebounding and the impact of turnovers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "6UOzppPB-Nw",
+  "url": "https://www.youtube.com/watch?v=6UOzppPB-Nw",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-19T05:29:15Z",
+  "duration_seconds": 237,
+  "processed_at": "2026-12-19T06:25:00Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

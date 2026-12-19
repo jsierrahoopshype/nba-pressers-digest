@@ -1,0 +1,179 @@
+{
+  "video_title": "Kyle Kuzma Postgame Media Availability | 12.18.26",
+  "speakers_seen": [
+    "Kyle Kuzma"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kyle Kuzma",
+      "timestamp": "00:13",
+      "summary_phrase": "Kyle Kuzma on team's loss of focus and individualistic play",
+      "names_mentioned": [],
+      "excerpt": "I think we lost our focus and started reverting back to a little bit of me basketball",
+      "quote": "Our attention to detail and our focus, I think we lost our focus and started reverting back to a little bit of me basketball instead of we basketball. You see the first quarter we came out sharing the ball, moving it around. Third quarter we got back into it and I think that's why we were able to give ourselves a chance to be in the game just a little bit. We hit a run that went our way and then got it to a certain extent, but we can't go back to me basketball all the time because we have no margin for error.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kyle Kuzma says the team lost their focus and reverted to me basketball instead of we basketball during the loss. He notes they have no margin for error and need to stop trying to do it all individually.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kyle Kuzma discusses the team's loss of focus and shift toward individualistic play during a postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kyle Kuzma",
+      "timestamp": "01:05",
+      "summary_phrase": "Kyle Kuzma on the team's need to avoid forcing plays",
+      "names_mentioned": [],
+      "excerpt": "I think it's just that we got to be able to see the play right in front of us and",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "I have no idea."
+        },
+        {
+          "speaker": "Kyle Kuzma",
+          "text": "I think it's just that we got to be able to see the play right in front of us and not try to make a double or triple home run every possession. We make a single, that helps, not try to force it."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Kyle Kuzma"
+      ],
+      "reporter_split": true,
+      "start_seconds": 65,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kyle Kuzma on the team needing to simplify their approach on offense. He says they need to stop trying to make a double or triple home run every possession and just make a single.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kyle Kuzma explains the team's tendency to force plays instead of making simple basketball decisions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kyle Kuzma",
+      "timestamp": "01:28",
+      "summary_phrase": "Kyle Kuzma on the team's struggles with shooting and ball movement",
+      "names_mentioned": [],
+      "excerpt": "The fact that you're not seeing the ball go in as much maybe contribute to some of that",
+      "quote": "The fact that you're not seeing the ball go in as much maybe contribute to some of what you say me, where it's the player maybe thinking I've got to make this happen. We made 18% of our threes in the first half. We didn't make shots. And that's happened before earlier in the season. Is that contribute to it sometimes where it's maybe it's not an intentional thought, but it's just trying to get us going.",
+      "text_blocks": [],
+      "start_seconds": 88,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kyle Kuzma explains that poor shooting nights can lead to players forcing plays. He notes the team shot 18 percent from three in the first half and that frustration can lead to players trying to do too much to get things going.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kyle Kuzma reflects on how poor shooting performance may lead players to try to force individual plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kyle Kuzma",
+      "timestamp": "01:55",
+      "summary_phrase": "Kyle Kuzma on the team's need to play selfless basketball",
+      "names_mentioned": [
+        "Kobe Bryant"
+      ],
+      "excerpt": "We don't have Kobe Bryant on this team. We got to play team basketball",
+      "quote": "We can't play that way. We don't have Kobe Bryant on this team. We got to play team basketball to give ourselves a chance every night. What we do, we won a couple games or played in a couple games, and when we don't, we probably going to get blown out. This is reality. But tonight we did just enough of that, but we got to sustain it for 48 minutes.",
+      "text_blocks": [],
+      "start_seconds": 115,
+      "end_seconds": 142,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Kyle Kuzma on the team identity. We do not have Kobe Bryant on this team. We have to play team basketball to give ourselves a chance every night. When we do not, we are probably going to get blown out.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kobe Bryant"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kyle Kuzma emphasizes the necessity of team basketball because the roster lacks a superstar like Kobe Bryant.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kyle Kuzma",
+      "timestamp": "02:33",
+      "summary_phrase": "Kyle Kuzma on the team's development and daily work ethic",
+      "names_mentioned": [],
+      "excerpt": "The biggest thing we got to come to work every day and try to get better",
+      "quote": "The biggest thing we got to come to work every day and try to get better. That's the biggest thing. We're a young team and we've made a lot of strides this year regardless of the record. But it's all about trying to get that inch every single day and not taking two steps forward and then two or three back. It's okay to take a step back, but we got to keep trying to progress and we got to do it together as a group.",
+      "text_blocks": [],
+      "start_seconds": 153,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kyle Kuzma says the team is focused on daily improvement despite the record. He emphasizes that they need to stop taking two or three steps back after making progress and continue to work together as a group.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kyle Kuzma discusses the importance of daily improvement and consistency for the young team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "l4DKB00LiR4",
+  "url": "https://www.youtube.com/watch?v=l4DKB00LiR4",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-19T04:26:06Z",
+  "duration_seconds": 185,
+  "processed_at": "2026-12-19T06:26:22Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

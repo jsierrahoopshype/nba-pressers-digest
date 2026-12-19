@@ -1,0 +1,740 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Post Game vs Warriors | December 18, 2026",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Collin Murray-Boyles",
+    "Darko Rajakovic",
+    "Immanuel Quickley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:03",
+      "summary_phrase": "Jakob Poeltl's injury status following the game",
+      "names_mentioned": [
+        "Jakob Poeltl"
+      ],
+      "excerpt": "He was not able to get back in the game second half, obviously as you guys could see.",
+      "quote": "He was not able to get back in the game second half, obviously as you guys could see. I just talked to him, he said he is feeling okay, but with those kind of things you got to see how he is going to feel in the morning.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "Jakob Poeltl left the game against the Warriors with an injury. The team is waiting to see how he feels in the morning.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jakob Poeltl"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "The head coach provides an update on Jakob Poeltl after he left the game against the Warriors due to an injury.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "6mwIj7eXFac",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:36",
+      "summary_phrase": "Jakob Poeltl's impact on the game despite injury",
+      "names_mentioned": [
+        "Jakob Poeltl"
+      ],
+      "excerpt": "He made free throws, he was blocking shots, he had five steals, I would say another ten deflections.",
+      "quote": "He made free throws, he was blocking shots, he had five steals, I would say another ten deflections. He was everywhere on the floor. He was able during the game to just offensively what he was doing in pick and rolls and how he was setting screens, he did a really good job.",
+      "text_blocks": [],
+      "start_seconds": 36,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jakob Poeltl was everywhere on the floor tonight, recording five steals and ten deflections before his injury.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jakob Poeltl"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "The head coach reflects on the performance of Jakob Poeltl before he exited the game with an injury.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "6mwIj7eXFac",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:03",
+      "summary_phrase": "Defensive strategy used to hold Stephen Curry scoreless in first half",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "We were constantly making adjustments throughout the course of the game depending who they had on the floor.",
+      "quote": "A lot of teamwork. Guys were pretty disciplined on what we needed to do against him. We were constantly making adjustments throughout the course of the game depending who they had on the floor, who we had on the floor, just constantly trying to do different things to him just not to give him steady dose of anything.",
+      "text_blocks": [],
+      "start_seconds": 63,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "The Raptors defensive strategy against Stephen Curry involved constant adjustments to ensure the Warriors did not get a steady dose of anything.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "The head coach explains the defensive strategy used to contain Stephen Curry during the first half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "6mwIj7eXFac",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:32",
+      "summary_phrase": "Managing a team without a traditional center",
+      "names_mentioned": [
+        "Alen Smailagic",
+        "Jakob Poeltl"
+      ],
+      "excerpt": "It is not the size that you play, it is the size of the heart that you play.",
+      "quote": "It is not the size that you play, it is the size of the heart that you play. Our guys did an outstanding job of competing over there. We got 15 offensive rebounds as well. We were just relentless on both ends of the floor.",
+      "text_blocks": [],
+      "start_seconds": 92,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "It is not the size that you play, it is the size of the heart that you play. The Raptors grabbed 15 offensive rebounds tonight.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "The head coach discusses the team's ability to compete and secure offensive rebounds despite lacking a traditional center.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "6mwIj7eXFac",
+        "rank": 4
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:05",
+      "summary_phrase": "Stephen Curry's aggressive play and the team's defensive effort",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "When he is aggressive and when he is in that mode and we need him, he is a heck of a player.",
+      "quote": "When he is aggressive and when he is in that mode and we need him, he is a heck of a player and he helps us so much. He took 12 threes tonight. That should be something that he is doing every night. He got six assists there and also competed on defensive end really well.",
+      "text_blocks": [],
+      "start_seconds": 125,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Stephen Curry took 12 threes tonight. That should be something that he is doing every night.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "The head coach comments on Stephen Curry's aggressive play style and overall impact on the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "6mwIj7eXFac",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 6,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:34",
+      "summary_phrase": "Defending Stephen Curry's off-ball movement",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Jamal Shead"
+      ],
+      "excerpt": "Jamal Shead, he does a really, really good job on him, as much as you can.",
+      "quote": "Some of the guys on our roster, they already played against him. Jamal Shead, he does a really, really good job on him, as much as you can. That is why we started him tonight because he gave us a blueprint of how we need to guard and he did a really good job there.",
+      "text_blocks": [],
+      "start_seconds": 154,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "The Raptors started Jamal Shead tonight because he provided a blueprint for how to guard Stephen Curry.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry",
+          "Jamal Shead"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "The head coach explains the decision to start Jamal Shead specifically to defend Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "6mwIj7eXFac",
+        "rank": 6
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 7,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "03:40",
+      "summary_phrase": "Team mindset with key players out",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Kawhi Leonard"
+      ],
+      "excerpt": "I think everybody sees it as an opportunity to grow.",
+      "quote": "I think everybody sees it as an opportunity to grow. Obviously games are going to be harder with those two not on the court, that is just how it is. But we cannot look at it as a negative. We all have something we are trying to get to, we are trying to get better individually and as a team.",
+      "text_blocks": [],
+      "start_seconds": 220,
+      "end_seconds": 243,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "With key players out, the Raptors are viewing the current stretch as an opportunity to grow individually and as a team.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "A player discusses the team's mindset regarding growth and opportunity while dealing with injuries to key teammates.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "OqTuhfeyXWg",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 8,
+      "speaker": "Unidentified speaker",
+      "timestamp": "04:26",
+      "summary_phrase": "Returning to the court after injury",
+      "names_mentioned": [],
+      "excerpt": "I am just trying to get tired, so I can get my wind back as quickly as possible.",
+      "quote": "I am just trying to get tired, so I can get my wind back as quickly as possible. I think that was my biggest goal, but yeah, definitely no fresh legs, thanks.",
+      "text_blocks": [],
+      "start_seconds": 266,
+      "end_seconds": 278,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Returning from injury is all about getting the wind back as quickly as possible.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "A player describes his physical recovery process and goal of regaining conditioning after returning from injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "04:58",
+      "summary_phrase": "Defending Stephen Curry's off-ball movement",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "That off-ball movement is something dangerous. He has been doing this for who knows how long.",
+      "quote": "That off-ball movement is something dangerous. He has been doing this for who knows how long and it is still super hard to guard. He is a very, very high IQ player, knows how to get guys open and knows how to create for them and for himself.",
+      "text_blocks": [],
+      "start_seconds": 298,
+      "end_seconds": 316,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Stephen Curry's off ball movement is still super hard to guard. He is a very high IQ player who knows how to create for himself and others.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "A player discusses the difficulty of defending Stephen Curry's off-ball movement.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "OqTuhfeyXWg",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 10,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "05:38",
+      "summary_phrase": "Importance of free throw shooting",
+      "names_mentioned": [
+        "Gary Trent Jr."
+      ],
+      "excerpt": "I think the biggest emphasis was me just trying to get to the rim, be aggressive.",
+      "quote": "I think the biggest emphasis was me just trying to get to the rim, be aggressive. I feel like that is the biggest thing and with that, free throws are going to come, so you know, just try to stay in the gym with that and work on my shooting, everything, just to stay sharp as possible.",
+      "text_blocks": [],
+      "start_seconds": 338,
+      "end_seconds": 360,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "The biggest emphasis for me was trying to get to the rim and be aggressive. If I do that, the free throws are going to come.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "A player explains his focus on being aggressive and getting to the rim to generate free throws.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "OqTuhfeyXWg",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 11,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "07:14",
+      "summary_phrase": "Developing as a point guard",
+      "names_mentioned": [],
+      "excerpt": "This is my first time doing this, so I am not going to be nowhere near perfect.",
+      "quote": "This is my first time doing this, so I am not going to be nowhere near perfect. But getting the reps, watching the film, that is going to be the two things that I really just need to get right with. It is going to be a process for sure.",
+      "text_blocks": [],
+      "start_seconds": 434,
+      "end_seconds": 453,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "This is my first time playing point guard, so I am not going to be nowhere near perfect. It is going to be a process.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "A player discusses the learning curve and process of developing as a point guard.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "OqTuhfeyXWg",
+        "rank": 6
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 12,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "07:51",
+      "summary_phrase": "Team growth and problem solving",
+      "names_mentioned": [],
+      "excerpt": "We haven't been healthy the whole season, damn near.",
+      "quote": "We haven't been healthy the whole season, damn near. We always have a different lineup, different starting five. It is what it is, but you know, just having that, obviously practicing like that every day, just figuring out what each other likes to do, still trying to identify roles, that is the part of growing.",
+      "text_blocks": [],
+      "start_seconds": 471,
+      "end_seconds": 492,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "We have not been healthy the whole season. We are still trying to identify roles, that is the part of growing.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "A player talks about the challenges of team growth and role identification due to constant lineup changes from injuries.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "OqTuhfeyXWg",
+        "rank": 7
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 13,
+      "speaker": "Unidentified speaker",
+      "timestamp": "08:45",
+      "summary_phrase": "Enjoying life and staying present",
+      "names_mentioned": [],
+      "excerpt": "I just been had my family here, that was cool. Played some Uno with my aunt last night.",
+      "quote": "I just been had my family here, that was cool. Played some Uno with my aunt last night, so been very present. I lost my phone for two days, so I have been really like enjoying life, man. So it has been, I actually just found it. I just found it right before the game, but last two days I really been like having fun, enjoying life.",
+      "text_blocks": [],
+      "start_seconds": 525,
+      "end_seconds": 551,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "I lost my phone for two days and played Uno with my aunt. I have been really enjoying life.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "A player shares how he has been spending his time off the court to stay present and enjoy life.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "09:37",
+      "summary_phrase": "Mental health and therapy",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "Darko Rajakovic"
+      ],
+      "excerpt": "I got a therapist, talks to my therapist about it, and pretty much just everybody.",
+      "quote": "I got a therapist, talks to my therapist about it, and pretty much just everybody. Even Darko was talking to the team about having a little bit more fun. Obviously you got to be serious and take the game serious, but the preparation is always serious, the film watching is always serious, the way you approach the game, the work is always serious, but when you get out there just try to enjoy it.",
+      "text_blocks": [],
+      "start_seconds": 577,
+      "end_seconds": 605,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 8,
+      "social_post": "I talk to a therapist about the game. Darko has been telling the team that while preparation is serious, you have to try to enjoy it when you get out there.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darko Rajakovic"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "A player discusses the importance of mental health and the head coach's message about finding joy in the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "o6ndXaCd9lE",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 15,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "10:11",
+      "summary_phrase": "Mentoring young players",
+      "names_mentioned": [
+        "Jamal Shead"
+      ],
+      "excerpt": "I try to encourage him. I try to encourage everybody. Be hard on them, but also understand.",
+      "quote": "I try to encourage him. I try to encourage everybody. Be hard on them, but also understand that a lot of this is new for a lot of guys. I thought our team just played great. The way Jamal and Kobe and all those guys guarded Curry, I thought our team just played a really collective team effort game. I was proud.",
+      "text_blocks": [],
+      "start_seconds": 611,
+      "end_seconds": 635,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "I try to be hard on the young guys, but also understand that a lot of this is new for them. I was proud of our collective effort tonight.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jamal Shead",
+          "Kobe Bufkin",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "A player discusses his role in mentoring younger teammates and praises their defensive effort against Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "o6ndXaCd9lE",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 16,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "10:51",
+      "summary_phrase": "Handling mistakes during the game",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "I told him effort, it is over. Next play, move on.",
+      "quote": "I told him effort, it is over. Next play, move on. Because a lot of the young guys, when they make a mistake, they will like start complaining or complaining to the ref. I am like, bro, it is over. There is literally nothing you can do about it. You airball, who cares, bro? Like everybody is airball. Steph is airball, he is the greatest shooter of all time, so who cares, bro? Move on to the next play.",
+      "text_blocks": [],
+      "start_seconds": 651,
+      "end_seconds": 681,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 9,
+      "social_post": "When young guys make a mistake, they start complaining. I tell them bro, it is over. You airball, who cares? Steph is the greatest shooter of all time and he airballs too. Move on to the next play.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "TOR",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "A player explains his advice to younger teammates about moving on quickly after making mistakes during a game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "o6ndXaCd9lE",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 17,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "11:25",
+      "summary_phrase": "Playing with joy and aggression",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Darko Rajakovic"
+      ],
+      "excerpt": "I feel like I have been aggressive. I mean some of my shots haven't been falling.",
+      "quote": "I feel like I have been aggressive. I mean some of my shots haven't been falling, but I feel like I have been aggressive. I made it a point again to just really try to touch the paint as much as I could. Darko kind of got on me about not shooting enough threes, especially he thought I was passing up some threes, so I tried to just be really aggressive.",
+      "text_blocks": [],
+      "start_seconds": 685,
+      "end_seconds": 712,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko got on me about not shooting enough threes, so I tried to be really aggressive tonight.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darko Rajakovic"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "A player discusses his aggressive approach and feedback received from the head coach regarding his shot selection.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "o6ndXaCd9lE",
+        "rank": 4
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 18,
+      "speaker": "Unidentified speaker",
+      "timestamp": "12:06",
+      "summary_phrase": "Moments of joy with teammates",
+      "names_mentioned": [
+        "Kyle Lowry"
+      ],
+      "excerpt": "Just a good moment, man. One of the great Raptors, man. Dapped him up, got him going.",
+      "quote": "Just a good moment, man. One of the great Raptors, man. Dapped him up, got him going real quick. It was just having fun, dapping them up, telling them let's go. Just enjoying the game, honestly.",
+      "text_blocks": [],
+      "start_seconds": 726,
+      "end_seconds": 740,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "It was just a good moment. Dapped him up, got him going. Just enjoying the game.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "A player reflects on the joy of interacting with teammates during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "12:22",
+      "summary_phrase": "The role of joy and optimism in team success",
+      "names_mentioned": [],
+      "excerpt": "The work is always the work. Like you always cherish the work as far as how hard.",
+      "quote": "The work is always the work. Like you always cherish the work as far as how hard you go in reps and and honestly just trusting God and but the work is always the work and then when you get on the floor you got to really enjoy yourself because honestly this game is you get five years, mostly. People if you are lucky like mostly, I mean, people don't really play that long. Some people play for like 10, 15 years, but it goes by short and you really got to enjoy it, so I am going to enjoy it.",
+      "text_blocks": [],
+      "start_seconds": 742,
+      "end_seconds": 781,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "This game goes by short. You really have to enjoy it.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "A player discusses the importance of maintaining a balance between hard work and enjoying the limited time of an NBA career.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "o6ndXaCd9lE",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 20,
+      "speaker": "Unidentified speaker",
+      "timestamp": "13:43",
+      "summary_phrase": "Staying even-keeled through ups and downs",
+      "names_mentioned": [],
+      "excerpt": "It is never as bad or as good as as you think it is.",
+      "quote": "It is never as bad or as good as as you think it is. Like in the moment, it might feel crazy, like if you play bad or play well like tonight, like, uh, but it is it always comes back around if you put the work in. If you don't put the work in, it is not going to come back around to you. But if you do the right stuff every day, I am and I just trust God with everything, it always come back around for you.",
+      "text_blocks": [],
+      "start_seconds": 823,
+      "end_seconds": 855,
+      "speaker_confidence": "inferred",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "It is never as bad or as good as you think it is. If you do the right stuff every day, it always comes back around for you.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "A player shares his philosophy on staying even-keeled through the ups and downs of a season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "P2_FSt5AiCM",
+  "url": "https://www.youtube.com/watch?v=P2_FSt5AiCM",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-19T04:27:32Z",
+  "duration_seconds": 855,
+  "processed_at": "2026-12-19T06:26:34Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

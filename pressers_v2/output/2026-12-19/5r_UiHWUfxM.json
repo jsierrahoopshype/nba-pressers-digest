@@ -1,0 +1,148 @@
+{
+  "video_title": "Mitch Johnson on Spurs Learning to Trust Their Instinct During Game",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:10",
+      "summary_phrase": "Mitch Johnson on the Spurs' sloppy turnover issues",
+      "names_mentioned": [],
+      "excerpt": "We've had some turnovers where we have advantages or it's in transition",
+      "quote": "The turnovers felt sloppy. We've had some turnovers where we have advantages or it's in transition, whether it's blindly throwing outlet passes or just feeling like at times I don't know if we get too cute or even we have too much of an advantage where then we just don't trust making the simple play and trust our instincts. We've had some of those where four-on-two, five-on-three that have bit us a little bit.",
+      "text_blocks": [],
+      "start_seconds": 10,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says the Spurs are getting too cute with the ball and failing to trust the simple play during transition opportunities. He noted that sloppy turnovers in advantage situations have been a recurring issue for the team.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the team's turnover issues during a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:23",
+      "summary_phrase": "Mitch Johnson on the Bulls' recent strong performance",
+      "names_mentioned": [
+        "Thiago"
+      ],
+      "excerpt": "They're on a really good run right now and Thiago's killing it and they're doing a great job.",
+      "quote": "They're a tough team, tough young team. Thiago's got them playing well. They're on a really good run right now and Thiago's killing it and they're doing a great job.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Mitch Johnson had high praise for Thiago Splitter and the Bulls, saying Thiago is killing it and has the team playing at a high level right now.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Thiago Splitter"
+        ],
+        "teams": [
+          "SAS",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson praises the performance of the Chicago Bulls and their head coach Thiago Splitter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:45",
+      "summary_phrase": "Mitch Johnson on Cedi Osman's integration into the rotation",
+      "names_mentioned": [
+        "Cedi Osman"
+      ],
+      "excerpt": "His disposition and just composure really suits him to be able to fit in the middle of the season",
+      "quote": "I think he's doing great. Again, he's been out for a while and he joined a team that's been together and then played together a good amount of games this year. I think again his disposition and just composure really suits him to be able to fit in the middle of the season like this and try to kind of hit the ground running. I feel like every game there's more and more that he's learning about us and we're learning about him, so just excited to continue to kind of build off it.",
+      "text_blocks": [],
+      "start_seconds": 105,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on Cedi Osman integrating into the Spurs rotation mid season: His disposition and composure really suit him to be able to fit in and hit the ground running.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cedi Osman"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mitch Johnson evaluates how Cedi Osman is integrating into the Spurs rotation mid-season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:41",
+      "summary_phrase": "Mitch Johnson on Julian Champagnie's offensive performance",
+      "names_mentioned": [
+        "Julian Champagnie"
+      ],
+      "excerpt": "I thought he made some good shots. I thought we did a good job spacing.",
+      "quote": "I thought he made some good shots. I thought we did a good job spacing. I thought when we touched the paint, just the rhythm of those shots were better. We had some good looks and he converted on those and I think he put his energy into a lot of the right stuff tonight and he got some good looks and converted on them, which is always good to see.",
+      "text_blocks": [],
+      "start_seconds": 161,
+      "end_seconds": 188,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson credited Julian Champagnie for his performance, noting that he put his energy into the right stuff and converted on the good looks the team generated through better paint touches.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Julian Champagnie"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson comments on Julian Champagnie's offensive performance and shot selection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "5r_UiHWUfxM",
+  "url": "https://www.youtube.com/watch?v=5r_UiHWUfxM",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-19T04:29:59Z",
+  "duration_seconds": 218,
+  "processed_at": "2026-12-19T06:26:10Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

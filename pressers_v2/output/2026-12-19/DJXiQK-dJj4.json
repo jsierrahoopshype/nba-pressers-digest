@@ -1,0 +1,108 @@
+{
+  "video_title": "Kasparas Jakučionis Postgame Media Availability | 12.18.26",
+  "speakers_seen": [
+    "Kasparas Jakučionis"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kasparas Jakučionis",
+      "timestamp": "00:14",
+      "summary_phrase": "Kasparas Jakučionis on the importance of playing G League minutes",
+      "names_mentioned": [],
+      "excerpt": "it's always good to play, you know. And we had a lot of the games were like closed games",
+      "quote": "It's good. It's always good to play, you know. And we had a lot of the games were like closed games, so it was fun to play at the end and you know, try to win and we won all three games, so that was that was a big.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kasparas Jakučionis says getting G League minutes has been a positive experience for him, noting that winning close games was a big part of the value.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kasparas Jakučionis discusses his experience playing games in the G League.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kasparas Jakučionis",
+      "timestamp": "01:10",
+      "summary_phrase": "Kasparas Jakučionis on his performance and need for greater aggression",
+      "names_mentioned": [],
+      "excerpt": "I think I was too passive though today. I think I can be way more aggressive",
+      "quote": "It felt good, you know. I think I was too passive though today. I think I can be way more aggressive, so it's just, you know, probably just coming back after some time didn't play in this like with the with the Bucks, so it's kind of felt a little bit off, but I feel like it will not take long to get back to myself.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kasparas Jakučionis admits he was too passive in his return to the Bucks lineup, saying he needs to be way more aggressive to get back to his usual self.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kasparas Jakučionis reflects on his performance and his need to play with more aggression after returning to the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kasparas Jakučionis",
+      "timestamp": "01:55",
+      "summary_phrase": "Kasparas Jakučionis on his personal development and decision-making",
+      "names_mentioned": [],
+      "excerpt": "obviously shooting, like finishing and just the decision making, the painting, slowing down in the paint a little bit",
+      "quote": "Everything, but obviously shooting, like finishing and just the decision making, the painting, slowing down in the paint a little bit and making the best decision out of the of the paint, if it's a pass, if it's a shot, so that's probably the biggest key for me.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 115,
+      "end_seconds": 133,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kasparas Jakučionis identifies slowing down in the paint and improving his decision making as the biggest keys to his personal development right now.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Kasparas Jakučionis identifies the specific areas of his game he is focusing on for personal development.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "DJXiQK-dJj4",
+  "url": "https://www.youtube.com/watch?v=DJXiQK-dJj4",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-19T04:28:36Z",
+  "duration_seconds": 165,
+  "processed_at": "2026-12-19T06:26:11Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}
