@@ -1,0 +1,403 @@
+{
+  "video_title": "Postgame Interviews | Dec. 18, 2026 | LA Clippers",
+  "speakers_seen": [
+    "Tyronn Lue",
+    "Brandon Boston Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:06",
+      "summary_phrase": "Tyronn Lue on the impact of losing Isaiah Hartenstein and Brandon Boston Jr.",
+      "names_mentioned": [
+        "Isaiah Hartenstein",
+        "Brandon Boston Jr."
+      ],
+      "excerpt": "I thought our young guys came in. They made some mistakes but I thought they played hard.",
+      "quote": "It was tough. Like I said, we had a good rhythm going I thought when those two guys were on the floor and things happened. I thought our young guys came in. They made some mistakes but I thought they played hard, they played the right way and you never know. You got to be ready to go when your name is called and I thought our young guys did a good job.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyronn Lue says it was tough to lose Isaiah Hartenstein and Brandon Boston Jr. during the game but praised the young guys for playing hard and staying ready when their name is called.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Isaiah Hartenstein",
+          "Brandon Boston Jr."
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tyronn Lue discusses the impact of losing Isaiah Hartenstein and Brandon Boston Jr. during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyronn Lue",
+      "timestamp": "00:36",
+      "summary_phrase": "Tyronn Lue on Keon Johnson's development and offensive role",
+      "names_mentioned": [
+        "Keon Johnson"
+      ],
+      "excerpt": "Just learning to keep playing the game, understand where his shots are going to come from.",
+      "quote": "I thought the players played off of him, really created action and space for him. Like getting to our next action, slipping out the ghost screens, kind of caused some confusion which opened up his three-point shot and then he got to the paint and got fouled as usual. Just learning to keep playing the game, understand where his shots are going to come from and understand when he got to make plays for other guys as well too. So just can't be all about scoring, you got to get other guys shots because he's capable of doing that as well and so just reading those situations.",
+      "text_blocks": [],
+      "start_seconds": 36,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tyronn Lue on Keon Johnson's development: He needs to focus on more than just scoring and learn to read situations to create shots for his teammates.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keon Johnson"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue evaluates Keon Johnson's offensive performance and his development as a playmaker.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyronn Lue",
+      "timestamp": "01:10",
+      "summary_phrase": "Tyronn Lue on Giannis Antetokounmpo's return from injury",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "Little rusty, I thought he got tired a little bit and that's to be expected.",
+      "quote": "Little rusty. I thought he got tired a little bit and that's to be expected but just understanding like what his role is, what he needs to do every single night and don't step outside that box right away. Just focus on rolling to the basket, focus on setting good screens, focus on rebounding the basketball, sprinting the floor and then everything else will come. Not having his head all over the place doing too much.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Tyronn Lue says Giannis Antetokounmpo looked a little rusty in his return from injury and needs to focus on his role of rolling to the basket and rebounding rather than doing too much.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "LAC",
+          "MIL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tyronn Lue assesses Giannis Antetokounmpo's performance in his first game back from an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tyronn Lue",
+      "timestamp": "01:46",
+      "summary_phrase": "Tyronn Lue on the opportunity for young players to gain experience",
+      "names_mentioned": [],
+      "excerpt": "It's a great opportunity for these young guys to get some consistent minutes, see what they're about.",
+      "quote": "I think it's a great opportunity for these young guys to get some consistent minutes, see what they're about. Our young guys when they have the opportunity this season, they've done a good job. The more minutes they get, the better they will be, not making as many mistakes, understanding spacing, understanding getting to the right spots. Mistakes are to be expected when you're playing young guys that are just now learning the way. The more experience they get, the better they will be.",
+      "text_blocks": [],
+      "start_seconds": 106,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tyronn Lue believes the current stretch is a great opportunity for the young players to get consistent minutes and learn the game despite the mistakes that come with experience.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue discusses the importance of consistent minutes for the team's young players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tyronn Lue",
+      "timestamp": "02:26",
+      "summary_phrase": "Tyronn Lue on the team's recurring third-quarter struggles",
+      "names_mentioned": [],
+      "excerpt": "It's been consistent, just having bad third quarters and trying to switch the lineups up.",
+      "quote": "It's been consistent, just having bad third quarters and trying to switch the lineups up, do different things to try to give us a jolt but it just hasn't happened in that third quarter. The biggest thing for me is we got to have the defensive mindset to start the third quarter like we do the game. In first halves of games, we're I think top five in defense and in the second half we're 28th. That's a big difference and not only does it hurt us offensively, defensively it hurts us offensively as well because we can't get out in transition.",
+      "text_blocks": [],
+      "start_seconds": 146,
+      "end_seconds": 185,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Tyronn Lue addresses the Clippers recurring third quarter struggles noting the team drops from a top five defense in the first half to 28th in the second half.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue addresses the team's recurring struggles during the third quarter of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tyronn Lue",
+      "timestamp": "03:15",
+      "summary_phrase": "Tyronn Lue on Tim Hardaway Jr.'s impact and Brandon Boston Jr.'s injury",
+      "names_mentioned": [
+        "Tim Hardaway Jr.",
+        "Brandon Boston Jr."
+      ],
+      "excerpt": "We know what Tim can do, he's instant offense and so when he comes off he's ready to shoot.",
+      "quote": "We know what Tim can do, he's instant offense and so when he comes off he's ready to shoot. He's aggressive shooting the basketball and those first 10 points he had was so quick, it really kind of got them going, kind of shifted the momentum for us throughout the course of the game with those first 10 points that he had and so he really helped them out. And then with Brandon Boston Jr. just, we were trying to check on him to see if he was okay and he just couldn't get back to the game.",
+      "text_blocks": [],
+      "start_seconds": 195,
+      "end_seconds": 233,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tyronn Lue praises Tim Hardaway Jr. for providing instant offense and momentum but confirms Brandon Boston Jr. could not return to the game after his injury.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tim Hardaway Jr.",
+          "Brandon Boston Jr."
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tyronn Lue comments on Tim Hardaway Jr.'s offensive impact and provides an update on Brandon Boston Jr.'s injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Brandon Boston Jr.",
+      "timestamp": "03:41",
+      "summary_phrase": "Brandon Boston Jr. on his focus and playing hard",
+      "names_mentioned": [],
+      "excerpt": "Make sure I play hard and do the right decisions and let the game come to me.",
+      "quote": "Yeah, just make sure I play hard and do the right decisions and let the game come to me instead of forcing things. So we just play hard.",
+      "text_blocks": [],
+      "start_seconds": 221,
+      "end_seconds": 232,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Brandon Boston Jr. on his approach to the game: Just make sure I play hard and do the right decisions and let the game come to me instead of forcing things.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Brandon Boston Jr. describes his approach to playing the game and avoiding forced decisions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Brandon Boston Jr.",
+      "timestamp": "03:57",
+      "summary_phrase": "Brandon Boston Jr. on Keon Johnson's confidence",
+      "names_mentioned": [
+        "Keon Johnson"
+      ],
+      "excerpt": "I feel like he gaining his confidence. I like how he playing, he feeling good out there.",
+      "quote": "I feel like he gaining his confidence. I like how he playing, he feeling good out there and just he's playing his game.",
+      "text_blocks": [],
+      "start_seconds": 237,
+      "end_seconds": 246,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Brandon Boston Jr. says he feels like Keon Johnson is gaining confidence and playing his game out on the floor.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Keon Johnson"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandon Boston Jr. shares his observations on Keon Johnson's growing confidence on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Brandon Boston Jr.",
+      "timestamp": "04:08",
+      "summary_phrase": "Brandon Boston Jr. on the opportunity for more playing time",
+      "names_mentioned": [],
+      "excerpt": "It's definitely also a good opportunity for us young guys to really step up.",
+      "quote": "Yeah, it's a great opportunity man. It's definitely also a good opportunity for us young guys to really step up and take this next role, this role with more more responsibility. So yeah man, I'm excited. It's a great opportunity.",
+      "text_blocks": [],
+      "start_seconds": 248,
+      "end_seconds": 263,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Brandon Boston Jr. says he is excited for the opportunity for the young guys to step up and take on more responsibility within the team.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Brandon Boston Jr. expresses excitement about the increased responsibility and playing time for young players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Brandon Boston Jr.",
+      "timestamp": "04:34",
+      "summary_phrase": "Brandon Boston Jr. on the team's mindset to fight until the end",
+      "names_mentioned": [],
+      "excerpt": "It's important to fight to the end man and that's the only way we can get better.",
+      "quote": "It's important to fight to the end man and that's the only way we can get better if we really fight. Like the game is 48 minutes and we're not going to let go, so we fight to the end and once the game is over then we going to talk about the game and what happened but it's always next play, next play.",
+      "text_blocks": [],
+      "start_seconds": 274,
+      "end_seconds": 299,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Brandon Boston Jr. emphasizes the importance of the team mindset: It is important to fight to the end and that is the only way we can get better.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Brandon Boston Jr. emphasizes the importance of maintaining a competitive mindset for the full 48 minutes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Brandon Boston Jr.",
+      "timestamp": "05:07",
+      "summary_phrase": "Brandon Boston Jr. on his upcoming matchup against Ivica Zubac",
+      "names_mentioned": [
+        "Ivica Zubac"
+      ],
+      "excerpt": "It's going to be nice man. I'm excited to play that game.",
+      "quote": "It's going to be nice man. I'm excited to play that game. That was my bet last year so I'm excited to go at him and get some good play against him.",
+      "text_blocks": [],
+      "start_seconds": 307,
+      "end_seconds": 319,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Brandon Boston Jr. is looking forward to his upcoming matchup against Ivica Zubac: I am excited to go at him and get some good play against him.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ivica Zubac"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandon Boston Jr. looks forward to an upcoming matchup against his former teammate Ivica Zubac.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Brandon Boston Jr.",
+      "timestamp": "05:21",
+      "summary_phrase": "Brandon Boston Jr. on what he learned from Ivica Zubac",
+      "names_mentioned": [
+        "Ivica Zubac"
+      ],
+      "excerpt": "The mindset. Zubac is really relentless on the court, relentless on the boards and everything.",
+      "quote": "The mindset. Zubac is really relentless on the court, relentless on the boards and everything and he's really like a hard player. So I think that was the thing I learned most from him.",
+      "text_blocks": [],
+      "start_seconds": 321,
+      "end_seconds": 334,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Brandon Boston Jr. on what he learned from Ivica Zubac: Zubac is really relentless on the court and on the boards and he is a hard player.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ivica Zubac"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandon Boston Jr. reflects on the lessons he learned from watching Ivica Zubac's work ethic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "oXjkehIqj_I",
+  "url": "https://www.youtube.com/watch?v=oXjkehIqj_I",
+  "channel_team": "LA Clippers",
+  "published": "2026-12-19T06:39:40Z",
+  "duration_seconds": 337,
+  "processed_at": "2026-12-19T07:18:51Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

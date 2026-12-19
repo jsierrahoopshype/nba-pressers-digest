@@ -1,0 +1,270 @@
+{
+  "video_title": "Will Hardy talks about JJJ & Nurkić together, Brice and Cam vs. Celtics",
+  "speakers_seen": [
+    "Will Hardy"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Will Hardy",
+      "timestamp": "00:02",
+      "summary_phrase": "Will Hardy on early defensive breakdowns against the Celtics",
+      "names_mentioned": [],
+      "excerpt": "I thought there were some possessions early in the game where we were off the body",
+      "quote": "I thought there were some possessions early in the game where we were off the body at the point of attack and they were able to make a few off the dribble threes. Then I felt like that's a really good team and that was some really high-level shot-making. Defensively, we had a lot of good possessions of scramble and they made a lot of threes off the bounce in isolation and that's a credit to them.",
+      "verbatim_original_language": "",
+      "start_seconds": 2,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Will Hardy on the defensive struggles against Boston: I thought there were some possessions early in the game where we were off the body at the point of attack and they were able to make a few off the dribble threes.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Will Hardy discusses the team's defensive performance against the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Will Hardy",
+      "timestamp": "00:36",
+      "summary_phrase": "Will Hardy on the need to control turnovers and defensive pressure",
+      "names_mentioned": [],
+      "excerpt": "The part that we can continue to try to control is the turnovers",
+      "quote": "The part that we can continue to try to control is the turnovers, secondary defenders getting their hand on the ball when we're dribbling, not getting off it early enough. But I thought the team's offensive process overall was much better than it has been. I thought the tempo was better, our ability to get from action to action was much quicker than it has been over the last couple of weeks.",
+      "verbatim_original_language": "",
+      "start_seconds": 36,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Will Hardy says the Jazz need to clean up the turnovers: The part that we can continue to try to control is the turnovers, secondary defenders getting their hand on the ball when we are dribbling, not getting off it early enough.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy reflects on the team's offensive process and the need to reduce turnovers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Will Hardy",
+      "timestamp": "01:12",
+      "summary_phrase": "Will Hardy on the team's physical play and free throw shooting",
+      "names_mentioned": [],
+      "excerpt": "When you look at us shooting 41 free throws, I thought we were physical with the ball",
+      "quote": "When you look at us shooting 41 free throws, I thought we were physical with the ball. We shot 45% from three and with 30 assists, that's the number one defense in the NBA. There are some good parts of the process. Obviously the loss doesn't feel good, but tomorrow with our team will be about helping them understand which parts are within our control and which parts are a great team making some high-level plays.",
+      "verbatim_original_language": "",
+      "start_seconds": 72,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Will Hardy on the Jazz offensive process: When you look at us shooting 41 free throws, I thought we were physical with the ball. We shot 45 percent from three and with 30 assists, that is the number one defense in the NBA.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Will Hardy evaluates the team's performance against the Celtics' defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Will Hardy",
+      "timestamp": "02:26",
+      "summary_phrase": "Will Hardy on the impact of the first group's tempo",
+      "names_mentioned": [
+        "Isaiah",
+        "Jayson Tatum",
+        "Jusuf Nurkić"
+      ],
+      "excerpt": "I thought the tempo of that first group was very good",
+      "quote": "I thought the tempo of that first group was very good. I thought the start of the game we were playing at the tempo that we wanted to play at. The game was back and forth there early. They made a run, beat us by nine there in the last two minutes with an and-one three by Tatum and then you hit to get it out of his hands on the last play and Gonzalez made one over Nurkic's hand. That's a play you live with.",
+      "verbatim_original_language": "",
+      "start_seconds": 146,
+      "end_seconds": 179,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Will Hardy on the late game execution against the Celtics: They made a run, beat us by nine there in the last two minutes with an and one three by Tatum and then you hit to get it out of his hands on the last play.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jayson Tatum",
+          "Jusuf Nurkic"
+        ],
+        "teams": [
+          "UTA",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Will Hardy discusses the tempo of the first group and specific late-game defensive plays against Jayson Tatum and Jusuf Nurkic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Will Hardy",
+      "timestamp": "03:11",
+      "summary_phrase": "Will Hardy on the importance of the possession battle",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "The possession battle is such a big emphasis because as much as we don't want it",
+      "quote": "The possession battle is such a big emphasis because as much as we don't want it to be that way, the math is against you in those moments. Because we did have a pretty efficient night when we got shots off, but we have 20 turnovers. I thought our crashing the glass was not as good as it could have been. I think that's an area of emphasis that we have to continue to hammer. It was better to start the year, it's regressed a little bit over the last couple of weeks.",
+      "verbatim_original_language": "",
+      "start_seconds": 191,
+      "end_seconds": 227,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Will Hardy emphasizes the possession battle: The possession battle is such a big emphasis because as much as we do not want it to be that way, the math is against you in those moments. We have 20 turnovers.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Will Hardy emphasizes the importance of the possession battle and rebounding.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Will Hardy",
+      "timestamp": "06:15",
+      "summary_phrase": "Will Hardy on hunting half-court advantages against the Celtics",
+      "names_mentioned": [],
+      "excerpt": "Boston does a really good job of swarming the ball especially at the nail",
+      "quote": "Boston does a really good job of swarming the ball especially at the nail and I thought we did a pretty good job of hunting half-advantages, getting off it early, seeing the weak side. I thought as the game went on, we did a good job of playing with force downhill. Our tempo in the full court was better and we were able to create some early paint threats. I do think there's a lot there that we can carry over into Cleveland.",
+      "verbatim_original_language": "",
+      "start_seconds": 375,
+      "end_seconds": 407,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Will Hardy on attacking the Celtics defense: Boston does a really good job of swarming the ball especially at the nail and I thought we did a pretty good job of hunting half advantages, getting off it early, seeing the weak side.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "BOS",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Will Hardy analyzes the team's half-court execution against Boston and looks ahead to the game against Cleveland.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Will Hardy",
+      "timestamp": "06:42",
+      "summary_phrase": "Will Hardy on the chemistry between Nerkic and Jaren",
+      "names_mentioned": [
+        "Jaren",
+        "Nerkic",
+        "Cam",
+        "Bryce"
+      ],
+      "excerpt": "I thought Nerkic and Jaren played well together",
+      "quote": "I thought Nerkic and Jaren played well together. This was really our first chance this year where we've tried to make it very particular about those two playing together. I thought Jaren did a good job of recognizing switches and sealing, Nerkic delivered the ball to him well. Cam and Bryce both have so much individual talent when it comes to scoring. The part that I like the most was the opportunities for them to play with their teammates in two-man games.",
+      "verbatim_original_language": "",
+      "start_seconds": 402,
+      "end_seconds": 434,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Will Hardy on the pairing of Nurkic and Jaren: I thought Nurkic and Jaren played well together. This was really our first chance this year where we have tried to make it very particular about those two playing together.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jusuf Nurkic",
+          "Jaren Jackson Jr."
+        ],
+        "teams": [
+          "UTA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Will Hardy discusses the chemistry between Jusuf Nurkic and Jaren Jackson Jr. during their first extended minutes playing together.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Will Hardy",
+      "timestamp": "07:53",
+      "summary_phrase": "Will Hardy on maintaining focus during high-intensity games",
+      "names_mentioned": [],
+      "excerpt": "This is a great environment for our team to be in",
+      "quote": "This is a great environment for our team to be in. It's so good for us. The garden gets loud, especially when Boston makes their runs, and it's an opportunity for us to continue to focus on like our responsibility is just to try to execute the next task. It's easy to say that, it's hard to do that. But I feel like the best thing that we can do in those moments is try to shorten their view.",
+      "verbatim_original_language": "",
+      "start_seconds": 473,
+      "end_seconds": 503,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Will Hardy on playing in Boston: The Garden gets loud, especially when Boston makes their runs, and it is an opportunity for us to continue to focus on like our responsibility is just to try to execute the next task.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Will Hardy talks about the challenge of maintaining focus in a loud environment like the TD Garden.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "V_LRnWn01Dw",
+  "url": "https://www.youtube.com/watch?v=V_LRnWn01Dw",
+  "channel_team": "Utah Jazz",
+  "published": "2026-12-19T03:31:00Z",
+  "duration_seconds": 569,
+  "processed_at": "2026-12-19T07:19:00Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

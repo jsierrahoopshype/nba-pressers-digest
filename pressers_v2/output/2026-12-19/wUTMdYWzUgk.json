@@ -1,0 +1,242 @@
+{
+  "video_title": "Chris Finch Pregame Interview With Alan Horton | 12.16.26",
+  "speakers_seen": [
+    "Alan Horton",
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Unidentified reporter",
+        "Chris Finch"
+      ],
+      "timestamp": "01:05",
+      "summary_phrase": "Chris Finch on Timberwolves' defensive discipline and pick-and-roll execution",
+      "names_mentioned": [
+        "Luka Doncic",
+        "Josh Richardson"
+      ],
+      "excerpt": "the discipline around the details, certainly around Doncic and Richardson and pick-and-roll, that's where we've let ourselves down",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You guys got back to work today with a shootaround and then a film session. What kind of things did you emphasize heading into tonight's rematch?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "The discipline around the details, certainly around Doncic and Richardson and pick-and-roll, that's where we've let ourselves down the last handful of times we've played these guys. And then the physicality that's needed from the get-go. And then also trying to get some more consistent looks against their zone."
+        }
+      ],
+      "start_seconds": 65,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch says the Timberwolves focus tonight is on defensive discipline against the pick and roll and bringing more physicality from the start to avoid letting opponents get comfortable.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic",
+          "Josh Richardson"
+        ],
+        "teams": [
+          "MIN",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the defensive adjustments and discipline required to defend Luka Doncic and Josh Richardson in a rematch.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Alan Horton",
+        "Chris Finch"
+      ],
+      "timestamp": "01:27",
+      "summary_phrase": "Chris Finch on defensive physicality and controlling the paint",
+      "names_mentioned": [],
+      "excerpt": "is that defensive physicality maybe what we saw more of the final three quarters",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "Is that defensive physicality maybe what we saw more of the final three quarters when you held them to 72 points rather than that opening quarter on Wednesday night when they got off to 49?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "Sure, absolutely. Doncic had an incredible opening quarter, he was on a heater. Sometimes that happens, great players do great things. But we needed some help out there to close the space around him so Jaden could get back reattached and make things a little bit more bothersome, and he was able to do that as the game went along."
+        }
+      ],
+      "start_seconds": 87,
+      "end_seconds": 124,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Chris Finch on defending Luka Doncic after a tough start last game: We needed to close the space around him so Jaden McDaniels could get reattached and make things more bothersome for him.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic",
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Chris Finch explains the need for defensive help to allow Jaden McDaniels to better defend Luka Doncic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Unidentified reporter",
+        "Chris Finch"
+      ],
+      "timestamp": "02:03",
+      "summary_phrase": "Chris Finch on attacking the Lakers' zone defense",
+      "names_mentioned": [],
+      "excerpt": "this is a zone you got to really drive it. There's gaps there to drive it",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "As far as your offense into the fourth quarter, they played a lot of zone in that final frame. How do you be more efficient against a zone defense if you see that again tonight?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "This is a zone you got to really drive it. There's gaps there to drive it and then you got to make the play. Their zone defense and their man defense is very similar. They're very much in the gap, they try to take away the lane through the top of the floor, so you got to get it to the side, you got to try to drive the angles of it."
+        }
+      ],
+      "start_seconds": 123,
+      "end_seconds": 164,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch on how to beat the zone defense: You have to drive the gaps and attack the angles of the defense because they try to take away the lane from the top of the floor.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Chris Finch explains the offensive strategy for attacking the zone defense employed by the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Alan Horton",
+        "Chris Finch"
+      ],
+      "timestamp": "03:08",
+      "summary_phrase": "Chris Finch on Jaden McDaniels' playmaking and growth",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "he's a little bit more prepared and handling the pressure and physicality that he's been facing",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "Jaden had the career-high 17 assists. Obviously he's in some kind of a rhythm when you see that happening, but I've been noticing the assist-to-turnovers have been really good the last six games even before his injury. Does that speak to a comfort level he's got now maybe with the offense and his teammates?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "I think so. I think also he's a little bit more prepared and handling the pressure and physicality that he's been facing throughout the season. Teams have really been coming after him, aggressive defenders, picking him up, working. He's just kind of taking a route, taking an angle and going, and then being able to make the play rather than playing with the ball too much, reducing some of the flair to his game, if you will. I think that's really paid off for him."
+        }
+      ],
+      "start_seconds": 188,
+      "end_seconds": 241,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Chris Finch on Jaden McDaniels growth: He is handling pressure better and reducing the flair in his game. He is just taking a route and making the play rather than playing with the ball too much.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the growth and improved decision-making of Jaden McDaniels regarding his playmaking and handling of defensive pressure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Unidentified reporter",
+        "Chris Finch"
+      ],
+      "timestamp": "03:52",
+      "summary_phrase": "Chris Finch on Rudy Gobert's expected bounce-back performance",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "we expect a big bounce back game for him. He's got to be very impactful in pick-and-roll",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How about for Rudy? What's the key for him tonight? He played a season-low 18 minutes the other night and you went away from him in the second half. How do you get more out of him tonight?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "We expect a big bounce back game for him. He's got to be very impactful in pick-and-roll. I think he's going to be up a little bit higher at the level to be able to be ready to take these early break-offs, take these guys in the paint. We found a group that was working, and we fully expect tonight to be a slightly different game and Rudy to be at the heart of that."
+        }
+      ],
+      "start_seconds": 232,
+      "end_seconds": 275,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Chris Finch expects a big bounce back game from Rudy Gobert tonight: We fully expect tonight to be a slightly different game and Rudy to be at the heart of that.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses his expectations for Rudy Gobert to have a more impactful performance in the upcoming game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "wUTMdYWzUgk",
+  "url": "https://www.youtube.com/watch?v=wUTMdYWzUgk",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-19T00:45:06Z",
+  "duration_seconds": 294,
+  "processed_at": "2026-12-19T07:19:11Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

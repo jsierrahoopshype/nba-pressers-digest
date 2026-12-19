@@ -1,0 +1,261 @@
+{
+  "video_title": "Cavs at Pistons | Kenny Atkinson Post Game | 12.18.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:04",
+      "summary_phrase": "Kenny Atkinson on Cleveland's inability to overcome the Pistons",
+      "names_mentioned": [],
+      "excerpt": "Could never get over the hump.",
+      "quote": "Could never get over the hump. I thought they got some really timely rebounds where we get a stop and they get the offensive rebound, kick out three. I thought there were a few of those daggers when we cut it, and obviously leaving a lot of money at the free-throw line. We went 34 times attacking the paint, attacking the rim, just left a lot of points on the board.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavs struggled to get over the hump against Detroit due to timely offensive rebounds and leaving points at the free throw line",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the Cavaliers loss to the Pistons and the team's struggles with rebounding and free throws.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:44",
+      "summary_phrase": "Kenny Atkinson believes the Cavaliers are trending in a positive direction",
+      "names_mentioned": [],
+      "excerpt": "I feel like we're trending better.",
+      "quote": "I feel like we're trending better. We're not there by any means, but I feel like we're starting to find our lineups and starting to trend positive.",
+      "verbatim_original_language": "",
+      "start_seconds": 44,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Despite the loss, Kenny Atkinson says he feels the Cavaliers are trending in a positive direction as they continue to find their lineups",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson comments on the team's progress and finding the right lineups after the game against Detroit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:05",
+      "summary_phrase": "Kenny Atkinson identifies rebounding and individual performance as keys to winning",
+      "names_mentioned": [],
+      "excerpt": "I think the rebounding piece is big.",
+      "quote": "I think the rebounding piece is big. You got to come up with those big rebounds. Tonight, I just felt like there were just timely plays where they made it. You always got to have a few guys play better. It always comes down to that. Can we get a better performance from a guy or two? That's how that helps you get over that hump.",
+      "verbatim_original_language": "",
+      "start_seconds": 65,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says the Cavs need better individual performances to win games, noting that it always comes down to getting a better performance from a guy or two",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson explains that rebounding and individual player performance were the deciding factors in the loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:33",
+      "summary_phrase": "Kenny Atkinson on the challenge of defending the athletic Pistons",
+      "names_mentioned": [
+        "Jalen Duren"
+      ],
+      "excerpt": "They're one of the most athletic teams in the league.",
+      "quote": "They're one of the most athletic teams in the league. That's part of it. I didn't even feel like the rebounds were not above the rim. Especially without Jalen Duren, it was more scramble ones. It's the speed that gets to the rebound. I felt like we were a second late or a second faster.",
+      "verbatim_original_language": "",
+      "start_seconds": 93,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson credits the athleticism of the Pistons for winning the scramble rebounds, saying the Cavs were just a second late to the ball",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Duren"
+        ],
+        "teams": [
+          "CLE",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the challenge of defending the athletic Pistons and rebounding without Jalen Duren on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:05",
+      "summary_phrase": "Kenny Atkinson on the difficulty of getting bigs involved against Detroit",
+      "names_mentioned": [],
+      "excerpt": "Just getting them touches.",
+      "quote": "Just getting them touches. They do a good job, they swarm. Obviously, they're a protect the paint team. I really thought their pressure bothers you. You got to win your spot. You got to win your spot with the ball, you got to get in the scoring area to run your offense. You got to win your spot to get open on the wing, you got to win your spot to get the ball in the post.",
+      "verbatim_original_language": "",
+      "start_seconds": 125,
+      "end_seconds": 155,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson explains that the Pistons' defensive pressure made it difficult to get the bigs involved, noting that players have to win their spots to run the offense",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson explains the difficulty of getting his big men involved offensively against the Pistons' defensive pressure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:01",
+      "summary_phrase": "Kenny Atkinson on the disappointment of not stacking wins",
+      "names_mentioned": [],
+      "excerpt": "You hate you don't get the result.",
+      "quote": "You hate you don't get the result, but like I just told Danny, I have my guts as we're trending better. By no means are we there. You got to get over the hump, you got to get the win, but I do feel like we're trending better.",
+      "verbatim_original_language": "",
+      "start_seconds": 181,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson admits it is frustrating not to get the result, but reiterates that he feels the team is trending better",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson reflects on the team's performance and the need to secure wins despite feeling they are trending in the right direction.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:17",
+      "summary_phrase": "Kenny Atkinson on the late lineup change against Detroit",
+      "names_mentioned": [],
+      "excerpt": "That happens constantly during the game.",
+      "quote": "No, and JB with class act, he came to me right before the game and told me obviously a last-minute thing with their players. That happens constantly during the game. Guys come, you have to be able to adapt, so I don't think that really messed us up or anything.",
+      "verbatim_original_language": "",
+      "start_seconds": 197,
+      "end_seconds": 216,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson says a last minute lineup change from the Pistons did not disrupt the Cavs, noting that teams have to be able to adapt to those situations",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "DET"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson addresses a last-minute lineup change made by the Pistons before the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:44",
+      "summary_phrase": "Kenny Atkinson evaluates James' performance against the Pistons",
+      "names_mentioned": [
+        "James"
+      ],
+      "excerpt": "James is always solid.",
+      "quote": "James is always solid, made the right plays. I thought he was good defensively. I thought it was a solid night for him.",
+      "verbatim_original_language": "",
+      "start_seconds": 224,
+      "end_seconds": 233,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson calls James solid after his performance against the Pistons, noting he made the right plays and was good defensively",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "James"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson evaluates the performance of a player named James following the game against Detroit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "cxPV8bLUwJE",
+  "url": "https://www.youtube.com/watch?v=cxPV8bLUwJE",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-19T03:19:05Z",
+  "duration_seconds": 242,
+  "processed_at": "2026-12-19T07:18:58Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

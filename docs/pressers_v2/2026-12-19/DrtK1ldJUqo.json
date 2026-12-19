@@ -1,0 +1,163 @@
+{
+  "video_title": "Ryan Kalkbrenner Talks About Big Performance vs. Thunder | 12/18/2026",
+  "speakers_seen": [
+    "Ryan Kalkbrenner"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ryan Kalkbrenner",
+      "timestamp": "00:16",
+      "summary_phrase": "Ryan Kalkbrenner on the team's resilience after a slow start",
+      "names_mentioned": [],
+      "excerpt": "credit to everyone on the team, we didn't let that frustrate us to the point where we stopped playing",
+      "quote": "I think we responded really well. Obviously, we didn't get off to the start we wanted, but credit to everyone on the team, we didn't let that frustrate us to the point where we stopped playing or stopped playing defense or started deviating from the game plan because we were frustrated with how things were going. We just stuck with it and we were able to turn it around and keep it going throughout the full game.",
+      "verbatim_original_language": "",
+      "start_seconds": 16,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ryan Kalkbrenner on the Hornets resilience after a slow start against OKC: We did not let that frustrate us to the point where we stopped playing or started deviating from the game plan. We just stuck with it.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Ryan Kalkbrenner discusses the team's ability to overcome a slow start during a post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ryan Kalkbrenner",
+      "timestamp": "01:06",
+      "summary_phrase": "Ryan Kalkbrenner on his role as an offensive rebounder",
+      "names_mentioned": [],
+      "excerpt": "one of the biggest ways I can help the team win right now in my role is offensive rebounds",
+      "quote": "I think one of the biggest ways I can help the team win right now in my role is offensive rebounds and nine is pretty good. If we can average nine offensive rebounds a game, we will be in a good spot. I was plus 25 because everyone else on the court with me was doing their job and helping me out and making my life easy, so credit to everyone else.",
+      "verbatim_original_language": "",
+      "start_seconds": 66,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ryan Kalkbrenner says his goal is to average nine offensive rebounds a game to help the Hornets win. He credits his plus 25 rating to his teammates making his life easy.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Ryan Kalkbrenner reflects on his role as an offensive rebounder and the team effort required for his performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ryan Kalkbrenner",
+      "timestamp": "01:33",
+      "summary_phrase": "Ryan Kalkbrenner on the team's growth and process",
+      "names_mentioned": [],
+      "excerpt": "it would have been easy to get frustrated and get off of our process, but we stayed with it",
+      "quote": "Earlier on, when we were losing some games, we were getting really close to figuring things out. It would have been easy to get frustrated and get off of our process, but we stayed with it because we knew if we just chipped away, got a little better and learned every single day, we would find ourselves in this spot where we are putting ourselves in a position to win. We will keep it going as long as we keep the same mindset and keep trying to get better every single day.",
+      "verbatim_original_language": "",
+      "start_seconds": 93,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ryan Kalkbrenner on the Hornets recent turnaround: It would have been easy to get frustrated and get off of our process, but we stayed with it because we knew if we just chipped away we would find ourselves in this spot.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Ryan Kalkbrenner talks about the team's process and growth following a period of losing games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ryan Kalkbrenner",
+      "timestamp": "02:20",
+      "summary_phrase": "Ryan Kalkbrenner on the energy of offensive rebounding sequences",
+      "names_mentioned": [],
+      "excerpt": "you can feel the energy from the crowd once you get your second or third one",
+      "quote": "Those sequences are fun. You can feel the energy from the crowd once you get your second or third one, everyone is like, ah, when you get it, so it is pretty fun.",
+      "verbatim_original_language": "",
+      "start_seconds": 140,
+      "end_seconds": 153,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Ryan Kalkbrenner on the energy of offensive rebounding sequences: Those sequences are fun. You can feel the energy from the crowd once you get your second or third one.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Ryan Kalkbrenner describes the energy he feels from the crowd during offensive rebounding sequences.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ryan Kalkbrenner",
+      "timestamp": "02:59",
+      "summary_phrase": "Ryan Kalkbrenner on the team's collective belief",
+      "names_mentioned": [],
+      "excerpt": "there is a huge belief in everyone on this team, no matter who we have out there",
+      "quote": "Even before this game, there is a huge belief in everyone on this team, no matter who we have out there, no matter who is hurt. Hopefully no one is hurt, but that is how it goes sometimes. No matter who we have out there, everyone is a really good ballplayer and we are going to keep it rolling, keep doing what we do. That confidence is contagious and we believe in everyone and it leads to nights like this where it takes a team effort to beat a really, really good team.",
+      "verbatim_original_language": "",
+      "start_seconds": 179,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ryan Kalkbrenner on the Hornets collective belief: That confidence is contagious and we believe in everyone and it leads to nights like this where it takes a team effort to beat a really good team.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Ryan Kalkbrenner discusses the collective confidence and belief within the team despite dealing with injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "DrtK1ldJUqo",
+  "url": "https://www.youtube.com/watch?v=DrtK1ldJUqo",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-19T03:17:30Z",
+  "duration_seconds": 210,
+  "processed_at": "2026-12-19T07:19:00Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

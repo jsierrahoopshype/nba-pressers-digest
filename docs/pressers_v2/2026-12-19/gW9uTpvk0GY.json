@@ -1,0 +1,613 @@
+{
+  "video_title": "Press Conference | Trent Redden | LA Clippers",
+  "speakers_seen": [
+    "Trent Redden"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Trent Redden",
+      "timestamp": "00:05",
+      "summary_phrase": "Trent Redden on the Clippers' 5-20 start and recent trades",
+      "names_mentioned": [],
+      "excerpt": "No one expected or wanted to be 5-20 at this point, despite the best efforts of our coaches.",
+      "quote": "No one expected or wanted to be 5-20 at this point, despite the best efforts of our coaches and players. You guys know how many close games we've been in, the record, and a lot of guys have had good individual seasons. We are stuck at 5-20 and the re-aggregation deadline gave us a little bit of an early trade deadline for lack of a better term with the flurry of moves that preceded it by NBA standards and then the calls that happened the last 48 hours.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Trent Redden on the Clippers 5-20 start: No one expected or wanted to be here. We are stuck at 5-20 and the recent trade deadline gave us a chance to make moves.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Trent Redden discusses the team's poor 5-20 start and the recent flurry of roster moves made leading up to the trade deadline.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Trent Redden",
+      "timestamp": "00:38",
+      "summary_phrase": "Trent Redden on acquiring Aaron Gordon and Zeke Nnaji",
+      "names_mentioned": [
+        "Aaron Gordon",
+        "Zeke Nnaji"
+      ],
+      "excerpt": "That led us to trade for an unprotected first-round pick from Denver via Cleveland, but just as importantly, Aaron Gordon and Zeke Nnaji.",
+      "quote": "That led us to trade for an unprotected first-round pick from Denver via Cleveland, but just as importantly, Aaron Gordon and Zeke Nnaji. Clippers fans obviously know what Aaron's meant to Denver. Zeke is obviously ready for a fresh start. He's been good, versatile defensively, and getting into new situations is good for him.",
+      "text_blocks": [],
+      "start_seconds": 38,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 4,
+      "social_post": "Trent Redden confirms the Clippers acquired Aaron Gordon and Zeke Nnaji from Denver, noting Gordon's impact and Nnaji's need for a fresh start.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Aaron Gordon",
+          "Zeke Nnaji"
+        ],
+        "teams": [
+          "LAC",
+          "DEN",
+          "CLE"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Trent Redden explains the acquisition of Aaron Gordon and Zeke Nnaji from Denver via a trade involving Cleveland.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Trent Redden",
+      "timestamp": "01:32",
+      "summary_phrase": "Trent Redden on the departure of Rui Hachimura",
+      "names_mentioned": [
+        "Rui Hachimura"
+      ],
+      "excerpt": "Rui we did not know as well. In his four months, he was very professional, rebounded at a higher level.",
+      "quote": "Rui we did not know as well. In his four months, he was very professional, rebounded at a higher level, which we had asked him to do, and then obviously continued to shoot the ball of what you would expect.",
+      "text_blocks": [],
+      "start_seconds": 92,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Trent Redden on the departure of Rui Hachimura: In his four months, he was very professional, rebounded at a higher level, and continued to shoot the ball as you would expect.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Rui Hachimura"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Trent Redden reflects on the brief tenure and professional performance of Rui Hachimura before his departure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Trent Redden",
+      "timestamp": "01:49",
+      "summary_phrase": "Trent Redden on the impact of DJ and KD",
+      "names_mentioned": [
+        "DJ",
+        "KD"
+      ],
+      "excerpt": "DJ and KD were a fabric of the LA Clippers for two and a half years.",
+      "quote": "DJ and KD were a fabric of the LA Clippers for two and a half years. Quite frankly, they took a lot of bullets on the floor in the style they played defensively, picking up the slack for a lot of people, making unselfish plays. They also did it off the floor. They were incredible teammates, leaders in our locker room, and it's hard to see the three of those guys for the humans that they are, leave.",
+      "text_blocks": [],
+      "start_seconds": 109,
+      "end_seconds": 139,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Trent Redden on the impact of DJ and KD: They were a fabric of the LA Clippers for two and a half years. They took a lot of bullets on the floor and were incredible teammates.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trent Redden praises the leadership and contributions of two unnamed players who recently left the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Trent Redden",
+      "timestamp": "02:15",
+      "summary_phrase": "Trent Redden on the long-term goal of the recent trades",
+      "names_mentioned": [
+        "Aaron Gordon"
+      ],
+      "excerpt": "This was a decision we obviously thought would make us better in the long term.",
+      "quote": "This was a decision we obviously thought would make us better in the long term with the situation we're in at 5-20, while also adding a very good player in Aaron Gordon that we think has an ability to get a little bit better than he's played this year back to what he's been in the past.",
+      "text_blocks": [],
+      "start_seconds": 135,
+      "end_seconds": 157,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Trent Redden on the long-term goal of the trades: This was a decision we thought would make us better in the long term while adding a very good player in Aaron Gordon.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Trent Redden explains the long-term strategic reasoning behind trading for Aaron Gordon during the team's difficult season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Trent Redden",
+      "timestamp": "02:44",
+      "summary_phrase": "Trent Redden on Aaron Gordon's potential availability",
+      "names_mentioned": [
+        "Aaron Gordon"
+      ],
+      "excerpt": "We do know that Aaron's a very good two-way player that adds a physical element.",
+      "quote": "We do know that Aaron's a very good two-way player that adds a physical element that we haven't had, particularly like him, since some other moves we did this past summer. We are fortunate to have him, and we think with our medical staff and our coaching staff, we can get the most out of him.",
+      "text_blocks": [],
+      "start_seconds": 164,
+      "end_seconds": 186,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Trent Redden on Aaron Gordon: We know he is a very good two-way player that adds a physical element we have not had. We think we can get the most out of him.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Trent Redden discusses the physical defensive presence Aaron Gordon brings to the Clippers roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Trent Redden",
+      "timestamp": "03:16",
+      "summary_phrase": "Trent Redden on Aaron Gordon's availability for Sunday",
+      "names_mentioned": [
+        "Aaron Gordon"
+      ],
+      "excerpt": "The plan right now is that he'll be available to play. He's going through his physical.",
+      "quote": "The plan right now is that he'll be available to play. He's going through his physical, obviously, at the moment. He'll go through testing with Maggie and her group, so don't hold me to that, but we hope to see him in uniform on Sunday.",
+      "text_blocks": [],
+      "start_seconds": 196,
+      "end_seconds": 213,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Trent Redden on Aaron Gordon's debut: The plan is that he will be available to play. He is going through his physical, but we hope to see him in uniform on Sunday.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Trent Redden provides an update on Aaron Gordon's physical status and his potential availability for the upcoming Sunday game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Trent Redden",
+      "timestamp": "04:05",
+      "summary_phrase": "Trent Redden on future roster moves",
+      "names_mentioned": [],
+      "excerpt": "We made this decision because we thought it made us better set up both going forward.",
+      "quote": "We made this decision because we thought it made us better set up both going forward and with this current group. We'd like to stay competitive. I know people think there will be subsequent moves immediately. We're going to catch our breaths and worry about being competitive on the floor first before we decide anything else.",
+      "text_blocks": [],
+      "start_seconds": 245,
+      "end_seconds": 267,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Trent Redden on future roster moves: We are going to catch our breaths and worry about being competitive on the floor first before we decide anything else.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Trent Redden addresses speculation regarding future roster moves following the recent trades.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Trent Redden",
+      "timestamp": "04:49",
+      "summary_phrase": "Trent Redden on the Clippers' fan base",
+      "names_mentioned": [
+        "Kobe Sanders",
+        "Keaton Wagler",
+        "Grady Dick",
+        "Baba Miller"
+      ],
+      "excerpt": "We've got special fans to sign up for being second fiddle in your own city.",
+      "quote": "We've got special fans to sign up for being second fiddle in your own city in a lot of ways to start out. You're choosing the underdog, as I talked about in my opening press conference. They've seen Kobe Sanders play, they've seen Keaton Wagler play, they've seen Grady Dick play, they've seen Baba Miller play. These are players that they've been clamoring to see more of. This is the opportunity for those guys to step forward and play in a bigger minutes role.",
+      "text_blocks": [],
+      "start_seconds": 289,
+      "end_seconds": 321,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Trent Redden on Clippers fans: You have special fans who sign up for being second fiddle in your own city. You are choosing the underdog.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Kobe Sanders",
+          "Keaton Wagler",
+          "Grady Dick",
+          "Baba Miller"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Trent Redden discusses the Clippers' fan base and the opportunity for younger players to earn more playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Trent Redden",
+      "timestamp": "06:40",
+      "summary_phrase": "Trent Redden on Ty Lue's performance as coach",
+      "names_mentioned": [
+        "Ty Lue"
+      ],
+      "excerpt": "None of us are happy with the 5-20 record, but considering everything we've faced, Ty's been fantastic.",
+      "quote": "None of us are happy with the 5-20 record, but considering everything we've faced, having four rotation players out to start the year, the close losses, the things that happened this summer, Ty's been fantastic. The day-to-day of trying to figure out how to continue to keep this group together is a job that he's done fantastic at. He's been working as hard as I've seen him, and yeah, the results aren't what anything we've want, but Ty Lue is our coach that I'm happy to be here with every day.",
+      "text_blocks": [],
+      "start_seconds": 400,
+      "end_seconds": 435,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Trent Redden on Ty Lue: None of us are happy with the 5-20 record, but Ty has been fantastic. He is our coach that I am happy to be here with every day.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Ty Lue"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Trent Redden expresses support for head coach Ty Lue despite the team's poor record.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Trent Redden",
+      "timestamp": "08:25",
+      "summary_phrase": "Trent Redden on the trade deadline and team options",
+      "names_mentioned": [],
+      "excerpt": "It gives teams options, and so we saw an influx of calls because of the deadline.",
+      "quote": "It gives teams options, and so we saw an influx of calls because of the deadline, and we got to a deal that we would do at any point, not just then. It just gives people reasons to make decisions quicker, and it gives them optionality, which is why people were giving calls in. You'd have to ask Denver for their specific reasoning of why they were at that point, but that was the things we were hearing from multiple teams.",
+      "text_blocks": [],
+      "start_seconds": 505,
+      "end_seconds": 536,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Trent Redden on trade deadline activity: It gives teams options, and we saw an influx of calls because of the deadline. We got to a deal that we would do at any point.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "LAC",
+          "DEN"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Trent Redden explains how the trade deadline creates an environment that incentivizes teams to make deals.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Trent Redden",
+      "timestamp": "10:48",
+      "summary_phrase": "Trent Redden on the financial implications of the trade",
+      "names_mentioned": [
+        "Aaron Gordon"
+      ],
+      "excerpt": "If Aaron plays so good that he's opting out at that point, that's a win for both sides.",
+      "quote": "If Aaron plays so good that he's opting out at that point, that's a win for both sides. You look at it as that it'll be on the books because that's how you just future plan. It would be a great thing if he played so well, he's going to get another huge payday. But yeah, you look at it just from a tactical standpoint of if it's going to be on the books, and that was a risk we were willing to take because of the player that he is.",
+      "text_blocks": [],
+      "start_seconds": 648,
+      "end_seconds": 683,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Trent Redden on Aaron Gordon's contract: If he plays so good that he is opting out, that is a win for both sides. That was a risk we were willing to take.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Trent Redden discusses the financial implications and potential contract opt-out scenario regarding Aaron Gordon.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Trent Redden",
+      "timestamp": "13:30",
+      "summary_phrase": "Trent Redden on Zeke Nnaji's development",
+      "names_mentioned": [
+        "Zeke Nnaji"
+      ],
+      "excerpt": "Zeke, I would tell you that defensively on the floor is probably a little ahead of where we thought.",
+      "quote": "Zeke, I would tell you that defensively on the floor is probably a little ahead of where we thought. He's built strength on the off the floor with Maggie and Chap and that group, and that's helped him defensively. His ability to learn and learn tricks and grow from experience on that side, I think he's probably a little ahead of where we expected. Offensively, yeah, there's some of the shooting numbers we wish were higher, but I think you've seen as he's gone along, his ability to take and implement and grow on that side is what attracted to us and has been everything we expected.",
+      "text_blocks": [],
+      "start_seconds": 810,
+      "end_seconds": 851,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Trent Redden on Zeke Nnaji: Defensively on the floor he is probably a little ahead of where we thought. Offensively, there are shooting numbers we wish were higher.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Zeke Nnaji"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Trent Redden evaluates the defensive and offensive development of Zeke Nnaji since joining the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Trent Redden",
+      "timestamp": "15:38",
+      "summary_phrase": "Trent Redden on Bradley's injury recovery",
+      "names_mentioned": [
+        "Bradley"
+      ],
+      "excerpt": "As you guys know, we know the fickle nature of knee inflammation, probably better than we had hoped.",
+      "quote": "As you guys know, we know the fickle nature of knee inflammation, probably better than we had hoped at this point. Bradley was doing everything he could to come back from the hip. He did an unbelievable job of getting the rehab done in that and working on the process. As he's ramped up to the floor now a couple of times, we've just dealt with knee inflammation there, and it's frustrating to him first and foremost, to how hard he's worked. I think he would tell you this is the hardest he's worked to try to get back, and it's just not responded.",
+      "text_blocks": [],
+      "start_seconds": 938,
+      "end_seconds": 978,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 2,
+      "social_post": "Trent Redden on Bradley's injury: We have dealt with knee inflammation. It is frustrating to him first and foremost, to how hard he has worked.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Trent Redden provides an update on a player's recovery process being hampered by recurring knee inflammation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Trent Redden",
+      "timestamp": "16:33",
+      "summary_phrase": "Trent Redden on Aaron Gordon wearing number 32",
+      "names_mentioned": [
+        "Aaron Gordon",
+        "Blake Griffin"
+      ],
+      "excerpt": "He's going to wear 32, and what Blake Griffin means to this franchise doesn't change.",
+      "quote": "He's going to wear 32, and what Blake Griffin means to this franchise and what he did on really the first successful team in Clippers history, doesn't change and will not be ever rewritten. The decisions we have to make for that at some day in the future doesn't change with the decision we made here. Aaron's family number has always been 32. His father wore it when he played, his sister wore it in college, and his late brother wore it for his entire pro career. As a tribute to his family and the legacy of his brother, he switched to 32 a few years back after he passed away.",
+      "text_blocks": [],
+      "start_seconds": 993,
+      "end_seconds": 1036,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 9,
+      "social_post": "Trent Redden on Aaron Gordon wearing 32: As a tribute to his family and the legacy of his late brother, he switched to 32 a few years back.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Aaron Gordon",
+          "Blake Griffin"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Trent Redden explains the significance behind Aaron Gordon choosing to wear jersey number 32.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Trent Redden",
+      "timestamp": "17:51",
+      "summary_phrase": "Trent Redden on the value of first-round picks",
+      "names_mentioned": [],
+      "excerpt": "There's a lot of questions in there, Justin. Before yesterday, we didn't even have a tradable first.",
+      "quote": "There's a lot of questions in there, Justin. Before yesterday, we didn't even have a tradable first. So, acknowledging that, you are correct. I think what I said earlier that if the Nuggets had come to us with this trade last year and offered us Aaron Gordon and a future first-round pick, it would have been strong consideration. It's a deal that works regardless of what our debt was. But to think about the future rules that we don't know what's going to happen, I can tell you that's not been a focus.",
+      "text_blocks": [],
+      "start_seconds": 1071,
+      "end_seconds": 1107,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Trent Redden on first-round picks: Before yesterday, we did not even have a tradable first. It is a deal that works regardless of what our debt was.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Aaron Gordon"
+        ],
+        "teams": [
+          "LAC",
+          "DEN"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Trent Redden discusses the value of acquiring first-round picks and the strategic timing of the trade with Denver.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Trent Redden",
+      "timestamp": "20:00",
+      "summary_phrase": "Trent Redden on Darius Garland's season performance",
+      "names_mentioned": [
+        "Darius Garland"
+      ],
+      "excerpt": "Darius is the first to acknowledge, we're not happy with the turnovers. He's not happy.",
+      "quote": "Darius is the first to acknowledge, we're not happy with the turnovers. He's not happy. I think you've seen from the very slow start in that regard, that's improved. The offensive efficiency, the ability to play pick-and-roll, the ability to get other guys involved has been exactly what we were hoping to acquire. Darius we challenged, he was in in August 10th, and has continued through the season doing the work on his body in the weight room and trying to put effort through defensively has been what we've asked.",
+      "text_blocks": [],
+      "start_seconds": 1200,
+      "end_seconds": 1235,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Trent Redden on Darius Garland: He is the first to acknowledge we are not happy with the turnovers. The offensive efficiency has been exactly what we were hoping to acquire.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Darius Garland"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Trent Redden assesses Darius Garland's performance, specifically focusing on his turnover issues and offensive efficiency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Trent Redden",
+      "timestamp": "21:40",
+      "summary_phrase": "Trent Redden on John's role as a franchise steward",
+      "names_mentioned": [
+        "John",
+        "Steve"
+      ],
+      "excerpt": "John's been great. Talk with him or text with him literally every day or close to it.",
+      "quote": "John's been great. Talk with him or text with him literally every day or close to it. Going through this, we kind of had a ramp up in terms of the last three, four days and kind of prepped him last week a little bit, but he's been fantastic. He asks good questions, he obviously loves basketball and he loves the Clippers, and working through him is not really that much work different than the processes we had before. It's been very similar to how we worked with Steve, and John's been a fantastic partner.",
+      "text_blocks": [],
+      "start_seconds": 1300,
+      "end_seconds": 1337,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Trent Redden on working with John: He asks good questions, he obviously loves basketball and he loves the Clippers. It has been very similar to how we worked with Steve.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Trent Redden describes his working relationship with the team's leadership.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "gW9uTpvk0GY",
+  "url": "https://www.youtube.com/watch?v=gW9uTpvk0GY",
+  "channel_team": "LA Clippers",
+  "published": "2026-12-19T01:09:29Z",
+  "duration_seconds": 1368,
+  "processed_at": "2026-12-19T07:19:26Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}

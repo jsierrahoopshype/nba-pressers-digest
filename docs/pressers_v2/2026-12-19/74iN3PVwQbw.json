@@ -1,0 +1,152 @@
+{
+  "video_title": "Mitch Johnson on Navigating the Spurs Schedule",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:11",
+      "summary_phrase": "Mitch Johnson on balancing player workload and rest during congested schedules",
+      "names_mentioned": [],
+      "excerpt": "when you have those congested parts of the schedule, it's just a gut call a lot of times",
+      "quote": "There is a sliding scale at times in terms of work and getting stuff done and rest and trying to save some legs and restore some energy. When you have those congested parts of the schedule, it's just a gut call a lot of times, instincts in terms of what you think may serve the guys better, and probably try to balance it out, especially because we need work and at times we need some rest as well.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says managing the Spurs schedule is a gut call. It is a sliding scale between getting work done and trying to save some legs for the players.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses how the coaching staff manages player workload and rest during periods of a congested schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:45",
+      "summary_phrase": "Mitch Johnson on the current state and competitive balance of the NBA",
+      "names_mentioned": [
+        "LeBron James",
+        "Stephen Curry",
+        "Kevin Durant"
+      ],
+      "excerpt": "the game and the league is in a really good place",
+      "quote": "The game and the league is in a really good place. We have some players that are at the forefront of representing our league, which is how it should be, whether that's some guys that have been doing it a really long time or some younger players that are entering that phase of probably being at the forefront of representing our league. It's a really cool mix of experience and some guys that have been doing it for some time, maybe not quite as long as some of the LeBrons and Stephs and KDs, but some really dynamic young players with great personalities. It feels like the league is in a good spot in terms of competitive balance.",
+      "text_blocks": [],
+      "start_seconds": 105,
+      "end_seconds": 150,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Mitch Johnson believes the NBA is in a good spot with a cool mix of veteran stars like LeBron and Steph and dynamic young players.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "LeBron James",
+          "Stephen Curry",
+          "Kevin Durant"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson shares his perspective on the current state of the NBA and the mix of veteran and young talent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "05:03",
+      "summary_phrase": "Mitch Johnson on Victor Wembanyama's impact and development",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "he is in the middle of more plays than anybody",
+      "quote": "He has been, as I've said for a long time, he is in the middle of more plays than anybody. Victor is probably thought about more than anybody else, but there's a good amount of avoiding him. It feels like he is in the middle of every play on both sides of the floor and his output of energy to do that is unbelievable and the amount of growth and efficiency and maturity that he's been able to just continue to stack on top of that foundation is remarkable.",
+      "text_blocks": [],
+      "start_seconds": 303,
+      "end_seconds": 337,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Mitch Johnson says Victor Wembanyama is in the middle of more plays than anybody. He praised the energy and maturity Wembanyama continues to stack on top of his foundation.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson praises Victor Wembanyama for his defensive impact and his continued growth and maturity on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "06:26",
+      "summary_phrase": "Mitch Johnson on Billy Donovan's coaching impact in Chicago",
+      "names_mentioned": [
+        "Billy Donovan"
+      ],
+      "excerpt": "Billy Donovan is a very poised individual that connects with a lot of different types of players",
+      "quote": "Billy Donovan is a very poised individual that connects with a lot of different types of players and teams really get behind. Happy for him and feels like he's in a really good place that seems like a good fit.",
+      "text_blocks": [],
+      "start_seconds": 386,
+      "end_seconds": 401,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on Billy Donovan: He is a very poised individual that connects with a lot of different types of players.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Billy Donovan"
+        ],
+        "teams": [
+          "SAS",
+          "CHI"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson comments on the coaching style and fit of Billy Donovan with the Chicago Bulls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "74iN3PVwQbw",
+  "url": "https://www.youtube.com/watch?v=74iN3PVwQbw",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-19T00:08:14Z",
+  "duration_seconds": 453,
+  "processed_at": "2026-12-19T07:19:11Z",
+  "run_id": "2026-12-19-overnight",
+  "is_one_off": false
+}
