@@ -1,0 +1,196 @@
+{
+  "video_title": "Mitch Johnson on Quick Road Game in New Orleans",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:08",
+      "summary_phrase": "Mitch Johnson on managing back-to-back games for Victor Wembanyama",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "He's doing great. Again, just want to be methodical in terms of how we continue to ramp him up.",
+      "quote": "He's doing great. Again, just want to be methodical in terms of how we continue to ramp him up and build him up, but he's done a great job and he's feeling good.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mitch Johnson says the Spurs are being methodical with Victor Wembanyama as they continue to ramp him up during the schedule. He says Wembanyama is doing great and feeling good.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson discusses the team's methodical approach to managing Victor Wembanyama's workload during back-to-back games.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:35",
+      "summary_phrase": "Mitch Johnson on Zion Williamson's impact on the game",
+      "names_mentioned": [
+        "Zion Williamson",
+        "Jamal Murray"
+      ],
+      "excerpt": "He's playing great. Jamal is putting the basketball in his hands and playing him in a lot of different environments.",
+      "quote": "He's playing great. Jamal is putting the basketball in his hands and playing him in a lot of different environments that he's thriving in. We've faced him quite a bit over the years and his growth, I think just in terms of balancing his game, he obviously has always been so destructive when he puts pressure on the paint and attacks the rim and I think his passing and just playing under control and picking his spots, you can see the maturity in his game.",
+      "text_blocks": [],
+      "start_seconds": 35,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Mitch Johnson on Zion Williamson: You can see the maturity in his game. He says Zion is thriving in different environments and has grown in his passing and picking his spots.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "SAS",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson evaluates the growth and maturity of Zion Williamson's game ahead of a matchup against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:13",
+      "summary_phrase": "Mitch Johnson on the team feeding off Luka Doncic's energy",
+      "names_mentioned": [
+        "Luka Doncic",
+        "Terance Mann",
+        "Jakob Poeltl",
+        "Tobias Harris"
+      ],
+      "excerpt": "I think his personality and what he means to the group is felt.",
+      "quote": "I think his personality and what he means to the group is felt. I think in general we've seen in this last stretch just different guys playing, whether that's Luka or Terance and Luka being out, sorry, not with us the whole time. So when he has played, Terance, Jakob, some of these guys who haven't played earlier on in the year, Carter who's playing more, I think it just it's a reflection how tight the group is when they see other guys, whether it's new opportunities, Tobias is now back in the fold for the first time.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson discusses the team chemistry and the impact of different players stepping into new opportunities as the rotation shifts.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Luka Doncic",
+          "Terance Mann",
+          "Jakob Poeltl",
+          "Tobias Harris"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mitch Johnson comments on the team's chemistry and the contributions of various players while navigating lineup changes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:35",
+      "summary_phrase": "Mitch Johnson on the impact of Jaylen Brown and Michael Porter Jr. additions",
+      "names_mentioned": [
+        "Jaylen Brown",
+        "Michael Porter Jr.",
+        "Zion Williamson",
+        "Herb Jones"
+      ],
+      "excerpt": "Those are 20-point a night scorers consistently over a few years in this league now.",
+      "quote": "It changes just in terms of those are 20-point a night scorers consistently over a few years in this league now who are always at the top of scouting reports in terms of that night and what they can do specifically with their shot making. They're elite at that. So when you add them to Zion Williamson, when you add that to some of the young players that have been continuing to grow here and some of the guys that have been here for a little bit like a Herb Jones, you're starting to start seeing a brand of basketball now where it feels like time is going to really help this group.",
+      "text_blocks": [],
+      "start_seconds": 155,
+      "end_seconds": 198,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on the Pelicans roster additions: Adding elite scorers like Jaylen Brown and Michael Porter Jr. alongside Zion Williamson creates a brand of basketball that will improve with time.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaylen Brown",
+          "Michael Porter Jr.",
+          "Zion Williamson",
+          "Herb Jones"
+        ],
+        "teams": [
+          "SAS",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson analyzes the impact of adding high-scoring players like Jaylen Brown and Michael Porter Jr. to the Pelicans roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:42",
+      "summary_phrase": "Mitch Johnson on the team's resilience during back-to-back games",
+      "names_mentioned": [],
+      "excerpt": "There's obviously a resilience factor when there's a lot of times in this league where you're not going to feel 100%.",
+      "quote": "Have to give credit to them for their approach. There's obviously a resilience factor when there's a lot of times in this league where you're not going to feel 100% physically, emotionally, mentally. And so those back-to-backs, specifically the second night of it, those are reasons to not feel 100% or not be at your best and it takes a certain level of mental toughness in my opinion to fight through that and to still get yourself ready, not just to get through the game but to attack the game.",
+      "text_blocks": [],
+      "start_seconds": 222,
+      "end_seconds": 257,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mitch Johnson says it takes a certain level of mental toughness to fight through the physical and emotional fatigue of back to back games in the NBA.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson praises the team's mental toughness and resilience when playing on the second night of back-to-back games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "TTLmEFYDEes",
+  "url": "https://www.youtube.com/watch?v=TTLmEFYDEes",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-20T23:17:19Z",
+  "duration_seconds": 265,
+  "processed_at": "2026-12-20T23:33:45Z",
+  "run_id": "2026-12-20T2332Z-20utc",
+  "is_one_off": false
+}

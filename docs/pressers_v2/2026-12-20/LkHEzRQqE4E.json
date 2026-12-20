@@ -1,0 +1,245 @@
+{
+  "video_title": "“It’s Super Dope To Be Able To Uplift A Kid’s Life” | Jaylen Clark Practice Sound | 12.20.26",
+  "speakers_seen": [
+    "Jaylen Clark"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jaylen Clark",
+      "timestamp": "00:09",
+      "summary_phrase": "Jaylen Clark on the importance of his foundation's holiday outreach",
+      "names_mentioned": [],
+      "excerpt": "I think kids that get good grades, that are good in the community should all receive something.",
+      "quote": "It is big, especially it being Christmas time and so many kids have expectations or want or believe and whatever. I think kids that get good grades, that are good in the community should all receive something. So even today me and my mom are about to go ride around and drop some shoes and stuff off that we bought from Adidas and hand it out.",
+      "text_blocks": [],
+      "start_seconds": 9,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Jaylen Clark is spending his holiday season giving back to the community, dropping off shoes and gifts for kids who are excelling in school and their neighborhoods.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaylen Clark discusses his holiday outreach efforts and his foundation's work with children.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jaylen Clark",
+      "timestamp": "01:08",
+      "summary_phrase": "Jaylen Clark on his video blogging and transparency about NBA life",
+      "names_mentioned": [],
+      "excerpt": "I'm pretty sure there's kids that want to know what it's like to be an NBA player.",
+      "quote": "I have been doing it since college. I started in high school, that is when my first video was. It is something I just went to in high school, I took a video editing class. Shout out to Mr. Huff, and I just like editing videos and stuff. And then I just showed what it would really be like because I know when I was in high school, I always wondered how is this like being a D1 athlete and everything. And I got there and then I was like, I'm pretty sure there's kids that want to know what it's like to be an NBA player. And just be able to show the real to the masses and not that we're all just these people you see on TV.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Jaylen Clark says he started vlogging his life to show fans the reality of being an NBA player, wanting to pull back the curtain on what life is really like beyond what people see on TV.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaylen Clark explains his motivation for creating video content to show the reality of being an NBA player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jaylen Clark",
+      "timestamp": "01:46",
+      "summary_phrase": "Jaylen Clark on educating peers about financial literacy and contracts",
+      "names_mentioned": [],
+      "excerpt": "Both my parents are financial advisors, so I've been around, I understand the language.",
+      "quote": "Both my parents are financial advisors, so I've been around, I understand the language when they use big words like 401k or mutual fund or annuities and everything, which scares a lot of people. But to me that is just common knowledge. So just being able to educate, especially the people around here, because I think it is like three to four years after athletes stop playing they go broke. So just understanding like even to the people that big number you see is it the number that goes home or that $2 million house, if you are financing it, it is not what it really costs.",
+      "text_blocks": [],
+      "start_seconds": 106,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Jaylen Clark is using his background as the son of financial advisors to help educate his peers on money management, noting that understanding contracts is vital for long term stability.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Jaylen Clark discusses his background in financial literacy and the importance of educating peers about managing money.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jaylen Clark",
+      "timestamp": "02:33",
+      "summary_phrase": "Jaylen Clark on his physical conditioning after returning from injury",
+      "names_mentioned": [
+        "Austin Reaves"
+      ],
+      "excerpt": "Taking a month off and then playing how I play, I was winded for sure.",
+      "quote": "It is cool. Taking a month off and then playing how I play, I was winded for sure in the second half. I mean first half when Austin Reaves started killing me off the ball screens and everything. Just like playing myself back into that rhythm. I remember I had the one steal from the corner and I ran all the way to the other side and the tip back tap and after that I was like, oh man. And then I was trying to look for a way to foul to get off the court.",
+      "text_blocks": [],
+      "start_seconds": 153,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jaylen Clark admits he was winded after returning from a month long injury layoff, joking that after one intense play he was actively looking for a way to foul just to get off the court.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Austin Reaves"
+        ],
+        "teams": [
+          "MIN",
+          "LAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jaylen Clark describes his physical conditioning and fatigue after returning from an injury while defending Austin Reaves.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jaylen Clark",
+      "timestamp": "03:26",
+      "summary_phrase": "Jaylen Clark on the Mavericks' offensive efficiency and Luka Doncic",
+      "names_mentioned": [
+        "Austin Reaves",
+        "Luka Doncic"
+      ],
+      "excerpt": "Luka is great at coming off the ball screens if you help he hits the corner.",
+      "quote": "Seeing Austin Reaves and Luka Doncic hit impossible shots and everything, they made the right reads, right plays. Luka is great at coming off the ball screens if you help he hits the corner. If you don't help he is shooting the step back or going and if the big shows he is lobbing it. They have they are a little well-oiled machine right now that is going.",
+      "text_blocks": [],
+      "start_seconds": 206,
+      "end_seconds": 232,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jaylen Clark breaks down the challenge of guarding Luka Doncic, calling the Mavericks a well oiled machine that makes the right read on every single possession.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Austin Reaves",
+          "Luka Doncic"
+        ],
+        "teams": [
+          "MIN",
+          "LAL",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Jaylen Clark analyzes the offensive efficiency of Austin Reaves and Luka Doncic during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jaylen Clark",
+      "timestamp": "04:23",
+      "summary_phrase": "Jaylen Clark on Dante Exum's return and impact",
+      "names_mentioned": [
+        "Dante Exum"
+      ],
+      "excerpt": "He plays extremely hard, can shoot the ball, just a tough-nosed guy.",
+      "quote": "He plays extremely hard, can shoot the ball, just a tough-nosed guy. And you can never have too many of those type of players. So just excited he is back out here and we are getting closer back to full strength.",
+      "text_blocks": [],
+      "start_seconds": 263,
+      "end_seconds": 279,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jaylen Clark praises Dante Exum for his toughness and shooting ability, noting that the team is excited to have him back as they work toward full strength.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dante Exum"
+        ],
+        "teams": [
+          "MIN",
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Jaylen Clark comments on the return of Dante Exum and his impact on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jaylen Clark",
+      "timestamp": "04:43",
+      "summary_phrase": "Jaylen Clark on Zion Williamson's development and character",
+      "names_mentioned": [
+        "Zion Williamson",
+        "Jordan McLaughlin"
+      ],
+      "excerpt": "Zion is one of the few that made it. He came to Riverside and we saved him.",
+      "quote": "Zion is one of the few that made it. He came to Riverside and we saved him. Zion is great, man. I just feel like a lot of the times, sometimes you just on a really good team and you are just stuck behind people. That is just reality of the situation. Zion plays for, I am not going to name a team because then I will get clipped or something, but if he played for somebody, he is like an NBA caliber rotational guy. He can score, he can defend, he is not scared of nobody, real efficient, doesn't turn the ball over. A great player, not a good, he is a great player. I see guys like my dog Jordan McLaughlin, he does nothing wrong. He is on time, he is never going to get in no PR trouble or nothing like that. Just a great person all around.",
+      "text_blocks": [],
+      "start_seconds": 283,
+      "end_seconds": 341,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Jaylen Clark calls Zion Williamson a great player who is just stuck behind people on a deep roster, insisting he is an NBA caliber rotation guy who can score and defend.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson",
+          "Jordan McLaughlin"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jaylen Clark shares his thoughts on the development and character of Zion Williamson and Jordan McLaughlin.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "LkHEzRQqE4E",
+  "url": "https://www.youtube.com/watch?v=LkHEzRQqE4E",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-20T19:57:27Z",
+  "duration_seconds": 382,
+  "processed_at": "2026-12-20T23:34:01Z",
+  "run_id": "2026-12-20T2332Z-20utc",
+  "is_one_off": false
+}

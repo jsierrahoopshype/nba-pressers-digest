@@ -1789,12 +1789,6 @@
    "run_id": "2026-12-15T1124Z-14utc",
    "slot_date": "2026-12-14"
   },
-  "Zb121Y_QOno": {
-   "at": "2026-12-06T21:49:54Z",
-   "quote": "he s ready he s really done a lot of work over the last eight months working up to this day and this moment he s practiced with the boom multiple times it s time to get in the game he ll play a limite",
-   "run_id": "2026-12-06T2149Z-14utc",
-   "slot_date": "2026-12-06"
-  },
   "_6n1yqtrqSs": {
    "at": "2026-12-15T15:01:58Z",
    "quote": "his work ethic he just does a great job of not letting the last play impact the next play you go back to the brooklyn game he had a live ball turnover comes right back hits two shots gets a turnover f",
@@ -3049,5 +3043,86 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "Dva7FOpAdpI": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-20",
+   "is_one_off": false,
+   "queued_at": "2026-12-20T23:38:00Z",
+   "run_id": "2026-12-20T2332Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-20",
+   "speaker": "Chris Finch",
+   "title": "“[Donte] Does All The Winning Things” | Chris Finch Practice Sound | 12.20.26",
+   "top_quote": "I've been very pleased. I think he's been really great. Career year from three if I'm not mistaken. I like the shots that he's taken and the things he's doing. He's finishing and his free throws have been letting him down, and once he gets those back to average or maybe even better, that's just low-hanging fruit for him and us. Mostly been great, really confident in his shot. He's been drawing fouls, I love that, I haven't been able to capitalize.",
+   "video_id": "Dva7FOpAdpI"
+  },
+  "LkHEzRQqE4E": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-20",
+   "is_one_off": false,
+   "queued_at": "2026-12-20T23:38:00Z",
+   "run_id": "2026-12-20T2332Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-20",
+   "speaker": "Jaylen Clark",
+   "title": "“It’s Super Dope To Be Able To Uplift A Kid’s Life” | Jaylen Clark Practice Sound | 12.20.26",
+   "top_quote": "It is big, especially it being Christmas time and so many kids have expectations or want or believe and whatever. I think kids that get good grades, that are good in the community should all receive something. So even today me and my mom are about to go ride around and drop some shoes and stuff off that we bought from Adidas and hand it out.",
+   "video_id": "LkHEzRQqE4E"
+  },
+  "TTLmEFYDEes": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-20",
+   "is_one_off": false,
+   "queued_at": "2026-12-20T23:38:00Z",
+   "run_id": "2026-12-20T2332Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-20",
+   "speaker": "Mitch Johnson",
+   "title": "Mitch Johnson on Quick Road Game in New Orleans",
+   "top_quote": "He's doing great. Again, just want to be methodical in terms of how we continue to ramp him up and build him up, but he's done a great job and he's feeling good.",
+   "video_id": "TTLmEFYDEes"
+  },
+  "iEOXGI0iJRc": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-20",
+   "is_one_off": false,
+   "queued_at": "2026-12-20T23:38:00Z",
+   "run_id": "2026-12-20T2332Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-20",
+   "speaker": "Jonathan Kuminga",
+   "title": "“We’ve Gotta Take Pride In Our Defense” | Jonathan Kuminga Practice Sound | 12.20.26",
+   "top_quote": "How do you look at the offensive involvement with this whole group, especially in the games against the Lakers when they are scoring such high points? How you guys can keep up with a team that is having more success against your defense than what you normally give up? Our offense has been good so far. I think we just got to cut certain turnovers in transition. And I think our main focus is all on defense. So we got to adjust as the game keep going. I think that is just going to help our offense. The better we play defense, the better we going to play offense. I think offensive-wise, we are actually doing what we need to do. That is not the problem at all. It is just we got to take pride in our defense from the beginning to the end. It cannot be one breath or lose. That is when we all lock in. It has to be from jump ball to the end of the game.",
+   "video_id": "iEOXGI0iJRc"
+  },
+  "tO6WzScm_P4": {
+   "channel": "New Orleans Pelicans",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-20",
+   "is_one_off": false,
+   "queued_at": "2026-12-20T23:38:00Z",
+   "run_id": "2026-12-20T2332Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-20",
+   "speaker": "Jamahl Mosley",
+   "title": "Jamahl Mosley | Pelicans vs. Spurs Pregame Interview 12/20/26",
+   "top_quote": "I mean a lot different. We were back-to-back, guys down. I think it's not excuse for anything, but I think the energy that we'll bring tonight will be different than that night. The first quarter of that game ended up being pretty decent and then the game got away from us. Obviously, Wembanyama did the things that he was capable of doing and that put us up against it.",
+   "video_id": "tO6WzScm_P4"
+  }
+ }
 }

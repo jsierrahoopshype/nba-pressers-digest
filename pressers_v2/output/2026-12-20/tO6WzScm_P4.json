@@ -1,0 +1,217 @@
+{
+  "video_title": "Jamahl Mosley | Pelicans vs. Spurs Pregame Interview 12/20/26",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:20",
+      "summary_phrase": "Jamahl Mosley on team energy and Victor Wembanyama's impact",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "I think the energy that we'll bring tonight will be different than that night.",
+      "quote": "I mean a lot different. We were back-to-back, guys down. I think it's not excuse for anything, but I think the energy that we'll bring tonight will be different than that night. The first quarter of that game ended up being pretty decent and then the game got away from us. Obviously, Wembanyama did the things that he was capable of doing and that put us up against it.",
+      "text_blocks": [],
+      "start_seconds": 20,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the energy tonight will be different than their last meeting with the Spurs, noting that Wembanyama really put them up against it last time.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "NOP",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the team energy and the impact of Victor Wembanyama ahead of the game against the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "00:52",
+      "summary_phrase": "Jamahl Mosley on game planning for Victor Wembanyama's physicality",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "We're going to see with their switching, where Wembanyama is on the floor, the physicality that you're going to see.",
+      "quote": "Guys were talking about different ways to play guys, what we're going to see with their switching, where Wembanyama is on the floor, the physicality that you're going to see, how they pick up. All those things they all made reference to. And them knowing them and how they play makes it a bit easier, so they know the game plan going into it prior to.",
+      "text_blocks": [],
+      "start_seconds": 52,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley says the team is focused on the physicality and switching they expect to see from the Spurs tonight.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "NOP",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains how the team is preparing for the physicality and defensive switching of the Spurs and Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "01:23",
+      "summary_phrase": "Jamahl Mosley on managing mid-season roster changes",
+      "names_mentioned": [],
+      "excerpt": "You just have to figure it out. It's part of the NBA.",
+      "quote": "You just have to figure it out. It's part of the NBA. Every coach deals with it, every coach faces it. So the process, a lot of it is you're watching film, you're talking to the guys that have been here to help these other guys get acclimated. It's our job as coaches to get them acclimated, but on the floor is another piece. Their conversations, their communication, just finding the different pieces that work through film, through walkthroughs, through private conversations and team conversations.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 116,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jamahl Mosley on navigating mid-season roster changes: You just have to figure it out. It is part of the NBA.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the coaching process of integrating new players into the rotation during the NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:11",
+      "summary_phrase": "Jamahl Mosley on defending Victor Wembanyama's perimeter game",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "You have to use him up the floor as much as possible, because he's always going to be at the rim.",
+      "quote": "You have to use him up the floor as much as possible, because he's always going to be at the rim. And the quote-unquote non-shooters have to be willing to step in to make shots. And so now moving him around as much as possible, getting the secondary actions. We've talked about it with our guys, the ball can't stay on one side of the floor. Not with this team. They're too good physically and he does a great job of protecting the rim.",
+      "text_blocks": [],
+      "start_seconds": 131,
+      "end_seconds": 163,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the game plan for Wembanyama: You have to use him up the floor as much as possible because he is always going to be at the rim.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "NOP",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley details the offensive strategy for moving the ball to counter Victor Wembanyama's rim protection.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "02:42",
+      "summary_phrase": "Jamahl Mosley on injury updates for Trent Watford and Bryce McGowens",
+      "names_mentioned": [
+        "Trent Watford",
+        "Bryce McGowens"
+      ],
+      "excerpt": "Bryce will be available, Trent will be out for tonight.",
+      "quote": "Bryce will be available, Trent will be out for tonight.",
+      "text_blocks": [],
+      "start_seconds": 162,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Injury update from Jamahl Mosley: Bryce McGowens will be available tonight, but Trent Watford is out.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Trent Watford",
+          "Bryce McGowens"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Jamahl Mosley provides injury status updates for Trent Watford and Bryce McGowens before the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "03:09",
+      "summary_phrase": "Jamahl Mosley on defending Victor Wembanyama's versatility",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "He spaces the floor, they get out in transition and now he's trailing.",
+      "quote": "They have so many guys that are doing so many things. Their ability to get downhill, attacking the basket. He spaces the floor, they get out in transition and now he's trailing, so your big's tendency is to go to the basket and now he's knocking down threes. So our communication in the pick and roll has to be high level. We've got to get back in transition to make sure we're matched up, finding him wherever he is on the floor.",
+      "text_blocks": [],
+      "start_seconds": 189,
+      "end_seconds": 221,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley emphasizes that communication in the pick and roll must be high level tonight to account for Wembanyama trailing in transition and knocking down threes.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "NOP",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the defensive focus on transition and pick-and-roll communication to handle Victor Wembanyama's versatility.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "tO6WzScm_P4",
+  "url": "https://www.youtube.com/watch?v=tO6WzScm_P4",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-20T22:53:41Z",
+  "duration_seconds": 239,
+  "processed_at": "2026-12-20T23:33:43Z",
+  "run_id": "2026-12-20T2332Z-20utc",
+  "is_one_off": false
+}

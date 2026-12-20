@@ -1,0 +1,250 @@
+{
+  "video_title": "“[Donte] Does All The Winning Things” | Chris Finch Practice Sound | 12.20.26",
+  "speakers_seen": [
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "timestamp": "00:45",
+      "summary_phrase": "Chris Finch on Donte DiVincenzo's offensive impact and shooting",
+      "names_mentioned": [
+        "Donte DiVincenzo"
+      ],
+      "excerpt": "I've been very pleased. I think he's been really great. Career year from three if I'm not mistaken.",
+      "quote": "I've been very pleased. I think he's been really great. Career year from three if I'm not mistaken. I like the shots that he's taken and the things he's doing. He's finishing and his free throws have been letting him down, and once he gets those back to average or maybe even better, that's just low-hanging fruit for him and us. Mostly been great, really confident in his shot. He's been drawing fouls, I love that, I haven't been able to capitalize.",
+      "text_blocks": [],
+      "start_seconds": 45,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch says Donte DiVincenzo is having a career year from three and remains confident in his shot despite some struggles at the free throw line. He calls the free throw misses low hanging fruit for the team to improve.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses Donte DiVincenzo's offensive performance and shooting efficiency during a practice media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "01:24",
+      "summary_phrase": "Chris Finch on Jalen Brunson's return to play",
+      "names_mentioned": [
+        "Jalen Brunson"
+      ],
+      "excerpt": "It's always the second, third game when you've been off for a while where you feel the rust.",
+      "quote": "It's always the second, third game when you've been off for a while where you feel the rust. He wasn't as good in game two as he was in game one. That's just normal, everyone's return to play. He knows who he is, he plays within himself.",
+      "text_blocks": [],
+      "start_seconds": 84,
+      "end_seconds": 102,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch on Jalen Brunson returning to action after time off: It is always the second or third game where you feel the rust. He says it is just normal for everyone returning to play.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "MIN",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Chris Finch comments on the expected rust for Jalen Brunson as he returns to play after an absence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "timestamp": "02:04",
+      "summary_phrase": "Chris Finch on Donte DiVincenzo's increased off-ball movement",
+      "names_mentioned": [
+        "Donte DiVincenzo",
+        "Anthony Edwards"
+      ],
+      "excerpt": "It's been very intentional to have him be more in the action that way as a screener.",
+      "quote": "It's been very intentional to have him be more in the action that way as a screener. I think what he's really learned is when he has the ball and how to put himself in those situations. That's something that we worked a lot on in training camp and in the preseason with those guys, just trying to build chemistry with both Anthony Edwards and him, and all of our smalls really.",
+      "text_blocks": [],
+      "start_seconds": 124,
+      "end_seconds": 152,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch says the Timberwolves have been working intentionally on Donte DiVincenzo as a screener to build chemistry with Anthony Edwards and the other guards.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo",
+          "Anthony Edwards"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch explains the intentional effort to integrate Donte DiVincenzo into the offense through off-ball movement and screening.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "timestamp": "03:02",
+      "summary_phrase": "Chris Finch on the importance of small-small pick-and-roll",
+      "names_mentioned": [],
+      "excerpt": "The small-small pick-and-roll and the off-ball, that's obviously been huge for us this year.",
+      "quote": "The small-small pick-and-roll and the off-ball, that's obviously been huge for us this year just because our big small pick-and-roll numbers haven't been what they have historically been this season. We're talking about that, working a lot on those types of things today. Where's the low-hanging fruit in our offense that we can get that we don't have to add set plays or change how we do anything? That's our focus on offense now, and we feel like there's some there.",
+      "text_blocks": [],
+      "start_seconds": 182,
+      "end_seconds": 213,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Chris Finch says the team is focusing on small-small pick and roll actions to find low hanging fruit in the offense without needing to add new set plays.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses the team's offensive adjustments and the focus on small-small pick-and-roll plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Chris Finch",
+      "timestamp": "06:11",
+      "summary_phrase": "Chris Finch on Dante's participation in practice",
+      "names_mentioned": [
+        "Dante"
+      ],
+      "excerpt": "He was a full participant in practice today and it was good.",
+      "quote": "He was a full participant in practice today and it was good because even though practice was short, it was pretty live. A lot of drill work, but live drill work. He looked good.",
+      "text_blocks": [],
+      "start_seconds": 371,
+      "end_seconds": 384,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Donte DiVincenzo was a full participant in practice today. Chris Finch noted that while the session was short, it was pretty live and DiVincenzo looked good.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch provides an update on Donte DiVincenzo's status as a full participant in practice.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Chris Finch",
+      "timestamp": "06:38",
+      "summary_phrase": "Chris Finch on Dante's growth as a leader",
+      "names_mentioned": [
+        "Dante"
+      ],
+      "excerpt": "He's talking all the time about what he sees.",
+      "quote": "He's talking all the time about what he sees. I know he's been communicating with these guys via text, so staying plugged into his team in all the ways he can, and the guys feel his presence and his personality.",
+      "text_blocks": [],
+      "start_seconds": 398,
+      "end_seconds": 413,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Chris Finch praises Donte DiVincenzo for staying plugged in as a leader while sidelined, noting that he is constantly communicating with teammates via text so they feel his presence and personality.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Chris Finch describes how Donte DiVincenzo has maintained his leadership and communication with teammates while away from the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Chris Finch",
+      "timestamp": "07:02",
+      "summary_phrase": "Chris Finch on Dante's winning mentality",
+      "names_mentioned": [
+        "Dante"
+      ],
+      "excerpt": "Dante is a winning player. He does all the winning things.",
+      "quote": "Dante is a winning player. He does all the winning things, regardless of whether it's on offense or defense. We expect Dante, whenever he comes back, to be a lesser version of the one we saw in the playoffs. That's just normal. He's going to give it his all, he's going to be all in, he's going to do all the things, he's going to fight and compete and do everything, but it's going to take him a little while to be the player that we all saw in the playoffs, and that's just normal.",
+      "text_blocks": [],
+      "start_seconds": 422,
+      "end_seconds": 459,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Chris Finch on Donte DiVincenzo: He does all the winning things. Finch expects DiVincenzo to be a lesser version of his playoff self initially upon his return, but emphasizes that he will fight and compete regardless.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Donte DiVincenzo"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Chris Finch discusses Donte DiVincenzo's winning mentality and the expectations for his performance upon returning from injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "Dva7FOpAdpI",
+  "url": "https://www.youtube.com/watch?v=Dva7FOpAdpI",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-20T19:55:54Z",
+  "duration_seconds": 482,
+  "processed_at": "2026-12-20T23:34:16Z",
+  "run_id": "2026-12-20T2332Z-20utc",
+  "is_one_off": false
+}

@@ -1,0 +1,366 @@
+{
+  "video_title": "“We’ve Gotta Take Pride In Our Defense” | Jonathan Kuminga Practice Sound | 12.20.26",
+  "speakers_seen": [
+    "Jonathan Kuminga",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jonathan Kuminga",
+      "speakers": [
+        "Unidentified reporter",
+        "Jonathan Kuminga"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Jonathan Kuminga on defensive accountability and team transition",
+      "names_mentioned": [],
+      "excerpt": "The better we play defense, the better we going to play offense.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "How do you look at the offensive involvement with this whole group, especially in the games against the Lakers when they are scoring such high points? How you guys can keep up with a team that is having more success against your defense than what you normally give up?"
+        },
+        {
+          "speaker": "Jonathan Kuminga",
+          "text": "Our offense has been good so far. I think we just got to cut certain turnovers in transition. And I think our main focus is all on defense. So we got to adjust as the game keep going. I think that is just going to help our offense. The better we play defense, the better we going to play offense. I think offensive-wise, we are actually doing what we need to do. That is not the problem at all. It is just we got to take pride in our defense from the beginning to the end. It cannot be one breath or lose. That is when we all lock in. It has to be from jump ball to the end of the game."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jonathan Kuminga on the defensive struggles against high scoring teams: We have to take pride in our defense from the beginning to the end. It cannot be one breath or lose. It has to be from jump ball to the end of the game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga discusses the team's defensive focus and the need for consistent effort against high-scoring opponents like the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jonathan Kuminga",
+      "speakers": [
+        "Unidentified reporter",
+        "Jonathan Kuminga"
+      ],
+      "timestamp": "01:06",
+      "summary_phrase": "Kuminga on defending elite shot-makers like Luka Doncic",
+      "names_mentioned": [
+        "Luka Doncic"
+      ],
+      "excerpt": "I think they are tough shot makers. I think if you watch them all year long, that is how they play.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Did you see anything more than those guys just making tough shots against you? What are the breakdowns that you think you guys can address in meaningful ways?"
+        },
+        {
+          "speaker": "Jonathan Kuminga",
+          "text": "I think that is who they are. I think they are tough shot makers. I think if you watch them all year long, that is how they play. So, like I said, we just got to figure it out and start to, you know, we obviously going to see them in the long run. So I think our game plan and execution on defense has got to be A1 and we got to just all lock in and take those two out the game, because the rest of the guys, you know, who rather somebody else beat us than those two guys making impossible shots."
+        }
+      ],
+      "start_seconds": 66,
+      "end_seconds": 117,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Jonathan Kuminga on defending elite shot makers: Our game plan and execution on defense has got to be A1. We have to lock in and take those two out of the game. I would rather somebody else beat us than those two guys making impossible shots.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luka Doncic"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga explains the defensive strategy required to contain elite shot-makers like Luka Doncic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jonathan Kuminga",
+      "speakers": [
+        "Unidentified reporter",
+        "Jonathan Kuminga"
+      ],
+      "timestamp": "02:01",
+      "summary_phrase": "Jonathan Kuminga on his improved three-point shooting confidence",
+      "names_mentioned": [],
+      "excerpt": "I feel good, I feel confident. There is so much more about confidence.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You are shooting it great from three this season. How much of that is a product of the work that you have put in and how do you feel with that part of your game right now?"
+        },
+        {
+          "speaker": "Jonathan Kuminga",
+          "text": "I feel good, I feel confident. There is so much more about confidence. Everybody see me open and want me to shoot the ball, so I think that just boosts my confidence and the work that me and the staff put in every single day and my trainer and well, so I think the confidence comes from me working every single day and having these guys having the belief and trust in me and telling me to just be open and shoot the ball."
+        }
+      ],
+      "start_seconds": 121,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jonathan Kuminga on his improved three point shooting: I feel good and confident. Everybody sees me open and wants me to shoot the ball. That boosts my confidence and the work that me and the staff put in every single day.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga attributes his improved three-point shooting confidence to daily work and the support of his teammates and coaching staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jonathan Kuminga",
+      "speakers": [
+        "Unidentified reporter",
+        "Jonathan Kuminga"
+      ],
+      "timestamp": "02:44",
+      "summary_phrase": "Kuminga on finding opportunities in transition and physical conditioning",
+      "names_mentioned": [],
+      "excerpt": "I just think we got a great point guard that if you just stay four steps ahead of him.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Coach was saying he sees there is even more opportunities for you in transition. How do you try to look for your spots there and how much meat on the bone do you think there is there for you to even take it up another level?"
+        },
+        {
+          "speaker": "Jonathan Kuminga",
+          "text": "I just think we got a great point guard that if you just stay four steps ahead of him and we kick the ball, I think I just got to find those moments all the time. And with that being said, I just got to keep working. When I am not playing, just trying to get in better shape. I mean, I am in shape but there is a different level I can get to where I could be running out there 20 times in a game, just all the time. Even if I am not getting the ball, just me running ahead and being well-situated, whatever it may be, is going to open up more for the rest of the guys."
+        }
+      ],
+      "start_seconds": 164,
+      "end_seconds": 229,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jonathan Kuminga on his transition game: I just have to keep working. Even if I am not getting the ball, just me running ahead and being well situated is going to open up more for the rest of the guys.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga discusses his role in transition offense and his ongoing efforts to improve his physical conditioning.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jonathan Kuminga",
+      "speakers": [
+        "Unidentified reporter",
+        "Jonathan Kuminga"
+      ],
+      "timestamp": "03:58",
+      "summary_phrase": "Jonathan Kuminga on the importance of fatherhood and community engagement",
+      "names_mentioned": [],
+      "excerpt": "The love of a father and a daughter, it is something you cannot really explain.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You have been out in the community for fathers and daughters. Why is that important to you and why have you been out in the community a couple of times already since you have been here in Minneapolis?"
+        },
+        {
+          "speaker": "Jonathan Kuminga",
+          "text": "Myself, I got two daughters. The love of a father and a daughter, it is something you cannot really explain. I did not know until I had my own kids. It goes the same way as mother and son. It is just different things. But just trying to have those parents, a lot of people like us as men, sometimes we go to work, we do not spend as much time with our daughters. We are on the road. Do not get it wrong, sometimes when you get back home as a dad, sometimes kids just stay awake. So like if you get those times, to take them somewhere, where there is a bunch of other dads and bringing their daughters out and getting that time with your kids, it means a lot."
+        }
+      ],
+      "start_seconds": 238,
+      "end_seconds": 304,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "Jonathan Kuminga on the importance of fatherhood: The love of a father and a daughter is something you cannot really explain. A lot of people like us as men go to work and do not spend as much time with our daughters. It means a lot.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga explains why he participates in community events focused on fathers and their daughters.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jonathan Kuminga",
+      "speakers": [
+        "Unidentified reporter",
+        "Jonathan Kuminga"
+      ],
+      "timestamp": "05:12",
+      "summary_phrase": "Kuminga on the blessing of playing on Christmas Day",
+      "names_mentioned": [],
+      "excerpt": "It is a blessing to play on Christmas. Not too many people get that chance.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You have a home Christmas game this year. What are you most looking forward to as a father being home for Christmas?"
+        },
+        {
+          "speaker": "Jonathan Kuminga",
+          "text": "It is a blessing to play on Christmas. Not too many people get that chance. And obviously playing at home, where you could go play the game and go back to your family, it means a lot. So I am glad and I am happy we got that chance to do that here. And then obviously dressing up my little kids as Christmas costumes and bringing them to the games and coming to watch our team play, it means a lot."
+        }
+      ],
+      "start_seconds": 312,
+      "end_seconds": 352,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Jonathan Kuminga on playing at home on Christmas: It is a blessing. Not too many people get that chance. I am glad I can go play the game and go back to my family. Dressing up my kids in Christmas costumes and having them watch means a lot.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga shares his thoughts on the importance of playing a home game on Christmas Day while being with his family.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jonathan Kuminga",
+      "speakers": [
+        "Unidentified reporter",
+        "Jonathan Kuminga"
+      ],
+      "timestamp": "05:52",
+      "summary_phrase": "Jonathan Kuminga on his comfort level in the half-court offense",
+      "names_mentioned": [],
+      "excerpt": "I have been confident since the day I stepped here.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Just how much more comfortable are you in this offense, especially when you are in the half-court attacking downhill, getting inside? How much more comfortable have you become over time?"
+        },
+        {
+          "speaker": "Jonathan Kuminga",
+          "text": "I have been confident since the day I stepped here. I know who I am playing with. I know what I got to do when somebody is out, somebody is in. I think just picking and choosing where I could get easy baskets and not mess up the offense and be balanced everything, that is the things that I kind of grew doing it. And now that I am doing it better, some days when Melo is not in the game, I got to do certain things. When he is in the game, I got to do certain things. So it is like I stop balance, I got to switch it all the time and I would not say it is easy, but it is a fun thing to do."
+        }
+      ],
+      "start_seconds": 352,
+      "end_seconds": 414,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jonathan Kuminga on his role in the offense: I know who I am playing with. I know what I have to do when somebody is out or in. Picking and choosing where I can get easy baskets and keeping the offense balanced is what I have grown doing.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga discusses his comfort level in the half-court offense and how he adjusts his play based on the presence of teammates like LaMelo Ball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jonathan Kuminga",
+      "speakers": [
+        "Unidentified speaker",
+        "Jonathan Kuminga"
+      ],
+      "timestamp": "06:59",
+      "summary_phrase": "Jonathan Kuminga on the biggest takeaway from the Lakers games",
+      "names_mentioned": [],
+      "excerpt": "We are going to see a lot of teams like that. It is not just the Lakers.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "What was the biggest takeaway from those two games against the Lakers? I know you guys have been short-handed, but what was your biggest takeaway from those two games?"
+        },
+        {
+          "speaker": "Jonathan Kuminga",
+          "text": "We are going to see a lot of teams like that. It is not just the Lakers that is like that. We are going to see a lot of teams like that and a lot of them going to be in the West where we are going to have to compete against. I think we just got to, I think it is the fire that we got to play with all the time from the beginning to the end of the game. I think that is my biggest takeaway. No matter who is in, who is out, I think we have a great team that each every given night we could do that."
+        }
+      ],
+      "start_seconds": 419,
+      "end_seconds": 474,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jonathan Kuminga on the takeaway from the Lakers series: It is the fire that we have to play with all the time from the beginning to the end of the game. No matter who is in or out, we have a team that can do that every single night.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jonathan Kuminga reflects on the lessons learned from recent games against the Lakers regarding team competitiveness.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "iEOXGI0iJRc",
+  "url": "https://www.youtube.com/watch?v=iEOXGI0iJRc",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-20T19:57:29Z",
+  "duration_seconds": 494,
+  "processed_at": "2026-12-20T23:34:04Z",
+  "run_id": "2026-12-20T2332Z-20utc",
+  "is_one_off": false
+}
