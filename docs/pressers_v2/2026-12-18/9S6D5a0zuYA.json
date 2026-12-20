@@ -140,8 +140,8 @@
       "team": "NBA on ESPN"
     }
   ],
-  "content_type": "podcast",
-  "content_type_source": "yt-quotes rotation",
+  "content_type": "oneoff",
+  "content_type_source": "yt-quotes one-off",
   "source": "hoopshype-yt-quotes",
   "format": "ytq-1",
   "video_id": "9S6D5a0zuYA",
@@ -151,5 +151,5 @@
   "duration_seconds": 917,
   "processed_at": "2026-12-18T23:43:01Z",
   "run_id": "2026-12-18T2342Z-20utc",
-  "is_one_off": false
+  "is_one_off": true
 }
