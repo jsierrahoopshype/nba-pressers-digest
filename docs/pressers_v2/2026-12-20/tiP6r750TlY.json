@@ -1,0 +1,351 @@
+{
+  "video_title": "Lakers vs Nuggets | Postgame Interviews x Highlights: December 19, 2026",
+  "speakers_seen": [
+    "JJ Redick",
+    "Walker Kessler",
+    "Jake Laravia"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "JJ Redick",
+      "timestamp": "00:07",
+      "summary_phrase": "JJ Redick on the Lakers' team resilience and coachability",
+      "names_mentioned": [
+        "JJ Redick"
+      ],
+      "excerpt": "it starts with the fact that it's a very together group, a very connected group",
+      "quote": "It starts with the fact that it's a very together group, a very connected group, and a very coachable group in the sense that if we see something, or sometimes it's the players seeing something, there's the problem-solving and the communication in real time. When we do make adjustments, our guys have been awesome with that. Tonight was a great example. Our defense just got better and better as the game wore on.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JJ Redick praises the Lakers for their resilience and ability to make adjustments on the fly, noting that the team is a very connected and coachable group.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick discusses the Lakers' team resilience and ability to communicate and solve problems during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "00:54",
+      "summary_phrase": "JJ Redick on defensive adjustments and cross-matching",
+      "names_mentioned": [
+        "Walker Kessler",
+        "Murray",
+        "Jokic",
+        "Brown",
+        "Dunn"
+      ],
+      "excerpt": "when we put Walker on Brown or Dunn or whoever, those guys did a great job",
+      "quote": "When we put Walker on Brown or Dunn or whoever, those guys did a great job keeping bodies on bodies with Murray and Jokic, and Walker obviously made some huge defensive plays and got some huge rebounds for us.",
+      "text_blocks": [],
+      "start_seconds": 54,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JJ Redick highlights the defensive impact of Walker Kessler, noting how the team used cross-matching to contain Nikola Jokic and Jamal Murray down the stretch.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Walker Kessler",
+          "Bruce Brown",
+          "Kris Dunn",
+          "Jamal Murray",
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "LAL",
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick explains the defensive strategy of cross-matching players against the Nuggets' stars.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "JJ Redick",
+      "timestamp": "01:26",
+      "summary_phrase": "JJ Redick on the contributions of the bench and starters",
+      "names_mentioned": [
+        "Bull"
+      ],
+      "excerpt": "we had five our five starters in double figures and Bull gave us a great lift",
+      "quote": "We had five our five starters in double figures and Bull gave us a great lift off the bench. Those two segments of the game, the second quarter and the start of the fourth when Jokic was off the floor, were key moments for us and Bull was out there and really did a nice job for us.",
+      "text_blocks": [],
+      "start_seconds": 86,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JJ Redick credits the bench for providing a lift during key moments of the game, specifically highlighting the production during the second quarter and the start of the fourth.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "LAL",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "JJ Redick highlights the performance of the bench and starters during key moments of the game against the Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "JJ Redick",
+      "timestamp": "02:11",
+      "summary_phrase": "JJ Redick on Jake Laravia's defensive versatility and cross-matching",
+      "names_mentioned": [
+        "Jake Laravia",
+        "Jokic",
+        "Murray"
+      ],
+      "excerpt": "Jake kind of navigating that Jokic-Murray thing and just switching everything",
+      "quote": "Jake kind of navigating that Jokic-Murray thing and just switching everything. We put Walker on smaller guys and then down the stretch it was Z and Jake kind of navigating that Jokic-Murray thing and just switching everything.",
+      "text_blocks": [],
+      "start_seconds": 131,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JJ Redick breaks down the defensive strategy against the Nuggets, noting how Jake Laravia and others navigated the Jokic-Murray two-man game by switching everything.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jake Laravia",
+          "Nikola Jokic",
+          "Jamal Murray",
+          "Walker Kessler"
+        ],
+        "teams": [
+          "LAL",
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick details the defensive adjustments made to handle the pick-and-roll actions of the Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "JJ Redick",
+      "timestamp": "03:46",
+      "summary_phrase": "JJ Redick on the importance of belief and road wins",
+      "names_mentioned": [],
+      "excerpt": "the belief that you're good enough, that takes time as a group",
+      "quote": "The belief that you're good enough, that takes time as a group. This road trip can serve as a reference point. Between this and what we had to do a couple weeks ago, going San Antonio, Memphis, Houston three and four, and then two Minnesota, Denver three and four all on the road, these are games that test you and I thought our guys passed the test tonight.",
+      "text_blocks": [],
+      "start_seconds": 226,
+      "end_seconds": 252,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JJ Redick says this road trip serves as a major reference point for the Lakers, believing the team passed a significant test by winning tough games in hostile environments.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "JJ Redick reflects on the team's growth and the significance of winning difficult road games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Walker Kessler",
+      "timestamp": "08:15",
+      "summary_phrase": "Walker Kessler on team connectivity and road resilience",
+      "names_mentioned": [],
+      "excerpt": "going three and 0 on the road against two really good teams is not easy",
+      "quote": "Going three and 0 on the road against two really good teams is not easy to do, but it speaks to who we are and what we're becoming. So, really, really encouraging.",
+      "text_blocks": [],
+      "start_seconds": 495,
+      "end_seconds": 507,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Walker Kessler says going 3-0 on a road trip against elite competition speaks to the identity the Lakers are building this season.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Walker Kessler comments on the team's successful road trip and their developing identity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Walker Kessler",
+      "timestamp": "09:39",
+      "summary_phrase": "Walker Kessler on the challenge of guarding Nikola Jokic",
+      "names_mentioned": [
+        "Jokic"
+      ],
+      "excerpt": "Jokic is an incredible player, he's one of the toughest people to guard",
+      "quote": "Jokic is an incredible player, he's one of the toughest people to guard because he just affects the game in so many ways. I was just trying to outrun him, make him tired, try to pressure him as much as I can, challenge him on the rebounds, and then when we started going kind of cross-matching, helping over, that really was working for us in the fourth quarter.",
+      "text_blocks": [],
+      "start_seconds": 579,
+      "end_seconds": 605,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Walker Kessler on guarding Nikola Jokic: I was just trying to outrun him, make him tired, and pressure him as much as I can.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "LAL",
+          "DEN"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Walker Kessler describes the challenge of defending Nikola Jokic and the effectiveness of the team's defensive scheme.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Walker Kessler",
+      "timestamp": "12:10",
+      "summary_phrase": "Walker Kessler on the team's competitive culture",
+      "names_mentioned": [],
+      "excerpt": "in training camp, guys were competing regardless of what was going on",
+      "quote": "In training camp, guys were competing regardless of what was going on and weren't taking days off. Honestly, we could go back to Slovenia and pick up, guys were competing then. So it speaks to the character of the guys and how much they want to win.",
+      "text_blocks": [],
+      "start_seconds": 730,
+      "end_seconds": 748,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Walker Kessler credits the Lakers competitive culture to the character of the players, noting that guys have been competing hard since training camp in Slovenia.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Walker Kessler discusses the competitive culture established within the team since training camp.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jake Laravia",
+      "timestamp": "17:02",
+      "summary_phrase": "Jake Laravia on his defensive role and competitive nature",
+      "names_mentioned": [
+        "Jokic"
+      ],
+      "excerpt": "my role on this team is to be a defender",
+      "quote": "My role on this team is to be a defender, so a lot of times I find myself on the other team's better perimeter player or sometimes like a Jokic. I just like taking on that matchup, I like the physicality of it, and I stepped up to the plate.",
+      "text_blocks": [],
+      "start_seconds": 1022,
+      "end_seconds": 1041,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jake Laravia on his defensive role: I just like taking on that matchup, I like the physicality of it, and I stepped up to the plate.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic"
+        ],
+        "teams": [
+          "LAL",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Jake Laravia explains his defensive role and his willingness to take on difficult matchups against opposing stars.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jake Laravia",
+      "timestamp": "18:09",
+      "summary_phrase": "Jake Laravia on being a coachable player",
+      "names_mentioned": [],
+      "excerpt": "I feel like I just try and be the most teachable player you can have",
+      "quote": "I feel like I just try and be the most teachable player you can have, just like a player that coach is not to worry about, that can trust you to go in there and you're going to do the right thing. If you make a mistake, they know you're not going to do that again. I just pride myself on being that type of player.",
+      "text_blocks": [],
+      "start_seconds": 1089,
+      "end_seconds": 1114,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jake Laravia says he prides himself on being a coachable player that the staff can trust to do the right thing on the floor.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Jake Laravia describes his approach to being a reliable and coachable player for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "tiP6r750TlY",
+  "url": "https://www.youtube.com/watch?v=tiP6r750TlY",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-20T06:41:49Z",
+  "duration_seconds": 1146,
+  "processed_at": "2026-12-20T07:24:40Z",
+  "run_id": "2026-12-20-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
