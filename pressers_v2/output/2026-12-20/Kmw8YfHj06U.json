@@ -1,0 +1,276 @@
+{
+  "video_title": "Hawks vs. Magic Postgame Press Conference: Nickeil Alexander-Walker",
+  "speakers_seen": [
+    "Nickeil Alexander-Walker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Nickeil Alexander-Walker",
+      "timestamp": "00:18",
+      "summary_phrase": "Nickeil Alexander-Walker on the depth and contribution of the bench",
+      "names_mentioned": [
+        "Wiggins"
+      ],
+      "excerpt": "the first unit gets tested every day. They make us better.",
+      "quote": "I see this all the time in practice. Just from the work that we put in, guys, the first unit gets tested every day. They make us better and they're a real testament to why we are where we are right now. In some of the games in our comebacks, it's often been the second unit starting those fourth-quarter runs and Wiggins has been one of the successors of such. But honestly, I think it's the collective effort as a group, staying together and next-man-up mentality. I think we all give each other confidence, believing in each other and this is a group that's genuinely happy for everyone's success.",
+      "text_blocks": [],
+      "start_seconds": 18,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Nickeil Alexander-Walker credits the Hawks second unit for their recent fourth-quarter success, noting that the bench has been a key factor in the team's ability to mount comebacks.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Andrew Wiggins"
+        ],
+        "teams": [
+          "ATL",
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nickeil Alexander-Walker discusses the impact of the bench unit and Andrew Wiggins during a postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Nickeil Alexander-Walker",
+      "timestamp": "01:13",
+      "summary_phrase": "Nickeil Alexander-Walker on handling trash talk and staying focused",
+      "names_mentioned": [],
+      "excerpt": "For me, it's about winning the game. I didn't come here to compete against him.",
+      "quote": "Just embracing the situation, understanding what his goal and purpose was out of it. Throughout the game, just trying to do slick stuff to get me riled up, being physical and you just got to embrace those things and use it against them as best you can and stay focused on the mission. For me, it's about winning the game. I didn't come here to compete against him. My team and I just focus on winning and what do we need to do to win. In the meantime, if something arises, don't back down from a challenge and embrace the challenge and try to win.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Nickeil Alexander-Walker on dealing with physical play and trash talk: I did not come here to compete against him. My team and I just focus on winning and what do we need to do to win.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Nickeil Alexander-Walker explains his mindset when dealing with physical play and trash talk from opponents during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Nickeil Alexander-Walker",
+      "timestamp": "02:02",
+      "summary_phrase": "Nickeil Alexander-Walker on the rivalry with the Orlando Magic",
+      "names_mentioned": [
+        "Jock"
+      ],
+      "excerpt": "it's hard to ignore it. But like I said, we know the energy that they're going to come in with.",
+      "quote": "I think it's just from being in the same division, playing each other so much. Competitiveness, I would say every both teams are just being competitive and wanting to win. It's starting to feel like such, but I think at the end of the day, it's just we know there's history there. There's stuff that always happens every time we play, it's hard to ignore it. But like I said, we know the energy that they're going to come in with every time we play them. And it's like, how do we just try to be the best team that night? How do we focus on ourselves, get better, win a game and not get into the nonsense.",
+      "text_blocks": [],
+      "start_seconds": 122,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Nickeil Alexander-Walker acknowledges the growing intensity between the Hawks and Magic, saying it is hard to ignore the history and energy every time the two division rivals face off.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Nickeil Alexander-Walker reflects on the competitive nature and history of the rivalry between the Hawks and the Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Nickeil Alexander-Walker",
+      "timestamp": "03:03",
+      "summary_phrase": "Nickeil Alexander-Walker on his competitive mindset and dog mentality",
+      "names_mentioned": [],
+      "excerpt": "my focus is like, how do I win the game? How do I push through all the things",
+      "quote": "In those moments, just embrace it. As a kid, you used to watch NBA games and see players getting into it and you see all the great guys, what happens when they're met with a challenge. And then for me, wanting to be a better basketball player and to grow every game is like, if somebody's trying to get under my skin, if somebody's trying to do whatever they can to stop me that night, my focus is like, how do I win the game? How do I push through all the things I need to go through to be the best version of myself.",
+      "text_blocks": [],
+      "start_seconds": 183,
+      "end_seconds": 223,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Nickeil Alexander-Walker on his competitive mindset: If somebody is trying to get under my skin, if somebody is trying to do whatever they can to stop me that night, my focus is like, how do I win the game?",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Nickeil Alexander-Walker describes his personal approach to handling challenges and maintaining focus on winning games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Nickeil Alexander-Walker",
+      "timestamp": "03:52",
+      "summary_phrase": "Nickeil Alexander-Walker on Cory Joseph's growth and team impact",
+      "names_mentioned": [
+        "Cory"
+      ],
+      "excerpt": "I just love Cory's aggression. I think the step he's taken from the end of last season",
+      "quote": "I just love Cory's aggression. I think the step he's taken from the end of last season, since he's been here, training camp, how he's handled training camp, how he handled the beginning of the season not playing but staying ready and then in those minutes, earning his role to where now we have to play him every game and then now from those consistent minutes doing what he's doing now, I'm happy for him. Great team guy, great person, brings the vibes and honestly, it's just essential, especially with all the guys going down in the NBA is next man up, but Cory's been terrific.",
+      "text_blocks": [],
+      "start_seconds": 232,
+      "end_seconds": 273,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Nickeil Alexander-Walker praises Cory Joseph for his patience and growth, noting that Joseph has earned his role in the rotation through consistent play and a great attitude.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cory Joseph"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nickeil Alexander-Walker praises Cory Joseph for his growth, aggression, and professional attitude throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Nickeil Alexander-Walker",
+      "timestamp": "04:42",
+      "summary_phrase": "Nickeil Alexander-Walker on Kingston's maturity and competitive drive",
+      "names_mentioned": [
+        "Kingston"
+      ],
+      "excerpt": "Kingston is just a competitor. You know, I see it every day from his willingness to get better.",
+      "quote": "Kingston is just a competitor. You know, I see it every day from his willingness to get better, he steps coaching, he steps being challenged and just the type of person he is at 19, like, very, very mature for his age and focus on the right things and he does the right things on a daily basis and he's continuing to grow and you know, it's been like amazing to see his progression throughout the games.",
+      "text_blocks": [],
+      "start_seconds": 282,
+      "end_seconds": 312,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Nickeil Alexander-Walker is impressed by the maturity of 19-year-old teammate Kingston, highlighting his willingness to be coached and his daily focus on improvement.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kingston"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nickeil Alexander-Walker discusses the maturity and competitive drive of his teammate Kingston.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Nickeil Alexander-Walker",
+      "timestamp": "05:25",
+      "summary_phrase": "Nickeil Alexander-Walker on keeping rookies humble",
+      "names_mentioned": [
+        "Kingston",
+        "Zubi"
+      ],
+      "excerpt": "they've been good at their their job. They for the most part, Kingston still got to get popcorn",
+      "quote": "They do, they do. They do and they've been good at their their job. They for the most part, Kingston still got to get popcorn, but Zubi's on the fence like we're not sure yet. He he chills a little bit, but he comes through on the towels. But we still try to keep them, keep them humble a little bit, you know, make sure the Chick-fil-A is there, the donuts are there. We got to find something else. This is this is a little too easy, some backpacks or something, but we'll figure it out.",
+      "text_blocks": [],
+      "start_seconds": 325,
+      "end_seconds": 362,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 9,
+      "social_post": "Rookie hazing update from Nickeil Alexander-Walker: Kingston is still on popcorn duty, but Zubi is on the fence. The vets are looking for new ways to keep the rookies humble, maybe with some backpacks.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kingston",
+          "Zubi"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Nickeil Alexander-Walker jokes about the rookie duties and keeping younger players humble on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Nickeil Alexander-Walker",
+      "timestamp": "06:12",
+      "summary_phrase": "Nickeil Alexander-Walker on the importance of home games",
+      "names_mentioned": [],
+      "excerpt": "you got to take it one game at a time so it's always important",
+      "quote": "You got to take it one game at a time so it's always important because you never know which games is going to eventually tie breakers, seeding. You see it every year, every team is one win from being second or third and one win from being in the play-in. So you got to make sure that you're taking advantage of as many of these home games especially, making this a tough place to play is important. The crowd was amazing the night, the energy, but we got to give them something to cheer for as a team, competing, making sure that we're doing the right things.",
+      "text_blocks": [],
+      "start_seconds": 372,
+      "end_seconds": 413,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Nickeil Alexander-Walker emphasizes the importance of home court advantage and taking every game seriously, noting how tight the standings are and how every win impacts seeding.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Nickeil Alexander-Walker explains the importance of winning home games for seeding and tie-breaker implications.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "Kmw8YfHj06U",
+  "url": "https://www.youtube.com/watch?v=Kmw8YfHj06U",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-20T03:31:46Z",
+  "duration_seconds": 433,
+  "processed_at": "2026-12-20T06:32:53Z",
+  "run_id": "2026-12-20-overnight",
+  "is_one_off": false
+}

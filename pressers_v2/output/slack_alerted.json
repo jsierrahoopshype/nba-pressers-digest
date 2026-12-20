@@ -735,12 +735,6 @@
    "run_id": "2026-12-17T0125Z-20utc",
    "slot_date": "2026-12-16"
   },
-  "EtaRAHBWcBg": {
-   "at": "2026-12-06T01:41:45Z",
-   "quote": "steph will be listed as questionable but he practiced today made through everything fine so we ll have him as questionable but he ll be on the flight with us tomorrow and then we ll make a determinati",
-   "run_id": "2026-12-06T0140Z-20utc",
-   "slot_date": "2026-12-05"
-  },
   "F8QHzguTKnQ": {
    "at": "2026-12-09T09:17:13Z",
    "quote": "i am told that the wizards and anthony davis are not expected to have any conversations about a contract extension moving forward that is why league sources believe that the wizards and anthony davis ",
@@ -806,12 +800,6 @@
    "quote": "i think it was great i was just listening to coach and what he said is spot on he s not forcing anything he s been playing with an elite level of energy athleticism iq so i think he s unlocking someth",
    "run_id": "2026-12-11T0706Z-14utc",
    "slot_date": "2026-12-10"
-  },
-  "GlBkup11wuk": {
-   "at": "2026-12-06T01:41:45Z",
-   "quote": "me and some of the guys are talking about it it feels like college again just four days off before games so it s weird legs feel really good i was dunking today so legs feel energized and ready to go ",
-   "run_id": "2026-12-06T0140Z-20utc",
-   "slot_date": "2026-12-05"
   },
   "GqTgzI7ynJk": {
    "at": "2026-12-16T06:59:12Z",
@@ -927,13 +915,6 @@
    "quote": "dennis rodman scored seven in a night but he grabbed 13 rebounds won five titles two defensive player of the year awards and seven all defensive first team selections he s arguably the best role playe",
    "run_id": "2026-12-10T0500Z-14utc",
    "slot_date": "2026-12-09"
-  },
-  "Iz6JdXkvIis": {
-   "at": "2026-12-06T01:41:45Z",
-   "dup_of": "EtaRAHBWcBg",
-   "quote": "he will be listed as questionable but he practiced today made through everything fine so we will have him as questionable but he will be on the flight with us tomorrow and then we will make a determin",
-   "run_id": "2026-12-06T0140Z-20utc",
-   "slot_date": "2026-12-05"
   },
   "J9GMJqz2Cg8": {
    "at": "2026-12-17T09:15:05Z",
@@ -3014,5 +2995,166 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "7BrvbKw3yrU": {
+   "channel": "Dallas Mavericks",
+   "clip_count": 15,
+   "content_type": "presser",
+   "date": "2026-12-20",
+   "is_one_off": false,
+   "queued_at": "2026-12-20T06:33:03Z",
+   "run_id": "2026-12-20-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-20",
+   "speaker": "Cooper Flagg",
+   "title": "Cooper Flagg on Scoring 48 and Checking Out Against Bulls | Mavericks Postgame",
+   "top_quote": "Dusty says it was your decision to come out. Can you explain your thought process? I mean, I think they had kind of thrown in the towel, so there was five minutes left or whatever and I didn't see there was any reason for me to still be in the game. Obviously I understand, but I have had that 50 before. I think obviously I might have a different outlook if I hadn't had that 50 before, but at the end of the day, they obviously put their bench in and it was clear we were going to win the game, so I looked at my coach and told him to take me out. I was tired. It has been a lot of heavy minutes, so I was happy to get out one early and take a seat.",
+   "video_id": "7BrvbKw3yrU"
+  },
+  "CjoX03FAOaM": {
+   "channel": "Denver Nuggets",
+   "clip_count": 11,
+   "content_type": "presser",
+   "date": "2026-12-20",
+   "is_one_off": false,
+   "queued_at": "2026-12-20T06:33:03Z",
+   "run_id": "2026-12-20-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-20",
+   "speaker": "Michael Malone",
+   "title": "Full Denver Nuggets Postgame Media Availability vs. LAL🎙",
+   "top_quote": "I know they did. Eight offensive rebounds. I thought we won a lot of the fight, the 50-50s. Derek was great. Not the rebound total, but just keeping balls alive. Chris's activity, it's not the rebounds, the physicality to block out. Both those guys had really good first games for us. And they came in and just they were themselves. The activity, the defense. Very unfortunate Derek got hurt there towards the end, but he's going to be a point of attack defender for us. You can see what he can do out there. And I think for Rui, he had the toughest of the nights because he's playing with our starting five. I thought the other two guys just got to roam and play. I think the more Rui plays with our main guys, he'll figure out where he's going to find his spots, and we can find ways to get him the ball.",
+   "video_id": "CjoX03FAOaM"
+  },
+  "Kmw8YfHj06U": {
+   "channel": "Atlanta Hawks",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-20",
+   "is_one_off": false,
+   "queued_at": "2026-12-20T06:33:03Z",
+   "run_id": "2026-12-20-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-20",
+   "speaker": "Nickeil Alexander-Walker",
+   "title": "Hawks vs. Magic Postgame Press Conference: Nickeil Alexander-Walker",
+   "top_quote": "I see this all the time in practice. Just from the work that we put in, guys, the first unit gets tested every day. They make us better and they're a real testament to why we are where we are right now. In some of the games in our comebacks, it's often been the second unit starting those fourth-quarter runs and Wiggins has been one of the successors of such. But honestly, I think it's the collective effort as a group, staying together and next-man-up mentality. I think we all give each other confidence, believing in each other and this is a group that's genuinely happy for everyone's success.",
+   "video_id": "Kmw8YfHj06U"
+  },
+  "WHsoBMeZYQY": {
+   "channel": "Orlando Magic",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-20",
+   "is_one_off": false,
+   "queued_at": "2026-12-20T06:33:03Z",
+   "run_id": "2026-12-20-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-20",
+   "speaker": "Coach Sweeney",
+   "title": "POSTGAME SOUND: ORLANDO MAGIC VS. ATLANTA HAWKS | COACH SWEEENEY, JALEN SUGGS & DESMOND BANE",
+   "top_quote": "I think they hit seven threes in the second quarter, Kentavious Caldwell-Pope and Jalen Johnson got loose there, and then we followed the shooter as well, Jalen Johnson on one of them. So I think that was the issue defensively in the second quarter and then I thought we got a little disorganized at times in that second quarter. We did a really good job early of running the court, trying to get out and play fast and start the game, lost that a little bit and then picked it up again in the third.",
+   "video_id": "WHsoBMeZYQY"
+  },
+  "YaAYfQuNlh8": {
+   "channel": "Dallas Mavericks",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-20",
+   "is_one_off": false,
+   "queued_at": "2026-12-20T06:33:03Z",
+   "run_id": "2026-12-20-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-20",
+   "speaker": "Dusty May",
+   "title": "Dusty May Postgame After Mavericks Beat Bulls | Dec. 19, 2026",
+   "top_quote": "When you look at our bench and then you see D-Live and PJ and Kai and Larry and those guys, you are just like, man, we have a good team sitting over here. That's a pretty good expansion team you start with those guys. But we refuse to look at it as those guys are out of the rotation. It's just now this is an amazing opportunity for Naji to play more minutes and have a bigger role. The role is even more important than the minutes because the more responsibility he has, the better he plays. Zack and Morez and even Gaff just doing what he does night in night out. Caleb didn't have one of his better shooting games but his four game was great.",
+   "video_id": "YaAYfQuNlh8"
+  },
+  "_hx-s9_WhCc": {
+   "channel": "Dallas Mavericks",
+   "clip_count": 10,
+   "content_type": "presser",
+   "date": "2026-12-20",
+   "is_one_off": false,
+   "queued_at": "2026-12-20T06:33:03Z",
+   "run_id": "2026-12-20-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-20",
+   "speaker": "Morez Johnson Jr.",
+   "title": "Morez Johnson Jr. Postgame After Mavericks Beat Bulls | Dec. 19, 2026",
+   "top_quote": "It is great to be out there on the floor with him, just being a part of that. He was having an amazing night and I am glad I am able to look back and be a part of this moment.",
+   "video_id": "_hx-s9_WhCc"
+  },
+  "hS9_ac3EjJA": {
+   "channel": "Portland Trail Blazers",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-20",
+   "is_one_off": false,
+   "queued_at": "2026-12-20T06:33:03Z",
+   "run_id": "2026-12-20-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-20",
+   "speaker": "Micah Nori",
+   "title": "Micah Nori Postgame Interview | Portland Trail Blazers 119, Charlotte Hornets 108 | Dec. 19, 2026",
+   "top_quote": "The big thing was we were trying to get the flare over the top to Denny and it got deflected. We knew we had the other timeout, so as that thing developed it was looking for the three early. That is why they had to collapse a little bit and could not stay home on Tumani because we did have the timeout in order to take another one. John made a heck of a play and Tumani felt like the second half every single three that we needed to go in, he made.",
+   "video_id": "hS9_ac3EjJA"
+  },
+  "kNSHVfb7oRo": {
+   "channel": "Atlanta Hawks",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-20",
+   "is_one_off": false,
+   "queued_at": "2026-12-20T06:33:03Z",
+   "run_id": "2026-12-20-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-20",
+   "speaker": "Corey Kispert",
+   "title": "Hawks vs. Magic Postgame Press Conference: Corey Kispert",
+   "top_quote": "We need to get out in transition and run. We are a really, really good defense if we keep them off the offensive glass. They missed a lot of their first shots and a lot of their points came from offensive rebounds and putbacks. So if we can clear the glass and end their possession on one shot, we are going to be just fine.",
+   "video_id": "kNSHVfb7oRo"
+  },
+  "kvjrX_vQG9s": {
+   "channel": "Atlanta Hawks",
+   "clip_count": 2,
+   "content_type": "presser",
+   "date": "2026-12-20",
+   "is_one_off": false,
+   "queued_at": "2026-12-20T06:33:03Z",
+   "run_id": "2026-12-20-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-20",
+   "speaker": "Quin Snyder",
+   "title": "Hawks vs. Magic Postgame Press Conference: Head Coach Quin Snyder",
+   "top_quote": "I thought we defended late and were able to, they've been really tough to keep off the boards, but we were able to come up with possessions late. The key thing late is that you get a shot, and we did a great job of taking care of the ball this game. I think that was a big part of it. When a game is that physical and that competitive, it can really speed you up as well, so I thought we handled that well. Two teams that were ready to play.",
+   "video_id": "kvjrX_vQG9s"
+  },
+  "w-y5gxrJmKk": {
+   "channel": "Portland Trail Blazers",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-20",
+   "is_one_off": false,
+   "queued_at": "2026-12-20T06:33:03Z",
+   "run_id": "2026-12-20-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-20",
+   "speaker": "Toumani Camara",
+   "title": "Toumani Camara Walkoff Interview | Dec. 19, 2026",
+   "top_quote": "No, you forgot about Dame Time, Damian Lillard, man. We miss you, brother.",
+   "video_id": "w-y5gxrJmKk"
+  }
+ }
 }

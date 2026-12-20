@@ -1,0 +1,163 @@
+{
+  "video_title": "Toumani Camara Walkoff Interview | Dec. 19, 2026",
+  "speakers_seen": [
+    "Toumani Camara",
+    "Brooke Olzendam",
+    "Ja Morant"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Toumani Camara",
+      "timestamp": "00:11",
+      "summary_phrase": "Toumani Camara credits Damian Lillard for his three-point shooting development",
+      "names_mentioned": [
+        "Damian Lillard"
+      ],
+      "excerpt": "You forgot about Dame Time, Damian Lillard, man. We miss you, brother.",
+      "quote": "No, you forgot about Dame Time, Damian Lillard, man. We miss you, brother.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 16,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Toumani Camara showing love to Damian Lillard after a big performance: We miss you brother",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Damian Lillard"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Toumani Camara mentions Damian Lillard during a post-game interview.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Toumani Camara",
+      "timestamp": "00:26",
+      "summary_phrase": "Toumani Camara on adapting to different roles throughout his career",
+      "names_mentioned": [],
+      "excerpt": "Throughout my whole career, I've been playing so many different roles, and I just love being between these four lines.",
+      "quote": "That's what the team needs me to do, man. Whatever I can help. Throughout my whole career, I've been playing so many different roles, and I just love being between these four lines with my teammates, you know. I just love this game. And so, whatever the coach asks me to do, man, I'm going to just work on it and I'm going to try to do my best. And this year they want me to shoot a lot of threes, so that's what I'm going to do and it's been working for me so far.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 63,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Toumani Camara on his evolving role in Portland: This year they want me to shoot a lot of threes so that is what I am going to do",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Toumani Camara discusses his role and his focus on shooting three-pointers this season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Toumani Camara",
+      "speakers": [
+        "Unidentified reporter",
+        "Toumani Camara"
+      ],
+      "timestamp": "00:46",
+      "summary_phrase": "Toumani Camara on the importance of team facilitation and chemistry",
+      "names_mentioned": [
+        "Ja Morant",
+        "Damian Lillard",
+        "Danny Green",
+        "Drew Eubanks",
+        "Scoot Henderson"
+      ],
+      "excerpt": "It means a lot when you got players like that that can facilitate and help you.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Your teammate that found you to hit that three to go to overtime was Ja Morant. Oh, and look at the timing. How important has he been to what you guys and what you're doing?"
+        },
+        {
+          "speaker": "Toumani Camara",
+          "text": "I mean, it means a lot when you got players like that that can facilitate and help you with this, Ja, Dame, Danny, Drew, Scoot. Everybody can come in and facilitate and play for one another. When we play that type of basketball, we're really hard to beat."
+        }
+      ],
+      "start_seconds": 46,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Toumani Camara on the Blazers ball movement: When we play that type of basketball we are really hard to beat",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ja Morant",
+          "Damian Lillard"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Toumani Camara discusses the importance of team facilitation and chemistry with teammates like Ja Morant.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Toumani Camara",
+      "timestamp": "01:12",
+      "summary_phrase": "Toumani Camara on the team's growth and closing out games",
+      "names_mentioned": [],
+      "excerpt": "We have a lot of guys down right now and we try to find the rhythm.",
+      "quote": "Growth, growth. We have a lot of guys down right now and we try to find the rhythm. So it's important to be able to close games. I don't think we have been able to play a full game to our potential so far, so we just got to keep making improvements every time we play, every time we get on the court.",
+      "text_blocks": [],
+      "start_seconds": 72,
+      "end_seconds": 96,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Toumani Camara says the Blazers are still looking for consistency: I do not think we have been able to play a full game to our potential so far",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Toumani Camara reflects on the team's growth and the need to improve closing out games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "w-y5gxrJmKk",
+  "url": "https://www.youtube.com/watch?v=w-y5gxrJmKk",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-20T02:06:49Z",
+  "duration_seconds": 99,
+  "processed_at": "2026-12-20T06:33:02Z",
+  "run_id": "2026-12-20-overnight",
+  "is_one_off": false
+}

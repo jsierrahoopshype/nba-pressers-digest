@@ -1,0 +1,509 @@
+{
+  "video_title": "Cooper Flagg on Scoring 48 and Checking Out Against Bulls | Mavericks Postgame",
+  "speakers_seen": [
+    "Cooper Flagg"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Cooper Flagg",
+      "timestamp": "00:09",
+      "summary_phrase": "Cooper Flagg explains his decision to leave the game early",
+      "names_mentioned": [
+        "Dusty"
+      ],
+      "excerpt": "I didn't see there was any reason for me to still be in the game.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Dusty says it was your decision to come out."
+        },
+        {
+          "speaker": "Cooper Flagg",
+          "text": "Can you explain your thought process? I mean, I think they had kind of thrown in the towel, so there was five minutes left or whatever and I didn't see there was any reason for me to still be in the game. Obviously I understand, but I have had that 50 before. I think obviously I might have a different outlook if I hadn't had that 50 before, but at the end of the day, they obviously put their bench in and it was clear we were going to win the game, so I looked at my coach and told him to take me out. I was tired. It has been a lot of heavy minutes, so I was happy to get out one early and take a seat."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Cooper Flagg"
+      ],
+      "reporter_split": true,
+      "start_seconds": 9,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 9,
+      "social_post": "Cooper Flagg on why he checked out early despite nearing 50 points: I think they had kind of thrown in the towel and I did not see any reason for me to still be in the game. I was tired and it was the smartest option.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Cooper Flagg explains his decision to ask his coach to sub him out late in the game because he was tired and the outcome was decided.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Cooper Flagg",
+      "timestamp": "00:56",
+      "summary_phrase": "Cooper Flagg addresses his fake run to the locker room",
+      "names_mentioned": [],
+      "excerpt": "I just thought it was funny. Everybody was booing and I thought it was hilarious.",
+      "quote": "I just thought it was funny. Everybody was booing and I thought it was hilarious, so I was just trying to get back at the crowd for booing.",
+      "verbatim_original_language": "",
+      "start_seconds": 56,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "Cooper Flagg on his fake run to the locker room: I just thought it was funny. Everybody was booing and I thought it was hilarious, so I was just trying to get back at the crowd for booing.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg explains that he faked running to the locker room to get back at the opposing crowd for booing him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Cooper Flagg",
+      "timestamp": "01:07",
+      "summary_phrase": "Cooper Flagg discusses his teammates' support for his 50-point game",
+      "names_mentioned": [
+        "Walter"
+      ],
+      "excerpt": "Walter told me he was mad at me. He said next time he was going to stay on the bench.",
+      "quote": "Yes, they were. Walter told me he was mad at me. He said next time he was going to stay on the bench, he wasn't going to sub in. It is funny. It is a lot of love from all the guys. You can just tell they wanted me to get the 50 and it is just a lot of love and support from all of them, but at the end of the day, like I said, I was tired and the game was out of reach, so it was just the smartest option.",
+      "verbatim_original_language": "",
+      "start_seconds": 67,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Cooper Flagg says his teammates were actually mad he checked out early: Walter told me he was mad at me. He said next time he was going to stay on the bench, he was not going to sub in.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Walter"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cooper Flagg discusses his teammates' reaction to his 50-point game and their support for his performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Cooper Flagg",
+      "timestamp": "01:43",
+      "summary_phrase": "Cooper Flagg on his defensive development and taking pride in two-way play",
+      "names_mentioned": [],
+      "excerpt": "Trying to take a lot of pride in it. Obviously, I didn't think I was great tonight defensively.",
+      "quote": "Trying to take a lot of pride in it. Obviously, I didn't think I was great tonight defensively. I went through a stretch in the third, I gave up a couple of easy drives and my legs were a little heavy, but just trying to improve every single night. I know teams are going to attack me, you have to game plan like that against other star players as well. You got to make them tired, put them in a lot of actions, you can't make it easy on them. I know the challenge I am going to be faced with every night. I haven't guarded at a super high level on the ball this year, so I am always trying to improve. I am working on it in practice and I know they are going to challenge me, and I am going to step up and be ready for the challenge and do my best to make the stops.",
+      "verbatim_original_language": "",
+      "start_seconds": 103,
+      "end_seconds": 165,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on his defensive development: I have not guarded at a super high level on the ball this year, so I am always trying to improve. I know teams are going to attack me and I am going to step up.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg discusses his defensive performance and his ongoing efforts to improve his on-ball defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Cooper Flagg",
+      "timestamp": "02:22",
+      "summary_phrase": "Cooper Flagg on his off-ball defensive instincts",
+      "names_mentioned": [
+        "Dusty"
+      ],
+      "excerpt": "It is just instincts, playing really hard and not taking breaks off the ball.",
+      "quote": "It is just instincts, playing really hard and not taking breaks off the ball. I think as much as I said my on-ball defense hasn't been great this year, I think just being able to make plays in the passing lanes and get deflections and steals and blocks, I think that has definitely taken a step forward from last year and I am really happy with that. There are a lot of aspects of playing both sides of the ball and I am just trying to improve every single day.",
+      "verbatim_original_language": "",
+      "start_seconds": 142,
+      "end_seconds": 177,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on his defensive instincts: I think just being able to make plays in the passing lanes and get deflections and steals and blocks, I think that has definitely taken a step forward from last year.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg reflects on his improvement in off-ball defensive instincts and his goal to contribute on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Cooper Flagg",
+      "timestamp": "03:04",
+      "summary_phrase": "Cooper Flagg reflects on his decision to skip a grade and enter the NBA early",
+      "names_mentioned": [],
+      "excerpt": "I made a decision in high school to take a risk, take a leap forward.",
+      "quote": "I am really grateful just to be in this position. I made a decision in high school to take a risk, take a leap forward and trust the people around me and they believed in me, trusted myself just to skip a grade and get out of high school early. So I am just grateful for the opportunity just to be here. I took that leap, trusted myself and my ability and it is just incredible and I feel so grateful and so blessed to be around.",
+      "verbatim_original_language": "",
+      "start_seconds": 184,
+      "end_seconds": 217,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Cooper Flagg reflects on his decision to skip a grade: I made a decision in high school to take a risk, take a leap forward and trust the people around me. I am just grateful for the opportunity to be here.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg expresses gratitude for his decision to skip a grade in high school to enter the NBA early.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Cooper Flagg",
+      "timestamp": "03:35",
+      "summary_phrase": "Cooper Flagg on the mindset of the current young NBA draft classes",
+      "names_mentioned": [],
+      "excerpt": "It just comes from a lot of super ultra-competitive guys that have a special ability.",
+      "quote": "I think it just comes from a lot of super ultra-competitive guys that have a special ability with this game of basketball and are really talented, but have the same mindset and competitiveness that they want to kill everybody all the time and they want to win. It has been special to be able to share the first two years with these draft classes and be able to battle against these young guys and it has just been really fun. I think the league is in the right direction just with the mindset and mentality of a lot of the young guys and we are following the footsteps of the guys in front of us. Guys that are older and they set the tone for years when we were kids. We grew up watching them and we have to give all the credit to them. We dreamed of being in their shoes and just to be here, we are not taking it for granted.",
+      "verbatim_original_language": "",
+      "start_seconds": 215,
+      "end_seconds": 278,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on the new generation of NBA players: It has been special to be able to share the first two years with these draft classes and be able to battle against these young guys. The league is in the right direction.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg discusses the competitive mindset of the current young generation of NBA players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Cooper Flagg",
+      "timestamp": "04:54",
+      "summary_phrase": "Cooper Flagg on his success with two-point shots",
+      "names_mentioned": [],
+      "excerpt": "Getting to the rim, being physical and patient, trusting the work.",
+      "quote": "Getting to the rim, being physical and patient, trusting the work. I think last game was very similar and the shots weren't falling, but it is just about staying confident and letting the percentage just work themselves out and never get too high or too low. You stay even-keeled and obviously tonight shots were falling and you have to keep it going.",
+      "verbatim_original_language": "",
+      "start_seconds": 294,
+      "end_seconds": 318,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on his scoring approach: Getting to the rim, being physical and patient, trusting the work. You stay even-keeled and obviously tonight shots were falling and you have to keep it going.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg explains his approach to scoring at the rim and maintaining confidence despite shooting fluctuations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Cooper Flagg",
+      "timestamp": "05:22",
+      "summary_phrase": "Cooper Flagg praises teammate Dereck Lively II's development",
+      "names_mentioned": [
+        "Morrez"
+      ],
+      "excerpt": "Morrez has been great. He is a rookie, he is going to have his ups and downs.",
+      "quote": "Morrez has been great. He is a rookie, he is going to have his ups and downs and he has dealt with a lot so far. He dealt with an injury in the summer and early into the season and he has just stayed really even-keeled and ready. I am really grateful to have a teammate, a rookie like Morrez to come in with the mindset that he has and his defensive impact has been incredible every single night and he plays super hard. That is one thing with Morrez you never have to doubt, is his effort. He shows up every game with the same attitude and he is going to continue to get better and better at his finishing and playmaking and he is just going to keep getting better all around because that is just who he is.",
+      "verbatim_original_language": "",
+      "start_seconds": 322,
+      "end_seconds": 376,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Cooper Flagg praises teammate Dereck Lively II: That is one thing with Morrez you never have to doubt, is his effort. He shows up every game with the same attitude and he is going to continue to get better.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cooper Flagg praises rookie teammate Dereck Lively II for his defensive effort and professional attitude despite early season injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Cooper Flagg",
+      "timestamp": "06:14",
+      "summary_phrase": "Cooper Flagg on his personal growth and birthday wishes",
+      "names_mentioned": [],
+      "excerpt": "I think just the constant growth, improving every single day and staying present.",
+      "quote": "I think just the constant growth, improving every single day and staying present. It is definitely not easy to do, but I feel like I have done a solid job of just being present and being grounded and trying to really just get better every single day. Birthday wish? Just more wins. Keep winning and keep contributing at a high level for this team and this organization.",
+      "verbatim_original_language": "",
+      "start_seconds": 374,
+      "end_seconds": 400,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on his birthday wish: Just more wins. Keep winning and keep contributing at a high level for this team and this organization.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg shares his focus on personal growth and his birthday wish for more team wins.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Cooper Flagg",
+      "timestamp": "06:50",
+      "summary_phrase": "Cooper Flagg on Dereck Lively II's offensive growth",
+      "names_mentioned": [
+        "Zach"
+      ],
+      "excerpt": "Zach has gotten better all year long. His whole career he just keeps getting better and better.",
+      "quote": "Zach has gotten better all year long. His whole career he just keeps getting better and better and he has had to block out a lot of noise and a lot of expectations and whatever that may be, but we all believe in Zach and what he can do. Just the way he has showed up, similar to Morrez, with his attitude and effort every single night, whether shots are falling or not, he has helped us win a bunch of games this year with just his defensive impact. His shots will fall, he will get to the rim, I mean he is a freak athlete, so a lot of confidence in Zach and what he can do.",
+      "verbatim_original_language": "",
+      "start_seconds": 410,
+      "end_seconds": 455,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on Dereck Lively II: Zach has gotten better all year long. His whole career he just keeps getting better and better and he has had to block out a lot of noise and a lot of expectations.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cooper Flagg discusses the development of teammate Dereck Lively II and his confidence in his athletic ability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Cooper Flagg",
+      "timestamp": "07:39",
+      "summary_phrase": "Cooper Flagg on playing alongside Dereck Lively II",
+      "names_mentioned": [
+        "Derek"
+      ],
+      "excerpt": "Super excited. I have been watching Derek's progress through everything all summer long to now.",
+      "quote": "Super excited. I have been watching Derek's progress through everything all summer long to now and to see him finally getting back on the court a little bit has been really fun. I am really excited. Me and Derek are really close, I would say he is one of my closest teammates on this team, so I am really excited and looking forward to obviously sharing the court with him again and seeing how he can help impact winning at a high level and help us win.",
+      "verbatim_original_language": "",
+      "start_seconds": 459,
+      "end_seconds": 492,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on playing with Dereck Lively II: Me and Derek are really close, I would say he is one of my closest teammates on this team, so I am really excited and looking forward to sharing the court with him again.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates",
+          "injuries"
+        ],
+        "context": "Cooper Flagg expresses excitement about playing alongside Dereck Lively II as he returns from injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "speaker": "Cooper Flagg",
+      "timestamp": "08:10",
+      "summary_phrase": "Cooper Flagg credits teammates for their veteran leadership and guidance",
+      "names_mentioned": [
+        "Kai",
+        "PJ",
+        "Naji",
+        "Gaff"
+      ],
+      "excerpt": "Kai has been an A1 vet for me. PJ has been a great vet, Naji, they have all been great.",
+      "quote": "I think as far as a vet, Kai has been an A1 vet for me. PJ has been a great vet, Naji, they have all been great, great vets. Gaff, those guys have set the example for me and helped me learn on the fly and in every single way.",
+      "rank": 13,
+      "start_seconds": 490,
+      "end_seconds": 509,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on veteran leadership: Kai has been an A1 vet for me. PJ has been a great vet, Naji, they have all been great. Those guys have set the example for me and helped me learn on the fly.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kyrie Irving",
+          "PJ Washington",
+          "Naji Marshall",
+          "Daniel Gafford"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Cooper Flagg credits his veteran teammates for their leadership and guidance during his rookie season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "speaker": "Cooper Flagg",
+      "timestamp": "08:10",
+      "summary_phrase": "Cooper Flagg discusses learning to handle double teams in real time",
+      "names_mentioned": [
+        "Kai",
+        "PJ",
+        "Naji",
+        "Gaff"
+      ],
+      "excerpt": "I was really excited to just be able to try and learn in real time.",
+      "quote": "I think what we were talking about at halftime, just talking about the double teams and dealing with that, obviously I struggled a little bit in Philly, so just to come back and I was really glad they started trapping me in this game because I was excited to be able to work on that and be able to just watch the film in Philadelphia after the game and see how much growth I could have and be able to help my team get easy advantages like that. I was excited when at the end of the half they started sending the double and they did a little more in the second half. I was really excited to just be able to try and learn in real time and try and progress in a certain area.",
+      "rank": 14,
+      "start_seconds": 490,
+      "end_seconds": 542,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Cooper Flagg on handling double teams: I was really glad they started trapping me in this game because I was excited to be able to work on that and be able to just watch the film and see how much growth I could have.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "PHI"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg discusses his progress in handling double teams following a difficult performance against Philadelphia.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "speaker": "Cooper Flagg",
+      "timestamp": "08:10",
+      "summary_phrase": "Cooper Flagg views his recent turnovers as necessary learning experiences",
+      "names_mentioned": [
+        "Kai",
+        "PJ",
+        "Naji",
+        "Gaff"
+      ],
+      "excerpt": "You won't learn without failure and I think the 10 turnovers the other night are a prime example.",
+      "quote": "You won't learn without failure and I think the 10 turnovers the other night are a prime example of that. I failed a bunch of different plays, but I am not going to sit and hang my head about it. I am going to learn from it and move on and I thought it helped me tonight. I got the ball out of the double team pretty well and we were able to make some good advantages.",
+      "rank": 15,
+      "start_seconds": 490,
+      "end_seconds": 520,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Cooper Flagg on learning from turnovers: You will not learn without failure and I think the 10 turnovers the other night are a prime example of that. I failed a bunch of different plays, but I am not going to sit and hang my head.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Cooper Flagg reflects on his recent high turnover game as a necessary learning experience for his development.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "7BrvbKw3yrU",
+  "url": "https://www.youtube.com/watch?v=7BrvbKw3yrU",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-20T04:32:36Z",
+  "duration_seconds": 592,
+  "processed_at": "2026-12-20T06:32:36Z",
+  "run_id": "2026-12-20-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

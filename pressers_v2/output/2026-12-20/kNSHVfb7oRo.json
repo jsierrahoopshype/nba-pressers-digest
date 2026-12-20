@@ -1,0 +1,116 @@
+{
+  "video_title": "Hawks vs. Magic Postgame Press Conference: Corey Kispert",
+  "speakers_seen": [
+    "Corey Kispert"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Corey Kispert",
+      "timestamp": "01:04",
+      "summary_phrase": "Corey Kispert outlines keys to beating the Oklahoma City Thunder",
+      "names_mentioned": [],
+      "excerpt": "We need to get out in transition and run. We are a really, really good defense.",
+      "quote": "We need to get out in transition and run. We are a really, really good defense if we keep them off the offensive glass. They missed a lot of their first shots and a lot of their points came from offensive rebounds and putbacks. So if we can clear the glass and end their possession on one shot, we are going to be just fine.",
+      "text_blocks": [],
+      "start_seconds": 64,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Corey Kispert says the key to beating OKC is simple: clear the defensive glass and end their possessions after one shot. He notes that too many of their points came from offensive rebounds and putbacks tonight.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Corey Kispert discusses the necessary game plan for the Hawks to defeat the Oklahoma City Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Corey Kispert",
+      "timestamp": "02:13",
+      "summary_phrase": "Corey Kispert on the team's connected locker room culture",
+      "names_mentioned": [
+        "Onyeka Okongwu"
+      ],
+      "excerpt": "We have a really connected locker room. A lot of guys enjoy being around each other.",
+      "quote": "First and foremost, it comes out of our locker room. We have a really connected locker room. A lot of guys enjoy being around each other. The way that we want to play is free-flowing and fast-moving and sharing the ball. We had 33 assists on 38 made shots tonight, so that tells you that we are connected. We are looking to pass the ball, we are looking to share it, we are looking to enjoy each other's successes, and when a team genuinely has that attitude, we are really, really hard to beat.",
+      "text_blocks": [],
+      "start_seconds": 133,
+      "end_seconds": 169,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Corey Kispert credits the Hawks locker room for their recent success. He points to their 33 assists on 38 made shots as proof that the team is connected and genuinely enjoys sharing the ball.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Corey Kispert explains how the team's locker room culture and unselfish play contribute to their success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Corey Kispert",
+      "timestamp": "03:00",
+      "summary_phrase": "Corey Kispert on his hot shooting start impacting defensive gravity",
+      "names_mentioned": [
+        "Onyeka Okongwu"
+      ],
+      "excerpt": "My start to the season is lending to that. I'm shooting the ball so well.",
+      "quote": "My start to the season is lending to that. I'm shooting the ball so well to start the year, it has made defenses guard me differently. It is the next layer to reading how defenses are guarding you. If I can't shoot it, chances are someone is going to be wide open. So getting off the ball quickly, making quick reads, and finding guys like Onyeka Okongwu in the pocket makes for easy buckets for them to get them going. A good start to the year and tightly hugged-up defense makes those reads pretty easy for me.",
+      "text_blocks": [],
+      "start_seconds": 180,
+      "end_seconds": 217,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Corey Kispert explains how his hot shooting start is opening up the floor for the Hawks. He says defenses are guarding him differently now, which makes his reads and finding teammates like Onyeka Okongwu much easier.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Onyeka Okongwu"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Corey Kispert describes how his strong shooting performance forces defenses to adjust and creates opportunities for his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "kNSHVfb7oRo",
+  "url": "https://www.youtube.com/watch?v=kNSHVfb7oRo",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-20T05:15:26Z",
+  "duration_seconds": 259,
+  "processed_at": "2026-12-20T06:32:19Z",
+  "run_id": "2026-12-20-overnight",
+  "is_one_off": false
+}

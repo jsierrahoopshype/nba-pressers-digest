@@ -1,0 +1,226 @@
+{
+  "video_title": "POSTGAME SOUND: ORLANDO MAGIC VS. ATLANTA HAWKS | COACH SWEEENEY, JALEN SUGGS & DESMOND BANE",
+  "speakers_seen": [
+    "Coach Sweeney",
+    "Jalen Suggs",
+    "Desmond Bane"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:31",
+      "summary_phrase": "Coach Sweeney on defensive lapses against Atlanta's shooters",
+      "names_mentioned": [
+        "Kentavious Caldwell-Pope",
+        "Jalen Johnson"
+      ],
+      "excerpt": "I think they hit seven threes in the second quarter, Kentavious Caldwell-Pope and Jalen Johnson got loose there.",
+      "quote": "I think they hit seven threes in the second quarter, Kentavious Caldwell-Pope and Jalen Johnson got loose there, and then we followed the shooter as well, Jalen Johnson on one of them. So I think that was the issue defensively in the second quarter and then I thought we got a little disorganized at times in that second quarter. We did a really good job early of running the court, trying to get out and play fast and start the game, lost that a little bit and then picked it up again in the third.",
+      "text_blocks": [],
+      "start_seconds": 31,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Coach Sweeney identifies defensive lapses in the second quarter against Atlanta as the primary issue, noting the team got disorganized and allowed too many open looks from three point range.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kentavious Caldwell-Pope",
+          "Jalen Johnson"
+        ],
+        "teams": [
+          "ORL",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney discusses the defensive lapses that allowed Atlanta to score effectively during the second quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:07",
+      "summary_phrase": "Coach Sweeney on Tristan da Silva's shooting performance",
+      "names_mentioned": [
+        "Tristan da Silva",
+        "Desmond Bane"
+      ],
+      "excerpt": "Anytime Tristan is getting nine threes up, it's probably a good night for him.",
+      "quote": "Anytime Tristan is getting nine threes up, it's probably a good night for him. I thought Desmond Bane did a good job hunting good looks as well and overall I thought we did a pretty good job moving that basketball and taking care of it pretty well against a team that forces a lot of turnovers.",
+      "text_blocks": [],
+      "start_seconds": 67,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Sweeney likes the shot volume for Tristan da Silva, saying anytime he gets nine threes up it is a good night for him.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tristan da Silva",
+          "Desmond Bane"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney comments on Tristan da Silva's shooting volume and the team's overall ball movement against Atlanta.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:44",
+      "summary_phrase": "Coach Sweeney provides update on Goga Bitadze's injury",
+      "names_mentioned": [
+        "Goga Bitadze"
+      ],
+      "excerpt": "Left shoulder strain, he'll be reevaluated.",
+      "quote": "Left shoulder strain, he'll be reevaluated.",
+      "text_blocks": [],
+      "start_seconds": 104,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "Coach Sweeney confirms Goga Bitadze is dealing with a left shoulder strain and will be reevaluated.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Goga Bitadze"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Coach Sweeney provides a medical update regarding Goga Bitadze's left shoulder injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jalen Suggs",
+      "timestamp": "02:59",
+      "summary_phrase": "Jalen Suggs on missed opportunities in the final minutes",
+      "names_mentioned": [
+        "Goga Bitadze"
+      ],
+      "excerpt": "If I find Goga on the left side, I see he was sliding corners, kind of lost him.",
+      "quote": "If I find Goga on the left side, I see he was sliding corners, kind of lost him in the sideline. It's another wide-open look that we give ourselves, but I think they made their shots on the stretch. We missed good ones that we had earned, and that's the game sometimes.",
+      "text_blocks": [],
+      "start_seconds": 179,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jalen Suggs reflects on the loss, noting that while the team created good looks, they simply missed shots down the stretch while the opponent made theirs.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Goga Bitadze"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs reflects on missed offensive opportunities and the team's execution in the final minutes of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jalen Suggs",
+      "timestamp": "03:42",
+      "summary_phrase": "Jalen Suggs praises bench unit's defensive effort",
+      "names_mentioned": [
+        "Anthony Black",
+        "Nikola Vucevic",
+        "Goga Bitadze",
+        "Kentavious Caldwell-Pope"
+      ],
+      "excerpt": "Anthony Black did a great job coming off the bench and helping us get stops.",
+      "quote": "Anthony Black did a great job coming off the bench and helping us get stops there in the third. Nikola Vucevic had a great job off the bench getting us stops in the third. Goga Bitadze's presence was felt and Kentavious Caldwell-Pope was doing his job on the defensive end, so that unit that played from when I went out at eight until the end of the third, they did an amazing job on that end, kept us in the game, we just couldn't capitalize on the stretch.",
+      "text_blocks": [],
+      "start_seconds": 222,
+      "end_seconds": 256,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jalen Suggs credits the bench unit for their defensive effort in the third quarter, specifically highlighting the impact of Anthony Black and Nikola Vucevic in keeping the team in the game.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Anthony Black",
+          "Nikola Vucevic",
+          "Goga Bitadze",
+          "Kentavious Caldwell-Pope"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Suggs praises the defensive effort provided by his teammates during the third quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Desmond Bane",
+      "timestamp": "06:05",
+      "summary_phrase": "Desmond Bane on offensive execution and turnovers",
+      "names_mentioned": [],
+      "excerpt": "We had a couple turnovers, you know, just possessions that didn't lead to shots.",
+      "quote": "We had a couple turnovers, you know, just possessions that didn't lead to shots, you know, but I mean we held them to 99 points, you know, most nights that's going to give you a chance to win, so proud of the way we fought, played hard on both sides of the ball and just didn't make enough shots tonight.",
+      "text_blocks": [],
+      "start_seconds": 365,
+      "end_seconds": 388,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Desmond Bane says he is proud of the team effort despite the loss, noting that holding an opponent to 99 points should usually be enough to win if the offense executes better.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Desmond Bane discusses the team's offensive execution and defensive performance in the loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "WHsoBMeZYQY",
+  "url": "https://www.youtube.com/watch?v=WHsoBMeZYQY",
+  "channel_team": "Orlando Magic",
+  "published": "2026-12-20T04:19:15Z",
+  "duration_seconds": 513,
+  "processed_at": "2026-12-20T06:32:34Z",
+  "run_id": "2026-12-20-overnight",
+  "is_one_off": false
+}

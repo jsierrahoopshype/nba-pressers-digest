@@ -1,0 +1,228 @@
+{
+  "video_title": "Dusty May Postgame After Mavericks Beat Bulls | Dec. 19, 2026",
+  "speakers_seen": [
+    "Dusty May"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:48",
+      "summary_phrase": "Dusty May on the Mavericks' deep bench and rotation",
+      "names_mentioned": [
+        "D-Live",
+        "PJ",
+        "Kai",
+        "Larry",
+        "Naji",
+        "Zack",
+        "Gaff",
+        "Caleb"
+      ],
+      "excerpt": "we have a good team sitting over here. That's a pretty good expansion team you start",
+      "quote": "When you look at our bench and then you see D-Live and PJ and Kai and Larry and those guys, you are just like, man, we have a good team sitting over here. That's a pretty good expansion team you start with those guys. But we refuse to look at it as those guys are out of the rotation. It's just now this is an amazing opportunity for Naji to play more minutes and have a bigger role. The role is even more important than the minutes because the more responsibility he has, the better he plays. Zack and Morez and even Gaff just doing what he does night in night out. Caleb didn't have one of his better shooting games but his four game was great.",
+      "verbatim_original_language": "",
+      "start_seconds": 48,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May says the Mavericks have such a deep bench that they could start an expansion team with the guys currently sitting on the sidelines.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II",
+          "P.J. Washington",
+          "Kyrie Irving",
+          "Naji Marshall",
+          "Zack Edey",
+          "Morez Johnson",
+          "Daniel Gafford",
+          "Caleb Houstan"
+        ],
+        "teams": [
+          "DAL",
+          "CHI"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dusty May discusses the Mavericks' rotation and the roles of various players following their win against the Bulls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "01:56",
+      "summary_phrase": "Dusty May on his young player's character and winning mindset",
+      "names_mentioned": [],
+      "excerpt": "his numbers aren't important to him. It's about winning. He's always been about winning",
+      "quote": "She's talking about character as a human being. To not care, it's five and a half minutes left, it's not like there's 32 seconds, and he wants to come out because I'm sure he just wants to make a statement that his numbers aren't important to him. It's about winning. He's always been about winning and I think that's very symbolic of who he is. Personally, I wish he would have got the 50, just it would have been another cool milestone for him, but for him to do that, like I said, is a testament to who he is as a person.",
+      "verbatim_original_language": "",
+      "start_seconds": 116,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Dusty May praised his player for wanting to sub out late in the game despite being near a 50 point milestone, calling it a testament to his character and focus on winning over personal stats.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May praises an unnamed player for his character and selfless attitude during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "03:05",
+      "summary_phrase": "Dusty May on developing young players through real-time processing",
+      "names_mentioned": [
+        "Caleb",
+        "Zack"
+      ],
+      "excerpt": "you can see Caleb process this stuff in real time",
+      "quote": "With young players, they play a game, they make a mistake, you bring them in, you show them their individual film, you show them some film again. Maybe you show them someone that does it really well in the league that you want to use as a reference point and then you practice it and then you practice some more and you hope they can apply it in their game eventually and that's just going to be an epiphany moment when it happens. But you can see Caleb process this stuff in real time. There will be a possession and they maybe the defense does something odd and you can see him process that and he makes the right, he makes the read that he missed the next possession.",
+      "verbatim_original_language": "",
+      "start_seconds": 185,
+      "end_seconds": 235,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May on developing young talent like Caleb, noting that he can see him process defensive reads in real time during games.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caleb Houstan"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May explains his process for developing young players and highlights Caleb Houstan's ability to process the game in real time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "05:12",
+      "summary_phrase": "Dusty May on his player's growth and offensive confidence",
+      "names_mentioned": [],
+      "excerpt": "he's playing with great poise, he's letting the game come to him",
+      "quote": "I don't know how many games in a row this is, but the last couple he's played with great poise, he's letting the game come to him. It looks like the game is slowing down and he made a couple of really nice drives. He's driving under control too, where if the defense collapses, he's been fanning it out and tonight they they fanned out and he made a couple little little hook runners and those are things he works on. They're in his game. He's got a fast first step and it's just fun to watch him, just his confidence grow and just his overall game develop because he he does a lot now.",
+      "verbatim_original_language": "",
+      "start_seconds": 312,
+      "end_seconds": 356,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May says the game is slowing down for his young player, noting his improved poise and decision making when driving to the rim.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May comments on the offensive growth and increasing confidence of an unnamed player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "05:51",
+      "summary_phrase": "Dusty May on his player's impact inside the three-point line",
+      "names_mentioned": [],
+      "excerpt": "just the way he finds creases and he can explode up in any angle",
+      "quote": "Just the way he finds creases and he can explode up in any angle and any trajectory and find a way to finish and maneuver around guys, which has a lot to do with his vision and seeing things early. But you know the fouls, he shot 12 free throws, I think a lot of them were in the first half and I didn't feel like he was getting like calls. It felt like he was he was getting in there deep and they were fouling him and it was they were easy calls and when he gets to the line like that, we're a better team.",
+      "verbatim_original_language": "",
+      "start_seconds": 351,
+      "end_seconds": 392,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May says the Mavericks are a better team when his player is aggressive and getting to the free throw line.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses an unnamed player's ability to finish at the rim and draw fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dusty May",
+      "timestamp": "06:44",
+      "summary_phrase": "Dusty May on the team's defensive execution against the Bulls",
+      "names_mentioned": [
+        "Buddy Hield",
+        "Liddell Miller",
+        "Zack Collins"
+      ],
+      "excerpt": "we did a nice job on Buddy Hield",
+      "quote": "We did a nice job. I thought a couple times out of timeouts, Powell got loose. We did a nice job on Buddy Hield. We did a good job overall on their shooters. We had a couple guys come off the bench and play well, Liddell Miller stood out. Zack Collins made a couple threes, one of them we just fell asleep on, but I thought we did a nice job on on their primary shooters and we made and we limited Powell to four three attempts, which you have to consider that a win with as explosive of a shooter he is with deep range.",
+      "verbatim_original_language": "",
+      "start_seconds": 404,
+      "end_seconds": 443,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Dusty May credited his team for their defensive execution against the Bulls, specifically highlighting their effort in limiting Buddy Hield and Powell from deep.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dwight Powell",
+          "Buddy Hield",
+          "E.J. Liddell",
+          "Miller",
+          "Zach Collins"
+        ],
+        "teams": [
+          "DAL",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Dusty May evaluates the Mavericks' defensive performance against the Bulls' key shooters.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "YaAYfQuNlh8",
+  "url": "https://www.youtube.com/watch?v=YaAYfQuNlh8",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-20T03:55:39Z",
+  "duration_seconds": 443,
+  "processed_at": "2026-12-20T06:32:49Z",
+  "run_id": "2026-12-20-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

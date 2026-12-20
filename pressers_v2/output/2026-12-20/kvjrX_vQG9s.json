@@ -1,0 +1,86 @@
+{
+  "video_title": "Hawks vs. Magic Postgame Press Conference: Head Coach Quin Snyder",
+  "speakers_seen": [
+    "Quin Snyder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:14",
+      "summary_phrase": "Quin Snyder on Atlanta's late-game defensive effort and rebounding",
+      "names_mentioned": [],
+      "excerpt": "we defended late and were able to, they've been really tough to keep off the boards",
+      "quote": "I thought we defended late and were able to, they've been really tough to keep off the boards, but we were able to come up with possessions late. The key thing late is that you get a shot, and we did a great job of taking care of the ball this game. I think that was a big part of it. When a game is that physical and that competitive, it can really speed you up as well, so I thought we handled that well. Two teams that were ready to play.",
+      "verbatim_original_language": "",
+      "start_seconds": 14,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quin Snyder on the Hawks late game execution against the Magic: I thought we defended late and were able to come up with possessions. The key thing late is that you get a shot and we did a great job of taking care of the ball this game.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Head coach Quin Snyder discusses the team's late-game defensive performance and rebounding efforts following the game against the Orlando Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Quin Snyder",
+      "timestamp": "01:05",
+      "summary_phrase": "Quin Snyder praises contributions from RJ Hunter and Wilson",
+      "names_mentioned": [
+        "RJ",
+        "Wilson"
+      ],
+      "excerpt": "coming off a back-to-back, particularly on a long road trip, those two guys were really",
+      "quote": "Coming off a back-to-back, particularly on a long road trip, those two guys were really, their energy, enthusiasm, they work. You saw that on the floor. RJ will hit a big shot, and Wilson has a calming influence when he's out on the floor handling the ball. Again, contributions from everybody, which tonight was a night where you need everything you can get.",
+      "verbatim_original_language": "",
+      "start_seconds": 65,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Quin Snyder praised the energy from RJ Hunter and Wilson tonight: RJ will hit a big shot and Wilson has a calming influence when he is out on the floor handling the ball. Contributions from everybody which tonight was a night where you need everything.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "RJ Hunter",
+          "Jalen Wilson"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Quin Snyder praises the energy and contributions provided by RJ Hunter and Jalen Wilson during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "kvjrX_vQG9s",
+  "url": "https://www.youtube.com/watch?v=kvjrX_vQG9s",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-20T03:13:06Z",
+  "duration_seconds": 115,
+  "processed_at": "2026-12-20T06:32:56Z",
+  "run_id": "2026-12-20-overnight",
+  "is_one_off": false
+}

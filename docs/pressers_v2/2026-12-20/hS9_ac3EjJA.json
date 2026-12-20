@@ -1,0 +1,156 @@
+{
+  "video_title": "Micah Nori Postgame Interview | Portland Trail Blazers 119, Charlotte Hornets 108 | Dec. 19, 2026",
+  "speakers_seen": [
+    "Micah Nori"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Nori",
+      "timestamp": "00:06",
+      "summary_phrase": "Micah Nori on the final play and late-game execution",
+      "names_mentioned": [
+        "Denny",
+        "Tumani",
+        "John"
+      ],
+      "excerpt": "we knew we had the other timeout, so as that thing developed it was looking for the three early",
+      "quote": "The big thing was we were trying to get the flare over the top to Denny and it got deflected. We knew we had the other timeout, so as that thing developed it was looking for the three early. That is why they had to collapse a little bit and could not stay home on Tumani because we did have the timeout in order to take another one. John made a heck of a play and Tumani felt like the second half every single three that we needed to go in, he made.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori breaks down the final play execution for the Trail Blazers and credits Tumani for hitting the big shots when they needed them most.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Denny",
+          "Tumani Camara"
+        ],
+        "teams": [
+          "POR",
+          "CHA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Micah Nori explains the late-game offensive strategy and the execution of the final play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Nori",
+      "timestamp": "00:44",
+      "summary_phrase": "Micah Nori on winning the possession battle and offensive rebounding",
+      "names_mentioned": [],
+      "excerpt": "it's not very often that you have 21 turnovers and another team has 11 and you win",
+      "quote": "It is not very often that you have 21 turnovers and another team has 11 and you win the possession battle because we did have 20 offensive rebounds to their eight. That is what they do. They are number one in the league as far as offensive rebounding goes and I just felt that we started off really good in the first quarter, excuse me. Second quarter we had seven turnovers and we gave them 10 for 10 from the free throw line, seven turnovers for 12 points, so we gave them 22 points right there.",
+      "text_blocks": [],
+      "start_seconds": 44,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Micah Nori notes the unusual stat line of winning despite 21 turnovers, crediting the Trail Blazers' dominance on the offensive glass for keeping them in the game.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses the team's performance regarding turnovers and offensive rebounding during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Nori",
+      "timestamp": "01:20",
+      "summary_phrase": "Micah Nori on Drew Holiday and Denny's performance",
+      "names_mentioned": [
+        "Drew Holiday",
+        "Denny"
+      ],
+      "excerpt": "good to have Drew Holiday back, he finds a way to go plus 20",
+      "quote": "It is good to have Drew Holiday back, he finds a way to go plus 20. I thought Denny was about as bad as he could be in the first half, and he will tell you this, he was about as bad as he could be in the first half, and he almost comes up with a triple-double and finds himself plus 12, plus 13. It is always good when you go on the road and a lot of guys and everybody that got into the basketball game contributed in a positive manner.",
+      "text_blocks": [],
+      "start_seconds": 80,
+      "end_seconds": 116,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Micah Nori on Denny's bounce back performance: He was about as bad as he could be in the first half and still almost finished with a triple double.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Drew Holiday",
+          "Denny"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Micah Nori comments on the contributions of Drew Holiday and Denny despite their inconsistent play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Micah Nori",
+      "timestamp": "01:57",
+      "summary_phrase": "Micah Nori on Rob Williams' impact against Indiana",
+      "names_mentioned": [
+        "Rob Williams"
+      ],
+      "excerpt": "we challenged Rob Williams two days ago before Indiana and he finds another way",
+      "quote": "We challenged Rob Williams two days ago before Indiana and he finds another way, five for six and gets himself another double-double in extended minutes. He almost caught a lob on the 1-2 jump because he thought, but no, just again, we talked about this six-game road trip, making sure that we find our defense number one, going into this and then just stacking together, let alone quarters, but games ultimately and just to start this off 2-0 and then have a day before we head up to Brooklyn, but just really proud of the group.",
+      "text_blocks": [],
+      "start_seconds": 117,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Micah Nori praises Rob Williams for his response to a challenge from the coaching staff, noting his double double and impact during the current road trip.",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rob Williams"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori praises Rob Williams for his performance and double-double following a challenge from the coaching staff.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "hS9_ac3EjJA",
+  "url": "https://www.youtube.com/watch?v=hS9_ac3EjJA",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-20T02:52:40Z",
+  "duration_seconds": 156,
+  "processed_at": "2026-12-20T06:32:58Z",
+  "run_id": "2026-12-20-overnight",
+  "is_one_off": false
+}

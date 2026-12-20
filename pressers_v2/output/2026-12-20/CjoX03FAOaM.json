@@ -1,0 +1,398 @@
+{
+  "video_title": "Full Denver Nuggets Postgame Media Availability vs. LAL🎙",
+  "speakers_seen": [
+    "Michael Malone",
+    "Cam Johnson",
+    "Nikola Jokic",
+    "Rui Hachimura",
+    "Derrick Jones Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Michael Malone",
+      "timestamp": "00:00",
+      "summary_phrase": "Michael Malone on the impact of new players on rebounding",
+      "names_mentioned": [
+        "Adolf",
+        "Derek",
+        "Chris",
+        "Rui"
+      ],
+      "excerpt": "I thought we won a lot of the fight, the 50-50s. Derek was great.",
+      "quote": "I know they did. Eight offensive rebounds. I thought we won a lot of the fight, the 50-50s. Derek was great. Not the rebound total, but just keeping balls alive. Chris's activity, it's not the rebounds, the physicality to block out. Both those guys had really good first games for us. And they came in and just they were themselves. The activity, the defense. Very unfortunate Derek got hurt there towards the end, but he's going to be a point of attack defender for us. You can see what he can do out there. And I think for Rui, he had the toughest of the nights because he's playing with our starting five. I thought the other two guys just got to roam and play. I think the more Rui plays with our main guys, he'll figure out where he's going to find his spots, and we can find ways to get him the ball.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Michael Malone on the Nuggets new additions: Both those guys had really good first games for us. They came in and just they were themselves. The activity, the defense.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Derrick Jones Jr."
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Michael Malone provides an update on Derrick Jones Jr. after he suffered an injury during the game against the Lakers.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Michael Malone",
+      "timestamp": "01:05",
+      "summary_phrase": "Michael Malone on the impact of free throws on the game",
+      "names_mentioned": [
+        "Derek",
+        "Jamal",
+        "Kessler",
+        "Christian Brown",
+        "Yoke"
+      ],
+      "excerpt": "What decided the game to me tonight was the free throw line.",
+      "quote": "What decided the game to me tonight was the free throw line. If you look at the stats, it's very we made one more shot than them. We made the same amount of threes. They made 10 more free throws. So they got to the line. We have to be better with our personnel throughout the game when they got in the bonus early. When they cross match with them, he's got to play through the contact. And I think the other thing we have to do is sometimes we'll have to go away from him. And if Kessler's on Christian Brown, we'll put Christian Brown in that action. We tried to with the splits to get Jamal open, which worked a few times, but we just have to find a way to get Yoke into space. And it's hard because teams are going to bring three, four people to him. So you have to rely on other people to make shots when they do that.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 129,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Michael Malone on the loss to the Lakers: What decided the game to me tonight was the free throw line. We made one more shot than them. We made the same amount of threes. They made 10 more free throws.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Michael Malone discusses how the free throw disparity between the Nuggets and the Lakers impacted the outcome of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Michael Malone",
+      "timestamp": "02:06",
+      "summary_phrase": "Michael Malone on defensive adjustments with new players",
+      "names_mentioned": [
+        "Chris",
+        "Derek",
+        "Reeves"
+      ],
+      "excerpt": "I think we can change, but that'll take time.",
+      "quote": "I think we can change, but that'll take time. Maintaining their matchups is not something we've done a lot. We've tried to, we switch and try to shrink behind it. I think these are two guys that can fight through screens, fight through situations to stay on their own. And Derek did it a few times on Reeves. And so that's something we have to work on, get the guys used to. We had guys showing tonight to try to maintain the matchup. We haven't done that. Because their special skill is that, and they can guard special players. I mean, Reeves eight for 21 is not a bad night. I thought the guys were really good, they contested well, but they had a few other guys make big shots towards the end.",
+      "text_blocks": [],
+      "start_seconds": 126,
+      "end_seconds": 177,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Michael Malone on defensive adjustments: I think these are two guys that can fight through screens, fight through situations to stay on their own. That is something we have to work on.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Austin Reaves"
+        ],
+        "teams": [
+          "DEN",
+          "LAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Michael Malone explains the defensive adjustments the team is working on to better defend players like Austin Reaves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Michael Malone",
+      "timestamp": "02:55",
+      "summary_phrase": "Michael Malone on Derek's injury and the final timeout",
+      "names_mentioned": [
+        "Derek",
+        "Jamal"
+      ],
+      "excerpt": "To be blunt, he got hit in the nuts and then I had to use a timeout.",
+      "quote": "I think he's going to be okay. To be blunt, he got hit in the nuts and then I had to use a timeout and then a obvious call. I'd use my last timeout to get Jamal two free throws to tie the game. Now you have no timeouts, which is very frustrating. I thought they would look at it on replay. They decided that it didn't deem that, which was confusing to me. I've seen them replay things that happened three plays before, but they decided that wasn't enough to look at it. But it looked like he took a pretty, pretty hard shot.",
+      "text_blocks": [],
+      "start_seconds": 175,
+      "end_seconds": 215,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Michael Malone on the final timeout and Derrick Jones Jr injury: To be blunt, he got hit in the nuts and then I had to use a timeout. I thought they would look at it on replay. They decided that it did not deem that.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Derrick Jones Jr.",
+          "Jamal Murray"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Michael Malone explains his frustration regarding a late-game timeout and the injury sustained by Derrick Jones Jr.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Michael Malone",
+      "timestamp": "03:36",
+      "summary_phrase": "Michael Malone on Nikola Jokic's frustration with officiating",
+      "names_mentioned": [
+        "Yoke",
+        "Smalls"
+      ],
+      "excerpt": "I think it would impact anybody when you're seeing certain things called 20 feet away from the basket.",
+      "quote": "I think it would impact anybody when you're seeing certain things called 20 feet away from the basket as opposed to what's being called at 10 feet. Not to mention, you know, if Reeves comes off a pin down and we just basically block him out of bounds, that's a foul. So it's just he's going to have to play through it. We can't change what they're not going to call. And I don't know if they're they're, you know, they looking at him at what size he is or whatever it may be. And has to play on the perimeter more, he has to do that. I've said this over and over in here, I'd love to post him up more. I'm also throwing him to the wolves if that's how it's going to be, and he's got to play through it. And I think the biggest thing he can do right now is screen people open.",
+      "text_blocks": [],
+      "start_seconds": 216,
+      "end_seconds": 277,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 6,
+      "social_post": "Michael Malone on officiating and Jokic: I do not know if they are looking at him at what size he is or whatever it may be. I would love to post him up more. I am also throwing him to the wolves if that is how it is going to be.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nikola Jokic",
+          "Austin Reaves"
+        ],
+        "teams": [
+          "DEN",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Michael Malone discusses Nikola Jokic's frustration with officiating and the difficulty of playing through physical contact.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Nikola Jokic",
+      "timestamp": "11:27",
+      "summary_phrase": "Nikola Jokic on the final possessions and turnovers",
+      "names_mentioned": [
+        "Jamal"
+      ],
+      "excerpt": "We were just me and Jamal playing, picking over and over.",
+      "quote": "I really don't know. We were just me and Jamal playing, picking over and over. Then I had like three turnovers, he had one, so it was definitely not a good late game execution.",
+      "text_blocks": [],
+      "start_seconds": 687,
+      "end_seconds": 700,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Nikola Jokic on the late game execution: We were just me and Jamal playing, picking over and over. Then I had like three turnovers, he had one, so it was definitely not a good late game execution.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jamal Murray"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic reflects on the team's poor late-game execution and turnovers during the loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Nikola Jokic",
+      "timestamp": "12:20",
+      "summary_phrase": "Nikola Jokic on the tragedy in Baric",
+      "names_mentioned": [
+        "Nurkic",
+        "Bogdan",
+        "Nikola Jovic"
+      ],
+      "excerpt": "It's definitely a big tragedy for our nation.",
+      "quote": "It's definitely a big tragedy for our nation. I don't like to talk in these difficult times to express neither myself nor the others. Whether they need to help or are helping, I think people have that there. I don't want to on the basis of tragedy, on the basis of someone's misfortune to raise myself, but eto, I'm sorry, I'm sorry and I would like to express my condolences to all the families of the victims. We will, all of us who can help, we should help. Whoever has the possibility, someone to go there, to be personally present, to help, someone to help him, to give him accommodation, someone to teach him, however, but eto, I'm just sorry that such something has to happen, that we unite and agree. Eto, but eto, some words towards those people is to stay, to stay positive, even though it's probably difficult to stay together, eto.",
+      "text_blocks": [],
+      "start_seconds": 740,
+      "end_seconds": 799,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 9,
+      "social_post": "Nikola Jokic shares his condolences regarding the tragedy in Baric: It is definitely a big tragedy for our nation. All of us who can help, we should help.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Nikola Jokic expresses his condolences regarding a national tragedy in Serbia.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Rui Hachimura",
+      "timestamp": "17:05",
+      "summary_phrase": "Rui Hachimura on his first game as a Nugget",
+      "names_mentioned": [
+        "Austin"
+      ],
+      "excerpt": "It was tough, you know, against the Lakers, you know, they're number two right now.",
+      "quote": "It was tough, you know, against the Lakers, you know, they're number two right now. And yeah, I think we had a lot of good looks, you know, especially on the offense side, you know. And yeah, defense, you know, we tried to, you know, hold, you know, Austin. Yeah, but you know, it's tough to, you know, he's he's pretty good with the, you know, drawing the fouls and all that. So, but yeah, I think we had a looks and we had a, you know, we had a chance to finish the game, but we couldn't finish it.",
+      "text_blocks": [],
+      "start_seconds": 1025,
+      "end_seconds": 1063,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Rui Hachimura on his debut with the Nuggets: It was tough, you know, against the Lakers. We had a chance to finish the game, but we could not finish it.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Austin Reaves"
+        ],
+        "teams": [
+          "DEN",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Rui Hachimura reflects on his first game as a Nugget and the difficulty of defending Austin Reaves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Rui Hachimura",
+      "timestamp": "18:20",
+      "summary_phrase": "Rui Hachimura on the chemistry with his new teammates",
+      "names_mentioned": [
+        "Yoke",
+        "Jamal"
+      ],
+      "excerpt": "Playing with the Yoke, you know, Yoke and, you know, Jamal and those guys, you get a lot of attention.",
+      "quote": "Playing with the Yoke, you know, Yoke and, you know, Jamal and those guys, you get a lot of attention, you know. I think that's why I used to, you know, I used to stand in the corner, you know, I think that's what I'm good at. So, you know, I think we're going to we're going to see what the, you know, the chemistry and all that, but it's going to it's going to take a, you know, a little time, but, you know, it's just a one game done and I feel good about it, yeah.",
+      "text_blocks": [],
+      "start_seconds": 1100,
+      "end_seconds": 1138,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Rui Hachimura on playing with Jokic and Murray: Playing with the Yoke and Jamal, you get a lot of attention. I think that is why I used to stand in the corner. I think that is what I am good at.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Jokic",
+          "Jamal Murray"
+        ],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rui Hachimura discusses the process of building chemistry with Nikola Jokic and Jamal Murray.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Derrick Jones Jr.",
+      "timestamp": "21:16",
+      "summary_phrase": "Derrick Jones Jr. on the difference down the stretch",
+      "names_mentioned": [],
+      "excerpt": "We just got to take care of the ball a little bit better.",
+      "quote": "We just got to take care of the ball a little bit better. Get shots on goal whenever we get a good shot. Whenever we get a shot, it's a good shot. So I'd rather let's get a shot on goal than having a live ball turnover.",
+      "text_blocks": [],
+      "start_seconds": 1276,
+      "end_seconds": 1294,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Derrick Jones Jr on late game turnovers: We just got to take care of the ball a little bit better. I would rather let us get a shot on goal than having a live ball turnover.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Derrick Jones Jr. emphasizes the importance of limiting turnovers and ensuring the team gets shots on goal.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Derrick Jones Jr.",
+      "timestamp": "23:42",
+      "summary_phrase": "Derrick Jones Jr. on the defensive identity with the team",
+      "names_mentioned": [
+        "Chris",
+        "KD",
+        "Rui"
+      ],
+      "excerpt": "Definitely scrappy, hard-nosed. We go out there, we just get at it.",
+      "quote": "Definitely scrappy, hard-nosed. We go out there, we just get at it. No matter who it is, if I'm guarding the primary guy, he's guarding the primary guy. Don't matter. I mean, that's just how we are. We going to switch eventually regardless. So, I mean, for me and him, we just just like two pit bulls out there, unleashed. You can't leash us out there, especially on the defensive end.",
+      "text_blocks": [],
+      "start_seconds": 1422,
+      "end_seconds": 1449,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Derrick Jones Jr on the Nuggets defensive identity: For me and him, we just like two pit bulls out there, unleashed. You cannot leash us out there, especially on the defensive end.",
+      "team": "Denver Nuggets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Derrick Jones Jr. describes the team's defensive identity and their aggressive approach to switching.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "CjoX03FAOaM",
+  "url": "https://www.youtube.com/watch?v=CjoX03FAOaM",
+  "channel_team": "Denver Nuggets",
+  "published": "2026-12-20T06:22:40Z",
+  "duration_seconds": 1461,
+  "processed_at": "2026-12-20T06:32:37Z",
+  "run_id": "2026-12-20-overnight",
+  "is_one_off": false
+}

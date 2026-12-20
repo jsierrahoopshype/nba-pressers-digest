@@ -1,0 +1,325 @@
+{
+  "video_title": "Morez Johnson Jr. Postgame After Mavericks Beat Bulls | Dec. 19, 2026",
+  "speakers_seen": [
+    "Morez Johnson Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "00:19",
+      "summary_phrase": "Morez Johnson Jr. on playing alongside teammate Cooper Flagg",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "It is great to be out there on the floor with him, just being a part of that.",
+      "quote": "It is great to be out there on the floor with him, just being a part of that. He was having an amazing night and I am glad I am able to look back and be a part of this moment.",
+      "text_blocks": [],
+      "start_seconds": 19,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Morez Johnson Jr. on playing with Cooper Flagg: It is great to be out there on the floor with him, just being a part of that. He was having an amazing night and I am glad I am able to look back and be a part of this moment.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Morez Johnson Jr. discusses his experience playing alongside teammate Cooper Flagg following the Mavericks' victory.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "00:35",
+      "summary_phrase": "Cooper Flagg's mentorship during Morez Johnson Jr.'s rookie season",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "Cooper has been a big help since the summertime, just talking to me, pulling me to the side.",
+      "quote": "Cooper has been a big help since the summertime, just talking to me, pulling me to the side, giving me confidence, all of the above.",
+      "text_blocks": [],
+      "start_seconds": 35,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Morez Johnson Jr. credits Cooper Flagg for his mentorship during his rookie season: Cooper has been a big help since the summertime, just talking to me, pulling me to the side, giving me confidence, all of the above.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Morez Johnson Jr. describes the mentorship he has received from Cooper Flagg since the summer.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "00:54",
+      "summary_phrase": "Morez Johnson Jr. on his versatility playing the four and five",
+      "names_mentioned": [],
+      "excerpt": "The biggest difference is just switching on the guards, and that is what I did a lot last year.",
+      "quote": "The biggest difference is just switching on the guards, and that is what I did a lot last year. I am comfortable at the four. It is the best part about being versatile.",
+      "text_blocks": [],
+      "start_seconds": 54,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr. on his versatility: The biggest difference is just switching on the guards, and that is what I did a lot last year. I am comfortable at the four. It is the best part about being versatile.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Morez Johnson Jr. explains his comfort level and the defensive adjustments required when playing the four and five positions.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "01:17",
+      "summary_phrase": "Morez Johnson Jr. on the impact of starting versus coming off the bench",
+      "names_mentioned": [],
+      "excerpt": "Regardless, I have to leave an impact on the game somehow.",
+      "quote": "Regardless, I have to leave an impact on the game somehow. Like you said, those rebounds, just coming in, playing hard, just trying to be the hardest player playing on the floor, second and third efforts.",
+      "text_blocks": [],
+      "start_seconds": 77,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr. on his role: Regardless, I have to leave an impact on the game somehow. Like you said, those rebounds, just coming in, playing hard, just trying to be the hardest player playing on the floor, second and third efforts.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Morez Johnson Jr. discusses his mindset regarding his impact on the game regardless of whether he starts or comes off the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "01:42",
+      "summary_phrase": "Morez Johnson Jr. on his improved finishing around the basket",
+      "names_mentioned": [],
+      "excerpt": "I would say just finishing high off the glass.",
+      "quote": "I would say just finishing high off the glass. Last year I got away with just having short layups. It is just having more touch, finishing high off the glass.",
+      "text_blocks": [],
+      "start_seconds": 102,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr. on his improved finishing: I would say just finishing high off the glass. Last year I got away with just having short layups. It is just having more touch, finishing high off the glass.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Morez Johnson Jr. details his focus on improving his finishing ability around the basket compared to his previous season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "02:02",
+      "summary_phrase": "Morez Johnson Jr. on the Mavericks' defensive identity and transition play",
+      "names_mentioned": [],
+      "excerpt": "Getting stops makes the game easier for you, you know.",
+      "quote": "Getting stops makes the game easier for you, you know. You can lock a team up and play in transition, play fast, run lobs, kick out for threes in transition. The game becomes a lot easier and more fun, playing fast, and that is the way we want to play.",
+      "text_blocks": [],
+      "start_seconds": 122,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr. on the Mavericks defensive identity: Getting stops makes the game easier for you, you know. You can lock a team up and play in transition, play fast, run lobs, kick out for threes in transition.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Morez Johnson Jr. reflects on the Mavericks' defensive identity and how getting stops facilitates their transition offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "02:21",
+      "summary_phrase": "Morez Johnson Jr. on the Mavericks' defensive versatility",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "Even when Cooper is on the floor we are switching one through five sometimes.",
+      "quote": "Even when Cooper is on the floor we are switching one through five sometimes, and I think that made it hard for the opposing team tonight. I just say our versatility, being able to guard one through five, a lot of teams do not see that.",
+      "text_blocks": [],
+      "start_seconds": 141,
+      "end_seconds": 159,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Morez Johnson Jr. on the Mavericks defensive versatility: Even when Cooper is on the floor we are switching one through five sometimes, and I think that made it hard for the opposing team tonight.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Morez Johnson Jr. highlights the team's defensive versatility and their ability to switch one through five.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "02:51",
+      "summary_phrase": "Morez Johnson Jr. on the benefits of playing for Dereck Lively II",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "Just knowing where he is coming from, having a relationship with him, just understanding him.",
+      "quote": "Just knowing where he is coming from, having a relationship with him, just understanding him, being able to help the other guys. If they like why he said that, I can just go to the side and talk to them, like, 'Yeah, he said that because of this and that.'",
+      "text_blocks": [],
+      "start_seconds": 171,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Morez Johnson Jr. on his relationship with Dereck Lively II: Just knowing where he is coming from, having a relationship with him, just understanding him, being able to help the other guys.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Morez Johnson Jr. explains his role in helping teammates understand Dereck Lively II due to their existing relationship.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "03:11",
+      "summary_phrase": "Morez Johnson Jr. on his rookie season performance and areas for improvement",
+      "names_mentioned": [],
+      "excerpt": "I think I have been doing a pretty good job with defense, switching one through five.",
+      "quote": "I think I have been doing a pretty good job with defense, switching one through five, being vocal on the floor. I think I can do a job, a better job of finishing. Like I said about the finishing high off the glass, I keep finishing short some nights, so just keep on working on that, finishing, and it will eventually come.",
+      "text_blocks": [],
+      "start_seconds": 191,
+      "end_seconds": 215,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr. on his rookie season: I think I have been doing a pretty good job with defense, switching one through five, being vocal on the floor. I think I can do a job, a better job of finishing.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Morez Johnson Jr. evaluates his rookie season performance and identifies areas for continued improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "03:41",
+      "summary_phrase": "Morez Johnson Jr. on the team's success scoring in the paint",
+      "names_mentioned": [],
+      "excerpt": "Just using the switching.",
+      "quote": "Just using the switching. That is it, pretty much it.",
+      "text_blocks": [],
+      "start_seconds": 221,
+      "end_seconds": 226,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Morez Johnson Jr. on the team success scoring in the paint: Just using the switching. That is it, pretty much it.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Morez Johnson Jr. attributes the team's success in scoring in the paint to their defensive switching strategy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "_hx-s9_WhCc",
+  "url": "https://www.youtube.com/watch?v=_hx-s9_WhCc",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-20T03:56:30Z",
+  "duration_seconds": 231,
+  "processed_at": "2026-12-20T06:32:49Z",
+  "run_id": "2026-12-20-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
