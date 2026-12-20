@@ -2318,6 +2318,12 @@
    "run_id": "2026-12-13-overnight",
    "slot_date": "2026-12-13"
   },
+  "jdc9ULOdJqA": {
+   "at": "2026-12-20T18:20:01Z",
+   "quote": "first of all i think just support aj it s always hard when you see people that you re so close with go down with something that can really impact their life in certain aspects so i think for us just b",
+   "run_id": "2026-12-20T1819Z-14utc",
+   "slot_date": "2026-12-20"
+  },
   "joDPWeA3Ufo": {
    "at": "2026-12-15T11:27:50Z",
    "quote": "it is definitely what we have been preaching something that we stood on last year and like you said we have lost a little bit so tonight was a good time to get it back before we get on the road we hav",
@@ -3043,22 +3049,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "jdc9ULOdJqA": {
-   "channel": "Oklahoma City Thunder",
-   "clip_count": 14,
-   "content_type": "presser",
-   "date": "2026-12-20",
-   "is_one_off": false,
-   "queued_at": "2026-12-20T18:20:01Z",
-   "run_id": "2026-12-20T1819Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-20",
-   "speaker": "Isaiah Hartenstein",
-   "title": "Shootaround Media Availability with Hart and Nique | December 20, 2026 | OKC Thunder",
-   "top_quote": "First of all, I think just support AJ. It's always hard when you see people that you're so close with go down with something that can really impact their life in certain aspects. So I think for us just being there for him when it's going to be not always an easy way back, but I think we've got to be there for him and just go from there.",
-   "video_id": "jdc9ULOdJqA"
-  }
- }
+ "pending": {}
 }
