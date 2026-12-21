@@ -1196,8 +1196,14 @@ def tail(text: str, n: int = 3) -> str:
     return " | ".join(lines[-n:])[:400]
 
 
+DOWNLOAD_TIMEOUT_SECS = 360      # one yt-dlp try; a hung download used to hold the window for 15 minutes
+DOWNLOAD_RETRY_WAIT = 5
+
+
 def download_section(clip: dict, dl_start: float, dl_end: float, work: Path, ffmpeg: str) -> Path:
-    """The quote's slice of the video, best quality up to 1080p."""
+    """The quote's slice of the video, best quality up to 1080p. A failed or
+    hung try is repeated once (YouTube and ffmpeg fail now and then and work
+    a few seconds later)."""
     url = f"https://www.youtube.com/watch?v={clip['video_id']}"
     cmd = ytdlp_cmd() + [
         "--no-playlist", "--no-progress", "--quiet", "--no-warnings",
@@ -1210,11 +1216,23 @@ def download_section(clip: dict, dl_start: float, dl_end: float, work: Path, ffm
         "-o", str(work / "src.%(ext)s"),
         url,
     ]
-    res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=900)
-    files = sorted(p for p in work.glob("src.*") if p.suffix.lower() not in (".part", ".ytdl"))
-    if res.returncode != 0 or not files:
-        raise RuntimeError(f"yt-dlp failed: {tail(res.stderr or res.stdout) or 'no file produced'}")
-    return files[0]
+    why = ""
+    for attempt in (1, 2):
+        try:
+            res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                                 timeout=DOWNLOAD_TIMEOUT_SECS)
+            files = sorted(p for p in work.glob("src.*") if p.suffix.lower() not in (".part", ".ytdl"))
+            if res.returncode == 0 and files:
+                return files[0]
+            why = tail(res.stderr or res.stdout) or "no file produced"
+        except subprocess.TimeoutExpired:
+            why = f"the download hung for {DOWNLOAD_TIMEOUT_SECS // 60} minutes"
+        if attempt == 1:
+            log_line("link-log.txt", f"download failed for {clip['video_id']}, trying once more: {why[:300]}")
+            for leftover in work.glob("src.*"):
+                remove_file(leftover)
+            time.sleep(DOWNLOAD_RETRY_WAIT)
+    raise RuntimeError(f"yt-dlp failed twice: {why}")
 
 
 def centred_crop_chain(fmt: str) -> str:
@@ -1278,7 +1296,12 @@ def make_clip(clip: dict, out_root: Path, formats: list, ffmpeg: str, pad: float
 
     made = []
     with WorkDir("render_") as work:
-        src = download_section(clip, dl_start, dl_end, work, ffmpeg)     # once for every format
+        shared = _SHARE.get("dir")
+        if shared:                       # a Slack click: the Slack copies reuse this download
+            src = download_section(clip, dl_start, dl_end, Path(shared), ffmpeg)
+            _SHARE.update(src=src, video_id=clip.get("video_id"), loc=loc, dl_start=dl_start, dl_end=dl_end)
+        else:
+            src = download_section(clip, dl_start, dl_end, work, ffmpeg)     # once for every format
         created = not folder.exists()
         note = folder / QUOTE_FILE
         try:
@@ -1460,15 +1483,24 @@ def _upload_file(upload_url: str, path: Path, timeout: int = 900) -> None:
             raise SlackSendError(f"the {path.stem} upload to Slack was cut off. Try again")
 
 
+# The one download a Slack click shares between the subtitled clips and the
+# text-free Slack copies (set per job by run_link; empty otherwise).
+_SHARE: dict = {}
+
+
 def render_raw_clips(clip: dict, formats: list, ffmpeg: str, work: Path, pad: float = PAD_SECS) -> list:
     """The Slack copies: the same cut (locate_quote, same padding) and the
     same shapes and speaker-following crop as make_clip, but no subtitles or
     any other text. Rendered into `work` (never the clips folder, whose
     subtitled clips stay as they are). Returns [(format, path)]."""
-    loc = locate_quote(clip, ffmpeg)
-    dl_start = max(0.0, loc.start - pad)
-    dl_end = loc.end + pad
-    src = download_section(clip, dl_start, dl_end, work, ffmpeg)
+    reuse = _SHARE.get("src")
+    if reuse and Path(reuse).is_file() and _SHARE.get("video_id") == clip.get("video_id") and pad == PAD_SECS:
+        src = Path(reuse)                # the download make_clip already made: no second trip to YouTube
+    else:
+        loc = locate_quote(clip, ffmpeg)
+        dl_start = max(0.0, loc.start - pad)
+        dl_end = loc.end + pad
+        src = download_section(clip, dl_start, dl_end, work, ffmpeg)
     out = []
     try:
         for fmt in formats:
@@ -1710,6 +1742,109 @@ def rerun_with_new_code(url: str) -> int:
         return link_close(1)
 
 
+# --------------------------------------------------------------------------- #
+# The waiting list: one clip window works at a time, other clicks line up
+# --------------------------------------------------------------------------- #
+
+LOCK_STALE_SECS = 180            # the working window touches its lock every 20 s; older = it died
+LOCK_BEAT_SECS = 20
+QUEUE_MAX = 30
+
+
+def _lock_path() -> Path:
+    return app_dir() / "clip-worker.lock"
+
+
+def _queue_dir() -> Path:
+    return app_subdir("clip-queue")
+
+
+def lock_is_held() -> bool:
+    try:
+        return time.time() - _lock_path().stat().st_mtime < LOCK_STALE_SECS
+    except OSError:
+        return False
+
+
+def take_lock() -> bool:
+    """Become the one window that works. False when another live window has it."""
+    path = _lock_path()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    for _ in range(2):
+        try:
+            fd = os.open(str(path), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            os.write(fd, str(os.getpid()).encode())
+            os.close(fd)
+            return True
+        except FileExistsError:
+            if lock_is_held():
+                return False
+            try:
+                path.unlink()                 # left by a window that died
+            except OSError:
+                return False
+        except OSError:
+            return False
+    return False
+
+
+def release_lock() -> None:
+    try:
+        _lock_path().unlink()
+    except OSError:
+        pass
+
+
+class LockBeat:
+    """Keeps the lock fresh while this window works (a thread touching the file)."""
+
+    def __enter__(self):
+        import threading
+        self._stop = threading.Event()
+
+        def beat():
+            while not self._stop.wait(LOCK_BEAT_SECS):
+                try:
+                    os.utime(str(_lock_path()), None)
+                except OSError:
+                    pass
+        self._t = threading.Thread(target=beat, daemon=True)
+        self._t.start()
+        return self
+
+    def __exit__(self, *exc):
+        self._stop.set()
+
+
+def enqueue_link(url: str) -> int:
+    """Put a link on the waiting list. Returns its place in line (1 = next), 0 if the list is full."""
+    d = _queue_dir()
+    waiting = sorted(d.glob("*.link"))
+    if len(waiting) >= QUEUE_MAX:
+        return 0
+    name = f"{time.time_ns()}-{uuid.uuid4().hex[:6]}"
+    tmp = d / f"{name}.tmp"
+    tmp.write_text(url, encoding="utf-8")
+    os.replace(str(tmp), str(d / f"{name}.link"))
+    return len(waiting) + 1
+
+
+def next_queued_link() -> str | None:
+    """Take the oldest waiting link off the list (None when empty)."""
+    for path in sorted(_queue_dir().glob("*.link")):
+        try:
+            url = path.read_text(encoding="utf-8").strip()
+            path.unlink()
+        except OSError:
+            continue                          # another window took it
+        return url
+    return None
+
+
+def queue_has_links() -> bool:
+    return any(_queue_dir().glob("*.link"))
+
+
 def run_link(url: str) -> int:
     """What a click on "Clip it" (or "Send to Slack") runs: no questions,
     progress on screen, the window closes by itself. One click is always
@@ -1746,14 +1881,66 @@ def run_link(url: str) -> int:
         say(f"[X] That isn't a valid clip link ({e}). Nothing was done.")
         return link_close(1)
     say(f"Quote {rank} of video {video_id} at {secs // 60}:{secs % 60:02d}")
+    if lock_is_held():
+        return queue_and_close(url)           # another window is working: line up, no update, no download
     if rerun and update_app():
         return rerun_with_new_code(url)
+    if not take_lock():
+        return queue_and_close(url)
+    rc = 0
+    try:
+        with LockBeat():
+            rc = run_clip_job(video_id, secs, rank, slack)
+            while True:
+                nxt = next_queued_link()
+                if nxt is None:
+                    release_lock()
+                    if queue_has_links() and take_lock():     # a click landed as we finished
+                        continue
+                    break
+                say("\n" + "=" * 60)
+                say("Next in line")
+                try:
+                    v2, s2, r2, sl2 = parse_clip_link_opts(nxt)
+                except (BadLink, NewerLink) as e:
+                    log_line("link-log.txt", f"queued link refused: {e}")
+                    say(f"[X] Skipped a queued link that this version can't read ({e}).")
+                    rc = rc or 1
+                    continue
+                say(f"Quote {r2} of video {v2} at {s2 // 60}:{s2 % 60:02d}")
+                rc = run_clip_job(v2, s2, r2, sl2) or rc
+    finally:
+        release_lock()
+    return link_close(rc)
+
+
+def queue_and_close(url: str) -> int:
+    place = enqueue_link(url)
+    if not place:
+        say(f"[X] {QUEUE_MAX} clips are already waiting. Try again in a few minutes.")
+        log_line("link-log.txt", f"queue full, not queued: {url[:200]!r}")
+        return link_close(1)
+    log_line("link-log.txt", f"queued (place {place}): {url[:200]!r}")
+    if not lock_is_held() and take_lock():
+        # the other window finished while we were queueing: work now
+        release_lock()
+        nxt = next_queued_link()
+        if nxt:
+            return run_link(nxt)
+    say("\nAnother clip is being made in the other window.")
+    say(f"This one is in line (place {place}) and will be made and sent right after it, in order.")
+    say("You can click more clips. You can close this window.")
+    return link_close(0, wait=8)
+
+
+def run_clip_job(video_id: str, secs: int, rank: int, slack: bool) -> int:
+    """Make one quote's clips (and send them to Slack when asked). 0 = fine."""
     settings = load_settings()
     out_root = Path(os.path.expanduser(settings.get("out_dir") or str(default_out_dir())))
     housekeeping(out_root, keep_days(settings))
     ffmpeg = check_tools(settings)
     if not ffmpeg:
-        return link_close(2)
+        return 2
     try:
         clips = load_manifest(MANIFEST_URL).get("clips") or []
     except Exception:
@@ -1762,28 +1949,41 @@ def run_link(url: str) -> int:
     if not clip:
         log_line("link-log.txt", f"refused: no quote {rank} at {secs}s in {video_id}")
         say("[X] That quote isn't in the digest data (yet), so nothing was made.")
-        return link_close(1)
+        return 1
     formats = settings_formats(settings)
     say(f"{clip.get('speaker') or 'Speaker not named'} ({clip.get('team') or '?'}); "
         f"formats: {', '.join(formats)}\n")
-    rc = render_all([clip], out_root, formats, ffmpeg, PAD_SECS, False)
-    log_line("link-log.txt", f"done rc={rc} {video_id} {secs}s q{rank}")
-    if slack:
-        say("\nSending to Slack...")
+    with WorkDir("share_") as share_dir:
+        _SHARE.clear()
+        if slack:
+            _SHARE["dir"] = str(share_dir)    # one download for the clips and the Slack copies
         try:
-            where = send_to_slack(clip, out_root, formats, video_id, secs, rank, ffmpeg=ffmpeg)
-            say(f"Sent to {where}.")
-            log_line("link-log.txt", f"sent to Slack {video_id} {secs}s q{rank}")
-        except SlackSendError as e:
-            say(f"[X] Not sent to Slack: {str(e).rstrip('.')}.")
-            log_line("link-log.txt", f"Slack send failed {video_id} {secs}s q{rank}: {e}")
-            rc = rc or 1
-    return link_close(rc)
+            rc = render_all([clip], out_root, formats, ffmpeg, PAD_SECS, False)
+            log_line("link-log.txt", f"done rc={rc} {video_id} {secs}s q{rank}")
+            if slack and rc and not made_formats(out_root, clip):
+                say("\n[X] Not sent to Slack: the clip itself couldn't be made (the reason is above).")
+                log_line("link-log.txt", f"Slack send skipped {video_id} {secs}s q{rank}: no clip was made")
+            elif slack:
+                say("\nSending to Slack...")
+                try:
+                    where = send_to_slack(clip, out_root, formats, video_id, secs, rank, ffmpeg=ffmpeg)
+                    say(f"Sent to {where}.")
+                    log_line("link-log.txt", f"sent to Slack {video_id} {secs}s q{rank}")
+                except SlackSendError as e:
+                    say(f"[X] Not sent to Slack: {str(e).rstrip('.')}.")
+                    log_line("link-log.txt", f"Slack send failed {video_id} {secs}s q{rank}: {e}")
+                    rc = rc or 1
+        finally:
+            src = _SHARE.get("src")
+            if reframe is not None and src:
+                reframe.forget(Path(src))
+            _SHARE.clear()
+    return rc
 
 
-def link_close(rc: int) -> int:
+def link_close(rc: int, wait: int | None = None) -> int:
     override = os.environ.get("NBA_PRESSER_LINK_WAIT", "")        # tests
-    wait = int(override) if override.isdigit() else LINK_CLOSE_SECS[rc == 0]
+    wait = int(override) if override.isdigit() else (wait if wait is not None else LINK_CLOSE_SECS[rc == 0])
     say(f"\nThis window closes in {wait} seconds.")
     try:
         time.sleep(wait)
@@ -1845,6 +2045,7 @@ def render_all(todo: list, out_root: Path, formats: list, ffmpeg: str, pad: floa
             continue
         except Exception as e:
             say(f"    FAILED: {e}")
+            log_line("link-log.txt", f"clip failed {clip.get('video_id')} {clip.get('start_seconds')}s: {str(e)[:300]}")
             failures.append((label, str(e)))
             continue
         if existing:
