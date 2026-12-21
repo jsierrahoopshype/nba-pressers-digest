@@ -1,0 +1,198 @@
+{
+  "video_title": "Collin Murray-Boyles | Post Game vs Rockets | December 20, 2026",
+  "speakers_seen": [
+    "Collin Murray-Boyles"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "00:09",
+      "summary_phrase": "Collin Murray-Boyles on his defensive approach against Kevin Durant",
+      "names_mentioned": [
+        "Kevin Durant"
+      ],
+      "excerpt": "I don't really change how I'm guarding just because of the shot.",
+      "quote": "I don't really change how I'm guarding just because of the shot. Obviously, I don't know, that last shot, that no-call was kind of iffy. So I got to watch that, just be smarter on that because that was a potential foul. So just be smarter with that and just try to use my length to contest and stuff instead of reaching out.",
+      "start_seconds": 9,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Collin Murray-Boyles says he needs to be smarter on defense after a questionable no-call on Kevin Durant. He says he is focusing on using his length to contest shots instead of reaching.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevin Durant"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Collin Murray-Boyles discusses his defensive approach and a specific no-call while guarding Kevin Durant.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "01:46",
+      "summary_phrase": "Collin Murray-Boyles on his defensive growth and coach's trust",
+      "names_mentioned": [],
+      "excerpt": "I pride myself on the defensive end and me being a disruptor regardless.",
+      "quote": "I pride myself on the defensive end and me being a disruptor regardless. So, just me being out there and coach putting the pressure on me and the trust in me to guard the best players, it boosts my confidence a lot. But this is something that's been happening since last year. He's been giving me a taste of guarding those types of guys, so just keep being aggressive on the defensive end and offensive end and never really backing down.",
+      "start_seconds": 106,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Collin Murray-Boyles credits his defensive growth to the trust shown by his coach. He says being tasked with guarding the best players on the floor has been a major boost to his confidence.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Collin Murray-Boyles reflects on his defensive growth and the trust placed in him by his head coach.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "02:18",
+      "summary_phrase": "Collin Murray-Boyles on drawing fouls and his aggressive playstyle",
+      "names_mentioned": [
+        "Darko"
+      ],
+      "excerpt": "I'm just trying to be aggressive. That's the biggest thing.",
+      "quote": "I'm just trying to be aggressive. That's the biggest thing. I'm not trying to draw fouls. If I try to draw a foul, I'm not going to get it. So me just trying to be as aggressive as possible. Obviously, Darko is sprinkling a couple of ATOs for me, just stuff like that to get that under my belt and progress over time.",
+      "start_seconds": 138,
+      "end_seconds": 162,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Collin Murray-Boyles on his aggressive playstyle: I am not trying to draw fouls. If I try to draw a foul I am not going to get it. So I am just trying to be as aggressive as possible.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Darko Rajakovic"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Collin Murray-Boyles explains his aggressive playstyle and mentions the plays drawn up for him by coach Darko Rajakovic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "03:12",
+      "summary_phrase": "Collin Murray-Boyles on his improved nutrition and sleep habits",
+      "names_mentioned": [],
+      "excerpt": "Nutrition is a big factor and get my sleep.",
+      "quote": "Nutrition is a big factor and get my sleep. So, you know, just trying to be a all-around. Just still learning how to be a all-around pro, one and off the court. It's something that I think I'm starting to get the hang of right now.",
+      "start_seconds": 192,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Collin Murray-Boyles says he is focusing on nutrition and sleep as he learns how to be an all-around pro on and off the court.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Collin Murray-Boyles discusses his personal development regarding nutrition and sleep habits to become a better professional.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "04:09",
+      "summary_phrase": "Collin Murray-Boyles on playing out of the high post",
+      "names_mentioned": [],
+      "excerpt": "I like playing at that spot, you know, being able to survey the floor.",
+      "quote": "I like playing at that spot, you know, being able to survey the floor. I think that's one of my keys to my game and I feel like it gets our offense moving. Sometimes, at least when I was out and I was watching, we'd just be a little stagnant. So, just trying to get a different look, trying to switch sides of the floor with the ball, you know, just trying to keep us flowing.",
+      "start_seconds": 249,
+      "end_seconds": 278,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Collin Murray-Boyles says he enjoys playing out of the high post to help the offense flow and avoid stagnation.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Collin Murray-Boyles explains the benefits of playing out of the high post to improve team offensive flow.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "05:34",
+      "summary_phrase": "Collin Murray-Boyles on building chemistry with teammates",
+      "names_mentioned": [
+        "RJ"
+      ],
+      "excerpt": "I feel like just learning everybody what everybody likes to do.",
+      "quote": "I feel like just learning everybody what everybody likes to do. I like Quickley's toss actions, so just trying to get him that three. I know he likes any chance we can get him a three, we want to get him a three. So, just trying to do what's best for my team and open that up because I know that's one of our best shots. And obviously, figuring out with everybody else with RJ, we all know he likes going left downhill, so just creating that space for him.",
+      "start_seconds": 334,
+      "end_seconds": 369,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Collin Murray-Boyles on building chemistry with his teammates: I like Quickley's toss actions so I am trying to get him that three. We all know RJ likes going left downhill so I am just creating that space for him.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Immanuel Quickley",
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Collin Murray-Boyles describes how he is learning his teammates' tendencies to better facilitate for Immanuel Quickley and RJ Barrett.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "7o8gDV4kyxk",
+  "url": "https://www.youtube.com/watch?v=7o8gDV4kyxk",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-21T00:59:57Z",
+  "duration_seconds": 397,
+  "processed_at": "2026-12-21T07:24:03Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

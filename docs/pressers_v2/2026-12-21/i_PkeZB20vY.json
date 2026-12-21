@@ -1,0 +1,194 @@
+{
+  "video_title": "Hawks vs. Thunder Postgame Press Conference: Onyeka Okongwu",
+  "speakers_seen": [
+    "Onyeka Okongwu",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Onyeka Okongwu",
+      "speakers": [
+        "Unidentified reporter",
+        "Onyeka Okongwu"
+      ],
+      "timestamp": "00:10",
+      "summary_phrase": "Onyeka Okongwu on his approach to shooting three-pointers",
+      "names_mentioned": [
+        "Lauri Markkanen",
+        "Kristaps Porzingis"
+      ],
+      "excerpt": "I am never really forcing the threes honestly, but if they give it to me, I am not",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Onyeka, when you are going up against centers like Lauri Markkanen and Kristaps Porzingis, how much of an emphasis is it for you to get the three-ball going against bigger centers like that?"
+        },
+        {
+          "speaker": "Onyeka Okongwu",
+          "text": "I am never really forcing the threes honestly, but if they give it to me, I am not going to hesitate. They know I can move the basketball, but if they are going to let me sit there and take open shots, they encourage me to take it."
+        }
+      ],
+      "start_seconds": 10,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Onyeka Okongwu on his approach to shooting from deep: I am never really forcing the threes honestly, but if they give it to me, I am not going to hesitate. They encourage me to take it.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Lauri Markkanen",
+          "Kristaps Porzingis"
+        ],
+        "teams": [
+          "ATL",
+          "UTA",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Onyeka Okongwu explains his mindset regarding shooting three-pointers when facing opposing centers like Lauri Markkanen and Kristaps Porzingis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Onyeka Okongwu",
+      "speakers": [
+        "Unidentified reporter",
+        "Onyeka Okongwu"
+      ],
+      "timestamp": "00:41",
+      "summary_phrase": "Onyeka Okongwu on his preparation for playing extended minutes",
+      "names_mentioned": [
+        "Jalen Johnson"
+      ],
+      "excerpt": "I play 48 minutes if they tell me to, and then I will be ready",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Onyeka, you and Jalen Johnson played the entire fourth quarter. Just wondering, when you are preparing to play an entire quarter, is it different for you in preparation? Do you know ahead of time how does that go?"
+        },
+        {
+          "speaker": "Onyeka Okongwu",
+          "text": "Never know. I play 48 minutes if they tell me to, and then I will be ready, so whatever the team needs for me."
+        }
+      ],
+      "start_seconds": 41,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Onyeka Okongwu on playing heavy minutes: I play 48 minutes if they tell me to, and then I will be ready, so whatever the team needs for me.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Johnson"
+        ],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Onyeka Okongwu discusses his preparation for playing extended minutes alongside Jalen Johnson during the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Onyeka Okongwu",
+      "speakers": [
+        "Unidentified reporter",
+        "Onyeka Okongwu"
+      ],
+      "timestamp": "01:05",
+      "summary_phrase": "Onyeka Okongwu on managing fatigue during back-to-back games",
+      "names_mentioned": [],
+      "excerpt": "I feel like everyone deals with the fatigue in the NBA. It is really just a mental thing.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Is there a different approach with back-to-back games from an energy perspective? Do you go in tired but give a little bit more?"
+        },
+        {
+          "speaker": "Onyeka Okongwu",
+          "text": "No, I feel like everyone deals with the fatigue in the NBA. We are almost 30 games in mid-December, so we are reaching that middle stretch of the season. Obviously, everybody has tired bodies, everyone is feeling aches in their body, but it is really just a mental thing."
+        }
+      ],
+      "start_seconds": 65,
+      "end_seconds": 93,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Onyeka Okongwu on managing fatigue during the NBA season: Everybody has tired bodies, everyone is feeling aches in their body, but it is really just a mental thing.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Onyeka Okongwu shares his perspective on managing physical fatigue and the mental aspect of playing during the middle stretch of the NBA season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Onyeka Okongwu",
+      "speakers": [
+        "Unidentified reporter",
+        "Onyeka Okongwu"
+      ],
+      "timestamp": "01:39",
+      "summary_phrase": "Onyeka Okongwu on knowing when he is in a shooting rhythm",
+      "names_mentioned": [],
+      "excerpt": "See if you are going in, and I feel confident the rest of the way.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Despite the loss, 50 percent from the three tonight, is there an indicator of when you just know when you are on and the shots are falling for you?"
+        },
+        {
+          "speaker": "Onyeka Okongwu",
+          "text": "See if you are going in, that is the hope, see. That is it, see if you are going in, and I feel confident the rest of the way. If we go for a shot, take it."
+        }
+      ],
+      "start_seconds": 99,
+      "end_seconds": 121,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Onyeka Okongwu on his shooting rhythm: See if you are going in, that is the hope. That is it, see if you are going in, and I feel confident the rest of the way.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Onyeka Okongwu describes his confidence level and approach to shooting when he sees his initial attempts go into the basket.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "i_PkeZB20vY",
+  "url": "https://www.youtube.com/watch?v=i_PkeZB20vY",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-21T03:07:42Z",
+  "duration_seconds": 121,
+  "processed_at": "2026-12-21T07:23:15Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

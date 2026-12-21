@@ -1,0 +1,242 @@
+{
+  "video_title": "Darko Rajakovic | Post Game vs Rockets | December 20, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:11",
+      "summary_phrase": "Scottie Barnes' impact on the Raptors' defensive engine",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "CMB"
+      ],
+      "excerpt": "He was the guy, really communicating the whole game, trying to help all of them.",
+      "quote": "It means so much. Our defensive engine is Scottie Barnes. Unfortunately, he's not playing, but he was the guy, really communicating the whole game, trying to help all of them, trying to help CMB. And then CMB, he's everywhere, with the deflections, with block shots, with energy. He does everything what winning demands. And he's not taking any possessions off, so it really helps because he's capable to do so many things, guarding bigs, guarding guards. That last possession on Kevin Durant to get into him and get a stop, it was huge for us.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Darko Rajakovic praises Scottie Barnes for his leadership from the sidelines while injured, calling him the defensive engine of the Raptors even when he is not on the floor.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes",
+          "Kevin Durant"
+        ],
+        "teams": [
+          "TOR",
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Darko Rajakovic discusses the defensive impact of Scottie Barnes and the team's late-game defensive stop against Kevin Durant.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:58",
+      "summary_phrase": "Raptors' constant tactical adjustments and defensive versatility",
+      "names_mentioned": [
+        "Kevin Durant"
+      ],
+      "excerpt": "We're constantly adjusting, trying to find the best solutions for us.",
+      "quote": "We're adjusting a lot. I don't recall us playing one game where we had same coverages and same game plan during the whole game. We're constantly adjusting, trying to find the best solutions for us. And then he ends up guarding the biggest threat, that's always good for us.",
+      "text_blocks": [],
+      "start_seconds": 58,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says the Raptors are constantly adjusting their defensive schemes mid-game, noting they rarely use the same coverages for an entire contest.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darko Rajakovic explains the team's strategy of constantly adjusting defensive coverages during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:30",
+      "summary_phrase": "Value of late-game experience for young Raptors roster",
+      "names_mentioned": [
+        "CMB",
+        "Jakobe"
+      ],
+      "excerpt": "For them to be in all of those situations, it's super important.",
+      "quote": "We talked about how young our team is and how young those guys are, and for them to be in all of those situations, it's super important. Because we were in those situations before and we lost by two or three points before, there were lessons that were learned in those situations. Now our guys are able to do that and execute better and follow the game plan and have more confidence how to close games like this.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic believes the Raptors are finally learning how to close out tight games after experiencing several narrow losses earlier this season.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic reflects on the importance of late-game experience for his young roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:05",
+      "summary_phrase": "Focusing on process over outcome to build team confidence",
+      "names_mentioned": [],
+      "excerpt": "We as an organization, we as a team, we really want to be process-oriented, not outcome-oriented.",
+      "quote": "Winning is always better than losing, don't get me wrong, but I'll say the same thing: we cannot look at wins or losses to affect our confidence. It's extremely important what you do now after the game. Your treatments, your recovery, watching the film of next opponent, getting the work done in the gym when we get to the gym and shoot around. All that preparation builds and breeds confidence. We as an organization, we as a team, we really want to be process-oriented, not outcome-oriented. If we lose by two points, does that mean that we should not have confidence? For us, it's always next one and we build confidence from within.",
+      "text_blocks": [],
+      "start_seconds": 125,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic emphasizes that the Raptors are focused on being process-oriented rather than outcome-oriented to ensure team confidence remains steady regardless of the final score.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic emphasizes the importance of being process-oriented rather than outcome-oriented to build team confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "03:11",
+      "summary_phrase": "Maintaining team identity and fighting spirit under pressure",
+      "names_mentioned": [],
+      "excerpt": "Nobody is going to come to play against the Toronto Raptors and have it easy.",
+      "quote": "Nobody is going to come to play against the Toronto Raptors and have it easy. That's our mindset, that's our identity, that's how we work, that's how we practice. We're not going to allow anybody to have it easy on us. We can win, we can lose, but we have identity that we want to play to, and that's something that we are establishing over here and we need to build on. Doesn't matter who steps on the floor, that's the standard that we want to play to.",
+      "text_blocks": [],
+      "start_seconds": 191,
+      "end_seconds": 225,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Nobody is going to have it easy against the Toronto Raptors. Darko Rajakovic says the team is focused on establishing a gritty identity where they fight regardless of who is on the floor.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the team's identity and the standard of play expected regardless of the opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "03:50",
+      "summary_phrase": "Colin's aggressive playstyle and drawing fouls",
+      "names_mentioned": [
+        "Colin"
+      ],
+      "excerpt": "He's not getting calls, he's getting fouled.",
+      "quote": "He's not getting calls, I would not call it getting calls, he's getting fouled. We're really working with him not to try to look for hands and bait into foul calls or anything that. He needs to play with force, he needs to go downhill, and because of the force that he's bringing going towards the rim, is that a pocket pass and him rolling, is that him driving the ball more now to the rim, he needs to play with that force. When he plays with that type of force, it's going to be really hard for anybody to stop him without fouling him.",
+      "text_blocks": [],
+      "start_seconds": 230,
+      "end_seconds": 270,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic says his players need to stop looking for foul calls and instead focus on playing with force, noting that if they attack the rim with enough aggression, the fouls will come naturally.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic talks about the need for a player to play with more force and avoid baiting for foul calls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "04:29",
+      "summary_phrase": "Assessing the performance of the team's rotation players",
+      "names_mentioned": [
+        "Marcus Smart"
+      ],
+      "excerpt": "I thought he played very important role for us tonight.",
+      "quote": "I thought he played very important role for us tonight. We tried different things, we put him to guard some of their guards and be in the coverage and guard pick and rolls. He was guarding their point guard in Marcus Smart at one point. I thought that he gave us really good performance, really good minutes tonight.",
+      "text_blocks": [],
+      "start_seconds": 269,
+      "end_seconds": 291,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic praises his rotation players for their defensive versatility, specifically highlighting their ability to switch onto opposing guards like Marcus Smart.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Marcus Smart"
+        ],
+        "teams": [
+          "TOR",
+          "MEM"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Darko Rajakovic evaluates the defensive performance of a rotation player who was tasked with guarding Marcus Smart.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "4m2_aTFC6-I",
+  "url": "https://www.youtube.com/watch?v=4m2_aTFC6-I",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-21T00:44:33Z",
+  "duration_seconds": 321,
+  "processed_at": "2026-12-21T07:24:19Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

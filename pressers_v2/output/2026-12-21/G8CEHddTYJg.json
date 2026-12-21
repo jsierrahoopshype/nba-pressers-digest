@@ -1,0 +1,243 @@
+{
+  "video_title": "Cavs vs Jazz | Kenny Atkinson Post Game | 12.20.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:21",
+      "summary_phrase": "Caris LeVert's defensive impact and contribution to the win",
+      "names_mentioned": [
+        "Caris LeVert"
+      ],
+      "excerpt": "I thought CP was unbelievable tonight, defensively, 93 defensive rating, seven deflections, he was incredible.",
+      "quote": "I thought CP was unbelievable tonight, defensively, 93 defensive rating, seven deflections, he was incredible. We said we need someone to step up defensively, he is stepping up.",
+      "verbatim_original_language": "",
+      "start_seconds": 21,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson praised Caris LeVert for his defensive impact against the Jazz, noting his 93 defensive rating and seven deflections. Atkinson says LeVert is stepping up exactly when the team needed him to.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Caris LeVert"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson praises Caris LeVert for his defensive performance in the win against the Jazz.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:53",
+      "summary_phrase": "Craig Porter Jr.'s development and defensive instincts",
+      "names_mentioned": [
+        "Craig Porter Jr."
+      ],
+      "excerpt": "He's just such a sneaky athlete. You look at him at first, you're like, and then when you watch him play.",
+      "quote": "He's just such a sneaky athlete. You look at him at first, you're like, and then when you watch him play, how quick he jumps, how quick he can test shots, the rebounding obviously, so active with his hands. Like I said, seven deflections, he's got great defensive instincts.",
+      "verbatim_original_language": "",
+      "start_seconds": 53,
+      "end_seconds": 72,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson calls Craig Porter Jr. a sneaky athlete with great defensive instincts. Atkinson highlighted his quickness and active hands as key reasons for his recent success on the floor.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Craig Porter Jr."
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the athletic and defensive qualities of Craig Porter Jr. following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:20",
+      "summary_phrase": "Reasons for increasing Craig Porter Jr.'s role",
+      "names_mentioned": [
+        "Craig Porter Jr."
+      ],
+      "excerpt": "Experience is part of it, knowledge of what we're, he's been in the system for three years.",
+      "quote": "Experience is part of it, knowledge of what we're, he's been in the system for three years, has more experience, and then the defensive piece. I would say all those, those were the factors. Obviously I was struggling, you got to look elsewhere.",
+      "verbatim_original_language": "",
+      "start_seconds": 80,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson explains the decision to increase Craig Porter Jr.'s role, citing his three years of experience in the system and his defensive contributions as the primary factors.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Craig Porter Jr."
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson explains the factors behind his decision to increase Craig Porter Jr.'s role in the rotation.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:52",
+      "summary_phrase": "Craig Porter Jr.'s performance and spirit in G League games",
+      "names_mentioned": [
+        "Craig Porter Jr."
+      ],
+      "excerpt": "I asked our development guys about him and I said, how's he doing in the stay-ready games?",
+      "quote": "I asked our development guys about him and I said, how's he doing in the stay-ready games? They said he was playing well, but his spirit was great. Sometimes in those games, you're not playing, your enthusiasm for them isn't top, but he was locked in. So that helps me with my decision-making. If you're 50/50 on something, you get the feedback from the assistants and that kind of turned the table there.",
+      "verbatim_original_language": "",
+      "start_seconds": 112,
+      "end_seconds": 140,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Kenny Atkinson reveals that Craig Porter Jr.'s positive attitude during G League stay-ready games was a deciding factor in giving him more minutes. Atkinson says his spirit was great even when he was not playing.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Craig Porter Jr."
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson describes how feedback on Craig Porter Jr.'s attitude in development games influenced his decision to play him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:16",
+      "summary_phrase": "Addressing the team's recent free throw shooting struggles",
+      "names_mentioned": [],
+      "excerpt": "We're trying everything. I think we're 24th in free throw shooting and we're getting to the line a lot.",
+      "quote": "We're trying everything. I think we're 24th in free throw shooting and we're getting to the line a lot, which is great. But you're right, we got to do a better job making free throws.",
+      "verbatim_original_language": "",
+      "start_seconds": 196,
+      "end_seconds": 209,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "The Cavs are struggling at the free throw line, ranking 24th in the league. Kenny Atkinson admits they are trying everything to improve, saying we got to do a better job making free throws.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson addresses the team's ongoing struggles with free throw shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:54",
+      "summary_phrase": "Can this comeback win help the team overcome their slump?",
+      "names_mentioned": [
+        "Jaren Jackson"
+      ],
+      "excerpt": "I hope so, because I don't think we played great, and I think we've played some good games previously.",
+      "quote": "I hope so, because I don't think we played great, and I think we've played some good games previously and didn't get over the hump. So it's funny how this works out, and so hopefully mentally this gives us a boost, like didn't play great but still got the W against a team that is getting healthy and obviously Jaren Jackson back. So hopefully this gets us on a little bit of a groove right here.",
+      "verbatim_original_language": "",
+      "start_seconds": 234,
+      "end_seconds": 263,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson hopes this comeback win against the Jazz provides a mental boost for the Cavs. He admits they did not play great but values the win against a team that is getting healthy.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaren Jackson Jr."
+        ],
+        "teams": [
+          "CLE",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson reflects on the win against the Jazz and hopes it provides a mental boost for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "04:34",
+      "summary_phrase": "The challenge of Utah's size and rebounding",
+      "names_mentioned": [],
+      "excerpt": "17 offensive rebounds, I looked at it and I said, well, man, 17, that's a lot.",
+      "quote": "17 offensive rebounds, I looked at it and I said, well, man, 17, that's a lot. And then I'm like, wait a second, they played two bigs most of the game, and it's kind of the Houston, the Rockets, you put two bigs out there and you just try to pound the team on the boards. So, we got to do a better job of rebounding. Just, that would have been probably the key factor if you lose this game.",
+      "verbatim_original_language": "",
+      "start_seconds": 274,
+      "end_seconds": 305,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson points to the 17 offensive rebounds allowed to Utah as a major concern. He notes that the Jazz playing two bigs made it difficult to control the boards, saying we got to do a better job of rebounding.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "UTA"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson discusses the challenge posed by the Jazz's size and rebounding ability during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "G8CEHddTYJg",
+  "url": "https://www.youtube.com/watch?v=G8CEHddTYJg",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-21T02:04:53Z",
+  "duration_seconds": 308,
+  "processed_at": "2026-12-21T07:23:41Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

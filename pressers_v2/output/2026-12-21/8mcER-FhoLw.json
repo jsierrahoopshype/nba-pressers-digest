@@ -1,0 +1,188 @@
+{
+  "video_title": "Coach Daigneault on Team Win | Postgame Media | December 20, 2026",
+  "speakers_seen": [
+    "Mark Daigneault"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mark Daigneault",
+      "timestamp": "00:08",
+      "summary_phrase": "Thunder's balanced offensive execution and defensive pressure",
+      "names_mentioned": [],
+      "excerpt": "the guys did a really good job down the stretch executing on both ends of the floor",
+      "quote": "We came out of halftime with pretty good approach and we were able to extend the lead deep into the third. The guys did a really good job down the stretch executing on both ends of the floor, handling their pressure on offense. It was a good win.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 26,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Mark Daigneault on the Thunder win: We came out of halftime with a pretty good approach and were able to extend the lead. The guys did a really good job down the stretch executing on both ends of the floor.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault discusses the team's offensive and defensive performance following a win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mark Daigneault",
+      "timestamp": "00:37",
+      "summary_phrase": "Thunder's consistent offensive production and defensive focus",
+      "names_mentioned": [],
+      "excerpt": "our offense has been pretty good. It's been the defensive end of the floor that's been the barometer",
+      "quote": "We've been pretty good on offense for a while now. I've said that continuously. If you look at our metrics, look at the shots we're generating, our offense has been pretty good. It's been the defensive end of the floor that's been the barometer of whether or not we're successful. We were pretty good in the first half, not a great start to the third, but then we got them back under control at the end of the third and did a good job down the stretch.",
+      "text_blocks": [],
+      "start_seconds": 37,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mark Daigneault says the Thunder offense has been consistent for a while now, but the defensive end of the floor remains the true barometer of whether or not the team is successful.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault evaluates the team's offensive consistency and defensive focus throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mark Daigneault",
+      "timestamp": "01:18",
+      "summary_phrase": "Thunder's team-wide offensive execution and floor spacing",
+      "names_mentioned": [
+        "Shai"
+      ],
+      "excerpt": "we moved it ahead of them, which you have to do against an aggressive defense like that",
+      "quote": "We made the right plays all night from the jump. We moved it ahead of them, which you have to do against an aggressive defense like that. Shai got it out of double teams well, guys played out of advantages, and we got a stable floor game from pretty much everybody. Everybody played with really good intentions tonight and we generated the best shot we could, so it's very encouraging offensively.",
+      "text_blocks": [],
+      "start_seconds": 78,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Daigneault praised the team for moving the ball against an aggressive defense: Shai got it out of double teams well and guys played out of advantages to generate the best shot we could.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mark Daigneault praises the team's ball movement and Shai Gilgeous-Alexander's ability to handle double teams.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mark Daigneault",
+      "timestamp": "01:51",
+      "summary_phrase": "Leadership and performance of veteran players",
+      "names_mentioned": [
+        "Shai",
+        "Alexander Walker",
+        "K-Rich"
+      ],
+      "excerpt": "he and Hart and Shai, these are our most experienced players in the game tonight",
+      "quote": "He and Hart and Shai, these are our most experienced players in the game tonight and I thought they played like it. They were outstanding all three of them inside of their games. Shai did his thing, Hart was great on the glass and on the interior, and then K-Rich did a really good job on Alexander Walker and really competed tonight and brought an edge to us. Those three guys set a great tone for us, great leadership.",
+      "text_blocks": [],
+      "start_seconds": 111,
+      "end_seconds": 141,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Daigneault on the leadership of his veterans: I thought Shai, Hart, and K-Rich were outstanding tonight. They set a great tone for us and brought an edge to the game.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Josh Hart",
+          "Shai Gilgeous-Alexander",
+          "Nickeil Alexander-Walker"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mark Daigneault highlights the leadership and performance of veteran players during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mark Daigneault",
+      "timestamp": "02:26",
+      "summary_phrase": "Nick's defensive impact and bench contributions",
+      "names_mentioned": [
+        "Nick",
+        "Alexander Walker",
+        "Hope",
+        "Brooks",
+        "Josh",
+        "Die"
+      ],
+      "excerpt": "tonight was one of his best games, especially defensively",
+      "quote": "Tonight was one of his best games, especially defensively. He did a really good job on Alexander Walker, who is a tough cover because he moves around really well. I thought Nick's athleticism was able to help us there on that matchup. We get good stuff from the whole bench tonight. I thought Hope didn't shoot it great, but he got to good spots on the floor and he's just going to continue to figure it out. Brooks and Josh gave us good lifts there and a Die had a better second half than first half. We needed everybody tonight, everybody contributed to a good team win.",
+      "text_blocks": [],
+      "start_seconds": 146,
+      "end_seconds": 186,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Daigneault highlighted Nick's defensive impact on Alexander Walker: Tonight was one of his best games. We needed everybody tonight and everybody contributed to a good team win.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nickeil Alexander-Walker"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mark Daigneault praises a specific player's defensive effort against Nickeil Alexander-Walker and notes contributions from the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "8mcER-FhoLw",
+  "url": "https://www.youtube.com/watch?v=8mcER-FhoLw",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-21T03:10:08Z",
+  "duration_seconds": 186,
+  "processed_at": "2026-12-21T07:23:14Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

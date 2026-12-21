@@ -1,0 +1,185 @@
+{
+  "video_title": "Taylor Jenkins Postgame Press Conference | 12.20.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:17",
+      "summary_phrase": "Taylor Jenkins on the team's defensive struggles against Stephen Curry",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "Curry is a heck of a player, give him a lot of credit.",
+      "quote": "Curry is a heck of a player, give him a lot of credit. I thought there were shots that were going to be really hard to take away and then there were other times we didn't execute what we were supposed to do on the defensive side. I thought our rhythm of the offense dissipated in the third quarter too. Energy wasn't there on the offensive side. They found some counters. Lenonberg had a great run there, but we didn't really execute with the level of force, physicality, taking away certain angles from him.",
+      "text_blocks": [],
+      "start_seconds": 17,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says the team failed to execute defensively against Stephen Curry and lost their offensive rhythm in the third quarter. He noted the team lacked the necessary force and physicality to take away angles from Curry.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "MIL",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the team's defensive execution and struggles against Stephen Curry following a loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:11",
+      "summary_phrase": "Taylor Jenkins on Stephen Curry's fourth-quarter performance",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "He's a heck of a player, clutch player.",
+      "quote": "He's a heck of a player, clutch player. They dialed some great stuff for him. He made some unbelievable plays too. We could have done some better things in one-on-ones. I thought when we were a little bit more aggressive on him, he did a good job getting off the ball and other guys made some plays and they got some second-chance opportunities, which really hurts. 20 second-chance points. They scored in the paint. I think they almost shot 50 threes, but the 54 paint points really hurt us and a lot of those and-ones.",
+      "text_blocks": [],
+      "start_seconds": 71,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins points to 54 paint points and 20 second-chance points as the primary reasons for the loss to the Warriors. He noted that while Curry made tough shots, the team struggled with one-on-one defense and rebounding.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "MIL",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins analyzes the defensive challenges posed by Stephen Curry and the team's failure to limit second-chance points.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:53",
+      "summary_phrase": "Taylor Jenkins on Gary's energy and professionalism",
+      "names_mentioned": [
+        "Gary"
+      ],
+      "excerpt": "His professionalism has been amazing.",
+      "quote": "Play with great energy, spirit. Give that guy a lot of credit, everything that's transpired. I said his professionalism has been amazing. Obviously with some guys out, went to him. I thought he did some good things last game too. The shot-making is one thing, but just played the right way. Played how we want to play, ball movement, body movement, playing off of offensive rebounds, scrapping on the defensive side, creating a 50-50 for us when we were struggling on the boards. He just had a great approach, he's been staying ready, and this is a product of it. Credit to him.",
+      "text_blocks": [],
+      "start_seconds": 113,
+      "end_seconds": 153,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins praised Gary for his professionalism and energy after being called upon due to injuries. Jenkins noted that Gary has stayed ready and played the right way with ball movement and effort on the boards.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Gary"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Taylor Jenkins praises Gary for his professionalism and energy after being inserted into the rotation due to teammate absences.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "03:07",
+      "summary_phrase": "Taylor Jenkins on Ryan's offensive development",
+      "names_mentioned": [
+        "Ryan"
+      ],
+      "excerpt": "Ryan is really coming into his own these last couple of weeks offensively.",
+      "quote": "Ryan is really coming into his own these last couple of weeks offensively, specifically after kind of a tough start to the season. I think just him finding his rhythm, finding his feel. Obviously his role has changed early in the season. Still making his mark on the defensive side. I love the urgency he's trying to play with there. And then offensively, just playing within. He had a heck of a first half, just playing off the ball, playing with the ball, racking up a number of assists, getting rebounds, steals, just filling up the stat line, impactful plays. But I think he's just finding his rhythm in our offense.",
+      "text_blocks": [],
+      "start_seconds": 187,
+      "end_seconds": 230,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins says Ryan is finding his rhythm offensively after a tough start to the season. Jenkins highlighted Ryan's ability to fill up the stat line with assists and steals while maintaining urgency on the defensive end.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ryan"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the recent offensive development and rhythm found by Ryan after a difficult start to the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "03:59",
+      "summary_phrase": "Taylor Jenkins on the growth of the starting lineup",
+      "names_mentioned": [
+        "Calel"
+      ],
+      "excerpt": "It's awesome seeing him in the starting lineup.",
+      "quote": "It's awesome seeing him in the starting lineup. His rim presence, we're going to continue to challenge him to do more. I just say continue to activate more, have a presence, have a presence. That's the word I'm using with him. It's in our screen and roll game. I think he can even do more on the defensive rebound and offensive rebound. I'm always going to ask more out of him. He's not going to block every shot, but can he continue to alter there? There's great moments and there's also moments of, hey, you got to be better in this situation. He's receptive, he's super coachable. He understands the impact he can make.",
+      "text_blocks": [],
+      "start_seconds": 239,
+      "end_seconds": 283,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins is challenging his starting center to have a greater presence in the screen and roll game and on the glass. Jenkins called the player super coachable and emphasized the need for him to continue altering shots at the rim.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Taylor Jenkins discusses the performance and growth of a player recently moved into the starting lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "i-5Agt4MT_I",
+  "url": "https://www.youtube.com/watch?v=i-5Agt4MT_I",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-21T04:31:15Z",
+  "duration_seconds": 292,
+  "processed_at": "2026-12-21T07:22:27Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,265 @@
+{
+  "video_title": "Shai Gilgeous-Alexander on Balanced Game | Postgame Media | December 20, 2026",
+  "speakers_seen": [
+    "Shai Gilgeous-Alexander",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "00:13",
+      "summary_phrase": "Shai Gilgeous-Alexander on the Thunder's balanced team performance",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "We played a really balanced game. We just rolled with the punches.",
+      "quote": "We played a really balanced game. We just rolled with the punches. Obviously, the last game wasn't ideal, and the situation with AJ is obviously not ideal, but there is no time to pout, no time to make excuses. At the end of the day, we are all NBA players. We are all here for a reason, and we have to go out there and do our job every night. I think we did a really good job of that. Throughout their runs and shot-making, we stayed the course and stayed present.",
+      "text_blocks": [],
+      "start_seconds": 13,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on the Thunder's mindset after recent struggles: There is no time to pout and no time to make excuses. We are all NBA players and we have to go out there and do our job every night.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander discusses the team's performance and mindset following recent challenges and injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified reporter",
+        "Shai Gilgeous-Alexander"
+      ],
+      "timestamp": "00:53",
+      "summary_phrase": "Shai Gilgeous-Alexander on the team's ball movement and trust",
+      "names_mentioned": [],
+      "excerpt": "It is always a fun playing like that when everyone touches it, everyone is moving.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Through that, it seemed like there is so much trust. I mean, some really pretty ball movement plays. What is it like when you are getting that action and all those hockey assists and that kind of thing?"
+        },
+        {
+          "speaker": "Shai Gilgeous-Alexander",
+          "text": "It was good, it was fun. It is always a fun playing like that when everyone touches it, everyone is moving and firing on all cylinders. As a group, we have to continue to get better. Obviously, the situation we are in is not what we thought it would be, but it is what it is and we have to use it to get better."
+        }
+      ],
+      "start_seconds": 53,
+      "end_seconds": 93,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on the team's ball movement: It is always fun playing like that when everyone touches it and everyone is moving and firing on all cylinders.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander reflects on the team's ball movement and the importance of maintaining trust during difficult stretches.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "01:26",
+      "summary_phrase": "Shai Gilgeous-Alexander on maintaining confidence despite recent struggles",
+      "names_mentioned": [],
+      "excerpt": "I have obviously been terrible as of late, and now more than ever, it matters the most.",
+      "quote": "I have obviously been terrible as of late, and now more than ever, it matters the most, you know what I mean? Just with the guys down. So remaining confident, remaining true to who I am, and the same way this team needs to be resilient, the same thing for me mentally and just keep playing and trusting the work and use every opportunity to get better. That is all we can do.",
+      "text_blocks": [],
+      "start_seconds": 86,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Shai Gilgeous-Alexander admits he has been terrible as of late: I have obviously been terrible as of late, and now more than ever, it matters the most. Remaining confident and trusting the work is all we can do.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander addresses his recent individual performance and the need to remain confident while teammates are sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Unidentified speaker",
+      "speakers": [
+        "Unidentified speaker",
+        "Shai Gilgeous-Alexander"
+      ],
+      "timestamp": "02:02",
+      "summary_phrase": "Shai Gilgeous-Alexander on defending against tough opponents",
+      "names_mentioned": [
+        "Nikil",
+        "Lou"
+      ],
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Were you smiling inside when you scored over Nikil? You had the dunk and then next time you had Lou on you, you drive by him and you get another dunk, those back-to-back possessions."
+        },
+        {
+          "speaker": "Shai Gilgeous-Alexander",
+          "text": "No, I was not smiling. Those guys are really good defenders and maybe worked tonight, so hats off to them."
+        }
+      ],
+      "start_seconds": 122,
+      "end_seconds": 143,
+      "speaker_confidence": "inferred",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Shai Gilgeous-Alexander on scoring over Nickeil Alexander-Walker and Lu Dort: I was not smiling. Those guys are really good defenders and they worked tonight, so hats off to them.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nickeil Alexander-Walker",
+          "Luguentz Dort"
+        ],
+        "teams": [
+          "OKC",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander responds to a question about his mindset while scoring against defenders Nickeil Alexander-Walker and Luguentz Dort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "02:21",
+      "summary_phrase": "Shai Gilgeous-Alexander on Ben's late-game three-pointer",
+      "names_mentioned": [
+        "Ben"
+      ],
+      "excerpt": "It was a big shot. He is coming into his own.",
+      "quote": "It was a big shot. He is coming into his own. Attaboy, Ben.",
+      "text_blocks": [],
+      "start_seconds": 141,
+      "end_seconds": 146,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Shai Gilgeous-Alexander on Ben's late game three pointer: It was a big shot. He is coming into his own. Attaboy, Ben.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ben"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander praises his teammate Ben for hitting a significant late-game three-pointer.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "02:35",
+      "summary_phrase": "Shai Gilgeous-Alexander on Lou Dort's development in Oklahoma City",
+      "names_mentioned": [
+        "Lou Dort",
+        "Shai",
+        "Dennis Schroder",
+        "Chris Paul"
+      ],
+      "excerpt": "He really had to sculpt his game. Lou before OKC was like a scorer and a slasher.",
+      "quote": "He really had to sculpt his game. Lou before OKC was like a scorer and a slasher. He was very dynamic. He was a big-time scorer, and I think for what that team needed, he changed his game on a dime and catapulted his career. Obviously, his where he is today because of it. He is a champion because of it. That is the hardest thing as a player, to throw everything out you have been comfortable doing and kind of figure out a new niche, especially on this type of level against this type of talent. It is the hardest thing to do, and he did it at a really high level, so hats off to Lou.",
+      "text_blocks": [],
+      "start_seconds": 155,
+      "end_seconds": 200,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Shai Gilgeous-Alexander on Lu Dort's evolution: He had to sculpt his game. He changed his game on a dime and catapulted his career. That is the hardest thing as a player, to throw everything out you have been comfortable doing.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luguentz Dort"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander discusses the evolution of Luguentz Dort's playing style and his career development since joining the Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "03:42",
+      "summary_phrase": "Shai Gilgeous-Alexander on Ben's growth and skill set",
+      "names_mentioned": [
+        "Ben"
+      ],
+      "excerpt": "He literally is just a supremely skilled player.",
+      "quote": "He literally is just a supremely skilled player. Ben doesn't have any eye-popping intangibles. Like, he is not a 6'8\" wing with a 7'9\" wingspan who jumps out the gym. He literally is just a really good basketball player, and it has allowed him to, I don't know if you guys know the story, but it has allowed him to really take off and play at every level and the highest level, no matter what. The NBA has been no different. He will continue to get better, and he is proving that and showing that as the season goes on.",
+      "text_blocks": [],
+      "start_seconds": 222,
+      "end_seconds": 260,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Shai Gilgeous-Alexander on Ben's skill set: He does not have any eye-popping intangibles. He literally is just a really good basketball player, and it has allowed him to take off and play at the highest level.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Ben"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander explains why he believes his teammate Ben is a highly skilled player despite lacking elite physical intangibles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "tyaW_AiJKWA",
+  "url": "https://www.youtube.com/watch?v=tyaW_AiJKWA",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-21T03:43:08Z",
+  "duration_seconds": 274,
+  "processed_at": "2026-12-21T07:22:48Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,206 @@
+{
+  "video_title": "Head Coach Jordan Ott Postgame Media Availability | 12-20-26",
+  "speakers_seen": [
+    "Jordan Ott"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:11",
+      "summary_phrase": "Devin Booker's rhythm and shot-making ability in the third quarter",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "That's what he does, tough shot maker on the road against a really good team.",
+      "quote": "It is one of those zones where you are like, how long can we keep this thing going? You almost hope for no quarter break the way he was in such a great rhythm. That's what he does, tough shot maker on the road against a really good team. Your superstar goes and does something like that, that helps energize us going into the fourth.",
+      "text_blocks": [],
+      "start_seconds": 11,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Jordan Ott on Devin Booker's third quarter takeover: It is one of those zones where you almost hope for no quarter break the way he was in such a great rhythm. That is what he does, tough shot maker on the road against a really good team.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Head coach Jordan Ott discusses Devin Booker's performance and rhythm during the third quarter of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Ott",
+      "timestamp": "01:08",
+      "summary_phrase": "Defensive communication and task execution against a top-five offense",
+      "names_mentioned": [
+        "Deandre Ayton"
+      ],
+      "excerpt": "It really tests your communication and your ability to just stay on task for the entire clock.",
+      "quote": "That team is a top-five offense. They have been there all year. They do a great job of moving the ball side to side, ton of pick-and-rolls. It really tests your communication and your ability to just stay on task for the entire clock. I thought we got them late in the clock at times. We did a couple different things there, but great job by our guys. No shootaround today obviously, but to carry out a game plan and those guys to go out there and compete, communicate, that is some of the stuff we have been talking about, just our defensive identity and we found it.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 110,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Jordan Ott says the Suns are finally finding their defensive identity: No shootaround today obviously, but to carry out a game plan and those guys to go out there and compete, communicate, that is some of the stuff we have been talking about.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott praises his team's defensive communication and execution against a high-scoring opponent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Ott",
+      "timestamp": "01:42",
+      "summary_phrase": "Deandre Ayton's demeanor and game management in the fourth quarter",
+      "names_mentioned": [
+        "Deandre Ayton"
+      ],
+      "excerpt": "He is able a lot to save Booker a couple of possessions there.",
+      "quote": "Late game, he gets you into it. He is able a lot to save Booker a couple of possessions there. And then he still has the ability at the end of the clock if we cannot get to the right space, he is able to still go and get to a shot. He is able to get a shot off. I really thought our guard rebounding, I thought man-to-man battling Deandre Ayton down there allows our guards to get some rebounds. He had three, Booker had nine. We have been harping on the rebounding piece and we got that from our guys tonight.",
+      "text_blocks": [],
+      "start_seconds": 102,
+      "end_seconds": 142,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jordan Ott credits Deandre Ayton for his late game management and rebounding effort: He is able a lot to save Booker a couple of possessions there. And then he still has the ability at the end of the clock if we cannot get to the right space.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Deandre Ayton",
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott explains how Deandre Ayton and Devin Booker contributed to the team's rebounding and late-game execution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Ott",
+      "timestamp": "02:54",
+      "summary_phrase": "Defensive identity as the consistent theme for the road trip",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "Just that defense, the defensive we have been searching for at times, I think we found something.",
+      "quote": "Just that defense, the defensive we have been searching for at times, I think we found something. That is where it has got to start for us, and then the rebounding just follows. Can we keep the ball in front of us enough to then get us a chance to rebound by just staying underneath of the offensive player? That shows then we can get out and run and find something in offense. Even though tonight the nights that we really struggle, our defense has to set that tone.",
+      "text_blocks": [],
+      "start_seconds": 174,
+      "end_seconds": 208,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the importance of defensive consistency: Even though tonight the nights that we really struggle, our defense has to set that tone. That is where it has got to start for us, and then the rebounding just follows.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott reflects on the importance of defensive consistency and rebounding as the foundation for the team's offense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:22",
+      "summary_phrase": "Devin Booker's shooting struggles and his ability to bounce back",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "Once he finds his rhythm, we all know that we are in a good space.",
+      "quote": "It does not matter what types of shots he is getting, how they are trying to guard him, how they are trying to hold him at times. Once he finds his rhythm, we all know that it is going to come at some point. We try to get him in different places with the ball, without the ball, off-ball, try to get him into screens, but then once he finds his rhythm, we all know that we are in a good space. He is always making plays, whether he shoots or scores or makes plays, he kind of creates every advantage we get.",
+      "text_blocks": [],
+      "start_seconds": 202,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jordan Ott on Devin Booker's ability to bounce back: It does not matter what types of shots he is getting, how they are trying to guard him, how they are trying to hold him at times. Once he finds his rhythm, we all know we are in a good space.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott discusses the team's efforts to get Devin Booker into a rhythm despite defensive pressure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jordan Ott",
+      "timestamp": "04:14",
+      "summary_phrase": "Adapting to different defensive challenges in the NBA",
+      "names_mentioned": [],
+      "excerpt": "You got to win in the NBA different ways, you know, one night it is up and down.",
+      "quote": "You got to win in the NBA different ways, you know, one night it is up and down, the next night it is defending the entire clock. Some nights they are aggressive in pick-and-rolls, some nights they have a guy on them where we are really going to have to stick screens because their big is back and drop. Every night is different, that is the fun part of the NBA. Every night is a different challenge, different type of puzzle that you got to figure out and our ability just to stay present, what is happening, can we win this possession over and over and over again.",
+      "text_blocks": [],
+      "start_seconds": 254,
+      "end_seconds": 280,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the challenges of the NBA schedule: Every night is a different challenge, different type of puzzle that you got to figure out and our ability just to stay present, can we win this possession over and over and over again.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott talks about the necessity of adapting to different defensive challenges and playing styles in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "H09vcROzSa0",
+  "url": "https://www.youtube.com/watch?v=H09vcROzSa0",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-21T01:23:38Z",
+  "duration_seconds": 280,
+  "processed_at": "2026-12-21T07:23:46Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

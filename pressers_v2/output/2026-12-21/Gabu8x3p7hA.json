@@ -1,0 +1,116 @@
+{
+  "video_title": "Fred VanVleet's Honest Take on the Loss | Rockets Postgame",
+  "speakers_seen": [
+    "Fred VanVleet"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Fred VanVleet",
+      "timestamp": "00:10",
+      "summary_phrase": "Fred VanVleet praises the Raptors' depth and playoff potential",
+      "names_mentioned": [
+        "Kawhi Leonard"
+      ],
+      "excerpt": "That's a playoff team. They got depth, they got a little bit of everything.",
+      "quote": "That's a playoff team. They are losing their mind because Kawhi and Scottie are out. Like that team is good, bro. They got depth, they got a little bit of everything. That's a good team. They were supposed to be a top team this year and they just hit the injury bug, so it's no surprise to us.",
+      "text_blocks": [],
+      "start_seconds": 10,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Fred VanVleet says the Raptors are a playoff team despite their record. That is a good team, bro. They got depth, they got a little bit of everything. They just hit the injury bug.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kawhi Leonard",
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "HOU",
+          "TOR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Fred VanVleet discusses the Toronto Raptors team quality and their current injury situation following the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Fred VanVleet",
+      "timestamp": "00:52",
+      "summary_phrase": "Fred VanVleet on the need for simplicity and consistency",
+      "names_mentioned": [],
+      "excerpt": "Take what the defense gives, take what the game presents, and not force things.",
+      "quote": "Just take what the defense gives, take what the game presents, and not force things and not get out of character. I think we were trying to force the game a lot, and then we found the stretch in the third where we played simple and we went up 16, and then we went right back to, you know, ramming our head against the wall.",
+      "text_blocks": [],
+      "start_seconds": 52,
+      "end_seconds": 77,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Fred VanVleet on the Rockets struggles against Toronto. We were trying to force the game a lot and then we went right back to ramming our head against the wall.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Fred VanVleet reflects on the team's performance and the need for better consistency during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Fred VanVleet",
+      "timestamp": "01:23",
+      "summary_phrase": "Fred VanVleet reflects on returning to Toronto",
+      "names_mentioned": [],
+      "excerpt": "It's a familiar place, a special place. One of the best places to play basketball.",
+      "quote": "It's the same every time. It's love, it's home, it's a familiar place, a special place. You can see the crowd, get into the games, sing the national anthem pre-game. It's just a special place to be, one of the best places to play basketball in the world, and just a blessing and a luxury and a privilege to be able to play here.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Fred VanVleet on returning to Toronto. It is love, it is home, it is a familiar place, a special place. One of the best places to play basketball in the world.",
+      "team": "Houston Rockets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "HOU",
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Fred VanVleet shares his feelings about returning to play in Toronto.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "Gabu8x3p7hA",
+  "url": "https://www.youtube.com/watch?v=Gabu8x3p7hA",
+  "channel_team": "Houston Rockets",
+  "published": "2026-12-21T03:13:08Z",
+  "duration_seconds": 133,
+  "processed_at": "2026-12-21T07:23:05Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

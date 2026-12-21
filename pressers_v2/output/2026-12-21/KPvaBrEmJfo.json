@@ -1,0 +1,59 @@
+{
+  "video_title": "M Joe Mazzulla used a Bible verse to help Mitchell Robinson at FT line | Celtics Postgame Interview",
+  "speakers_seen": [
+    "Mitchell Robinson",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitchell Robinson",
+      "timestamp": "02:36",
+      "summary_phrase": "Joe Mazzulla's Bible verse advice improved Mitchell Robinson's free throw confidence",
+      "names_mentioned": [
+        "Joe Mazzulla"
+      ],
+      "excerpt": "Joe taught me a proverb, 28:1, bold as a lion. That changed my whole mindset.",
+      "quote": "Really just a confidence thing. Talking to Joe, he taught me a proverb, 28:1, bold as a lion. That changed my whole mindset of going to the line. Now I feel way more confident and stuff like that. So shout out to him.",
+      "text_blocks": [],
+      "start_seconds": 156,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 7,
+      "social_post": "Mitchell Robinson says Joe Mazzulla helped his free throw confidence by sharing a Bible verse with him. Robinson says the proverb bold as a lion changed his entire mindset at the line.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Mazzulla"
+        ],
+        "teams": [
+          "BOS",
+          "NYK"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitchell Robinson discusses how Celtics head coach Joe Mazzulla offered him a Bible verse to help improve his confidence at the free throw line.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "KPvaBrEmJfo",
+  "url": "https://www.youtube.com/watch?v=KPvaBrEmJfo",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-21T04:49:38Z",
+  "duration_seconds": 190,
+  "processed_at": "2026-12-21T07:22:12Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

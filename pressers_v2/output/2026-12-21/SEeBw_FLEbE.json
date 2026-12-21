@@ -1,0 +1,210 @@
+{
+  "video_title": "Ryan Rollins Postgame Media Availability | 12.20.26",
+  "speakers_seen": [
+    "Ryan Rollins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ryan Rollins",
+      "timestamp": "00:15",
+      "summary_phrase": "Ryan Rollins on the Bucks' offensive execution and transition defense",
+      "names_mentioned": [],
+      "excerpt": "I think we had a good stint, we were getting good looks, we were missing them",
+      "quote": "I think we had a good stint, we were getting good looks, we were missing them and then they got in transition again. Steph got some good looks, some easy ones. The Yak got some easy ones. I think that's what shifted the game and then fourth quarter beginning, then Steph got to the free throw line, got some easy ones and then the tough ones started to fall in. So I think just our misses, converting to their makes, I think that was a big part of it.",
+      "text_blocks": [],
+      "start_seconds": 15,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ryan Rollins breaks down the defensive lapses that allowed the Warriors to pull away, noting that missed shots leading to transition opportunities for Steph Curry shifted the momentum of the game.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "MIL",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins discusses the Milwaukee Bucks' defensive struggles against Stephen Curry and the Golden State Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ryan Rollins",
+      "timestamp": "00:41",
+      "summary_phrase": "Ryan Rollins on the challenge of defending Stephen Curry",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "I think the best thing to do is just not let him get any easy ones",
+      "quote": "I mean he is Steph Curry, so he has made a lot of daggers in his career and will continue to do so. So I think the best thing to do is just not let him get any easy ones to start to begin with, so he doesn't get rhythm, because once he gets rolling, there is only so much you can do.",
+      "text_blocks": [],
+      "start_seconds": 41,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Ryan Rollins on the challenge of guarding Steph Curry: The goal is to prevent him from getting easy looks early because once he gets rolling there is only so much you can do.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "MIL",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins explains the difficulty of defending Stephen Curry once he finds his rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ryan Rollins",
+      "timestamp": "01:10",
+      "summary_phrase": "Ryan Rollins praises Gary Trent Jr.'s energy and performance",
+      "names_mentioned": [
+        "Gary Trent Jr."
+      ],
+      "excerpt": "He was great, bringing a lot of energy, knocking down a lot of big shots",
+      "quote": "He was great, bringing a lot of energy, knocking down a lot of big shots. He played great, had a chip on his shoulder.",
+      "text_blocks": [],
+      "start_seconds": 70,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Ryan Rollins praised Gary Trent Jr for his energy and performance tonight, noting that he played with a chip on his shoulder and hit some big shots for the team.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Gary Trent Jr."
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ryan Rollins praises the energy and performance of his teammate Gary Trent Jr. following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ryan Rollins",
+      "timestamp": "01:20",
+      "summary_phrase": "Ryan Rollins on maintaining focus amid internal team stories",
+      "names_mentioned": [],
+      "excerpt": "For the team aspect, we are just worried about the basketball part of it",
+      "quote": "It has been what it is, man. I mean what has happened is what happened. I think for the team aspect, we are just worried about the basketball part of it, things that we can control. Just coming out here trying to put a full 48 together.",
+      "text_blocks": [],
+      "start_seconds": 80,
+      "end_seconds": 98,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ryan Rollins addressed the recent internal team stories, stating that the group is focused on the basketball side of things and trying to control what they can to put a full 48 minutes together.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins comments on the team's ability to maintain focus on basketball despite recent internal team stories.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ryan Rollins",
+      "timestamp": "01:43",
+      "summary_phrase": "Ryan Rollins on Taylor Jenkins' message to the team",
+      "names_mentioned": [
+        "Taylor Jenkins",
+        "Stephen Curry"
+      ],
+      "excerpt": "Just focusing on the game plan that was ahead of us",
+      "quote": "Just focusing on the game plan that was ahead of us. I mean we knew we had Steph Curry that was playing and their team. So we were just focusing on the game plan and you know, focusing on getting better and not worrying about everything that was happening in the past couple days. Just building forward and you know, taking a step forward in the right direction and what we need to do to become a good organization.",
+      "text_blocks": [],
+      "start_seconds": 103,
+      "end_seconds": 133,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ryan Rollins says the team is focused on building forward and following the game plan rather than worrying about everything that has happened over the past couple of days.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Taylor Jenkins",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "MIL",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins describes the message from head coach Taylor Jenkins regarding the team's focus on the game plan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ryan Rollins",
+      "timestamp": "02:17",
+      "summary_phrase": "Ryan Rollins on finding consistency and rhythm this season",
+      "names_mentioned": [],
+      "excerpt": "It has been ups and downs, variable accounts and variable situations and ways",
+      "quote": "It has been ups and downs, variable accounts and variable situations and ways, I would say. But I think it is just staying steady through those and you know, when an opportunity comes, whatever opportunity may present itself, just making the most of the opportunity, staying sharp and consistent in my work and trusting that.",
+      "text_blocks": [],
+      "start_seconds": 137,
+      "end_seconds": 158,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ryan Rollins on his season so far: It has been ups and downs, but the key is staying steady, staying sharp in my work, and making the most of every opportunity that presents itself.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ryan Rollins reflects on his personal approach to maintaining consistency and readiness throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "SEeBw_FLEbE",
+  "url": "https://www.youtube.com/watch?v=SEeBw_FLEbE",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-21T04:32:36Z",
+  "duration_seconds": 168,
+  "processed_at": "2026-12-21T07:22:21Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

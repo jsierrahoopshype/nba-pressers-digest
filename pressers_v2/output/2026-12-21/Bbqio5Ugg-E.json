@@ -1,0 +1,111 @@
+{
+  "video_title": "Bennett Stirtz on Ball Movement and Big Shots | Postgame Media | December 20, 2026",
+  "speakers_seen": [
+    "Bennett Stirtz"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "00:06",
+      "summary_phrase": "Bennett Stirtz on the team's ball movement and unselfish play",
+      "names_mentioned": [],
+      "excerpt": "It's just guys wanting to win and our coaches putting us in the best spot possible.",
+      "quote": "I think it was just our ball movement. It was pretty tonight. Even when I'm on the court, seeing the ball move, I was like, yeah, that's good basketball right there. Unselfish play, no egos on the team, and it's just guys wanting to win and our coaches putting us in the best spot possible. It's a credit to everyone. It's a group win.",
+      "verbatim_original_language": "",
+      "start_seconds": 6,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bennett Stirtz on the Thunder offense tonight: It was pretty. Seeing the ball move, I was like, yeah, that is good basketball right there. Unselfish play, no egos on the team.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Bennett Stirtz discusses the team's offensive performance and ball movement following a postgame win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "00:42",
+      "summary_phrase": "Bennett Stirtz on Shai Gilgeous-Alexander's leadership and consistency",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "He's just blessed to play basketball and you see that and it gives you confidence too.",
+      "quote": "He's just a joyful guy. He was 5-of-21 last game, I think, and you would have thought he had 50 points the way he was acting after the game. He's just blessed to play basketball and you see that and it gives you confidence too. He's just a great leader.",
+      "verbatim_original_language": "",
+      "start_seconds": 42,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 8,
+      "social_post": "Bennett Stirtz on Shai Gilgeous-Alexander: He was 5 of 21 last game and you would have thought he had 50 points the way he was acting. He is just a joyful guy and it gives you confidence.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bennett Stirtz praises Shai Gilgeous-Alexander for his leadership and consistent attitude regardless of his shooting performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bennett Stirtz",
+      "timestamp": "01:13",
+      "summary_phrase": "Bennett Stirtz on the team's defensive effort and rebounding",
+      "names_mentioned": [],
+      "excerpt": "I think we were contesting the three better. We were rebounding better.",
+      "quote": "I think we were contesting the three better. We were rebounding better. I almost fouled out, so we got to work on that, but other than that, it was great team defense.",
+      "verbatim_original_language": "",
+      "start_seconds": 73,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Bennett Stirtz on the defensive effort: I think we were contesting the three better. We were rebounding better. I almost fouled out, so we got to work on that, but other than that, it was great team defense.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Bennett Stirtz reflects on the team's defensive improvements and rebounding efforts during the postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "Bbqio5Ugg-E",
+  "url": "https://www.youtube.com/watch?v=Bbqio5Ugg-E",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-21T03:12:01Z",
+  "duration_seconds": 116,
+  "processed_at": "2026-12-21T07:23:04Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

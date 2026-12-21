@@ -1,0 +1,189 @@
+{
+  "video_title": "Jayson Tatum PRAISES Paul George: \"I Can't Say Enough\" | Celtics vs Pistons Postgame",
+  "speakers_seen": [
+    "Jayson Tatum"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jayson Tatum",
+      "timestamp": "00:23",
+      "summary_phrase": "Jayson Tatum on the Celtics' recent struggles and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "I've been on record just saying that it just brought us closer together.",
+      "quote": "Two things can be true. It was frustrating, it was tough, but we weren't as far off as it may have seemed. A few possessions here and there each game. A lot of those games we lost by one, one or two. So most of them were closed games and again, I've been on record just saying that it just brought us closer together. It made us, made us tougher, made us believe in each other even more. And being on the other side of it, there's a lot we learned from it and it was valuable to go through that at that point of the season.",
+      "text_blocks": [],
+      "start_seconds": 23,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jayson Tatum says the Celtics recent struggles actually brought the team closer together and made them tougher as a group.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jayson Tatum discusses how the Celtics overcame early season struggles and grew closer as a team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jayson Tatum",
+      "timestamp": "01:38",
+      "summary_phrase": "Jayson Tatum on the defensive challenges presented by the Detroit Pistons",
+      "names_mentioned": [],
+      "excerpt": "Detroit is a great defensive team. They got a bunch of different guys.",
+      "quote": "Every team presents different challenges. Detroit is a great defensive team. They got a bunch of different guys, the way they pressured full court and make things tough for you. It's just the best you can. I know everything is heightened and exaggerated in the fourth quarter, but try to simplify it, try to slow down, maybe find a matchup you want, find a spacing you want, get to something that you like. They take it away, there's another answer. If they help, if they double, we got a team full of great shooters, make the right read.",
+      "text_blocks": [],
+      "start_seconds": 98,
+      "end_seconds": 136,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Jayson Tatum on facing the Pistons defense: You have to try to simplify things in the fourth quarter and find the right spacing.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Jayson Tatum explains the defensive challenges posed by the Detroit Pistons during their game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jayson Tatum",
+      "timestamp": "03:13",
+      "summary_phrase": "Jayson Tatum on Joe Mazzulla's coaching style and player management",
+      "names_mentioned": [
+        "Joe Mazzulla"
+      ],
+      "excerpt": "The level of awareness that Joe has of our group, I mean, I got a brother and sister.",
+      "quote": "I think it's great. I think just the level of awareness that Joe has of our group, I mean, I got a brother and sister, but I grew up, we all got different moms, so I grew up an only child. I would equate it to if you had 15 brothers. Everybody got different personalities, everybody has different backgrounds, we all respond differently. So yeah, it would be impossible to talk and coach everybody the exact same. If, which he is obviously a great coach, you want to be a great coach, I think that's part of the process is understanding each player. And I think Joe does a great job, whether it's in the off season, whether it's day-to-day conversations, just getting to know guys, what they're interested in, what they like, what they dislike, what gets them going, what doesn't, and taking all that knowledge in in critical moments throughout the season to know when to yell at somebody, when to give them a hug, when to encourage them.",
+      "text_blocks": [],
+      "start_seconds": 193,
+      "end_seconds": 259,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jayson Tatum on Joe Mazzulla: Coaching this team is like managing 15 brothers with different personalities. You have to know when to yell and when to give them a hug.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Joe Mazzulla"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Jayson Tatum discusses how head coach Joe Mazzulla manages different player personalities and individual needs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jayson Tatum",
+      "timestamp": "05:04",
+      "summary_phrase": "Jayson Tatum on Kristaps Porzingis's integration and impact on the Celtics",
+      "names_mentioned": [
+        "Kristaps Porzingis",
+        "Jrue Holiday",
+        "Derrick White"
+      ],
+      "excerpt": "He's really just been on the same page with myself, with Jrue, with D White.",
+      "quote": "It's been great. And things take time, right? He was with another team for eight, seven, eight years or whatever the case was, and he had a specific role. And coming to our team where we need him much more involved and a lot more movement and pace, it wasn't going to happen overnight. And I think since he was sick or in things like that and since he's come back, he's just been in much better shape. He's really just been on the same page with myself, with Jrue, with D White. His confidence I've seen has been much higher than the beginning of the season. And the way he's been playing, it's just unlocked a different level for our team, what he brings physically. Obviously, us trusting him at the free throw line, he's gotten in much better shape. All those things, and he's very accountable. Mitch would be the first person to tell you, practice or throughout the game, he always like, yo, if I'm not doing something, let me know. If I need to be better, tell me. So he wants to be special, he wants to be that for us.",
+      "text_blocks": [],
+      "start_seconds": 304,
+      "end_seconds": 379,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jayson Tatum says Kristaps Porzingis has unlocked a different level for the Celtics and has been much more accountable as he gets into better shape.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kristaps Porzingis",
+          "Jrue Holiday",
+          "Derrick White"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jayson Tatum reflects on Kristaps Porzingis's integration into the team and his improved performance since returning from illness.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jayson Tatum",
+      "timestamp": "07:11",
+      "summary_phrase": "Jayson Tatum on Kristaps Porzingis's leadership and influence on the team",
+      "names_mentioned": [
+        "Kristaps Porzingis"
+      ],
+      "excerpt": "I can't say enough special things about PG and what he's brought to this team.",
+      "quote": "I can't say enough special things about PG and what he's brought to this team. And like you said, somebody that 17 years, I think in this league and has accomplished so much. A lot of guys like myself really grew up watching him. So it really does, it means a lot to me to share the floor with him, just because like I said, I remember being 16, 17 years old and watching his film and things like that and just learning from him. So his leadership, his willingness to be open to trying different things from the first day, and for myself and all of us, really pushing him to, and obviously he's naturally wants to make everything be seamless and wants to fit in, but from day one, we all told him like we need you to be PG.",
+      "text_blocks": [],
+      "start_seconds": 431,
+      "end_seconds": 486,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Jayson Tatum on Paul George: I cannot say enough special things about him. I grew up watching his film when I was 16 and it means a lot to share the floor with him now.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Paul George"
+        ],
+        "teams": [
+          "BOS",
+          "PHI"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jayson Tatum praises Paul George's leadership and influence, noting that he grew up watching him play.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "AJFGz12j8eU",
+  "url": "https://www.youtube.com/watch?v=AJFGz12j8eU",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-21T05:16:56Z",
+  "duration_seconds": 617,
+  "processed_at": "2026-12-21T07:22:05Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

@@ -1,0 +1,274 @@
+{
+  "video_title": "Paul George Provides Knee UPDATE and Reacts to 30 Point Performance | Celtics vs Pistons Postgame",
+  "speakers_seen": [
+    "Paul George"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Paul George",
+      "timestamp": "00:02",
+      "summary_phrase": "Paul George on finding rhythm and trusting the team's system",
+      "names_mentioned": [],
+      "excerpt": "I'm slowly starting to get rhythm and timing and grooving and trusting the system, the process.",
+      "quote": "I just got off to a great start. I think just continue to put the work in. I'm slowly starting to get rhythm and timing and grooving and trusting the system, the process that's got me here to play some good basketball lately.",
+      "text_blocks": [],
+      "start_seconds": 2,
+      "end_seconds": 19,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Paul George says he is slowly starting to get rhythm and timing back as he continues to trust the team system.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Paul George discusses his current rhythm and his commitment to the team's offensive system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Paul George",
+      "timestamp": "00:30",
+      "summary_phrase": "Paul George on his successful on-court pairing with James Harden",
+      "names_mentioned": [
+        "James Harden"
+      ],
+      "excerpt": "He's been phenomenal, he's been the MVP for us and for the league, quite frankly.",
+      "quote": "The pairing has been awesome. As much as I can help him, the team, he's been phenomenal. He's been the MVP for us and for the league, quite frankly. If I can be helpful to him, again, like I've always said, I'm just trying to make this game easy for him and the team. Joe's been on me about shooting a little bit more, so just trying to be aggressive there, but again, just try to make the game easy.",
+      "text_blocks": [],
+      "start_seconds": 30,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Paul George calls James Harden the MVP for both the team and the league and says his goal is to make the game easy for him.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "James Harden"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Paul George praises his on-court chemistry with James Harden and his role in supporting him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Paul George",
+      "timestamp": "01:08",
+      "summary_phrase": "Paul George on keys to closing out games in the clutch",
+      "names_mentioned": [],
+      "excerpt": "Just try to get a stop, defend without fouling, and for us on the offensive end.",
+      "quote": "We just try to get a stop, defend without fouling, and for us on the offensive end just come down and not be stagnant. Don't allow their pressure to get us out of our flow and our rhythm. Find our spots, our spacing, and again, just stay in attack mode at that point.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Paul George on closing out games: We just try to get a stop, defend without fouling, and for us on the offensive end just come down and not be stagnant.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Paul George explains the team's tactical approach to closing out games in clutch situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Paul George",
+      "timestamp": "01:34",
+      "summary_phrase": "Paul George on James Harden's comfort and personality within the system",
+      "names_mentioned": [
+        "James Harden"
+      ],
+      "excerpt": "We all rally behind him, we all trust him, and so I think he kind of understands.",
+      "quote": "He's put the work in and we all rally behind him, we all trust him, and so I think he kind of understands that we're in this with him, good and bad. We trust him, like I said, and so I think it's allowed him to kind of open up and be himself and feel comfortable there because we all think he's a major part of this team. We're committed to him, he's committed to us, and all together we're committed to one another.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Paul George on the team chemistry with James Harden: We all rally behind him, we all trust him, and I think it has allowed him to kind of open up and be himself.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "James Harden"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Paul George describes how the team supports James Harden to help him feel comfortable and confident.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Paul George",
+      "timestamp": "02:21",
+      "summary_phrase": "Paul George on his increased offensive usage and role",
+      "names_mentioned": [],
+      "excerpt": "Just usage, being involved in the offense, being a feature in the offense.",
+      "quote": "I think just usage, being involved in the offense, being a feature in the offense has allowed me to play and play freely and be aggressive. I think that was really just the difference between the last stop and here is just being involved in the offense a little bit more and so found comfort there, and defensively Joe just allowed me to be myself, make plays, be disruptive, and be one of our defensive stoppers.",
+      "text_blocks": [],
+      "start_seconds": 141,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Paul George says being a feature in the offense and having the freedom to be aggressive defensively are the biggest differences in his play lately.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Paul George discusses his increased offensive usage and defensive role under the current coaching staff.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Paul George",
+      "timestamp": "03:15",
+      "summary_phrase": "Paul George on his mindset when finding space for contested shots",
+      "names_mentioned": [
+        "Thompson"
+      ],
+      "excerpt": "I've shown that I can make a shot with a hand in my face.",
+      "quote": "At that point, it's where can I find space because I've shown that I can make a shot with a hand in my face. Now it's just about getting the shot off and you feel good about it regardless of heavily contested or not. When you're in that zone and you find the space that you need and you know you can get any shot off at that point, you just try to stay aggressive and find space where you can free your hands to get a shot up.",
+      "text_blocks": [],
+      "start_seconds": 195,
+      "end_seconds": 229,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Paul George on his shooting mindset: I have shown that I can make a shot with a hand in my face. Now it is just about getting the shot off and you feel good about it regardless of heavily contested or not.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Paul George explains his mindset and shot selection when facing heavy defensive pressure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Paul George",
+      "timestamp": "03:51",
+      "summary_phrase": "Paul George provides an update on his knee stiffness",
+      "names_mentioned": [],
+      "excerpt": "It was just a little stiffness. Ironically, it was one of the coldest days in Boston.",
+      "quote": "It was just a little stiffness. Ironically, it was one of the coldest days in Boston, and so I don't know if that played a part into it, but it was just a weird day of just feeling a little stiff, and so sitting absolutely helped. I've been fresh these past two games, but yeah, I haven't felt like that in some time, so hopefully that was just like a one-off thing, but I feel great.",
+      "text_blocks": [],
+      "start_seconds": 231,
+      "end_seconds": 260,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "Paul George provides an update on his knee stiffness, calling it a weird one-off thing caused by the cold weather in Boston: I feel great.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Paul George provides an update on his recent knee stiffness following a game in Boston.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Paul George",
+      "timestamp": "04:30",
+      "summary_phrase": "Paul George on his desire to make the game easier for teammates",
+      "names_mentioned": [
+        "Russell Westbrook",
+        "Kawhi Leonard"
+      ],
+      "excerpt": "Russell was awesome playing in Oklahoma. Russell was how I feel, he was the one wanted to.",
+      "quote": "Once I left, honestly, Oklahoma. Russell was awesome playing in Oklahoma. Russell was how I feel, he was the one wanted to make the game easy for me, and so when I got to LA to play alongside Kawhi, I wanted to make the game easy for him. Obviously I was younger, I was more youthful, more athletic, so I was still in that zone of wanting to be aggressive and be a top performer and scorer, but at the same time, I wanted to make the game easy for him. Here we are now where I have another opportunity to play alongside another superstar wing with the experience of that situation playing alongside Kawhi, so it kind of just aligns with I've been here before, I'm comfortable being the Robin role, and just try to do whatever I can to make the game as easy as possible for him.",
+      "text_blocks": [],
+      "start_seconds": 270,
+      "end_seconds": 328,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Paul George says he is comfortable playing the Robin role alongside superstars: I have been here before, I am comfortable being the Robin role, and just try to do whatever I can to make the game as easy as possible for him.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Russell Westbrook",
+          "Kawhi Leonard",
+          "James Harden"
+        ],
+        "teams": [
+          "BOS",
+          "OKC",
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Paul George reflects on his experience playing alongside superstars and his comfort in a supporting role.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "M4MOw_hFzro",
+  "url": "https://www.youtube.com/watch?v=M4MOw_hFzro",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-21T04:41:54Z",
+  "duration_seconds": 344,
+  "processed_at": "2026-12-21T07:22:21Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

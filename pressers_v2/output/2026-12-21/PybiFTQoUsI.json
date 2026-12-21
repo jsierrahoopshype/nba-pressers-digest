@@ -1,0 +1,232 @@
+{
+  "video_title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs  Celtics   12.20.26 #NBA",
+  "speakers_seen": [
+    "J.B. Bickerstaff"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:04",
+      "summary_phrase": "J.B. Bickerstaff on Pistons' fourth quarter turnovers and effort",
+      "names_mentioned": [],
+      "excerpt": "our effort was tremendous. I just thought there was times where we made it a little harder",
+      "quote": "We had opportunities, put ourselves in position. That fourth quarter, we turned it over a few times in critical moments. But our effort was tremendous. I just thought there was times where we made it a little harder on ourselves than we needed to.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 21,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on the Pistons loss to the Celtics: We had opportunities and put ourselves in position, but we turned it over a few times in critical moments in the fourth quarter.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff discusses the team's performance and turnovers during the fourth quarter of the game against the Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:30",
+      "summary_phrase": "J.B. Bickerstaff on the Celtics' defensive length and switching",
+      "names_mentioned": [],
+      "excerpt": "they put a ton of size on the ball. They've got long lengthy guys who were switching everything",
+      "quote": "They put a ton of size on the ball. They've got long lengthy guys who were switching everything. So again, give them credit defensively, they did a good job.",
+      "verbatim_original_language": "",
+      "start_seconds": 30,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff credits the Celtics defensive length and switching for making things difficult for the Pistons tonight.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff comments on the defensive pressure and size applied by the Celtics throughout the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:43",
+      "summary_phrase": "J.B. Bickerstaff on Dennis's defensive performance against Jayson Tatum",
+      "names_mentioned": [
+        "Dennis",
+        "Tatum"
+      ],
+      "excerpt": "I thought he did a great job just trying to get into his legs, forcing him into",
+      "quote": "I thought he did a great job just trying to get into his legs, forcing him into the shots that we were trying to get him into, making his catches difficult. And then it's never a one-on-one. There's always the team that's back there supporting, showing length, making him take even more difficult shots.",
+      "verbatim_original_language": "",
+      "start_seconds": 43,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "JB Bickerstaff praised the defensive effort against Jayson Tatum, noting that it is never a one on one matchup and the team did a great job supporting and showing length.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dennis",
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "DET",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff praises Dennis for his defensive effort against Jayson Tatum.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:10",
+      "summary_phrase": "J.B. Bickerstaff on the team's improved second-half defensive execution",
+      "names_mentioned": [],
+      "excerpt": "our guys took the challenge. Individually I thought guys did a great job, second half executing the scheme",
+      "quote": "Our guys took the challenge. Individually I thought guys did a great job, second half executing the scheme. I thought we did a much better job of that, didn't give them any loose ones. They hit some tough shots over contested hands, and you just tip your hat to them for making those shots.",
+      "verbatim_original_language": "",
+      "start_seconds": 70,
+      "end_seconds": 91,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff says the Pistons did a much better job executing the defensive scheme in the second half against Boston.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff reflects on the team's improved defensive execution during the second half of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:39",
+      "summary_phrase": "J.B. Bickerstaff on the aggressiveness of the team's performance",
+      "names_mentioned": [],
+      "excerpt": "just how aggressive he was. I thought he did a great job of getting to his spot",
+      "quote": "Just how aggressive he was. I thought he did a great job of getting to his spot, attacking the paint, putting a ton of pressure on them. They were trying to be physical and pick him up, and he used his speed to get by them and then we know how he can use his finish at the basket.",
+      "verbatim_original_language": "",
+      "start_seconds": 99,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "JB Bickerstaff highlights the aggressiveness of his player, noting how he used his speed to attack the paint and put pressure on the Celtics defense.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff discusses the aggressive offensive performance of a specific player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:57",
+      "summary_phrase": "J.B. Bickerstaff on integrating Devonte into the rotation",
+      "names_mentioned": [
+        "Devonte"
+      ],
+      "excerpt": "we're just trying to work guys in, work guys that have already been playing",
+      "quote": "We're just trying to work guys in, work guys that have already been playing. To get to ten guys, eleven guys, becomes a little bit difficult. But I thought, again, we're just going to continue to work him in, give him the reps that he needs so he can get fully acclimated.",
+      "verbatim_original_language": "",
+      "start_seconds": 117,
+      "end_seconds": 137,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on integrating Devonte into the rotation: It becomes difficult to get to ten or eleven guys, but we will continue to work him in and give him the reps he needs.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devonte"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "J.B. Bickerstaff explains the process of integrating Devonte into the team's rotation.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "02:21",
+      "summary_phrase": "J.B. Bickerstaff on the team's strategy against the Celtics' three-point shooting",
+      "names_mentioned": [],
+      "excerpt": "they're a team that attacks the paint when you put penetration. So they send multiple bodies",
+      "quote": "They're a team that attacks the paint when you put penetration. So they send multiple bodies to the paint and they live with giving up some of those open threes if you're willing to make those plays. I thought our guys did a great job tonight of making those plays to open shooters, and I thought we knocked them down.",
+      "verbatim_original_language": "",
+      "start_seconds": 141,
+      "end_seconds": 164,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on the Pistons strategy against the Celtics: We did a great job of making plays to open shooters and we knocked them down.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET",
+          "BOS"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff describes the team's offensive strategy in response to the Celtics' defensive approach.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "PybiFTQoUsI",
+  "url": "https://www.youtube.com/watch?v=PybiFTQoUsI",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-21T04:20:15Z",
+  "duration_seconds": 172,
+  "processed_at": "2026-12-21T07:22:34Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

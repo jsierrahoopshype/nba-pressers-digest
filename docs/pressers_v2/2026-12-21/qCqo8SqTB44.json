@@ -1,0 +1,265 @@
+{
+  "video_title": "Ja'Kobe Walter | Post Game vs Rockets | December 20, 2026",
+  "speakers_seen": [
+    "Ja'Kobe Walter"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "00:07",
+      "summary_phrase": "Ja'Kobe Walter on the crowd's energy during the comeback",
+      "names_mentioned": [
+        "JB"
+      ],
+      "excerpt": "When it came down to JB's shot, that was one of the loudest crowd pops I've heard",
+      "quote": "100%. When it came down to JB's shot, that was one of the loudest crowd pops I've heard in a minute. Ever since that turning point, I feel like that little sequence right there, the energy in the arena was different.",
+      "verbatim_original_language": "",
+      "start_seconds": 7,
+      "end_seconds": 23,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Ja'Kobe Walter on the atmosphere during the Raptors comeback win: That was one of the loudest crowd pops I have heard in a minute. Ever since that turning point the energy in the arena was different.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Ja'Kobe Walter discusses the crowd's energy during a comeback win against the Houston Rockets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "00:29",
+      "summary_phrase": "Ja'Kobe Walter on the team's defensive intensity and execution",
+      "names_mentioned": [
+        "Maw",
+        "Nate",
+        "JB"
+      ],
+      "excerpt": "That's really what it came down to, stops and then we were knocking down shots",
+      "quote": "It started with stops. We were getting tough stops, we were getting steals, able to get out. Maw was making the right reads. That's really what it came down to, stops and then we were knocking down shots, moving the ball offensively. Good drop-off pass to Nate, JB with the shot, him with the layup. That sequence right there, we were playing with speed, just playing our game.",
+      "verbatim_original_language": "",
+      "start_seconds": 29,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ja'Kobe Walter on the key to the Raptors comeback: It started with stops. We were getting tough stops and getting steals. That sequence right there we were playing with speed and just playing our game.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Ja'Kobe Walter describes the team's defensive intensity and offensive execution during a key sequence in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "01:02",
+      "summary_phrase": "Ja'Kobe Walter on Scottie Barnes' defensive impact",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "CMB"
+      ],
+      "excerpt": "When he realized that he could really get up and start blocking shots like that",
+      "quote": "Just staying composed. He's a real chill dude, but he's just been staying composed this whole time. Really been affecting the game in ways that we always knew he can. I think when he realized that he could really get up and start blocking shots like that, he does so much for us defensively. He's getting his hands on balls. It's just what he does defensively for us and it's huge. Same going about to pass it over in his high hands, he just gets the steal and then we out. That's just one of those stops that CMB, he's just adding to the game and it's been helping us a lot.",
+      "verbatim_original_language": "",
+      "start_seconds": 62,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ja'Kobe Walter on Scottie Barnes defensive impact: He is a real chill dude but he has been staying composed. When he realized he could get up and start blocking shots like that he does so much for us defensively.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ja'Kobe Walter praises Scottie Barnes for his defensive impact and composure during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "01:44",
+      "summary_phrase": "Ja'Kobe Walter on Scottie Barnes' defensive versatility",
+      "names_mentioned": [
+        "Scottie Barnes"
+      ],
+      "excerpt": "He can guard one through five to be honest. He's super strong, super athletic",
+      "quote": "He's a dog. Like I said, that's just what we always knew he could do. He's been able to move his feet. He can guard one through five to be honest. He's super strong, super athletic. So, I think in front of all of us, he turned into like a defensive monster. Being able to block shots, get steals, and stand in front of the ball, that's huge.",
+      "verbatim_original_language": "",
+      "start_seconds": 104,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Ja'Kobe Walter on Scottie Barnes defensive versatility: He is a dog. He can guard one through five to be honest. He is super strong and super athletic. He turned into like a defensive monster.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ja'Kobe Walter highlights Scottie Barnes' defensive versatility and athleticism.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "02:15",
+      "summary_phrase": "Ja'Kobe Walter on maintaining consistency regardless of rotation",
+      "names_mentioned": [],
+      "excerpt": "You can always make winning plays, no matter what time, what you do, what the rotation is",
+      "quote": "You can do the same thing starting or coming off the bench. You can always make winning plays, no matter what time, what you do, what the rotation is. I think just trying to stay within the game, don't try to force anything, just kind of give what the game is giving you. If that is be elite on defense, then be elite on defense. If there's open shots, get the rebound, all that stuff is going to kind of get you into the game. So, I really don't even think it matters, come off the bench, start, you can always make winning plays.",
+      "verbatim_original_language": "",
+      "start_seconds": 135,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ja'Kobe Walter on his role: You can do the same thing starting or coming off the bench. You can always make winning plays no matter what time or what the rotation is. Just give what the game is giving you.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Ja'Kobe Walter explains the importance of maintaining consistency and making winning plays regardless of rotation status.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "02:58",
+      "summary_phrase": "Ja'Kobe Walter on the team's resilience and identity",
+      "names_mentioned": [],
+      "excerpt": "Any given night any NBA team can win if you play hard",
+      "quote": "Next man up. We know we got it. We know what we got on the bench. We know how much hard work we put in. Any given night any NBA team can win if you play hard. I think that's what our identity is. We play hard no matter who's on the floor. Every time we lose bodies, these last couple years we've lost bodies, but we still won games just off the way we play. We're not going to let it shake us. We're not going to get down on ourselves, feel bad for ourselves, because at the end of the day we still got to play and they still got to compete with us.",
+      "verbatim_original_language": "",
+      "start_seconds": 178,
+      "end_seconds": 223,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ja'Kobe Walter on the Raptors identity: Next man up. We know what we got on the bench. We play hard no matter who is on the floor. We are not going to let it shake us.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Ja'Kobe Walter discusses the team's resilience and identity in the face of missing players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "03:38",
+      "summary_phrase": "Ja'Kobe Walter on the team's mindset following roster changes",
+      "names_mentioned": [],
+      "excerpt": "I think losing them made us think differently actually",
+      "quote": "It's been free. It's been free. I think we just been beating ourselves on a lot of games and I think when we got that mindset that like we really got to lock in now. I think losing them made us think differently actually. We know that these games really matter and we know that we still have the ability to win. So I think losing them kind of made us lock in more.",
+      "verbatim_original_language": "",
+      "start_seconds": 218,
+      "end_seconds": 246,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ja'Kobe Walter on the team mindset after roster changes: I think losing them made us think differently. We know that these games really matter and we know that we still have the ability to win. It made us lock in more.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Ja'Kobe Walter reflects on how recent roster losses have forced the team to lock in and change their mindset.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "04:04",
+      "summary_phrase": "Ja'Kobe Walter on overcoming mistakes through effort",
+      "names_mentioned": [],
+      "excerpt": "You can always make up for those mistakes of how hard you play",
+      "quote": "I still just feel like it's basketball at the end of the day. You're going to make mistakes regardless of who's on the floor, but you can always make up for those mistakes of how hard you play. We're still young, people are trying to figure out different ways to play, but you can always just play hard.",
+      "verbatim_original_language": "",
+      "start_seconds": 244,
+      "end_seconds": 266,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ja'Kobe Walter on overcoming mistakes: It is basketball at the end of the day. You are going to make mistakes regardless of who is on the floor but you can always make up for those mistakes of how hard you play.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Ja'Kobe Walter emphasizes that the young team can overcome mistakes by playing hard.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "qCqo8SqTB44",
+  "url": "https://www.youtube.com/watch?v=qCqo8SqTB44",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-21T01:02:30Z",
+  "duration_seconds": 282,
+  "processed_at": "2026-12-21T07:23:56Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

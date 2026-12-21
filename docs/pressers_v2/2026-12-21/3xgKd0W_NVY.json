@@ -1,0 +1,164 @@
+{
+  "video_title": "Miles Bridges Postgame On-Court Interview after Suns win against Memphis Grizzlies 105-96",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Miles Bridges"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Miles Bridges",
+      "speakers": [
+        "Unidentified speaker",
+        "Miles Bridges"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Miles Bridges and Devin Booker's third quarter performance",
+      "names_mentioned": [
+        "Miles Bridges",
+        "Booker"
+      ],
+      "excerpt": "We just got into a rhythm. Of course, Booker's staying in a rhythm.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "The man of the moments on head set, Miles. Congratulations on the win, my man. 19 points, 6 rebounds. You and Booker talking specifically about that third quarter there as you guys combined for 29 of the team's 35."
+        },
+        {
+          "speaker": "Miles Bridges",
+          "text": "We just got into a rhythm. Of course, Booker's staying in a rhythm. I was just trying to find my shot in the third, trying to get to the basket. And Booker's gravity brought a lot of them shots to me, getting open threes, getting layups."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Miles Bridges on his third quarter rhythm with Devin Booker: Booker's gravity brought a lot of them shots to me, getting open threes, getting layups.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX",
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Miles Bridges discusses his and Devin Booker's offensive performance during the third quarter of the game against the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Miles Bridges",
+      "speakers": [
+        "Unidentified speaker",
+        "Miles Bridges"
+      ],
+      "timestamp": "00:31",
+      "summary_phrase": "Miles Bridges on playing against Deandre Ayton",
+      "names_mentioned": [
+        "Miles Bridges",
+        "Edi",
+        "Mat-Man",
+        "Goodie"
+      ],
+      "excerpt": "We got big guys too. We got Mat-Man. We have faith in him.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Talk a little bit about when you're inside, going against Edi and how difficult it was for all you guys to really get that shot in there because he's so big inside."
+        },
+        {
+          "speaker": "Miles Bridges",
+          "text": "He's big for sure. But we got big guys too. We got Mat-Man. We have faith in him. Also did a great job today. Goodie did a great job. We forgot about Goodie. That second quarter was crazy. But you know, it was next man up mentality. We know they have a good team, so we want to come here and make a statement."
+        }
+      ],
+      "start_seconds": 31,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Miles Bridges on the Suns frontcourt depth: We got big guys too. We have faith in them. It was next man up mentality. We want to come here and make a statement.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Deandre Ayton"
+        ],
+        "teams": [
+          "PHX",
+          "MEM"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Miles Bridges reacts to a question about playing against Deandre Ayton and praises his own teammates for their performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Miles Bridges",
+      "speakers": [
+        "Unidentified speaker",
+        "Miles Bridges"
+      ],
+      "timestamp": "01:01",
+      "summary_phrase": "Miles Bridges on the team's physical play and composure",
+      "names_mentioned": [
+        "Miles Bridges",
+        "Jordan"
+      ],
+      "excerpt": "We're not going to get any calls. We got to play through contact and be the more physical team.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "I thought too, Miles, there was a lot of physical play, a lot of grabbing, clutching in that first quarter. And I thought it was instrumental as Jordan had just told you guys, look, you got to play through it. And it looks like once you guys kind of came to that realization, gained your composure, the game really started to shift for you."
+        },
+        {
+          "speaker": "Miles Bridges",
+          "text": "That second quarter, we were trying to ask for too many calls. And during halftime, we were just like, look, we're not going to get any calls. We got to play through contact and be the more physical team. And then that's when the calls started coming."
+        }
+      ],
+      "start_seconds": 61,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Miles Bridges on the Suns halftime adjustment: We were trying to ask for too many calls. We were just like, look, we are not going to get any calls. We got to play through contact and be the more physical team.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Miles Bridges explains how the team adjusted their mindset at halftime to play through physical contact instead of complaining to officials.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "3xgKd0W_NVY",
+  "url": "https://www.youtube.com/watch?v=3xgKd0W_NVY",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-21T00:57:09Z",
+  "duration_seconds": 119,
+  "processed_at": "2026-12-21T07:24:06Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

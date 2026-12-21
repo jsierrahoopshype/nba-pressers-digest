@@ -1,0 +1,343 @@
+{
+  "video_title": "Cavs vs Jazz | James Harden, Peyton Watson, & Craig Porter Jr. Post Game | 12.20.2026",
+  "speakers_seen": [
+    "James Harden",
+    "Peyton Watson",
+    "Craig Porter Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "James Harden",
+      "timestamp": "00:14",
+      "summary_phrase": "Craig Porter Jr.'s impact on the game's complexion",
+      "names_mentioned": [
+        "Craig Porter Jr."
+      ],
+      "excerpt": "He played extremely well on both ends of the ball.",
+      "quote": "He played extremely well on both ends of the ball. I think offensively, getting into the paint, making the easy play for everybody else and then defensively he was everywhere, rebounding the basketball, on the ball. I think his confidence is definitely growing and we need that consistently out of him.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "James Harden on Craig Porter Jr after the win: He played extremely well on both ends of the ball. His confidence is definitely growing and we need that consistently out of him.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Craig Porter Jr."
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "James Harden discusses the performance and growth of Craig Porter Jr. following the Cavaliers game against the Jazz.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "James Harden",
+      "timestamp": "01:03",
+      "summary_phrase": "Peyton Watson's adjustment to the team as a unit",
+      "names_mentioned": [
+        "Peyton Watson"
+      ],
+      "excerpt": "He is still getting acclimated to us as a unit.",
+      "quote": "He is still getting acclimated to us as a unit, but he has done a really good job so far of having shot opportunities and then playing off the bounce. And then opportunities where he has the cut and get easy points. Tonight he did a good job.",
+      "text_blocks": [],
+      "start_seconds": 63,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "James Harden says Peyton Watson is still getting acclimated to the team unit but has done a good job playing off the bounce and finding easy points.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Peyton Watson"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "James Harden evaluates how Peyton Watson is adjusting to his role and playing style with the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Peyton Watson",
+      "timestamp": "02:36",
+      "summary_phrase": "Craig Porter Jr. and Tyrese Haliburton's contributions to the win",
+      "names_mentioned": [
+        "Craig Porter Jr.",
+        "Tyrese Haliburton"
+      ],
+      "excerpt": "CPJ came in for us which was huge. We needed that. TB came in for us.",
+      "quote": "It starts with just all the guys who stepped up. CPJ came in for us which was huge. We needed that. TB came in for us, hit some big shots, we needed that. And guys were just ready to play when their number was called. I think this was a good win for us because there have been games down the stretch that have gotten away from us.",
+      "text_blocks": [],
+      "start_seconds": 156,
+      "end_seconds": 182,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Peyton Watson credits the bench for stepping up in the win: Guys were just ready to play when their number was called. I think this was a good win for us.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Craig Porter Jr.",
+          "Tyrese Haliburton"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Peyton Watson reflects on the team win and the contributions of teammates including Craig Porter Jr. and Tyrese Haliburton.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Peyton Watson",
+      "timestamp": "03:04",
+      "summary_phrase": "The professional relationship and mutual support with Craig Porter Jr.",
+      "names_mentioned": [
+        "Craig Porter Jr."
+      ],
+      "excerpt": "He is my dog. We are around each other more than anyone.",
+      "quote": "He is my dog. We are around each other more than anyone, our families, our moms, our dads, sister, brother, everybody. Getting to know him over time and getting to know his personality, I could not be happier for him because he is super supportive of me, he has been there for me, he has encouraged me.",
+      "text_blocks": [],
+      "start_seconds": 184,
+      "end_seconds": 206,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 9,
+      "social_post": "Peyton Watson on his bond with Craig Porter Jr: He is my dog. We are around each other more than anyone, our families, our moms, our dads. I could not be happier for him because he is super supportive of me.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Craig Porter Jr."
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Peyton Watson describes his close personal relationship and mutual support with teammate Craig Porter Jr.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Peyton Watson",
+      "timestamp": "04:15",
+      "summary_phrase": "How Craig Porter Jr.'s defensive intensity creates transition opportunities",
+      "names_mentioned": [
+        "Craig Porter Jr."
+      ],
+      "excerpt": "He had seven deflections tonight so when he is out there being active.",
+      "quote": "It helps a lot because it creates opportunities for me as well. He had seven deflections tonight so when he is out there being active and really being somebody who makes the other team make mistakes, that allowed me to get out and get some easy transition buckets tonight. And then also it helps turn our defense into the offense that we need that.",
+      "text_blocks": [],
+      "start_seconds": 255,
+      "end_seconds": 280,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Peyton Watson says Craig Porter Jr recording seven deflections helped fuel the transition offense: When he is out there being active, that allowed me to get out and get some easy transition buckets.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Craig Porter Jr."
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Peyton Watson explains how Craig Porter Jr.'s defensive activity creates transition scoring opportunities for him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Craig Porter Jr.",
+      "timestamp": "07:11",
+      "summary_phrase": "The team's mindset and intensity during the final stretch",
+      "names_mentioned": [],
+      "excerpt": "We know the position we are in and we just want to make sure that we put energy.",
+      "quote": "I do not want to say the word desperate, but we know the position we are in and we just want to make sure that we put energy ahead of everything and when we play with that type of intensity, it is hard to beat us.",
+      "text_blocks": [],
+      "start_seconds": 431,
+      "end_seconds": 449,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Craig Porter Jr on the team mindset: I do not want to say the word desperate, but we know the position we are in. When we play with that type of intensity, it is hard to beat us.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Craig Porter Jr. discusses the team's need to maintain high energy and intensity during the final stretch of the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Craig Porter Jr.",
+      "timestamp": "08:00",
+      "summary_phrase": "Maintaining confidence while playing alongside star teammates",
+      "names_mentioned": [
+        "James Harden"
+      ],
+      "excerpt": "Everybody that is in the NBA, they got here because they are talented.",
+      "quote": "Everybody that is in the NBA, they got here because they are talented. Just being able to keep that confidence and being able to play and fit around guys like James, Don, and Evan, that is what will ultimately make your career. Just being able to do the little things and still keep my confidence and being a player, that has been the key.",
+      "text_blocks": [],
+      "start_seconds": 480,
+      "end_seconds": 505,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Craig Porter Jr on playing with stars like James Harden: Just being able to keep that confidence and being able to play and fit around guys like James, Don, and Evan, that is what will ultimately make your career.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "James Harden",
+          "Donovan Mitchell",
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Craig Porter Jr. talks about maintaining confidence while playing alongside star teammates James Harden, Donovan Mitchell, and Evan Mobley.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Craig Porter Jr.",
+      "timestamp": "08:26",
+      "summary_phrase": "Overcoming the challenges of being a secondary ball-handler",
+      "names_mentioned": [],
+      "excerpt": "It is definitely difficult, but it is one of those things that I have just kind of dealt with.",
+      "quote": "It is definitely difficult, but it is one of those things that I have just kind of dealt with my whole basketball career. Just being able to be ready, honestly. It sounds a lot easier than it is, but you know when the moment comes you just have to full force and do it.",
+      "text_blocks": [],
+      "start_seconds": 506,
+      "end_seconds": 527,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Craig Porter Jr on the challenge of being a secondary ball handler: It is definitely difficult, but it is one of those things that I have just kind of dealt with my whole basketball career. You just have to be ready.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Craig Porter Jr. describes the challenges of playing as a secondary ball-handler and the importance of staying ready.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Craig Porter Jr.",
+      "timestamp": "09:31",
+      "summary_phrase": "The importance of a group effort in maintaining internal confidence",
+      "names_mentioned": [],
+      "excerpt": "I feel like it is a group effort. I definitely had to deal with it alone.",
+      "quote": "I feel like it is a group effort. I definitely had to deal with it alone, but I have a lot of people who have been in my similar position so they just kind of help me understand that sometimes it will be your night, sometimes it won't, and just making sure again you stay ready.",
+      "text_blocks": [],
+      "start_seconds": 571,
+      "end_seconds": 593,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Craig Porter Jr on staying ready: I have a lot of people who have been in my similar position so they just kind of help me understand that sometimes it will be your night, sometimes it won't.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Craig Porter Jr. explains how the team supports players who are struggling to find their rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Craig Porter Jr.",
+      "timestamp": "10:33",
+      "summary_phrase": "Addressing rebounding struggles through attention to detail",
+      "names_mentioned": [],
+      "excerpt": "I feel like a lot of times we get some bad bounces.",
+      "quote": "I feel like a lot of times we get some bad bounces and at times there might be one or two guys that you might not think go in there. Just being able to do the little things again and just knowing like this can win you games, this can lose you games. Just making sure you get that space in between you and your man because a lot of times the rebound goes there.",
+      "text_blocks": [],
+      "start_seconds": 633,
+      "end_seconds": 662,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Craig Porter Jr on rebounding: Just being able to do the little things again and just knowing like this can win you games, this can lose you games.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Craig Porter Jr. discusses the technical aspects of improving team rebounding and attention to detail.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "iL88uJwMZCc",
+  "url": "https://www.youtube.com/watch?v=iL88uJwMZCc",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-21T03:10:08Z",
+  "duration_seconds": 666,
+  "processed_at": "2026-12-21T07:23:21Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

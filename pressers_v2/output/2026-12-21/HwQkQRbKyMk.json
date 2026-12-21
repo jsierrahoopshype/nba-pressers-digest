@@ -1,0 +1,152 @@
+{
+  "video_title": "Bryce McGowens | Pelicans vs. Spurs Postgame Interview 12/20/26",
+  "speakers_seen": [
+    "Bryce McGowens"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Bryce McGowens",
+      "timestamp": "00:00",
+      "summary_phrase": "Bryce McGowens on improving team energy and second efforts",
+      "names_mentioned": [],
+      "excerpt": "We could be better with our second efforts, picking our energy up when we get down.",
+      "quote": "I feel like just our second efforts. We could be better with our second efforts, picking our energy up when we get down or teams go on runs. I think we can be better communicating within each other.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 15,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Bryce McGowens says the Pelicans need to improve their second efforts and communication when teams go on runs to keep their energy up.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Bryce McGowens discusses the need for the Pelicans to improve their energy and communication during opponent runs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Bryce McGowens",
+      "timestamp": "00:42",
+      "summary_phrase": "Bryce McGowens on the importance of attacking the rim",
+      "names_mentioned": [],
+      "excerpt": "Getting to the rim is a huge talent, especially in this league.",
+      "quote": "I think getting to the rim is a huge talent, especially in this league. If you are able to put pressure on the rim, it is tough on opposing teams, whether it is fouling or collapsing the paint. I would not say we could change up there; I would just say decision-making when we get down there, including myself, just making the right play, the extra play.",
+      "text_blocks": [],
+      "start_seconds": 42,
+      "end_seconds": 68,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Bryce McGowens on the Pelicans offensive approach: Getting to the rim is a huge talent but the team needs to focus on better decision making once they get into the paint.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Bryce McGowens explains the importance of attacking the rim and improving decision-making when penetrating the paint.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Bryce McGowens",
+      "timestamp": "01:26",
+      "summary_phrase": "Bryce McGowens on countering rim protection and shot selection",
+      "names_mentioned": [
+        "Wemby"
+      ],
+      "excerpt": "We have to move him around. We have to get to the second side.",
+      "quote": "I feel like we just have to move him around. We have to get to the second side, third side, whether if it is milking the clock to get a good shot. I would just say exhaust the clock if we have to. Don't just take the first look because we feel like we have an open shot. Just have to exhaust the clock a little bit and get the right shot for this team.",
+      "text_blocks": [],
+      "start_seconds": 86,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Bryce McGowens says the Pelicans need to do a better job of moving the ball and exhausting the clock to find the right shot rather than settling for the first look.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Bryce McGowens discusses offensive strategy and the importance of moving the ball to find better shots.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Bryce McGowens",
+      "timestamp": "01:54",
+      "summary_phrase": "Bryce McGowens on team chemistry and adjusting to new teammates",
+      "names_mentioned": [],
+      "excerpt": "So, guys are still trying to get acclimated to each other, to each other's games, and I think we will be fine.",
+      "quote": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Of course there is new guys, so everybody is still trying to get acclimated to each other. What is this, the fourth game together?"
+        },
+        {
+          "speaker": "Bryce McGowens",
+          "text": "So, guys are still trying to get acclimated to each other, to each other's games, and I think we will be fine."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Bryce McGowens"
+      ],
+      "reporter_split": true,
+      "start_seconds": 114,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Bryce McGowens on the Pelicans chemistry: It is only the fourth game with the new group so guys are still trying to get acclimated to each other but he believes they will be fine.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Bryce McGowens addresses the team chemistry process as new players continue to get acclimated to each other.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "HwQkQRbKyMk",
+  "url": "https://www.youtube.com/watch?v=HwQkQRbKyMk",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-21T04:01:10Z",
+  "duration_seconds": 144,
+  "processed_at": "2026-12-21T07:22:43Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

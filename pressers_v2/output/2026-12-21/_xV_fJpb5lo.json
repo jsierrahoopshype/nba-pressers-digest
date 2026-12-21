@@ -1,0 +1,147 @@
+{
+  "video_title": "Will Hardy talks with the media after loss vs. Cavs",
+  "speakers_seen": [
+    "Will Hardy"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Will Hardy",
+      "timestamp": "00:02",
+      "summary_phrase": "Will Hardy on the Jazz's execution and defensive mistakes against Cleveland",
+      "names_mentioned": [],
+      "excerpt": "games like that are always decided in the margins.",
+      "quote": "Games like that are always decided in the margins. I thought the response from the last game in terms of the possession battle was great. I thought our crashing offensively was really good. I thought we were more disruptive on the defensive side. Coming in at halftime we had four turnovers, which we felt like was a real positive. We had 11 of them in the second half. It's going to take everybody tightening up a little bit on the little things. We can't take anything for granted on an offensive possession. Down the stretch, we had a couple of pretty big defensive errors and they made us pay every time we made a mistake.",
+      "verbatim_original_language": "",
+      "start_seconds": 2,
+      "end_seconds": 46,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Will Hardy says the Jazz loss to Cleveland came down to second half turnovers and defensive errors. He noted that while the team had only four turnovers at halftime, they struggled to maintain that discipline down the stretch.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Will Hardy discusses the team's execution and defensive errors following a loss to the Cleveland Cavaliers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Will Hardy",
+      "timestamp": "01:06",
+      "summary_phrase": "Will Hardy credits Cleveland's shooting performance in the Jazz loss",
+      "names_mentioned": [],
+      "excerpt": "credit to Cleveland, they shot 47% from three tonight.",
+      "quote": "Sometimes in our league, you get away with mistakes with missed shots. Credit to Cleveland, they shot 47% from three tonight. They made us pay whenever we made a mistake and so I think we'll have to go back and look at the film and try to continue to emphasize all the little things because winning is really hard.",
+      "verbatim_original_language": "",
+      "start_seconds": 66,
+      "end_seconds": 89,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Will Hardy credits the Cavaliers for their shooting performance tonight. He says that when you play a team like Cleveland, they make you pay for every defensive mistake you make.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Will Hardy reflects on the team's defensive mistakes and credits the Cleveland Cavaliers for their perimeter shooting performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Will Hardy",
+      "timestamp": "01:43",
+      "summary_phrase": "Will Hardy on the team's improved cohesion and ball movement",
+      "names_mentioned": [
+        "Jared"
+      ],
+      "excerpt": "30 assists, the ball's moving pretty well, they're understanding how to help each other.",
+      "quote": "In general, 30 assists, the ball's moving pretty well, they're understanding how to help each other. I thought there were a lot of good moments from a lot of people on the offensive side. Defensively, we had some really long stretches of good play and we had some short stretches of really poor execution on defense. When you play a team like the Cavs with the amount of shot-makers that they have, they make you pay.",
+      "verbatim_original_language": "",
+      "start_seconds": 103,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Will Hardy liked the ball movement from the Jazz tonight, pointing to 30 assists as a positive sign of cohesion. He noted that while there were long stretches of good play, the team had short bursts of poor defensive execution.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "UTA",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Will Hardy evaluates the team's offensive ball movement and defensive consistency throughout the game against the Cleveland Cavaliers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Will Hardy",
+      "timestamp": "02:43",
+      "summary_phrase": "Will Hardy evaluates Ochai Agbaji's defensive impact and versatility",
+      "names_mentioned": [
+        "Donovan Mitchell",
+        "James Harden"
+      ],
+      "excerpt": "he has a skill set that allows him to be in a lot of different places",
+      "quote": "He was pretty disruptive defensively for the most part tonight. I thought his crashing as a team was much better tonight. He is somebody who we believe in a lot. I think he has a skill set that allows him to be in a lot of different places on the floor, guard a lot of different matchups. Tonight, getting to guard Donovan Mitchell and James Harden pretty much for all of his minutes, it's a lot of good experience for him.",
+      "verbatim_original_language": "",
+      "start_seconds": 163,
+      "end_seconds": 194,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Will Hardy praised Ochai Agbaji for his defensive versatility tonight. Hardy noted that guarding Donovan Mitchell and James Harden for most of his minutes provided a lot of good experience for the young wing.",
+      "team": "Utah Jazz",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ochai Agbaji",
+          "Donovan Mitchell",
+          "James Harden"
+        ],
+        "teams": [
+          "UTA",
+          "CLE",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Will Hardy praises Ochai Agbaji's defensive versatility and his experience guarding high-level players like Donovan Mitchell and James Harden.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "_xV_fJpb5lo",
+  "url": "https://www.youtube.com/watch?v=_xV_fJpb5lo",
+  "channel_team": "Utah Jazz",
+  "published": "2026-12-21T02:18:20Z",
+  "duration_seconds": 216,
+  "processed_at": "2026-12-21T07:23:27Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

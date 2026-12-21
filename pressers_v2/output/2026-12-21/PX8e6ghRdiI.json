@@ -1,0 +1,245 @@
+{
+  "video_title": "Mitch Johnson on Playing Consistently and Keeping Up Energy",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:12",
+      "summary_phrase": "Mitch Johnson on the team's defensive effort and consistency",
+      "names_mentioned": [],
+      "excerpt": "When you put in so much good work and equity and when you can grind like that",
+      "quote": "I thought we did a really good job there for the first maybe two-thirds of the second quarter if I'm remembering correctly. And then we had that free throw blockout botch and they went on a run. And just understanding when you put in so much good work and equity and when you can grind like that, you just have to value that. You have to take advantage of that. And then I thought at halftime we acknowledged that and I thought we came out with a really appropriate response and kind of re-established ourselves there in the third quarter.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 50,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the Spurs defensive lapses: We had that free throw blockout botch and they went on a run. You have to value the work you put in and take advantage of those moments.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the team's defensive performance and consistency during a specific stretch of the second quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:46",
+      "summary_phrase": "Mitch Johnson on Devin Vassell's consistent play and shot-making",
+      "names_mentioned": [
+        "Devin Vassell"
+      ],
+      "excerpt": "He's been playing the right way for a lot of the season and very consistently",
+      "quote": "Probably just percentages and time. He's been playing the right way for a lot of the season and very consistently. And again, he's had these games, six rebounds, five assists, two steals, no turnovers, all the stuff. And the last thing that's just been waiting on him is that shot-making which we know he's been doing more consistent than any of it in his time in the NBA. So it's just nice that he was rewarded for playing the right way and water found its level and I expect that moving forward.",
+      "text_blocks": [],
+      "start_seconds": 46,
+      "end_seconds": 81,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Mitch Johnson on Devin Vassell: He has been playing the right way for a lot of the season. It is nice that he was rewarded for playing the right way and water found its level and I expect that moving forward.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Vassell"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson praises Devin Vassell for his consistent play and recent improvement in shot-making.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:28",
+      "summary_phrase": "Mitch Johnson on the team's shot selection and quality",
+      "names_mentioned": [
+        "Devin Vassell",
+        "Julian Champagnie"
+      ],
+      "excerpt": "We've been producing good shots. There's been a little stretch here recently where we've taken a step back",
+      "quote": "Yeah, I think so. Again, we've been producing good shots. There's been a little stretch here recently where we've taken a step back in terms of the shot quality, but I think there's some things that have gone into that and I still think we're missing a lot of good shots. We just got to stay with it and step up and knock them down.",
+      "text_blocks": [],
+      "start_seconds": 88,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on recent shot quality: We have been producing good shots. There has been a little stretch here recently where we have taken a step back in terms of the shot quality but we just have to stay with it and knock them down.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson addresses the team's recent shot selection and the need to continue producing and converting high-quality shots.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:53",
+      "summary_phrase": "Mitch Johnson on the importance of spacing and team gravity",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "Devin Vassell",
+        "Julian Champagnie",
+        "Stephen Curry",
+        "Dylan Windler",
+        "De'Aaron Fox"
+      ],
+      "excerpt": "If we play the right way, there should be an advantage opportunity some there for someone somewhere",
+      "quote": "They're not the same player, but obviously those guys a lot of times kind of get bucketed as our spacers or shooters. And I think that if we play appropriately, there's gravity, whether it's Victor, it's Devin and Julian, Steph and Dylan, Fox, you know, you get and there's obviously other guys that kind of fill those buckets. But yeah, if we play the right way, there should be an advantage opportunity some there for someone somewhere.",
+      "text_blocks": [],
+      "start_seconds": 113,
+      "end_seconds": 143,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on team spacing: If we play the right way there should be an advantage opportunity for someone somewhere. We have guys who provide gravity and we need to utilize that.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama",
+          "Devin Vassell",
+          "Julian Champagnie",
+          "Stephon Castle",
+          "Dylan Windler",
+          "Harrison Ingram"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains the importance of floor spacing and team gravity created by various players on the roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:45",
+      "summary_phrase": "Mitch Johnson on Victor Wembanyama's preparation and durability",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "He has explained that it's preparation. It's a very meticulous, intentional thing over years now",
+      "quote": "I mean, he has explained that it's preparation. It's a very meticulous, intentional thing over years now of what he has done to prepare his body to play this game. And it's just a fair result in terms of a whole lot of preparation and time spent to get his body to where it needs to be and I think there's a lot of intention behind it and that's why he's able to play through a lot of this stuff as he's continued to get stronger and older.",
+      "text_blocks": [],
+      "start_seconds": 165,
+      "end_seconds": 199,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Mitch Johnson on Victor Wembanyama: It is a very meticulous intentional thing over years of what he has done to prepare his body. There is a lot of intention behind it and that is why he is able to play through a lot of this stuff.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mitch Johnson attributes Victor Wembanyama's durability and ability to play through physical issues to his meticulous preparation.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:30",
+      "summary_phrase": "Mitch Johnson on the team's approach to a busy schedule",
+      "names_mentioned": [],
+      "excerpt": "We got 82 games. Actually we had 83 games now, but you have to understand how important they all are",
+      "quote": "There are dates on our calendar that are circled, not by us, but by someone. And that's okay. The cup was one, Christmas will be another one. We got 82 games. Actually we had 83 games now, but you have to understand how important they all are because whatever happened the previous game leads to the next game and connects all of it. So we just have to continue to run our race and play each hole on the golf course, you don't get to skip them.",
+      "text_blocks": [],
+      "start_seconds": 210,
+      "end_seconds": 243,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Mitch Johnson on the 82 game grind: You have to understand how important they all are because whatever happened the previous game leads to the next game. You have to play each hole on the golf course you do not get to skip them.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the team's approach to the long 82-game schedule and the importance of treating every game with equal focus.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mitch Johnson",
+      "timestamp": "04:06",
+      "summary_phrase": "Mitch Johnson on the New Orleans Pelicans' recent improvements",
+      "names_mentioned": [],
+      "excerpt": "New Orleans is playing very well also. They've made some changes and you can feel a difference",
+      "quote": "New Orleans is playing very well also. They've made some changes and you can feel a difference in terms of their fight and togetherness and connectivity and I thought they're in a in a really good place in terms of kind of trying to build something that they just have established.",
+      "text_blocks": [],
+      "start_seconds": 246,
+      "end_seconds": 266,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the Pelicans: New Orleans is playing very well. They have made some changes and you can feel a difference in terms of their fight and togetherness and connectivity.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson shares his observations on the recent improvements and increased connectivity of the New Orleans Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "PX8e6ghRdiI",
+  "url": "https://www.youtube.com/watch?v=PX8e6ghRdiI",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-21T03:27:03Z",
+  "duration_seconds": 289,
+  "processed_at": "2026-12-21T07:22:56Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

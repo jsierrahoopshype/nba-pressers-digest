@@ -1,0 +1,710 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Post Game vs Rockets | December 20, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic",
+    "Scottie Barnes",
+    "Collin Murray-Boyles",
+    "Ja'Kobe Walter"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:00",
+      "summary_phrase": "Scottie Barnes' defensive impact and versatility",
+      "names_mentioned": [
+        "Scottie Barnes",
+        "C.M.B.",
+        "Kevin Durant"
+      ],
+      "excerpt": "He does everything what winning demands. He's not taking any possessions off.",
+      "quote": "Our defensive engine in Scottie Barnes, unfortunately he's not playing, but he was there with guys, really communicating the whole game, trying to help all of them, trying to help C.M.B. And then C.M.B., he's everywhere, with the deflections, with the block shots, with energy. He does everything what winning demands. He's not taking any possessions off. So it really helps because he's capable to do so many things, guarding bigs, guarding guards, that last possession on Kevin Durant to get into him and get a stop, it was huge for us.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic praises the defensive impact of Scottie Barnes and C.M.B. while noting the team is constantly adjusting coverages to find the best solutions for their defensive identity.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Scottie Barnes"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Darko Rajakovic discusses the defensive contributions of Scottie Barnes despite his absence from the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "4m2_aTFC6-I",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:58",
+      "summary_phrase": "Raptors' constant defensive adjustments and versatility",
+      "names_mentioned": [
+        "C.M.B.",
+        "Kevin Durant"
+      ],
+      "excerpt": "We're constantly adjusting, trying to find the best solutions for us.",
+      "quote": "He's adjusting a lot, we're adjusting a lot. I don't recall us playing one game that we had same coverages and same game plan during the whole game. We're constantly adjusting, trying to find the best solutions for us, and then he ends up guarding the biggest threat, that's always good for us.",
+      "text_blocks": [],
+      "start_seconds": 58,
+      "end_seconds": 78,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Raptors coach Darko Rajakovic says the team has not played a single game this season with the same defensive coverages throughout the entire contest.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic explains the team's philosophy of constant defensive adjustments during games.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "4m2_aTFC6-I",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:16",
+      "summary_phrase": "Value of late-game experience for young players",
+      "names_mentioned": [
+        "C.M.B.",
+        "Jakob Poeltl"
+      ],
+      "excerpt": "For them to be in all of those situations, it's super important.",
+      "quote": "We talked about it, how young our team is and how young those guys are, and for them to be in all of those situations, it's super important. Because we were in those situations before and we lost by two or three points before, there were lessons that were learned in those situations, and now our guys are able to do that and execute better and follow the game plan and to have more confidence how to close games like this.",
+      "text_blocks": [],
+      "start_seconds": 76,
+      "end_seconds": 107,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on the growth of his young Raptors squad: We were in those situations before and lost by two or three points, but those lessons are helping us execute better and close games now.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic reflects on the importance of late-game experience for his young roster.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "4m2_aTFC6-I",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:05",
+      "summary_phrase": "Process-oriented approach over outcome-based results",
+      "names_mentioned": [],
+      "excerpt": "We as an organization, we as a team, we really want to be process-oriented, not outcome-oriented.",
+      "quote": "Winning is always better than losing, don't get me wrong, but I'll say the same thing, we cannot look at wins or losses to affect our confidence. It's extremely important what you do now after the game. Your treatments, your recovery, watching the film of next opponent, getting the work done in the gym when we get to the gym and shoot around, all that preparation builds and breeds confidence. We as an organization, we as a team, we really want to be process-oriented, not outcome-oriented.",
+      "text_blocks": [],
+      "start_seconds": 125,
+      "end_seconds": 158,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "We as an organization really want to be process oriented, not outcome oriented, says Raptors coach Darko Rajakovic on maintaining confidence regardless of wins or losses.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic emphasizes the team's commitment to a process-oriented approach rather than focusing on wins and losses.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "4m2_aTFC6-I",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "03:11",
+      "summary_phrase": "Raptors' identity and refusal to allow easy wins",
+      "names_mentioned": [],
+      "excerpt": "Nobody is going to come to play against the Toronto Raptors and have it easy.",
+      "quote": "Nobody is going to come to play against the Toronto Raptors and have it easy. That's our mindset, that's how our identity, that's how we work, that's how we practice. We're not going to allow anybody to have it easy on us. We can win, we can lose, but we have identity that we want to play to, and that's something that we are establishing over here and we need to build on. Doesn't matter who steps on the floor, that's the standard that we want to play to.",
+      "text_blocks": [],
+      "start_seconds": 191,
+      "end_seconds": 225,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Nobody is going to come to play against the Toronto Raptors and have it easy, says Darko Rajakovic on the identity the team is trying to establish.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic defines the team's identity as a group that makes every game difficult for their opponents.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "4m2_aTFC6-I",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "03:50",
+      "summary_phrase": "Coaching focus on aggressive play over baiting fouls",
+      "names_mentioned": [
+        "Colin"
+      ],
+      "excerpt": "He needs to play with force, he needs to go downhill.",
+      "quote": "He's not getting calls, I would not call it getting calls, he's getting fouled. We're really working with him not to try to look for hands and bait into foul calls or anything that. He needs to play with force, he needs to go downhill, and because of the force that he's bringing going towards the rim, is that a pocket pass and him rolling, is that him driving the ball more now to the rim, he needs to play with that force. When he plays with that type of force, it's going to be really hard for anybody to stop him without fouling him.",
+      "text_blocks": [],
+      "start_seconds": 230,
+      "end_seconds": 270,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says he is working with his players to stop baiting for foul calls: He needs to play with force, he needs to go downhill. When he plays with that type of force, it is hard for anybody to stop him without fouling.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses his coaching instructions for a player to play with force rather than baiting for foul calls.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "4m2_aTFC6-I",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "05:17",
+      "summary_phrase": "Collin Murray-Boyles on defensive mindset and late-game fouls",
+      "names_mentioned": [
+        "Kevin Durant"
+      ],
+      "excerpt": "I don't really change how I'm guarding just because of the shot.",
+      "quote": "I don't really change how I'm guarding just because of the shot. I just guard him, that's about it. Regardless of like if it's last shot or whenever it is, it doesn't really, I don't really change how I'm guarding just because of the shot. Obviously that no-call was kind of iffy, so I got to watch that, just be smarter on that because that was a potential foul. So just be smarter with that and just try to use my length to contest and stuff instead of reaching in.",
+      "text_blocks": [],
+      "start_seconds": 317,
+      "end_seconds": 352,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on his late game defense: I do not really change how I am guarding just because of the shot. I just guard him. I have to be smarter and use my length to contest instead of reaching in.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes discusses his defensive approach and the need to avoid reaching in to prevent fouls.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "7o8gDV4kyxk",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 8,
+      "speaker": "Scottie Barnes",
+      "timestamp": "06:03",
+      "summary_phrase": "Team morale and fan energy in close wins",
+      "names_mentioned": [],
+      "excerpt": "The energy obviously it stems from like the fans, obviously that's kind of what got us going.",
+      "quote": "The energy obviously it stems from like the fans, obviously that's kind of what got us going. Just the fans, you know, having that, having that energy and it just gravitates towards us and how we play. And obviously in the locker room, it just, you know, it's just vibrant in there. So you know, these these types of wins, they just lift our morale, and we see all like the hard work that we're putting in is is starting to show, so we know what we can do.",
+      "text_blocks": [],
+      "start_seconds": 363,
+      "end_seconds": 397,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Scottie Barnes credits the Toronto crowd for the team's energy: The energy obviously it stems from the fans. That is kind of what got us going. It just gravitates towards us and how we play.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes talks about how fan energy and locker room morale contribute to the team's success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "07:35",
+      "summary_phrase": "Learning curve for drawing fouls and playing aggressively",
+      "names_mentioned": [
+        "Darko"
+      ],
+      "excerpt": "I'm just trying to be aggressive. That's the biggest thing.",
+      "quote": "I'm just trying to be aggressive. That's the biggest thing. I'm not like, not like drawing fouls, like if I try to draw a foul, I'm not going to get it. So me just trying to be as aggressive as possible. Obviously Darko is sprinkling a couple, uh, ATOs for me, just stuff like that, get that under my belt and just progress over time.",
+      "text_blocks": [],
+      "start_seconds": 455,
+      "end_seconds": 480,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on his offensive approach: If I try to draw a foul, I am not going to get it. I am just trying to be as aggressive as possible.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes explains his focus on playing aggressively rather than trying to draw fouls.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "7o8gDV4kyxk",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 10,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "08:14",
+      "summary_phrase": "Collin Murray-Boyles on defensive growth and nutrition",
+      "names_mentioned": [],
+      "excerpt": "I just changed my pre-game meal these last two games, I can't lie.",
+      "quote": "I just changed my pre-game meal these last two games, I can't lie. Yeah, so I think that's what's giving me energy. Nutrition is a big factor and getting my sleep. So you know, just trying to be a all-around, you know, still learning how to be a all-around pro on and off the court is something that I think I'm starting to get the hang of right now.",
+      "text_blocks": [],
+      "start_seconds": 494,
+      "end_seconds": 521,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Scottie Barnes says he changed his pre game meal over the last two games and believes nutrition and sleep are the keys to his recent energy boost.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes credits changes in his nutrition and sleep habits for his recent energy levels.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "7o8gDV4kyxk",
+        "rank": 4
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 11,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "09:12",
+      "summary_phrase": "Collin Murray-Boyles on high-post play and team spacing",
+      "names_mentioned": [
+        "RJ"
+      ],
+      "excerpt": "I like playing at that spot, you know, being able to survey the floor.",
+      "quote": "I like playing at that spot, you know, being able to survey the floor. I think that's one of my keys to my game, and I feel like it gets our offense moving. Sometimes, at least when I was out and I was watching, we'd just be a little stagnant. So just trying to get a different look, trying to switch sides of the floor with the ball, you know, just trying to keep us flowing. If we don't have anything, try to get us to, we obviously know their scheme, they were switching everything, so you know, just trying to create cuts and create, you know, open corner threes and stuff like that. So you know, just that feels comfortable for me. With RJ, we are, know he likes going left downhill, so you know, just creating that space for him, and obviously setting screens, that's something that we've been emphasizing, setting screens and the guards waiting on screens. So you know, everybody is just getting on that same page slowly.",
+      "text_blocks": [],
+      "start_seconds": 552,
+      "end_seconds": 618,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on his role in the high post: I like playing at that spot, being able to survey the floor. I feel like it gets our offense moving.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "RJ Barrett"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes discusses his comfort playing at the high post and creating space for teammates like RJ Barrett.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "7o8gDV4kyxk",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 12,
+      "speaker": "Scottie Barnes",
+      "timestamp": "10:03",
+      "summary_phrase": "Scottie Barnes on defensive versatility and physical challenges",
+      "names_mentioned": [
+        "Shaq",
+        "KD",
+        "Fred"
+      ],
+      "excerpt": "You can't teach that. That's something you got to, yeah, you can't teach that.",
+      "quote": "You can't teach that. That's something you got to, yeah, you can't teach that. It's only a few people that can do that. So I do take pride in that, but you know, obviously working on my strength, trying to stay as strong as possible, while also not, you know, putting on, you know, useless pounds, slow me down and stuff like that. It's a, it's a in-between for sure, but you can't, you can't really teach that type of defense I feel.",
+      "text_blocks": [],
+      "start_seconds": 603,
+      "end_seconds": 635,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on his defensive versatility: You cannot teach that. It is only a few people that can do that. I take pride in that, but I am working on my strength without putting on useless pounds that slow me down.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes discusses the balance between building strength and maintaining his defensive quickness.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Collin Murray-Boyles",
+      "timestamp": "10:44",
+      "summary_phrase": "Collin Murray-Boyles on chemistry with Immanuel Quickley",
+      "names_mentioned": [
+        "IQ"
+      ],
+      "excerpt": "I feel like just learning everybody, what everybody likes to do.",
+      "quote": "I feel like just learning everybody, what everybody likes to do. I like Quick likes toss actions, so just trying to get him that, that three. I know he likes, any any chance we can get him a three, we want to get him a three. So just trying to do what's best for my team and open that up because I know that's one of our best shots.",
+      "text_blocks": [],
+      "start_seconds": 644,
+      "end_seconds": 671,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on his chemistry with Immanuel Quickley: Any chance we can get him a three, we want to get him a three. Just trying to do what is best for my team and open that up.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Scottie Barnes talks about his chemistry with Immanuel Quickley and setting him up for three-point shots.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "7o8gDV4kyxk",
+        "rank": 6
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 14,
+      "speaker": "Scottie Barnes",
+      "timestamp": "11:30",
+      "summary_phrase": "Scottie Barnes on viral photo with Warriors players",
+      "names_mentioned": [],
+      "excerpt": "Stupid stuff will go viral all the time.",
+      "quote": "Yeah, I saw it. Stupid stuff will go viral all the time.",
+      "text_blocks": [],
+      "start_seconds": 690,
+      "end_seconds": 695,
+      "speaker_confidence": "named",
+      "news_score": 1,
+      "social_score": 5,
+      "social_post": "Scottie Barnes on his viral photo with Warriors players: Yeah, I saw it. Stupid stuff will go viral all the time.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes briefly dismisses a question about a viral photo involving Warriors players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "11:50",
+      "summary_phrase": "Ja'Kobe Walter on crowd energy and turning points",
+      "names_mentioned": [
+        "JB"
+      ],
+      "excerpt": "When it came down to JB shot, that was one of the loudest crowd pops I've heard.",
+      "quote": "100%. I mean, when it came down to JB shot, that was one of the loudest crowd pops I've heard in a minute. And like ever since that turning point, I feel like that little sequence right there, the energy in the arena was different.",
+      "text_blocks": [],
+      "start_seconds": 710,
+      "end_seconds": 727,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Scottie Barnes on the atmosphere during the win: When it came down to that shot, that was one of the loudest crowd pops I have heard in a minute. The energy in the arena was different.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes describes how the crowd's reaction to a key shot shifted the energy in the arena.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qCqo8SqTB44",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 16,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "12:11",
+      "summary_phrase": "Ja'Kobe Walter on team defensive stops and execution",
+      "names_mentioned": [
+        "Mark",
+        "Nate",
+        "JB"
+      ],
+      "excerpt": "Started with stops, you know, we was getting tough stops, we was getting steals.",
+      "quote": "Started with stops, you know, we was getting tough stops, we was getting steals, able to get out. Mal was making the right reads. We was, that's really what it came down to, stops and then, we was knocking down shots, moving the ball offensively. Good drop-off pass to Nate, JB with the shot, him with the layup, like that sequence right there, it was just like we was playing with speed, just playing our game.",
+      "text_blocks": [],
+      "start_seconds": 731,
+      "end_seconds": 760,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on the Raptors' late game run: It started with stops. We were getting tough stops, getting steals, and able to get out. We were playing with speed.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes breaks down the team's successful defensive stops and offensive execution in a late-game sequence.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qCqo8SqTB44",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 17,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "12:45",
+      "summary_phrase": "Ja'Kobe Walter on his composure and defensive growth",
+      "names_mentioned": [],
+      "excerpt": "Just staying composed, you know, he's a real chill dude, but he's just been staying composed.",
+      "quote": "Just staying composed, you know, he's a real chill dude, but he's just been staying composed this whole time. Really been affecting the game in ways that we always knew he can, and I think when he realized that he could really get up and start blocking shots like that, like he does so much for us defensively. He's getting his hands on balls, like it's just, it's just what he does defensively for us and it's huge, you know. Sangoon about to pass it over and his high hands, he just gets the steal and we out. Like that's just one of those stops that CMB, he's just adding to the game and it's been helping us out a lot.",
+      "text_blocks": [],
+      "start_seconds": 765,
+      "end_seconds": 812,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Scottie Barnes praises his teammate's defensive growth: He realized that he could really get up and start blocking shots like that. He does so much for us defensively.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Alperen Sengun"
+        ],
+        "teams": [
+          "TOR",
+          "HOU"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes praises a teammate's defensive composure and ability to force a turnover against Alperen Sengun.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qCqo8SqTB44",
+        "rank": 3
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 18,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "13:21",
+      "summary_phrase": "Ja'Kobe Walter on team versatility and defensive identity",
+      "names_mentioned": [
+        "Sangoon",
+        "KD",
+        "Fred"
+      ],
+      "excerpt": "He's the dog. I mean, like I said, that's just what we always knew he could do.",
+      "quote": "He's the dog. I mean, like I said, that's just what we always knew he could do. You know, he's been able to move his feet, he can guard one through five to be honest. He's super strong, super athletic. So, I mean, I think in front of all of us, he's turned into like a defensive monster. Like being able to block shots, get steals and stay in front of the ball, that's huge.",
+      "text_blocks": [],
+      "start_seconds": 801,
+      "end_seconds": 830,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on his teammate: He is the dog. He can guard one through five to be honest. He is super strong, super athletic. He has turned into a defensive monster.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes praises a teammate's defensive versatility and growth into a defensive force.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qCqo8SqTB44",
+        "rank": 4
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 19,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "13:59",
+      "summary_phrase": "Ja'Kobe Walter on consistency and winning plays",
+      "names_mentioned": [],
+      "excerpt": "You can always make winning plays, no matter what time of what you do.",
+      "quote": "I think, you know, you can do the same thing starting or coming off the bench, you can always make winning plays, no matter what time of what you do, what the rotation is. I think just trying to, you know, just to stay within the game, don't try to force anything, just kind of give what the game's giving you. If that is be elite on defense, then be elite on defense, if that's open shots, you know, get the rebound, like all that stuff is going to kind of get you into the game and then, so I really don't even think it matters coming off the bench, starting, you can always make winning plays.",
+      "text_blocks": [],
+      "start_seconds": 839,
+      "end_seconds": 884,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Scottie Barnes on rotation roles: You can do the same thing starting or coming off the bench, you can always make winning plays. I do not even think it matters.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes discusses the importance of making winning plays regardless of whether he is starting or coming off the bench.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qCqo8SqTB44",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 20,
+      "speaker": "Ja'Kobe Walter",
+      "timestamp": "14:35",
+      "summary_phrase": "Ja'Kobe Walter on team resilience and next-man-up mentality",
+      "names_mentioned": [],
+      "excerpt": "Next man up. I mean, next man up, we know we got it.",
+      "quote": "Next man up. I mean, next man up, we know we got it. We know what we got on the bench, we know how much hard work we put in and, you know, any given night, any NBA team can win if you play hard. And I think that's what our identity is, you know, we play hard, no matter who's on the floor. Every time we lose bodies, you know, these last couple years we've lost bodies, but we still won games just off the way we play. So, I mean, we're not going to let it shake us, we're not going to like get down on ourselves, feel bad for ourselves, cause at the end of the day we still got to play and they still got to compete with us.",
+      "text_blocks": [],
+      "start_seconds": 875,
+      "end_seconds": 926,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Scottie Barnes on the Raptors' resilience: Next man up. We know what we got on the bench. We are not going to let it shake us, we are not going to get down on ourselves.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Scottie Barnes discusses the team's next-man-up mentality in the face of injuries.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "qCqo8SqTB44",
+        "rank": 6
+      },
+      "speaker_source": "single-speaker video"
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "gY_-Dr7U6GM",
+  "url": "https://www.youtube.com/watch?v=gY_-Dr7U6GM",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-21T01:05:47Z",
+  "duration_seconds": 992,
+  "processed_at": "2026-12-21T07:24:14Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

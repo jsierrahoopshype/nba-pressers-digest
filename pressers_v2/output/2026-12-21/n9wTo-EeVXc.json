@@ -1,0 +1,89 @@
+{
+  "video_title": "Hawks vs. Thunder Postgame Press Conference: Head Coach Quin Snyder",
+  "speakers_seen": [
+    "Quin Snyder"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Quin Snyder",
+      "timestamp": "00:12",
+      "summary_phrase": "Quin Snyder on the difficulty of defending modern NBA perimeter shooters",
+      "names_mentioned": [],
+      "excerpt": "It's tough to run people off the line anymore because everybody just shot fakes and escape dribbles.",
+      "quote": "It's tough to run people off the line anymore because everybody just shot fakes and escape dribbles. Early in the game, I thought we were a step slow with other things and they were getting some looks that were cleaner than we'd like. I think if you get those, you usually shoot a higher percentage, but we were late. There were a number of situations where the offensive rebounds hurt us and those ended up in threes.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Quin Snyder on the challenge of defending modern perimeter shooters: It is tough to run people off the line because everybody just shot fakes and escape dribbles. We were a step slow early in the game.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ATL",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Quin Snyder discusses the challenges of defending perimeter shooters and the impact of offensive rebounds during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Quin Snyder",
+      "timestamp": "01:00",
+      "summary_phrase": "Quin Snyder praises the physical play of Zubi, Onyeka, and Jock",
+      "names_mentioned": [
+        "Hartenstein",
+        "Mara",
+        "Zubi",
+        "Onyeka",
+        "Jock"
+      ],
+      "excerpt": "I thought our guys battled. It's not just being big, it's being good players.",
+      "quote": "I thought our guys battled. It's not just being big, it's being good players. Whether we were smaller and spacing the floor and trying to pull them out away from the room, I think Hartenstein hit a couple really tough floaters, but that's what he does, and Mara hurts you a lot of ways as well. I thought they did a good job, not discounting any of that. I thought we had a hard time executing a lot of situations where we were trying to double team, or get, and we were just a step slow, both physically and also mentally, and those things usually go together.",
+      "text_blocks": [],
+      "start_seconds": 60,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Quin Snyder on his frontcourt rotation: I thought our guys battled. It is not just being big, it is being good players. We had a hard time executing situations where we were trying to double team, and we were just a step slow.",
+      "team": "Atlanta Hawks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Isaiah Hartenstein"
+        ],
+        "teams": [
+          "ATL",
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Quin Snyder evaluates his team's defensive performance and physical play against the Thunder's interior players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "n9wTo-EeVXc",
+  "url": "https://www.youtube.com/watch?v=n9wTo-EeVXc",
+  "channel_team": "Atlanta Hawks",
+  "published": "2026-12-21T02:54:56Z",
+  "duration_seconds": 140,
+  "processed_at": "2026-12-21T07:23:23Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

@@ -1,0 +1,159 @@
+{
+  "video_title": "Brandin Podziemski & Yaxel Lendeborg Bring Good Vibes After Win in Milwaukee | Dec. 20, 2026",
+  "speakers_seen": [
+    "Brandin Podziemski",
+    "Yaxel Lendeborg"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Yaxel Lendeborg",
+      "speakers": [],
+      "timestamp": "00:52",
+      "summary_phrase": "Yaxel Lendeborg on overcoming early game timidity and mental struggles",
+      "names_mentioned": [
+        "Steve Kerr"
+      ],
+      "excerpt": "I was losing the mental battle, the mental warfare. So before the game started today Steve told me",
+      "quote": "I was just being too timid. I kept making little mistakes in the beginning of the game and it would affect the way the rest of the game would go for me. I felt like I was in a dark little cloud in my mind and I was losing the mental battle, the mental warfare. So before the game started today Steve told me to go out there and shoot like 25, 26 shots. I never done that in my life but the fact that he is still giving me the green light and I haven't been playing that bad has helped me out.",
+      "verbatim_original_language": "",
+      "start_seconds": 52,
+      "end_seconds": 92,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Yaxel Lendeborg opens up about his mental struggles on the court, sharing that Steve Kerr told him to go out and shoot 25 or 26 shots to help him break out of a dark cloud and stop being so timid.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Steve Kerr"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Yaxel Lendeborg discusses overcoming his early game mental struggles and the confidence Steve Kerr showed in him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Brandin Podziemski",
+      "speakers": [],
+      "timestamp": "02:03",
+      "summary_phrase": "Brandin Podziemski on Yaxel Lendeborg's rebounding and impact",
+      "names_mentioned": [
+        "Yaxel Lendeborg"
+      ],
+      "excerpt": "I think what he did best tonight was commanded the boards for sure.",
+      "quote": "I think what he did best tonight was commanded the boards for sure. There were a lot of rebounds that looked like they could have gone their way and he either got a hand on them or he grabbed them over two people. The double-double really reflects the way he played tonight and we needed it to win.",
+      "verbatim_original_language": "",
+      "start_seconds": 123,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Brandin Podziemski credits Yaxel Lendeborg for his impact on the boards tonight, noting that his double double was essential to the Warriors win over Milwaukee.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Yaxel Lendeborg"
+        ],
+        "teams": [
+          "GSW",
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandin Podziemski praises Yaxel Lendeborg for his rebounding performance during the game against Milwaukee.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Brandin Podziemski",
+      "speakers": [],
+      "timestamp": "04:50",
+      "summary_phrase": "Brandin Podziemski on Yaxel Lendeborg's natural leadership abilities",
+      "names_mentioned": [
+        "Yaxel Lendeborg",
+        "Stephen Curry"
+      ],
+      "excerpt": "He is a natural born leader. He is somebody that I still look towards even though he is younger.",
+      "quote": "He is a natural born leader. He is somebody that I still look towards even though he is younger to get answers whenever today in game there are some mistakes that I made where I go and ask him what happened here, what did he see that I didn't see? Like he was saying, we are both very intelligent on the basketball court, have high IQ and stuff. So he is a guy that I love playing with because he gives me the extra space that I need to go make a bucket and I try to do the same for him. He will be our leader whenever Steph is out here.",
+      "verbatim_original_language": "",
+      "start_seconds": 290,
+      "end_seconds": 333,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "Brandin Podziemski calls Yaxel Lendeborg a natural born leader, saying he is a guy he looks to for answers on the court and someone who will be a leader for the Warriors whenever Steph Curry is out.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Yaxel Lendeborg",
+          "Stephen Curry"
+        ],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Brandin Podziemski discusses the leadership qualities of Yaxel Lendeborg and his role on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Yaxel Lendeborg",
+      "speakers": [],
+      "timestamp": "07:29",
+      "summary_phrase": "Yaxel Lendeborg on managing internal and external expectations as a rookie",
+      "names_mentioned": [],
+      "excerpt": "I feel like I have put more expectations on myself than anybody else.",
+      "quote": "I feel like I have put more expectations on myself than anybody else. Whenever you hear that everybody is out, you start feeling like man I got to step up, I got to be able to help my team. I was having good games early on so I am like okay maybe this will be my role. And then I started feeling like any night that I don't shoot above 50% or score over 20 points is a bad night. That is not what I was drafted to do. I am just filling in a spot right now until the main guys come back in. So I feel like that is my fault right there just for trying to overstep my ground.",
+      "verbatim_original_language": "",
+      "start_seconds": 449,
+      "end_seconds": 496,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Yaxel Lendeborg admits he has been putting too much pressure on himself as a rookie, saying he felt like any night he did not score 20 points was a bad night, but he is learning to just fill his role until the main guys return.",
+      "team": "Golden State Warriors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg reflects on the pressure he puts on himself as a rookie while filling in for injured teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "6GpIXQuaxd4",
+  "url": "https://www.youtube.com/watch?v=6GpIXQuaxd4",
+  "channel_team": "Golden State Warriors",
+  "published": "2026-12-21T05:10:35Z",
+  "duration_seconds": 500,
+  "processed_at": "2026-12-21T07:22:04Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

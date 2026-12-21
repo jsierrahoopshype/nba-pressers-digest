@@ -1,0 +1,259 @@
+{
+  "video_title": "Media Availability: Coach Caporn, Anthony Davis, and Trae Young | 12.20.26",
+  "speakers_seen": [
+    "Adam Caporn",
+    "Anthony Davis",
+    "Trae Young"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:00",
+      "summary_phrase": "Adam Caporn on costly defensive lapses in close game",
+      "names_mentioned": [],
+      "excerpt": "in a close game like that, two defensive errors that give them a catch and shoot three",
+      "quote": "Mostly I thought we just made timely errors. In a close game like that, two defensive errors that give them a catch and shoot three, that's a big factor. I can think of two really clear ones. I thought we were fighting, we just had a lapse.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 18,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Coach Adam Caporn says the loss came down to timely defensive errors. He pointed to two specific lapses that allowed catch and shoot threes as the difference in a close game.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Head coach Adam Caporn discusses defensive errors that cost his team the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Adam Caporn",
+      "timestamp": "00:42",
+      "summary_phrase": "Adam Caporn on offensive stagnation and ball movement issues",
+      "names_mentioned": [],
+      "excerpt": "our offense was not where it needed to be. We didn't move the basketball",
+      "quote": "Our offense was not where it needed to be. We didn't move the basketball, we let their switching bother us and the ball got way too sticky. That's my main challenge to the players in there, that we went individual when it was a close game.",
+      "verbatim_original_language": "",
+      "start_seconds": 42,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Adam Caporn says the offense got too stagnant down the stretch. He noted that the team let the opponent's switching bother them and the ball got way too sticky.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Head coach Adam Caporn explains why the team offense became stagnant and relied on individual play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Adam Caporn",
+      "timestamp": "01:21",
+      "summary_phrase": "Adam Caporn on the value of Anthony Davis's shooting",
+      "names_mentioned": [
+        "Anthony Davis"
+      ],
+      "excerpt": "he's a really good shooter and his three-point shooting helps us",
+      "quote": "He's a really good shooter and his three-point shooting helps us. I love his energy and his ability to push the pace, start offense, and he's a really smart player. He knows the offense, knows where people should be, and knows coverages.",
+      "verbatim_original_language": "",
+      "start_seconds": 81,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Coach Caporn praised Anthony Davis for his shooting and basketball IQ, noting that his ability to start the offense and read coverages is a major asset for the team.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anthony Davis"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Head coach Adam Caporn praises the shooting ability and basketball intelligence of Anthony Davis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Anthony Davis",
+      "timestamp": "03:27",
+      "summary_phrase": "Anthony Davis on team's defensive struggles and slow start",
+      "names_mentioned": [
+        "Trae Young"
+      ],
+      "excerpt": "we came off flat the third quarter. Rebounding was an issue for us",
+      "quote": "We came off flat the third quarter. Rebounding was an issue for us. We're trying to do the right things, but when you see the mismatch, try to create, sometimes our team is a bit aggressive on the team, so when you are attacking and you get to your goal, they're going to be in their region scrambling.",
+      "verbatim_original_language": "",
+      "start_seconds": 207,
+      "end_seconds": 229,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Anthony Davis says the team came out flat in the third quarter and struggled with rebounding, noting that their aggressive approach sometimes leaves them scrambling on defense.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Anthony Davis reflects on the team's defensive rebounding issues and struggles in the third quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Anthony Davis",
+      "timestamp": "05:47",
+      "summary_phrase": "Anthony Davis on reaching 20,000 career points milestone",
+      "names_mentioned": [],
+      "excerpt": "it means a lot. I don't know how many players have done that",
+      "quote": "It means a lot. I don't know how many players have done that, so it's a lot, obviously it would be a lot better with a win, but the milestone can be a thing, and to be able to reach that milestone, it's going to be with the league, not going to be realized on the area.",
+      "verbatim_original_language": "",
+      "start_seconds": 347,
+      "end_seconds": 369,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Anthony Davis on hitting the 20,000 career point milestone. He says it means a lot to reach the mark, though he admits it would have felt much better with a win.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Anthony Davis discusses his reaction to reaching the 20,000 career points milestone in a losing effort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Trae Young",
+      "timestamp": "08:25",
+      "summary_phrase": "Trae Young on his turnovers and team's offensive struggles",
+      "names_mentioned": [],
+      "excerpt": "I had too many turnovers tonight, a crucial one late in the game",
+      "quote": "I had too many turnovers tonight, a crucial one late in the game, that's on me, I'll be better. We just got to playing too slow and just not playing the way we were in the first quarter. When you get away from how you're playing, you can kind of get stagnated.",
+      "verbatim_original_language": "",
+      "start_seconds": 505,
+      "end_seconds": 525,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Trae Young takes accountability for his turnovers in tonight's loss. He says the team got away from their first quarter rhythm and started playing too slow.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Trae Young takes responsibility for his turnovers and the team's offensive stagnation late in the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Trae Young",
+      "timestamp": "10:05",
+      "summary_phrase": "Trae Young on leading by example and consistent effort",
+      "names_mentioned": [],
+      "excerpt": "I've always been a leader by example. I don't really know how to necessarily say it",
+      "quote": "I've always been a leader by example. I don't really know how to necessarily say it. I think it's just you just got to go out there and do it. A lot of guys want to win, they want to win, but it's another thing to just say you want to, and another thing that you go out there and do the little things each and every possession.",
+      "verbatim_original_language": "",
+      "start_seconds": 605,
+      "end_seconds": 631,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Trae Young on his leadership style. He says he prefers to lead by example, noting that wanting to win is different than actually doing the little things on every possession.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Trae Young describes his approach to leadership and the importance of consistent effort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Trae Young",
+      "timestamp": "12:25",
+      "summary_phrase": "Trae Young on Michael Brown Jr.'s potential in the league",
+      "names_mentioned": [
+        "Michael Brown Jr."
+      ],
+      "excerpt": "he's been good since high school. I went to Don's camp in high school",
+      "quote": "He's been good since high school. I went to Don's camp in high school and seen him there and was very impressed there. Even tonight he asked me a question during the game and just you can tell he's a student of the game, a sponge of the game.",
+      "verbatim_original_language": "",
+      "start_seconds": 745,
+      "end_seconds": 764,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Trae Young is impressed with Michael Brown Jr. calling him a student of the game. Young says he has been watching him since high school and noted that Brown was asking him questions during tonight's game.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Michael Brown Jr."
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Trae Young shares his thoughts on the potential and work ethic of Michael Brown Jr.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "Avm-PmDXxwU",
+  "url": "https://www.youtube.com/watch?v=Avm-PmDXxwU",
+  "channel_team": "Washington Wizards",
+  "published": "2026-12-21T02:14:44Z",
+  "duration_seconds": 773,
+  "processed_at": "2026-12-21T07:23:41Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}

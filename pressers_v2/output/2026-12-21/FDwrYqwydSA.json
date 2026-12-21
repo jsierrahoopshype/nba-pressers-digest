@@ -1,0 +1,122 @@
+{
+  "video_title": "Mike Woodson admits ‘unacceptable’ performance by Kings’ big men | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:39",
+      "summary_phrase": "Mike Woodson criticizes big men's performance against Giannis and Bam",
+      "names_mentioned": [
+        "Giannis",
+        "Bam"
+      ],
+      "excerpt": "I thought Giannis and Bam had their way tonight with our bigs and that's unacceptable.",
+      "quote": "I thought Giannis and Bam had their way tonight with our bigs and that's unacceptable. I got to get our bigs playing at a much higher level.",
+      "verbatim_original_language": "",
+      "start_seconds": 39,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Mike Woodson did not mince words after the loss to Miami and Milwaukee, calling the performance of his big men against Giannis and Bam unacceptable. He says he needs to get them playing at a much higher level.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo",
+          "Bam Adebayo"
+        ],
+        "teams": [
+          "SAC",
+          "MIL",
+          "MIA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson criticizes the performance of his big men after they struggled to defend Giannis Antetokounmpo and Bam Adebayo.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:52",
+      "summary_phrase": "Mike Woodson discusses free throw disparity in loss",
+      "names_mentioned": [],
+      "excerpt": "They shot 37 free throws, we shot 15. I like to think that we could have shot a few more.",
+      "quote": "I look at the fouls, they shot 37 free throws, we shot 15. It is what it is, but I like to think that we could have shot a few more had we got the call, but we didn't.",
+      "verbatim_original_language": "",
+      "start_seconds": 112,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson pointed to the free throw disparity after tonight's loss, noting the Kings shot 15 free throws compared to 37 for their opponents. He says it is what it is but believes they should have gotten more calls.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson comments on the free throw disparity between the Sacramento Kings and their opponents during the post-game press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:21",
+      "summary_phrase": "Mike Woodson on Giannis's perimeter shooting impact",
+      "names_mentioned": [
+        "Giannis"
+      ],
+      "excerpt": "When Giannis is making shots on the perimeter, he becomes even more a problem.",
+      "quote": "When Giannis is making shots on the perimeter, he becomes even more a problem.",
+      "verbatim_original_language": "",
+      "start_seconds": 141,
+      "end_seconds": 146,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Woodson on the difficulty of defending Giannis Antetokounmpo when his jumper is falling. He says when Giannis is making shots on the perimeter he becomes even more of a problem.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "SAC",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the tactical challenge posed by Giannis Antetokounmpo when he is successfully shooting from the perimeter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "FDwrYqwydSA",
+  "url": "https://www.youtube.com/watch?v=FDwrYqwydSA",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-21T02:07:45Z",
+  "duration_seconds": 156,
+  "processed_at": "2026-12-21T07:23:33Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

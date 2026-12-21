@@ -1,0 +1,214 @@
+{
+  "video_title": "Rick Carlisle, Pascal Siakam & Ivica Zubac on Road Win Over Clippers | Media Availability",
+  "speakers_seen": [
+    "Rick Carlisle",
+    "Pascal Siakam",
+    "Ivica Zubac"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rick Carlisle",
+      "timestamp": "00:07",
+      "summary_phrase": "Rick Carlisle on the Pacers' balanced team performance",
+      "names_mentioned": [
+        "Toppin",
+        "Siakam",
+        "Blake Wesley",
+        "Ubre",
+        "Furphy",
+        "Nemhard",
+        "McConnell",
+        "Nesmith",
+        "Zubac"
+      ],
+      "excerpt": "Our guys locked into a formula that's a good formula for us. It's a balanced way to play.",
+      "quote": "Our guys locked into a formula that's a good formula for us. It's a balanced way to play, where we're playing our speed and flow game along with mixing in some good execution stuff. Our veteran guys were terrific in this game. Toppin into the third quarter is legendary stuff, really. Siakam was great, Blake Wesley gave us really good minutes, we needed him tonight. Ubre got two quick fouls, Furphy is back, which is great to see, and he played solid in limited minutes. Our guard play was very, very good. Nemhard and McConnell were great. Nesmith hit big shots too. This is a tough situation for a guy like Zubac coming back, playing his first game, and I talked to him about his approach because I've been with guys that have a long time been with teams and then they go back to the arena, and he just had a really great approach. He was a workhorse in this game.",
+      "verbatim_original_language": "",
+      "start_seconds": 7,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rick Carlisle praised the Pacers balanced team effort in their win over the Clippers, calling Obi Toppin's third quarter performance legendary stuff.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Obi Toppin",
+          "Pascal Siakam",
+          "Blake Wesley",
+          "Kelly Oubre Jr.",
+          "Johnny Furphy",
+          "Andrew Nembhard",
+          "T.J. McConnell",
+          "Aaron Nesmith",
+          "Ivica Zubac"
+        ],
+        "teams": [
+          "IND",
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rick Carlisle discusses the Pacers' team performance and individual contributions following their game against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rick Carlisle",
+      "timestamp": "03:10",
+      "summary_phrase": "Rick Carlisle on the evolution of modern NBA point guards",
+      "names_mentioned": [
+        "Pascal"
+      ],
+      "excerpt": "The best point guards in the NBA now are guys that can balance leadership, playmaking and scoring.",
+      "quote": "The best point guards in the NBA now are guys that can balance leadership, playmaking and scoring. Anymore, it's really difficult to be a high-level point guard in this league if you don't have an aggression to score when needed, when appropriate. I thought he balanced the game out very, very well. When we went to some more execution stuff in the second half, he was masterful in the last seven, eight seconds of the clock, got fouled a couple times, hit Zubac for his little floater on time, on target, delivered the ball to Pascal very well.",
+      "verbatim_original_language": "",
+      "start_seconds": 190,
+      "end_seconds": 228,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rick Carlisle on the evolution of NBA point guards: It is difficult to be a high level point guard in this league if you do not have an aggression to score when needed.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ivica Zubac",
+          "Pascal Siakam"
+        ],
+        "teams": [
+          "IND",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Rick Carlisle analyzes the requirements for modern NBA point guards and praises specific player execution during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Pascal Siakam",
+      "speakers": [
+        "Unidentified reporter",
+        "Pascal Siakam"
+      ],
+      "timestamp": "08:46",
+      "summary_phrase": "Pascal Siakam on team identity without Tyrese Haliburton",
+      "names_mentioned": [
+        "Tyrese"
+      ],
+      "excerpt": "For us as a team, we got to find an identity without him.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Did your role kind of change with Tyrese being off the court, like as far as offensively and defensively, or would you say same?"
+        },
+        {
+          "speaker": "Pascal Siakam",
+          "text": "I mean, I think we have a play style and we play a certain way. I think obviously with Tyrese out, maybe a little bit more responsibility, but again, we play such a style that everyone can get involved and do their thing. I think it's just kind of like let coach make those decisions. I just want to go out there, play hard, and when they put me in position where I have to make plays, you just make the plays. For us as a team, we got to find an identity without him, and I think that's what we're working on. We got to be tough-minded, we got to play hard, give everything that we got as a team, play defense, and for us to be successful, we got to be able to find an identity without him."
+        }
+      ],
+      "start_seconds": 526,
+      "end_seconds": 589,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Pascal Siakam says the Pacers are still working to find an identity without Tyrese Haliburton, noting that the team must be tough minded and play hard to be successful.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tyrese Haliburton"
+        ],
+        "teams": [
+          "IND"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Pascal Siakam addresses how the Pacers are adjusting their play style and identity while Tyrese Haliburton is sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ivica Zubac",
+      "timestamp": "12:20",
+      "summary_phrase": "Ivica Zubac on the Clippers' road trip and team chemistry",
+      "names_mentioned": [
+        "Ty"
+      ],
+      "excerpt": "It's a big road trip for us, so starting off with a win was pretty good.",
+      "quote": "We talk, you know, any other time today was a little too much so we didn't get a chance, but we had a phone call here and there, so it's a big road trip for us, so starting off with a win was pretty good. I mean, obviously I wanted to play well and win the game, those were my expectations. Just wanted to to win. It's a big road trip for us, so starting off with a win was pretty good.",
+      "verbatim_original_language": "",
+      "start_seconds": 740,
+      "end_seconds": 772,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ivica Zubac says starting off the road trip with a win was pretty good and that his main expectation was just to play well and win the game.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Ivica Zubac reflects on the importance of starting a road trip with a victory after the Clippers' recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ivica Zubac",
+      "timestamp": "14:16",
+      "summary_phrase": "Ivica Zubac on the need for increased physicality on the glass",
+      "names_mentioned": [],
+      "excerpt": "They were more physical team in the first half, they had nine offensive boards.",
+      "quote": "Just play with more physicality. They were more physical team in the first half, they had nine offensive boards in the first half, so we knew we got to box out, we knew we can also do some damage on the offensive rebounding part, so we were just physical, more physical in the second half and it worked out for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 856,
+      "end_seconds": 878,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ivica Zubac says the key to the second half turnaround was playing with more physicality after the opponent dominated the glass early on.",
+      "team": "Indiana Pacers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Ivica Zubac explains the need for increased physical play and better rebounding to improve the team's performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "wsTOIZ_tmVU",
+  "url": "https://www.youtube.com/watch?v=wsTOIZ_tmVU",
+  "channel_team": "Indiana Pacers",
+  "published": "2026-12-21T06:50:41Z",
+  "duration_seconds": 878,
+  "processed_at": "2026-12-21T07:22:09Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}
