@@ -1,0 +1,154 @@
+{
+  "video_title": "Joe Mazzulla Provides Neemias Queta INJURY UPDATE | Celtics vs Pistons Pregame",
+  "speakers_seen": [
+    "Joe Mazzulla"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "00:00",
+      "summary_phrase": "Teammates supporting Mitch's conditioning and development",
+      "names_mentioned": [
+        "Mitch"
+      ],
+      "excerpt": "we need the best version of him and something that he's got to do",
+      "quote": "Knowing that we need the best version of him and something that he's got to do and we just work to do it together. So, pretty simple. Mitch works hard. Try to be there with him, all the guys. But this is something that we know at his best, he can be great for us so we got to hold him accountable to it. We got to be there with him along the way.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Joe Mazzulla on the team approach to player development: We know at his best he can be great for us so we have to hold him accountable to it and be there with him along the way.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Mitchell Robinson"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Joe Mazzulla discusses the team's efforts to support Mitchell Robinson's conditioning and development.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "01:12",
+      "summary_phrase": "Importance of team communication and accountability",
+      "names_mentioned": [],
+      "excerpt": "we need everybody to be able to lead and communicate and talk and hold each other accountable",
+      "quote": "It's important because we need everybody to be able to lead and communicate and talk and hold each other accountable and be able to go to different lengths to become the team that we want to become throughout the entire season. So, obviously they have great personalities, but it's really everybody in the locker room, staff, players, just got to push each other to be better, whether that's on the court, off the court.",
+      "text_blocks": [],
+      "start_seconds": 72,
+      "end_seconds": 100,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Joe Mazzulla emphasizes the need for collective leadership and accountability in the locker room to reach the team goals for the season.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Joe Mazzulla explains the importance of leadership and accountability among players and staff throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "02:25",
+      "summary_phrase": "Developing young players through clear role expectations",
+      "names_mentioned": [
+        "Banton",
+        "Jordan",
+        "Harper Jr.",
+        "Ugo"
+      ],
+      "excerpt": "it just comes down to the role that the team needs you to play",
+      "quote": "It just comes down to the role that the team needs you to play and having an understanding of what gives us the best chance to win and take advantage of the roster that we have and guys being able to do different things. So, those guys have a clear understanding and open-mindedness to what helps us win every night and what minutes are available and how they're available and that could change every night.",
+      "text_blocks": [],
+      "start_seconds": 145,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Joe Mazzulla on managing rotation minutes: Guys have a clear understanding and open mindedness to what helps us win every night and what minutes are available and that could change every night.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Joe Mazzulla discusses how players adapt to changing roles and minutes based on what helps the team win.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Joe Mazzulla",
+      "timestamp": "04:06",
+      "summary_phrase": "Neemias Queta injury update",
+      "names_mentioned": [
+        "Nemi"
+      ],
+      "excerpt": "just a bone bruise on his knee and it'll be day-to-day",
+      "quote": "Just a bone bruise on his knee and it'll be day-to-day. Just look at him again tomorrow and it's not too bad, but just a bone bruise.",
+      "text_blocks": [],
+      "start_seconds": 246,
+      "end_seconds": 256,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "Neemias Queta is day to day with a bone bruise on his knee according to Joe Mazzulla.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Neemias Queta"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Joe Mazzulla provides an injury update on Neemias Queta, stating he has a bone bruise and is day-to-day.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "cZJvvihdexg",
+  "url": "https://www.youtube.com/watch?v=cZJvvihdexg",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-20T23:34:24Z",
+  "duration_seconds": 267,
+  "processed_at": "2026-12-21T08:16:56Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

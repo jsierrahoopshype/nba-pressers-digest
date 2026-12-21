@@ -1,0 +1,97 @@
+{
+  "video_title": "Mike Woodson analyzes Kings’ big man matchup against Heat | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:41",
+      "summary_phrase": "Mike Woodson on defensive aggression and rotation challenges",
+      "names_mentioned": [],
+      "excerpt": "we just from a pick and roll standpoint we just trying to be more aggressive on the ball",
+      "quote": "We just from a pick and roll standpoint we just trying to be more aggressive on the ball and trying to maintain the backside of our defense where we in position once the ball is kicked somewhere to rotate. It's kind of been our biggest problems in terms of closeouts and it's pretty much everybody in the league when you put two on the ball or you rotating, players are so good in this league they beat you off the bounce and now you got problems. So we got to get better in that area but we making some strides I think.",
+      "verbatim_original_language": "",
+      "start_seconds": 41,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson says the team is focusing on being more aggressive in pick and roll defense and improving their rotations to limit open shots off the bounce.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the team's defensive strategy regarding pick and roll coverage and rotation challenges.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:40",
+      "summary_phrase": "Woodson on managing foul trouble against Bam Adebayo and Giannis Antetokounmpo",
+      "names_mentioned": [
+        "Bam Adebayo",
+        "Giannis Antetokounmpo",
+        "Domantas Sabonis",
+        "Precious Achiuwa",
+        "Max Christie",
+        "Dylan Windler"
+      ],
+      "excerpt": "we can't run from it, it's what it is. They Miami has two great players up front",
+      "quote": "We can't run from it, it's what it is. They Miami has two great players up front and you just mentioned Bam and Giannis and we'll match them tonight with Sabonis and Precious. And our backup guys have got to be ready in case we do experience some foul trouble early. Max and Dylan, our next two big guys, they're next guys up. So I can't worry about the fouls, I just think that we got to come in here and battle. We played a pretty good game back at home when we played them but Giannis kind of had his way and Clay got away from us. So those are all key matchups that we got to key in on.",
+      "verbatim_original_language": "",
+      "start_seconds": 100,
+      "end_seconds": 147,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Woodson says the team is ready to battle Bam Adebayo and Giannis Antetokounmpo tonight and notes that Max and Dylan will need to be ready if foul trouble hits the frontcourt.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bam Adebayo",
+          "Giannis Antetokounmpo",
+          "Domantas Sabonis",
+          "Precious Achiuwa",
+          "Max Christie",
+          "Dylan Windler"
+        ],
+        "teams": [
+          "SAC",
+          "MIA",
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson explains his rotation plan for handling foul trouble against Bam Adebayo and Giannis Antetokounmpo.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "nhYVde_3Z7k",
+  "url": "https://www.youtube.com/watch?v=nhYVde_3Z7k",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-20T22:31:51Z",
+  "duration_seconds": 151,
+  "processed_at": "2026-12-21T08:16:55Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

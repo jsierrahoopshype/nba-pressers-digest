@@ -1,0 +1,218 @@
+{
+  "video_title": "Tuomas Iisalo Press Conference | Grizzlies vs. Suns",
+  "speakers_seen": [
+    "Tuomas Iisalo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "00:05",
+      "summary_phrase": "Tuomas Iisalo on the decisive third quarter against the Suns",
+      "names_mentioned": [
+        "Booker"
+      ],
+      "excerpt": "very bad six seven minute stretch in the third quarter that I think ultimately decided it",
+      "quote": "We had a very bad six seven minute stretch in the third quarter that I think ultimately decided it. Not because of necessary, I think we were up maybe eight or nine points and then went almost ten down during that period where Booker got going and thought after that we were playing catch up all the time. He was feeling it and it seemed like in one-on-one settings it was very hard to contain him. Start sending out the second defender and then now other guys had way more space, also rebounding got stretched out.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo says a bad six to seven minute stretch in the third quarter decided the game against the Suns, noting that Devin Booker getting going made it very hard to contain him in one on one settings.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "MEM",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo discusses the Grizzlies' loss to the Suns and the impact of Devin Booker's performance in the third quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "01:18",
+      "summary_phrase": "Tuomas Iisalo on the Suns' defensive scheme against ball screens",
+      "names_mentioned": [
+        "Cam"
+      ],
+      "excerpt": "they toggled between their downing coverages and their switching coverages",
+      "quote": "They toggled between their downing coverages and their switching coverages. With Zach they were more in those downing coverages and then with the two units they were switching. That is something we have seen throughout the season. It is not a first for us, but I did not think our ball movement or our flow was particularly good. We were playing in the middle of the floor almost the whole time and they did a good job communicating that.",
+      "text_blocks": [],
+      "start_seconds": 78,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo breaks down the Suns defensive scheme, noting they toggled between downing and switching coverages and that the Grizzlies ball movement and flow were not particularly good.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach Edey"
+        ],
+        "teams": [
+          "MEM",
+          "PHX"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Tuomas Iisalo explains the Suns' defensive strategy against Zach Edey and the Grizzlies' offensive struggles.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "02:06",
+      "summary_phrase": "Tuomas Iisalo on helping Jaylen Wells find his shooting rhythm",
+      "names_mentioned": [
+        "Jaylen Wells"
+      ],
+      "excerpt": "get to the free throw line, get a layup, get an easy bucket out of transition",
+      "quote": "We get to the free throw line, get a layup, get an easy bucket out of transition. He has been doing those things for the whole season, got to the free throw line today also and then keep taking those open shots. Those are the things that we are doing and he is going to keep taking those shots. There is not much more to it.",
+      "text_blocks": [],
+      "start_seconds": 126,
+      "end_seconds": 151,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo on Jaylen Wells finding his rhythm: He has been doing the right things all season, getting to the line and taking open shots. There is not much more to it.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jaylen Wells"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo comments on how Jaylen Wells can regain his shooting rhythm through transition play and free throws.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "03:11",
+      "summary_phrase": "Tuomas Iisalo on maintaining team effort and chemistry",
+      "names_mentioned": [],
+      "excerpt": "I don't think there's like a big mental shift that we have to do",
+      "quote": "I don't think there is a big mental shift that we have to do. I think that word is incredibly overused in all of sports. We just have to play better. It is like the team chemistry thing, you know. Which one comes first, winning or team chemistry? It is usually the winning. We don't really have great chemistry on teams that keep losing. Same way like this, confidence comes from playing better basketball because you know you are up to the task.",
+      "text_blocks": [],
+      "start_seconds": 191,
+      "end_seconds": 223,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Tuomas Iisalo on team chemistry: Which comes first, winning or chemistry? It is usually the winning. We do not really have great chemistry on teams that keep losing.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo shares his perspective on team chemistry and the relationship between winning and confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "04:22",
+      "summary_phrase": "Tuomas Iisalo on the team's usage of Edy Tavares",
+      "names_mentioned": [
+        "Edy",
+        "Kevin Garnett",
+        "Zach"
+      ],
+      "excerpt": "this is not tennis, this is not golf",
+      "quote": "I get the question, I understand it. And at the same time I am like, what a reductionist way to think about any type of game because this is, in the words of the great Kevin Garnett, this is not tennis, this is not golf. We are not trying to optimize one player's shooting percentages. We are trying to optimize the team offense and that is the one we are trying to figure out. The key element to Zach is he is plus 17 today. He is more than doing his own job. Because of his gravity, I think he has been second most efficient finisher for us based on true shooting. The teams are choosing a lot of times to send a third defender to meet him, so they have two defenders on the handler and then a third defender to cover him. And then that shot is going to go to someone else.",
+      "text_blocks": [],
+      "start_seconds": 262,
+      "end_seconds": 322,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Tuomas Iisalo defends the team usage of Edy Tavares, calling the focus on individual stats a reductionist way to think: This is not tennis, this is not golf. We are trying to optimize the team offense.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Edy Tavares",
+          "Kevin Garnett"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo addresses questions regarding the team's offensive usage of Edy Tavares and the importance of team-oriented play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "07:05",
+      "summary_phrase": "Tuomas Iisalo on Zach's status for upcoming back-to-back games",
+      "names_mentioned": [
+        "Zach"
+      ],
+      "excerpt": "the good part is he's progressing, he's felt good today almost 25 minutes and no setbacks",
+      "quote": "We will see. I am waiting for the medical report and don't know yet. But the good part is he is progressing, he is felt good today almost 25 minutes and no setbacks, so very happy about that.",
+      "text_blocks": [],
+      "start_seconds": 425,
+      "end_seconds": 440,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo says he is waiting on a medical report for Zach but is happy with his progress after playing nearly 25 minutes with no setbacks.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach Edey"
+        ],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Tuomas Iisalo provides an update on Zach Edey's health status and his progression following recent game action.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "s4MGZloulTM",
+  "url": "https://www.youtube.com/watch?v=s4MGZloulTM",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-20T23:55:12Z",
+  "duration_seconds": 449,
+  "processed_at": "2026-12-21T08:17:01Z",
+  "run_id": "2026-12-21-overnight",
+  "is_one_off": false
+}
