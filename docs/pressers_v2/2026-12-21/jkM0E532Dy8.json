@@ -1,0 +1,650 @@
+{
+  "video_title": "Dusty May And Zaccharie Risacher | Full Dallas Mavericks Practice Interviews",
+  "speakers_seen": [
+    "Dusty May",
+    "Zaccharie Risacher"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:07",
+      "summary_phrase": "Kyrie Irving will not play in the next two games",
+      "names_mentioned": [
+        "Kyrie Irving"
+      ],
+      "excerpt": "we do not expect to have him the next two games",
+      "quote": "We do not expect to have him the next two games.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 12,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 2,
+      "social_post": "Dusty May confirms Kyrie Irving will not play in the next two games for the Mavericks.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dusty May provides an update on the availability of Kyrie Irving for the upcoming games.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "00:38",
+      "summary_phrase": "Derrick Jones Jr. impacts the game in many ways",
+      "names_mentioned": [
+        "Derrick Jones Jr."
+      ],
+      "excerpt": "Derrick impacts the game in so many different ways",
+      "quote": "Derrick impacts the game in so many different ways. It is a high IQ player, his communication is elite. He is also a smart offensive player. So I just think he checks a lot of boxes for us and when he is on the court, the other four guys are usually a little bit better players just because of his presence.",
+      "text_blocks": [],
+      "start_seconds": 38,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dusty May on Derrick Jones Jr: He is a high IQ player and his communication is elite. He checks a lot of boxes for us.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Derrick Jones Jr."
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dusty May discusses the impact and skill set of Derrick Jones Jr. on the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "01:05",
+      "summary_phrase": "The Warriors will be a tough road trip challenge",
+      "names_mentioned": [
+        "Stephen Curry",
+        "Klay Thompson",
+        "Draymond Green"
+      ],
+      "excerpt": "The Warriors will start with Steph and they are playing different guys, different lineups",
+      "quote": "The Warriors will start with Steph and they are playing different guys, different lineups as they have Klay and Steph and Draymond in and out. So they are still evolving with their rotations and hold that together until they get more of their guys back. But they rarely lose at home. Anytime you are talking about the Warriors, the gravity that Steph causes is concern number one, but it is going to be a tough road trip for us.",
+      "text_blocks": [],
+      "start_seconds": 65,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May on the upcoming road trip: Anytime you are talking about the Warriors the gravity that Steph causes is concern number one.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry",
+          "Klay Thompson",
+          "Draymond Green"
+        ],
+        "teams": [
+          "DAL",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Dusty May previews the upcoming road game against the Golden State Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "01:37",
+      "summary_phrase": "Expect improvement from Dereck Lively II as he matures",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "now that he is no longer a teenager, we expect him to make a drastic improvement",
+      "quote": "Now that he is no longer a teenager, we expect him to make a drastic improvement in a number of areas.",
+      "text_blocks": [],
+      "start_seconds": 97,
+      "end_seconds": 105,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dusty May expects Dereck Lively II to make a drastic improvement in a number of areas now that he is no longer a teenager.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May expresses expectations for Dereck Lively II's improvement as he matures.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "02:38",
+      "summary_phrase": "Dereck Lively II is an elite processor and teammate",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "that is elite processing, that is elite thinking",
+      "quote": "I have been maybe 10 or 15 times this year, I have been like, wow, that is elite processing, that is elite thinking. And then the best part though, like I have said the other night, is just how great of a teammate he is. He wants to be one of the guys, winning is important, and his unselfishness and intangibles are what make him.",
+      "text_blocks": [],
+      "start_seconds": 158,
+      "end_seconds": 183,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Dusty May on Dereck Lively II: I have been maybe 10 or 15 times this year like wow that is elite processing that is elite thinking.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dusty May praises the processing speed and character of Dereck Lively II.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dusty May",
+      "timestamp": "03:14",
+      "summary_phrase": "Dereck Lively II's status for the road trip",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "he worked out yesterday shooting the ball, I do not know his exact timeline",
+      "quote": "He worked out yesterday shooting the ball. I do not know his exact timeline, but he is on the trip, I believe so. I have not heard otherwise.",
+      "text_blocks": [],
+      "start_seconds": 194,
+      "end_seconds": 205,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Dereck Lively II is on the road trip with the Mavericks according to Dusty May.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dusty May provides an update on Dereck Lively II's status for the team's road trip.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dusty May",
+      "timestamp": "03:26",
+      "summary_phrase": "Dereck Lively II and Maxi Kleber injury updates",
+      "names_mentioned": [
+        "Dereck Lively II",
+        "Maxi Kleber"
+      ],
+      "excerpt": "Lively played yesterday, looked very good",
+      "quote": "Lively played yesterday, looked very good. Kleber is not quite as far along as Lively, but yeah, Lively had a good workout yesterday.",
+      "text_blocks": [],
+      "start_seconds": 206,
+      "end_seconds": 215,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Injury update from Dusty May: Dereck Lively II looked very good in his workout yesterday while Maxi Kleber is not quite as far along.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II",
+          "Maxi Kleber"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dusty May gives injury updates on Dereck Lively II and Maxi Kleber following practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Dusty May",
+      "timestamp": "04:06",
+      "summary_phrase": "Dereck Lively II's playmaking and athleticism are standout traits",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "Lively's playmaking is something that I think jumps out at you",
+      "quote": "Lively's playmaking is something that I think jumps out at you, his decision-making. And then on game days, he has a different level of athleticism and fluidity to his game. He is just a really good player. The more of those we can have that is also competitive and unselfish, it is going to make us a better group.",
+      "text_blocks": [],
+      "start_seconds": 246,
+      "end_seconds": 269,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on Dereck Lively II: His playmaking is something that I think jumps out at you his decision making.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May highlights the playmaking and athletic traits of Dereck Lively II.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Dusty May",
+      "timestamp": "04:34",
+      "summary_phrase": "Team confidence is growing without Kyrie Irving",
+      "names_mentioned": [
+        "Kyrie Irving",
+        "Grant Williams",
+        "Josh Green",
+        "Jaden Hardy"
+      ],
+      "excerpt": "our confidence is growing, especially with the non-Kyrie minutes",
+      "quote": "Our confidence is growing, especially with the non-Kyrie minutes. Grant Williams stepped up and been very aggressive creating offense with that group. Santi's minutes together with Res have been very productive. Jaden Hardy's playmaking, without Kyrie, Jaden has the ball in his hands more and is able to create more. So there is a number of things just as we figure ourselves out without Kyrie.",
+      "text_blocks": [],
+      "start_seconds": 274,
+      "end_seconds": 299,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May says the team's confidence is growing during non-Kyrie Irving minutes.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Kyrie Irving",
+          "Grant Williams",
+          "Jaden Hardy"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dusty May discusses how the team is adjusting and finding confidence while Kyrie Irving is sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Dusty May",
+      "timestamp": "05:18",
+      "summary_phrase": "Dereck Lively II's development in finishing and defense",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "he has worked a lot on his finishing in the paint other than dunks",
+      "quote": "He has worked a lot on his finishing in the paint other than dunks. He has got great touch. He runs, he can switch one through five, he can trap ball screens, it gives you a lot of variability in ball screen coverages. And just his presence and energy on the court is extremely uplifting.",
+      "text_blocks": [],
+      "start_seconds": 318,
+      "end_seconds": 339,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on Dereck Lively II: He has worked a lot on his finishing in the paint other than dunks. He has got great touch.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May details the development of Dereck Lively II's finishing and defensive versatility.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Dusty May",
+      "timestamp": "06:00",
+      "summary_phrase": "Dereck Lively II's performance and adjustment period",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "Dereck is in a great situation there, he is playing well",
+      "quote": "Dereck is in a great situation there, he is playing well. He bounced back and had another really big game last night. Huge second half last night, so happy for him and excited to see him over the holidays. Most mid-major players go up to the high-major level and there is an adjustment period. I think his adjustment period for us was maybe two games, three games.",
+      "text_blocks": [],
+      "start_seconds": 360,
+      "end_seconds": 386,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Dusty May on Dereck Lively II: Most mid-major players go up to the high-major level and there is an adjustment period. I think his adjustment period for us was maybe two games, three games.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May reflects on the rapid adjustment period of Dereck Lively II to the NBA level.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "07:31",
+      "summary_phrase": "Dereck Lively II brings great energy to the team",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "he is a great player and everybody knows that, he is bringing the energy every day",
+      "quote": "He is a great player and everybody knows that. He is bringing the energy every day when we are getting in here, so having him on the court, I am looking forward to it. I feel like it is going to really help us on both sides on the floor.",
+      "text_blocks": [],
+      "start_seconds": 451,
+      "end_seconds": 470,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Zaccharie Risacher on Dereck Lively II: He is bringing the energy every day when we are getting in here.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Zaccharie Risacher discusses the energy Dereck Lively II brings to the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "07:55",
+      "summary_phrase": "Dereck Lively II's versatility helps on both ends",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "I know he is versatile, he is going to help us a lot on defense",
+      "quote": "I know he is versatile, he is going to help us a lot on defense, but like he got skills offensively, so like I said, he is going to help us on both ends and yeah, I am excited to play with him.",
+      "text_blocks": [],
+      "start_seconds": 475,
+      "end_seconds": 492,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Zaccharie Risacher on Dereck Lively II: I know he is versatile he is going to help us a lot on defense but like he got skills offensively.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Zaccharie Risacher comments on the versatility and offensive skills of Dereck Lively II.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "08:28",
+      "summary_phrase": "Confidence is building through hard work and team play",
+      "names_mentioned": [],
+      "excerpt": "it is a reflection of all the work I am putting every day",
+      "quote": "It is a reflection of all the work I am putting every day. It is good to see that it works, it pays off during the game. So yeah, got to keep doing what I have been doing my whole career and I am excited.",
+      "text_blocks": [],
+      "start_seconds": 508,
+      "end_seconds": 525,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Zaccharie Risacher on his recent play: It is a reflection of all the work I am putting every day. It is good to see that it works.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher reflects on his personal growth and the results of his hard work.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "09:30",
+      "summary_phrase": "Confidence comes from consistent work and learning",
+      "names_mentioned": [],
+      "excerpt": "I feel like it is just a reflection of the work that I am putting",
+      "quote": "I feel like it is just a reflection of the work that I am putting. Obviously I am more confident also, but it is just getting games after game I keep learning, keep adjusting too. So the last few games I was feeling good and yeah just like you know getting comfortable getting to the to that flow.",
+      "text_blocks": [],
+      "start_seconds": 570,
+      "end_seconds": 592,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Zaccharie Risacher on his adjustment to the NBA: I keep learning keep adjusting too. I was feeling good and just getting comfortable getting to that flow.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher explains how he is gaining confidence through consistent play and learning.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 16,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "10:32",
+      "summary_phrase": "Dereck Lively II's birthday tradition",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "the rookie saying happy birthday to him after practice, it was fun",
+      "quote": "The rookie saying happy birthday to him after practice, it was fun, a little tradition. Good for him, finally an adult.",
+      "text_blocks": [],
+      "start_seconds": 632,
+      "end_seconds": 640,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 8,
+      "social_post": "Zaccharie Risacher on Dereck Lively II turning 20: The rookie saying happy birthday to him after practice it was fun a little tradition. Good for him finally an adult.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher mentions a team tradition regarding Dereck Lively II's birthday.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 17,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "10:55",
+      "summary_phrase": "Dereck Lively II's maturity is special for his age",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "knowing that he was still a teenager gets pretty pretty special",
+      "quote": "I mean, I feel like even like as a player, it is amazing, but like knowing that he was still a teenager gets pretty pretty special. But the way he plays, the way he has been playing this season, it is unbelievable and I feel like he really helped us get those wins.",
+      "text_blocks": [],
+      "start_seconds": 655,
+      "end_seconds": 675,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Zaccharie Risacher on Dereck Lively II: Knowing that he was still a teenager gets pretty special. But the way he plays it is unbelievable.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher praises the maturity and performance of Dereck Lively II.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "11:34",
+      "summary_phrase": "Team is adjusting and staying aggressive without Kyrie Irving",
+      "names_mentioned": [
+        "Kyrie Irving"
+      ],
+      "excerpt": "we are better with Kyrie playing with us, but I feel like we do not want that",
+      "quote": "We are better with Kyrie playing with us, but I feel like we do not want that to stop us from winning. And that is good that we keep our pace, keep our flow. So when he comes back, we are going to be even better.",
+      "text_blocks": [],
+      "start_seconds": 694,
+      "end_seconds": 712,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Zaccharie Risacher: We are better with Kyrie playing with us but I feel like we do not want that to stop us from winning.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Zaccharie Risacher discusses the team's mindset while playing without Kyrie Irving.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 19,
+      "speaker": "Zaccharie Risacher",
+      "timestamp": "12:21",
+      "summary_phrase": "Defense is a key strength for the team",
+      "names_mentioned": [],
+      "excerpt": "the defense is one of our strengths and we can tell like deflections, steals",
+      "quote": "The defense is one of our strengths and we can tell like deflections, steals, that feeds our offense too. Then we are able to push the ball, run the floor and get easy buckets. So it is a big part of our game and yeah just like a reflection of the work that we have been doing since the training camp.",
+      "text_blocks": [],
+      "start_seconds": 741,
+      "end_seconds": 764,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Zaccharie Risacher: The defense is one of our strengths and we can tell like deflections steals that feeds our offense too.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Zaccharie Risacher identifies defense as a primary strength for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "jkM0E532Dy8",
+  "url": "https://www.youtube.com/watch?v=jkM0E532Dy8",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-21T17:42:43Z",
+  "duration_seconds": 800,
+  "processed_at": "2026-12-21T22:04:02Z",
+  "run_id": "2026-12-21T2202Z-14utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

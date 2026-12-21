@@ -1,0 +1,87 @@
+{
+  "video_title": "Erik Spoelstra on Giannis Antetokounmpo not getting his share of calls",
+  "speakers_seen": [
+    "Erik Spoelstra"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "00:00",
+      "summary_phrase": "Erik Spoelstra on Giannis Antetokounmpo's relentless competitive spirit",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "What's not normal is to be that on with your competitive spirit every single night.",
+      "quote": "He's been doing this for close to 15 years now, but when you see Giannis at this point in his career still going down the lane and sending two guys flying, even though you're locked in at that moment, this is not normal. What's not normal is to be that on with your competitive spirit every single night. We don't take it for granted, but that is a talent, it's a skill, and a mentality to try to dominate your opponent. It's an aggressive attack against the league that has tried to scheme against it. We've been on the other side of it with multiple defenders trying to get in front of him, but he's relentless. You're going to have to be locked in literally every single possession.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 49,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Erik Spoelstra on Giannis Antetokounmpo: To be that on with your competitive spirit every single night is not normal. It is a talent, a skill, and a mentality to try to dominate your opponent.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MIA",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses the competitive spirit and relentless playing style of Giannis Antetokounmpo following a game against the Milwaukee Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "00:56",
+      "summary_phrase": "Erik Spoelstra on Giannis Antetokounmpo's physical playstyle and officiating",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "There are smaller players in this league that get away with nuanced drawing of fouls.",
+      "quote": "He had 14 free throw attempts tonight and I thought that could have been 20. There are smaller players in this league that get away with nuanced drawing of fouls. He's not doing that. It's a mini car wreck every time he drives and they allow a lot of physicality going against him on those drives. But we sure appreciate it because it allows you to establish a level of force and physicality to your game that everybody else can just settle into.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Erik Spoelstra says Giannis Antetokounmpo should have had more free throws tonight. He noted that while smaller players get calls for nuanced fouls, Giannis drives are a mini car wreck where the league allows a lot of physicality against him.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Giannis Antetokounmpo"
+        ],
+        "teams": [
+          "MIA",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra comments on the physical nature of Giannis Antetokounmpo's drives and the officiating regarding foul calls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "YDncvjtAyEM",
+  "url": "https://www.youtube.com/watch?v=YDncvjtAyEM",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-21T18:34:10Z",
+  "duration_seconds": 96,
+  "processed_at": "2026-12-21T22:03:41Z",
+  "run_id": "2026-12-21T2202Z-14utc",
+  "is_one_off": false
+}

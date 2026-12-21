@@ -1,0 +1,328 @@
+{
+  "video_title": "LIVE: Pelicans vs. Spurs Postgame Interviews 12/20/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "13:09",
+      "summary_phrase": "Spurs' defensive pressure disrupted Pelicans' offensive flow",
+      "names_mentioned": [
+        "Wemby"
+      ],
+      "excerpt": "they did a heck of a job blowing our actions up, pushing us off our spots",
+      "quote": "You got to give them credit. They did a heck of a job blowing our actions up, pushing us off our spots, funneling the ball to Wemby, him sitting in the paint. That's why he does that defensively, puts a problem at the rim. Part of it is us getting to our spots earlier, easier, fighting for those positions, and then when we do find the sprays and the open shots, you got to take them because he's sitting in that paint waiting for you and that's where they're funneling that basketball.",
+      "text_blocks": [],
+      "start_seconds": 789,
+      "end_seconds": 824,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on the Spurs defensive gameplan: They did a heck of a job blowing our actions up, pushing us off our spots, and funneling the ball to Wemby at the rim.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "NOP",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley discusses how the Spurs' defensive strategy centered on Victor Wembanyama impacted the Pelicans' offensive performance.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "6JLmC375ro0",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "13:42",
+      "summary_phrase": "Pelicans' young roster learning to fight through adversity",
+      "names_mentioned": [],
+      "excerpt": "the ability to continue to fight no matter what the score was, I think we got to continue",
+      "quote": "That's just part of this game and part of these guys in five games together learning each other. It looked like that in a lot of moments within this game, just being able to get connected on the same page with some things. But the ability to continue to fight no matter what the score was, I think we got to continue to do that, then you find your ways to find the rhythm together in those moments.",
+      "text_blocks": [],
+      "start_seconds": 822,
+      "end_seconds": 852,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the Pelicans current struggles: It is part of these guys in five games together learning each other. We have to continue to fight no matter what the score is.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jamahl Mosley reflects on the challenges of a new roster learning to play together after five games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "14:10",
+      "summary_phrase": "Pelicans can carry fourth-quarter momentum into tomorrow's game",
+      "names_mentioned": [],
+      "excerpt": "how you feel right now, you got a chance to take over and do something for it tomorrow",
+      "quote": "That's the great part about the NBA. How you feel right now, you got a chance to take over and do something for it tomorrow. That's the great part about the league.",
+      "text_blocks": [],
+      "start_seconds": 850,
+      "end_seconds": 862,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the quick turnaround: That is the great part about the NBA. How you feel right now, you got a chance to take over and do something for it tomorrow.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley comments on the nature of the NBA schedule allowing for a quick turnaround after a loss.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "6JLmC375ro0",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "14:32",
+      "summary_phrase": "Pelicans' record reflects roster instability and injuries",
+      "names_mentioned": [],
+      "excerpt": "it's hard to get the balance of what that really looks like with the different variations",
+      "quote": "The record is what the record is. Now, it's hard to get the balance of what that really looks like with the different variations of things. You go from moves, trades, injuries, guys in, guys out, to get a full assessment. We've done some good things. We've also done some things that don't look like what we're happy to be how we're playing at moments. And so, that's the part we're going to have to keep assessing, keep looking at it.",
+      "text_blocks": [],
+      "start_seconds": 872,
+      "end_seconds": 903,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on the Pelicans record: It is hard to get the balance of what that really looks like with the different variations of things. You go from moves, trades, injuries, guys in, guys out.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "trades",
+          "injuries"
+        ],
+        "context": "Jamahl Mosley explains that the team's record is difficult to assess due to roster instability caused by trades and injuries.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "6JLmC375ro0",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "15:36",
+      "summary_phrase": "Pelicans must improve spacing and decision-making when attacking the paint",
+      "names_mentioned": [],
+      "excerpt": "how do we relocate and space when we get down there and we draw the crowd",
+      "quote": "First, getting there, which is a beautiful thing. We'd have a problem if we're not, if teams were keeping us out of the paint. Now, the second side of it is, how do we relocate and space when we get down there and we draw the crowd, how do we find the opening? And that's the next piece of it. We can generate a ton of feet-set, knockdown open threes. We just have to continue to be willing to make that pass out because we're getting down there.",
+      "text_blocks": [],
+      "start_seconds": 936,
+      "end_seconds": 970,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on offensive spacing: We can generate a ton of feet set knockdown open threes. We just have to continue to be willing to make that pass out because we are getting down there.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the need for better spacing and decision-making when the Pelicans penetrate the paint.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "6JLmC375ro0",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "16:16",
+      "summary_phrase": "Pelicans need to prioritize good shots over quick shots",
+      "names_mentioned": [],
+      "excerpt": "you get downhill, put two on the basketball, come off it right away because the defense is collapsing",
+      "quote": "You get downhill, put two on the basketball, come off it right away because the defense is collapsing. That's what teams know. Close the paint, collapse the paint, keep them out of the paint. We're getting down there, but now once we've put two on the basketball, being able to come off of it, find the great shot. If you don't have it, move it to the next one. We're going to drive, kick, reshape the floor. And those are things that take time of learning guys where they are on the floor, the reshaping, the spacing that you need to be in.",
+      "text_blocks": [],
+      "start_seconds": 976,
+      "end_seconds": 1016,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on shot selection: Once we have put two on the basketball, being able to come off of it, find the great shot. If you do not have it, move it to the next one.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley emphasizes the importance of making the extra pass when the defense collapses on drives.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "6JLmC375ro0",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "16:46",
+      "summary_phrase": "Herb Jones's foul trouble limited his impact",
+      "names_mentioned": [
+        "Herb"
+      ],
+      "excerpt": "Herb got picked up fouls like that. They called a couple on him that just were tough",
+      "quote": "Herb got picked up fouls like that. They called a couple on him that just were tough. And so, putting him back out there, knowing how he plays aggressively, that was tough right there. But yeah, season low for that, and I don't love that. Quick whistles on him in the first half was very tough to see.",
+      "text_blocks": [],
+      "start_seconds": 1006,
+      "end_seconds": 1028,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on Herb Jones foul trouble: Quick whistles on him in the first half was very tough to see. Knowing how he plays aggressively, that was tough right there.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Herb Jones"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley addresses how early foul trouble limited Herb Jones's ability to play his aggressive style.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "6JLmC375ro0",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "17:19",
+      "summary_phrase": "Pelicans need to push the pace to counter shooting slumps",
+      "names_mentioned": [],
+      "excerpt": "if the shot's not falling, I think we talk about being able to push the pace more",
+      "quote": "If the shot's not falling, I think we talk about being able to push the pace more to get that rhythm, to play before the defense is set, to try to get the early layup, to flatten out the defense because now you dribble through, you flatten out the defense, and now you're creating for your teammates in that situation. Finding his way in that regard is going to be key because I think he can continue to push that.",
+      "text_blocks": [],
+      "start_seconds": 1039,
+      "end_seconds": 1070,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on shooting slumps: If the shot is not falling, I think we talk about being able to push the pace more to get that rhythm, to play before the defense is set.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley suggests that pushing the pace can help the team find a rhythm when shots are not falling.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "6JLmC375ro0",
+        "rank": 7
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "18:08",
+      "summary_phrase": "Spurs' defensive intensity forced Pelicans into tough shots",
+      "names_mentioned": [
+        "Zion",
+        "Carter Bryant",
+        "Wimby"
+      ],
+      "excerpt": "they turned up a ton. You saw how Carter Bryant decided to guard Zion",
+      "quote": "They turned up a ton. We looked at it at halftime, where they were pushing us, where they were moving off of our spots, getting the looks that we needed to. They turned up a ton. You saw how Carter Bryant decided to guard Zion in those couple clips, just trying to keep him one side, physical battles on him. And then again, funneling it all to Wimby to make sure it was down the floor. That was the changeover of just get extra physical, push you off your spots, and then funnel everything to Wimby down the floor.",
+      "text_blocks": [],
+      "start_seconds": 1088,
+      "end_seconds": 1126,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jamahl Mosley on the Spurs defensive intensity: You saw how Carter Bryant decided to guard Zion, just trying to keep him one side, physical battles on him.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Carter Bryant",
+          "Zion Williamson",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "NOP",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley analyzes the Spurs' defensive adjustments against Zion Williamson and their reliance on Victor Wembanyama.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "6JLmC375ro0",
+        "rank": 8
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "9L53o2kW3L0",
+  "url": "https://www.youtube.com/watch?v=9L53o2kW3L0",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-21T19:04:39Z",
+  "duration_seconds": 1265,
+  "processed_at": "2026-12-21T22:03:57Z",
+  "run_id": "2026-12-21T2202Z-14utc",
+  "is_one_off": false
+}
