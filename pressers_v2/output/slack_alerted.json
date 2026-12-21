@@ -1813,11 +1813,23 @@
    "run_id": "2026-12-17-overnight",
    "slot_date": "2026-12-17"
   },
+  "YYGGXKl_F9o": {
+   "at": "2026-12-21T16:59:29Z",
+   "quote": "max s movement creates good looks and good looks we know we can knock down that he s been getting all season just putting the work in time and time again and like i said it ll come i thought he really",
+   "run_id": "2026-12-21-overnight",
+   "slot_date": "2026-12-21"
+  },
   "YaAYfQuNlh8": {
    "at": "2026-12-20T09:08:13Z",
    "quote": "when you look at our bench and then you see d live and pj and kai and larry and those guys you are just like man we have a good team sitting over here that s a pretty good expansion team you start wit",
    "run_id": "2026-12-20-overnight",
    "slot_date": "2026-12-20"
+  },
+  "YjYQBrg7Gc0": {
+   "at": "2026-12-21T16:59:29Z",
+   "quote": "i think that we first broke the story two years ago it was if i remember correctly december of 2024 they were always rumbling about the possibility of the nba coming to europe there is an urban legend",
+   "run_id": "2026-12-21-overnight",
+   "slot_date": "2026-12-21"
   },
   "YkZijWKSlZo": {
    "at": "2026-12-13T05:39:30Z",
@@ -2578,6 +2590,12 @@
    "run_id": "2026-12-15T1124Z-14utc",
    "slot_date": "2026-12-14"
   },
+  "n5YYWjiUpAs": {
+   "at": "2026-12-21T16:59:29Z",
+   "quote": "the terminology i would use is punt the season we are talking about a thunder team that has so much talent is not quite as asset rich as they have been in the past we have talked about this before how",
+   "run_id": "2026-12-21-overnight",
+   "slot_date": "2026-12-21"
+  },
   "n9wTo-EeVXc": {
    "at": "2026-12-21T09:08:38Z",
    "quote": "it s tough to run people off the line anymore because everybody just shot fakes and escape dribbles early in the game i thought we were a step slow with other things and they were getting some looks t",
@@ -2921,6 +2939,12 @@
    "run_id": "2026-12-15T1124Z-14utc",
    "slot_date": "2026-12-14"
   },
+  "uhq6rsdYAk4": {
+   "at": "2026-12-21T16:59:29Z",
+   "quote": "it felt great being one of the first guys on the court it was really good obviously i wish we would have won the game but i think we did a pretty good job we almost had it at the end but ended up losi",
+   "run_id": "2026-12-21-overnight",
+   "slot_date": "2026-12-21"
+  },
   "ulU-sYBMj2E": {
    "at": "2026-12-12T07:04:38Z",
    "quote": "i think the losing portion of our season here brought us closer together and i think we have gotten better from it i think it showed the last week or so and we are just trying to keep building off tha",
@@ -3134,67 +3158,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "YYGGXKl_F9o": {
-   "channel": "LA Clippers",
-   "clip_count": 20,
-   "content_type": "presser",
-   "date": "2026-12-21",
-   "is_one_off": false,
-   "queued_at": "2026-12-21T16:59:29Z",
-   "run_id": "2026-12-21-overnight",
-   "run_slot": "overnight",
-   "single_speaker": false,
-   "slot_date": "2026-12-21",
-   "speaker": "Tyronn Lue",
-   "title": "Post Game Interviews | Clippers vs. Pacers",
-   "top_quote": "Max's movement creates good looks and good looks we know we can knock down that he's been getting all season. Just putting the work in time and time again and like I said it'll come. I thought he really did a good job just with his movement, with his pace, coming off screens and knocking down shots. And then Brook, like you said, kind of getting it going in the second half, helped us to stay in the game.",
-   "video_id": "YYGGXKl_F9o"
-  },
-  "YjYQBrg7Gc0": {
-   "channel": "UnitedWeCast",
-   "clip_count": 22,
-   "content_type": "oneoff",
-   "date": "2026-12-20",
-   "is_one_off": true,
-   "queued_at": "2026-12-21T16:59:29Z",
-   "run_id": "2026-12-21-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-21",
-   "speaker": "Aris Barkas",
-   "title": "NBA Europe: The Teams It Wants, the Teams It Needs and the Teams It May Leave Behind",
-   "top_quote": "I think that we first broke the story two years ago. It was, if I remember correctly, December of 2024. They were always rumbling about the possibility of the NBA coming to Europe. There is an urban legend that the talk started back in 2004 during the Athens Olympics, when the late, great David Stern was still in power. Kim Bohuni she remains very active on the sidelines, but she was the one that was initiating contact with clubs around Europe. And there is also an urban legend that Real Madrid and Panathinaikos had some kind of arrangement, even a pre-agreement signed in some of the drawers of the clubs hidden, that they will have, let's say, first bid if there is ever any kind of connection between the NBA and Europe.",
-   "video_id": "YjYQBrg7Gc0"
-  },
-  "n5YYWjiUpAs": {
-   "channel": "Yossi Gozlan",
-   "clip_count": 27,
-   "content_type": "oneoff",
-   "date": "2026-12-20",
-   "is_one_off": true,
-   "queued_at": "2026-12-21T16:59:29Z",
-   "run_id": "2026-12-21-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-21",
-   "speaker": "Sam Quinn",
-   "title": "More injuries: Should OKC sell? Pascal Siakam trades? Do the Knicks shake up the core?",
-   "top_quote": "The terminology I would use is punt the season. We are talking about a Thunder team that has so much talent, is not quite as asset-rich as they have been in the past. We have talked about this before, how most of their remaining external draft capital comes in the 2027 draft. They would probably like to diversify that a little bit. But it is still a team that won a championship two years ago and has the bones of that team still in the building. They should be able to jump right back into the top of the championship picture next year. It is not going to happen this year, and I would not be willing to risk harming my championship equity in future years at flailing at an attempt at winning this year. They now, I think you could argue four of their five most important players are currently out. AJ Mitchell was one of the few bright spots this season, and even he was frankly overburdened in the role that Oklahoma City was asking of him with all these other guys hurt.",
-   "video_id": "n5YYWjiUpAs"
-  },
-  "uhq6rsdYAk4": {
-   "channel": "The Sporting Tribune",
-   "clip_count": 8,
-   "content_type": "oneoff",
-   "date": "2026-12-21",
-   "is_one_off": true,
-   "queued_at": "2026-12-21T16:59:29Z",
-   "run_id": "2026-12-21-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-21",
-   "speaker": "Baba Miller",
-   "title": "Baba Miller on First Career Start, Facing Nikola Jokic: 'To Me, He's a Legend'",
-   "top_quote": "It felt great being one of the first guys on the court. It was really good. Obviously, I wish we would have won the game, but I think we did a pretty good job. We almost had it at the end, but ended up losing.",
-   "video_id": "uhq6rsdYAk4"
-  }
- }
+ "pending": {}
 }
