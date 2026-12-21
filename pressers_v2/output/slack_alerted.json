@@ -488,6 +488,13 @@
    "run_id": "2026-12-15T1458Z-20utc",
    "slot_date": "2026-12-14"
   },
+  "9L53o2kW3L0": {
+   "at": "2026-12-21T22:04:06Z",
+   "dup_of": "6JLmC375ro0",
+   "quote": "you got to give them credit they did a heck of a job blowing our actions up pushing us off our spots funneling the ball to wemby him sitting in the paint that s why he does that defensively puts a pro",
+   "run_id": "2026-12-21T2202Z-14utc",
+   "slot_date": "2026-12-21"
+  },
   "9UF_p41gNeg": {
    "at": "2026-12-17T19:00:16Z",
    "quote": "we need to get off to good starts everybody just being on one accord and playing the game playing hard and playing smart and playing together i think it s that simple we ve had some bad starts and i t",
@@ -1795,6 +1802,12 @@
    "run_id": "2026-12-15T1124Z-14utc",
    "slot_date": "2026-12-14"
   },
+  "YDncvjtAyEM": {
+   "at": "2026-12-21T22:04:06Z",
+   "quote": "he s been doing this for close to 15 years now but when you see giannis at this point in his career still going down the lane and sending two guys flying even though you re locked in at that moment th",
+   "run_id": "2026-12-21T2202Z-14utc",
+   "slot_date": "2026-12-21"
+  },
   "YIj75RFjfM0": {
    "at": "2026-12-11T16:30:37Z",
    "quote": "it s aggressiveness he s making shots he s gotten off to some really hot starts this year and more often than not when that happens we re going to ride him that quarter i love the guys sharing the bal",
@@ -2408,6 +2421,12 @@
    "quote": "first of all i think just support aj it s always hard when you see people that you re so close with go down with something that can really impact their life in certain aspects so i think for us just b",
    "run_id": "2026-12-20T1819Z-14utc",
    "slot_date": "2026-12-20"
+  },
+  "jkM0E532Dy8": {
+   "at": "2026-12-21T22:04:06Z",
+   "quote": "we do not expect to have him the next two games",
+   "run_id": "2026-12-21T2202Z-14utc",
+   "slot_date": "2026-12-21"
   },
   "joDPWeA3Ufo": {
    "at": "2026-12-15T11:27:50Z",
@@ -3158,54 +3177,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "9L53o2kW3L0": {
-   "channel": "New Orleans Pelicans",
-   "clip_count": 9,
-   "content_type": "presser",
-   "date": "2026-12-21",
-   "is_one_off": false,
-   "queued_at": "2026-12-21T22:04:06Z",
-   "run_id": "2026-12-21T2202Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-21",
-   "speaker": "Jamahl Mosley",
-   "title": "LIVE: Pelicans vs. Spurs Postgame Interviews 12/20/2026",
-   "top_quote": "You got to give them credit. They did a heck of a job blowing our actions up, pushing us off our spots, funneling the ball to Wemby, him sitting in the paint. That's why he does that defensively, puts a problem at the rim. Part of it is us getting to our spots earlier, easier, fighting for those positions, and then when we do find the sprays and the open shots, you got to take them because he's sitting in that paint waiting for you and that's where they're funneling that basketball.",
-   "video_id": "9L53o2kW3L0"
-  },
-  "YDncvjtAyEM": {
-   "channel": "HoopsHype",
-   "clip_count": 2,
-   "content_type": "presser",
-   "date": "2026-12-21",
-   "is_one_off": false,
-   "queued_at": "2026-12-21T22:04:06Z",
-   "run_id": "2026-12-21T2202Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-21",
-   "speaker": "Erik Spoelstra",
-   "title": "Erik Spoelstra on Giannis Antetokounmpo not getting his share of calls",
-   "top_quote": "He's been doing this for close to 15 years now, but when you see Giannis at this point in his career still going down the lane and sending two guys flying, even though you're locked in at that moment, this is not normal. What's not normal is to be that on with your competitive spirit every single night. We don't take it for granted, but that is a talent, it's a skill, and a mentality to try to dominate your opponent. It's an aggressive attack against the league that has tried to scheme against it. We've been on the other side of it with multiple defenders trying to get in front of him, but he's relentless. You're going to have to be locked in literally every single possession.",
-   "video_id": "YDncvjtAyEM"
-  },
-  "jkM0E532Dy8": {
-   "channel": "Dallas Mavericks",
-   "clip_count": 19,
-   "content_type": "presser",
-   "date": "2026-12-21",
-   "is_one_off": false,
-   "queued_at": "2026-12-21T22:04:06Z",
-   "run_id": "2026-12-21T2202Z-14utc",
-   "run_slot": "14utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-21",
-   "speaker": "Dusty May",
-   "title": "Dusty May And Zaccharie Risacher | Full Dallas Mavericks Practice Interviews",
-   "top_quote": "We do not expect to have him the next two games.",
-   "video_id": "jkM0E532Dy8"
-  }
- }
+ "pending": {}
 }
