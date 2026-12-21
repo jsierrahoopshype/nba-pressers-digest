@@ -358,8 +358,8 @@ class SendToSlackTests(TempDirs):
                                     _post_json=post, _upload_file=lambda u, p: uploads.append((u, p.name))):
             rc = mc.main(["--link", "presserclips://clip?v=J5unk3vEQmk&t=118&q=2&slack=1"])
         self.assertEqual(rc, 0)
-        # one download + render for the clips folder, one for the text-free Slack copies
-        self.assertEqual(fake.downloads, 2)
+        # ONE download feeds both the clips folder and the text-free Slack copies (two renders each)
+        self.assertEqual(fake.downloads, 1)
         self.assertEqual(sorted(fake.renders), ["square", "square", "vertical", "vertical", "youtube", "youtube"])
         self.assertEqual(fake.raw_ass, [None, None, None])
         self.assertEqual(sorted(p.name for p in (self.out / FOLDER).iterdir()),
@@ -1065,6 +1065,129 @@ class InstallerTests(unittest.TestCase):
                 published = PV2.parent / "docs" / "presser-clips" / path.name
                 self.assertEqual(path.read_bytes(), published.read_bytes(),
                                  f"{published.name} is stale: run python pressers_v2/tools/build_installers.py")
+
+
+class ClipQueueTests(TempDirs):
+    """Several Send to Slack clicks at once: one window works, the others line up."""
+    A = "presserclips://clip?v=J5unk3vEQmk&t=118&q=2&slack=1"
+    B = "presserclips://clip?v=aY5DWYY3ce0&t=247&q=2&slack=1"
+    C = "presserclips://clip?v=jVF7WzC0jHM&t=95&q=2&slack=1"
+
+    def test_lock_is_taken_once_and_dead_locks_are_replaced(self):
+        self.assertFalse(mc.lock_is_held())
+        self.assertTrue(mc.take_lock())
+        self.assertTrue(mc.lock_is_held())
+        self.assertFalse(mc.take_lock())                      # a live window already has it
+        old = time.time() - mc.LOCK_STALE_SECS - 10
+        os.utime(str(mc._lock_path()), (old, old))            # its window died
+        self.assertFalse(mc.lock_is_held())
+        self.assertTrue(mc.take_lock())
+        mc.release_lock()
+        self.assertFalse(mc.lock_is_held())
+
+    def test_queue_keeps_the_order_and_has_a_limit(self):
+        self.assertEqual([mc.enqueue_link(u) for u in (self.A, self.B, self.C)], [1, 2, 3])
+        self.assertEqual([mc.next_queued_link() for _ in range(4)], [self.A, self.B, self.C, None])
+        for i in range(mc.QUEUE_MAX):
+            self.assertTrue(mc.enqueue_link(self.A))
+        self.assertEqual(mc.enqueue_link(self.B), 0)
+
+    def run_click(self, url, jobs):
+        def job(v, t, q, slack):
+            jobs.append((v, t, q, slack))
+            return 0
+        with mock.patch.object(mc, "run_clip_job", side_effect=job), \
+                mock.patch.object(mc, "update_app", return_value=False), \
+                mock.patch.object(mc, "say"):
+            return mc.run_link(url)
+
+    def test_a_click_while_another_window_works_only_queues(self):
+        jobs = []
+        self.assertTrue(mc.take_lock())                       # another window is busy
+        with mock.patch.object(mc, "update_app", side_effect=AssertionError("a queued click must not update")):
+            with mock.patch.object(mc, "run_clip_job", side_effect=AssertionError("must not work")), \
+                    mock.patch.object(mc, "say"):
+                self.assertEqual(mc.run_link(self.B), 0)
+        self.assertEqual(mc.next_queued_link(), self.B)
+        self.assertTrue(mc.lock_is_held())                    # still the other window's
+        mc.release_lock()
+
+    def test_the_working_window_drains_the_list_in_order_and_frees_the_lock(self):
+        jobs = []
+        mc.enqueue_link(self.B)
+        mc.enqueue_link(self.C)
+        self.assertEqual(self.run_click(self.A, jobs), 0)
+        self.assertEqual(jobs, [("J5unk3vEQmk", 118, 2, True), ("aY5DWYY3ce0", 247, 2, True),
+                                ("jVF7WzC0jHM", 95, 2, True)])
+        self.assertFalse(mc.lock_is_held())
+        self.assertIsNone(mc.next_queued_link())
+
+    def test_an_unreadable_queued_link_is_skipped_not_fatal(self):
+        jobs = []
+        mc.enqueue_link("presserclips://clip?v=bad&t=1&q=1")
+        mc.enqueue_link(self.B)
+        self.assertEqual(self.run_click(self.A, jobs), 1)
+        self.assertEqual([j[0] for j in jobs], ["J5unk3vEQmk", "aY5DWYY3ce0"])
+        self.assertFalse(mc.lock_is_held())
+
+
+class DownloadRetryTests(TempDirs):
+    CLIP = {"video_id": "J5unk3vEQmk"}
+
+    def run_download(self, results):
+        calls = []
+        work = Path(self.tmp.name) / "w"
+        work.mkdir(exist_ok=True)
+        for old in work.glob("src.*"):
+            old.unlink()
+
+        def fake(cmd, **kw):
+            calls.append(1)
+            r = results[len(calls) - 1]
+            if isinstance(r, Exception):
+                raise r
+            if r == 0:
+                (work / "src.mp4").write_bytes(b"x")
+            return mock.Mock(returncode=r, stderr="boom", stdout="")
+        with mock.patch.object(mc.subprocess, "run", side_effect=fake), mock.patch.object(mc.time, "sleep"):
+            try:
+                out = mc.download_section(self.CLIP, 0, 5, work, "ffmpeg")
+            except RuntimeError as e:
+                return len(calls), str(e)
+        return len(calls), out.name
+
+    def test_one_failure_is_retried(self):
+        self.assertEqual(self.run_download([1, 0]), (2, "src.mp4"))
+        self.assertEqual(self.run_download([subprocess.TimeoutExpired("yt-dlp", 1), 0])[0], 2)
+
+    def test_two_failures_give_up_with_the_reason(self):
+        n, why = self.run_download([1, 1])
+        self.assertEqual(n, 2)
+        self.assertIn("failed twice", why)
+        self.assertIn("boom", why)
+
+
+class SharedDownloadTests(TempDirs):
+    def test_slack_copies_reuse_the_clip_download(self):
+        src = Path(self.tmp.name) / "shared.mp4"
+        src.write_bytes(b"x")
+        clip = {"video_id": "J5unk3vEQmk", "start_seconds": 118}
+        mc._SHARE.clear()
+        mc._SHARE.update(src=str(src), video_id="J5unk3vEQmk")
+        try:
+            with mock.patch.object(mc, "download_section", side_effect=AssertionError("no second download")), \
+                    mock.patch.object(mc, "locate_quote", side_effect=AssertionError("no second locate")), \
+                    mock.patch.object(mc, "render_format"):
+                out = mc.render_raw_clips(clip, ["youtube"], "ffmpeg", Path(self.tmp.name))
+            self.assertEqual([f for f, _ in out], ["youtube"])
+            mc._SHARE["video_id"] = "otherVideo11"            # another video: not reused
+            with mock.patch.object(mc, "download_section", return_value=src) as dl, \
+                    mock.patch.object(mc, "locate_quote", return_value=mock.Mock(start=1.0, end=3.0)), \
+                    mock.patch.object(mc, "render_format"):
+                mc.render_raw_clips(clip, ["youtube"], "ffmpeg", Path(self.tmp.name))
+            self.assertEqual(dl.call_count, 1)
+        finally:
+            mc._SHARE.clear()
 
 
 if __name__ == "__main__":
