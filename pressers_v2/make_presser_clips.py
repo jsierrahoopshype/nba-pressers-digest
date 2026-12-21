@@ -1816,13 +1816,18 @@ class LockBeat:
         self._stop.set()
 
 
+_last_queue_stamp = 0
+
+
 def enqueue_link(url: str) -> int:
     """Put a link on the waiting list. Returns its place in line (1 = next), 0 if the list is full."""
     d = _queue_dir()
     waiting = sorted(d.glob("*.link"))
     if len(waiting) >= QUEUE_MAX:
         return 0
-    name = f"{time.time_ns()}-{uuid.uuid4().hex[:6]}"
+    global _last_queue_stamp
+    _last_queue_stamp = max(time.time_ns(), _last_queue_stamp + 1)   # Windows' clock ticks coarsely: never tie
+    name = f"{_last_queue_stamp:020d}-{uuid.uuid4().hex[:6]}"
     tmp = d / f"{name}.tmp"
     tmp.write_text(url, encoding="utf-8")
     os.replace(str(tmp), str(d / f"{name}.link"))
