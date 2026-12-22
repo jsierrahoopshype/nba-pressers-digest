@@ -1,0 +1,786 @@
+{
+  "video_title": "Full Spurs vs Bucks Postgame Media Availability: Mitch Johnson, Dylan Harper and More",
+  "speakers_seen": [
+    "Mitch Johnson",
+    "Dylan Harper",
+    "Tobias Harris",
+    "Carter",
+    "Carter Bryant"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:01",
+      "summary_phrase": "Mitch Johnson on the growth and maturity of Steph and Dylan",
+      "names_mentioned": [
+        "Steph",
+        "Dylan"
+      ],
+      "excerpt": "It's amazing when you're as talented as they are, then they end up scoring all the points.",
+      "quote": "They picked up their defense and they made the early pass, and it's amazing when you're as talented as they are, then they end up scoring all the points. But that's just part of the growth and maturity. They're going to be able to get to their spots, points, shots, almost at any time, and we got a few guys like that. At times it can feel a little backwards or like an oxymoron to think that you should pass to then get the ball back, but those guys create so much gravity and are able to get into the paint so much, and teams are trying to prevent that or show crowds to that, so when they pass the basketball, their teammates as well as themselves usually are recipients of pretty good advantages or opportunities.",
+      "text_blocks": [],
+      "start_seconds": 1,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the Spurs offensive evolution: It can feel like an oxymoron to pass the ball to get it back, but when guys create gravity and get into the paint, it creates advantages for everyone.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Steph",
+          "Dylan Harper"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mitch Johnson discusses the growth and maturity of Steph and Dylan Harper regarding their playmaking and defensive efforts.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "zNx4ATHi4FI",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:08",
+      "summary_phrase": "Mitch Johnson on Victor Wembanyama's gravity and team spacing",
+      "names_mentioned": [
+        "Victor",
+        "Dylan",
+        "Steph",
+        "Luka",
+        "Tarris"
+      ],
+      "excerpt": "A screen by Victor doesn't look like a screen by Luka or Tarris, even when they set",
+      "quote": "It's just a different look, and so it's just one of the layers of these non-Victor minutes that everybody kind of looks at, which is very logical, so I'm not being sarcastic. A screen by Victor doesn't look like a screen by Luka or Tarris, even when those guys set a great screen. So then the pictures and the recognition and the processing of those advantages, even when they're created, still are different options and reads. I just think that they're continuing to get better at that, we're coaching it better, and time helps because now they're seeing some of those pictures over time and hopefully they're feeling some of those plays when it may look different than when Victor is out there, who sets the most screens for them.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the Spurs non-Victor minutes: A screen by Victor does not look like a screen by Luka or Tarris. We are coaching the team to recognize those different reads when Wembanyama is off the floor.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama",
+          "Luka",
+          "Tarris"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains the differences in team spacing and screen-setting when Victor Wembanyama is off the floor.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "zNx4ATHi4FI",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:20",
+      "summary_phrase": "Mitch Johnson on the decision to play Tarris in the fourth quarter",
+      "names_mentioned": [
+        "Tarris"
+      ],
+      "excerpt": "We were just trying to play everybody to be honest, and not overplay certain guys.",
+      "quote": "We were just trying to play everybody to be honest, and not overplay certain guys. I thought Tarris played a really physical brand of basketball all night, and we wanted to put him in there to set some screens. I thought he dominated for a stretch of the game just by setting screens, and again, getting Dylan and Steph advantages where he was clearing the defender on the basketball out, and then those guys have space, whether that's to make plays for themselves or their teammates.",
+      "text_blocks": [],
+      "start_seconds": 140,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on Tarris: I thought he dominated for a stretch of the game just by setting screens and clearing the defender to give our guys space.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tarris",
+          "Dylan Harper",
+          "Steph"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson explains his decision to play Tarris in the fourth quarter to utilize his physical screening ability.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "zNx4ATHi4FI",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:37",
+      "summary_phrase": "Mitch Johnson on Carter's performance and foul trouble",
+      "names_mentioned": [
+        "Carter",
+        "Steph",
+        "Dylan"
+      ],
+      "excerpt": "I felt for him a little bit just because he had three fouls in the second quarter.",
+      "quote": "I felt for him a little bit just because he had three fouls in the second quarter, and I'm not usually one that's super conservative about that, but just with the availability tonight and the way that he was guarding, and to be frank, I wasn't super pleased with Steph and Dylan's defense of consistency in the first half. That put even more pressure in my mind in terms of making sure that I didn't over-run Carter or expose him to a potential foul. Even his fourth foul in the third quarter, that's why he didn't play as many minutes more than anything. He was phenomenal, he was dominant in the first quarter in a variety of ways. He had deflections, he was turning guys, his level of resistance and making them operate outside of their comfortable area that they wanted to execute in was phenomenal.",
+      "text_blocks": [],
+      "start_seconds": 217,
+      "end_seconds": 273,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on Carter: I was not super pleased with the defense of Steph and Dylan in the first half, which is why I had to be careful with Carter and his foul trouble.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Carter",
+          "Steph",
+          "Dylan Harper"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson explains why Carter played limited minutes due to foul trouble and his assessment of the team's defensive consistency.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "zNx4ATHi4FI",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dylan Harper",
+      "timestamp": "05:36",
+      "summary_phrase": "Dylan Harper on his 30-point performance and team effort",
+      "names_mentioned": [
+        "Vic",
+        "Tobias",
+        "Tarris",
+        "Jakobe",
+        "J-Mac",
+        "HB",
+        "David",
+        "Carter"
+      ],
+      "excerpt": "I feel like I started off pretty slow, and my teammates did a great job of keeping",
+      "quote": "I feel like I started off pretty slow, and my teammates did a great job of keeping us afloat, making the right plays, making shots, and it kind of allowed me to come into the game when I needed to. I feel like games like this, when you got multiple guys stepping out, it's next man up, and the whole everyone did a great job. Tobias, Tarris, Jakobe, J-Mac, HB, David, especially Carter. Everyone kind of played a part in this win, but I got to try to go out and win, and if I have to score 30 to win, I'll score 30.",
+      "text_blocks": [],
+      "start_seconds": 336,
+      "end_seconds": 376,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dylan Harper on his 30 point night: If I have to score 30 to win, I will score 30. It is next man up for us.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Tobias Harris",
+          "Tarris",
+          "Jakobe",
+          "J-Mac",
+          "HB",
+          "David",
+          "Carter"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper reflects on his 30-point performance and the collective team effort required to secure the win.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "y60TYWWSP3Q",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dylan Harper",
+      "timestamp": "07:03",
+      "summary_phrase": "Dylan Harper on his jersey retirement and memories at the gym",
+      "names_mentioned": [],
+      "excerpt": "That gym holds a lot of memories and just to have my jersey up there is special",
+      "quote": "My emotions probably be everywhere. I feel like that's that's kind of somewhere I grew up at, that's somewhere where that's someone that made me who I am. I was going there since my brother was on the freshman team and I was like I was like eight. So that gym holds a lot of memories and just to have my jersey up there is special to me and my family and that's something that I'll forever hold in my heart.",
+      "text_blocks": [],
+      "start_seconds": 423,
+      "end_seconds": 454,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Dylan Harper on his upcoming jersey retirement: That gym holds a lot of memories. I have been going there since I was eight years old. To have my jersey up there is special to me and my family.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper discusses the emotional significance of having his jersey retired at his former gym.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "y60TYWWSP3Q",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dylan Harper",
+      "timestamp": "08:32",
+      "summary_phrase": "Dylan Harper on the upcoming Christmas Day game against the Knicks",
+      "names_mentioned": [],
+      "excerpt": "But first, we have to take care of business in Brooklyn.",
+      "quote": "I could say the cliché answer and say we're going to take like every other game, but obviously we kind of understood what happened last year. But first, we have to take care of business in Brooklyn. They're a good team, you overlook a team like that and you never know what could happen. So I think our biggest focus is just taking it one game at a time, but to go to the garden on Christmas is pretty special, and I feel like we all understand kind of what's at hand for us.",
+      "text_blocks": [],
+      "start_seconds": 512,
+      "end_seconds": 548,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dylan Harper on the Christmas Day game at the Garden: We have to take care of business in Brooklyn first, but going to the Garden on Christmas is pretty special.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "BKN",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Dylan Harper looks ahead to the upcoming Christmas Day game against the Knicks after their next matchup against Brooklyn.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "y60TYWWSP3Q",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Dylan Harper",
+      "timestamp": "09:14",
+      "summary_phrase": "Dylan Harper on Carter's growth and work ethic",
+      "names_mentioned": [
+        "Carter"
+      ],
+      "excerpt": "He's probably the hardest worker besides me.",
+      "quote": "He's probably the hardest worker besides me. When I'm in the gym, he's in the gym. Just seeing his growth and his patience has been the biggest thing. He's he's really good, so I know for him how frustrating it could be to not get the opportunity he might want sometimes, but games like this when coach trusts him, he steps up big time and that's what we need from him. He's going to have many more games like this, and I feel like tonight kind of helped his confidence and just helped him know that I belong here.",
+      "text_blocks": [],
+      "start_seconds": 554,
+      "end_seconds": 592,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Dylan Harper on Carter: He is probably the hardest worker besides me. When I am in the gym, he is in the gym.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Carter"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper praises Carter's work ethic, patience, and growth within the team.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "y60TYWWSP3Q",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Dylan Harper",
+      "timestamp": "10:11",
+      "summary_phrase": "Dylan Harper on team depth and the next-man-up mentality",
+      "names_mentioned": [
+        "Carter",
+        "Tarris",
+        "Jakobe"
+      ],
+      "excerpt": "It makes us feel great. I think our biggest blessing is that like you said, death",
+      "quote": "It makes us feel great. I think our biggest blessing is that like you said, depth and the next man up mentality on our team is really is really good, and I feel like we're so good that when people get the opportunity or a chance to play, they step up and I feel like everyone is like amazed or like surprised, but to us, this is another day in the office because we kind of seen the growth and we see that everyday grind that they all put in.",
+      "text_blocks": [],
+      "start_seconds": 611,
+      "end_seconds": 646,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Dylan Harper on the Spurs depth: Everyone is surprised when our guys step up, but to us, this is just another day in the office because we see the everyday grind.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper discusses the team's depth and the next-man-up mentality that allows players to step up when called upon.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "y60TYWWSP3Q",
+        "rank": 7
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Tobias Harris",
+      "timestamp": "10:56",
+      "summary_phrase": "Tobias Harris on team depth and everyone contributing",
+      "names_mentioned": [
+        "Victor",
+        "Tarris",
+        "Carter"
+      ],
+      "excerpt": "Extremely important. I think that's the nature of the league and of our team, our system",
+      "quote": "Extremely important. I think that's the nature of the league and of our team, our system is to really be relying on our habits and the talent that we do have, next man up mentality. And at the same time, I thought tonight we had great spurts in the game where we really just imposed our will out there. For us, just really being able to weather the storm throughout the game, keep ourselves composed and really understand how we can chop the game down and get the type of looks that we want and defensively lock into our game plan and be prepared.",
+      "text_blocks": [],
+      "start_seconds": 656,
+      "end_seconds": 696,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tobias Harris on the Spurs system: We are really relying on our habits and the talent we have. We had great spurts tonight where we really just imposed our will.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tobias Harris emphasizes the importance of team depth and relying on established habits to succeed.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "gQvHvE7AxOM",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Tobias Harris",
+      "timestamp": "11:50",
+      "summary_phrase": "Tobias Harris on team familiarity and his role",
+      "names_mentioned": [],
+      "excerpt": "I feel good. I think the biggest thing for me is game by game, continuing to",
+      "quote": "I feel good. I think the biggest thing for me is game by game, continuing to improve my conditioning, feel out there, getting familiar with the guys. But at the end of the day, it's basketball and just being able to go out there and implement myself and figure out ways that I can help impact. I've been around these guys enough through the year to build relationships and bonds and just get to understand them and help out in any way possible. But I feel good out there, my body feels good and that's the biggest key in throughout this whole period of four games and continuing just learning the system and learn my learn the habits of other guys on the team.",
+      "text_blocks": [],
+      "start_seconds": 710,
+      "end_seconds": 758,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tobias Harris on his integration: I am continuing to improve my conditioning and get familiar with the guys. I have been around them enough to build relationships and help out in any way possible.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tobias Harris discusses his ongoing process of improving conditioning and learning the team's system.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "gQvHvE7AxOM",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Tobias Harris",
+      "timestamp": "12:46",
+      "summary_phrase": "Tobias Harris on the team's progression and confidence",
+      "names_mentioned": [
+        "Tarris",
+        "Carter",
+        "Dylan"
+      ],
+      "excerpt": "It's all about progression for each and every guy on this team and for us as",
+      "quote": "It's all about progression for each and every guy on this team and for us as a collective unit. So night after night you're you're having moments for guys on this team that we're all proud of at the same time and that helps us win games in this league and it's not easy to win, so understanding no matter who you go against, being prepared and ready and focus and locked in on the task. It's their progression as players in this league, continuing to embody who they are and understand that we rely on their confidence in those moments and them stepping up to the plate and being able to step up in big moments, that's who they're going to continue to become in this league.",
+      "text_blocks": [],
+      "start_seconds": 766,
+      "end_seconds": 815,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tobias Harris on team progression: It is not easy to win in this league. We rely on the confidence of our young guys to step up in big moments.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tobias Harris talks about the progression of the team's young players and the importance of collective confidence.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 13,
+      "speaker": "Tobias Harris",
+      "timestamp": "13:54",
+      "summary_phrase": "Tobias Harris on the team's young players stepping up",
+      "names_mentioned": [
+        "Steph",
+        "Dylan"
+      ],
+      "excerpt": "It's their progression as players in this league, continuing to embody who they are",
+      "quote": "It's their progression as players in this league, continuing to embody who they are and understand that we rely on their confidence in those moments and them stepping up to the plate and being able to step up in big moments, that's who they're going to continue to become in this league. So to see them step up and I thought more more so than anything, to see them just make the right play, whether it was a shot for themselves or a shot for others, being aggressive, being assertive and being confident in in their game and just playing off their instincts. I mean, that's when we're at our best as a group and team, and that's why I always say like everybody has to stay in their realm of who they are as a player throughout and continuing to encourage each other and be supportive for anybody's success on this on this team.",
+      "text_blocks": [],
+      "start_seconds": 834,
+      "end_seconds": 894,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tobias Harris: When our young guys play off their instincts and make the right play, that is when we are at our best as a group.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Tobias Harris elaborates on the importance of young players making the right plays and staying assertive on the court.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "gQvHvE7AxOM",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 14,
+      "speaker": "Tobias Harris",
+      "timestamp": "15:17",
+      "summary_phrase": "Tobias Harris on the upcoming Christmas Day game against the Knicks",
+      "names_mentioned": [],
+      "excerpt": "It's going to be a great matchup. I think everybody is excited for that one.",
+      "quote": "It's going to be a great matchup. I think everybody is excited for that one. First game of the day on Christmas Day, I believe, and for us, obviously that game's been circled from the start of the season. We got to go handle our business in Brooklyn and stay focused first, but at the same time, it's going to be a great game for us to be ready for a lot of energy. You love games like that just because of the hype and excitement around it, the the level of intensity that it that that will entail, so we'll be very rested and prepared for that for sure.",
+      "text_blocks": [],
+      "start_seconds": 917,
+      "end_seconds": 959,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Tobias Harris on Christmas Day: That game has been circled from the start of the season. You love games like that because of the hype and the intensity.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "BKN",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Tobias Harris shares his excitement for the upcoming Christmas Day game against the Knicks while emphasizing the need to focus on Brooklyn first.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "gQvHvE7AxOM",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 15,
+      "speaker": "Carter Bryant",
+      "timestamp": "16:00",
+      "summary_phrase": "Carter Bryant on his active play and team contribution",
+      "names_mentioned": [
+        "Mitch",
+        "Kelden",
+        "Foxy"
+      ],
+      "excerpt": "Just being active. Just trying to be everywhere.",
+      "quote": "Just being active. Just trying to be everywhere. You know, Mitch before the game, he was just talking about us just being more active, being disruptive obviously when we don't have big fella down there and we don't have Dev out there tonight and obviously Kelden and Foxy, you know, we have to step up in those opportunities that we get. I mean, I think the scoring just came with me being opportunistic, me being physical, me being anticipating action and stuff like that, just getting steals, hands on the ball, rebounding, just little things like that. And you know, talk about good karma in the basketball, guys are going to reward you at some point.",
+      "text_blocks": [],
+      "start_seconds": 960,
+      "end_seconds": 1005,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Carter on his performance: Mitch told us to be more active and disruptive. I think the scoring just came with me being opportunistic and physical.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mitch Johnson",
+          "Dev",
+          "Kelden",
+          "Foxy"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Carter discusses his active play and the need for the team to step up in the absence of injured teammates.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "H79zrEdreVs",
+        "rank": 1
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 16,
+      "speaker": "Carter Bryant",
+      "timestamp": "17:16",
+      "summary_phrase": "Carter Bryant on his high school performance against Dylan Harper",
+      "names_mentioned": [
+        "Dylan",
+        "Tommy Lloyd"
+      ],
+      "excerpt": "I played Braeden Berries in high school at Roosevelt in front of our future college coach Tommy Lloyd.",
+      "quote": "Ironically enough, the last time I probably had something like that happen was when I played Braeden Berries in high school at Roosevelt in front of our future college coach Tommy Lloyd. He came to watch us play against each other. They were like the number two team in the country and I mean had a big game when we beat them. I mean, but yeah, pretty ironic, but no, that's the last time that I, off the top of my head, just to get rolling like that was high school for sure.",
+      "text_blocks": [],
+      "start_seconds": 1036,
+      "end_seconds": 1072,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Carter on his history with Dylan Harper: The last time I had a game like this was in high school playing against Dylan in front of Tommy Lloyd.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Braeden Berries",
+          "Tommy Lloyd"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter recalls a high school game against Braeden Berries that he compares to his recent performance.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "H79zrEdreVs",
+        "rank": 2
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 17,
+      "speaker": "Carter",
+      "timestamp": "17:38",
+      "summary_phrase": "Carter on the team's depth and talent",
+      "names_mentioned": [
+        "Castle",
+        "Dylan",
+        "Tobias"
+      ],
+      "excerpt": "We knew that coming into the season. I mean, from pickup during the summer",
+      "quote": "We knew that coming into the season. I mean, from pickup during the summer, we just knew how talented of a team we were. Obviously, guys are going to get better as the season progresses and goes longer and longer, guys getting more elite shape and I think we're in pretty good shape as a team right now. But like, Jacob Galasby plus 13 like did a great job tonight. Terris was plus 14. You know, we have a lot of guys when you look down the line, they're just ready to go when the name is called. You know, a lot of guys wait to get an opportunity and guys have shown time and time and time again when their name is gotten called, like they've been ready to go and they're more than grateful for those opportunities, whether it's me or talking from top to bottom.",
+      "text_blocks": [],
+      "start_seconds": 1058,
+      "end_seconds": 1115,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Carter on the Spurs roster: We have a lot of guys who are ready to go when the name is called. Everyone is grateful for those opportunities.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jacob Galasby",
+          "Terris"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter highlights the team's depth and the readiness of various players to contribute when given the opportunity.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 18,
+      "speaker": "Carter Bryant",
+      "timestamp": "19:24",
+      "summary_phrase": "Carter Bryant on team support and staying steady",
+      "names_mentioned": [
+        "HB",
+        "Tobias",
+        "J-Mac",
+        "Kelden",
+        "Dev",
+        "Vic"
+      ],
+      "excerpt": "I'm just grateful to have the guys around me that are around me.",
+      "quote": "I'm just grateful to have the guys around me that are around me. Not a lot of people in this league get people that just are just genuine people that want to see you succeed through everything and they have your back when you're doing terrible. I mean, no matter the highs and lows, you know, these guys have had my back and I, you know, have theirs as much as I can, be there whether it's a conversation, a high five, a hug, no matter what the case may be. But I would say in terms of confidence, like I'm just trying to stay steady. That's all. You know, you don't want to get high, get too low.",
+      "text_blocks": [],
+      "start_seconds": 1164,
+      "end_seconds": 1210,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Carter: I am grateful to have teammates who are genuine people that want to see you succeed. They have your back when you are doing terrible.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter expresses gratitude for the supportive environment provided by his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "H79zrEdreVs",
+        "rank": 4
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 19,
+      "speaker": "Carter Bryant",
+      "timestamp": "20:09",
+      "summary_phrase": "Carter Bryant on Dylan Harper's performance and team chemistry",
+      "names_mentioned": [
+        "Dylan",
+        "HB",
+        "Tobias",
+        "J-Mac",
+        "Kelden",
+        "Dev",
+        "Vic"
+      ],
+      "excerpt": "He's the best 20-year-old in the world. Like it's no question, no doubt.",
+      "quote": "It was funny because Dylan was actually talking about, oh, I can't make a shot, I can't make a shot, and what he finished with tonight, 30, you know? Like he's a hell of a player. Like he's the best 20-year-old in the world. Like it's no question, no doubt. He's he's doing a hell of a job just being himself and just I mean my vets, HB, Tobias, J-Mac, I mean all these guys are just in my ear constantly just telling me to just be confident, whether it's Kelden, Dev, Vic, you know, these are guys that have averaged a lot of points in these leagues and been really good and they're telling me how good I can be in this league, so there's no reason to stress out over absolutely anything.",
+      "text_blocks": [],
+      "start_seconds": 1209,
+      "end_seconds": 1261,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 8,
+      "social_post": "Carter on Dylan Harper: He is the best 20 year old in the world. No question, no doubt.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dylan Harper",
+          "Tobias Harris",
+          "J-Mac",
+          "Kelden",
+          "Dev",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Carter praises Dylan Harper's talent and the mentorship he receives from veteran teammates.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "H79zrEdreVs",
+        "rank": 5
+      },
+      "speaker_source": "single-speaker video"
+    },
+    {
+      "rank": 20,
+      "speaker": "Carter Bryant",
+      "timestamp": "21:06",
+      "summary_phrase": "Carter Bryant on his focus on defense and rebounding",
+      "names_mentioned": [],
+      "excerpt": "Defense and rebounding to be honest. Everything else will come from that.",
+      "quote": "Defense and rebounding to be honest. Everything else will come from that. I mean, just playing simple basketball offensively. If I have a handoff and I need to take two dribbles to get two feet in the paint and make a read, that's what I do. If I have transition and I have opportunity to attack, attack. If I have an open shot, shoot the open shot. If I have a one more, throw the one more. Just not overcomplicating it, just not overthinking, just keeping the game as simple as possible. You know, that's what we preach as a team and our staff and everybody, like just doing the simple things over and over again.",
+      "text_blocks": [],
+      "start_seconds": 1266,
+      "end_seconds": 1311,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Carter on his approach: Defense and rebounding. Everything else will come from that. I am just trying not to overcomplicate it.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter explains his focus on defense, rebounding, and keeping his offensive game simple.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "H79zrEdreVs",
+        "rank": 6
+      },
+      "speaker_source": "single-speaker video"
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "n8YA_fLqJaA",
+  "url": "https://www.youtube.com/watch?v=n8YA_fLqJaA",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-22T06:13:44Z",
+  "duration_seconds": 1452,
+  "processed_at": "2026-12-22T06:29:17Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

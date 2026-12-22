@@ -1,0 +1,180 @@
+{
+  "video_title": "“Have To Get Hungry On Defense Again.” | Ayo Dosunmu Postgame Sound | 12.21.26",
+  "speakers_seen": [
+    "Ayo Dosunmu"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ayo Dosunmu",
+      "timestamp": "00:00",
+      "summary_phrase": "Ayo Dosunmu on Minnesota's defensive struggles and lack of hunger",
+      "names_mentioned": [],
+      "excerpt": "We have to get back to just being hungry. That's the main thing I would say.",
+      "quote": "I would say our line of perimeter attack, I think that's the main thing. We've been fouling a lot too, giving up easy shots, getting the bonus early, and just not in sync with our rotations. We have to get back to it. We have to get back to just being hungry. That's the main thing I would say to answer. I don't think the same hunger is there defensively.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Ayo Dosunmu says the Timberwolves are lacking defensive intensity right now. He admits the team is not in sync with rotations and says they have to get back to being hungry on that end of the floor.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Ayo Dosunmu discusses the team's defensive struggles and lack of intensity following a loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ayo Dosunmu",
+      "timestamp": "00:57",
+      "summary_phrase": "Ayo Dosunmu on fourth quarter turnovers and defensive discipline",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "It's about just being disciplined, blocking everything else out and trying to get the win.",
+      "quote": "Some turnovers, missed some easy shots, and we put them to the line a lot. Devin Booker got to the line continuously. It's about just being disciplined, blocking everything else out and trying to get the win. That's why I'm mostly frustrated we didn't get the win.",
+      "text_blocks": [],
+      "start_seconds": 57,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Ayo Dosunmu expresses frustration with the team's lack of discipline after a loss to the Suns. He points to turnovers and defensive fouls as the primary reasons they could not close out the game.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "MIN",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Ayo Dosunmu reflects on the team's turnovers and defensive discipline against Devin Booker.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ayo Dosunmu",
+      "timestamp": "01:31",
+      "summary_phrase": "Ayo Dosunmu on defensive game plan mistakes and losing streaks",
+      "names_mentioned": [],
+      "excerpt": "It shows a little bit more when you're in a losing streak for sure.",
+      "quote": "There was definitely some times where we gave up some tendency game plan mistakes and we just have to be better. It shows a little bit more when you're in a losing streak for sure. At the same time, we have to be better. We cannot keep allowing negative results to bother us each and every game. We have to put an end to it.",
+      "text_blocks": [],
+      "start_seconds": 91,
+      "end_seconds": 116,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Ayo Dosunmu says the Timberwolves are making too many game plan mistakes during their current losing streak. He emphasizes that the team needs to stop letting negative results affect their focus.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Ayo Dosunmu addresses the team's defensive game plan mistakes during their current losing streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ayo Dosunmu",
+      "timestamp": "03:40",
+      "summary_phrase": "Ayo Dosunmu on Jaren Jackson Jr.'s aggressive play",
+      "names_mentioned": [
+        "Jaren Jackson Jr."
+      ],
+      "excerpt": "He's been doing a great job of mixing in his tray ball and getting to the rim.",
+      "quote": "Being aggressive, I think that's been his main thing. He's been doing a great job of mixing in his tray ball and getting to the rim. So I'm excited to see him getting the offensive rhythm, especially with the time he's been missing due to injuries. We have to do better for him down the stretch. I think we could have made better plays for him with them doubling him and hard hedging him.",
+      "text_blocks": [],
+      "start_seconds": 220,
+      "end_seconds": 248,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Ayo Dosunmu praises Jaren Jackson Jr. for finding his offensive rhythm despite his recent injury history. He adds that the team needs to do a better job of supporting him when opponents start doubling him.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaren Jackson Jr."
+        ],
+        "teams": [
+          "MIN",
+          "MEM"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Ayo Dosunmu praises Jaren Jackson Jr. for his aggressive play and return from injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ayo Dosunmu",
+      "timestamp": "04:20",
+      "summary_phrase": "Ayo Dosunmu on Rudy Gobert's dominant performance",
+      "names_mentioned": [
+        "Rudy Gobert"
+      ],
+      "excerpt": "Seeing Rudy putting in his work each and every day, seeing Rudy work, that's encouraging to see.",
+      "quote": "Very, very encouraging. You know, seeing Rudy putting in his work each and every day, seeing Rudy work. So anytime you see someone put the work in behind closed doors and you see it executing in the game, that's encouraging to see.",
+      "text_blocks": [],
+      "start_seconds": 260,
+      "end_seconds": 276,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ayo Dosunmu says it is encouraging to see Rudy Gobert's hard work paying off in games. He notes that seeing a teammate's effort behind closed doors translate to on-court production is a positive sign for the group.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ayo Dosunmu comments on Rudy Gobert's work ethic and performance in games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "IrZaxU_MPNo",
+  "url": "https://www.youtube.com/watch?v=IrZaxU_MPNo",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-22T05:46:30Z",
+  "duration_seconds": 340,
+  "processed_at": "2026-12-22T06:29:18Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

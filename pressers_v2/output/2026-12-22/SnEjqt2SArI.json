@@ -1,0 +1,173 @@
+{
+  "video_title": "“It's About Making An Impact On The Game Right Away.” | Rudy Gobert Postgame Sound | 12.21.26",
+  "speakers_seen": [
+    "Rudy Gobert"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Rudy Gobert",
+      "timestamp": "00:10",
+      "summary_phrase": "Rudy Gobert on the team's need for better defensive intensity",
+      "names_mentioned": [],
+      "excerpt": "I think we didn't start the game ready to play and that's been a team for us.",
+      "quote": "I think we didn't start the game ready to play and that's been a team for us. It probably starts before the tip. It starts with our preparation, being mentally ready. We have some good moments, but really, we got to start better.",
+      "text_blocks": [],
+      "start_seconds": 10,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rudy Gobert says the Timberwolves are struggling to start games ready to play. He notes the lack of intensity starts with their mental preparation before the tip.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert discusses the team's lack of defensive intensity and poor start to the game during his postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Rudy Gobert",
+      "timestamp": "01:14",
+      "summary_phrase": "Rudy Gobert on the importance of defensive impact from the tip",
+      "names_mentioned": [],
+      "excerpt": "Great teams have a high bar to make the other team feel them from the tip.",
+      "quote": "Great teams have a high bar to make the other team feel them from the tip. You want to impact the other team right away. For us, obviously, it starts with our defense. We know that our defense also fuels our offense.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Rudy Gobert emphasizes that the Timberwolves need to make opponents feel them from the opening tip. He says their defense is the key to fueling their offense.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert explains the importance of establishing a strong defensive presence from the beginning of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Rudy Gobert",
+      "timestamp": "02:02",
+      "summary_phrase": "Rudy Gobert on the team's recent defensive struggles",
+      "names_mentioned": [],
+      "excerpt": "It's been a team in the last few games and it's not who we are.",
+      "quote": "It's been a team in the last few games and it's not who we are. So we got to start with more purpose.",
+      "text_blocks": [],
+      "start_seconds": 122,
+      "end_seconds": 131,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Rudy Gobert admits the Timberwolves recent defensive struggles are not who they are as a team and says they need to start playing with more purpose.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Rudy Gobert reflects on the team's recent defensive struggles and the need to play with more purpose.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Rudy Gobert",
+      "timestamp": "03:35",
+      "summary_phrase": "Rudy Gobert on Jaden McDaniels' impact on the team",
+      "names_mentioned": [
+        "Jaden McDaniels"
+      ],
+      "excerpt": "He can really impact the game for us, obviously defensively.",
+      "quote": "He can really impact the game for us, obviously defensively. He can knock down those shots. He had a big and-one tonight too. He is a big part of what we do and we need that, that grit, that energy. So I'm happy to have him back.",
+      "text_blocks": [],
+      "start_seconds": 215,
+      "end_seconds": 233,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Rudy Gobert is happy to have Jaden McDaniels back in the lineup. He says McDaniels brings the grit and energy the team needs on both ends of the floor.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaden McDaniels"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rudy Gobert praises Jaden McDaniels for his defensive impact and energy after returning to the lineup.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Rudy Gobert",
+      "timestamp": "04:18",
+      "summary_phrase": "Rudy Gobert on Jalen Williams' offensive development",
+      "names_mentioned": [
+        "Jalen Williams"
+      ],
+      "excerpt": "It's great for us. When we get to the paint, usually we get good things.",
+      "quote": "It's great for us. When we get to the paint, usually we get good things. We still have a lot to improve on the chemistry, but I feel like he's getting better and better.",
+      "text_blocks": [],
+      "start_seconds": 258,
+      "end_seconds": 271,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Rudy Gobert says the team is still working on chemistry but sees improvement in their ability to get into the paint and generate good looks.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Williams"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Rudy Gobert comments on the offensive development and chemistry of Jalen Williams.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "SnEjqt2SArI",
+  "url": "https://www.youtube.com/watch?v=SnEjqt2SArI",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-22T05:49:30Z",
+  "duration_seconds": 389,
+  "processed_at": "2026-12-22T06:29:13Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

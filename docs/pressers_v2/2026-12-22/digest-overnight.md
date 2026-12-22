@@ -34,7 +34,17 @@ From: [“Tuff To Control The Game When We Keep Fouling.” \| Chris Finch Postg
 
 <small>[Clip it](presserclips://clip?v=Cd4PIBpGKcU&t=96&q=4) · [Send to Slack](presserclips://clip?v=Cd4PIBpGKcU&t=96&q=4&slack=1)</small>
 
-**4. Dylan Harper — "That gym holds a lot of memories and just to have my jersey up there is special." — Dylan Harper on the emotional significance of his jersey retirement** [01:27](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=87s)
+**4. Carter Bryant — "He's the best 20-year-old in the world. If he's on any other team, he's the best player" — Carter Bryant on Dylan's performance and the team's confidence** [04:10](https://www.youtube.com/watch?v=H79zrEdreVs&t=250s)
+
+Carter Bryant: "**Dylan** was actually talking about, oh, I can't make a shot, I can't make a shot, and what he finished with tonight, 30? He's a hell of a player. He's the best 20-year-old in the world. If he's on any other team, he's the best player on the team. It's no question, no doubt. He's doing a hell of a job just being himself and I mean, my vets **HB**, **Tobias**, **J-Mac**, all these guys are just in my ear constantly just telling me to just be confident, whether it's **Keldon**, **Devin**, **Vic**. These are guys that have averaged a lot of points in these leagues and been really good and they're telling me how good I can be in this league, so there's no reason to stress out over absolutely anything."
+
+[https://www.youtube.com/watch?v=H79zrEdreVs&t=250s](https://www.youtube.com/watch?v=H79zrEdreVs&t=250s)
+
+From: [Carter Bryant on His Career High Night Against the Milwaukee Bucks](https://www.youtube.com/watch?v=H79zrEdreVs) · *San Antonio Spurs*
+
+<small>[Clip it](presserclips://clip?v=H79zrEdreVs&t=250&q=5) · [Send to Slack](presserclips://clip?v=H79zrEdreVs&t=250&q=5&slack=1)</small>
+
+**5. Dylan Harper — "That gym holds a lot of memories and just to have my jersey up there is special." — Dylan Harper on the emotional significance of his jersey retirement** [01:27](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=87s)
 
 Dylan Harper: "My emotions probably be everywhere. I feel like that's somewhere where I grew up at. That's someone that made me who I am. I was going there since my brother was on the freshman team and I was like eight. That gym holds a lot of memories and just to have my jersey up there is special to me and my family and that's something that I'll forever hold on to."
 
@@ -44,7 +54,7 @@ From: [Dylan Harper on Spurs Team Performance Against the Bucks](https://www.you
 
 <small>[Clip it](presserclips://clip?v=y60TYWWSP3Q&t=87&q=3) · [Send to Slack](presserclips://clip?v=y60TYWWSP3Q&t=87&q=3&slack=1)</small>
 
-**5. Kenny Atkinson — "He asked for it. He asked for a pregame, can I guard him?" — Kenny Atkinson on James's defensive assignment on Karl-Anthony Towns** [02:52](https://www.youtube.com/watch?v=CKoAomg7H74&t=172s)
+**6. Kenny Atkinson — "He asked for it. He asked for a pregame, can I guard him?" — Kenny Atkinson on James's defensive assignment on Karl-Anthony Towns** [02:52](https://www.youtube.com/watch?v=CKoAomg7H74&t=172s)
 
 Kenny Atkinson: "He asked for it. He asked for a pregame, can I guard him? And it's, you know, we saw it in New York a little bit. With **Cat**, you got to be able to pressure him, and **James** is strong enough to disrupt him with his activity and strength. But again, he was the one that asked for it. We didn't have the matchup like that in the beginning, and when a guy asks for it, especially a guy like that, **James** knows himself, knows the league, knows the player, so credit to him."
 
@@ -54,7 +64,7 @@ From: [Cavs vs Knicks \| Kenny Atkinson Post Game \| 12.21.2026](https://www.you
 
 <small>[Clip it](presserclips://clip?v=CKoAomg7H74&t=172&q=4) · [Send to Slack](presserclips://clip?v=CKoAomg7H74&t=172&q=4&slack=1)</small>
 
-**6. Giannis Antetokounmpo — "I love playing with Mr. 3000. He is all about winning. He is all about winning" — Giannis on Klay Thompson's winning mentality and impact** [09:47](https://www.youtube.com/watch?v=DLJuADeAk9A&t=587s)
+**7. Giannis Antetokounmpo — "I love playing with Mr. 3000. He is all about winning. He is all about winning" — Giannis on Klay Thompson's winning mentality and impact** [09:47](https://www.youtube.com/watch?v=DLJuADeAk9A&t=587s)
 
 Giannis Antetokounmpo: "I love playing with Mr. 3000. He is awesome. Man, he is all about winning. He is all about winning, man, and you can feel it. Like at points of the game when we need him, he is always showing up, and that comes because he has won so many times in the past. And just be able to see, I was thinking about it yesterday, that we just kind of get used to it. He comes off a screen and he is like three feet behind the three-point line, he just raise up and he makes it, and we are just like, we are numb to it."
 
@@ -62,7 +72,27 @@ Giannis Antetokounmpo: "I love playing with Mr. 3000. He is awesome. Man, he is 
 
 From: [Giannis Antetokounmpo Talks Miami Heat Win v Bulls, Klay Thompson 3,000 Threes, Pelle Larsson Impact](https://www.youtube.com/watch?v=DLJuADeAk9A) · *Miami Heat*
 
-**7. Coby White — "I knew I was playing bad and there was a lot of emotion bent up." — Coby White on his emotional reaction after hitting a big shot** [01:38](https://www.youtube.com/watch?v=9pIK0W7ssQk&t=98s)
+**8. Ayo Dosunmu — "We have to get back to just being hungry. That's the main thing I would say." — Ayo Dosunmu on Minnesota's defensive struggles and lack of hunger** [00:00](https://www.youtube.com/watch?v=IrZaxU_MPNo&t=0s)
+
+Ayo Dosunmu: "I would say our line of perimeter attack, I think that's the main thing. We've been fouling a lot too, giving up easy shots, getting the bonus early, and just not in sync with our rotations. We have to get back to it. We have to get back to just being hungry. That's the main thing I would say to answer. I don't think the same hunger is there defensively."
+
+[https://www.youtube.com/watch?v=IrZaxU_MPNo&t=0s](https://www.youtube.com/watch?v=IrZaxU_MPNo&t=0s)
+
+From: [“Have To Get Hungry On Defense Again.” \| Ayo Dosunmu Postgame Sound \| 12.21.26](https://www.youtube.com/watch?v=IrZaxU_MPNo) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=IrZaxU_MPNo&t=0&q=1) · [Send to Slack](presserclips://clip?v=IrZaxU_MPNo&t=0&q=1&slack=1)</small>
+
+**9. Rudy Gobert — "He can really impact the game for us, obviously defensively." — Rudy Gobert on Jaden McDaniels' impact on the team** [03:35](https://www.youtube.com/watch?v=SnEjqt2SArI&t=215s)
+
+Rudy Gobert: "He can really impact the game for us, obviously defensively. He can knock down those shots. He had a big and-one tonight too. He is a big part of what we do and we need that, that grit, that energy. So I'm happy to have him back."
+
+[https://www.youtube.com/watch?v=SnEjqt2SArI&t=215s](https://www.youtube.com/watch?v=SnEjqt2SArI&t=215s)
+
+From: [“It's About Making An Impact On The Game Right Away.” \| Rudy Gobert Postgame Sound \| 12.21.26](https://www.youtube.com/watch?v=SnEjqt2SArI) · *Minnesota Timberwolves*
+
+<small>[Clip it](presserclips://clip?v=SnEjqt2SArI&t=215&q=4) · [Send to Slack](presserclips://clip?v=SnEjqt2SArI&t=215&q=4&slack=1)</small>
+
+**10. Coby White — "I knew I was playing bad and there was a lot of emotion bent up." — Coby White on his emotional reaction after hitting a big shot** [01:38](https://www.youtube.com/watch?v=9pIK0W7ssQk&t=98s)
 
 Coby White: "I knew I was playing bad and there was a lot of emotion bent up. And that's just was kind of me letting it out. I normally don't really do that that type of stuff. I'm normally like the cool, calm, collected, but my teammates make fun of me when I do do stuff like that because they don't really see it very often. So, yeah, I think I was just letting it out. I was playing bad and I finally got some shots to go down and I felt like I wasn't helping my team like the whole first 40 minutes of the game."
 
@@ -72,7 +102,7 @@ From: [Coby White Talks About 15 Point 4th Quarter vs. 76ers \| 12/21/2026](http
 
 <small>[Clip it](presserclips://clip?v=9pIK0W7ssQk&t=98&q=2) · [Send to Slack](presserclips://clip?v=9pIK0W7ssQk&t=98&q=2&slack=1)</small>
 
-**8. Sam Merrill — "I thought our communication, physicality was really good defensively for basically all four quarters" — Sam Merrill on the Cavaliers' defensive performance against the Knicks** [00:02](https://www.youtube.com/watch?v=JcmLeX1lf8A&t=2s)
+**11. Sam Merrill — "I thought our communication, physicality was really good defensively for basically all four quarters" — Sam Merrill on the Cavaliers' defensive performance against the Knicks** [00:02](https://www.youtube.com/watch?v=JcmLeX1lf8A&t=2s)
 
 Sam Merrill: "I thought our communication, physicality was really good defensively for basically all four quarters, which has been one of our issues this year."
 
@@ -82,7 +112,7 @@ From: [Cavs vs Knicks \| Sam Merrill Post Game  \| 12.21.2026](https://www.youtu
 
 <small>[Clip it](presserclips://clip?v=JcmLeX1lf8A&t=2&q=1) · [Send to Slack](presserclips://clip?v=JcmLeX1lf8A&t=2&q=1&slack=1)</small>
 
-**9. Tobias Harris — "having guys down, guys coming in and stepping up, Carter coming in and playing his tail off" — Tobias Harris on the contributions of younger teammates** [01:50](https://www.youtube.com/watch?v=gQvHvE7AxOM&t=110s)
+**12. Tobias Harris — "having guys down, guys coming in and stepping up, Carter coming in and playing his tail off" — Tobias Harris on the contributions of younger teammates** [01:50](https://www.youtube.com/watch?v=gQvHvE7AxOM&t=110s)
 
 Tobias Harris: "It's a great one for us. I think like I said, just staying focused and really relying on our system and how we want to play basketball. At the same time, understanding that having guys down, guys coming in and stepping up, Carter coming in and playing his tail off, Carter starting the game the way that he did gave us some great energy and finishing the game the way that he did was awesome for us. Dylan being able to get out there, get off to a slow start but continue to stay with it mentally, staying locked in and focused, those are huge moments. I think as we go through this season, it's all about progression for each and every guy on this team and for us as a collective unit."
 
@@ -92,7 +122,7 @@ From: [Tobias Harris on Spurs Having the Next Man Up Mentality](https://www.yout
 
 <small>[Clip it](presserclips://clip?v=gQvHvE7AxOM&t=110&q=3) · [Send to Slack](presserclips://clip?v=gQvHvE7AxOM&t=110&q=3&slack=1)</small>
 
-**10. Evan Mobley — "It's hard when you're losing a lot, for sure. Some guys getting their heads and stuff like that." — Evan Mobley on maintaining team positivity during a losing stretch** [01:08](https://www.youtube.com/watch?v=izf-3F3BWY0&t=68s)
+**13. Evan Mobley — "It's hard when you're losing a lot, for sure. Some guys getting their heads and stuff like that." — Evan Mobley on maintaining team positivity during a losing stretch** [01:08](https://www.youtube.com/watch?v=izf-3F3BWY0&t=68s)
 
 Evan Mobley: "Everyone's been trying to stay positive. It's hard when you're losing a lot, for sure. Some guys getting their heads and stuff like that, but I think our leaders, me, **James**, **Don** and everyone is just trying to keep everyone's head up and play the right way regardless of what's going on and us losing. The main thing is just sticking together as much as we can because we're the one that are controlling it."
 
@@ -102,7 +132,7 @@ From: [Cavs vs Knicks \| Evan Mobley Post Game \| 12.21.2026](https://www.youtub
 
 <small>[Clip it](presserclips://clip?v=izf-3F3BWY0&t=68&q=3) · [Send to Slack](presserclips://clip?v=izf-3F3BWY0&t=68&q=3&slack=1)</small>
 
-**11. Ousmane Dieng — "games like that where everybody compete, everybody play together, everybody like play hard, those game even though" — Ousmane Dieng on team competitiveness and process during losing streak** [01:10](https://www.youtube.com/watch?v=kr1Jipy3Do8&t=70s)
+**14. Ousmane Dieng — "games like that where everybody compete, everybody play together, everybody like play hard, those game even though" — Ousmane Dieng on team competitiveness and process during losing streak** [01:10](https://www.youtube.com/watch?v=kr1Jipy3Do8&t=70s)
 
 **Unidentified speaker:** "I know you guys don't like losing. I know it's been eight in a row for this group, but when you talk about the process for this team, what has encouraged you about the way that you guys have competed the last couple of games and really all season?"
 
@@ -114,17 +144,15 @@ From: [Ousmane Dieng Postgame Media Availability \| 12.21.26](https://www.youtub
 
 <small>[Clip it](presserclips://clip?v=kr1Jipy3Do8&t=70&q=4) · [Send to Slack](presserclips://clip?v=kr1Jipy3Do8&t=70&q=4&slack=1)</small>
 
-**12. Devin Booker — "This was truly a team effort tonight." — Devin Booker on the Suns' team-oriented road win** [00:00](https://www.youtube.com/watch?v=xJ03ujyeCIg&t=0s)
+**15. LaMelo Ball — "lack of execution. Probably could have made some better plays. I know I missed a couple shots" — LaMelo Ball on Minnesota's late-game execution and missed shots** [00:00](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=0s)
 
-**Unidentified speaker:** "You got your guys around you. This was truly a team effort tonight. And yes, the boys are holding up 4-0, another 40-piece for you. You know, this was not easy. You guys knew it wasn't going to be, but we're starting to really see the characteristics of last year's team start to develop here, especially with yesterday's win and tonight's win."
+LaMelo Ball: "Pretty much we just lack of execution. Probably could have made some better plays. I know I missed a couple shots down the stretch, so definitely on me."
 
-**Devin Booker:** "Yeah, I mean, we wanted to go perfect on this road trip. It's a tough thing to do, from playing that Memphis team that plays hard, that plays physical, to come in here and a team that plays a similar way. So we just tried to match their intensity. We knew going in the fourth quarter when it was a close game, we were right where we wanted to be, and ended up coming out with a big one."
+[https://www.youtube.com/watch?v=kw2ztdcp3NY&t=0s](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=0s)
 
-[https://www.youtube.com/watch?v=xJ03ujyeCIg&t=0s](https://www.youtube.com/watch?v=xJ03ujyeCIg&t=0s)
+From: [“Need To Stop Committing Silly Fouls.” \| LaMelo Ball Postgame Sound \| 12.21.26](https://www.youtube.com/watch?v=kw2ztdcp3NY) · *Minnesota Timberwolves*
 
-From: [Devin Booker Postgame On-Court Interview after Suns win against Minnesota Timberwolves 119-113](https://www.youtube.com/watch?v=xJ03ujyeCIg) · *Phoenix Suns*
-
-<small>[Clip it](presserclips://clip?v=xJ03ujyeCIg&t=0&q=1) · [Send to Slack](presserclips://clip?v=xJ03ujyeCIg&t=0&q=1&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=kw2ztdcp3NY&t=0&q=1) · [Send to Slack](presserclips://clip?v=kw2ztdcp3NY&t=0&q=1&slack=1)</small>
 
 ---
 
@@ -502,6 +530,126 @@ Giannis Antetokounmpo: "I love playing with Mr. 3000. He is awesome. Man, he is 
 
 ---
 
+## Carter Bryant on His Career High Night Against the Milwaukee Bucks — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=H79zrEdreVs](https://www.youtube.com/watch?v=H79zrEdreVs)
+
+_Speakers identified: Carter Bryant, Unidentified speaker_
+
+**1. Carter Bryant — "Mitch before the game was just talking about us just being more active, being disruptive" — Carter Bryant on the Spurs' emphasis on active, disruptive defense** [00:08](https://www.youtube.com/watch?v=H79zrEdreVs&t=8s)
+
+Carter Bryant: "Just being active. Just trying to be everywhere. **Mitch** before the game was just talking about us just being more active, being disruptive obviously when we don't have big fella down there and we don't have Dev out there tonight and obviously **Keldon** and **Foxy**, we have to step up in those opportunities that we get. I think the scoring just came with me being opportunistic, me being physical, me anticipating action and stuff like that, just getting steals, hands on the ball, rebounding, just little things like that."
+
+[https://www.youtube.com/watch?v=H79zrEdreVs&t=8s](https://www.youtube.com/watch?v=H79zrEdreVs&t=8s)
+
+<small>[Clip it](presserclips://clip?v=H79zrEdreVs&t=8&q=1) · [Send to Slack](presserclips://clip?v=H79zrEdreVs&t=8&q=1&slack=1)</small>
+
+**2. Carter Bryant — "The last time that I probably had something like that happen was when I played Braden Burris" — Carter Bryant on his high school performance against Braden Burris** [01:14](https://www.youtube.com/watch?v=H79zrEdreVs&t=74s)
+
+Carter Bryant: "Ironically enough, the last time that I probably had something like that happen was when I played **Braden Burris** in high school at Roosevelt in front of our future college coach **Tommy Lloyd**. He came to watch us play against each other. They were like the number two team in the country and I mean, had a big game, we beat them. Pretty ironic, but no, that's the last time that I off the top of my head just to get rolling like that was high school for sure."
+
+[https://www.youtube.com/watch?v=H79zrEdreVs&t=74s](https://www.youtube.com/watch?v=H79zrEdreVs&t=74s)
+
+<small>[Clip it](presserclips://clip?v=H79zrEdreVs&t=74&q=2) · [Send to Slack](presserclips://clip?v=H79zrEdreVs&t=74&q=2&slack=1)</small>
+
+**3. Carter Bryant — "We have a lot of guys when you look down the line, they're just ready to go" — Carter Bryant on the depth and talent of the Spurs roster** [02:22](https://www.youtube.com/watch?v=H79zrEdreVs&t=142s)
+
+Carter Bryant: "**Jicobi Gillespie** plus 13, did a great job tonight. **Tarris** was plus 14. We have a lot of guys when you look down the line, they're just ready to go when the name is called. A lot of guys wait to get an opportunity and guys have shown time and time again when their name is gotten called, they've been ready to go and they're more than grateful for those opportunities, whether it's me or talking from top to bottom. If you're a guy that plays 40 minutes or you're a guy that plays two minutes, we have a bunch of guys that are good people and they just put work in, so everybody's being rewarded."
+
+[https://www.youtube.com/watch?v=H79zrEdreVs&t=142s](https://www.youtube.com/watch?v=H79zrEdreVs&t=142s)
+
+<small>[Clip it](presserclips://clip?v=H79zrEdreVs&t=142&q=3) · [Send to Slack](presserclips://clip?v=H79zrEdreVs&t=142&q=3&slack=1)</small>
+
+**4. Carter Bryant — "I'm just grateful to have the guys around me that are around me" — Carter Bryant on the support from teammates and staying steady** [03:24](https://www.youtube.com/watch?v=H79zrEdreVs&t=204s)
+
+Carter Bryant: "I'm just grateful to have the guys around me that are around me. Not a lot of people in this league get people that are just genuine people that want to see you succeed through everything and they have your back when you're doing terrible. No matter the highs and lows, these guys have had my back and I have theirs as much as I can. Be there whether it's a conversation, a high five, a hug, no matter what the case may be. But I would say in terms of confidence, I'm just trying to stay steady. That's all. You don't want to get high, get too low."
+
+[https://www.youtube.com/watch?v=H79zrEdreVs&t=204s](https://www.youtube.com/watch?v=H79zrEdreVs&t=204s)
+
+<small>[Clip it](presserclips://clip?v=H79zrEdreVs&t=204&q=4) · [Send to Slack](presserclips://clip?v=H79zrEdreVs&t=204&q=4&slack=1)</small>
+
+**5. Carter Bryant — "He's the best 20-year-old in the world. If he's on any other team, he's the best player" — Carter Bryant on Dylan's performance and the team's confidence** [04:10](https://www.youtube.com/watch?v=H79zrEdreVs&t=250s)
+
+Carter Bryant: "**Dylan** was actually talking about, oh, I can't make a shot, I can't make a shot, and what he finished with tonight, 30? He's a hell of a player. He's the best 20-year-old in the world. If he's on any other team, he's the best player on the team. It's no question, no doubt. He's doing a hell of a job just being himself and I mean, my vets **HB**, **Tobias**, **J-Mac**, all these guys are just in my ear constantly just telling me to just be confident, whether it's **Keldon**, **Devin**, **Vic**. These are guys that have averaged a lot of points in these leagues and been really good and they're telling me how good I can be in this league, so there's no reason to stress out over absolutely anything."
+
+[https://www.youtube.com/watch?v=H79zrEdreVs&t=250s](https://www.youtube.com/watch?v=H79zrEdreVs&t=250s)
+
+<small>[Clip it](presserclips://clip?v=H79zrEdreVs&t=250&q=5) · [Send to Slack](presserclips://clip?v=H79zrEdreVs&t=250&q=5&slack=1)</small>
+
+**6. Carter Bryant — "If I have a handoff and I need to take two dribbles to get two feet" — Carter Bryant on keeping the game simple offensively** [05:22](https://www.youtube.com/watch?v=H79zrEdreVs&t=322s)
+
+Carter Bryant: "Defense and rebounding to be honest, everything else will come from that. I mean just playing simple basketball offensively. If I have a handoff and I need to take two dribbles to get two feet in the paint and make a read, that's what I do. If I have transition and I have opportunity to attack, attack. If I have an open shot, shoot the open shot. If I have a one more, throw the one more. Just not overcomplicating it, just not overthinking, just keeping the game as simple as possible. That's what we preach as a team and our staff and everybody, just doing the simple things over and over again. **Mitch** always said, the mundane, you have to stick with that. If you want to be a great team, that's what wins basketball games offensively and defensively."
+
+[https://www.youtube.com/watch?v=H79zrEdreVs&t=322s](https://www.youtube.com/watch?v=H79zrEdreVs&t=322s)
+
+<small>[Clip it](presserclips://clip?v=H79zrEdreVs&t=322&q=6) · [Send to Slack](presserclips://clip?v=H79zrEdreVs&t=322&q=6&slack=1)</small>
+
+**7. Carter Bryant — "When you get a chance to play in Madison Square Garden, it's a great opportunity" — Carter Bryant on the upcoming game at Madison Square Garden** [06:12](https://www.youtube.com/watch?v=H79zrEdreVs&t=372s)
+
+Carter Bryant: "We got to, I think the 23rd we go into Brooklyn and we got to handle that game, but when you get a chance to play in Madison Square Garden, it's a great opportunity and for it to be on Christmas, that's all you ask for is just a great opportunity to go out and compete at a high level. But when that game comes, it'll come and we're going to walk out that building with a win. There's no extra needed motivation or anything like that. We're going to just go out and do what we do."
+
+[https://www.youtube.com/watch?v=H79zrEdreVs&t=372s](https://www.youtube.com/watch?v=H79zrEdreVs&t=372s)
+
+<small>[Clip it](presserclips://clip?v=H79zrEdreVs&t=372&q=7) · [Send to Slack](presserclips://clip?v=H79zrEdreVs&t=372&q=7&slack=1)</small>
+
+**8. Carter Bryant — "You just have to reach a certain level where you don't care" — Carter Bryant on reaching a level of consistency in shooting** [07:01](https://www.youtube.com/watch?v=H79zrEdreVs&t=421s)
+
+Carter Bryant: "You just have to reach a certain level where you don't care. You just can't care at a certain point. There's a lot of very good players in this league and I mean, **Steph Curry** has had terrible shooting nights, **Klay Thompson** has had terrible shooting nights. **Ray Allen**, whoever you want to say, **Reggie Miller**, you go down the list of guys that have been elite shooters and great shooters and even guys on this team, you're going to have bad shooting nights. That's what basketball is, that's what life is. You're going to have bad days, but it's just how you let it affect you. If you don't tell yourself there's no such thing as a bad day, it's going to be pretty hard to have a bad day."
+
+[https://www.youtube.com/watch?v=H79zrEdreVs&t=421s](https://www.youtube.com/watch?v=H79zrEdreVs&t=421s)
+
+<small>[Clip it](presserclips://clip?v=H79zrEdreVs&t=421&q=8) · [Send to Slack](presserclips://clip?v=H79zrEdreVs&t=421&q=8&slack=1)</small>
+
+---
+
+## “Have To Get Hungry On Defense Again.” | Ayo Dosunmu Postgame Sound | 12.21.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=IrZaxU_MPNo](https://www.youtube.com/watch?v=IrZaxU_MPNo)
+
+_Speakers identified: Ayo Dosunmu_
+
+**1. Ayo Dosunmu — "We have to get back to just being hungry. That's the main thing I would say." — Ayo Dosunmu on Minnesota's defensive struggles and lack of hunger** [00:00](https://www.youtube.com/watch?v=IrZaxU_MPNo&t=0s)
+
+Ayo Dosunmu: "I would say our line of perimeter attack, I think that's the main thing. We've been fouling a lot too, giving up easy shots, getting the bonus early, and just not in sync with our rotations. We have to get back to it. We have to get back to just being hungry. That's the main thing I would say to answer. I don't think the same hunger is there defensively."
+
+[https://www.youtube.com/watch?v=IrZaxU_MPNo&t=0s](https://www.youtube.com/watch?v=IrZaxU_MPNo&t=0s)
+
+<small>[Clip it](presserclips://clip?v=IrZaxU_MPNo&t=0&q=1) · [Send to Slack](presserclips://clip?v=IrZaxU_MPNo&t=0&q=1&slack=1)</small>
+
+**2. Ayo Dosunmu — "It's about just being disciplined, blocking everything else out and trying to get the win." — Ayo Dosunmu on fourth quarter turnovers and defensive discipline** [00:57](https://www.youtube.com/watch?v=IrZaxU_MPNo&t=57s)
+
+Ayo Dosunmu: "Some turnovers, missed some easy shots, and we put them to the line a lot. **Devin Booker** got to the line continuously. It's about just being disciplined, blocking everything else out and trying to get the win. That's why I'm mostly frustrated we didn't get the win."
+
+[https://www.youtube.com/watch?v=IrZaxU_MPNo&t=57s](https://www.youtube.com/watch?v=IrZaxU_MPNo&t=57s)
+
+<small>[Clip it](presserclips://clip?v=IrZaxU_MPNo&t=57&q=2) · [Send to Slack](presserclips://clip?v=IrZaxU_MPNo&t=57&q=2&slack=1)</small>
+
+**3. Ayo Dosunmu — "It shows a little bit more when you're in a losing streak for sure." — Ayo Dosunmu on defensive game plan mistakes and losing streaks** [01:31](https://www.youtube.com/watch?v=IrZaxU_MPNo&t=91s)
+
+Ayo Dosunmu: "There was definitely some times where we gave up some tendency game plan mistakes and we just have to be better. It shows a little bit more when you're in a losing streak for sure. At the same time, we have to be better. We cannot keep allowing negative results to bother us each and every game. We have to put an end to it."
+
+[https://www.youtube.com/watch?v=IrZaxU_MPNo&t=91s](https://www.youtube.com/watch?v=IrZaxU_MPNo&t=91s)
+
+<small>[Clip it](presserclips://clip?v=IrZaxU_MPNo&t=91&q=3) · [Send to Slack](presserclips://clip?v=IrZaxU_MPNo&t=91&q=3&slack=1)</small>
+
+**4. Ayo Dosunmu — "He's been doing a great job of mixing in his tray ball and getting to the rim." — Ayo Dosunmu on Jaren Jackson Jr.'s aggressive play** [03:40](https://www.youtube.com/watch?v=IrZaxU_MPNo&t=220s)
+
+Ayo Dosunmu: "Being aggressive, I think that's been his main thing. He's been doing a great job of mixing in his tray ball and getting to the rim. So I'm excited to see him getting the offensive rhythm, especially with the time he's been missing due to injuries. We have to do better for him down the stretch. I think we could have made better plays for him with them doubling him and hard hedging him."
+
+[https://www.youtube.com/watch?v=IrZaxU_MPNo&t=220s](https://www.youtube.com/watch?v=IrZaxU_MPNo&t=220s)
+
+<small>[Clip it](presserclips://clip?v=IrZaxU_MPNo&t=220&q=4) · [Send to Slack](presserclips://clip?v=IrZaxU_MPNo&t=220&q=4&slack=1)</small>
+
+**5. Ayo Dosunmu — "Seeing Rudy putting in his work each and every day, seeing Rudy work, that's encouraging to see." — Ayo Dosunmu on Rudy Gobert's dominant performance** [04:20](https://www.youtube.com/watch?v=IrZaxU_MPNo&t=260s)
+
+Ayo Dosunmu: "Very, very encouraging. You know, seeing Rudy putting in his work each and every day, seeing Rudy work. So anytime you see someone put the work in behind closed doors and you see it executing in the game, that's encouraging to see."
+
+[https://www.youtube.com/watch?v=IrZaxU_MPNo&t=260s](https://www.youtube.com/watch?v=IrZaxU_MPNo&t=260s)
+
+<small>[Clip it](presserclips://clip?v=IrZaxU_MPNo&t=260&q=5) · [Send to Slack](presserclips://clip?v=IrZaxU_MPNo&t=260&q=5&slack=1)</small>
+
+---
+
 ## Cavs vs Knicks | Sam Merrill Post Game  | 12.21.2026 — *Cleveland Cavaliers*
 
 Source: [https://www.youtube.com/watch?v=JcmLeX1lf8A](https://www.youtube.com/watch?v=JcmLeX1lf8A)
@@ -651,6 +799,54 @@ Micah Nori: "I thought **Hansen** was good. I'm not surprised by anything that *
 [https://www.youtube.com/watch?v=NQxFVVWSBxA&t=343s](https://www.youtube.com/watch?v=NQxFVVWSBxA&t=343s)
 
 <small>[Clip it](presserclips://clip?v=NQxFVVWSBxA&t=343&q=5) · [Send to Slack](presserclips://clip?v=NQxFVVWSBxA&t=343&q=5&slack=1)</small>
+
+---
+
+## “It's About Making An Impact On The Game Right Away.” | Rudy Gobert Postgame Sound | 12.21.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=SnEjqt2SArI](https://www.youtube.com/watch?v=SnEjqt2SArI)
+
+_Speakers identified: Rudy Gobert_
+
+**1. Rudy Gobert — "I think we didn't start the game ready to play and that's been a team for us." — Rudy Gobert on the team's need for better defensive intensity** [00:10](https://www.youtube.com/watch?v=SnEjqt2SArI&t=10s)
+
+Rudy Gobert: "I think we didn't start the game ready to play and that's been a team for us. It probably starts before the tip. It starts with our preparation, being mentally ready. We have some good moments, but really, we got to start better."
+
+[https://www.youtube.com/watch?v=SnEjqt2SArI&t=10s](https://www.youtube.com/watch?v=SnEjqt2SArI&t=10s)
+
+<small>[Clip it](presserclips://clip?v=SnEjqt2SArI&t=10&q=1) · [Send to Slack](presserclips://clip?v=SnEjqt2SArI&t=10&q=1&slack=1)</small>
+
+**2. Rudy Gobert — "Great teams have a high bar to make the other team feel them from the tip." — Rudy Gobert on the importance of defensive impact from the tip** [01:14](https://www.youtube.com/watch?v=SnEjqt2SArI&t=74s)
+
+Rudy Gobert: "Great teams have a high bar to make the other team feel them from the tip. You want to impact the other team right away. For us, obviously, it starts with our defense. We know that our defense also fuels our offense."
+
+[https://www.youtube.com/watch?v=SnEjqt2SArI&t=74s](https://www.youtube.com/watch?v=SnEjqt2SArI&t=74s)
+
+<small>[Clip it](presserclips://clip?v=SnEjqt2SArI&t=74&q=2) · [Send to Slack](presserclips://clip?v=SnEjqt2SArI&t=74&q=2&slack=1)</small>
+
+**3. Rudy Gobert — "It's been a team in the last few games and it's not who we are." — Rudy Gobert on the team's recent defensive struggles** [02:02](https://www.youtube.com/watch?v=SnEjqt2SArI&t=122s)
+
+Rudy Gobert: "It's been a team in the last few games and it's not who we are. So we got to start with more purpose."
+
+[https://www.youtube.com/watch?v=SnEjqt2SArI&t=122s](https://www.youtube.com/watch?v=SnEjqt2SArI&t=122s)
+
+<small>[Clip it](presserclips://clip?v=SnEjqt2SArI&t=122&q=3) · [Send to Slack](presserclips://clip?v=SnEjqt2SArI&t=122&q=3&slack=1)</small>
+
+**4. Rudy Gobert — "He can really impact the game for us, obviously defensively." — Rudy Gobert on Jaden McDaniels' impact on the team** [03:35](https://www.youtube.com/watch?v=SnEjqt2SArI&t=215s)
+
+Rudy Gobert: "He can really impact the game for us, obviously defensively. He can knock down those shots. He had a big and-one tonight too. He is a big part of what we do and we need that, that grit, that energy. So I'm happy to have him back."
+
+[https://www.youtube.com/watch?v=SnEjqt2SArI&t=215s](https://www.youtube.com/watch?v=SnEjqt2SArI&t=215s)
+
+<small>[Clip it](presserclips://clip?v=SnEjqt2SArI&t=215&q=4) · [Send to Slack](presserclips://clip?v=SnEjqt2SArI&t=215&q=4&slack=1)</small>
+
+**5. Rudy Gobert — "It's great for us. When we get to the paint, usually we get good things." — Rudy Gobert on Jalen Williams' offensive development** [04:18](https://www.youtube.com/watch?v=SnEjqt2SArI&t=258s)
+
+Rudy Gobert: "It's great for us. When we get to the paint, usually we get good things. We still have a lot to improve on the chemistry, but I feel like he's getting better and better."
+
+[https://www.youtube.com/watch?v=SnEjqt2SArI&t=258s](https://www.youtube.com/watch?v=SnEjqt2SArI&t=258s)
+
+<small>[Clip it](presserclips://clip?v=SnEjqt2SArI&t=258&q=5) · [Send to Slack](presserclips://clip?v=SnEjqt2SArI&t=258&q=5&slack=1)</small>
 
 ---
 
@@ -981,6 +1177,110 @@ _Speakers identified: Unidentified speaker, Ousmane Dieng_
 [https://www.youtube.com/watch?v=kr1Jipy3Do8&t=70s](https://www.youtube.com/watch?v=kr1Jipy3Do8&t=70s)
 
 <small>[Clip it](presserclips://clip?v=kr1Jipy3Do8&t=70&q=4) · [Send to Slack](presserclips://clip?v=kr1Jipy3Do8&t=70&q=4&slack=1)</small>
+
+---
+
+## “Need To Stop Committing Silly Fouls.” | LaMelo Ball Postgame Sound | 12.21.26 — *Minnesota Timberwolves*
+
+Source: [https://www.youtube.com/watch?v=kw2ztdcp3NY](https://www.youtube.com/watch?v=kw2ztdcp3NY)
+
+_Speakers identified: LaMelo Ball_
+
+**1. LaMelo Ball — "lack of execution. Probably could have made some better plays. I know I missed a couple shots" — LaMelo Ball on Minnesota's late-game execution and missed shots** [00:00](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=0s)
+
+LaMelo Ball: "Pretty much we just lack of execution. Probably could have made some better plays. I know I missed a couple shots down the stretch, so definitely on me."
+
+[https://www.youtube.com/watch?v=kw2ztdcp3NY&t=0s](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=0s)
+
+<small>[Clip it](presserclips://clip?v=kw2ztdcp3NY&t=0&q=1) · [Send to Slack](presserclips://clip?v=kw2ztdcp3NY&t=0&q=1&slack=1)</small>
+
+**2. LaMelo Ball — "some silly fouls at the end. Me too. Just not foul, be smarter, lock in, defense, rebound" — LaMelo Ball on the impact of late-game fouls** [00:14](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=14s)
+
+LaMelo Ball: "Some silly fouls at the end. Me too. Just not foul, be smarter, lock in, defense, rebound, and get a good play."
+
+[https://www.youtube.com/watch?v=kw2ztdcp3NY&t=14s](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=14s)
+
+<small>[Clip it](presserclips://clip?v=kw2ztdcp3NY&t=14&q=2) · [Send to Slack](presserclips://clip?v=kw2ztdcp3NY&t=14&q=2&slack=1)</small>
+
+**3. LaMelo Ball — "I felt they was just a little aggressive so I tried to be aggressive get a steal" — LaMelo Ball on his aggressive defensive approach** [00:33](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=33s)
+
+LaMelo Ball: "I felt they was just a little aggressive so I tried to be aggressive get a steal and there you go."
+
+[https://www.youtube.com/watch?v=kw2ztdcp3NY&t=33s](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=33s)
+
+<small>[Clip it](presserclips://clip?v=kw2ztdcp3NY&t=33&q=3) · [Send to Slack](presserclips://clip?v=kw2ztdcp3NY&t=33&q=3&slack=1)</small>
+
+**4. LaMelo Ball — "I feel like I always could drive and do what I want." — LaMelo Ball on his recent struggles getting to the basket** [00:59](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=59s)
+
+LaMelo Ball: "I feel like I always could drive and do what I want."
+
+[https://www.youtube.com/watch?v=kw2ztdcp3NY&t=59s](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=59s)
+
+<small>[Clip it](presserclips://clip?v=kw2ztdcp3NY&t=59&q=4) · [Send to Slack](presserclips://clip?v=kw2ztdcp3NY&t=59&q=4&slack=1)</small>
+
+**5. LaMelo Ball — "Everybody just locking in, seeing what you about, coming to work next day, ready. Just play Milwaukee." — LaMelo Ball on the team's mindset for the upcoming Milwaukee game** [01:13](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=73s)
+
+LaMelo Ball: "Everybody just locking in, seeing what you about, coming to work next day, ready. Just play Milwaukee, build them. I think that'll be the best thing to do."
+
+[https://www.youtube.com/watch?v=kw2ztdcp3NY&t=73s](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=73s)
+
+<small>[Clip it](presserclips://clip?v=kw2ztdcp3NY&t=73&q=5) · [Send to Slack](presserclips://clip?v=kw2ztdcp3NY&t=73&q=5&slack=1)</small>
+
+**6. LaMelo Ball — "I think it's just like mentality. Everybody just up in their physicality and trying a little harder" — LaMelo Ball on the team's defensive mentality** [01:38](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=98s)
+
+LaMelo Ball: "I don't think it's such a thing just not working. I think it's just like mentality. Everybody just up in their physicality and trying a little harder, you know."
+
+[https://www.youtube.com/watch?v=kw2ztdcp3NY&t=98s](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=98s)
+
+<small>[Clip it](presserclips://clip?v=kw2ztdcp3NY&t=98&q=6) · [Send to Slack](presserclips://clip?v=kw2ztdcp3NY&t=98&q=6&slack=1)</small>
+
+**7. LaMelo Ball — "TJ athleticism, quickness, I mean defense, play both sides of the ball, offense and defense" — LaMelo Ball on the value TJ brings to the team** [01:52](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=112s)
+
+LaMelo Ball: "**TJ** athleticism, quickness, I mean defense, play both sides of the ball, offense and defense, so it's a great player."
+
+[https://www.youtube.com/watch?v=kw2ztdcp3NY&t=112s](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=112s)
+
+<small>[Clip it](presserclips://clip?v=kw2ztdcp3NY&t=112&q=7) · [Send to Slack](presserclips://clip?v=kw2ztdcp3NY&t=112&q=7&slack=1)</small>
+
+**8. LaMelo Ball — "dog on defense, pretty much guard anybody on the court. He always going to give it your all" — LaMelo Ball on JC's defensive contributions** [02:08](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=128s)
+
+LaMelo Ball: "I mean dog on defense, pretty much guard anybody on the court. He always going to give it your all, so you just love a player out there like that."
+
+[https://www.youtube.com/watch?v=kw2ztdcp3NY&t=128s](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=128s)
+
+<small>[Clip it](presserclips://clip?v=kw2ztdcp3NY&t=128&q=8) · [Send to Slack](presserclips://clip?v=kw2ztdcp3NY&t=128&q=8&slack=1)</small>
+
+**9. LaMelo Ball — "first one I shot a bit too high on the backboard and then second one I seen somebody" — LaMelo Ball on his missed shots down the stretch** [02:24](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=144s)
+
+LaMelo Ball: "The first one I shot a bit too high on the backboard and then second one I seen somebody in my peripheral in the corner. I kind of wanted the three to be up one, but then I shot the floater."
+
+[https://www.youtube.com/watch?v=kw2ztdcp3NY&t=144s](https://www.youtube.com/watch?v=kw2ztdcp3NY&t=144s)
+
+<small>[Clip it](presserclips://clip?v=kw2ztdcp3NY&t=144&q=9) · [Send to Slack](presserclips://clip?v=kw2ztdcp3NY&t=144&q=9&slack=1)</small>
+
+---
+
+## Full Spurs vs Bucks Postgame Media Availability: Mitch Johnson, Dylan Harper and More — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=n8YA_fLqJaA](https://www.youtube.com/watch?v=n8YA_fLqJaA)
+
+_Speakers identified: Mitch Johnson, Dylan Harper, Tobias Harris, Carter, Carter Bryant_
+
+**12. Tobias Harris — "It's all about progression for each and every guy on this team and for us as" — Tobias Harris on the team's progression and confidence** [12:46](https://www.youtube.com/watch?v=n8YA_fLqJaA&t=766s)
+
+Tobias Harris: "It's all about progression for each and every guy on this team and for us as a collective unit. So night after night you're you're having moments for guys on this team that we're all proud of at the same time and that helps us win games in this league and it's not easy to win, so understanding no matter who you go against, being prepared and ready and focus and locked in on the task. It's their progression as players in this league, continuing to embody who they are and understand that we rely on their confidence in those moments and them stepping up to the plate and being able to step up in big moments, that's who they're going to continue to become in this league."
+
+[https://www.youtube.com/watch?v=n8YA_fLqJaA&t=766s](https://www.youtube.com/watch?v=n8YA_fLqJaA&t=766s)
+
+<small>[Clip it](presserclips://clip?v=n8YA_fLqJaA&t=766&q=12) · [Send to Slack](presserclips://clip?v=n8YA_fLqJaA&t=766&q=12&slack=1)</small>
+
+**17. Carter — "We knew that coming into the season. I mean, from pickup during the summer" — Carter on the team's depth and talent** [17:38](https://www.youtube.com/watch?v=n8YA_fLqJaA&t=1058s)
+
+Carter: "We knew that coming into the season. I mean, from pickup during the summer, we just knew how talented of a team we were. Obviously, guys are going to get better as the season progresses and goes longer and longer, guys getting more elite shape and I think we're in pretty good shape as a team right now. But like, Jacob Galasby plus 13 like did a great job tonight. Terris was plus 14. You know, we have a lot of guys when you look down the line, they're just ready to go when the name is called. You know, a lot of guys wait to get an opportunity and guys have shown time and time and time again when their name is gotten called, like they've been ready to go and they're more than grateful for those opportunities, whether it's me or talking from top to bottom."
+
+[https://www.youtube.com/watch?v=n8YA_fLqJaA&t=1058s](https://www.youtube.com/watch?v=n8YA_fLqJaA&t=1058s)
+
+<small>[Clip it](presserclips://clip?v=n8YA_fLqJaA&t=1058&q=17) · [Send to Slack](presserclips://clip?v=n8YA_fLqJaA&t=1058&q=17&slack=1)</small>
 
 ---
 

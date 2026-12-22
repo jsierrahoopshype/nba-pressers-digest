@@ -1,0 +1,286 @@
+{
+  "video_title": "“Need To Stop Committing Silly Fouls.” | LaMelo Ball Postgame Sound | 12.21.26",
+  "speakers_seen": [
+    "LaMelo Ball"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "LaMelo Ball",
+      "timestamp": "00:00",
+      "summary_phrase": "LaMelo Ball on Minnesota's late-game execution and missed shots",
+      "names_mentioned": [],
+      "excerpt": "lack of execution. Probably could have made some better plays. I know I missed a couple shots",
+      "quote": "Pretty much we just lack of execution. Probably could have made some better plays. I know I missed a couple shots down the stretch, so definitely on me.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 11,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "LaMelo Ball takes accountability for the loss after missing key shots down the stretch: I know I missed a couple shots down the stretch, so definitely on me.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball discusses the team's lack of execution and his own missed shots during the final moments of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "LaMelo Ball",
+      "timestamp": "00:14",
+      "summary_phrase": "LaMelo Ball on the impact of late-game fouls",
+      "names_mentioned": [],
+      "excerpt": "some silly fouls at the end. Me too. Just not foul, be smarter, lock in, defense, rebound",
+      "quote": "Some silly fouls at the end. Me too. Just not foul, be smarter, lock in, defense, rebound, and get a good play.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 22,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "LaMelo Ball identifies late game discipline as a major issue for the team: Need to stop committing silly fouls. Just not foul, be smarter, lock in, defense, rebound, and get a good play.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball reflects on the team's late-game defensive discipline and the need to avoid unnecessary fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "LaMelo Ball",
+      "timestamp": "00:33",
+      "summary_phrase": "LaMelo Ball on his aggressive defensive approach",
+      "names_mentioned": [],
+      "excerpt": "I felt they was just a little aggressive so I tried to be aggressive get a steal",
+      "quote": "I felt they was just a little aggressive so I tried to be aggressive get a steal and there you go.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "LaMelo Ball explains his defensive gamble late in the game: I felt they was just a little aggressive so I tried to be aggressive get a steal and there you go.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball explains his aggressive defensive strategy during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "LaMelo Ball",
+      "timestamp": "00:59",
+      "summary_phrase": "LaMelo Ball on his recent struggles getting to the basket",
+      "names_mentioned": [],
+      "excerpt": "I feel like I always could drive and do what I want.",
+      "quote": "I feel like I always could drive and do what I want.",
+      "text_blocks": [],
+      "start_seconds": 59,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "LaMelo Ball remains confident in his ability to penetrate the defense: I feel like I always could drive and do what I want.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball comments on his ability to drive to the basket.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "LaMelo Ball",
+      "timestamp": "01:13",
+      "summary_phrase": "LaMelo Ball on the team's mindset for the upcoming Milwaukee game",
+      "names_mentioned": [],
+      "excerpt": "Everybody just locking in, seeing what you about, coming to work next day, ready. Just play Milwaukee.",
+      "quote": "Everybody just locking in, seeing what you about, coming to work next day, ready. Just play Milwaukee, build them. I think that'll be the best thing to do.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "LaMelo Ball on the team mindset heading into the Milwaukee game: Everybody just locking in, seeing what you about, coming to work next day, ready.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball discusses the team's mindset heading into their next game against the Milwaukee Bucks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "LaMelo Ball",
+      "timestamp": "01:38",
+      "summary_phrase": "LaMelo Ball on the team's defensive mentality",
+      "names_mentioned": [],
+      "excerpt": "I think it's just like mentality. Everybody just up in their physicality and trying a little harder",
+      "quote": "I don't think it's such a thing just not working. I think it's just like mentality. Everybody just up in their physicality and trying a little harder, you know.",
+      "text_blocks": [],
+      "start_seconds": 98,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "LaMelo Ball believes the team defensive issues are about effort: I don't think it's such a thing just not working. I think it's just like mentality. Everybody just up in their physicality and trying a little harder.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball addresses the team's defensive mentality and the need for increased physicality.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "LaMelo Ball",
+      "timestamp": "01:52",
+      "summary_phrase": "LaMelo Ball on the value TJ brings to the team",
+      "names_mentioned": [
+        "TJ"
+      ],
+      "excerpt": "TJ athleticism, quickness, I mean defense, play both sides of the ball, offense and defense",
+      "quote": "TJ athleticism, quickness, I mean defense, play both sides of the ball, offense and defense, so it's a great player.",
+      "text_blocks": [],
+      "start_seconds": 112,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "LaMelo Ball praises the versatility of TJ: TJ athleticism, quickness, I mean defense, play both sides of the ball, offense and defense, so it's a great player.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "TJ"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "LaMelo Ball praises the athleticism and two-way play of his teammate TJ.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "LaMelo Ball",
+      "timestamp": "02:08",
+      "summary_phrase": "LaMelo Ball on JC's defensive contributions",
+      "names_mentioned": [
+        "JC"
+      ],
+      "excerpt": "dog on defense, pretty much guard anybody on the court. He always going to give it your all",
+      "quote": "I mean dog on defense, pretty much guard anybody on the court. He always going to give it your all, so you just love a player out there like that.",
+      "text_blocks": [],
+      "start_seconds": 128,
+      "end_seconds": 140,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "LaMelo Ball on the defensive intensity JC brings to the court: I mean dog on defense, pretty much guard anybody on the court. He always going to give it your all, so you just love a player out there like that.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "JC"
+        ],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "LaMelo Ball commends his teammate JC for his defensive intensity and effort on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "LaMelo Ball",
+      "timestamp": "02:24",
+      "summary_phrase": "LaMelo Ball on his missed shots down the stretch",
+      "names_mentioned": [],
+      "excerpt": "first one I shot a bit too high on the backboard and then second one I seen somebody",
+      "quote": "The first one I shot a bit too high on the backboard and then second one I seen somebody in my peripheral in the corner. I kind of wanted the three to be up one, but then I shot the floater.",
+      "text_blocks": [],
+      "start_seconds": 144,
+      "end_seconds": 160,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "LaMelo Ball breaks down his decision making on his final missed shots: I kind of wanted the three to be up one, but then I shot the floater.",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIN"
+        ],
+        "topics": [],
+        "context": "LaMelo Ball breaks down the specific decision-making process behind his missed shots in the final moments of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "kw2ztdcp3NY",
+  "url": "https://www.youtube.com/watch?v=kw2ztdcp3NY",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-22T05:52:19Z",
+  "duration_seconds": 190,
+  "processed_at": "2026-12-22T06:28:59Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

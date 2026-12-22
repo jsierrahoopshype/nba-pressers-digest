@@ -1,0 +1,307 @@
+{
+  "video_title": "Carter Bryant on His Career High Night Against the Milwaukee Bucks",
+  "speakers_seen": [
+    "Carter Bryant",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Carter Bryant",
+      "timestamp": "00:08",
+      "summary_phrase": "Carter Bryant on the Spurs' emphasis on active, disruptive defense",
+      "names_mentioned": [
+        "Mitch",
+        "Keldon",
+        "Foxy"
+      ],
+      "excerpt": "Mitch before the game was just talking about us just being more active, being disruptive",
+      "quote": "Just being active. Just trying to be everywhere. Mitch before the game was just talking about us just being more active, being disruptive obviously when we don't have big fella down there and we don't have Dev out there tonight and obviously Keldon and Foxy, we have to step up in those opportunities that we get. I think the scoring just came with me being opportunistic, me being physical, me anticipating action and stuff like that, just getting steals, hands on the ball, rebounding, just little things like that.",
+      "text_blocks": [],
+      "start_seconds": 8,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Carter Bryant on the Spurs defensive mindset without their key bigs: Just being active. Just trying to be everywhere. Mitch before the game was just talking about us just being more active and being disruptive.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mitch Johnson",
+          "Devin Vassell",
+          "Keldon Johnson",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter Bryant discusses the team's defensive intensity in the absence of key players like Wembanyama and Vassell.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Carter Bryant",
+      "timestamp": "01:14",
+      "summary_phrase": "Carter Bryant on his high school performance against Braden Burris",
+      "names_mentioned": [
+        "Braden Burris",
+        "Tommy Lloyd"
+      ],
+      "excerpt": "The last time that I probably had something like that happen was when I played Braden Burris",
+      "quote": "Ironically enough, the last time that I probably had something like that happen was when I played Braden Burris in high school at Roosevelt in front of our future college coach Tommy Lloyd. He came to watch us play against each other. They were like the number two team in the country and I mean, had a big game, we beat them. Pretty ironic, but no, that's the last time that I off the top of my head just to get rolling like that was high school for sure.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Carter Bryant recalls a high school duel against Braden Burris in front of Tommy Lloyd: Ironically enough, the last time that I probably had something like that happen was when I played Braden Burris in high school.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Braden Burris",
+          "Tommy Lloyd"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter Bryant recalls a high school game against Braden Burris that was attended by his future college coach Tommy Lloyd.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Carter Bryant",
+      "timestamp": "02:22",
+      "summary_phrase": "Carter Bryant on the depth and talent of the Spurs roster",
+      "names_mentioned": [
+        "Jicobi Gillespie",
+        "Tarris"
+      ],
+      "excerpt": "We have a lot of guys when you look down the line, they're just ready to go",
+      "quote": "Jicobi Gillespie plus 13, did a great job tonight. Tarris was plus 14. We have a lot of guys when you look down the line, they're just ready to go when the name is called. A lot of guys wait to get an opportunity and guys have shown time and time again when their name is gotten called, they've been ready to go and they're more than grateful for those opportunities, whether it's me or talking from top to bottom. If you're a guy that plays 40 minutes or you're a guy that plays two minutes, we have a bunch of guys that are good people and they just put work in, so everybody's being rewarded.",
+      "text_blocks": [],
+      "start_seconds": 142,
+      "end_seconds": 187,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Carter Bryant on the Spurs depth: We have a lot of guys when you look down the line, they are just ready to go when the name is called. A lot of guys wait to get an opportunity and guys have shown time and time again they have been ready.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jicobi Gillespie",
+          "Tarris Reed"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Carter Bryant praises the readiness and contributions of his teammates Jicobi Gillespie and Tarris Reed.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Carter Bryant",
+      "timestamp": "03:24",
+      "summary_phrase": "Carter Bryant on the support from teammates and staying steady",
+      "names_mentioned": [
+        "Dylan"
+      ],
+      "excerpt": "I'm just grateful to have the guys around me that are around me",
+      "quote": "I'm just grateful to have the guys around me that are around me. Not a lot of people in this league get people that are just genuine people that want to see you succeed through everything and they have your back when you're doing terrible. No matter the highs and lows, these guys have had my back and I have theirs as much as I can. Be there whether it's a conversation, a high five, a hug, no matter what the case may be. But I would say in terms of confidence, I'm just trying to stay steady. That's all. You don't want to get high, get too low.",
+      "text_blocks": [],
+      "start_seconds": 204,
+      "end_seconds": 246,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Carter Bryant on the culture in San Antonio: I am just grateful to have the guys around me that are around me. Not a lot of people in this league get people that are just genuine people that want to see you succeed through everything.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Carter Bryant expresses gratitude for the support system provided by his teammates during his professional career.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Carter Bryant",
+      "timestamp": "04:10",
+      "summary_phrase": "Carter Bryant on Dylan's performance and the team's confidence",
+      "names_mentioned": [
+        "Dylan",
+        "HB",
+        "Tobias",
+        "J-Mac",
+        "Keldon",
+        "Devin",
+        "Vic"
+      ],
+      "excerpt": "He's the best 20-year-old in the world. If he's on any other team, he's the best player",
+      "quote": "Dylan was actually talking about, oh, I can't make a shot, I can't make a shot, and what he finished with tonight, 30? He's a hell of a player. He's the best 20-year-old in the world. If he's on any other team, he's the best player on the team. It's no question, no doubt. He's doing a hell of a job just being himself and I mean, my vets HB, Tobias, J-Mac, all these guys are just in my ear constantly just telling me to just be confident, whether it's Keldon, Devin, Vic. These are guys that have averaged a lot of points in these leagues and been really good and they're telling me how good I can be in this league, so there's no reason to stress out over absolutely anything.",
+      "text_blocks": [],
+      "start_seconds": 250,
+      "end_seconds": 301,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Carter Bryant on his teammate: He is the best 20-year-old in the world. If he is on any other team, he is the best player on the team. It is no question, no doubt.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Dylan Disu",
+          "Harrison Barnes",
+          "Tobias Harris",
+          "Jalen McDaniels",
+          "Keldon Johnson",
+          "Devin Vassell",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Carter Bryant praises Dylan Disu's performance and the mentorship he receives from veteran teammates.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Carter Bryant",
+      "timestamp": "05:22",
+      "summary_phrase": "Carter Bryant on keeping the game simple offensively",
+      "names_mentioned": [
+        "Mitch"
+      ],
+      "excerpt": "If I have a handoff and I need to take two dribbles to get two feet",
+      "quote": "Defense and rebounding to be honest, everything else will come from that. I mean just playing simple basketball offensively. If I have a handoff and I need to take two dribbles to get two feet in the paint and make a read, that's what I do. If I have transition and I have opportunity to attack, attack. If I have an open shot, shoot the open shot. If I have a one more, throw the one more. Just not overcomplicating it, just not overthinking, just keeping the game as simple as possible. That's what we preach as a team and our staff and everybody, just doing the simple things over and over again. Mitch always said, the mundane, you have to stick with that. If you want to be a great team, that's what wins basketball games offensively and defensively.",
+      "text_blocks": [],
+      "start_seconds": 322,
+      "end_seconds": 376,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Carter Bryant on the Spurs offensive philosophy: Just playing simple basketball offensively. Just not overcomplicating it, just not overthinking, just keeping the game as simple as possible.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Mitch Johnson"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter Bryant explains the team's offensive philosophy of keeping the game simple and focusing on fundamentals.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Carter Bryant",
+      "timestamp": "06:12",
+      "summary_phrase": "Carter Bryant on the upcoming game at Madison Square Garden",
+      "names_mentioned": [],
+      "excerpt": "When you get a chance to play in Madison Square Garden, it's a great opportunity",
+      "quote": "We got to, I think the 23rd we go into Brooklyn and we got to handle that game, but when you get a chance to play in Madison Square Garden, it's a great opportunity and for it to be on Christmas, that's all you ask for is just a great opportunity to go out and compete at a high level. But when that game comes, it'll come and we're going to walk out that building with a win. There's no extra needed motivation or anything like that. We're going to just go out and do what we do.",
+      "text_blocks": [],
+      "start_seconds": 372,
+      "end_seconds": 410,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Carter Bryant on the upcoming Christmas game at MSG: When you get a chance to play in Madison Square Garden, it is a great opportunity and for it to be on Christmas, that is all you ask for is just a great opportunity to go out and compete.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "BKN",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Carter Bryant looks ahead to the team's upcoming schedule, including a game in Brooklyn and a Christmas game at Madison Square Garden.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Carter Bryant",
+      "timestamp": "07:01",
+      "summary_phrase": "Carter Bryant on reaching a level of consistency in shooting",
+      "names_mentioned": [
+        "Steph Curry",
+        "Klay Thompson",
+        "Ray Allen",
+        "Reggie Miller"
+      ],
+      "excerpt": "You just have to reach a certain level where you don't care",
+      "quote": "You just have to reach a certain level where you don't care. You just can't care at a certain point. There's a lot of very good players in this league and I mean, Steph Curry has had terrible shooting nights, Klay Thompson has had terrible shooting nights. Ray Allen, whoever you want to say, Reggie Miller, you go down the list of guys that have been elite shooters and great shooters and even guys on this team, you're going to have bad shooting nights. That's what basketball is, that's what life is. You're going to have bad days, but it's just how you let it affect you. If you don't tell yourself there's no such thing as a bad day, it's going to be pretty hard to have a bad day.",
+      "text_blocks": [],
+      "start_seconds": 421,
+      "end_seconds": 471,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Carter Bryant on overcoming shooting slumps: You just have to reach a certain level where you do not care. You just cannot care at a certain point. Steph Curry has had terrible shooting nights. That is what basketball is.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry",
+          "Klay Thompson",
+          "Ray Allen",
+          "Reggie Miller"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Carter Bryant discusses the mental approach required to maintain shooting consistency by referencing elite NBA shooters.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "H79zrEdreVs",
+  "url": "https://www.youtube.com/watch?v=H79zrEdreVs",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-22T05:56:26Z",
+  "duration_seconds": 493,
+  "processed_at": "2026-12-22T06:29:03Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}
