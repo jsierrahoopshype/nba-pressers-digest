@@ -1109,6 +1109,12 @@
    "run_id": "2026-12-20T2332Z-20utc",
    "slot_date": "2026-12-20"
   },
+  "LsTfCgG3hgk": {
+   "at": "2026-12-22T02:09:40Z",
+   "quote": "it has made a major difference in my life this is 35 years of me being in the nba so that says a lot basketball has done wonders for me and my career and i think these players should think the same wa",
+   "run_id": "2026-12-22T0208Z-20utc",
+   "slot_date": "2026-12-21"
+  },
   "Lzi6uFbgsGg": {
    "at": "2026-12-14T05:01:50Z",
    "quote": "they just said left ankle sprain obviously take a look at it in the morning i just saw him there real quick so see more as it goes forward",
@@ -1994,6 +2000,12 @@
    "run_id": "2026-12-15T1458Z-20utc",
    "slot_date": "2026-12-14"
   },
+  "bjiGxPO-k5s": {
+   "at": "2026-12-22T02:09:40Z",
+   "quote": "i m not trying to turn him into bobby portis but i think that was a great sign of respect for a veteran who s carved out a role for several years on a winning team bobby s been able to do that he was ",
+   "run_id": "2026-12-22T0208Z-20utc",
+   "slot_date": "2026-12-21"
+  },
   "bvjoxT49iW4": {
    "at": "2026-12-18T09:18:07Z",
    "quote": "the slow start certainly was a problem the rebounding was a problem us being second night i think was a problem they are a good team and they were ready and very motivated having dropped a few games g",
@@ -2131,6 +2143,12 @@
    "quote": "i m just trying to help in any way i can like you said i m getting opportunities so just trying to make the most of it and trying to make an impact on the game offensively defensively just anyway i ca",
    "run_id": "2026-12-13T0536Z-14utc",
    "slot_date": "2026-12-12"
+  },
+  "f40w2Nf-SdM": {
+   "at": "2026-12-22T02:09:40Z",
+   "quote": "i think sometimes we probably give a little tone deaf it feels in terms of how unique and rare and special that group was and is in terms of tony and manu and timmy and pop and their accomplishments a",
+   "run_id": "2026-12-22T0208Z-20utc",
+   "slot_date": "2026-12-21"
   },
   "f9WLHae_jCc": {
    "at": "2026-12-10T05:04:02Z",
@@ -2772,6 +2790,12 @@
    "run_id": "2026-12-15T1458Z-20utc",
    "slot_date": "2026-12-14"
   },
+  "s1nrLWy8CvM": {
+   "at": "2026-12-22T02:09:40Z",
+   "quote": "i think he s definitely established himself as one of those top 15 players in the nba when you talk about the all nba teams and him being an all star the one thing i love about deni is number one the ",
+   "run_id": "2026-12-22T0208Z-20utc",
+   "slot_date": "2026-12-21"
+  },
   "s4MGZloulTM": {
    "at": "2026-12-21T09:08:38Z",
    "quote": "we had a very bad six seven minute stretch in the third quarter that i think ultimately decided it not because of necessary i think we were up maybe eight or nine points and then went almost ten down ",
@@ -3061,6 +3085,12 @@
    "run_id": "2026-12-11T0706Z-14utc",
    "slot_date": "2026-12-10"
   },
+  "xtrDZeevy6g": {
+   "at": "2026-12-22T02:09:40Z",
+   "quote": "playing a little faster getting the ball on the break filling spots the ball stalled out way too many times just being able to move it share it trust the pass the open man gets the basketball and i th",
+   "run_id": "2026-12-22T0208Z-20utc",
+   "slot_date": "2026-12-21"
+  },
   "yAjD18bJj-c": {
    "at": "2026-12-15T11:27:50Z",
    "quote": "i don t know how often these things reach you but i ve seen a lot of stuff online the last day or two about proposed devin booker trades given where you re at in your career here just curious how thos",
@@ -3103,6 +3133,12 @@
    "run_id": "2026-12-11-overnight",
    "slot_date": "2026-12-11"
   },
+  "zXqh1BAEQUc": {
+   "at": "2026-12-22T02:09:40Z",
+   "quote": "you don t dwell a lot on who you don t have available due to injury on a particular night but i found myself thinking against the lakers over those two games it would be really nice to have a little m",
+   "run_id": "2026-12-22T0208Z-20utc",
+   "slot_date": "2026-12-21"
+  },
   "zcChFC2AAn0": {
    "at": "2026-12-12T07:04:38Z",
    "quote": "i think the nets won the trade thus far trey murphy had more value than michael porter jr on the market he s two years younger he s got a cheaper contract the picks that the nets gave up in the future",
@@ -3135,102 +3171,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "LsTfCgG3hgk": {
-   "channel": "Sacramento Kings",
-   "clip_count": 4,
-   "content_type": "presser",
-   "date": "2026-12-21",
-   "is_one_off": false,
-   "queued_at": "2026-12-22T02:09:40Z",
-   "run_id": "2026-12-22T0208Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-21",
-   "speaker": "Mike Woodson",
-   "title": "Mike Woodson shares Kings rookie Darius Acuff Jr.’s top quality | NBC Sports California",
-   "top_quote": "It has made a major difference in my life. This is 35 years of me being in the NBA, so that says a lot. Basketball has done wonders for me and my career, and I think these players should think the same way. It is a fortunate job to be in, and if you get the opportunity, you have to take it and make the most of it. That is the whole beauty about being a part of the NBA life.",
-   "video_id": "LsTfCgG3hgk"
-  },
-  "bjiGxPO-k5s": {
-   "channel": "Miami Heat",
-   "clip_count": 5,
-   "content_type": "presser",
-   "date": "2026-12-21",
-   "is_one_off": false,
-   "queued_at": "2026-12-22T02:09:40Z",
-   "run_id": "2026-12-22T0208Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-21",
-   "speaker": "Erik Spoelstra",
-   "title": "Erik Spoelstra Talks Nikola Jović Role, Ryan Conwell Hustle, Miami Heat Defense and Chicago Matchup",
-   "top_quote": "I'm not trying to turn him into Bobby Portis, but I think that was a great sign of respect for a veteran who's carved out a role for several years on a winning team. Bobby's been able to do that. He was a big part of their championship, and they've had some really good teams over the years in Milwaukee, and Bobby found a way to really make an impact. I think that's what Nikola was alluding to.",
-   "video_id": "bjiGxPO-k5s"
-  },
-  "f40w2Nf-SdM": {
-   "channel": "San Antonio Spurs",
-   "clip_count": 3,
-   "content_type": "presser",
-   "date": "2026-12-21",
-   "is_one_off": false,
-   "queued_at": "2026-12-22T02:09:40Z",
-   "run_id": "2026-12-22T0208Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-21",
-   "speaker": "Mitch Johnson",
-   "title": "Mitch Johnson on Tony Parker and Manu Ginobili Being Inducted into FIBA Hall of Fame",
-   "top_quote": "I think sometimes we probably give a little tone deaf it feels in terms of how unique and rare and special that group was and is in terms of Tony and Manu and Timmy and Pop and their accomplishments and still being able to get acknowledged for that is very cool to see and to understand how unique that is in terms of the amount of guys on that team that had the success they had and then that kind of pantheon of that group in terms of Tony and Manu and Tim.",
-   "video_id": "f40w2Nf-SdM"
-  },
-  "s1nrLWy8CvM": {
-   "channel": "HoopsHype",
-   "clip_count": 3,
-   "content_type": "presser",
-   "date": "2026-12-21",
-   "is_one_off": false,
-   "queued_at": "2026-12-22T02:09:40Z",
-   "run_id": "2026-12-22T0208Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-21",
-   "speaker": "Micah Nori",
-   "title": "Portland Trail Blazers coach Micah Nori on Deni Avdija: “One of those top 15 players”",
-   "top_quote": "I think he's definitely established himself as one of those top 15 players in the NBA when you talk about the all-NBA teams and him being an all-star. The one thing I love about Deni is number one, the passion and the fire which he plays. He plays with a reckless abandon, gets himself downhill and every single night you know that you are going to get his best effort.",
-   "video_id": "s1nrLWy8CvM"
-  },
-  "xtrDZeevy6g": {
-   "channel": "New Orleans Pelicans",
-   "clip_count": 7,
-   "content_type": "presser",
-   "date": "2026-12-21",
-   "is_one_off": false,
-   "queued_at": "2026-12-22T02:09:40Z",
-   "run_id": "2026-12-22T0208Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": true,
-   "slot_date": "2026-12-21",
-   "speaker": "Jamahl Mosley",
-   "title": "LIVE: Pelicans vs. Grizzlies Pregame w/ Jamahl Mosley 12/21/2026",
-   "top_quote": "Playing a little faster, getting the ball on the break, filling spots. The ball stalled out way too many times. Just being able to move it, share it, trust the pass. The open man gets the basketball. And I think that was a big portion of it. Just being able to find the right spacing pieces on the floor. And if you have the shot, take the shot, drive it. Then we got to reshape and space the floor the right way so we're giving each other room.",
-   "video_id": "xtrDZeevy6g"
-  },
-  "zXqh1BAEQUc": {
-   "channel": "Minnesota Timberwolves",
-   "clip_count": 4,
-   "content_type": "presser",
-   "date": "2026-12-21",
-   "is_one_off": false,
-   "queued_at": "2026-12-22T02:09:40Z",
-   "run_id": "2026-12-22T0208Z-20utc",
-   "run_slot": "20utc",
-   "single_speaker": false,
-   "slot_date": "2026-12-21",
-   "speaker": "Chris Finch",
-   "title": "Chris Finch Pregame Interview With Alan Horton | 12.21.26",
-   "top_quote": "You don't dwell a lot on who you don't have available due to injury on a particular night, but I found myself thinking against the Lakers over those two games, it would be really nice to have a little more firepower with Ant, with Dante with a fully healthy roster. Do you allow yourself to think that and what might be later in the season? All these teams that you think might be there in the end, you think about how we might do things differently if we were healthy. But we talked afterwards how we might adjust the game plan given what we learned over two games, and I think that was more of an impactful conversation than worried about who exactly we might or might not have.",
-   "video_id": "zXqh1BAEQUc"
-  }
- }
+ "pending": {}
 }
