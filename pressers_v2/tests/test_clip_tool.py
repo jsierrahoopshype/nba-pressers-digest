@@ -1167,6 +1167,71 @@ class DownloadRetryTests(TempDirs):
         self.assertIn("boom", why)
 
 
+class YouTubeRefusalTests(TempDirs):
+    BOT = "ERROR: [youtube] J5unk3vEQmk: Sign in to confirm you\u2019re not a bot. Use --cookies"
+
+    def answers(self, *results):
+        it = iter(results)
+        return lambda *a, **kw: next(it)
+
+    def bad(self):
+        return subprocess.CompletedProcess([], 1, "", self.BOT)
+
+    def test_a_refusal_waits_then_gives_up_in_plain_words(self):
+        with mock.patch.object(mc, "_run_ytdlp", side_effect=self.answers(self.bad(), self.bad())) as run, \
+                mock.patch.object(mc.time, "sleep") as sleep, mock.patch.object(mc, "say"):
+            with self.assertRaises(mc.YouTubeRefused) as cm:
+                mc.fetch_caption_words("zzzzzzzzzzz", "ffmpeg")      # and no Whisper attempt after it
+        self.assertEqual(run.call_count, 2)
+        sleep.assert_called_once_with(mc.BOT_RETRY_WAIT)
+        self.assertIn("YouTube is refusing downloads", str(cm.exception))
+
+    def test_a_passing_refusal_recovers(self):
+        ok = subprocess.CompletedProcess([], 0, "{}", "")
+        with mock.patch.object(mc, "_run_ytdlp", side_effect=self.answers(self.bad(), ok)), \
+                mock.patch.object(mc.time, "sleep"), mock.patch.object(mc, "say"):
+            self.assertIs(mc._run_ytdlp_patiently(["x"]), ok)
+
+    def test_download_refused_twice(self):
+        work = Path(self.tmp.name) / "w"
+        work.mkdir()
+        with mock.patch.object(mc.subprocess, "run", side_effect=self.answers(self.bad(), self.bad())), \
+                mock.patch.object(mc.time, "sleep") as sleep, mock.patch.object(mc, "say"):
+            self.assertRaises(mc.YouTubeRefused, mc.download_section, {"video_id": "J5unk3vEQmk"}, 0, 5, work, "ffmpeg")
+        sleep.assert_called_once_with(mc.BOT_RETRY_WAIT)
+
+    def test_a_skipped_clip_is_not_called_a_slack_failure(self):
+        settings = {"out_dir": str(self.out), "formats": ["vertical"], "keep_days": 7}
+        with mock.patch.multiple(mc, load_settings=lambda path=None: settings, check_tools=lambda s=None: "ffmpeg",
+                                 load_manifest=lambda src: {"clips": [dict(CLIP)]},
+                                 housekeeping=lambda out, days: None,
+                                 make_clip=mock.Mock(side_effect=mc.LowConfidence("quote not found")),
+                                 send_to_slack=mock.Mock(side_effect=AssertionError("nothing to send"))):
+            self.assertEqual(mc.run_clip_job("J5unk3vEQmk", 118, 2, True), 1)
+        log = (self.app / "logs" / "link-log.txt").read_text(encoding="utf-8")
+        self.assertIn("clip skipped", log)
+        self.assertIn("quote not found", log)
+
+    def test_ytdlp_is_refreshed_once_a_day_and_never_blocks_the_click(self):
+        calls = []
+
+        def run(cmd, **kw):
+            calls.append(cmd)
+            if "pip" in cmd:
+                raise subprocess.TimeoutExpired("pip", 300)
+            return subprocess.CompletedProcess(cmd, 0, "2026.12.12\n", "")
+        with mock.patch.object(mc.subprocess, "run", side_effect=run), mock.patch.object(mc, "say"):
+            with mock.patch.object(mc.sys, "prefix", mc.sys.base_prefix):
+                mc.refresh_ytdlp()                        # not the app's own environment
+            self.assertEqual(calls, [])
+            with mock.patch.object(mc.sys, "prefix", "/venv"):
+                mc.refresh_ytdlp()
+                n = len(calls)
+                mc.refresh_ytdlp()
+        self.assertTrue(n >= 1 and "yt-dlp[default]" in calls[0])
+        self.assertEqual(len(calls), n)
+
+
 class SharedDownloadTests(TempDirs):
     def test_slack_copies_reuse_the_clip_download(self):
         src = Path(self.tmp.name) / "shared.mp4"

@@ -114,9 +114,14 @@ class CaptionFetchTests(unittest.TestCase):
     def test_no_english_and_unreadable_page_say_so(self):
         _, _, reason = self.fetch(FakeYtdlp(info(auto={"es": [{}], "pt": [{}]}), {}))
         self.assertEqual(reason, "the video has no English captions (tracks: es, pt)")
-        _, _, reason = self.fetch(FakeYtdlp(None, {}))
+        # YouTube's "not a bot" refusal: one patient retry, then a clear stop
+        with mock.patch.object(mc.time, "sleep"), self.assertRaises(mc.YouTubeRefused):
+            self.fetch(FakeYtdlp(None, {}))
+        gone = subprocess.CompletedProcess([], 1, "", "ERROR: [youtube] J5unk3vEQmk: Video unavailable")
+        with mock.patch.object(mc, "_run_ytdlp", return_value=gone):
+            _, _, reason = mc.fetch_caption_words("goneVideo11", "ffmpeg")
         self.assertIn("yt-dlp couldn't read the video", reason)
-        self.assertIn("Sign in to confirm", reason)
+        self.assertIn("Video unavailable", reason)
 
     def test_unused_captions_are_logged_with_the_reason(self):
         with tempfile.TemporaryDirectory() as app, \

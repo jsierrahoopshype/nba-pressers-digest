@@ -578,6 +578,55 @@ def ytdlp_cmd() -> list:
     return [sys.executable, "-m", "yt_dlp"]
 
 
+YTDLP_REFRESH_SECS = 24 * 3600
+YTDLP_PACKAGES = ("yt-dlp[default]", "deno")
+
+
+def refresh_ytdlp() -> None:
+    """Once a day, bring yt-dlp (and deno, which it needs) up to date in the
+    app's own Python environment: YouTube changes often and an old yt-dlp gets
+    refused. Called while holding the lock, so no other window is using it.
+    Never fatal: when it fails, the installed version is used."""
+    if sys.prefix == sys.base_prefix:
+        return                                  # not the app's private environment: leave it alone
+    stamp = app_subdir("logs") / "ytdlp-refreshed.txt"
+    try:
+        if time.time() - stamp.stat().st_mtime < YTDLP_REFRESH_SECS:
+            return
+    except OSError:
+        pass
+    say("Checking for a newer YouTube downloader (once a day)...")
+    try:
+        res = subprocess.run([sys.executable, "-m", "pip", "install", "--upgrade", "--disable-pip-version-check",
+                              "--quiet", *YTDLP_PACKAGES], capture_output=True, text=True, encoding="utf-8",
+                             errors="replace", timeout=300, stdin=subprocess.DEVNULL)
+        ok, why = res.returncode == 0, tail(res.stderr)
+        ver = subprocess.run(ytdlp_cmd() + ["--version"], capture_output=True, text=True, encoding="utf-8",
+                             errors="replace", timeout=60, stdin=subprocess.DEVNULL).stdout.strip()
+    except (OSError, subprocess.SubprocessError) as e:
+        ok, why, ver = False, type(e).__name__, "?"
+    try:
+        stamp.write_text(ver, encoding="utf-8")
+    except OSError:
+        pass
+    log_line("link-log.txt", f"yt-dlp {ver}" + ("" if ok else f" (update failed: {why[:200]})"))
+
+
+class YouTubeRefused(RuntimeError):
+    """YouTube answered "Sign in to confirm you're not a bot"."""
+
+    def __init__(self):
+        super().__init__("YouTube is refusing downloads from this internet connection right now "
+                         "(it asked to confirm you're not a bot). Try again later")
+
+
+BOT_RETRY_WAIT = 30              # asking again at once only makes YouTube more suspicious
+
+
+def is_bot_check(output: str) -> bool:
+    return "not a bot" in (output or "")
+
+
 def fix_hint() -> str:
     if os.name == "nt":
         return "Fix: run install-presser-clips.bat again (it repairs the setup)."
@@ -791,6 +840,19 @@ def _run_ytdlp(args: list, timeout: int = 180) -> subprocess.CompletedProcess:
         return subprocess.CompletedProcess(args, 1, "", f"yt-dlp timed out after {timeout}s")
 
 
+def _run_ytdlp_patiently(args: list, timeout: int = 180) -> subprocess.CompletedProcess:
+    """_run_ytdlp, but a "not a bot" refusal is tried once more after a pause;
+    refused again = YouTubeRefused (no point in asking for anything else)."""
+    res = _run_ytdlp(args, timeout=timeout)
+    if res.returncode and is_bot_check(res.stderr):
+        say(f"    YouTube refused the request; trying once more in {BOT_RETRY_WAIT}s")
+        time.sleep(BOT_RETRY_WAIT)
+        res = _run_ytdlp(args, timeout=timeout)
+        if res.returncode and is_bot_check(res.stderr):
+            raise YouTubeRefused()
+    return res
+
+
 def ytdlp_problem(output: str) -> str:
     """The informative lines of a failed yt-dlp run: its errors and the
     "info failed to download" warning that carries the first error (yt-dlp
@@ -823,7 +885,7 @@ def fetch_caption_words(video_id: str, ffmpeg: str) -> tuple:
         return _caption_cache[video_id]
     url = f"https://www.youtube.com/watch?v={video_id}"
     with WorkDir("caps_") as work:
-        res = _run_ytdlp(["--no-playlist", "--skip-download", "--no-progress", "-J", url])
+        res = _run_ytdlp_patiently(["--no-playlist", "--skip-download", "--no-progress", "-J", url])
         try:
             info = json.loads(res.stdout or "")
         except ValueError:
@@ -902,7 +964,7 @@ def whisper_words(video_id: str, start: float, end: float, ffmpeg: str,
     w0 = max(0.0, start - window)
     w1 = end + window
     with WorkDir("audio_") as work:
-        res = _run_ytdlp(["--no-playlist", "--no-progress", "--quiet", "--no-warnings",
+        res = _run_ytdlp_patiently(["--no-playlist", "--no-progress", "--quiet", "--no-warnings",
                           "-f", "bestaudio/best",
                           "--download-sections", f"*{w0:.2f}-{w1:.2f}",
                           "-x", "--audio-format", "m4a",
@@ -1231,7 +1293,12 @@ def download_section(clip: dict, dl_start: float, dl_end: float, work: Path, ffm
             log_line("link-log.txt", f"download failed for {clip['video_id']}, trying once more: {why[:300]}")
             for leftover in work.glob("src.*"):
                 remove_file(leftover)
-            time.sleep(DOWNLOAD_RETRY_WAIT)
+            refused = is_bot_check(why)
+            if refused:
+                say(f"    YouTube refused the download; trying once more in {BOT_RETRY_WAIT}s")
+            time.sleep(BOT_RETRY_WAIT if refused else DOWNLOAD_RETRY_WAIT)
+    if is_bot_check(why):
+        raise YouTubeRefused()
     raise RuntimeError(f"yt-dlp failed twice: {why}")
 
 
@@ -1895,6 +1962,7 @@ def run_link(url: str) -> int:
     rc = 0
     try:
         with LockBeat():
+            refresh_ytdlp()
             rc = run_clip_job(video_id, secs, rank, slack)
             while True:
                 nxt = next_queued_link()
@@ -1965,7 +2033,8 @@ def run_clip_job(video_id: str, secs: int, rank: int, slack: bool) -> int:
         try:
             rc = render_all([clip], out_root, formats, ffmpeg, PAD_SECS, False)
             log_line("link-log.txt", f"done rc={rc} {video_id} {secs}s q{rank}")
-            if slack and rc and not made_formats(out_root, clip):
+            if slack and not made_formats(out_root, clip):
+                rc = rc or 1
                 say("\n[X] Not sent to Slack: the clip itself couldn't be made (the reason is above).")
                 log_line("link-log.txt", f"Slack send skipped {video_id} {secs}s q{rank}: no clip was made")
             elif slack:
@@ -2046,6 +2115,7 @@ def render_all(todo: list, out_root: Path, formats: list, ffmpeg: str, pad: floa
             new, existing = make_clip(clip, out_root, formats, ffmpeg, pad, force)
         except LowConfidence as e:
             say(f"    SKIPPED (low confidence): {e}")
+            log_line("link-log.txt", f"clip skipped {clip.get('video_id')} {clip.get('start_seconds')}s: {str(e)[:300]}")
             low_conf.append((label, str(e)))
             continue
         except Exception as e:
