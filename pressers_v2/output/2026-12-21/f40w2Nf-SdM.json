@@ -1,0 +1,123 @@
+{
+  "video_title": "Mitch Johnson on Tony Parker and Manu Ginobili Being Inducted into FIBA Hall of Fame",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:28",
+      "summary_phrase": "Mitch Johnson on the unique legacy of Tony Parker and Manu Ginobili",
+      "names_mentioned": [
+        "Tony",
+        "Manu",
+        "Timmy",
+        "Pop"
+      ],
+      "excerpt": "I think sometimes we probably give a little tone deaf it feels in terms of how unique",
+      "quote": "I think sometimes we probably give a little tone deaf it feels in terms of how unique and rare and special that group was and is in terms of Tony and Manu and Timmy and Pop and their accomplishments and still being able to get acknowledged for that is very cool to see and to understand how unique that is in terms of the amount of guys on that team that had the success they had and then that kind of pantheon of that group in terms of Tony and Manu and Tim.",
+      "text_blocks": [],
+      "start_seconds": 88,
+      "end_seconds": 124,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Mitch Johnson reflects on the legacy of the Spurs dynasty, noting that it is easy to become tone deaf to how unique and rare the accomplishments of Tony Parker, Manu Ginobili, Tim Duncan, and Gregg Popovich truly were.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tony Parker",
+          "Manu Ginobili",
+          "Tim Duncan",
+          "Gregg Popovich"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson reflects on the legacy of Tony Parker and Manu Ginobili following their induction into the FIBA Hall of Fame.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:32",
+      "summary_phrase": "Mitch Johnson praises Taylor Jenkins' coaching ability and future potential",
+      "names_mentioned": [
+        "Taylor Jenkins"
+      ],
+      "excerpt": "I think Taylor Jenkins is a heck of a coach. He showed it at Memphis",
+      "quote": "I think Taylor Jenkins is a heck of a coach. He showed it at Memphis in terms of taking a young and hungry up-and-coming team and building a brand of basketball and a really stable group that could last and I would expect the exact same thing overtime in Milwaukee if given the right resources and support.",
+      "text_blocks": [],
+      "start_seconds": 152,
+      "end_seconds": 174,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mitch Johnson calls Taylor Jenkins a heck of a coach, citing his ability to build a stable brand of basketball in Memphis and expressing confidence that he will find similar success in Milwaukee with the right support.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Taylor Jenkins"
+        ],
+        "teams": [
+          "SAS",
+          "MEM",
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson discusses the coaching ability of Taylor Jenkins and his potential impact in Milwaukee.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:10",
+      "summary_phrase": "Mitch Johnson on the challenge of limited practice time for the Spurs",
+      "names_mentioned": [],
+      "excerpt": "Unfortunately, our games also have to kind of double suit as practice. We just don't have practice time.",
+      "quote": "Unfortunately, our games also have to kind of double suit as practice. We just don't have a lot of practice time. And so that's just one of the very many long list of things that we have to continue to grow in, and for things to grow properly and to the level that you would want to be consistent, it takes time.",
+      "text_blocks": [],
+      "start_seconds": 190,
+      "end_seconds": 214,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson admits the Spurs are struggling with limited practice time, noting that games have to double as practice sessions as the team continues to grow and look for consistency.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains the difficulty of developing the team due to a lack of available practice time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "f40w2Nf-SdM",
+  "url": "https://www.youtube.com/watch?v=f40w2Nf-SdM",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-22T00:22:53Z",
+  "duration_seconds": 275,
+  "processed_at": "2026-12-22T02:09:13Z",
+  "run_id": "2026-12-22T0208Z-20utc",
+  "is_one_off": false
+}

@@ -1,0 +1,145 @@
+{
+  "video_title": "Mike Woodson shares Kings rookie Darius Acuff Jr.’s top quality | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:16",
+      "summary_phrase": "Mike Woodson on the impact of basketball on his career",
+      "names_mentioned": [],
+      "excerpt": "basketball has done wonders for me and my career",
+      "quote": "It has made a major difference in my life. This is 35 years of me being in the NBA, so that says a lot. Basketball has done wonders for me and my career, and I think these players should think the same way. It is a fortunate job to be in, and if you get the opportunity, you have to take it and make the most of it. That is the whole beauty about being a part of the NBA life.",
+      "text_blocks": [],
+      "start_seconds": 16,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Mike Woodson reflects on his 35 years in the NBA, saying basketball has done wonders for his career and players should appreciate the opportunity to be in this league.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson reflects on his long career in the NBA and the value of the opportunity to play in the league.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:54",
+      "summary_phrase": "Mike Woodson on the challenges of being an NBA rookie",
+      "names_mentioned": [],
+      "excerpt": "you leave college and that's pretty much all you know",
+      "quote": "Being young, most times I have dealt with rookies over my career as a coach, and I was a rookie at one time. It is a grind. You leave college and that is pretty much all you know, and now you make it big time in this league and you have to figure out the dos and the don'ts on and off the court. That is the beauty about our professional sport, and there are all kinds of things that can trip you up if you are not ready.",
+      "text_blocks": [],
+      "start_seconds": 54,
+      "end_seconds": 88,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson on the transition from college to the NBA: It is a grind and you have to figure out the dos and the donts on and off the court.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the challenges and adjustments young players face when transitioning from college to the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:28",
+      "summary_phrase": "Mike Woodson on Darius Acuff Jr.'s development and growth",
+      "names_mentioned": [
+        "Darius Acuff Jr."
+      ],
+      "excerpt": "he is well grounded, his family has done an excellent job with him",
+      "quote": "He is well grounded, his family has done an excellent job with him, and I do not foresee that being a problem off the court. He just has to grow and learn the NBA way because it is tough. His position is a very tough position, and every night he steps out on that floor he is going to be challenged.",
+      "text_blocks": [],
+      "start_seconds": 88,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Woodson says rookie Darius Acuff Jr. is well grounded and his family has done an excellent job, but notes the NBA is tough and he will be challenged every night.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Acuff Jr."
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson discusses the character and development of rookie Darius Acuff Jr. as he adjusts to the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:02",
+      "summary_phrase": "Mike Woodson on coaching expectations for Darius Acuff Jr.",
+      "names_mentioned": [
+        "Darius Acuff Jr."
+      ],
+      "excerpt": "my job as a coach, I would do him injustice if I didn't stay on him",
+      "quote": "He is in the early stages with me being his head coach, but he has ways to go. Like all rookies, you do not come in this league and just tear it up. He has had a good go at it, he has played well, but my job as a coach, I would do him injustice if I did not stay on him about trying to get better defensively and trying to be a better teammate, which he is, and at that position make players around him better. That is what it is all about.",
+      "text_blocks": [],
+      "start_seconds": 122,
+      "end_seconds": 159,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mike Woodson on Darius Acuff Jr.: He has ways to go. My job is to stay on him about getting better defensively and making the players around him better.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Darius Acuff Jr."
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mike Woodson outlines his coaching expectations for Darius Acuff Jr. regarding defensive improvement and leadership.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "LsTfCgG3hgk",
+  "url": "https://www.youtube.com/watch?v=LsTfCgG3hgk",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-21T23:29:12Z",
+  "duration_seconds": 159,
+  "processed_at": "2026-12-22T02:09:23Z",
+  "run_id": "2026-12-22T0208Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

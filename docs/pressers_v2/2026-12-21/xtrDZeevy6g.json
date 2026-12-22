@@ -1,0 +1,256 @@
+{
+  "video_title": "LIVE: Pelicans vs. Grizzlies Pregame w/ Jamahl Mosley 12/21/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "05:32",
+      "summary_phrase": "Jamahl Mosley on improving the Pelicans' offensive efficiency",
+      "names_mentioned": [],
+      "excerpt": "playing a little faster, getting the ball on the break, filling spots",
+      "quote": "Playing a little faster, getting the ball on the break, filling spots. The ball stalled out way too many times. Just being able to move it, share it, trust the pass. The open man gets the basketball. And I think that was a big portion of it. Just being able to find the right spacing pieces on the floor. And if you have the shot, take the shot, drive it. Then we got to reshape and space the floor the right way so we're giving each other room.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 332,
+      "end_seconds": 366,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley says the Pelicans need to play faster and trust the pass to fix their offensive stagnation. The focus is on better spacing and moving the ball to find the open man.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley discusses the need for the Pelicans to improve offensive efficiency through better ball movement and spacing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "06:06",
+      "summary_phrase": "Jamahl Mosley on Zion Williamson's conditioning and preparation",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "He's done an excellent job of just taking care of his body",
+      "quote": "He's done an excellent job of just taking care of his body. And I think that's just a big piece for him is that he just continues to do that, taking it so seriously, knowing exactly the load that he has to carry.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 366,
+      "end_seconds": 383,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Jamahl Mosley praises Zion Williamson for taking his body and conditioning seriously while carrying a heavy load for the Pelicans.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley praises Zion Williamson for his commitment to conditioning and body maintenance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "06:31",
+      "summary_phrase": "Jamahl Mosley on pushing the pace with Zion Williamson returning",
+      "names_mentioned": [
+        "Zion Williamson",
+        "Jeremiah Robinson-Earl"
+      ],
+      "excerpt": "Can we push the speed a little bit more, getting Jeremiah Robinson-Earl on the break",
+      "quote": "That's the pace of the game. Can we push the speed a little bit more, getting Jeremiah Robinson-Earl on the break, throw aheads, guys filling corners, us being able to play a little bit faster. And then the physicality behind it, just making sure that we're doing it without fouling, but just making it hard on him for being out for so many games.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 391,
+      "end_seconds": 416,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley wants the Pelicans to push the pace and utilize Jeremiah Robinson-Earl in transition to make things harder on opponents.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson",
+          "Jeremiah Robinson-Earl"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley explains the team strategy to increase pace and physicality following the return of Zion Williamson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "07:04",
+      "summary_phrase": "Jamahl Mosley on rebounding and defense against San Antonio",
+      "names_mentioned": [],
+      "excerpt": "if you know you're not making shots, you've got to hit the glass",
+      "quote": "Give San Antonio a ton of credit, how physical they were, pushing up off of our spots, making us take the tough twos, tough threes as well. But in that case, if you know you're not making shots, you've got to hit the glass. You've got to crash the glass even more so, because if you know you're not making shots, you've got to give yourself an ability to get more possessions. And then defensively, you've got to crawl in a little bit more to try to turn them over to create easier possessions.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 424,
+      "end_seconds": 460,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley emphasizes the need to crash the glass and play physical defense to create extra possessions when shots are not falling.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses the importance of rebounding and defensive pressure after a game against the San Antonio Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "07:58",
+      "summary_phrase": "Jamahl Mosley on the Grizzlies' team culture and ball movement",
+      "names_mentioned": [],
+      "excerpt": "the ball constantly moves, it never sticks",
+      "quote": "I think they've done an excellent job. I think they play for each other, they play the right way, the ball constantly moves, it never sticks. The open man gets the ball. They find a way to take advantage of different styles of defense. I think he's done an excellent job and he's got the guys and the personnel that they've bought into that style of play.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 478,
+      "end_seconds": 504,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley praises the Grizzlies for their ball movement and team culture, noting that they play the right way and have bought into their style of play.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley comments on the Grizzlies team culture and their effective ball movement style.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "08:24",
+      "summary_phrase": "Jamahl Mosley on the Grizzlies' defensive strengths",
+      "names_mentioned": [
+        "Edrice Adebayo",
+        "Jaren Jackson Jr."
+      ],
+      "excerpt": "You got Edrice Adebayo sitting in the paint, they've got great rim protection",
+      "quote": "You got Edrice Adebayo sitting in the paint, they've got great rim protection. Jaren Jackson Jr. when he goes, he's an excellent shot blocker. So how they can guard is that they funnel it to the big in a lot of ways, they're crawling to the basketball, full court pickups, and then if you beat them to the paint, they collapse very well, and they've got some big-time shot blockers back there.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 504,
+      "end_seconds": 532,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley breaks down the Grizzlies defense, highlighting the rim protection provided by Edrice Adebayo and Jaren Jackson Jr.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Edrice Adebayo",
+          "Jaren Jackson Jr."
+        ],
+        "teams": [
+          "NOP",
+          "MEM",
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley analyzes the defensive strengths and rim protection provided by the Grizzlies frontcourt players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jamahl Mosley",
+      "speakers": [],
+      "timestamp": "09:01",
+      "summary_phrase": "Jamahl Mosley on utilizing De'Aaron Fox's speed",
+      "names_mentioned": [
+        "De'Aaron Fox"
+      ],
+      "excerpt": "his speed is something that most people don't have",
+      "quote": "For De'Aaron Fox, you talk about using his powers that he's great at. And his speed is something that most people don't have. So his ability to push the pace up the floor, attack the basket, collapse the defense and then spray, finding guys on the perimeter. And then in the pick and roll, again using that speed, the decision making, finding open guys. And then again, just part of that is going to be him crawling into the basketball defensively because of his physicality, because of his toughness, being able to get some steals defensively to get some easy baskets offensively.",
+      "verbatim_original_language": "",
+      "text_blocks": [],
+      "start_seconds": 541,
+      "end_seconds": 580,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jamahl Mosley on De'Aaron Fox: The goal is to use his elite speed to collapse the defense and create opportunities for teammates while maintaining defensive intensity.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "De'Aaron Fox"
+        ],
+        "teams": [
+          "NOP",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Jamahl Mosley discusses how to best utilize the speed and playmaking abilities of De'Aaron Fox.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "xtrDZeevy6g",
+  "url": "https://www.youtube.com/watch?v=xtrDZeevy6g",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-21T23:27:55Z",
+  "duration_seconds": 613,
+  "processed_at": "2026-12-22T02:09:34Z",
+  "run_id": "2026-12-22T0208Z-20utc",
+  "is_one_off": false
+}

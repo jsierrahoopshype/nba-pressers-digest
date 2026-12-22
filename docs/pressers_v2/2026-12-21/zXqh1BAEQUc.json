@@ -1,0 +1,196 @@
+{
+  "video_title": "Chris Finch Pregame Interview With Alan Horton | 12.21.26",
+  "speakers_seen": [
+    "Alan Horton",
+    "Chris Finch"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Alan Horton",
+        "Chris Finch"
+      ],
+      "timestamp": "00:47",
+      "summary_phrase": "Chris Finch on the impact of missing Anthony Edwards and Dante DiVincenzo",
+      "names_mentioned": [
+        "Anthony Edwards",
+        "Dante DiVincenzo"
+      ],
+      "excerpt": "we talked afterwards how we might adjust the game plan given what we learned over two games",
+      "text_blocks": [
+        {
+          "speaker": "Alan Horton",
+          "text": "You don't dwell a lot on who you don't have available due to injury on a particular night, but I found myself thinking against the Lakers over those two games, it would be really nice to have a little more firepower with Ant, with Dante with a fully healthy roster. Do you allow yourself to think that and what might be later in the season?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "All these teams that you think might be there in the end, you think about how we might do things differently if we were healthy. But we talked afterwards how we might adjust the game plan given what we learned over two games, and I think that was more of an impactful conversation than worried about who exactly we might or might not have."
+        }
+      ],
+      "start_seconds": 47,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Chris Finch says he tries not to dwell on injuries but admits it would be nice to have more firepower with Anthony Edwards and Dante DiVincenzo available against top teams like the Lakers",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anthony Edwards",
+          "Dante DiVincenzo"
+        ],
+        "teams": [
+          "MIN",
+          "LAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Chris Finch discusses the impact of missing Anthony Edwards and Dante DiVincenzo while reflecting on recent games against the Lakers.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Chris Finch",
+      "timestamp": "02:13",
+      "summary_phrase": "Chris Finch on Devin Booker's development and the Suns' offensive rhythm",
+      "names_mentioned": [
+        "Devin Booker",
+        "Murray"
+      ],
+      "excerpt": "he's rounding out his game at all three levels right now",
+      "quote": "He's shooting the three. I think he's committing to the three a little bit more, they're going in for him, and he's still getting to the free throw line at a high level. I feel he's rounding out his game at all three levels right now. Sometimes he was really heavy in the mid-range because he's a good mid-range player. But the biggest change for me is that Murray is settling in, playing a little bit more, and irrespective of whether he's producing at a high level, he gives them stability. I think his shot distribution around him has been really good, and I think it's just the beginning of them finding a new rhythm and a new personality.",
+      "verbatim_original_language": "",
+      "start_seconds": 133,
+      "end_seconds": 179,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Chris Finch on Devin Bookers evolution noting he is committing more to the three point shot and rounding out his game at all three levels",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "MIN",
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Chris Finch evaluates the offensive development of Devin Booker and the Phoenix Suns' current team rhythm.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Unidentified reporter",
+        "Chris Finch"
+      ],
+      "timestamp": "03:05",
+      "summary_phrase": "Chris Finch on executing transition offense and rim running",
+      "names_mentioned": [
+        "Rudy Gobert",
+        "Jonathan Kuminga",
+        "LaMelo Ball"
+      ],
+      "excerpt": "we can find Rudy on some steals, we can find JK on some early post ups",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Yesterday at practice, you guys focused on finding some low-hanging fruit for your offense, and that included finding whoever it might be in the dunker spot, usually Rudy, maybe Jonathan Kuminga, but also rim running as well. How do you go about executing what you guys worked on yesterday?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "We got to go out and do it. I think there's points to be had in transition with our rim runners, our lead runners. I think we can find Rudy on some steals, we can find JK on some early post ups. I feel with LaMelo, he likes to throw it ahead, he's not afraid to throw the long pass. We've been stressing the hit-ahead pass, which is more up the sideline pass, but I do think with that and looking inside, there's some opportunities, even maybe to get fouled."
+        }
+      ],
+      "start_seconds": 185,
+      "end_seconds": 238,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Chris Finch says the team is focusing on transition offense and utilizing rim runners like Rudy Gobert and Jonathan Kuminga to find easy points",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rudy Gobert",
+          "Jonathan Kuminga",
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "MIN",
+          "GSW",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Chris Finch explains the team's focus on transition offense and utilizing rim runners like Rudy Gobert and Jonathan Kuminga.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Chris Finch",
+      "speakers": [
+        "Unidentified reporter",
+        "Chris Finch"
+      ],
+      "timestamp": "04:20",
+      "summary_phrase": "Chris Finch on defensive consistency and transition habits",
+      "names_mentioned": [],
+      "excerpt": "our defense has been really good all season and I do think that we've our transition habits",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You finished shootaround today by talking about, hey, let's get our defense back, right from the opening tip. Is that one of the big focuses here tonight?"
+        },
+        {
+          "speaker": "Chris Finch",
+          "text": "It is. Our defense has been really good all season and I do think that we've our transition habits have gotten a little poor at times. I think our fouling is up a bit, we saw that in the Lakers games, and I also feel like our physicality has come and gone and we need a little more consistency there."
+        }
+      ],
+      "start_seconds": 260,
+      "end_seconds": 293,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Chris Finch says the team needs to improve their transition habits and physicality noting that defensive consistency has been a major focus after recent games",
+      "team": "Minnesota Timberwolves",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIN",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Chris Finch outlines the need for improved defensive consistency and better transition habits following recent games against the Lakers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "zXqh1BAEQUc",
+  "url": "https://www.youtube.com/watch?v=zXqh1BAEQUc",
+  "channel_team": "Minnesota Timberwolves",
+  "published": "2026-12-22T00:30:27Z",
+  "duration_seconds": 294,
+  "processed_at": "2026-12-22T02:09:13Z",
+  "run_id": "2026-12-22T0208Z-20utc",
+  "is_one_off": false
+}

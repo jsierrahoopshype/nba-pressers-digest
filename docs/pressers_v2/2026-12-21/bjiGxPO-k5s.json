@@ -1,0 +1,180 @@
+{
+  "video_title": "Erik Spoelstra Talks Nikola Jović Role, Ryan Conwell Hustle, Miami Heat Defense and Chicago Matchup",
+  "speakers_seen": [
+    "Erik Spoelstra"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "00:13",
+      "summary_phrase": "Erik Spoelstra on Nikola Jović's respect for Bobby Portis",
+      "names_mentioned": [
+        "Nikola Jović",
+        "Bobby Portis"
+      ],
+      "excerpt": "I think that was a great sign of respect for a veteran who's carved out a role",
+      "quote": "I'm not trying to turn him into Bobby Portis, but I think that was a great sign of respect for a veteran who's carved out a role for several years on a winning team. Bobby's been able to do that. He was a big part of their championship, and they've had some really good teams over the years in Milwaukee, and Bobby found a way to really make an impact. I think that's what Nikola was alluding to.",
+      "start_seconds": 13,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Erik Spoelstra says Nikola Jovic showing respect for Bobby Portis is a great sign. He noted that Jovic understands how Portis carved out a role on winning teams and is trying to emulate that impact.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Nikola Jović",
+          "Bobby Portis"
+        ],
+        "teams": [
+          "MIA",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra discusses Nikola Jović's respect for veteran Bobby Portis during a media availability session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "01:32",
+      "summary_phrase": "Erik Spoelstra on the team's commitment to winning",
+      "names_mentioned": [
+        "Gabe Vincent",
+        "Mario Chalmers"
+      ],
+      "excerpt": "the players have really committed to trying to do something special and they're chasing their dreams",
+      "quote": "It's been really fun this year watching these guys compete at a high level. The players have really committed to trying to do something special and they're chasing their dreams. So it's a tough paradox because your best chance of looking good is when you pour into a team and sacrifice and do winning things, but your instincts will constantly tell you that you have to look out for yourself.",
+      "start_seconds": 92,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Spoelstra on the challenge of team building: It is a tough paradox because your best chance of looking good is when you pour into a team and sacrifice but your instincts will constantly tell you that you have to look out for yourself.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra reflects on the team's commitment to winning and the sacrifice required from players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "02:37",
+      "summary_phrase": "Erik Spoelstra on the team's struggle to maintain leads",
+      "names_mentioned": [],
+      "excerpt": "these are high-class challenges that we're trying to conquer",
+      "quote": "These are high-class challenges that we're trying to conquer. I think at the end of the day, it would probably make our overall net rating look a lot different in a lot of these games that could have potentially been pushed to 15 or 20, and instead they end up being close games where in some instances, clutch games. But we're working at it and in the meantime, those close games are giving us some really good reps as well.",
+      "start_seconds": 157,
+      "end_seconds": 188,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Spoelstra calls the Heat struggles to maintain leads high class challenges. He believes the team is getting good reps in close games even if it hurts their net rating.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra addresses the team's tendency to play in close games rather than extending leads.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "03:29",
+      "summary_phrase": "Erik Spoelstra on Ryan Conwell's hustle and effort",
+      "names_mentioned": [
+        "Ryan Conwell",
+        "Bobby Portis"
+      ],
+      "excerpt": "those kind of extra effort hustle plays that he's committed to",
+      "quote": "They trust him to make those kind of physical plays. He also had that one possession where there was a long pass and he deflected it and it fell down, but those kind of extra effort hustle plays that he's committed to. And his pick-and-roll defense on the ball has gotten a lot better over the last several weeks. They see the time that he's putting in to the defense where it's not just about him making shots.",
+      "start_seconds": 209,
+      "end_seconds": 239,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Erik Spoelstra is praising Ryan Conwell for his hustle and defensive growth. He says the team trusts Conwell to make physical plays and notes his pick and roll defense has improved significantly.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Ryan Conwell"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Erik Spoelstra praises Ryan Conwell for his hustle plays and defensive improvements.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Erik Spoelstra",
+      "timestamp": "04:41",
+      "summary_phrase": "Erik Spoelstra on Tyrese Haliburton's coaching development",
+      "names_mentioned": [
+        "Tyrese Haliburton"
+      ],
+      "excerpt": "I think he's well schooled, he's got a lot of diversity and innovation to how he does things",
+      "quote": "I think his biggest experience has probably been playing for a Hall of Fame coach for so many years, being part of really successful teams, but then also his international experience. And then getting the head coaching experience in Paris, I think that really catapulted him. He had to win at a high level. He had some really good experiences as an assistant coach. So I think he's well schooled, he's got a lot of diversity and innovation to how he does things.",
+      "start_seconds": 281,
+      "end_seconds": 313,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Spoelstra credits Tyrese Haliburton for his coaching development, citing his experience playing for Hall of Fame coaches and his time coaching in Paris as key factors in his growth.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Tyrese Haliburton"
+        ],
+        "teams": [
+          "MIA",
+          "IND"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Erik Spoelstra comments on Tyrese Haliburton's development and coaching background.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "bjiGxPO-k5s",
+  "url": "https://www.youtube.com/watch?v=bjiGxPO-k5s",
+  "channel_team": "Miami Heat",
+  "published": "2026-12-21T23:42:43Z",
+  "duration_seconds": 338,
+  "processed_at": "2026-12-22T02:09:20Z",
+  "run_id": "2026-12-22T0208Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

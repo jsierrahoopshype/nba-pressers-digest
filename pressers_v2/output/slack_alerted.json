@@ -199,12 +199,6 @@
    "run_id": "2026-12-13T0536Z-14utc",
    "slot_date": "2026-12-12"
   },
-  "3w7MlFil0XY": {
-   "at": "2026-12-07T23:53:50Z",
-   "quote": "one of my team i had lamar jackson but he s hurt so i had to veto and then one of my main guys is jamarr gibbs i got jamarr chase too i got a good team though i had the number one pick yeah",
-   "run_id": "2026-12-07-overnight",
-   "slot_date": "2026-12-07"
-  },
   "3xgKd0W_NVY": {
    "at": "2026-12-21T09:08:38Z",
    "quote": "the man of the moments on head set miles congratulations on the win my man 19 points 6 rebounds you and booker talking specifically about that third quarter there as you guys combined for 29 of the te",
@@ -421,12 +415,6 @@
    "quote": "before the game we talked about the energy that we want to see from the team and we want to sustain it so i thought first and foremost great energy to start great energy throughout a number of guys co",
    "run_id": "2026-12-15T1458Z-20utc",
    "slot_date": "2026-12-14"
-  },
-  "7S3bU17h-WM": {
-   "at": "2026-12-07T23:53:50Z",
-   "quote": "obviously not knowing with the fact that we did lose to memphis it gave us a few extra days so yesterday was essentially a blackout day i think that s the first one we ve had all year where we just ha",
-   "run_id": "2026-12-07-overnight",
-   "slot_date": "2026-12-07"
   },
   "7T__EV6OSl8": {
    "at": "2026-12-11T07:11:03Z",
@@ -1958,12 +1946,6 @@
    "run_id": "2026-12-10T0500Z-14utc",
    "slot_date": "2026-12-09"
   },
-  "aWnq0rUfuRI": {
-   "at": "2026-12-07T23:53:50Z",
-   "quote": "obviously it s still season so you can t do too much but today we had an extended practice it was good to get some practice time in with the guys and shore up a few things",
-   "run_id": "2026-12-07-overnight",
-   "slot_date": "2026-12-07"
-  },
   "avTu8ERGbrg": {
    "at": "2026-12-18T09:18:07Z",
    "quote": "i feel like we ve been in this situation our last couple games you know starting off good in the first and then we have a drop off so just trying to find that energy to be able to withstand that for 4",
@@ -2138,12 +2120,6 @@
    "run_id": "2026-12-19-overnight",
    "slot_date": "2026-12-19"
   },
-  "eY9YE0fINbY": {
-   "at": "2026-12-07T23:53:50Z",
-   "quote": "we just had a bad stretch in that mid third quarter aaron wiggins obviously got hot but their bench did a good job of changing the pace of the game some things we can correct for sure just attention t",
-   "run_id": "2026-12-07-overnight",
-   "slot_date": "2026-12-07"
-  },
   "ercHEyhfah4": {
    "at": "2026-12-14T09:18:30Z",
    "quote": "the season is going to challenge us in many ways and it made me sad to see how hurt we are just feeling for my teammates you know but it just felt like the first quarter we were suffering from all the",
@@ -2241,12 +2217,6 @@
    "run_id": "2026-12-09-overnight",
    "slot_date": "2026-12-09"
   },
-  "gdlwMHntixQ": {
-   "at": "2026-12-07T23:53:50Z",
-   "quote": "i think i m just a passionate guy i love winning and sometimes my emotions get to me it s been before i need to be better i need to control my emotions a little bit better and be more positive but it ",
-   "run_id": "2026-12-07-overnight",
-   "slot_date": "2026-12-07"
-  },
   "gdnJNspPIOQ": {
    "at": "2026-12-13T05:39:30Z",
    "quote": "first of all i have to give all the credit to god blessed to be in this position it just shows the trust that the coaches and my team have in me and what i am able to do out there on the floor i am th",
@@ -2258,12 +2228,6 @@
    "quote": "i don t think we played particularly well on either end of the floor defensively we gave up a ton of leak outs open shots good lesson for us if we don t show in body and mind this will be the result w",
    "run_id": "2026-12-19-overnight",
    "slot_date": "2026-12-19"
-  },
-  "gtoh6rMMMiU": {
-   "at": "2026-12-07T23:53:50Z",
-   "quote": "when you nail a dagger to break a team spirit how do you just describe that feeling it feels great i love playing on the road always have i love having the world against you 20 000 people in the arena",
-   "run_id": "2026-12-07-overnight",
-   "slot_date": "2026-12-07"
   },
   "gyE1sGbAW9E": {
    "at": "2026-12-10T05:04:02Z",
@@ -2469,12 +2433,6 @@
    "quote": "our defensive commitment slipped we re playing really bad basketball right now",
    "run_id": "2026-12-13T0536Z-14utc",
    "slot_date": "2026-12-12"
-  },
-  "kQKBBPkeeCM": {
-   "at": "2026-12-07T23:53:50Z",
-   "quote": "we want to know our main thing defensively is to protect the rim we have got the size to do it we have got the talent to do it but what that is going to lead to and especially for keeping our bigs aro",
-   "run_id": "2026-12-07-overnight",
-   "slot_date": "2026-12-07"
   },
   "kWfhv5b5r4U": {
    "at": "2026-12-12T07:04:38Z",
@@ -3177,5 +3135,102 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "LsTfCgG3hgk": {
+   "channel": "Sacramento Kings",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-21",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T02:09:40Z",
+   "run_id": "2026-12-22T0208Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-21",
+   "speaker": "Mike Woodson",
+   "title": "Mike Woodson shares Kings rookie Darius Acuff Jr.’s top quality | NBC Sports California",
+   "top_quote": "It has made a major difference in my life. This is 35 years of me being in the NBA, so that says a lot. Basketball has done wonders for me and my career, and I think these players should think the same way. It is a fortunate job to be in, and if you get the opportunity, you have to take it and make the most of it. That is the whole beauty about being a part of the NBA life.",
+   "video_id": "LsTfCgG3hgk"
+  },
+  "bjiGxPO-k5s": {
+   "channel": "Miami Heat",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-21",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T02:09:40Z",
+   "run_id": "2026-12-22T0208Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-21",
+   "speaker": "Erik Spoelstra",
+   "title": "Erik Spoelstra Talks Nikola Jović Role, Ryan Conwell Hustle, Miami Heat Defense and Chicago Matchup",
+   "top_quote": "I'm not trying to turn him into Bobby Portis, but I think that was a great sign of respect for a veteran who's carved out a role for several years on a winning team. Bobby's been able to do that. He was a big part of their championship, and they've had some really good teams over the years in Milwaukee, and Bobby found a way to really make an impact. I think that's what Nikola was alluding to.",
+   "video_id": "bjiGxPO-k5s"
+  },
+  "f40w2Nf-SdM": {
+   "channel": "San Antonio Spurs",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-21",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T02:09:40Z",
+   "run_id": "2026-12-22T0208Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-21",
+   "speaker": "Mitch Johnson",
+   "title": "Mitch Johnson on Tony Parker and Manu Ginobili Being Inducted into FIBA Hall of Fame",
+   "top_quote": "I think sometimes we probably give a little tone deaf it feels in terms of how unique and rare and special that group was and is in terms of Tony and Manu and Timmy and Pop and their accomplishments and still being able to get acknowledged for that is very cool to see and to understand how unique that is in terms of the amount of guys on that team that had the success they had and then that kind of pantheon of that group in terms of Tony and Manu and Tim.",
+   "video_id": "f40w2Nf-SdM"
+  },
+  "s1nrLWy8CvM": {
+   "channel": "HoopsHype",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-21",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T02:09:40Z",
+   "run_id": "2026-12-22T0208Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-21",
+   "speaker": "Micah Nori",
+   "title": "Portland Trail Blazers coach Micah Nori on Deni Avdija: “One of those top 15 players”",
+   "top_quote": "I think he's definitely established himself as one of those top 15 players in the NBA when you talk about the all-NBA teams and him being an all-star. The one thing I love about Deni is number one, the passion and the fire which he plays. He plays with a reckless abandon, gets himself downhill and every single night you know that you are going to get his best effort.",
+   "video_id": "s1nrLWy8CvM"
+  },
+  "xtrDZeevy6g": {
+   "channel": "New Orleans Pelicans",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-21",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T02:09:40Z",
+   "run_id": "2026-12-22T0208Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-21",
+   "speaker": "Jamahl Mosley",
+   "title": "LIVE: Pelicans vs. Grizzlies Pregame w/ Jamahl Mosley 12/21/2026",
+   "top_quote": "Playing a little faster, getting the ball on the break, filling spots. The ball stalled out way too many times. Just being able to move it, share it, trust the pass. The open man gets the basketball. And I think that was a big portion of it. Just being able to find the right spacing pieces on the floor. And if you have the shot, take the shot, drive it. Then we got to reshape and space the floor the right way so we're giving each other room.",
+   "video_id": "xtrDZeevy6g"
+  },
+  "zXqh1BAEQUc": {
+   "channel": "Minnesota Timberwolves",
+   "clip_count": 4,
+   "content_type": "presser",
+   "date": "2026-12-21",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T02:09:40Z",
+   "run_id": "2026-12-22T0208Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-21",
+   "speaker": "Chris Finch",
+   "title": "Chris Finch Pregame Interview With Alan Horton | 12.21.26",
+   "top_quote": "You don't dwell a lot on who you don't have available due to injury on a particular night, but I found myself thinking against the Lakers over those two games, it would be really nice to have a little more firepower with Ant, with Dante with a fully healthy roster. Do you allow yourself to think that and what might be later in the season? All these teams that you think might be there in the end, you think about how we might do things differently if we were healthy. But we talked afterwards how we might adjust the game plan given what we learned over two games, and I think that was more of an impactful conversation than worried about who exactly we might or might not have.",
+   "video_id": "zXqh1BAEQUc"
+  }
+ }
 }

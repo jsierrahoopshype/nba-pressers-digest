@@ -1,0 +1,119 @@
+{
+  "video_title": "Portland Trail Blazers coach Micah Nori on Deni Avdija: “One of those top 15 players”",
+  "speakers_seen": [
+    "Micah Nori"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Nori",
+      "timestamp": "00:00",
+      "summary_phrase": "Micah Nori on Deni Avdija's status as a top 15 player",
+      "names_mentioned": [
+        "Deni Avdija"
+      ],
+      "excerpt": "I think he's definitely established himself as one of those top 15 players in the NBA",
+      "quote": "I think he's definitely established himself as one of those top 15 players in the NBA when you talk about the all-NBA teams and him being an all-star. The one thing I love about Deni is number one, the passion and the fire which he plays. He plays with a reckless abandon, gets himself downhill and every single night you know that you are going to get his best effort.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Micah Nori is high on Deni Avdija, calling him one of the top 15 players in the NBA. Nori says he loves the passion and fire Avdija plays with every single night.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Deni Avdija"
+        ],
+        "teams": [
+          "POR",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Portland Trail Blazers coach Micah Nori discusses Deni Avdija's standing as an elite player in the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Nori",
+      "timestamp": "00:21",
+      "summary_phrase": "Deni Avdija's development as a playmaker and two-way player",
+      "names_mentioned": [
+        "Deni Avdija"
+      ],
+      "excerpt": "He's a willing passer and is always looking to finish when he can't finish, kicks it out",
+      "quote": "He's a willing passer and is always looking to finish when he can't finish, kicks it out. He's trying to, what we've talked about, the next step for him is getting back to defending like he did in Washington those first couple of years, which is a lot when you ask him to do so much offensively. Getting him back to being a true two-way player is the goal.",
+      "text_blocks": [],
+      "start_seconds": 21,
+      "end_seconds": 48,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Micah Nori says the next step for Deni Avdija is returning to his defensive form from his early Washington years to become a true two way player.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Deni Avdija"
+        ],
+        "teams": [
+          "POR",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Micah Nori explains the team's goal for Deni Avdija to improve his defensive consistency and become a true two-way player.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Nori",
+      "timestamp": "00:44",
+      "summary_phrase": "Micah Nori on Deni Avdija's efficiency and free throw shooting",
+      "names_mentioned": [
+        "Deni Avdija"
+      ],
+      "excerpt": "If we could just get him to make his free throws a little bit better at higher clip",
+      "quote": "The one thing I love about Deni is the passion in which he plays, his unselfishness and his efficiency has been really, really good. I saw that he's one of the few guys, maybe six of them, averaging what he's averaging and 40 percent from three or what not. If we could just get him to make his free throws a little bit better at a higher clip, we'll be alright.",
+      "text_blocks": [],
+      "start_seconds": 44,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Micah Nori likes the efficiency Deni Avdija has shown this season but notes that the team needs him to improve his free throw shooting.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Deni Avdija"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori highlights Deni Avdija's offensive efficiency and identifies his free throw shooting as an area for improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "s1nrLWy8CvM",
+  "url": "https://www.youtube.com/watch?v=s1nrLWy8CvM",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-22T02:06:39Z",
+  "duration_seconds": 66,
+  "processed_at": "2026-12-22T02:09:07Z",
+  "run_id": "2026-12-22T0208Z-20utc",
+  "is_one_off": false
+}
