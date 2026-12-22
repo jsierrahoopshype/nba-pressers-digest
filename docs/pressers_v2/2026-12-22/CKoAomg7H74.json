@@ -1,0 +1,190 @@
+{
+  "video_title": "Cavs vs Knicks | Kenny Atkinson Post Game | 12.21.2026",
+  "speakers_seen": [
+    "Kenny Atkinson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "00:12",
+      "summary_phrase": "Kenny Atkinson on Evan Mobley's offensive and defensive development",
+      "names_mentioned": [
+        "Evan Mobley"
+      ],
+      "excerpt": "He can create a advantage now, make a play, make a play in the paint.",
+      "quote": "I feel like he's advanced his offensive game. I think it's not just catch and shoot or stationary shots. He can create a advantage now, make a play, make a play in the paint. So he's an offensive connector in that sense and defensively, he's just a dog. He gets after it.",
+      "text_blocks": [],
+      "start_seconds": 12,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Kenny Atkinson says Evan Mobley has taken a major leap offensively. He is no longer just a stationary shooter, he is now an offensive connector who can create advantages and make plays in the paint.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Kenny Atkinson discusses the offensive and defensive growth of Evan Mobley following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "01:29",
+      "summary_phrase": "Kenny Atkinson on the team's physical presence and energy",
+      "names_mentioned": [],
+      "excerpt": "I love our physical presence, right? This was a physically challenging game.",
+      "quote": "I love our physical presence, right? This was a physically challenging game, and I felt like we had our legs, we had our energy. I haven't seen that be able to do that this year, so with this type of schedule, pretty good response.",
+      "text_blocks": [],
+      "start_seconds": 89,
+      "end_seconds": 106,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson praised the Cavs energy and physical presence against the Knicks, noting it was a strong response given the team's difficult schedule.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson comments on the team's physical energy and performance during a challenging part of the schedule.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:09",
+      "summary_phrase": "Kenny Atkinson on the effectiveness of the Donovan, Evan, Thomas, Craig, and Sam lineup",
+      "names_mentioned": [
+        "Thomas",
+        "Donovan",
+        "Evan",
+        "Craig",
+        "Sam"
+      ],
+      "excerpt": "My assumption that Thomas making threes helps that group a lot.",
+      "quote": "My assumption that Thomas making threes helps that group a lot, because you get to beef defensively, you get the rebounds, you get to clog the paint with those guys. But his ability to make threes, I think it opens up a lot for that group. Then you got Sam out there, right, another shooter. So we'll keep looking at it.",
+      "text_blocks": [],
+      "start_seconds": 129,
+      "end_seconds": 152,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Kenny Atkinson explains why the lineup featuring Thomas and Sam works so well, noting that the floor spacing provided by their shooting allows the team to maintain defensive toughness and paint presence.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson explains the tactical benefits of using specific shooters within the current rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "02:52",
+      "summary_phrase": "Kenny Atkinson on James's defensive assignment on Karl-Anthony Towns",
+      "names_mentioned": [
+        "James",
+        "Karl-Anthony Towns",
+        "Cat"
+      ],
+      "excerpt": "He asked for it. He asked for a pregame, can I guard him?",
+      "quote": "He asked for it. He asked for a pregame, can I guard him? And it's, you know, we saw it in New York a little bit. With Cat, you got to be able to pressure him, and James is strong enough to disrupt him with his activity and strength. But again, he was the one that asked for it. We didn't have the matchup like that in the beginning, and when a guy asks for it, especially a guy like that, James knows himself, knows the league, knows the player, so credit to him.",
+      "text_blocks": [],
+      "start_seconds": 172,
+      "end_seconds": 208,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "Kenny Atkinson reveals that James specifically asked for the defensive assignment on Karl-Anthony Towns. Atkinson trusted the request because James knows the league and knows himself.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "CLE",
+          "NYK"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Kenny Atkinson explains that a player requested the defensive assignment to guard Karl-Anthony Towns.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenny Atkinson",
+      "timestamp": "03:56",
+      "summary_phrase": "Kenny Atkinson on Sam's value and versatility in the rotation",
+      "names_mentioned": [
+        "Sam",
+        "Don",
+        "Evan",
+        "JA",
+        "CP"
+      ],
+      "excerpt": "It's hard to take him out of the game because he connects every lineup.",
+      "quote": "It's hard to take him out of the game because he connects every lineup. But like I was telling Ethan, I think it's more than just the shooting. It's the continuity and know-how he has with that group. Him and Don, they have great synergy. Him and Evan have great synergy. He throws the ball to JA, they do that little two-man get game. But then you go deeper in the lineup, that's even more impressive. You put him with the younger guys or CP, he helps them out too. He helps everybody. Most of all, he helps his coach, you know, that's the most important thing. He's a valuable, valuable player for us.",
+      "text_blocks": [],
+      "start_seconds": 236,
+      "end_seconds": 280,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenny Atkinson calls Sam a valuable player who is hard to take off the floor because he provides continuity and synergy with every lineup he joins.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Kenny Atkinson praises a player's versatility and ability to connect different lineups on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "CKoAomg7H74",
+  "url": "https://www.youtube.com/watch?v=CKoAomg7H74",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-22T03:10:19Z",
+  "duration_seconds": 302,
+  "processed_at": "2026-12-22T03:53:37Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

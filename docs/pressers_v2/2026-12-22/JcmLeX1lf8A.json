@@ -1,0 +1,273 @@
+{
+  "video_title": "Cavs vs Knicks | Sam Merrill Post Game  | 12.21.2026",
+  "speakers_seen": [
+    "Sam Merrill"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Sam Merrill",
+      "timestamp": "00:02",
+      "summary_phrase": "Sam Merrill on the Cavaliers' defensive performance against the Knicks",
+      "names_mentioned": [],
+      "excerpt": "I thought our communication, physicality was really good defensively for basically all four quarters",
+      "quote": "I thought our communication, physicality was really good defensively for basically all four quarters, which has been one of our issues this year.",
+      "text_blocks": [],
+      "start_seconds": 2,
+      "end_seconds": 11,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Sam Merrill says the Cavs defensive focus on communication and physicality was the key to their performance against the Knicks tonight",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE",
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Sam Merrill discusses the defensive performance of the Cavaliers during their game against the Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Sam Merrill",
+      "timestamp": "00:33",
+      "summary_phrase": "Sam Merrill on his adaptation to the Cavaliers' starting lineup",
+      "names_mentioned": [],
+      "excerpt": "I feel like I can help this starting lineup, try and create some movement, try and make those guys life easier",
+      "quote": "I feel like I can help this starting lineup, try and create some movement, try and make those guys life easier, so that's been good.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 43,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Sam Merrill on his role in the starting lineup: I feel like I can help this starting lineup, try and create some movement, try and make those guys life easier",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Sam Merrill reflects on his role and contribution after being inserted into the Cavaliers starting lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Sam Merrill",
+      "timestamp": "01:30",
+      "summary_phrase": "Sam Merrill on the Cavaliers' recent winning streak",
+      "names_mentioned": [],
+      "excerpt": "It is nice to be at a point where you guys are starting to stack them again",
+      "quote": "It is nice to be at a point where you guys are starting to stack them again. You can only take things one day and one game at a time, but it is nice to be at a point where you guys are starting to stack them again.",
+      "text_blocks": [],
+      "start_seconds": 90,
+      "end_seconds": 108,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Sam Merrill on the Cavs winning streak: It is nice to be at a point where you guys are starting to stack them again",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Sam Merrill comments on the Cavaliers winning streak following their victory over the Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Sam Merrill",
+      "timestamp": "02:16",
+      "summary_phrase": "Sam Merrill on his mindset as a starter versus coming off the bench",
+      "names_mentioned": [],
+      "excerpt": "My mindset's always the same. I'm just trying to play as hard as I can and bring energy",
+      "quote": "My mindset's always the same. I'm just trying to play as hard as I can and bring energy for this team and trying to impact winning, whether that's making shots or defending or trying to make winning plays or whatever. So it doesn't really change whether I'm with the starters or not.",
+      "text_blocks": [],
+      "start_seconds": 136,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Sam Merrill on his mindset as a starter: My mindset is always the same. I am just trying to play as hard as I can and bring energy for this team and trying to impact winning",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Sam Merrill explains that his approach to the game remains consistent regardless of whether he starts or comes off the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Sam Merrill",
+      "timestamp": "03:04",
+      "summary_phrase": "Sam Merrill on his commitment to playing hard defensively",
+      "names_mentioned": [],
+      "excerpt": "I've always taken a ton of pride in being the best defensive player that I can be",
+      "quote": "I've always taken a ton of pride in being the best defensive player that I can be in all aspects. That's not just guarding the ball, that's communication, making the right rotations, being active, all that stuff. I know going into every single game I'm going to give it everything I got on the defensive end, and the rest will figure itself out.",
+      "text_blocks": [],
+      "start_seconds": 184,
+      "end_seconds": 208,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Sam Merrill says he takes pride in being the best defensive player he can be: I know going into every single game I am going to give it everything I got on the defensive end",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Sam Merrill discusses his personal philosophy and pride regarding his defensive effort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Sam Merrill",
+      "timestamp": "04:09",
+      "summary_phrase": "Sam Merrill on his role as a connector for the Cavaliers",
+      "names_mentioned": [
+        "James",
+        "Donovan"
+      ],
+      "excerpt": "I try and make the stars' life easier and in turn they'll make my life easier",
+      "quote": "I try and make the stars' life easier and in turn they'll make my life easier. Whether that's screening, trying to create some pace with my movement. Sometimes it's just catching the ball and just swinging it. Whether it's James throws it back to me and I swing it to Donovan and he gets an open catch and shoot three that he normally wouldn't get, that really makes Donovan's life easier, and I know that he'll make the right read to me.",
+      "text_blocks": [],
+      "start_seconds": 249,
+      "end_seconds": 281,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Sam Merrill on his role as a connector for the Cavs stars: I try and make the stars life easier and in turn they will make my life easier",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Donovan Mitchell"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Sam Merrill explains how his movement and screening help create offensive opportunities for Donovan Mitchell.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Sam Merrill",
+      "timestamp": "05:19",
+      "summary_phrase": "Sam Merrill on the Cavaliers' growth as a player-led team",
+      "names_mentioned": [
+        "Kenny",
+        "Donovan",
+        "Jared",
+        "Evan",
+        "James"
+      ],
+      "excerpt": "I think there's been a lot of good communication, a lot of good communication starts with Donovan",
+      "quote": "I think there's been a lot of good communication, a lot of good communication starts with Donovan. But even like a guy like Jared who's generally pretty quiet and laid back, we've heard his voice a lot more. Evan, James, some of the young guys just stepping up and saying what needs to be said. I think we've definitely made some progress in that area so far this year.",
+      "text_blocks": [],
+      "start_seconds": 319,
+      "end_seconds": 346,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Sam Merrill notes the Cavs are seeing more vocal leadership from players like Jared Allen and Evan Mobley: We have heard his voice a lot more. Some of the young guys just stepping up and saying what needs to be said",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Donovan Mitchell",
+          "Jarrett Allen",
+          "Evan Mobley"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Sam Merrill discusses the improved communication among his teammates during the current season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Sam Merrill",
+      "timestamp": "06:17",
+      "summary_phrase": "Sam Merrill on his vocal leadership role with the Cavaliers",
+      "names_mentioned": [
+        "Kenny",
+        "Kobe"
+      ],
+      "excerpt": "I feel like I've always been someone that can communicate and I feel like I'm able to see things",
+      "quote": "I feel like I've always been someone that can communicate and I feel like I'm able to see things either in a different way or in ways that other guys might not see things. It's something that Kenny and Kobe have challenged me to do, and I think just constant communication, saying what needs to be said in whatever form, I think is really important.",
+      "text_blocks": [],
+      "start_seconds": 377,
+      "end_seconds": 402,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Sam Merrill says Kenny Atkinson and Kobe Altman have challenged him to be more vocal: I feel like I am able to see things either in a different way or in ways that other guys might not see things",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kenny Atkinson",
+          "Kobe Altman"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Sam Merrill explains that he has been challenged by the coaching staff to become a more vocal leader on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "JcmLeX1lf8A",
+  "url": "https://www.youtube.com/watch?v=JcmLeX1lf8A",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-22T03:20:29Z",
+  "duration_seconds": 430,
+  "processed_at": "2026-12-22T03:53:27Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

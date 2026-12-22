@@ -1,0 +1,232 @@
+{
+  "video_title": "Isaiah Stewart Walk-Off Interview | Grizzlies vs. Pelicans",
+  "speakers_seen": [
+    "Rob Fischer",
+    "Isaiah Stewart"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Isaiah Stewart",
+      "speakers": [
+        "Unidentified reporter",
+        "Isaiah Stewart"
+      ],
+      "timestamp": "00:08",
+      "summary_phrase": "Isaiah Stewart on the Grizzlies' defensive effort and offensive execution",
+      "names_mentioned": [
+        "Rob Fischer"
+      ],
+      "excerpt": "our defense was able to hold us up",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "It was defense that was so big for you guys all night tonight. That was a consistent part of this game. Where did you guys do so well on that side of the ball?"
+        },
+        {
+          "speaker": "Isaiah Stewart",
+          "text": "Well, we had to. We had to. I don't think we did the best job offensively with taking care of the ball. I thought we had some sloppy possessions, but our defense was able to hold us up."
+        }
+      ],
+      "start_seconds": 8,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Isaiah Stewart says the Grizzlies defense had to step up tonight because the team was sloppy with the ball on the offensive end.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Isaiah Stewart discusses the team's defensive performance and offensive turnovers following a game against the Pelicans.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Isaiah Stewart",
+      "speakers": [
+        "Rob Fischer",
+        "Isaiah Stewart"
+      ],
+      "timestamp": "00:26",
+      "summary_phrase": "Isaiah Stewart on the importance of ball movement and team play",
+      "names_mentioned": [
+        "Rob Fischer"
+      ],
+      "excerpt": "just making the right read, making the right pass, hitting the open man",
+      "text_blocks": [
+        {
+          "speaker": "Rob Fischer",
+          "text": "The offense was a little sloppy, however, the one thing that you guys got back to was moving the ball and sharing the ball. The assist numbers were up again tonight. What was different?"
+        },
+        {
+          "speaker": "Isaiah Stewart",
+          "text": "Just making the right read, making the right pass, hitting the open man, whoever is open. Just making the right play. Whatever the system shows you to do, you do it."
+        }
+      ],
+      "start_seconds": 26,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Isaiah Stewart on the Grizzlies offense: Just making the right read, making the right pass, hitting the open man. Whatever the system shows you to do, you do it.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Isaiah Stewart explains the importance of ball movement and making the right reads during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Isaiah Stewart",
+      "speakers": [
+        "Rob Fischer",
+        "Isaiah Stewart"
+      ],
+      "timestamp": "00:45",
+      "summary_phrase": "Isaiah Stewart on his commitment to protecting the rim",
+      "names_mentioned": [
+        "Rob Fischer"
+      ],
+      "excerpt": "I protect that rim like my life depend on it",
+      "text_blocks": [
+        {
+          "speaker": "Rob Fischer",
+          "text": "Let's get back to the defense for a second. What you've done with getting guys at the rim, meeting guys at the rim, you're not afraid of anybody going to that rim."
+        },
+        {
+          "speaker": "Isaiah Stewart",
+          "text": "No, no, no fear. No fear, man. I protect that rim like my life depend on it. Meet me at the rim. I don't care if you dunk it on me. You got to see me every time. You got to see my face waiting for you."
+        }
+      ],
+      "start_seconds": 45,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 9,
+      "social_post": "Isaiah Stewart on his rim protection: I protect that rim like my life depend on it. I don't care if you dunk it on me. You got to see me every time. You got to see my face waiting for you.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Isaiah Stewart describes his aggressive mindset and commitment to protecting the rim against opponents.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Isaiah Stewart",
+      "speakers": [
+        "Unidentified reporter",
+        "Isaiah Stewart"
+      ],
+      "timestamp": "01:06",
+      "summary_phrase": "Isaiah Stewart on the team's need to sharpen their identity",
+      "names_mentioned": [
+        "Rob Fischer"
+      ],
+      "excerpt": "we still think we can get a lot better and continue to sharpen that sword",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "The last two games you guys didn't play to your identity. Was it closer tonight?"
+        },
+        {
+          "speaker": "Isaiah Stewart",
+          "text": "Yeah, yeah. Tonight was closer. I still think we can get a lot better and continue to sharpen that sword."
+        }
+      ],
+      "start_seconds": 66,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Isaiah Stewart says the team is getting closer to their identity but still needs to sharpen that sword.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Isaiah Stewart reflects on the team's progress in re-establishing their identity after two previous losses.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Isaiah Stewart",
+      "speakers": [
+        "Unidentified reporter",
+        "Isaiah Stewart"
+      ],
+      "timestamp": "01:20",
+      "summary_phrase": "Isaiah Stewart on the team's focus on protecting their home court",
+      "names_mentioned": [
+        "Rob Fischer"
+      ],
+      "excerpt": "we got to protect the crib, man. We can't keep letting people coming our crib",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What do you want to bring from tonight's game home on Wednesday?"
+        },
+        {
+          "speaker": "Isaiah Stewart",
+          "text": "We got to protect the crib, man. We're going on the road and you know we're doing great things, but we got to protect the crib, man. We can't keep letting people coming our crib and steal something for us."
+        }
+      ],
+      "start_seconds": 80,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Isaiah Stewart on the upcoming home game: We got to protect the crib, man. We can't keep letting people coming our crib and steal something from us.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Isaiah Stewart emphasizes the necessity for the team to defend their home court in upcoming games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: interview",
+  "format": "ytq-1",
+  "video_id": "8d4SUpSH1xE",
+  "url": "https://www.youtube.com/watch?v=8d4SUpSH1xE",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-22T03:37:09Z",
+  "duration_seconds": 95,
+  "processed_at": "2026-12-22T03:53:12Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

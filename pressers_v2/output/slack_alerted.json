@@ -718,12 +718,6 @@
    "run_id": "2026-12-17T2337Z-20utc",
    "slot_date": "2026-12-17"
   },
-  "Dl9BDKDB09U": {
-   "at": "2026-12-08T03:31:15Z",
-   "quote": "it makes me happy it s funny we were going through the scout this morning and he s a guy that has actually played against these guys in the playoffs so he brought up a couple things and points that th",
-   "run_id": "2026-12-08T0329Z-14utc",
-   "slot_date": "2026-12-07"
-  },
   "DrtK1ldJUqo": {
    "at": "2026-12-19T09:54:29Z",
    "quote": "i think we responded really well obviously we didn t get off to the start we wanted but credit to everyone on the team we didn t let that frustrate us to the point where we stopped playing or stopped ",
@@ -2711,12 +2705,6 @@
    "run_id": "2026-12-12T0703Z-14utc",
    "slot_date": "2026-12-11"
   },
-  "q3QgYi6sPvQ": {
-   "at": "2026-12-08T03:31:15Z",
-   "quote": "we re going to start him yeah it s a bold move but that s kind of coach i am i m a little bit of a risk taker",
-   "run_id": "2026-12-08T0329Z-14utc",
-   "slot_date": "2026-12-07"
-  },
   "q5ZR4orOrs4": {
    "at": "2026-12-11T07:11:03Z",
    "dup_of": "Rzoijw9yEsk",
@@ -3171,5 +3159,134 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "5tkz1Aaai6w": {
+   "channel": "Sacramento Kings",
+   "clip_count": 2,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T03:53:44Z",
+   "run_id": "2026-12-22-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-22",
+   "speaker": "Mike Woodson",
+   "title": "Mike Woodson discusses Kings’ ‘unacceptable’ loss to Magic | NBC Sports California",
+   "top_quote": "I'm not here to talk about our worst record. If you got to talk about the game, let's talk about the game.",
+   "video_id": "5tkz1Aaai6w"
+  },
+  "8d4SUpSH1xE": {
+   "channel": "Memphis Grizzlies",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T03:53:44Z",
+   "run_id": "2026-12-22-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-22",
+   "speaker": "Isaiah Stewart",
+   "title": "Isaiah Stewart Walk-Off Interview | Grizzlies vs. Pelicans",
+   "top_quote": "It was defense that was so big for you guys all night tonight. That was a consistent part of this game. Where did you guys do so well on that side of the ball? Well, we had to. We had to. I don't think we did the best job offensively with taking care of the ball. I thought we had some sloppy possessions, but our defense was able to hold us up.",
+   "video_id": "8d4SUpSH1xE"
+  },
+  "9pIK0W7ssQk": {
+   "channel": "Charlotte Hornets",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T03:53:44Z",
+   "run_id": "2026-12-22-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-22",
+   "speaker": "Coby White",
+   "title": "Coby White Talks About 15 Point 4th Quarter vs. 76ers | 12/21/2026",
+   "top_quote": "I just poured it to my teammates. I got out of myself. I wasn't into myself, what I was doing wrong and what happened, what went wrong. I know I was playing bad, so it's my own doing why I'm sitting on the bench. I just played better and you won't have to sit on the bench. It's that simple, that's kind of how I see it. And then for me, it was just pouring into my teammates, being engaged to the game, still being up on the sideline, still talking in timeouts, still encouraging my teammates, still trying to lead even though I'm playing really bad.",
+   "video_id": "9pIK0W7ssQk"
+  },
+  "CKoAomg7H74": {
+   "channel": "Cleveland Cavaliers",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T03:53:44Z",
+   "run_id": "2026-12-22-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-22",
+   "speaker": "Kenny Atkinson",
+   "title": "Cavs vs Knicks | Kenny Atkinson Post Game | 12.21.2026",
+   "top_quote": "I feel like he's advanced his offensive game. I think it's not just catch and shoot or stationary shots. He can create a advantage now, make a play, make a play in the paint. So he's an offensive connector in that sense and defensively, he's just a dog. He gets after it.",
+   "video_id": "CKoAomg7H74"
+  },
+  "JcmLeX1lf8A": {
+   "channel": "Cleveland Cavaliers",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T03:53:44Z",
+   "run_id": "2026-12-22-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-22",
+   "speaker": "Sam Merrill",
+   "title": "Cavs vs Knicks | Sam Merrill Post Game  | 12.21.2026",
+   "top_quote": "I thought our communication, physicality was really good defensively for basically all four quarters, which has been one of our issues this year.",
+   "video_id": "JcmLeX1lf8A"
+  },
+  "NQxFVVWSBxA": {
+   "channel": "Portland Trail Blazers",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T03:53:44Z",
+   "run_id": "2026-12-22-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-22",
+   "speaker": "Micah Nori",
+   "title": "Micah Nori Postgame Interview | Portland Trail Blazers 95, Brooklyn Nets 112 | Dec. 21, 2026",
+   "top_quote": "I think that it started in the first quarter, quite honestly. The second quarter was a bit of a carbon copy of the first. First quarter, they go six for seven from three, the lack of urgency for us to close out. And then their two hot guys that we have, or two of the three, Wolf and Wagner, go two for two in that quarter. So then they go six for six from the free throw line, so that gives them 24 of their 32 points. We struggled to make shots all night, but we go three for 13 from the three-point line and then one for two, so that's 24 to 10. I was just disappointed with the sense of urgency to close out to three-point shooters. We didn't stay home as we were supposed to and gave them catch and shoot threes, and then we fouled them. We fouled two three-point shooters in that first half.",
+   "video_id": "NQxFVVWSBxA"
+  },
+  "izf-3F3BWY0": {
+   "channel": "Cleveland Cavaliers",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T03:53:44Z",
+   "run_id": "2026-12-22-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-22",
+   "speaker": "Evan Mobley",
+   "title": "Cavs vs Knicks | Evan Mobley Post Game | 12.21.2026",
+   "top_quote": "Every night is going to be different, but last game they were leaving me out there so I had to take them. This game I feel like I had a good balance of taking them and driving it as well. I also was making them this game, so a little bit different closeouts, but I think I did a good job of having that balance.",
+   "video_id": "izf-3F3BWY0"
+  },
+  "y6KTV7oDySc": {
+   "channel": "Orlando Magic",
+   "clip_count": 11,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T03:53:44Z",
+   "run_id": "2026-12-22-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-22",
+   "speaker": "Coach Sweeney",
+   "title": "POSTGAME SOUND: SACRAMENTO KINGS VS. ORLANDO MAGIC | COACH SWEENEY, BANE, & VOOCH",
+   "top_quote": "The thing we talked about before the game, we wanted to have some urgency going out there tonight. Urgency in what we wanted to do from a scheme standpoint, from a fundamental standpoint, and just our approach. We wanted to have an urgent approach to what we were doing tonight and I thought we did a great job of coming out of the gates with that and then sustaining it throughout.",
+   "video_id": "y6KTV7oDySc"
+  }
+ }
 }

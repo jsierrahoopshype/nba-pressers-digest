@@ -1,0 +1,177 @@
+{
+  "video_title": "Micah Nori Postgame Interview | Portland Trail Blazers 95, Brooklyn Nets 112 | Dec. 21, 2026",
+  "speakers_seen": [
+    "Micah Nori"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Micah Nori",
+      "timestamp": "00:05",
+      "summary_phrase": "Micah Nori on the team's lack of urgency against Brooklyn",
+      "names_mentioned": [
+        "Wolf",
+        "Wagner"
+      ],
+      "excerpt": "I was just disappointed with the sense of urgency to close out to three-point shooters.",
+      "quote": "I think that it started in the first quarter, quite honestly. The second quarter was a bit of a carbon copy of the first. First quarter, they go six for seven from three, the lack of urgency for us to close out. And then their two hot guys that we have, or two of the three, Wolf and Wagner, go two for two in that quarter. So then they go six for six from the free throw line, so that gives them 24 of their 32 points. We struggled to make shots all night, but we go three for 13 from the three-point line and then one for two, so that's 24 to 10. I was just disappointed with the sense of urgency to close out to three-point shooters. We didn't stay home as we were supposed to and gave them catch and shoot threes, and then we fouled them. We fouled two three-point shooters in that first half.",
+      "start_seconds": 5,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Micah Nori was disappointed with the team lack of urgency in the loss to Brooklyn saying the first quarter was a carbon copy of the second and noting the team failed to stay home on shooters",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses the team's lack of defensive urgency and poor shooting performance during their loss to the Brooklyn Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Micah Nori",
+      "timestamp": "02:16",
+      "summary_phrase": "Micah Nori evaluates Dennis Smith Jr.'s performance against the Nets",
+      "names_mentioned": [
+        "Dennis Smith Jr."
+      ],
+      "excerpt": "Dennis plays hard every single night. I just think that quite honestly he couldn't make a three.",
+      "quote": "I don't know. The only reason why I say no is because Dennis plays hard every single night. I just think that quite honestly he couldn't make a three, goes zero for eight, couldn't make a free throw, two for seven, only one turnover, six assists, he found a way to find six rebounds, and then five for 20. I think that he was trying to get himself downhill, he's trying to get himself going. It just was one of those nights when even when he had the little spurt with the dunk and a couple times where he was able to get himself downhill, just couldn't string together any type of run. But I think that Dennis always plays hard. The way I see him, he doesn't play hard just on individual nights or for certain reasons. He to me he plays hard the whole time.",
+      "start_seconds": 136,
+      "end_seconds": 193,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Micah Nori defended Dennis Smith Jr after a rough shooting night saying he plays hard every single night and it was just one of those nights where he could not buy a bucket",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dennis Smith Jr."
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori defends Dennis Smith Jr.'s effort level despite his poor shooting performance against the Brooklyn Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Micah Nori",
+      "timestamp": "03:26",
+      "summary_phrase": "Micah Nori on Dennis Smith Jr.'s shooting slump and free throws",
+      "names_mentioned": [
+        "Dennis Smith Jr.",
+        "Damian Lillard"
+      ],
+      "excerpt": "Hopefully it's just one of these things where it's a slump, quite honestly.",
+      "quote": "So basically he was zero for eight from three, which means he was five for 12 on his twos. Some of those were tough finishes, some of them he just missed, quite honestly, but he got himself to the free throw line seven times. And again, I think last year Dennis was a 79, 80 percent free throw shooter. Hopefully it's just one of these things where it's a slump, quite honestly, and it comes back to him. I think Damian Lillard leads the NBA in free throw percentage and I think Dame started off the season maybe four for 10 and maybe hasn't missed six since then or whatever. But point being is Dennis knows he can shoot free throws. You'd almost tend for him to think that he'd be more of the 50-40-90 than the 50-40-70 he is now or 65, whatever he goes down to. But it was one of those nights, he just couldn't buy a bucket.",
+      "start_seconds": 206,
+      "end_seconds": 268,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Micah Nori remains confident in Dennis Smith Jr despite his recent free throw struggles comparing the slump to Damian Lillard early season shooting woes",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dennis Smith Jr.",
+          "Damian Lillard"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori discusses Dennis Smith Jr.'s shooting slump and compares his free throw struggles to Damian Lillard's early season performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Micah Nori",
+      "timestamp": "04:32",
+      "summary_phrase": "Micah Nori addresses the team's lack of energy and focus",
+      "names_mentioned": [],
+      "excerpt": "I'm hoping that it wasn't because they had three starters out.",
+      "quote": "I'm hoping that it wasn't because they had three starters out, is what I told the team. I just told the team these guys in this locker room, these are the best players in the world regardless of who's suiting up for who. And I don't think that it was no disrespect to the Nets, but I don't know if it was if our guys just didn't see the urgency. But I do think that we didn't have an urgency on the Wolf threes, and then obviously on the two by Wagner. Those guys are flush guys, we're not supposed to give those up. Now granted those were the only two that Wolf made and the only two that Wagner made, but they just so happened to be in the first quarter. When we weren't making shots, I think that that led into it a little bit as far as just the frustration. I'm not giving our guys an excuse, but I just felt like we didn't have the same, didn't feel like the same energy and effort that we've had for the first eight quarters on this trip.",
+      "start_seconds": 272,
+      "end_seconds": 345,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Micah Nori addressed the team lack of energy against a Nets squad missing three starters saying he told the team these are the best players in the world regardless of who is suiting up",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Micah Nori addresses the team's lack of energy and focus against a Brooklyn Nets team that was missing three starters.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Micah Nori",
+      "timestamp": "05:43",
+      "summary_phrase": "Micah Nori praises Hansen's passing and overall performance",
+      "names_mentioned": [
+        "Hansen",
+        "Potter"
+      ],
+      "excerpt": "I'm not surprised by anything that Hansen does, quite honestly. Hansen's a very good passer.",
+      "quote": "I thought Hansen was good. I'm not surprised by anything that Hansen does, quite honestly. Hansen's a very good passer, that's what he does, and he made a nice pass on the slip by Potter against the switching on their defense and had a nice find there. And then he was able to finish a couple times, so I thought that his game was fine. Had the one turnover, found himself a couple rebounds, but Hansen just again needs to keep on working, keep on getting healthy. But I thought in his six minutes he was fine.",
+      "start_seconds": 343,
+      "end_seconds": 380,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Micah Nori says he is not surprised by anything Hansen does noting his passing ability and solid performance in his six minutes of action",
+      "team": "Portland Trail Blazers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Hansen",
+          "Potter"
+        ],
+        "teams": [
+          "POR"
+        ],
+        "topics": [],
+        "context": "Micah Nori evaluates Hansen's performance and passing ability during his limited minutes against the Brooklyn Nets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "NQxFVVWSBxA",
+  "url": "https://www.youtube.com/watch?v=NQxFVVWSBxA",
+  "channel_team": "Portland Trail Blazers",
+  "published": "2026-12-22T03:35:02Z",
+  "duration_seconds": 389,
+  "processed_at": "2026-12-22T03:53:14Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

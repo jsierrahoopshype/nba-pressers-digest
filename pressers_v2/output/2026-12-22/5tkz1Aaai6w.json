@@ -1,0 +1,81 @@
+{
+  "video_title": "Mike Woodson discusses Kings’ ‘unacceptable’ loss to Magic | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:09",
+      "summary_phrase": "Mike Woodson dismisses questions about the Kings' worst record",
+      "names_mentioned": [],
+      "excerpt": "I'm not here to talk about our worst record. If you got to talk about the game, let's talk about the game.",
+      "quote": "I'm not here to talk about our worst record. If you got to talk about the game, let's talk about the game.",
+      "start_seconds": 9,
+      "end_seconds": 17,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Mike Woodson on the Kings current record: I am not here to talk about our worst record. If you got to talk about the game, let us talk about the game.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson responds to a reporter asking about the Sacramento Kings having the worst record in the league.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:25",
+      "summary_phrase": "Mike Woodson critiques the team's performance in the loss to Orlando",
+      "names_mentioned": [
+        "Orlando"
+      ],
+      "excerpt": "Getting beat by 30 points, that's unacceptable. We just didn't, our starters were awful tonight.",
+      "quote": "As of late, we've been playing pretty decent basketball. I thought last night competing in Miami, we competed for about three quarters. It was an eight-point game with about three something on the clock. So you're in the game on the road. It's tough winning on the road. You got to almost do everything perfect to win on the road, but getting beat by 30 points, that's unacceptable. We just didn't, our starters were awful tonight. I thought our bench played well, they came in and gave us what they had, but our starters got us buried early and we just couldn't recover. You got to give Orlando a lot of credit, they played great tonight.",
+      "start_seconds": 25,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Mike Woodson calls the 30 point loss to Orlando unacceptable and says the starters were awful tonight.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "MIA",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Mike Woodson evaluates the team's performance following a 30-point loss to the Orlando Magic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "5tkz1Aaai6w",
+  "url": "https://www.youtube.com/watch?v=5tkz1Aaai6w",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-22T03:18:30Z",
+  "duration_seconds": 70,
+  "processed_at": "2026-12-22T03:53:25Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

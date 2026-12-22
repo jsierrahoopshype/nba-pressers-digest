@@ -1,0 +1,376 @@
+{
+  "video_title": "POSTGAME SOUND: SACRAMENTO KINGS VS. ORLANDO MAGIC | COACH SWEENEY, BANE, & VOOCH",
+  "speakers_seen": [
+    "Coach Sweeney",
+    "Jalen Suggs",
+    "Nikola Vucevic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:10",
+      "summary_phrase": "Coach Sweeney on the team's urgent approach and scheme execution",
+      "names_mentioned": [],
+      "excerpt": "we wanted to have an urgent approach to what we were doing tonight",
+      "quote": "The thing we talked about before the game, we wanted to have some urgency going out there tonight. Urgency in what we wanted to do from a scheme standpoint, from a fundamental standpoint, and just our approach. We wanted to have an urgent approach to what we were doing tonight and I thought we did a great job of coming out of the gates with that and then sustaining it throughout.",
+      "verbatim_original_language": "",
+      "start_seconds": 10,
+      "end_seconds": 37,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Coach Sweeney on the Magic approach tonight: We wanted to have an urgent approach to what we were doing tonight and I thought we did a great job of coming out of the gates with that and then sustaining it throughout.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney discusses the team's urgent approach and scheme execution following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coach Sweeney",
+      "timestamp": "00:40",
+      "summary_phrase": "Coach Sweeney on Jalen Suggs' leadership and defensive effort",
+      "names_mentioned": [
+        "Jalen Suggs",
+        "Ben Johnson"
+      ],
+      "excerpt": "his ability to communicate, his ability to give effort on the defensive end was something that we needed",
+      "quote": "As a guy who is one of the leaders on the team, Jalen Suggs did a great job of coming out ready to go. He did a good job of preparing himself to be ready and shooting around and then did a great job of leading throughout the game. His ability to communicate, his ability to give effort on the defensive end was something that we needed and then offensively, he did what he is capable of doing. It was good to see the ball going in the basket for him, but just the way he played and his approach was exemplary.",
+      "verbatim_original_language": "",
+      "start_seconds": 40,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coach Sweeney praises Jalen Suggs for his leadership and defensive effort: His ability to communicate, his ability to give effort on the defensive end was something that we needed and then offensively, he did what he is capable of doing.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Suggs"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Coach Sweeney praises Jalen Suggs for his leadership and defensive effort during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coach Sweeney",
+      "timestamp": "01:11",
+      "summary_phrase": "Coach Sweeney on Jalen Suggs' consistent offensive scoring performance",
+      "names_mentioned": [
+        "Jalen Suggs",
+        "Franz Wagner",
+        "Ben Johnson"
+      ],
+      "excerpt": "his aggressiveness has been great. You mentioned the 11 assists, but only one turnover as well",
+      "quote": "His aggressiveness has been great. You mentioned the 11 assists, but only one turnover as well with it. That is what you see from him in terms of how aggressive he is, his ability to make some plays on both ends of the basketball. I thought he did a great job of making the simple play tonight. He is in a great job of trying to understand what we want and the coaches, especially Ben Johnson, has done a really good job of working with him and trying to help him see the game and keep that aggressiveness.",
+      "verbatim_original_language": "",
+      "start_seconds": 71,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Coach Sweeney on Jalen Suggs' growth: I thought he did a great job of making the simple play tonight. He is in a great job of trying to understand what we want and the coaches have done a really good job of helping him see the game.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jalen Suggs"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Coach Sweeney discusses Jalen Suggs' offensive aggressiveness and playmaking development.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Coach Sweeney",
+      "timestamp": "02:14",
+      "summary_phrase": "Coach Sweeney on maintaining team identity through competitive toughness",
+      "names_mentioned": [],
+      "excerpt": "we want to do a great job of playing to our identity regardless of the situation",
+      "quote": "It is essential, that is what team basketball is. We want to do a great job of playing to our identity regardless of the situation or who is in the game. For us, we have to maintain that level of competitiveness, we have to have that connected approach, and then we have to have the mental and physical toughness. I thought we have done a good job of that and tonight was no different.",
+      "verbatim_original_language": "",
+      "start_seconds": 134,
+      "end_seconds": 162,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Coach Sweeney on maintaining team identity: We want to do a great job of playing to our identity regardless of the situation or who is in the game. For us, we have to maintain that level of competitiveness.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney explains the importance of maintaining team identity through competitive toughness.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Coach Sweeney",
+      "timestamp": "02:45",
+      "summary_phrase": "Coach Sweeney on Colin's defensive responsibilities and decision making",
+      "names_mentioned": [
+        "Colin"
+      ],
+      "excerpt": "the biggest thing for him is on the defensive end make sure he understands where to be",
+      "quote": "I thought he did some nice things out there. The biggest thing for him is on the defensive end make sure he understands where to be and what to do. We need him to give great multiple efforts, we need him to be a great communicator, and then on the offensive end, it is similar: knowing where to be and what to do, and then make good decisions when he does have the basketball. Regardless, that effort has to be high on both ends.",
+      "verbatim_original_language": "",
+      "start_seconds": 165,
+      "end_seconds": 197,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Coach Sweeney on Colin's performance: The biggest thing for him is on the defensive end make sure he understands where to be and what to do. We need him to give great multiple efforts.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Colin"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Coach Sweeney evaluates the defensive responsibilities and decision-making of Colin.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Jalen Suggs",
+      "timestamp": "03:30",
+      "summary_phrase": "Jalen Suggs on the team's urgency and defensive focus",
+      "names_mentioned": [
+        "Nikola Vucevic"
+      ],
+      "excerpt": "that is what you need at a game like this",
+      "quote": "I thought it was huge. That is what you need at a game like this. They played last night so you don't want to give them any life headed into this one. I thought we did a good job. Nikola Vucevic made some shots finally, so that helped us.",
+      "verbatim_original_language": "",
+      "start_seconds": 210,
+      "end_seconds": 229,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Jalen Suggs on the win: I thought it was huge. That is what you need at a game like this. They played last night so you don't want to give them any life headed into this one. Nikola Vucevic made some shots finally, so that helped us.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Nikola Vucevic"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Suggs reflects on the team's defensive focus and Nikola Vucevic's offensive contribution.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Jalen Suggs",
+      "timestamp": "04:11",
+      "summary_phrase": "Jalen Suggs on his increased three-point shooting volume",
+      "names_mentioned": [
+        "Coach Sweeney"
+      ],
+      "excerpt": "Coach Sweeney has put a strong emphasis on the way we are going to play",
+      "quote": "I think that Coach Sweeney has put a strong emphasis on the way we are going to play from night to night and me being aggressive from three is something that he wants consistently. I feel like I have been able to do that this season. My three-point volume and the type of looks I am getting is a lot different than how it was last year.",
+      "verbatim_original_language": "",
+      "start_seconds": 251,
+      "end_seconds": 277,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jalen Suggs on his role: Coach Sweeney has put a strong emphasis on the way we are going to play from night to night and me being aggressive from three is something that he wants consistently. My volume is a lot different than how it was last year.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs discusses his increased three-point shooting volume under Coach Sweeney's system.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Jalen Suggs",
+      "timestamp": "04:47",
+      "summary_phrase": "Jalen Suggs on finding his rhythm and role",
+      "names_mentioned": [],
+      "excerpt": "it has been a big adjustment for me but I have just tried to stay locked in",
+      "quote": "It definitely helped, knowing I would get a certain amount of minutes and getting going early, playing off my teammates, getting some easy ones definitely helped a lot. It has been a big adjustment for me but I have just tried to stay locked in, try to continue to work, and knowing that eventually it will come and I will find my ways within my new role. Happy tonight I was able to come through and get going and help the team offensively.",
+      "verbatim_original_language": "",
+      "start_seconds": 287,
+      "end_seconds": 319,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jalen Suggs on finding his rhythm: It has been a big adjustment for me but I have just tried to stay locked in, try to continue to work, and knowing that eventually it will come and I will find my ways within my new role.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs describes his adjustment to a new role and finding rhythm within the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Jalen Suggs",
+      "timestamp": "05:48",
+      "summary_phrase": "Jalen Suggs on his development as a point-of-attack defender",
+      "names_mentioned": [
+        "Franz Wagner"
+      ],
+      "excerpt": "he is a point of attack defender, that is first and foremost what with him",
+      "quote": "It changes our team. I think he is doing it in a multitude of ways. He is a point of attack defender, that is first and foremost what with him, but the comfortability he has right now attacking the paint, playmaking for others, being aggressive from two and from three, I think has really unlocked him as a player and a lot for us offensively. Over these couple games, Franz Wagner has been out, I think against Philly we put up a lot of points and tonight we did, so we are finding ourselves and tonight was another confirmation that we can do it if we stick to our brand of basketball.",
+      "verbatim_original_language": "",
+      "start_seconds": 348,
+      "end_seconds": 391,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Jalen Suggs on the team's offensive growth: We are finding ourselves and tonight was another confirmation that we can do it if we stick to our brand of basketball.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Franz Wagner"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jalen Suggs discusses the team's offensive performance and identity while Franz Wagner is sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Jalen Suggs",
+      "timestamp": "06:45",
+      "summary_phrase": "Jalen Suggs on Goga Bitadze's impact and the team's next-man-up mentality",
+      "names_mentioned": [
+        "Colin",
+        "Goga Bitadze"
+      ],
+      "excerpt": "it is important to stay ready in this league, unfortunately injuries happen",
+      "quote": "I thought Colin was really good tonight with his minutes. He came in early, had a big impact, especially on the defensive end. It is important to stay ready in this league, unfortunately injuries happen. What happened to Goga Bitadze, we really feel sorry for him. He has been playing great, great guy, but unfortunately that is part of the job we do and it happens all the time. You have to stay ready and Colin definitely did that. He has been with us, he has been with the G League and it is not always easy and for him to come in and just have an impact the way he did was great.",
+      "verbatim_original_language": "",
+      "start_seconds": 405,
+      "end_seconds": 449,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 3,
+      "social_post": "Jalen Suggs on Goga Bitadze's injury: What happened to Goga Bitadze, we really feel sorry for him. He has been playing great, great guy, but unfortunately that is part of the job we do and it happens all the time.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Goga Bitadze",
+          "Colin"
+        ],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Jalen Suggs addresses Goga Bitadze's injury and praises Colin for stepping up in his absence.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Jalen Suggs",
+      "timestamp": "07:41",
+      "summary_phrase": "Jalen Suggs on the team's defensive improvement over the last 15 games",
+      "names_mentioned": [
+        "Franz Wagner",
+        "Paolo Banchero"
+      ],
+      "excerpt": "one thing that has been consistent for us over the last 10-15 games is our defense",
+      "quote": "As the season goes on, you start to develop comfortability in the system, comfortability with our teammates. One thing that has been consistent for us over the last 10-15 games is our defense. Our defense is really taking a step and that travels, whether we are playing at home or on the road. If you can limit a team to around 100 points, you are going to have a good chance to win in this league.",
+      "verbatim_original_language": "",
+      "start_seconds": 461,
+      "end_seconds": 490,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jalen Suggs on the defensive turnaround: One thing that has been consistent for us over the last 10-15 games is our defense. Our defense is really taking a step and that travels, whether we are playing at home or on the road.",
+      "team": "Orlando Magic",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Jalen Suggs reflects on the team's defensive improvement over the last 15 games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "y6KTV7oDySc",
+  "url": "https://www.youtube.com/watch?v=y6KTV7oDySc",
+  "channel_team": "Orlando Magic",
+  "published": "2026-12-22T03:01:53Z",
+  "duration_seconds": 498,
+  "processed_at": "2026-12-22T03:53:43Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

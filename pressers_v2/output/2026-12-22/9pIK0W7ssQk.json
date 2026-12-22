@@ -1,0 +1,229 @@
+{
+  "video_title": "Coby White Talks About 15 Point 4th Quarter vs. 76ers | 12/21/2026",
+  "speakers_seen": [
+    "Coby White"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Coby White",
+      "timestamp": "00:22",
+      "summary_phrase": "Coby White on his fourth quarter performance and team accountability",
+      "names_mentioned": [],
+      "excerpt": "I just played better and you won't have to sit on the bench. It's that simple.",
+      "quote": "I just poured it to my teammates. I got out of myself. I wasn't into myself, what I was doing wrong and what happened, what went wrong. I know I was playing bad, so it's my own doing why I'm sitting on the bench. I just played better and you won't have to sit on the bench. It's that simple, that's kind of how I see it. And then for me, it was just pouring into my teammates, being engaged to the game, still being up on the sideline, still talking in timeouts, still encouraging my teammates, still trying to lead even though I'm playing really bad.",
+      "text_blocks": [],
+      "start_seconds": 22,
+      "end_seconds": 63,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Coby White on his fourth quarter turnaround: I just poured it to my teammates. I got out of myself. I know I was playing bad, so it is my own doing why I am sitting on the bench. I just played better and you won't have to sit on the bench.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Coby White discusses his fourth quarter performance and his approach to supporting teammates while struggling on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Coby White",
+      "timestamp": "01:38",
+      "summary_phrase": "Coby White on his emotional reaction after hitting a big shot",
+      "names_mentioned": [],
+      "excerpt": "I knew I was playing bad and there was a lot of emotion bent up.",
+      "quote": "I knew I was playing bad and there was a lot of emotion bent up. And that's just was kind of me letting it out. I normally don't really do that that type of stuff. I'm normally like the cool, calm, collected, but my teammates make fun of me when I do do stuff like that because they don't really see it very often. So, yeah, I think I was just letting it out. I was playing bad and I finally got some shots to go down and I felt like I wasn't helping my team like the whole first 40 minutes of the game.",
+      "text_blocks": [],
+      "start_seconds": 98,
+      "end_seconds": 138,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Coby White on his rare emotional outburst after hitting big shots: I normally do not really do that type of stuff. I am normally like the cool, calm, collected, but my teammates make fun of me when I do do stuff like that.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Coby White explains his emotional reaction after hitting a big shot during a game where he felt he had been playing poorly.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Coby White",
+      "timestamp": "04:20",
+      "summary_phrase": "Coby White on his teammate's growth and defensive impact",
+      "names_mentioned": [],
+      "excerpt": "He's gotten so much better, bro. Even from the time I've been over here.",
+      "quote": "He's gotten so much better, bro. Even from the time I've been over here, when I got traded here last year, he's gotten so much better. He put in a lot of work and time this summer to really expand his game and try to fit a role. And I think he did that to the T. His summer work is evident of how he's playing right now, and I'm super proud of him. People can write you off early on in your career and he's proving a lot of people wrong.",
+      "text_blocks": [],
+      "start_seconds": 260,
+      "end_seconds": 295,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Coby White on his teammate's development: People can write you off early on in your career and he is proving a lot of people wrong. He put in a lot of work and time this summer to really expand his game and try to fit a role.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Coby White praises the work ethic and growth of an unnamed teammate who has improved significantly since last season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Coby White",
+      "timestamp": "05:33",
+      "summary_phrase": "Coby White on learning from DeMar DeRozan's clutch performance",
+      "names_mentioned": [
+        "DeMar DeRozan"
+      ],
+      "excerpt": "Learning from one of the best scorers to ever play the game in DeMar DeRozan.",
+      "quote": "Being in those moments in Chicago helped me a lot. And I think learning from one of the best scorers to ever play the game in DeMar DeRozan, what he did those three years he was in Chicago, watching him in the fourth quarter, no matter what, he never got rattled. No matter what happened, no matter what happened those first three quarters, you could just see him turn into a whole different person in that fourth quarter.",
+      "text_blocks": [],
+      "start_seconds": 333,
+      "end_seconds": 363,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 4,
+      "social_post": "Coby White credits DeMar DeRozan for his clutch mentality: Learning from one of the best scorers to ever play the game, watching him in the fourth quarter, no matter what happened, you could just see him turn into a whole different person.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "DeMar DeRozan"
+        ],
+        "teams": [
+          "CHA",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Coby White reflects on how watching DeMar DeRozan's clutch performance in Chicago helped him develop his own late-game composure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Coby White",
+      "timestamp": "07:13",
+      "summary_phrase": "Coby White on the team's growing resilience and maturity",
+      "names_mentioned": [],
+      "excerpt": "I think resiliency. I think being able to fight through adversity together is bringing us much, much closer.",
+      "quote": "I think resiliency. I think being able to fight through adversity together is bringing us much, much closer. I think growth, I think maturity, I think being healthy helps. But I think maturity and growth. If you look at us as a team through the beginning of the year and now, I always say like, at the beginning of the year when teams were going on runs, instead of it being a 10-to-3 run, it's 10-to-3 runs and we figure out.",
+      "text_blocks": [],
+      "start_seconds": 433,
+      "end_seconds": 464,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Coby White on the Hornets' growth: I think resiliency. I think being able to fight through adversity together is bringing us much, much closer. At the beginning of the year when teams were going on runs, we figure it out now.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Coby White discusses the team's increased maturity and resilience when facing adversity during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Coby White",
+      "timestamp": "09:19",
+      "summary_phrase": "Coby White on the Hornets' belief and his personal growth",
+      "names_mentioned": [],
+      "excerpt": "Since day one since I got here, they have believed in me.",
+      "quote": "I think in Chicago, I had to fight for a lot of what I got. And I'll never diminish my time there because it helped me grow as a person and as a basketball player. Here, it's just a belief and confidence in me to become a really good two-way player. And since day one since I got here, they have believed in me, and that means a lot to me. It means a lot to my family because they know the uphill battle it's been throughout my professional career and everything I had to fight for.",
+      "text_blocks": [],
+      "start_seconds": 559,
+      "end_seconds": 596,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Coby White on his journey from Chicago to Charlotte: In Chicago, I had to fight for a lot of what I got. Here, it is just a belief and confidence in me to become a really good two-way player. That means a lot to me and my family.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Coby White compares his career development in Chicago to the support and confidence he has received since joining the Hornets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Coby White",
+      "timestamp": "11:44",
+      "summary_phrase": "Coby White on his improved mid-range and elbow jumper",
+      "names_mentioned": [],
+      "excerpt": "He always says like, don't play with fear in that fourth quarter. Be daring, like be bold.",
+      "quote": "He's been on me all year about getting to that little painted area for that nice little 10-to-8 footer jump shot. He says it non-stop, especially in the fourth quarter. He always says like, don't play with fear in that fourth quarter. Be daring, like be bold, and like that 10-8 foot jumper, that's a great shot for you. He says it all the time. Like that's a great shot for you, especially in the fourth quarter when everybody's staying home, you get to your spot. You got to look for that. You got to look for that.",
+      "text_blocks": [],
+      "start_seconds": 704,
+      "end_seconds": 742,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Coby White on his shot selection: He says it non-stop, especially in the fourth quarter. He always says like, do not play with fear in that fourth quarter. Be daring, like be bold, and that 10-8 foot jumper, that is a great shot for you.",
+      "team": "Charlotte Hornets",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CHA"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Coby White describes the advice he receives from his coach regarding his shot selection in the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "9pIK0W7ssQk",
+  "url": "https://www.youtube.com/watch?v=9pIK0W7ssQk",
+  "channel_team": "Charlotte Hornets",
+  "published": "2026-12-22T03:51:28Z",
+  "duration_seconds": 779,
+  "processed_at": "2026-12-22T03:53:20Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

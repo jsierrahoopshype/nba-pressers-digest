@@ -1,0 +1,247 @@
+{
+  "video_title": "Cavs vs Knicks | Evan Mobley Post Game | 12.21.2026",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Evan Mobley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Evan Mobley",
+      "timestamp": "00:00",
+      "summary_phrase": "Evan Mobley on balancing scoring and playmaking in his game",
+      "names_mentioned": [],
+      "excerpt": "I had a good balance of taking them and driving it as well.",
+      "quote": "Every night is going to be different, but last game they were leaving me out there so I had to take them. This game I feel like I had a good balance of taking them and driving it as well. I also was making them this game, so a little bit different closeouts, but I think I did a good job of having that balance.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 25,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Evan Mobley on his offensive approach against the Knicks: I feel like I had a good balance of taking my shots and driving to the rim tonight.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley discusses his offensive approach and balancing scoring with playmaking after a game against the Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Evan Mobley",
+      "timestamp": "00:33",
+      "summary_phrase": "Evan Mobley on the team's positive momentum and defensive focus",
+      "names_mentioned": [],
+      "excerpt": "We're playing good basketball, especially these last two games.",
+      "quote": "We're trending in the right direction. We're playing good basketball, especially these last two games. Everyone's involved, everyone has energy, we're playing good defense in these past two games and so I think if we keep playing like this, the tides will turn. We're in a good place right now.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 52,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Evan Mobley says the Cavs are trending in the right direction after back to back strong defensive performances: We are in a good place right now.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley reflects on the team's recent defensive performance and positive momentum.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Evan Mobley",
+      "timestamp": "01:08",
+      "summary_phrase": "Evan Mobley on maintaining team positivity during a losing stretch",
+      "names_mentioned": [
+        "James",
+        "Don"
+      ],
+      "excerpt": "It's hard when you're losing a lot, for sure. Some guys getting their heads and stuff like that.",
+      "quote": "Everyone's been trying to stay positive. It's hard when you're losing a lot, for sure. Some guys getting their heads and stuff like that, but I think our leaders, me, James, Don and everyone is just trying to keep everyone's head up and play the right way regardless of what's going on and us losing. The main thing is just sticking together as much as we can because we're the one that are controlling it.",
+      "text_blocks": [],
+      "start_seconds": 68,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Evan Mobley on keeping the Cavs together during a tough losing stretch: It is hard when you are losing a lot but our leaders are trying to keep everyone's head up and play the right way.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "James",
+          "Don"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Evan Mobley explains how the team leaders are keeping morale high during a difficult losing stretch.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Evan Mobley",
+      "timestamp": "02:04",
+      "summary_phrase": "Evan Mobley on Jared Allen's passing and offensive versatility",
+      "names_mentioned": [
+        "Jared Allen",
+        "Jay",
+        "James",
+        "Don"
+      ],
+      "excerpt": "It seems like Jared Allen's coming along in that way as well.",
+      "quote": "We've talked so much about my growing passing ability over the years, but it seems like Jared Allen's coming along in that way as well. We saw him getting the ball and even having a little bit of a dime celebration tonight. It's important for us to have the offense kind of run through us at different points. We had a good balance of Jay handling the ball, me, James and Don. Everyone was touching it tonight, so I think when you have an offense like that, it's hard for people to guard.",
+      "text_blocks": [],
+      "start_seconds": 124,
+      "end_seconds": 160,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Evan Mobley highlights the growth of Jarrett Allen as a playmaker: It is important for us to have the offense run through us at different points.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jared Allen",
+          "James",
+          "Don"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Evan Mobley discusses the offensive versatility and passing ability of his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Evan Mobley",
+      "timestamp": "02:50",
+      "summary_phrase": "Evan Mobley on studying other players to improve his game",
+      "names_mentioned": [],
+      "excerpt": "I watch different guys around the league for sure that shoot the ball.",
+      "quote": "I watch different guys around the league for sure that shoot the ball and stuff like that, but right now I'm focused on me and what I can provide to the game, night in and night out. I think tonight I did a good job of having that balance of knocking down the shots when I need to, shooting them when I need to, and also driving to the rim. Sometimes I drive to the rim and it may not be a shot, it may be a dish out for the next guy.",
+      "text_blocks": [],
+      "start_seconds": 170,
+      "end_seconds": 206,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Evan Mobley on his development: I watch different guys around the league but right now I am focused on me and what I can provide to the game night in and night out.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Evan Mobley talks about his focus on personal development and studying other players around the league.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Evan Mobley",
+      "timestamp": "04:08",
+      "summary_phrase": "Evan Mobley on Greg Porter's impact as a glue guy",
+      "names_mentioned": [
+        "Greg Porter"
+      ],
+      "excerpt": "He has a level head always, if he's playing or if he's not.",
+      "quote": "He has a level head always, if he's playing or if he's not. He's always same old Greg every single time he steps on the floor. He may look a little calmer, but he's always engaged and ready to go whenever his number is called. We've seen that these past few games, he's giving us big boosts. He rebounds, he makes little plays, he can defend, block shots. He's an all-around player, so I think we're going to need him, especially down the stretch where we play these games.",
+      "text_blocks": [],
+      "start_seconds": 248,
+      "end_seconds": 282,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Evan Mobley praises Greg Porter for his impact as a glue guy: He is always same old Greg every single time he steps on the floor. He is giving us big boosts.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Greg Porter"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Evan Mobley praises Greg Porter for his consistent energy and contributions as a glue guy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Evan Mobley",
+      "timestamp": "04:58",
+      "summary_phrase": "Evan Mobley on Greg Porter's shot-blocking ability",
+      "names_mentioned": [],
+      "excerpt": "He has the knack for it. I've seen it a lot of times in practice.",
+      "quote": "He has the knack for it. I've seen it a lot of times in practice and maybe a lot of people haven't seen it, but he has the timing and knack and the athleticism as well. People don't really think he's athletic, but he's really athletic and knows how to time a shot, so I was expecting that, honestly.",
+      "text_blocks": [],
+      "start_seconds": 298,
+      "end_seconds": 321,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Evan Mobley on Greg Porter's rim protection: People do not really think he is athletic but he is really athletic and knows how to time a shot.",
+      "team": "Cleveland Cavaliers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Greg Porter"
+        ],
+        "teams": [
+          "CLE"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Evan Mobley comments on the shot-blocking ability and athleticism of his teammate Greg Porter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "izf-3F3BWY0",
+  "url": "https://www.youtube.com/watch?v=izf-3F3BWY0",
+  "channel_team": "Cleveland Cavaliers",
+  "published": "2026-12-22T03:25:04Z",
+  "duration_seconds": 324,
+  "processed_at": "2026-12-22T03:53:26Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}
