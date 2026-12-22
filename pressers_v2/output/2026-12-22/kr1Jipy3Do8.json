@@ -1,0 +1,184 @@
+{
+  "video_title": "Ousmane Dieng Postgame Media Availability | 12.21.26",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Ousmane Dieng"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ousmane Dieng",
+      "speakers": [
+        "Unidentified reporter",
+        "Ousmane Dieng"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Ousmane Dieng on his role and impact off the bench",
+      "names_mentioned": [],
+      "excerpt": "just trying to make the right play, move the ball, move the ball early, when they shifting",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Who's 12 points off the bench for you here tonight? How have you tried to impact games when you've come into them this season?"
+        },
+        {
+          "speaker": "Ousmane Dieng",
+          "text": "Just trying to make the right play, move the ball, move the ball early, when they shifting, go to the rim. If they're not, just making the right plays."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 20,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ousmane Dieng on his approach off the bench: Just trying to make the right play, move the ball early, and go to the rim when the defense shifts.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ousmane Dieng explains his approach to contributing off the bench by focusing on ball movement and making the right plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ousmane Dieng",
+      "speakers": [
+        "Unidentified speaker",
+        "Ousmane Dieng"
+      ],
+      "timestamp": "00:18",
+      "summary_phrase": "Ousmane Dieng on defending top players and coach's trust",
+      "names_mentioned": [],
+      "excerpt": "I take on the challenge. Since last year I got multiple like great guys in the league",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Coach talked about how he's intentionally put you on some of the top guys offensively for opposing teams. How much pride do you take in the opportunity to defend the best guys in the NBA and what does it mean to you to have that level of support from your head coach?"
+        },
+        {
+          "speaker": "Ousmane Dieng",
+          "text": "It's great. It's great. I take on the challenge. Since last year I got multiple like great guys in the league, so I take on the challenge and I'm trying to do my best every night."
+        }
+      ],
+      "start_seconds": 18,
+      "end_seconds": 52,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ousmane Dieng on taking on the challenge of guarding the best players in the NBA: It is great. I take on the challenge and I am trying to do my best every night.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ousmane Dieng discusses the pride he takes in defending top opposing players and the trust shown by his head coach.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ousmane Dieng",
+      "speakers": [
+        "Unidentified reporter",
+        "Ousmane Dieng"
+      ],
+      "timestamp": "00:42",
+      "summary_phrase": "Ousmane Dieng on fourth quarter execution and team effort",
+      "names_mentioned": [],
+      "excerpt": "I think we had to make some stop end of the fourth and I think we didn't score",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "What went wrong in the fourth quarter for them to pull away tonight?"
+        },
+        {
+          "speaker": "Ousmane Dieng",
+          "text": "I think we had to make some stop end of the fourth and I think we didn't score for like three minutes. So we got to probably be better on the execution and some stuff like that. But I think everybody fought and played together tonight. Wasn't enough, like we got to keep doing that in the fourth quarter in the crunch time."
+        }
+      ],
+      "start_seconds": 42,
+      "end_seconds": 71,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ousmane Dieng on the fourth quarter struggles: We did not score for like three minutes. We have to be better on the execution in the crunch time.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ousmane Dieng reflects on the team's fourth-quarter struggles and the need for better execution during crunch time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ousmane Dieng",
+      "speakers": [
+        "Unidentified speaker",
+        "Ousmane Dieng"
+      ],
+      "timestamp": "01:10",
+      "summary_phrase": "Ousmane Dieng on team competitiveness and process during losing streak",
+      "names_mentioned": [],
+      "excerpt": "games like that where everybody compete, everybody play together, everybody like play hard, those game even though",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "I know you guys don't like losing. I know it's been eight in a row for this group, but when you talk about the process for this team, what has encouraged you about the way that you guys have competed the last couple of games and really all season?"
+        },
+        {
+          "speaker": "Ousmane Dieng",
+          "text": "Games like that where everybody compete, everybody play together, everybody like play hard, those game even though we lose, those game are on the right path. Some of them were bad, like we were just getting blown out and the energy wasn't there. So if we can get every like every time like play like that, we going to get some win for sure."
+        }
+      ],
+      "start_seconds": 70,
+      "end_seconds": 111,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ousmane Dieng on the team's eight game losing streak: If we can play like that every time, we are going to get some wins for sure.",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Ousmane Dieng discusses the team's competitive spirit and process despite their current eight-game losing streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "kr1Jipy3Do8",
+  "url": "https://www.youtube.com/watch?v=kr1Jipy3Do8",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-22T04:30:46Z",
+  "duration_seconds": 111,
+  "processed_at": "2026-12-22T04:45:27Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

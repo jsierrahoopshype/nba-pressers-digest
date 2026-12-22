@@ -1,0 +1,106 @@
+{
+  "video_title": "Tuomas Iisalo Press Conference | Grizzlies vs. Pelicans",
+  "speakers_seen": [
+    "Tuomas Iisalo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "00:00",
+      "summary_phrase": "Tuomas Iisalo on the importance of team depth and spark",
+      "names_mentioned": [],
+      "excerpt": "having Boos, having all Max tonight in the lineup really gave us a spark",
+      "quote": "Yeah, that was we felt like the key going into this game. We had a really tough game last night and we've been on a tough stretch right here and guys are giving it everything they have and we felt like having Boos, having all Max tonight in the lineup really gave us a spark and it's how we started the game really well and had some tough moments but in the end found a way and that's the biggest thing.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Tuomas Iisalo credits the return of Boos and Max to the lineup for providing the spark needed to secure a win after a tough stretch of games.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo discusses the impact of player availability on the team's performance following a recent game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "00:28",
+      "summary_phrase": "Tuomas Iisalo on maintaining defensive consistency and team identity",
+      "names_mentioned": [],
+      "excerpt": "as soon as we take it for granted, we know we have the ability to do it",
+      "quote": "It's a characteristic as long as we do it. So, it's something that as soon as we take it for granted, we know we have the ability to do it, but as soon as we take it for granted, it will disappear. And that's something that you have to prove yourself every sub, every game, every week at a time. And we can't rely on something that we have done, but it gives us that confidence as a group that we're able to do it.",
+      "text_blocks": [],
+      "start_seconds": 28,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo on the team defensive identity: We cannot take it for granted. It is something you have to prove every sub and every game.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo explains the importance of maintaining defensive consistency and not taking the team's identity for granted.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tuomas Iisalo",
+      "timestamp": "01:17",
+      "summary_phrase": "Tuomas Iisalo on reducing turnovers and improving offensive efficiency",
+      "names_mentioned": [],
+      "excerpt": "we're giving up one fourth of our possessions to the other guy and enabling them",
+      "quote": "I still feel like we can improve that. We keep turning the ball over. Today 24 turnovers, almost 24% turnover rate. So, we're giving up one fourth of our possessions to the other guy and enabling them to score transition points. So, we got to do better on also on the offensive end to help our defense.",
+      "text_blocks": [],
+      "start_seconds": 77,
+      "end_seconds": 99,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Tuomas Iisalo is not happy with the ball security after committing 24 turnovers today. He says we have to do better on the offensive end to help our defense.",
+      "team": "Memphis Grizzlies",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Tuomas Iisalo addresses the team's high turnover rate and its negative impact on their offensive and defensive efficiency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "JgQ-sT-TLfI",
+  "url": "https://www.youtube.com/watch?v=JgQ-sT-TLfI",
+  "channel_team": "Memphis Grizzlies",
+  "published": "2026-12-22T04:01:38Z",
+  "duration_seconds": 100,
+  "processed_at": "2026-12-22T04:45:41Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

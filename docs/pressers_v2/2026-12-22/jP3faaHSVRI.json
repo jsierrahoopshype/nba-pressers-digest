@@ -1,0 +1,147 @@
+{
+  "video_title": "LIVE: Pelicans vs. Grizzlies Postgame Interviews 12/21/2026",
+  "speakers_seen": [
+    "Jamahl Mosley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "13:28",
+      "summary_phrase": "Jamahl Mosley praises Pelicans' defensive effort despite offensive struggles",
+      "names_mentioned": [],
+      "excerpt": "the effort and energy defensively was there. Coming up with 24 steals for 29 points",
+      "quote": "The effort and energy defensively was there. Coming up with 24 steals for 29 points, I thought that was excellent on our guys' part. Again, shots did not fall whatsoever. And the great part of it is that we didn't hang our heads and let it impact our defense, and that's a step in the right direction, absolutely.",
+      "text_blocks": [],
+      "start_seconds": 808,
+      "end_seconds": 830,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley liked the defensive energy from the Pelicans despite the shooting struggles tonight. He noted the team forced 24 steals and did not let the missed shots impact their effort on the other end.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley reflects on the team's defensive performance and shooting struggles following the game against the Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "14:30",
+      "summary_phrase": "Jamahl Mosley discusses Zion Williamson's playmaking and lack of free throw calls",
+      "names_mentioned": [
+        "Zion"
+      ],
+      "excerpt": "he should have had about 10 hockey assists because he was making all the right plays",
+      "quote": "I went back and watched it just now, and he should have had about 10 hockey assists because he was making all the right plays. He caught it at the elbow, three people are on him. He caught it on the block, two people are on him. He caught it on the post, they loaded up and flooded him. We got down hill a couple times, bumped him, didn't get the call. The calls he's not getting becomes a little bit infuriating because he was trying to attack and get downhill.",
+      "text_blocks": [],
+      "start_seconds": 870,
+      "end_seconds": 905,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 7,
+      "social_post": "Jamahl Mosley says it is infuriating that Zion Williamson is not getting calls when he attacks the rim. He noted Zion was making the right plays all night despite being swarmed by multiple defenders.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley discusses Zion Williamson's playmaking ability and expresses frustration regarding the lack of foul calls he received.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "15:25",
+      "summary_phrase": "Jamahl Mosley emphasizes maintaining process and intensity despite tough losses",
+      "names_mentioned": [],
+      "excerpt": "the process of doing the right thing throughout the game. That's what you have to do",
+      "quote": "The fight that we have to have, the intensity you have to play with, the pain of losing, but the process of doing the right thing throughout the game. That's what you have to do. Knowing that shots didn't fall, you defended the right way with intensity, with focus, with a level of togetherness, and you can't allow the offense to impact your defense.",
+      "text_blocks": [],
+      "start_seconds": 925,
+      "end_seconds": 950,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley on the team mindset after a tough loss: You have to feel the pain of losing but keep the process of doing the right thing throughout the game.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Head coach Jamahl Mosley discusses the importance of maintaining defensive intensity and team focus despite offensive difficulties.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jamahl Mosley",
+      "timestamp": "16:04",
+      "summary_phrase": "Jamahl Mosley explains decision to keep starters in during comeback attempt",
+      "names_mentioned": [
+        "Jeremiah",
+        "Siddiki",
+        "Z"
+      ],
+      "excerpt": "there was momentum, and you don't want to break up the momentum in those runs",
+      "quote": "There was momentum, and you don't want to break up the momentum in those runs. I think Jeremiah came up with a big steal that one time, and then Siddiki and he had got another steal, and so there was a lot of momentum going there. You want to space the floor the right way, and the gravity that Z has in so many ways, you want to put space and shooting around him to be able to find him.",
+      "text_blocks": [],
+      "start_seconds": 964,
+      "end_seconds": 995,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jamahl Mosley explains why he kept his starters in during the comeback attempt: You do not want to break up the momentum when the team is finding steals and creating gravity around Zion Williamson.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jeremiah Robinson-Earl",
+          "Siddiki",
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Head coach Jamahl Mosley explains his decision to keep his starters on the floor during a late-game comeback attempt.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "jP3faaHSVRI",
+  "url": "https://www.youtube.com/watch?v=jP3faaHSVRI",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-22T03:59:13Z",
+  "duration_seconds": 1147,
+  "processed_at": "2026-12-22T04:45:54Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

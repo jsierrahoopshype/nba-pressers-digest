@@ -1,0 +1,166 @@
+{
+  "video_title": "Giannis Antetokounmpo Postgame Interview - Heat vs. Bulls | 12/21/2026",
+  "speakers_seen": [
+    "Giannis Antetokounmpo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "00:00",
+      "summary_phrase": "Giannis on maintaining a positive mindset during close games",
+      "names_mentioned": [],
+      "excerpt": "I'm just trying to keep them, you know, staying the positive.",
+      "quote": "We won 13 at home. I'm just trying to keep them, you know, staying the positive. At the end of the day, we were up 18 I think at one point or like 17, 18. We got to do a better job just keeping that lead and taking the game at that point. But Chicago, as we all know, they're a very, very dangerous team. They've beat many good teams. They're always aggressive, they play for 48 minutes. But at the end of the day, you just got to stay in the positive, which is we won the game.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Giannis Antetokounmpo on blowing an 18 point lead against Chicago: We got to do a better job just keeping that lead and taking the game at that point.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo discusses the team's performance and maintaining a positive mindset after a close home victory against the Chicago Bulls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "02:15",
+      "summary_phrase": "Giannis on the team's late-game defensive switching issues",
+      "names_mentioned": [],
+      "excerpt": "You got to communicate early. You got to be a little bit more physical at the point.",
+      "quote": "We got to communicate early. You got to be a little bit more physical at the point of the screen. But that's pretty much it. There's going to be times that you have glitches, there's going to be times that we got on the ball might be extra competitive and try to fight over the screen. And then at that point you just got to read what you got in front of you. But the most important thing is be physical. Be physical at the point of the screen and be communicate early, whatever direction the screen is.",
+      "text_blocks": [],
+      "start_seconds": 135,
+      "end_seconds": 173,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Giannis on defensive lapses: We got to communicate early and be a little bit more physical at the point of the screen.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo explains the defensive adjustments needed to improve communication and physicality when defending screens.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "06:03",
+      "summary_phrase": "Giannis on the impact of the starting unit's physicality",
+      "names_mentioned": [],
+      "excerpt": "He's a special player for us. He's pushing us to be better.",
+      "quote": "Physicallity. His voice is very, very important. Defensively, he's disruptive. Spacing, cutting off-ball cutting, playmaking. He's able to get in the paint and make the right pass. He's an extra competitive guy, super, super competitive guy. So when you bring a guy like that, you just push the starting lineup to another level. And sometimes when he missed like two or three games, you feel it. You feel that energy, you feel that juice. But he's a special player for us. He's pushing us to be better.",
+      "text_blocks": [],
+      "start_seconds": 363,
+      "end_seconds": 396,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Giannis on the impact of his teammate: When he misses games you feel it. You feel that energy, you feel that juice. He is a special player for us.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Giannis Antetokounmpo praises the impact and energy of a specific teammate on the starting lineup's performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "07:22",
+      "summary_phrase": "Giannis on balancing aggressive play with foul trouble",
+      "names_mentioned": [],
+      "excerpt": "It takes a little bit away from your aggressiveness when you're in foul trouble.",
+      "quote": "It takes a little bit away from your aggressiveness when you're in foul trouble. You're not as physical as you want to be. You're kind of second-guessing every single thing. But at the end of the day, you just got to keep on finding ways. Just find ways. And that's what I've done my whole career. There's going to be days that it's easier than others. There's going to be days that I get in foul trouble, it's going to be harder. And you know, the other team will be physical, whatever, pushing me off my spot. But I just always find a way. Always worrying about solution instead of feeling bad about myself that I'm in foul trouble.",
+      "text_blocks": [],
+      "start_seconds": 442,
+      "end_seconds": 488,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Giannis on playing through foul trouble: It takes a little bit away from your aggressiveness. You are kind of second guessing every single thing but you just got to keep on finding ways.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo reflects on how managing foul trouble affects his aggressive style of play during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "09:35",
+      "summary_phrase": "Giannis on the competitive nature of his teammate",
+      "names_mentioned": [],
+      "excerpt": "He's all about winning. He's all about winning.",
+      "quote": "I love playing with Mr. 3000. He's awesome. Man, he's all about winning. He's all about winning. And you can feel it like at points of the game when we need him, he's always showing up. And that's because he's won so many times in the past. And just be able to see, I was thinking about yesterday that we just kind of get used to it. He comes off a screen and he's like three, three feet behind the three-point line and he just raises up and he makes it, and we just like, we are numb to it.",
+      "text_blocks": [],
+      "start_seconds": 575,
+      "end_seconds": 613,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 7,
+      "social_post": "Giannis on his teammate: We are numb to it. He comes off a screen three feet behind the three point line and he just raises up and makes it.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Giannis Antetokounmpo discusses the winning mentality and shooting ability of a teammate he refers to as Mr. 3000.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "i04AmLf4RoE",
+  "url": "https://www.youtube.com/watch?v=i04AmLf4RoE",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-22T04:33:16Z",
+  "duration_seconds": 642,
+  "processed_at": "2026-12-22T04:45:33Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

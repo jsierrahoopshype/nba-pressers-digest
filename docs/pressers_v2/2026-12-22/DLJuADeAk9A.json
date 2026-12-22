@@ -1,0 +1,149 @@
+{
+  "video_title": "Giannis Antetokounmpo Talks Miami Heat Win v Bulls, Klay Thompson 3,000 Threes, Pelle Larsson Impact",
+  "speakers_seen": [
+    "Giannis Antetokounmpo"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "02:44",
+      "summary_phrase": "Giannis on the need for early communication on defensive switches",
+      "names_mentioned": [],
+      "excerpt": "you got to communicate early. You got to be a little bit more physical at the point",
+      "quote": "You got to communicate early. You got to be a little bit more physical at the point of the screen. There is going to be times that you are going to have glitches. There is going to be times that the guy on the ball might be extra competitive and try to fight over the screen. Then at that point you just got to read what you got in front of you.",
+      "text_blocks": [],
+      "start_seconds": 164,
+      "end_seconds": 192,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Giannis Antetokounmpo on the Heat defensive scheme: You have to communicate early and be more physical at the point of the screen. There are going to be glitches but you have to read what is in front of you.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo explains the importance of early communication and physicality when defending screens.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "06:14",
+      "summary_phrase": "Giannis on the impact of Pelle Larsson on the starting lineup",
+      "names_mentioned": [
+        "Pelle Larsson"
+      ],
+      "excerpt": "Pelle is a special player for us. He has been playing very, very good",
+      "quote": "Pelle is a special player for us. As I said, he has been playing very, very good and he has been pushing us to be better. Sometimes when he missed like two or three games, you feel it. You feel that energy, you feel that juice that kind of is missing. But at times I feel like guys from the bench, MarJon, Andre, whoever has taken the step up, they have done a great job bringing that energy. But Pelle is a special player for us.",
+      "text_blocks": [],
+      "start_seconds": 374,
+      "end_seconds": 407,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Giannis Antetokounmpo calls Pelle Larsson a special player for the Heat. He says when Larsson is out you can feel the energy and juice missing from the lineup.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Pelle Larsson",
+          "MarJon Beauchamp",
+          "Andre Jackson Jr."
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Giannis Antetokounmpo discusses the energy and impact Pelle Larsson brings to the team when he is in the lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "07:35",
+      "summary_phrase": "Giannis on maintaining aggression while managing foul trouble",
+      "names_mentioned": [],
+      "excerpt": "it takes a little bit away from your aggressiveness when you are in foul trouble",
+      "quote": "It takes a little bit away from your aggressiveness when you are in foul trouble. You cannot be as physical as you want to be. You are second-guessing every single thing. But at the end of the day you just got to keep on finding ways. Just find ways. There is going to be days that it's easier than others. There is going to be days that I get in foul trouble and it's going to be harder, and people double-team me, people being physical, whatever, push me off my spot. But I just always find a way. Always worrying about solution instead of me feeling bad about myself that I am in foul trouble.",
+      "text_blocks": [],
+      "start_seconds": 455,
+      "end_seconds": 499,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Giannis Antetokounmpo on playing through foul trouble: It takes away from your aggressiveness and you start second guessing everything but you have to keep finding ways to be a solution instead of feeling bad about yourself.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [],
+        "context": "Giannis Antetokounmpo describes how he manages his aggressiveness and mindset when dealing with foul trouble during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Giannis Antetokounmpo",
+      "timestamp": "09:47",
+      "summary_phrase": "Giannis on Klay Thompson's winning mentality and impact",
+      "names_mentioned": [
+        "Klay Thompson"
+      ],
+      "excerpt": "I love playing with Mr. 3000. He is all about winning. He is all about winning",
+      "quote": "I love playing with Mr. 3000. He is awesome. Man, he is all about winning. He is all about winning, man, and you can feel it. Like at points of the game when we need him, he is always showing up, and that comes because he has won so many times in the past. And just be able to see, I was thinking about it yesterday, that we just kind of get used to it. He comes off a screen and he is like three feet behind the three-point line, he just raise up and he makes it, and we are just like, we are numb to it.",
+      "text_blocks": [],
+      "start_seconds": 587,
+      "end_seconds": 629,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Giannis Antetokounmpo on playing with Klay Thompson: I love playing with Mr 3000. He is all about winning and you can feel it. He hits shots from three feet behind the line and we are just numb to it.",
+      "team": "Miami Heat",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Klay Thompson"
+        ],
+        "teams": [
+          "MIA"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Giannis Antetokounmpo praises Klay Thompson for his winning mentality and his ability to make difficult shots.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: talks",
+  "format": "ytq-1",
+  "video_id": "DLJuADeAk9A",
+  "url": "https://www.youtube.com/watch?v=DLJuADeAk9A",
+  "channel_team": "Miami Heat",
+  "published": "2026-12-22T04:41:49Z",
+  "duration_seconds": 666,
+  "processed_at": "2026-12-22T04:45:17Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

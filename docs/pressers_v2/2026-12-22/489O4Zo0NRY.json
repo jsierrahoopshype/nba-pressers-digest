@@ -1,0 +1,145 @@
+{
+  "video_title": "Taylor Jenkins Postgame Press Conference | 12.21.26",
+  "speakers_seen": [
+    "Taylor Jenkins"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:08",
+      "summary_phrase": "Taylor Jenkins praises Taylor Usman's playmaking and poise",
+      "names_mentioned": [
+        "Taylor Usman"
+      ],
+      "excerpt": "Usman was great for us tonight, playmaking, playing with poise, some downhill finishing.",
+      "quote": "Usman was great for us tonight, playmaking, playing with poise, some downhill finishing. Obviously, wasn't able to get the three-ball to go, I think as a team we couldn't, but he was playing with great force. I thought he just had great command when the ball was in his hands tonight. So very happy and proud of him because I know he's been trying to get back into that rhythm in the last couple of games, but this was a really good performance from Usman tonight.",
+      "verbatim_original_language": "",
+      "start_seconds": 8,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Taylor Jenkins praised Taylor Usman for his playmaking and poise tonight saying he played with great force despite the team struggling to hit from three point range",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Taylor Usman"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Head coach Taylor Jenkins discusses Taylor Usman's performance and playmaking during his postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "00:39",
+      "summary_phrase": "Taylor Jenkins on the team's second-quarter resilience",
+      "names_mentioned": [],
+      "excerpt": "We've kind of found the recipe there in the first half, had a great second quarter.",
+      "quote": "It was awesome. I think we've kind of found the recipe there in the first half, had a great second quarter, back and forth, third quarter, had a lead going into the fourth. We just displayed great resilience. We understood what we needed to do on the defensive side, offensive side. Offensively, they were in man, they were in zone, I thought we appropriately attacked both. Defensively, we were guarding the paint pretty well.",
+      "verbatim_original_language": "",
+      "start_seconds": 39,
+      "end_seconds": 67,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins felt the team found the right recipe in the first half and displayed great resilience in how they attacked both man and zone defenses",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins reflects on the team's resilience and execution during the second quarter of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:01",
+      "summary_phrase": "Taylor Jenkins evaluates the defensive performance against key players",
+      "names_mentioned": [
+        "Brian",
+        "Castle"
+      ],
+      "excerpt": "Brian got going there from the three-point line early in the game, second half, Castle gets going.",
+      "quote": "Defensively, we were guarding the paint pretty well. Brian got going there from the three-point line early in the game, second half, Castle gets going. Obviously, they've got a lot of weapons there on the offensive side, but fourth quarter is kind of broke open. We had some winning play opportunities and we just didn't make them.",
+      "verbatim_original_language": "",
+      "start_seconds": 61,
+      "end_seconds": 83,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins on the defensive effort against Brian and Castle saying the team had winning play opportunities in the fourth quarter but simply did not make them",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Brian",
+          "Castle"
+        ],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins evaluates the team's defensive performance and their inability to stop key opposing players in the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Taylor Jenkins",
+      "timestamp": "01:30",
+      "summary_phrase": "Taylor Jenkins on team focus and ball movement",
+      "names_mentioned": [],
+      "excerpt": "Can we get that ball movement? We had some open shots, we shot 26% from the three-point line.",
+      "quote": "Regardless of who we're playing, just can we get that ball movement? We had some open shots, we shot 26% from the three-point line. I thought we had a lot of great looks. I thought the ball movement was pretty good for the majority of the night. Defensive intensity has got to be there, they definitely hurt us on the boards, 21 offensive second-chance points, excuse me. So can we control the paint a little bit better? Can we execute our game plan a little bit better? Can we rebound a little bit better on the defensive side?",
+      "verbatim_original_language": "",
+      "start_seconds": 90,
+      "end_seconds": 128,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Taylor Jenkins noted the team shot 26 percent from three tonight and emphasized the need to improve defensive rebounding after giving up 21 second chance points",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Taylor Jenkins discusses the need for improved ball movement, defensive intensity, and rebounding following the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "489O4Zo0NRY",
+  "url": "https://www.youtube.com/watch?v=489O4Zo0NRY",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-22T04:22:03Z",
+  "duration_seconds": 134,
+  "processed_at": "2026-12-22T04:45:37Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

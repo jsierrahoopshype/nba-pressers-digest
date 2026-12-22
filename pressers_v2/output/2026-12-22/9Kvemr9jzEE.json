@@ -1,0 +1,137 @@
+{
+  "video_title": "AJ Green Postgame Media Availability | 12.21.26",
+  "speakers_seen": [
+    "AJ Green"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "AJ Green",
+      "timestamp": "00:12",
+      "summary_phrase": "AJ Green on his shooting performance and team trust",
+      "names_mentioned": [
+        "Giannis Antetokounmpo"
+      ],
+      "excerpt": "people trusting in me and wanting me to to shoot it and let it fly",
+      "quote": "That's just the result of having great teammates, having opportunities to compete and play, and people trusting in me and wanting me to to shoot it and let it fly and shoot it with confidence. So, me making the shots is only half the battle. It's all my teammates and coaches that put me in that position to to do something like that.",
+      "verbatim_original_language": "",
+      "start_seconds": 12,
+      "end_seconds": 36,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "AJ Green credits his teammates and coaches for his shooting performance saying making the shots is only half the battle and that it is all about the trust they put in him to let it fly",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "AJ Green discusses how his teammates and coaches contribute to his shooting confidence during his postgame media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "AJ Green",
+      "timestamp": "00:36",
+      "summary_phrase": "AJ Green on the team's offensive flow and ball movement",
+      "names_mentioned": [],
+      "excerpt": "when we get the ball moving, multiple actions, you know, get it to the corner",
+      "quote": "I mean, I think you could feel it, you could see it. When we get the ball moving, multiple actions, you know, get it to the corner, play uphill, touch the paint, kick out, like there's going to be shots. Play fast with in transition and so those shots are just a result of us playing together and playing with pace and like authority on offense.",
+      "verbatim_original_language": "",
+      "start_seconds": 36,
+      "end_seconds": 61,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "AJ Green on the Bucks offensive flow saying when they play with pace and authority on offense the shots are just a result of playing together",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "AJ Green explains the importance of ball movement and pace in the team's offensive success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "AJ Green",
+      "timestamp": "01:12",
+      "summary_phrase": "AJ Green on maintaining preparation despite starting role changes",
+      "names_mentioned": [],
+      "excerpt": "preparation is still the same, approach is still the same, regardless if I'm starting",
+      "quote": "No, I would say it doesn't change at all. Preparation is still the same, approach is still the same, regardless if I'm starting or coming off the bench. I'm trying to leave all I got on the floor, compete, play the right way, play for my teammates, and just trust the result. Good things will happen.",
+      "verbatim_original_language": "",
+      "start_seconds": 72,
+      "end_seconds": 94,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "AJ Green says his preparation remains the same regardless of whether he is starting or coming off the bench for the Bucks",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "AJ Green describes his approach to preparation regardless of whether he is in the starting lineup or coming off the bench.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "AJ Green",
+      "timestamp": "01:38",
+      "summary_phrase": "AJ Green on the team's resilience during losing streak",
+      "names_mentioned": [],
+      "excerpt": "we got to continue the process of learning from, you know, those stretches of the game",
+      "quote": "I think the past couple games we've had great fight, at times to respond, to to get ourselves back in the game, to have opportunities to to win. You know, we fall in short, but we got to continue the process of learning from, you know, those stretches of the game where it's maybe a one possession game and now it's stretched out where we're down eight, ten. How can we get it right back and put ourselves in opportunities to win these games?",
+      "verbatim_original_language": "",
+      "start_seconds": 98,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "AJ Green on the Bucks recent struggles saying the team needs to learn how to manage those stretches where a one possession game turns into a double digit deficit",
+      "team": "Milwaukee Bucks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "MIL"
+        ],
+        "topics": [],
+        "context": "AJ Green reflects on the team's recent performance and the need to improve during critical stretches of games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "9Kvemr9jzEE",
+  "url": "https://www.youtube.com/watch?v=9Kvemr9jzEE",
+  "channel_team": "Milwaukee Bucks",
+  "published": "2026-12-22T04:30:36Z",
+  "duration_seconds": 135,
+  "processed_at": "2026-12-22T04:45:35Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

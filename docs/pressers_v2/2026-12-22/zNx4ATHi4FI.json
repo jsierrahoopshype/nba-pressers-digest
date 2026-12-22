@@ -1,0 +1,196 @@
+{
+  "video_title": "Mitch Johnson on Spurs Creating Advantages When Executing Plays",
+  "speakers_seen": [
+    "Mitch Johnson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mitch Johnson",
+      "timestamp": "00:00",
+      "summary_phrase": "Mitch Johnson on Steph and Dylan's fourth quarter composure",
+      "names_mentioned": [
+        "Steph",
+        "Dylan"
+      ],
+      "excerpt": "It's amazing when you're as talented as they are, then they end up scoring all the points.",
+      "quote": "They picked up their defense and I thought they made the early pass and it's amazing when you're as talented as they are, then they end up scoring all the points. But that's just part of the growth and maturity. They're going to be able to get to their spots, points, shots, almost at any time and we got a few guys like that. And so at times it can feel a little backwards or like an oxymoron to think that you should pass to then get the ball back, but those guys create so much gravity and are able to get into the paint so much and teams are trying to prevent that or show crowds to that, so when they pass the basketball, their teammates as well as themselves usually are recipients of pretty good advantages or opportunities.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on the growth of his young stars learning to pass to create advantages: It can feel like an oxymoron to pass to then get the ball back, but those guys create so much gravity and are able to get into the paint.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephon Castle",
+          "Dylan Windler"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Mitch Johnson discusses the composure and offensive growth of Stephon Castle and Dylan Windler during the fourth quarter.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mitch Johnson",
+      "timestamp": "01:07",
+      "summary_phrase": "Mitch Johnson on Victor Wembanyama's gravity and team spacing",
+      "names_mentioned": [
+        "Victor"
+      ],
+      "excerpt": "A screen by Victor doesn't look like a screen by Luka or Terrance.",
+      "quote": "It's just a different look and so it's just one of the layers of these non-Victor minutes that everybody kind of looks at, which is very logical, so I'm not being sarcastic, but a screen by Victor doesn't look like a screen by Luka or Terrance, even when those guys set a great screen. So then the pictures and the recognition and the processing of those advantages even when they're created still are different options and reads and I just think that they're continuing to get better at that, we're coaching it better and time helps because now they're seeing some of those pictures over time and hopefully they're feeling some of those plays when it may look different than when Victor is out there who sets the most screens for them.",
+      "text_blocks": [],
+      "start_seconds": 67,
+      "end_seconds": 118,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson explains the challenge of non-Victor minutes: A screen by Victor does not look like a screen by Luka or Terrance. The pictures and the recognition of those advantages are different options and reads.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Victor Wembanyama",
+          "Luka Samanic",
+          "Terrance Shannon Jr."
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson explains how the team adjusts their offensive reads and spacing when Victor Wembanyama is off the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mitch Johnson",
+      "timestamp": "02:20",
+      "summary_phrase": "Mitch Johnson on using Jeremy Sochan in the fourth quarter",
+      "names_mentioned": [
+        "Jeremy Sochan",
+        "Mike"
+      ],
+      "excerpt": "We were just trying to play everybody to be honest was part of the decision.",
+      "quote": "We were just trying to play everybody to be honest was part of the decision and not overplay certain guys and I thought Jeremy Sochan played a really physical brand of basketball all night and we want to put him in there to set some screens and I thought he dominated for a stretch of the game just by setting screens and again, as Mike and I were just referring to, getting Dylan and Steph advantages where he was clearing the defender on the basketball out and then those guys have space whether that's to make plays for themselves or their teammates, but it puts a defender who's guarding the screener in a tough spot.",
+      "text_blocks": [],
+      "start_seconds": 140,
+      "end_seconds": 184,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on Jeremy Sochan's impact: I thought Jeremy played a really physical brand of basketball all night. He dominated for a stretch of the game just by setting screens and clearing the defender.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Jeremy Sochan",
+          "Dylan Windler",
+          "Stephon Castle"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson explains his decision to use Jeremy Sochan in the fourth quarter to set screens for Stephon Castle and Dylan Windler.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mitch Johnson",
+      "timestamp": "03:37",
+      "summary_phrase": "Mitch Johnson on Carter's performance and defensive challenges",
+      "names_mentioned": [
+        "Carter",
+        "Steph",
+        "Dylan"
+      ],
+      "excerpt": "I wasn't super pleased with Steph and Dylan's defense of consistency in the first half.",
+      "quote": "In all honesty, I felt for him a little bit just because he had three fouls in the second quarter and I'm not usually one that's super conservative about that, but just with the availability tonight and the way that he was guarding and to be frank, I wasn't super pleased with Steph and Dylan's defense of consistency in the first half and so that put even more pressure in my mind in terms of making sure that I didn't over-run Carter or expose him to a potential foul. And so even his fourth foul in the third quarter, that's why he didn't play as many minutes more than anything. He was phenomenal, he was dominant in the first quarter in a variety of ways, he had deflections, he was turning guys, his level of resistance and making them operate outside of their comfortable area that they wanted to execute in was phenomenal.",
+      "text_blocks": [],
+      "start_seconds": 217,
+      "end_seconds": 276,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on why Carter's minutes were limited: I wasn't super pleased with Steph and Dylan's defensive consistency in the first half, so that put pressure on me to make sure I did not over-run Carter or expose him to a potential foul.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Carter"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mitch Johnson explains why he limited Carter's minutes due to foul trouble and defensive concerns regarding other players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mitch Johnson",
+      "timestamp": "04:50",
+      "summary_phrase": "Mitch Johnson on coaching Carter to play without fouling",
+      "names_mentioned": [
+        "Carter"
+      ],
+      "excerpt": "There's some very disciplined, simple straightforward things like in this spot, it's almost an absolute do this.",
+      "quote": "There's some very disciplined, simple straightforward things like in this spot, it's almost an absolute do this. Obviously the easiest one is on a shot fake, stay down or something like that. But he's kind of in the infancy stages of kind of Carter's deal too, where like faster, harder, more aggressive, more physical, we'll figure it out backwards, but we got to start somewhere and we want to start that way and so I think that's the best version of him and he's a smart kid who takes coaching very well and so we'll have to make sure we coach him and help him out, but we want him to be physical and set a tone.",
+      "text_blocks": [],
+      "start_seconds": 290,
+      "end_seconds": 335,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mitch Johnson on coaching Carter to play physical without fouling: We want him to be faster, harder, more aggressive, and more physical. We will figure it out backwards, but we have to start somewhere.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Carter"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Mitch Johnson discusses the coaching approach to help Carter play with physicality while avoiding unnecessary fouls.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "zNx4ATHi4FI",
+  "url": "https://www.youtube.com/watch?v=zNx4ATHi4FI",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-22T04:43:29Z",
+  "duration_seconds": 336,
+  "processed_at": "2026-12-22T04:45:14Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

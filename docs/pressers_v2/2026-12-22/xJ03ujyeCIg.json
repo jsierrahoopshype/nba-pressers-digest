@@ -1,0 +1,216 @@
+{
+  "video_title": "Devin Booker Postgame On-Court Interview after Suns win against Minnesota Timberwolves 119-113",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Devin Booker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Unidentified speaker",
+        "Devin Booker"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Devin Booker on the Suns' team-oriented road win",
+      "names_mentioned": [],
+      "excerpt": "This was truly a team effort tonight.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You got your guys around you. This was truly a team effort tonight. And yes, the boys are holding up 4-0, another 40-piece for you. You know, this was not easy. You guys knew it wasn't going to be, but we're starting to really see the characteristics of last year's team start to develop here, especially with yesterday's win and tonight's win."
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "Yeah, I mean, we wanted to go perfect on this road trip. It's a tough thing to do, from playing that Memphis team that plays hard, that plays physical, to come in here and a team that plays a similar way. So we just tried to match their intensity. We knew going in the fourth quarter when it was a close game, we were right where we wanted to be, and ended up coming out with a big one."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 54,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Devin Booker says the Suns are starting to see the characteristics of last year's team develop during this road trip. He credits a collective team effort for the win against Minnesota.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX",
+          "MEM",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Devin Booker discusses the team's performance and road trip success following a win against the Minnesota Timberwolves.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Unidentified speaker",
+        "Devin Booker"
+      ],
+      "timestamp": "01:03",
+      "summary_phrase": "Devin Booker on the defensive impact of Bol Bol and Drew Eubanks",
+      "names_mentioned": [
+        "Bol Bol",
+        "Drew Eubanks",
+        "Rudy Gobert"
+      ],
+      "excerpt": "They're crashing, they're getting offense, second-chance opportunities, and trying to keep Rudy off the glass too.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Devin, talk about your centers as far as Bol Bol and Drew Eubanks as far as those block shots, seven between the two. Yes, scoring wasn't there, but their presence in the middle."
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "Yeah, and they're not too concerned about scoring. They're telling me I shot the ball 29 times today. So they're crashing, they're getting offense, second-chance opportunities, and trying to keep Rudy off the glass too. And I think we did a good job of it today, and ended up coming out with a big one."
+        }
+      ],
+      "start_seconds": 63,
+      "end_seconds": 97,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Devin Booker highlights the defensive impact of Bol Bol and Drew Eubanks, noting they were not concerned about scoring but focused on crashing the glass and keeping Rudy Gobert off the boards.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bol Bol",
+          "Drew Eubanks",
+          "Rudy Gobert"
+        ],
+        "teams": [
+          "PHX",
+          "MIN"
+        ],
+        "topics": [],
+        "context": "Devin Booker praises the defensive contributions of Bol Bol and Drew Eubanks in the win against Minnesota.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Unidentified speaker",
+        "Devin Booker"
+      ],
+      "timestamp": "01:30",
+      "summary_phrase": "Devin Booker on the collective effort without Bradley Beal and Collin Gillespie",
+      "names_mentioned": [
+        "Bradley Beal",
+        "Collin Gillespie",
+        "Miles Bridges",
+        "Dejounte Murray"
+      ],
+      "excerpt": "Everything's been a collective team effort. Everybody's given a little more without Bradley, without Collin.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "Without Bradley tonight, no Collin still, what has Miles meant for you guys yesterday and then tonight comes through with 23 big points to help you out, especially there, and then Dejounte, just as he did yesterday, making some key plays there in the fourth quarter."
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "Everything's been a collective team effort. Everybody's given a little more without Bradley, without Collin, and obviously Mark not being in the whole season. So we have a tight group. We've been on this road together and we've been spending time off the court together. And it always obviously feels better after a win, but a long flight home tonight, we want to make sure we came out with a big win."
+        }
+      ],
+      "start_seconds": 90,
+      "end_seconds": 135,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "With Bradley Beal and others out, Devin Booker says the Suns are relying on a collective team effort. He notes that spending time together off the court during this road trip has helped the group stay tight.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Bradley Beal",
+          "Collin Gillespie",
+          "Mark Daigneault"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Devin Booker explains how the team is managing the absence of injured players Bradley Beal and Collin Gillespie.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Devin Booker",
+      "speakers": [
+        "Unidentified speaker",
+        "Devin Booker"
+      ],
+      "timestamp": "02:07",
+      "summary_phrase": "Devin Booker on the bench's contribution and Luke Kennard's development",
+      "names_mentioned": [
+        "Luke Kennard"
+      ],
+      "excerpt": "We've been trying to get Luke going. We were good to see a couple go through today.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "You talked about the chemistry and being together on this long road trip, but the bench and everybody, the way they've been playing. Talk about Luke coming in, who's just really on this road trip, really made a big difference."
+        },
+        {
+          "speaker": "Devin Booker",
+          "text": "Yeah, we've been trying to get Luke going. We were good to see a couple go through today. We know he's a career 40-shooter, so that's going to come around. And I think he has to get his neck right first, but we're standing behind him. So everybody's ready. It's next man up mentality. Everyone's putting in the extra time, even on the road, even with a bunch of games, everyone's still in the gym working."
+        }
+      ],
+      "start_seconds": 127,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Devin Booker on Luke Kennard finding his rhythm: We know he is a career 40 percent shooter so that is going to come around. It is next man up mentality.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Luke Kennard"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Devin Booker discusses the bench performance and Luke Kennard's recovery from a neck injury.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "xJ03ujyeCIg",
+  "url": "https://www.youtube.com/watch?v=xJ03ujyeCIg",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-22T04:43:07Z",
+  "duration_seconds": 190,
+  "processed_at": "2026-12-22T04:45:16Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}
