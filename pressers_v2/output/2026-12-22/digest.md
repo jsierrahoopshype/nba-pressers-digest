@@ -34,7 +34,17 @@ From: [“Tuff To Control The Game When We Keep Fouling.” \| Chris Finch Postg
 
 <small>[Clip it](presserclips://clip?v=Cd4PIBpGKcU&t=96&q=4) · [Send to Slack](presserclips://clip?v=Cd4PIBpGKcU&t=96&q=4&slack=1)</small>
 
-**4. Kenny Atkinson — "He asked for it. He asked for a pregame, can I guard him?" — Kenny Atkinson on James's defensive assignment on Karl-Anthony Towns** [02:52](https://www.youtube.com/watch?v=CKoAomg7H74&t=172s)
+**4. Dylan Harper — "That gym holds a lot of memories and just to have my jersey up there is special." — Dylan Harper on the emotional significance of his jersey retirement** [01:27](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=87s)
+
+Dylan Harper: "My emotions probably be everywhere. I feel like that's somewhere where I grew up at. That's someone that made me who I am. I was going there since my brother was on the freshman team and I was like eight. That gym holds a lot of memories and just to have my jersey up there is special to me and my family and that's something that I'll forever hold on to."
+
+[https://www.youtube.com/watch?v=y60TYWWSP3Q&t=87s](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=87s)
+
+From: [Dylan Harper on Spurs Team Performance Against the Bucks](https://www.youtube.com/watch?v=y60TYWWSP3Q) · *San Antonio Spurs*
+
+<small>[Clip it](presserclips://clip?v=y60TYWWSP3Q&t=87&q=3) · [Send to Slack](presserclips://clip?v=y60TYWWSP3Q&t=87&q=3&slack=1)</small>
+
+**5. Kenny Atkinson — "He asked for it. He asked for a pregame, can I guard him?" — Kenny Atkinson on James's defensive assignment on Karl-Anthony Towns** [02:52](https://www.youtube.com/watch?v=CKoAomg7H74&t=172s)
 
 Kenny Atkinson: "He asked for it. He asked for a pregame, can I guard him? And it's, you know, we saw it in New York a little bit. With **Cat**, you got to be able to pressure him, and **James** is strong enough to disrupt him with his activity and strength. But again, he was the one that asked for it. We didn't have the matchup like that in the beginning, and when a guy asks for it, especially a guy like that, **James** knows himself, knows the league, knows the player, so credit to him."
 
@@ -44,7 +54,7 @@ From: [Cavs vs Knicks \| Kenny Atkinson Post Game \| 12.21.2026](https://www.you
 
 <small>[Clip it](presserclips://clip?v=CKoAomg7H74&t=172&q=4) · [Send to Slack](presserclips://clip?v=CKoAomg7H74&t=172&q=4&slack=1)</small>
 
-**5. Giannis Antetokounmpo — "I love playing with Mr. 3000. He is all about winning. He is all about winning" — Giannis on Klay Thompson's winning mentality and impact** [09:47](https://www.youtube.com/watch?v=DLJuADeAk9A&t=587s)
+**6. Giannis Antetokounmpo — "I love playing with Mr. 3000. He is all about winning. He is all about winning" — Giannis on Klay Thompson's winning mentality and impact** [09:47](https://www.youtube.com/watch?v=DLJuADeAk9A&t=587s)
 
 Giannis Antetokounmpo: "I love playing with Mr. 3000. He is awesome. Man, he is all about winning. He is all about winning, man, and you can feel it. Like at points of the game when we need him, he is always showing up, and that comes because he has won so many times in the past. And just be able to see, I was thinking about it yesterday, that we just kind of get used to it. He comes off a screen and he is like three feet behind the three-point line, he just raise up and he makes it, and we are just like, we are numb to it."
 
@@ -52,7 +62,7 @@ Giannis Antetokounmpo: "I love playing with Mr. 3000. He is awesome. Man, he is 
 
 From: [Giannis Antetokounmpo Talks Miami Heat Win v Bulls, Klay Thompson 3,000 Threes, Pelle Larsson Impact](https://www.youtube.com/watch?v=DLJuADeAk9A) · *Miami Heat*
 
-**6. Coby White — "I knew I was playing bad and there was a lot of emotion bent up." — Coby White on his emotional reaction after hitting a big shot** [01:38](https://www.youtube.com/watch?v=9pIK0W7ssQk&t=98s)
+**7. Coby White — "I knew I was playing bad and there was a lot of emotion bent up." — Coby White on his emotional reaction after hitting a big shot** [01:38](https://www.youtube.com/watch?v=9pIK0W7ssQk&t=98s)
 
 Coby White: "I knew I was playing bad and there was a lot of emotion bent up. And that's just was kind of me letting it out. I normally don't really do that that type of stuff. I'm normally like the cool, calm, collected, but my teammates make fun of me when I do do stuff like that because they don't really see it very often. So, yeah, I think I was just letting it out. I was playing bad and I finally got some shots to go down and I felt like I wasn't helping my team like the whole first 40 minutes of the game."
 
@@ -62,7 +72,7 @@ From: [Coby White Talks About 15 Point 4th Quarter vs. 76ers \| 12/21/2026](http
 
 <small>[Clip it](presserclips://clip?v=9pIK0W7ssQk&t=98&q=2) · [Send to Slack](presserclips://clip?v=9pIK0W7ssQk&t=98&q=2&slack=1)</small>
 
-**7. Sam Merrill — "I thought our communication, physicality was really good defensively for basically all four quarters" — Sam Merrill on the Cavaliers' defensive performance against the Knicks** [00:02](https://www.youtube.com/watch?v=JcmLeX1lf8A&t=2s)
+**8. Sam Merrill — "I thought our communication, physicality was really good defensively for basically all four quarters" — Sam Merrill on the Cavaliers' defensive performance against the Knicks** [00:02](https://www.youtube.com/watch?v=JcmLeX1lf8A&t=2s)
 
 Sam Merrill: "I thought our communication, physicality was really good defensively for basically all four quarters, which has been one of our issues this year."
 
@@ -72,7 +82,7 @@ From: [Cavs vs Knicks \| Sam Merrill Post Game  \| 12.21.2026](https://www.youtu
 
 <small>[Clip it](presserclips://clip?v=JcmLeX1lf8A&t=2&q=1) · [Send to Slack](presserclips://clip?v=JcmLeX1lf8A&t=2&q=1&slack=1)</small>
 
-**8. Tobias Harris — "having guys down, guys coming in and stepping up, Carter coming in and playing his tail off" — Tobias Harris on the contributions of younger teammates** [01:50](https://www.youtube.com/watch?v=gQvHvE7AxOM&t=110s)
+**9. Tobias Harris — "having guys down, guys coming in and stepping up, Carter coming in and playing his tail off" — Tobias Harris on the contributions of younger teammates** [01:50](https://www.youtube.com/watch?v=gQvHvE7AxOM&t=110s)
 
 Tobias Harris: "It's a great one for us. I think like I said, just staying focused and really relying on our system and how we want to play basketball. At the same time, understanding that having guys down, guys coming in and stepping up, Carter coming in and playing his tail off, Carter starting the game the way that he did gave us some great energy and finishing the game the way that he did was awesome for us. Dylan being able to get out there, get off to a slow start but continue to stay with it mentally, staying locked in and focused, those are huge moments. I think as we go through this season, it's all about progression for each and every guy on this team and for us as a collective unit."
 
@@ -82,7 +92,7 @@ From: [Tobias Harris on Spurs Having the Next Man Up Mentality](https://www.yout
 
 <small>[Clip it](presserclips://clip?v=gQvHvE7AxOM&t=110&q=3) · [Send to Slack](presserclips://clip?v=gQvHvE7AxOM&t=110&q=3&slack=1)</small>
 
-**9. Evan Mobley — "It's hard when you're losing a lot, for sure. Some guys getting their heads and stuff like that." — Evan Mobley on maintaining team positivity during a losing stretch** [01:08](https://www.youtube.com/watch?v=izf-3F3BWY0&t=68s)
+**10. Evan Mobley — "It's hard when you're losing a lot, for sure. Some guys getting their heads and stuff like that." — Evan Mobley on maintaining team positivity during a losing stretch** [01:08](https://www.youtube.com/watch?v=izf-3F3BWY0&t=68s)
 
 Evan Mobley: "Everyone's been trying to stay positive. It's hard when you're losing a lot, for sure. Some guys getting their heads and stuff like that, but I think our leaders, me, **James**, **Don** and everyone is just trying to keep everyone's head up and play the right way regardless of what's going on and us losing. The main thing is just sticking together as much as we can because we're the one that are controlling it."
 
@@ -92,7 +102,7 @@ From: [Cavs vs Knicks \| Evan Mobley Post Game \| 12.21.2026](https://www.youtub
 
 <small>[Clip it](presserclips://clip?v=izf-3F3BWY0&t=68&q=3) · [Send to Slack](presserclips://clip?v=izf-3F3BWY0&t=68&q=3&slack=1)</small>
 
-**10. Ousmane Dieng — "games like that where everybody compete, everybody play together, everybody like play hard, those game even though" — Ousmane Dieng on team competitiveness and process during losing streak** [01:10](https://www.youtube.com/watch?v=kr1Jipy3Do8&t=70s)
+**11. Ousmane Dieng — "games like that where everybody compete, everybody play together, everybody like play hard, those game even though" — Ousmane Dieng on team competitiveness and process during losing streak** [01:10](https://www.youtube.com/watch?v=kr1Jipy3Do8&t=70s)
 
 **Unidentified speaker:** "I know you guys don't like losing. I know it's been eight in a row for this group, but when you talk about the process for this team, what has encouraged you about the way that you guys have competed the last couple of games and really all season?"
 
@@ -103,6 +113,18 @@ From: [Cavs vs Knicks \| Evan Mobley Post Game \| 12.21.2026](https://www.youtub
 From: [Ousmane Dieng Postgame Media Availability \| 12.21.26](https://www.youtube.com/watch?v=kr1Jipy3Do8) · *Milwaukee Bucks*
 
 <small>[Clip it](presserclips://clip?v=kr1Jipy3Do8&t=70&q=4) · [Send to Slack](presserclips://clip?v=kr1Jipy3Do8&t=70&q=4&slack=1)</small>
+
+**12. Devin Booker — "This was truly a team effort tonight." — Devin Booker on the Suns' team-oriented road win** [00:00](https://www.youtube.com/watch?v=xJ03ujyeCIg&t=0s)
+
+**Unidentified speaker:** "You got your guys around you. This was truly a team effort tonight. And yes, the boys are holding up 4-0, another 40-piece for you. You know, this was not easy. You guys knew it wasn't going to be, but we're starting to really see the characteristics of last year's team start to develop here, especially with yesterday's win and tonight's win."
+
+**Devin Booker:** "Yeah, I mean, we wanted to go perfect on this road trip. It's a tough thing to do, from playing that Memphis team that plays hard, that plays physical, to come in here and a team that plays a similar way. So we just tried to match their intensity. We knew going in the fourth quarter when it was a close game, we were right where we wanted to be, and ended up coming out with a big one."
+
+[https://www.youtube.com/watch?v=xJ03ujyeCIg&t=0s](https://www.youtube.com/watch?v=xJ03ujyeCIg&t=0s)
+
+From: [Devin Booker Postgame On-Court Interview after Suns win against Minnesota Timberwolves 119-113](https://www.youtube.com/watch?v=xJ03ujyeCIg) · *Phoenix Suns*
+
+<small>[Clip it](presserclips://clip?v=xJ03ujyeCIg&t=0&q=1) · [Send to Slack](presserclips://clip?v=xJ03ujyeCIg&t=0&q=1&slack=1)</small>
 
 ---
 
@@ -632,6 +654,64 @@ Micah Nori: "I thought **Hansen** was good. I'm not surprised by anything that *
 
 ---
 
+## Trendon Watford | Pelicans vs. Grizzlies Postgame Interview 12/21/26 — *New Orleans Pelicans*
+
+Source: [https://www.youtube.com/watch?v=USNP8hW6RIE](https://www.youtube.com/watch?v=USNP8hW6RIE)
+
+_Speakers identified: Trendon Watford_
+
+**1. Trendon Watford — "I feel like we took a step forward today." — Trendon Watford on Pelicans' recent struggles and team energy** [00:04](https://www.youtube.com/watch?v=USNP8hW6RIE&t=4s)
+
+Trendon Watford: "I think about a few things. Obviously, dropping a tough one to Sacramento, losing yesterday. Feeling like our energy and our spirit wasn't in the right spot. I feel like we took a step forward today, just playing the right way, sharing the ball. We didn't come up with the win, but I feel good about how we played tonight, at least holding that team to 102 points. They dropped, I think they had 145 last time they came here, so that's a step in the right direction."
+
+[https://www.youtube.com/watch?v=USNP8hW6RIE&t=4s](https://www.youtube.com/watch?v=USNP8hW6RIE&t=4s)
+
+<small>[Clip it](presserclips://clip?v=USNP8hW6RIE&t=4&q=1) · [Send to Slack](presserclips://clip?v=USNP8hW6RIE&t=4&q=1&slack=1)</small>
+
+**2. Trendon Watford — "Zion had a run, not his best night, Mike didn't have his best night, and we still got ourselves a chance." — Trendon Watford on Zion Williamson and Mike Miles Jr.'s performance** [00:46](https://www.youtube.com/watch?v=USNP8hW6RIE&t=46s)
+
+Trendon Watford: "Obviously, Zion had a run, not his best night, Mike didn't have his best night, and we still got ourselves a chance down six with about a minute and a half to go. I think we took a step in the right direction on the offensive side as far as just sharing the ball and playing together. I think Fiers did a hell of a job tonight being able to make the right pass, make the right play, attack, and I know he'll continue to get better at that."
+
+[https://www.youtube.com/watch?v=USNP8hW6RIE&t=46s](https://www.youtube.com/watch?v=USNP8hW6RIE&t=46s)
+
+<small>[Clip it](presserclips://clip?v=USNP8hW6RIE&t=46&q=2) · [Send to Slack](presserclips://clip?v=USNP8hW6RIE&t=46&q=2&slack=1)</small>
+
+**3. Trendon Watford — "It was collective. It was collective and just trying to make the right play." — Trendon Watford on collective team accountability and decision-making** [01:22](https://www.youtube.com/watch?v=USNP8hW6RIE&t=82s)
+
+Trendon Watford: "It was collective. It was collective and just trying to make the right play. Coach put the ball right there, play together, and I think after watching the film from last night's game and seeing times we did dig your shots and times we didn't where it looked ugly. I think it's just understanding that, making the right play for your teammate, make, miss, or make, we can live with that."
+
+[https://www.youtube.com/watch?v=USNP8hW6RIE&t=82s](https://www.youtube.com/watch?v=USNP8hW6RIE&t=82s)
+
+<small>[Clip it](presserclips://clip?v=USNP8hW6RIE&t=82&q=3) · [Send to Slack](presserclips://clip?v=USNP8hW6RIE&t=82&q=3&slack=1)</small>
+
+**4. Trendon Watford — "Yeah, that's what I seen tonight." — Trendon Watford on Zion Williamson's playmaking and passing ability** [01:50](https://www.youtube.com/watch?v=USNP8hW6RIE&t=110s)
+
+**Unidentified reporter:** "Even if he's not getting the shots up, he's still being a server in that sort of way. Is that what you're seeing?"
+
+**Trendon Watford:** "Yeah, that's what I seen tonight. I didn't see that in previous games, collective not just Z, but not making the right play all the time. I think tonight we did that a lot. Now we just got to make them, and I think the intent was right tonight though as far as everybody, Z, Mike, Fiers, me, myself, Siddi, I think everybody just bought in to making the right play for the most part."
+
+[https://www.youtube.com/watch?v=USNP8hW6RIE&t=110s](https://www.youtube.com/watch?v=USNP8hW6RIE&t=110s)
+
+<small>[Clip it](presserclips://clip?v=USNP8hW6RIE&t=110&q=4) · [Send to Slack](presserclips://clip?v=USNP8hW6RIE&t=110&q=4&slack=1)</small>
+
+**5. Trendon Watford — "If the next man trying to make a play for the next man, it just spreads throughout the group." — Trendon Watford on fostering accountability and team chemistry** [02:23](https://www.youtube.com/watch?v=USNP8hW6RIE&t=143s)
+
+Trendon Watford: "Just tough conversations, tough film, tough film sessions, and just understanding what we're trying to do. If the next man trying to make a play for the next man, it just spreads throughout the group. I think that obviously starts with our leader, Z, Fiers, Mike, really the first five to get it going, and then it makes it easier for the second unit to just come in, share the ball, play together, and then play fast. So, I think we took a step in the direction today."
+
+[https://www.youtube.com/watch?v=USNP8hW6RIE&t=143s](https://www.youtube.com/watch?v=USNP8hW6RIE&t=143s)
+
+<small>[Clip it](presserclips://clip?v=USNP8hW6RIE&t=143&q=5) · [Send to Slack](presserclips://clip?v=USNP8hW6RIE&t=143&q=5&slack=1)</small>
+
+**6. Trendon Watford — "We're in high spirits. Losing a lot of games that we feel like we should have won." — Trendon Watford on maintaining team morale during a difficult season** [03:07](https://www.youtube.com/watch?v=USNP8hW6RIE&t=187s)
+
+Trendon Watford: "We're in high spirits. Losing a lot of games that we feel like we should have won. I think I've seen some like we was leading going into the fourth quarter, like a lot. I think I've seen that, and I think I've seen that somewhere. Coach might have showed us that, and you know, it's just winning the game in the small margins and locking in on the details. So, we know we're going to give ourselves a chance every night. We're one of the best teams in the West, and we gave ourselves a chance down six with a minute and a half or whatever it was to go."
+
+[https://www.youtube.com/watch?v=USNP8hW6RIE&t=187s](https://www.youtube.com/watch?v=USNP8hW6RIE&t=187s)
+
+<small>[Clip it](presserclips://clip?v=USNP8hW6RIE&t=187&q=6) · [Send to Slack](presserclips://clip?v=USNP8hW6RIE&t=187&q=6&slack=1)</small>
+
+---
+
 ## Tobias Harris on Spurs Having the Next Man Up Mentality — *San Antonio Spurs*
 
 Source: [https://www.youtube.com/watch?v=gQvHvE7AxOM](https://www.youtube.com/watch?v=gQvHvE7AxOM)
@@ -677,6 +757,54 @@ Tobias Harris: "It's going to be a great matchup. I think everybody is excited f
 [https://www.youtube.com/watch?v=gQvHvE7AxOM&t=242s](https://www.youtube.com/watch?v=gQvHvE7AxOM&t=242s)
 
 <small>[Clip it](presserclips://clip?v=gQvHvE7AxOM&t=242&q=5) · [Send to Slack](presserclips://clip?v=gQvHvE7AxOM&t=242&q=5&slack=1)</small>
+
+---
+
+## Head Coach Jordan Ott Postgame Media Availability | 12-21-26 — *Phoenix Suns*
+
+Source: [https://www.youtube.com/watch?v=h-YaKgAQM9s](https://www.youtube.com/watch?v=h-YaKgAQM9s)
+
+_Speakers identified: Jordan Ott_
+
+**1. Jordan Ott — "our defense, it's building, it's forming, coming out of the hole that we dug ourselves in" — Jordan Ott on the Suns' growing defensive identity** [00:07](https://www.youtube.com/watch?v=h-YaKgAQM9s&t=7s)
+
+Jordan Ott: "Overall the road trip felt pretty reminiscent of all those wins on the trip. Our defense, it's building, it's forming, coming out of the hole that we dug ourselves in and you could just feel the resilience of the group in that fourth quarter. You're down six or seven on the road, when it feels like everyone's against you, which they are, and then make big play after big play."
+
+[https://www.youtube.com/watch?v=h-YaKgAQM9s&t=7s](https://www.youtube.com/watch?v=h-YaKgAQM9s&t=7s)
+
+<small>[Clip it](presserclips://clip?v=h-YaKgAQM9s&t=7&q=1) · [Send to Slack](presserclips://clip?v=h-YaKgAQM9s&t=7&q=1&slack=1)</small>
+
+**2. Jordan Ott — "he just takes steps, you can feel him like feeling his body as he continues" — Jordan Ott on the defensive impact of D'Anthony Baris** [00:57](https://www.youtube.com/watch?v=h-YaKgAQM9s&t=57s)
+
+Jordan Ott: "He just takes steps, you can feel him like feeling his body as he continues. We're learning to trust him, he's learning to trust us. That's hard in-season, such a massive piece in and out. Our guys are trying to speed it up as fast as possible and I think that's some of the good stuff that comes from the road."
+
+[https://www.youtube.com/watch?v=h-YaKgAQM9s&t=57s](https://www.youtube.com/watch?v=h-YaKgAQM9s&t=57s)
+
+<small>[Clip it](presserclips://clip?v=h-YaKgAQM9s&t=57&q=2) · [Send to Slack](presserclips://clip?v=h-YaKgAQM9s&t=57&q=2&slack=1)</small>
+
+**3. Jordan Ott — "Book puts so much pressure on the defense every possession" — Jordan Ott on Devin Booker's ability to handle late-game pressure** [02:19](https://www.youtube.com/watch?v=h-YaKgAQM9s&t=139s)
+
+Jordan Ott: "Book puts so much pressure on the defense every possession. The other team's trying to take him away, trying to be physical as possible. I think that's Book's ability to just play it out. Don't crack, feel the big moments. We know the ball's going to him, what do we need at that time? Is it a shot, is it ability to get to the free throw line? I thought he did a great job of playing through some tough 50-50 calls tonight."
+
+[https://www.youtube.com/watch?v=h-YaKgAQM9s&t=139s](https://www.youtube.com/watch?v=h-YaKgAQM9s&t=139s)
+
+<small>[Clip it](presserclips://clip?v=h-YaKgAQM9s&t=139&q=3) · [Send to Slack](presserclips://clip?v=h-YaKgAQM9s&t=139&q=3&slack=1)</small>
+
+**4. Jordan Ott — "he's physical, he's big, he can help us defensively, play some of those bigger wings" — Jordan Ott on Miles Bridges' versatile performance** [03:06](https://www.youtube.com/watch?v=h-YaKgAQM9s&t=186s)
+
+Jordan Ott: "He's versatile, he's all over the floor. He's physical, he's big, he can help us defensively, play some of those bigger wings like they have. And then offensively he just finds a way, finds a crack, closeouts. He hit a big three there on the wing, really good in transition. Just another versatile player that we really respect his game and his experience."
+
+[https://www.youtube.com/watch?v=h-YaKgAQM9s&t=186s](https://www.youtube.com/watch?v=h-YaKgAQM9s&t=186s)
+
+<small>[Clip it](presserclips://clip?v=h-YaKgAQM9s&t=186&q=4) · [Send to Slack](presserclips://clip?v=h-YaKgAQM9s&t=186&q=4&slack=1)</small>
+
+**5. Jordan Ott — "LaMelo is one of the best in the league at doing that" — Jordan Ott on the Suns' defensive transition execution** [03:46](https://www.youtube.com/watch?v=h-YaKgAQM9s&t=226s)
+
+Jordan Ott: "They play fast. We felt it really early coming off second night of a back-to-back. We felt it early, just their pace, even after makes, their ability to take the ball out, advance. LaMelo is one of the best in the league at doing that. We had to get back, keep the ball in front of us and just stay solid and make them shoot over us."
+
+[https://www.youtube.com/watch?v=h-YaKgAQM9s&t=226s](https://www.youtube.com/watch?v=h-YaKgAQM9s&t=226s)
+
+<small>[Clip it](presserclips://clip?v=h-YaKgAQM9s&t=226&q=5) · [Send to Slack](presserclips://clip?v=h-YaKgAQM9s&t=226&q=5&slack=1)</small>
 
 ---
 
@@ -901,6 +1029,70 @@ _Speakers identified: Unidentified speaker, Devin Booker_
 [https://www.youtube.com/watch?v=xJ03ujyeCIg&t=127s](https://www.youtube.com/watch?v=xJ03ujyeCIg&t=127s)
 
 <small>[Clip it](presserclips://clip?v=xJ03ujyeCIg&t=127&q=4) · [Send to Slack](presserclips://clip?v=xJ03ujyeCIg&t=127&q=4&slack=1)</small>
+
+---
+
+## Dylan Harper on Spurs Team Performance Against the Bucks — *San Antonio Spurs*
+
+Source: [https://www.youtube.com/watch?v=y60TYWWSP3Q](https://www.youtube.com/watch?v=y60TYWWSP3Q)
+
+_Speakers identified: Dylan Harper_
+
+**1. Dylan Harper — "I feel like games like this, when you got multiple guys standing out with next man up." — Dylan Harper on team effort and stepping up in Victor Wembanyama's absence** [00:16](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=16s)
+
+Dylan Harper: "I feel like I started off pretty slow. My teammates did a great job of just keeping us afloat, making the right plays, making shots, and they allowed me to come into the game when I needed to. I feel like games like this, when you got multiple guys standing out with next man up, and everyone did a great job. **Tobias**, **T. Reed**, **Jakob**, **G. Mac**, **HB**, **David**, especially **Carter**. Everyone played a part in this win, but I got to go out and win, and if I have to score 30 to win, score 30. But I think the biggest thing for me was just staying engaged on both sides of the ball."
+
+[https://www.youtube.com/watch?v=y60TYWWSP3Q&t=16s](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=16s)
+
+<small>[Clip it](presserclips://clip?v=y60TYWWSP3Q&t=16&q=1) · [Send to Slack](presserclips://clip?v=y60TYWWSP3Q&t=16&q=1&slack=1)</small>
+
+**2. Dylan Harper — "You got to respect the game every day, no matter who's the opponent." — Dylan Harper on respecting opponents and proving the team's commitment** [00:56](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=56s)
+
+Dylan Harper: "You got to respect the game every day, no matter who's the opponent. Obviously, we went to their spot, we lost, so this game for us was to prove that we're not going to take any game lightly and that no matter who we play, we're going to put our best foot forward."
+
+[https://www.youtube.com/watch?v=y60TYWWSP3Q&t=56s](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=56s)
+
+<small>[Clip it](presserclips://clip?v=y60TYWWSP3Q&t=56&q=2) · [Send to Slack](presserclips://clip?v=y60TYWWSP3Q&t=56&q=2&slack=1)</small>
+
+**3. Dylan Harper — "That gym holds a lot of memories and just to have my jersey up there is special." — Dylan Harper on the emotional significance of his jersey retirement** [01:27](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=87s)
+
+Dylan Harper: "My emotions probably be everywhere. I feel like that's somewhere where I grew up at. That's someone that made me who I am. I was going there since my brother was on the freshman team and I was like eight. That gym holds a lot of memories and just to have my jersey up there is special to me and my family and that's something that I'll forever hold on to."
+
+[https://www.youtube.com/watch?v=y60TYWWSP3Q&t=87s](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=87s)
+
+<small>[Clip it](presserclips://clip?v=y60TYWWSP3Q&t=87&q=3) · [Send to Slack](presserclips://clip?v=y60TYWWSP3Q&t=87&q=3&slack=1)</small>
+
+**4. Dylan Harper — "Playing with Steph is a blessing. There's no other backcourt guard I would want to play with." — Dylan Harper on his on-court chemistry with Stefan** [02:05](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=125s)
+
+Dylan Harper: "We kind of play off each other the same way when Victor is playing. For us, it's just how do we get the best quality shots and how do we create opportunities for our teammates. I think me and him are great at drawing, too, when we get downhill and just kicking it out. But playing with Steph is a blessing. I feel like there's no other backcourt guard I would want to play with than him. He does everything, I feel like I do everything, and when we're both on the floor together and we're clicking and we're on the same page, we're pretty hard to stop."
+
+[https://www.youtube.com/watch?v=y60TYWWSP3Q&t=125s](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=125s)
+
+<small>[Clip it](presserclips://clip?v=y60TYWWSP3Q&t=125&q=4) · [Send to Slack](presserclips://clip?v=y60TYWWSP3Q&t=125&q=4&slack=1)</small>
+
+**5. Dylan Harper — "First, we have to take care of business in Brooklyn." — Dylan Harper on the upcoming Christmas Day game against the Knicks** [02:56](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=176s)
+
+Dylan Harper: "I can say the cliché answer and say we're going to take it like every other game, but obviously we understand what happened last year. But first, we have to take care of business in Brooklyn. They're a good team, you overlook a team like that and you never know what could happen. I think our biggest focus is just taking it one game at a time, but to go to the Garden on Christmas is pretty special and I feel like we all understand what's at hand for us."
+
+[https://www.youtube.com/watch?v=y60TYWWSP3Q&t=176s](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=176s)
+
+<small>[Clip it](presserclips://clip?v=y60TYWWSP3Q&t=176&q=5) · [Send to Slack](presserclips://clip?v=y60TYWWSP3Q&t=176&q=5&slack=1)</small>
+
+**6. Dylan Harper — "He's probably the hardest worker besides me." — Dylan Harper on Carter's growth and work ethic** [03:38](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=218s)
+
+Dylan Harper: "He's probably the hardest worker besides me. When I'm in the gym, he's in the gym. Just seeing his growth and his patience has been the biggest thing. He's really good. I know for him how frustrating it could be to not get the opportunity he might want sometimes, but games like this when Coach trusts him, he steps up big time and that's what we need from him. He's going to have many more games like this and I feel like tonight helped his confidence and helped him know that I belong here."
+
+[https://www.youtube.com/watch?v=y60TYWWSP3Q&t=218s](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=218s)
+
+<small>[Clip it](presserclips://clip?v=y60TYWWSP3Q&t=218&q=6) · [Send to Slack](presserclips://clip?v=y60TYWWSP3Q&t=218&q=6&slack=1)</small>
+
+**7. Dylan Harper — "It makes us feel great. I think our biggest blessing is that next man up mentality." — Dylan Harper on the team's depth and next-man-up mentality** [04:35](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=275s)
+
+Dylan Harper: "It makes us feel great. I think our biggest blessing is that next man up mentality. I feel like on our team it's really good and I feel like we're so good that when people get the opportunity or a chance to play, they step up and I feel like everyone is amazed or surprised, but to us, this is another day in the office because we've seen the growth and we see that everyday grind that they all put in."
+
+[https://www.youtube.com/watch?v=y60TYWWSP3Q&t=275s](https://www.youtube.com/watch?v=y60TYWWSP3Q&t=275s)
+
+<small>[Clip it](presserclips://clip?v=y60TYWWSP3Q&t=275&q=7) · [Send to Slack](presserclips://clip?v=y60TYWWSP3Q&t=275&q=7&slack=1)</small>
 
 ---
 

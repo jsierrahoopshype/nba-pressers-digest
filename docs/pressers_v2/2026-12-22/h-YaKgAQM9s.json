@@ -1,0 +1,179 @@
+{
+  "video_title": "Head Coach Jordan Ott Postgame Media Availability | 12-21-26",
+  "speakers_seen": [
+    "Jordan Ott"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:07",
+      "summary_phrase": "Jordan Ott on the Suns' growing defensive identity",
+      "names_mentioned": [],
+      "excerpt": "our defense, it's building, it's forming, coming out of the hole that we dug ourselves in",
+      "quote": "Overall the road trip felt pretty reminiscent of all those wins on the trip. Our defense, it's building, it's forming, coming out of the hole that we dug ourselves in and you could just feel the resilience of the group in that fourth quarter. You're down six or seven on the road, when it feels like everyone's against you, which they are, and then make big play after big play.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jordan Ott says the Suns are building a defensive identity through resilience on the road. He notes the team is finally coming out of the hole they dug themselves earlier this season.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Head coach Jordan Ott discusses the team's defensive performance and resilience during a recent road trip.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jordan Ott",
+      "timestamp": "00:57",
+      "summary_phrase": "Jordan Ott on the defensive impact of D'Anthony Baris",
+      "names_mentioned": [
+        "D'Anthony Baris"
+      ],
+      "excerpt": "he just takes steps, you can feel him like feeling his body as he continues",
+      "quote": "He just takes steps, you can feel him like feeling his body as he continues. We're learning to trust him, he's learning to trust us. That's hard in-season, such a massive piece in and out. Our guys are trying to speed it up as fast as possible and I think that's some of the good stuff that comes from the road.",
+      "text_blocks": [],
+      "start_seconds": 57,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jordan Ott on D'Anthony Baris integrating into the rotation. He says the team is learning to trust him and that the road trip has helped speed up that process.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "D'Anthony Baris"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott comments on D'Anthony Baris' integration into the team and his defensive development.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jordan Ott",
+      "timestamp": "02:19",
+      "summary_phrase": "Jordan Ott on Devin Booker's ability to handle late-game pressure",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "Book puts so much pressure on the defense every possession",
+      "quote": "Book puts so much pressure on the defense every possession. The other team's trying to take him away, trying to be physical as possible. I think that's Book's ability to just play it out. Don't crack, feel the big moments. We know the ball's going to him, what do we need at that time? Is it a shot, is it ability to get to the free throw line? I thought he did a great job of playing through some tough 50-50 calls tonight.",
+      "text_blocks": [],
+      "start_seconds": 139,
+      "end_seconds": 171,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Jordan Ott praises Devin Booker for his poise under pressure. He says Booker does a great job of feeling the big moments and deciding whether to take the shot or get to the free throw line.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott praises Devin Booker for his ability to handle defensive pressure and make decisions in late-game situations.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:06",
+      "summary_phrase": "Jordan Ott on Miles Bridges' versatile performance",
+      "names_mentioned": [
+        "Miles Bridges",
+        "Devin Booker"
+      ],
+      "excerpt": "he's physical, he's big, he can help us defensively, play some of those bigger wings",
+      "quote": "He's versatile, he's all over the floor. He's physical, he's big, he can help us defensively, play some of those bigger wings like they have. And then offensively he just finds a way, finds a crack, closeouts. He hit a big three there on the wing, really good in transition. Just another versatile player that we really respect his game and his experience.",
+      "text_blocks": [],
+      "start_seconds": 186,
+      "end_seconds": 210,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Jordan Ott highlights the versatility of Miles Bridges. He points to his ability to defend bigger wings and his knack for finding cracks in the defense offensively.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Miles Bridges"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Jordan Ott highlights the versatility and physical impact of Miles Bridges on both ends of the floor.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jordan Ott",
+      "timestamp": "03:46",
+      "summary_phrase": "Jordan Ott on the Suns' defensive transition execution",
+      "names_mentioned": [
+        "LaMelo Ball"
+      ],
+      "excerpt": "LaMelo is one of the best in the league at doing that",
+      "quote": "They play fast. We felt it really early coming off second night of a back-to-back. We felt it early, just their pace, even after makes, their ability to take the ball out, advance. LaMelo is one of the best in the league at doing that. We had to get back, keep the ball in front of us and just stay solid and make them shoot over us.",
+      "text_blocks": [],
+      "start_seconds": 226,
+      "end_seconds": 252,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Jordan Ott on the challenge of defending the Hornets transition attack. He says the key was getting back and keeping the ball in front of them to force tough shots.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "LaMelo Ball"
+        ],
+        "teams": [
+          "PHX",
+          "CHA"
+        ],
+        "topics": [],
+        "context": "Jordan Ott explains the defensive challenges posed by the opponent's transition pace and LaMelo Ball's playmaking.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "h-YaKgAQM9s",
+  "url": "https://www.youtube.com/watch?v=h-YaKgAQM9s",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-22T05:00:18Z",
+  "duration_seconds": 298,
+  "processed_at": "2026-12-22T05:37:21Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

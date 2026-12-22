@@ -1,0 +1,227 @@
+{
+  "video_title": "Trendon Watford | Pelicans vs. Grizzlies Postgame Interview 12/21/26",
+  "speakers_seen": [
+    "Trendon Watford"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Trendon Watford",
+      "timestamp": "00:04",
+      "summary_phrase": "Trendon Watford on Pelicans' recent struggles and team energy",
+      "names_mentioned": [],
+      "excerpt": "I feel like we took a step forward today.",
+      "quote": "I think about a few things. Obviously, dropping a tough one to Sacramento, losing yesterday. Feeling like our energy and our spirit wasn't in the right spot. I feel like we took a step forward today, just playing the right way, sharing the ball. We didn't come up with the win, but I feel good about how we played tonight, at least holding that team to 102 points. They dropped, I think they had 145 last time they came here, so that's a step in the right direction.",
+      "verbatim_original_language": "",
+      "start_seconds": 4,
+      "end_seconds": 38,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Trendon Watford says the Pelicans took a step forward tonight despite the loss, noting the team effort to hold the Grizzlies to 102 points after previously giving up 145.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP",
+          "MEM",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Trendon Watford discusses the team's performance and defensive improvement following a loss to the Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Trendon Watford",
+      "timestamp": "00:46",
+      "summary_phrase": "Trendon Watford on Zion Williamson and Mike Miles Jr.'s performance",
+      "names_mentioned": [
+        "Zion Williamson",
+        "Mike Miles Jr."
+      ],
+      "excerpt": "Zion had a run, not his best night, Mike didn't have his best night, and we still got ourselves a chance.",
+      "quote": "Obviously, Zion had a run, not his best night, Mike didn't have his best night, and we still got ourselves a chance down six with about a minute and a half to go. I think we took a step in the right direction on the offensive side as far as just sharing the ball and playing together. I think Fiers did a hell of a job tonight being able to make the right pass, make the right play, attack, and I know he'll continue to get better at that.",
+      "verbatim_original_language": "",
+      "start_seconds": 46,
+      "end_seconds": 80,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Trendon Watford on the Pelicans offense: Even on a night where Zion Williamson and Mike Miles Jr did not have their best games, the team stayed competitive by focusing on sharing the ball.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson",
+          "Mike Miles Jr."
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trendon Watford reflects on the performances of Zion Williamson and Mike Miles Jr. during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Trendon Watford",
+      "timestamp": "01:22",
+      "summary_phrase": "Trendon Watford on collective team accountability and decision-making",
+      "names_mentioned": [],
+      "excerpt": "It was collective. It was collective and just trying to make the right play.",
+      "quote": "It was collective. It was collective and just trying to make the right play. Coach put the ball right there, play together, and I think after watching the film from last night's game and seeing times we did dig your shots and times we didn't where it looked ugly. I think it's just understanding that, making the right play for your teammate, make, miss, or make, we can live with that.",
+      "verbatim_original_language": "",
+      "start_seconds": 82,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Trendon Watford says the team is focusing on collective accountability and making the right play for teammates regardless of whether the shot goes in.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trendon Watford explains the team's focus on collective accountability and making the right plays after reviewing game film.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Trendon Watford",
+      "timestamp": "01:50",
+      "summary_phrase": "Trendon Watford on Zion Williamson's playmaking and passing ability",
+      "names_mentioned": [
+        "Zion Williamson"
+      ],
+      "excerpt": "Yeah, that's what I seen tonight.",
+      "quote": "",
+      "verbatim_original_language": "",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Even if he's not getting the shots up, he's still being a server in that sort of way. Is that what you're seeing?"
+        },
+        {
+          "speaker": "Trendon Watford",
+          "text": "Yeah, that's what I seen tonight. I didn't see that in previous games, collective not just Z, but not making the right play all the time. I think tonight we did that a lot. Now we just got to make them, and I think the intent was right tonight though as far as everybody, Z, Mike, Fiers, me, myself, Siddi, I think everybody just bought in to making the right play for the most part."
+        }
+      ],
+      "speakers": [
+        "Unidentified reporter",
+        "Trendon Watford"
+      ],
+      "reporter_split": true,
+      "start_seconds": 110,
+      "end_seconds": 148,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Trendon Watford praised Zion Williamson for his playmaking tonight, saying he was acting as a server for the offense and that the team finally bought into making the right play.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson"
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trendon Watford discusses Zion Williamson's playmaking role and the team's improved offensive intent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Trendon Watford",
+      "timestamp": "02:23",
+      "summary_phrase": "Trendon Watford on fostering accountability and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "If the next man trying to make a play for the next man, it just spreads throughout the group.",
+      "quote": "Just tough conversations, tough film, tough film sessions, and just understanding what we're trying to do. If the next man trying to make a play for the next man, it just spreads throughout the group. I think that obviously starts with our leader, Z, Fiers, Mike, really the first five to get it going, and then it makes it easier for the second unit to just come in, share the ball, play together, and then play fast. So, I think we took a step in the direction today.",
+      "verbatim_original_language": "",
+      "start_seconds": 143,
+      "end_seconds": 177,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Trendon Watford credits tough film sessions and honest conversations for the team's improved chemistry and willingness to make plays for one another.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Zion Williamson",
+          "Mike Miles Jr."
+        ],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Trendon Watford describes how the team is fostering chemistry through tough film sessions and leadership from key players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Trendon Watford",
+      "timestamp": "03:07",
+      "summary_phrase": "Trendon Watford on maintaining team morale during a difficult season",
+      "names_mentioned": [],
+      "excerpt": "We're in high spirits. Losing a lot of games that we feel like we should have won.",
+      "quote": "We're in high spirits. Losing a lot of games that we feel like we should have won. I think I've seen some like we was leading going into the fourth quarter, like a lot. I think I've seen that, and I think I've seen that somewhere. Coach might have showed us that, and you know, it's just winning the game in the small margins and locking in on the details. So, we know we're going to give ourselves a chance every night. We're one of the best teams in the West, and we gave ourselves a chance down six with a minute and a half or whatever it was to go.",
+      "verbatim_original_language": "",
+      "start_seconds": 187,
+      "end_seconds": 230,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Despite a difficult stretch, Trendon Watford insists the Pelicans remain in high spirits and believes they are still one of the best teams in the West if they lock in on the small details.",
+      "team": "New Orleans Pelicans",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Trendon Watford addresses the team's morale and their focus on small details to close out games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "USNP8hW6RIE",
+  "url": "https://www.youtube.com/watch?v=USNP8hW6RIE",
+  "channel_team": "New Orleans Pelicans",
+  "published": "2026-12-22T05:17:48Z",
+  "duration_seconds": 242,
+  "processed_at": "2026-12-22T05:37:22Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}

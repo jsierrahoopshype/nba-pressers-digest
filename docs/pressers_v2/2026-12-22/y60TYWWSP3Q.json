@@ -1,0 +1,252 @@
+{
+  "video_title": "Dylan Harper on Spurs Team Performance Against the Bucks",
+  "speakers_seen": [
+    "Dylan Harper"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dylan Harper",
+      "timestamp": "00:16",
+      "summary_phrase": "Dylan Harper on team effort and stepping up in Victor Wembanyama's absence",
+      "names_mentioned": [
+        "Victor Wembanyama",
+        "Tobias",
+        "T. Reed",
+        "Jakob",
+        "G. Mac",
+        "HB",
+        "David",
+        "Carter"
+      ],
+      "excerpt": "I feel like games like this, when you got multiple guys standing out with next man up.",
+      "quote": "I feel like I started off pretty slow. My teammates did a great job of just keeping us afloat, making the right plays, making shots, and they allowed me to come into the game when I needed to. I feel like games like this, when you got multiple guys standing out with next man up, and everyone did a great job. Tobias, T. Reed, Jakob, G. Mac, HB, David, especially Carter. Everyone played a part in this win, but I got to go out and win, and if I have to score 30 to win, score 30. But I think the biggest thing for me was just staying engaged on both sides of the ball.",
+      "text_blocks": [],
+      "start_seconds": 16,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dylan Harper on stepping up in Victor Wembanyama's absence: If I have to score 30 to win, I will score 30. The biggest thing for me was just staying engaged on both sides of the ball.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dylan Harper discusses the team effort required to win while Victor Wembanyama is absent.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dylan Harper",
+      "timestamp": "00:56",
+      "summary_phrase": "Dylan Harper on respecting opponents and proving the team's commitment",
+      "names_mentioned": [
+        "Victor Wembanyama"
+      ],
+      "excerpt": "You got to respect the game every day, no matter who's the opponent.",
+      "quote": "You got to respect the game every day, no matter who's the opponent. Obviously, we went to their spot, we lost, so this game for us was to prove that we're not going to take any game lightly and that no matter who we play, we're going to put our best foot forward.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 76,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dylan Harper says the Spurs were motivated to prove they would not take any opponent lightly after losing to the Bucks earlier this season: We are going to put our best foot forward.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper explains the team's mindset regarding respecting opponents after a previous loss.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dylan Harper",
+      "timestamp": "01:27",
+      "summary_phrase": "Dylan Harper on the emotional significance of his jersey retirement",
+      "names_mentioned": [],
+      "excerpt": "That gym holds a lot of memories and just to have my jersey up there is special.",
+      "quote": "My emotions probably be everywhere. I feel like that's somewhere where I grew up at. That's someone that made me who I am. I was going there since my brother was on the freshman team and I was like eight. That gym holds a lot of memories and just to have my jersey up there is special to me and my family and that's something that I'll forever hold on to.",
+      "text_blocks": [],
+      "start_seconds": 87,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 8,
+      "social_post": "Dylan Harper on his upcoming jersey retirement: That gym holds a lot of memories and just to have my jersey up there is special to me and my family and that is something that I will forever hold on to.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper reflects on the personal significance of having his jersey retired at his former gym.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dylan Harper",
+      "timestamp": "02:05",
+      "summary_phrase": "Dylan Harper on his on-court chemistry with Stefan",
+      "names_mentioned": [
+        "Stefan",
+        "Victor Wembanyama"
+      ],
+      "excerpt": "Playing with Steph is a blessing. There's no other backcourt guard I would want to play with.",
+      "quote": "We kind of play off each other the same way when Victor is playing. For us, it's just how do we get the best quality shots and how do we create opportunities for our teammates. I think me and him are great at drawing, too, when we get downhill and just kicking it out. But playing with Steph is a blessing. I feel like there's no other backcourt guard I would want to play with than him. He does everything, I feel like I do everything, and when we're both on the floor together and we're clicking and we're on the same page, we're pretty hard to stop.",
+      "text_blocks": [],
+      "start_seconds": 125,
+      "end_seconds": 167,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Dylan Harper on his backcourt chemistry with Stefan: Playing with Steph is a blessing. I feel like there is no other backcourt guard I would want to play with than him. When we are both on the floor together we are pretty hard to stop.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stefan",
+          "Victor Wembanyama"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dylan Harper describes his on-court chemistry and playing style alongside his teammate Stefan.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dylan Harper",
+      "timestamp": "02:56",
+      "summary_phrase": "Dylan Harper on the upcoming Christmas Day game against the Knicks",
+      "names_mentioned": [],
+      "excerpt": "First, we have to take care of business in Brooklyn.",
+      "quote": "I can say the cliché answer and say we're going to take it like every other game, but obviously we understand what happened last year. But first, we have to take care of business in Brooklyn. They're a good team, you overlook a team like that and you never know what could happen. I think our biggest focus is just taking it one game at a time, but to go to the Garden on Christmas is pretty special and I feel like we all understand what's at hand for us.",
+      "text_blocks": [],
+      "start_seconds": 176,
+      "end_seconds": 211,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dylan Harper on the upcoming Christmas Day game at the Garden: I can say the cliche answer and say we are going to take it like every other game, but obviously we understand what happened last year.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS",
+          "NYK",
+          "BKN"
+        ],
+        "topics": [],
+        "context": "Dylan Harper discusses the team's upcoming schedule including a game against Brooklyn and a Christmas Day matchup against the Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dylan Harper",
+      "timestamp": "03:38",
+      "summary_phrase": "Dylan Harper on Carter's growth and work ethic",
+      "names_mentioned": [
+        "Carter"
+      ],
+      "excerpt": "He's probably the hardest worker besides me.",
+      "quote": "He's probably the hardest worker besides me. When I'm in the gym, he's in the gym. Just seeing his growth and his patience has been the biggest thing. He's really good. I know for him how frustrating it could be to not get the opportunity he might want sometimes, but games like this when Coach trusts him, he steps up big time and that's what we need from him. He's going to have many more games like this and I feel like tonight helped his confidence and helped him know that I belong here.",
+      "text_blocks": [],
+      "start_seconds": 218,
+      "end_seconds": 254,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dylan Harper on his teammate Carter: He is probably the hardest worker besides me. When I am in the gym, he is in the gym. I feel like tonight helped his confidence and helped him know that I belong here.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Carter"
+        ],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dylan Harper praises his teammate Carter for his work ethic and performance when given an opportunity.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dylan Harper",
+      "timestamp": "04:35",
+      "summary_phrase": "Dylan Harper on the team's depth and next-man-up mentality",
+      "names_mentioned": [
+        "Carter",
+        "Teras",
+        "Jakob"
+      ],
+      "excerpt": "It makes us feel great. I think our biggest blessing is that next man up mentality.",
+      "quote": "It makes us feel great. I think our biggest blessing is that next man up mentality. I feel like on our team it's really good and I feel like we're so good that when people get the opportunity or a chance to play, they step up and I feel like everyone is amazed or surprised, but to us, this is another day in the office because we've seen the growth and we see that everyday grind that they all put in.",
+      "text_blocks": [],
+      "start_seconds": 275,
+      "end_seconds": 306,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dylan Harper on the Spurs depth: I think our biggest blessing is that next man up mentality. When people get the opportunity or a chance to play, they step up and to us this is another day in the office.",
+      "team": "San Antonio Spurs",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Dylan Harper comments on the team's depth and the effectiveness of their next-man-up mentality.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "y60TYWWSP3Q",
+  "url": "https://www.youtube.com/watch?v=y60TYWWSP3Q",
+  "channel_team": "San Antonio Spurs",
+  "published": "2026-12-22T04:46:38Z",
+  "duration_seconds": 321,
+  "processed_at": "2026-12-22T05:37:21Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false
+}
