@@ -4,17 +4,7 @@
 
 # Best of the best
 
-**1. Legion Hoops — "These are two guys that are often hurt and Embiid even more so than Anthony Davis." — Joel Embiid and Anthony Davis's injury history** [13:02](https://www.youtube.com/watch?v=eWJysW1SeHw&t=782s)
-
-Legion Hoops: "These are two guys that are often hurt and Embiid even more so than **Anthony Davis**. Embiid came out the other night and adamantly said, I am not going anywhere. Why are you even asking me about being traded? I am not being traded. I am going to finish my career in Philadelphia. He was really irritated by it. Nick Nurse kind of brushed it off as well."
-
-[https://www.youtube.com/watch?v=eWJysW1SeHw&t=782s](https://www.youtube.com/watch?v=eWJysW1SeHw&t=782s)
-
-From: [Anthony Davis Trade Scenarios: Steph Curry’s Missing Piece, Joel Embiid Blockbuster, Hawks Go All In](https://www.youtube.com/watch?v=eWJysW1SeHw) · *ALL NBA Podcast*
-
-<small>[Clip it](presserclips://clip?v=eWJysW1SeHw&t=782&q=17) · [Send to Slack](presserclips://clip?v=eWJysW1SeHw&t=782&q=17&slack=1)</small>
-
-**2. Rio — "Let's go ahead and figure out how to get Luka and Joker together." — Speculation on a potential super-team featuring Luka Doncic and Nikola Jokic** [03:22](https://www.youtube.com/watch?v=3Cdf4DzMVGw&t=202s)
+**1. Rio — "Let's go ahead and figure out how to get Luka and Joker together." — Speculation on a potential super-team featuring Luka Doncic and Nikola Jokic** [03:22](https://www.youtube.com/watch?v=3Cdf4DzMVGw&t=202s)
 
 **Rio:** "You know me, I am conspiracy Rio, so I am always thinking something is brewing, something going on. So if you are asking me, I think this is the perfect setup to form that great European team that everybody wants to see. Let's go ahead and figure out how to get **Luka** and **Joker** together."
 
@@ -28,17 +18,17 @@ From: [Rio's Conspiracy Theory About Nikola Jokic and Luka Doncic \| Made For Th
 
 <small>[Clip it](presserclips://clip?v=3Cdf4DzMVGw&t=202&q=3) · [Send to Slack](presserclips://clip?v=3Cdf4DzMVGw&t=202&q=3&slack=1)</small>
 
-**3. Adam Mares — "What about the 76ers? They have been rumored a lot here, obviously it is an Anthony Davis." — Philadelphia 76ers' potential trade for Anthony Davis** [12:40](https://www.youtube.com/watch?v=eWJysW1SeHw&t=760s)
+**2. Legion Hoops — "These are two guys that are often hurt and Embiid even more so than Anthony Davis." — Joel Embiid and Anthony Davis's injury history** [13:02](https://www.youtube.com/watch?v=eWJysW1SeHw&t=782s)
 
-Adam Mares: "What about the 76ers? They have been rumored a lot here, obviously it is an **Anthony Davis** for **Joel Embiid** swap. I think the Wizards are probably receiving the assets in that trade. This one has been discussed since **LeBron James** signed in the summer that hey, maybe this is something that could happen. Do you see it as necessary as an improvement?"
+Legion Hoops: "These are two guys that are often hurt and Embiid even more so than **Anthony Davis**. Embiid came out the other night and adamantly said, I am not going anywhere. Why are you even asking me about being traded? I am not being traded. I am going to finish my career in Philadelphia. He was really irritated by it. Nick Nurse kind of brushed it off as well."
 
-[https://www.youtube.com/watch?v=eWJysW1SeHw&t=760s](https://www.youtube.com/watch?v=eWJysW1SeHw&t=760s)
+[https://www.youtube.com/watch?v=eWJysW1SeHw&t=782s](https://www.youtube.com/watch?v=eWJysW1SeHw&t=782s)
 
 From: [Anthony Davis Trade Scenarios: Steph Curry’s Missing Piece, Joel Embiid Blockbuster, Hawks Go All In](https://www.youtube.com/watch?v=eWJysW1SeHw) · *ALL NBA Podcast*
 
-<small>[Clip it](presserclips://clip?v=eWJysW1SeHw&t=760&q=16) · [Send to Slack](presserclips://clip?v=eWJysW1SeHw&t=760&q=16&slack=1)</small>
+<small>[Clip it](presserclips://clip?v=eWJysW1SeHw&t=782&q=17) · [Send to Slack](presserclips://clip?v=eWJysW1SeHw&t=782&q=17&slack=1)</small>
 
-**4. Big T — "I don't see Aaron Gordon staying at the Clippers. So where do you think he would be?" — Evaluating Aaron Gordon's fit as a trade candidate for contending teams** [05:22](https://www.youtube.com/watch?v=3Cdf4DzMVGw&t=322s)
+**3. Big T — "I don't see Aaron Gordon staying at the Clippers. So where do you think he would be?" — Evaluating Aaron Gordon's fit as a trade candidate for contending teams** [05:22](https://www.youtube.com/watch?v=3Cdf4DzMVGw&t=322s)
 
 **Rio:** "On a serious tip, I don't see **Aaron Gordon** staying at the Clippers. So where do you think he would be a good fit or where do you think he can go with a contender and be that missing piece to help them get over the hump?"
 
@@ -49,6 +39,18 @@ From: [Anthony Davis Trade Scenarios: Steph Curry’s Missing Piece, Joel Embiid
 From: [Rio's Conspiracy Theory About Nikola Jokic and Luka Doncic \| Made For This](https://www.youtube.com/watch?v=3Cdf4DzMVGw) · *Made For This*
 
 <small>[Clip it](presserclips://clip?v=3Cdf4DzMVGw&t=322&q=4) · [Send to Slack](presserclips://clip?v=3Cdf4DzMVGw&t=322&q=4&slack=1)</small>
+
+**4. Adam Mares — "Trading Draymond Green, that's sacrilegious to the Warriors." — Golden State Warriors trading Draymond Green for Anthony Davis** [00:26](https://www.youtube.com/watch?v=eWJysW1SeHw&t=26s)
+
+**Adam Mares:** "We are going to talk, I am telling you from this point forward, there is a lot of sacrilegious talk. Trading **Draymond Green**, that's sacrilegious to the Warriors. But we might be at that point. **Kristaps Porzingis** is dead money, and they probably have a couple picks and pick swaps or something to go there. What do you think of that fit, if you are the Warriors, is **Anthony Davis** a missing piece?"
+
+**Legion Hoops:** "**Anthony Davis** could be a guy that puts a number of teams into contention mode. The Golden State Warriors, would they have enough if you pair Steph Curry with **Anthony Davis**? Now, if it is the **Draymond Green** route with Porzingis and Moses Moody, which is one of the routes I heard, plus a pick, then you still retain **Jimmy Butler** and at some point he comes back and joins the fray, you are hoping. That is a team you have to take seriously, especially the way Steph looks."
+
+[https://www.youtube.com/watch?v=eWJysW1SeHw&t=26s](https://www.youtube.com/watch?v=eWJysW1SeHw&t=26s)
+
+From: [Anthony Davis Trade Scenarios: Steph Curry’s Missing Piece, Joel Embiid Blockbuster, Hawks Go All In](https://www.youtube.com/watch?v=eWJysW1SeHw) · *ALL NBA Podcast*
+
+<small>[Clip it](presserclips://clip?v=eWJysW1SeHw&t=26&q=1) · [Send to Slack](presserclips://clip?v=eWJysW1SeHw&t=26&q=1&slack=1)</small>
 
 ---
 

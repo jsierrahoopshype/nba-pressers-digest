@@ -39,7 +39,7 @@
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "Big T breaks down the Nuggets recent trade moves and questions if the front office is prioritizing money over building around Nikola Jokic. He argues the move is about spacing but questions the long term strategy.",
+      "social_post": "Big T breaks down the Nuggets recent trade strategy, arguing the move was primarily about saving money rather than basketball fit. He believes the team is prioritizing floor spacing to help the two man game between Jokic and Murray.",
       "team": "Made For This"
     },
     {
@@ -71,7 +71,7 @@
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 4,
-      "social_post": "Rio argues the Nuggets lost their toughness after recent trades. He believes Aaron Gordon was the guy who protected the team and set the tone, leaving a void that someone else needs to fill.",
+      "social_post": "Rio argues the Nuggets lost their toughness in the recent trade. He notes that Aaron Gordon was the guy who protected everyone and was willing to take a technical foul to set the tone for the team.",
       "team": "Made For This"
     },
     {
@@ -107,7 +107,7 @@
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 8,
-      "social_post": "Rio is cooking up a conspiracy theory about a potential European super team. He thinks the league is setting the stage to get Luka Doncic and Nikola Jokic on the same roster to create a European Lakers era.",
+      "social_post": "Rio is floating a wild conspiracy theory about a potential European super team. He thinks the league is setting the stage to get Luka Doncic and Nikola Jokic on the same team to create a European Lakers era in Los Angeles.",
       "team": "Made For This"
     },
     {
@@ -139,7 +139,7 @@
       "speaker_confidence": "named",
       "news_score": 7,
       "social_score": 5,
-      "social_post": "Big T discusses potential landing spots for Aaron Gordon if he leaves the Clippers. He highlights Gordon as a missing piece for a contender and floats a hypothetical trade involving the Pistons.",
+      "social_post": "Big T discusses potential landing spots for Aaron Gordon if he leaves the Clippers. He highlights Gordon as a missing piece for a contender, even suggesting a potential move to a team like Detroit.",
       "team": "Made For This"
     }
   ],
@@ -152,7 +152,7 @@
   "channel_team": "Made For This",
   "published": "2026-12-21T00:00:21Z",
   "duration_seconds": 456,
-  "processed_at": "2026-12-22T09:27:43Z",
+  "processed_at": "2026-12-22T09:55:46Z",
   "run_id": "2026-12-22-overnight",
   "is_one_off": true
 }

@@ -34,9 +34,9 @@
       "start_seconds": 26,
       "end_seconds": 88,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 5,
-      "social_post": "Is it time for the Warriors to consider the unthinkable? Adam Mares discusses the sacrilegious idea of trading Draymond Green to land Anthony Davis to pair with Steph Curry.",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Trading Draymond Green is sacrilegious to the Warriors, but we might be at that point. If you pair Steph Curry with Anthony Davis, that is a team you have to take seriously.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -51,10 +51,10 @@
       "quote": "Steph Curry went out with that injury, but he came back and it is for older guys, that run around a lot and shoot jumpers to get a little bit of time off early in the season, even though it is through an injury and they lost games as a result, could be a blessing later. I have seen it before with Steph Curry. So yes, that would be a very interesting dynamic for Golden State.",
       "start_seconds": 88,
       "end_seconds": 117,
-      "speaker_confidence": "inferred",
-      "news_score": 3,
+      "speaker_confidence": "named",
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Could Steph Curry's early season injury actually be a blessing in disguise for the Warriors long term? A look at the veteran rest dynamic.",
+      "social_post": "Steph Curry coming back from injury and getting time off early in the season could be a blessing later. I have seen it before with him.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -70,10 +70,10 @@
       "quote": "The Steph Curry era is just about over and I do feel like the organization feels that obligation to do everything they can to put enough talent around him to get back into the mix to contend, or at least be a team that is a viable threat in the Western Conference. Anthony Davis, I think would put them in that conversation.",
       "start_seconds": 126,
       "end_seconds": 150,
-      "speaker_confidence": "inferred",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "The Steph Curry era is nearing its end and the Warriors organization feels the pressure to maximize his remaining years. Is Anthony Davis the missing piece to get them back into contention?",
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "The Steph Curry era is just about over and I do feel like the organization feels that obligation to do everything they can to put enough talent around him to get back into the mix.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -88,10 +88,10 @@
       "quote": "It is blasphemous to think of trading a guy you won four championships with, but you just look at where his offense has fallen off. He has an expiring deal. Does he go there, finish it out and somehow winds his way back to Golden State in some capacity down the road? I don't think that would be out of the question.",
       "start_seconds": 150,
       "end_seconds": 174,
-      "speaker_confidence": "inferred",
+      "speaker_confidence": "named",
       "news_score": 6,
-      "social_score": 4,
-      "social_post": "It is blasphemous to think about trading a four time champion, but with his offense falling off, could Draymond Green be on the move?",
+      "social_score": 5,
+      "social_post": "It is blasphemous to think of trading a guy you won four championships with, but you just look at where Draymond Green's offense has fallen off.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -110,10 +110,10 @@
       "quote": "How many picks do you want to give the Washington Wizards? They just keep taking lottery picks over and over and over. And then this year, they go out, they get Trey Young and Anthony Davis to go with and obviously DeBonza, and you think, okay, now they have a mandate to go win games. It is no longer about player development and continuing to stockpile draft picks. They have taken the Alex Sarrs of the world and the Trayce Jackson-Davises of the world and the Coulibalys of the world. They have taken all those guys with lottery picks.",
       "start_seconds": 204,
       "end_seconds": 242,
-      "speaker_confidence": "inferred",
-      "news_score": 4,
+      "speaker_confidence": "named",
+      "news_score": 5,
       "social_score": 3,
-      "social_post": "The Wizards have spent years stockpiling lottery picks, but now that they have Trae Young and Anthony Davis, the mandate has shifted from player development to winning games.",
+      "social_post": "The Wizards just keep taking lottery picks over and over. Now they have a mandate to go win games. It is no longer about player development and continuing to stockpile draft picks.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -129,10 +129,10 @@
       "quote": "I just don't think that is nearly the right haul or what you would be looking to accomplish if you are the Washington Wizards, that particular package. I would like to see that happen for Steph Curry, but I don't know that that is what if I am running the Washington Wizards, that is not what I am looking for. To me that doesn't make a lot of sense.",
       "start_seconds": 242,
       "end_seconds": 269,
-      "speaker_confidence": "inferred",
-      "news_score": 4,
+      "speaker_confidence": "named",
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Does a trade package for Anthony Davis actually make sense for the Wizards? It is hard to see the vision for Washington in some of these proposed deals.",
+      "social_post": "I don't think that is the right haul if you are the Washington Wizards. That particular package does not make a lot of sense.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -151,7 +151,7 @@
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "Yaxel is not Draymond Green, but he does some of the same offensive things. Could he be the key to envisioning a post Draymond Warriors era?",
+      "social_post": "Yaxel is not Draymond Green, but he does some of the stuff Draymond is good at. I wonder if it makes it a little bit easier for me to envision a post Draymond Warriors.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -168,10 +168,10 @@
       "quote": "First, I want to tell you that I also would not want to trade Draymond Green if I am the Golden State Warriors. I know that the scoring is now complete afterthought for him, but I agree with you, the institutional knowledge, that is a great way to put it. He is just a guy that is the backbone of what that team does and I think he has gotten the best out of some of the younger guys that he has been around. He has made guys better defensive players. He can be a major impact for a young player like Lender on that end of the floor.",
       "start_seconds": 318,
       "end_seconds": 360,
-      "speaker_confidence": "inferred",
-      "news_score": 5,
-      "social_score": 4,
-      "social_post": "Draymond Green's scoring might be an afterthought, but his institutional knowledge and defensive impact on young players make him the backbone of the Warriors.",
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "I would not want to trade Draymond Green. He is the backbone of what that team does and he has made guys better defensive players.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -195,7 +195,7 @@
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "The Hawks are in a tough spot because they are legitimately a good team. Could they be a dark horse destination for an Anthony Davis trade?",
+      "social_post": "The Atlanta Hawks have been an Anthony Davis trade destination. This team is in a tough spot because I think they are legitimately a good team and I don't think it is a fluke.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -211,10 +211,10 @@
       "quote": "I saw another one, the Hawks report that said it would basically be CJ McCollum, Lou Dort and some picks. Because I have seen that also on the part of the Atlanta Hawks. Even that one is a little tough. That one I think you could do, but Lou Dort has unlocked this version of Dyson Daniels and he completes it in a way that allows those guys to be the best versions of themselves.",
       "start_seconds": 474,
       "end_seconds": 503,
-      "speaker_confidence": "inferred",
+      "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 4,
-      "social_post": "Would a package of CJ McCollum and Lu Dort be enough to land Anthony Davis? The fit with Dyson Daniels makes the Hawks an intriguing defensive team.",
+      "social_post": "Lou Dort has unlocked this version of Dyson Daniels and he completes it in a way that allows those guys to be the best versions of themselves.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -229,10 +229,10 @@
       "quote": "CJ McCollum is very important to them obviously and he is a very good playoff performer and steadies them. So for me, I like this one for Anthony Davis and for the Hawks. Yes, if you can get Anthony Davis paired up with Jaylen Johnson, the Kael Alexander Walker, the Dyson Daniels, man oh man, that is a tough team to score on.",
       "start_seconds": 511,
       "end_seconds": 535,
-      "speaker_confidence": "inferred",
+      "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 3,
-      "social_post": "CJ McCollum is a vital playoff performer for the Hawks. Pairing him with Anthony Davis and Jalen Johnson would create a nightmare defensive lineup.",
+      "social_post": "If you can get Anthony Davis paired up with Jalen Johnson, Kael Alexander Walker and Dyson Daniels, man oh man, that is a tough team to score on.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -248,9 +248,9 @@
       "start_seconds": 577,
       "end_seconds": 600,
       "speaker_confidence": "named",
-      "news_score": 3,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Kingston Fleming is a player to watch this season. Giving him a traditional rolling lob threat could really unlock his development.",
+      "social_post": "I really like Kingston Fleming. Giving him a traditional rolling lob threat and a big he can play off of a little bit would be compelling.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -274,7 +274,7 @@
       "speaker_confidence": "named",
       "news_score": 6,
       "social_score": 3,
-      "social_post": "With Kawhi Leonard facing more surgery, the Raptors are in a tough spot. Could a massive trade for Anthony Davis be the move to save their season?",
+      "social_post": "I am very worried about the Raptors. With Kawhi Leonard having surgery, they are already struggling in the standings just to stay in the mix.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -289,10 +289,10 @@
       "quote": "This is one that makes sense for them, at least you get two guys back that are still fairly young and in their prime and they are starters in this league and you get picks on top of it. That kind of makes sense and some of the guys that they currently have, I think those guys would fit in with that style of play.",
       "start_seconds": 646,
       "end_seconds": 671,
-      "speaker_confidence": "inferred",
+      "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 3,
-      "social_post": "A potential Anthony Davis trade for the Raptors makes sense if they can get young starters back to pair with their current core.",
+      "social_score": 2,
+      "social_post": "A trade for Anthony Davis makes sense for the Raptors. You get two guys back that are still fairly young and in their prime and they are starters in this league.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -308,10 +308,10 @@
       "quote": "Look, a lot of this is going to depend obviously on what are you going to expect out of Kawhi Leonard later down the road. I think that is a big part of what this is and Toronto trying to evaluate that. What are you willing to give up and internally, what are your expectations for Kawhi Leonard this season to make a second-half surge and to make a late-season playoff push and make a real run? If you have Kawhi Leonard, Anthony Davis paired up together, yeah, you got a chance.",
       "start_seconds": 678,
       "end_seconds": 713,
-      "speaker_confidence": "inferred",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "The Raptors are evaluating their future based on Kawhi Leonard's health. If he and Anthony Davis are healthy, they have a real chance to make a late season run.",
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "If you have Kawhi Leonard and Anthony Davis paired up together, yeah, you got a chance.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -329,9 +329,9 @@
       "start_seconds": 760,
       "end_seconds": 784,
       "speaker_confidence": "named",
-      "news_score": 8,
-      "social_score": 7,
-      "social_post": "Could we see a blockbuster swap of Joel Embiid for Anthony Davis? The rumors have been swirling since the summer.",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "What about the 76ers? There have been rumors of an Anthony Davis for Joel Embiid swap. Do you see it as necessary as an improvement?",
       "team": "ALL NBA Podcast"
     },
     {
@@ -347,10 +347,10 @@
       "quote": "These are two guys that are often hurt and Embiid even more so than Anthony Davis. Embiid came out the other night and adamantly said, I am not going anywhere. Why are you even asking me about being traded? I am not being traded. I am going to finish my career in Philadelphia. He was really irritated by it. Nick Nurse kind of brushed it off as well.",
       "start_seconds": 782,
       "end_seconds": 808,
-      "speaker_confidence": "inferred",
-      "news_score": 9,
-      "social_score": 8,
-      "social_post": "Joel Embiid is not having the trade talk. He adamantly stated he is not going anywhere and wants to finish his career in Philadelphia.",
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "Joel Embiid adamantly said I am not going anywhere. Why are you even asking me about being traded? I am not being traded. I am going to finish my career in Philadelphia.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -367,10 +367,10 @@
       "quote": "We know about LeBron's relationship with Anthony Davis. He gave him a shout out the other day on social media for getting into the 20,000 point club. So, that is well documented and I think there is something to that. LeBron doesn't have any sort of track record history with Joel Embiid. He does with Anthony Davis, man. They won a championship together and he pushed hard for him to get to LA in the first place and kind of made that happen.",
       "start_seconds": 805,
       "end_seconds": 837,
-      "speaker_confidence": "inferred",
-      "news_score": 6,
-      "social_score": 6,
-      "social_post": "LeBron James and Anthony Davis have a championship history together. Does that bond make a potential reunion more likely than a move for Joel Embiid?",
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "LeBron James doesn't have any sort of track record history with Joel Embiid. He does with Anthony Davis. They won a championship together.",
       "team": "ALL NBA Podcast"
     },
     {
@@ -386,10 +386,10 @@
       "quote": "Does that make the Philadelphia 76ers better? Yeah, I think it does ultimately because I think Anthony Davis is a little bit more reliable physically than Joel Embiid and I also think Anthony Davis can kind of help you much more defensively than Embiid can now at this stage. Embiid doesn't track as well to the rim, he is not as big a rim deterrent, doesn't move quite as well.",
       "start_seconds": 834,
       "end_seconds": 861,
-      "speaker_confidence": "inferred",
+      "speaker_confidence": "named",
       "news_score": 7,
       "social_score": 6,
-      "social_post": "Is Anthony Davis more reliable than Joel Embiid? Some argue Davis is the better defensive anchor at this stage of their careers.",
+      "social_post": "I think Anthony Davis is a little bit more reliable physically than Joel Embiid and I also think Davis can help you much more defensively than Embiid can now at this stage.",
       "team": "ALL NBA Podcast"
     }
   ],
@@ -402,7 +402,7 @@
   "channel_team": "ALL NBA Podcast",
   "published": "2026-12-21T20:00:23Z",
   "duration_seconds": 929,
-  "processed_at": "2026-12-22T09:27:49Z",
+  "processed_at": "2026-12-22T09:55:50Z",
   "run_id": "2026-12-22-overnight",
   "is_one_off": true
 }
