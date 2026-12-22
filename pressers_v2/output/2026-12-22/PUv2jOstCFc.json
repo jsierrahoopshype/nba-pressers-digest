@@ -1,0 +1,49 @@
+{
+  "video_title": "YouTube title: Aaron Gordon on showing LA Clippers teammates how to win",
+  "speakers_seen": [
+    "Aaron Gordon"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Aaron Gordon",
+      "timestamp": "00:00",
+      "summary_phrase": "Aaron Gordon on the slim margin of talent in the NBA",
+      "names_mentioned": [],
+      "excerpt": "The margin of talent in the NBA is very slim, from one to 450.",
+      "quote": "I just want to show these guys how to win. When it comes down to it, what it takes to win, what it takes to win at the highest level. The margin of talent in the NBA is very slim, from one to 450. It is very slim. You have your top guys, and then the rest of the league is very, very close where it can be anybody's day. Anybody in the NBA that is playing on that given night, they can be the best player in the world. That is just how the NBA is. There is so much talent in this league. Coming into games, anybody can beat anybody on any given night, and that is where we need to start from, a belief that we can go out and we can compete with anybody and stay consistent in that.",
+      "start_seconds": 0,
+      "end_seconds": 55,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Aaron Gordon on the parity in the NBA: The margin of talent is very slim from one to 450. Anybody in the league on a given night can be the best player in the world.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DEN",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Aaron Gordon discusses the competitive nature of the NBA and his desire to mentor his teammates on what it takes to win at the highest level.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "PUv2jOstCFc",
+  "url": "https://www.youtube.com/watch?v=PUv2jOstCFc",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-22T12:58:15Z",
+  "duration_seconds": 68,
+  "processed_at": "2026-12-22T14:18:15Z",
+  "run_id": "2026-12-22T1417Z-14utc",
+  "is_one_off": false
+}

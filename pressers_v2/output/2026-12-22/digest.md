@@ -1,5 +1,7 @@
 # NBA Pressers — 2026-12-22
 
+[Podcasts & shows](podcasts.md)
+
 # Best of the best
 
 **1. Nikola Jokic — "I'm not emotional, just a little bit sadness, you know. The real thing is just because it happens in the moment." — Nikola Jokic discusses his reaction to Aaron Gordon's trade** [08:41](https://www.youtube.com/watch?v=hhX-Iv7ZLOc&t=521s)
@@ -112,13 +114,15 @@ From: [“It's About Making An Impact On The Game Right Away.” \| Rudy Gobert 
 
 <small>[Clip it](presserclips://clip?v=SnEjqt2SArI&t=215&q=4) · [Send to Slack](presserclips://clip?v=SnEjqt2SArI&t=215&q=4&slack=1)</small>
 
-**12. Austin Reaves — "I've spoken about it a million times, I want to be here my whole career." — Austin Reaves on his journey to playing for the Lakers** [12:47](https://www.youtube.com/watch?v=6HKcwys9oYI&t=767s)
+**12. Austin Reaves — "I want to be here my whole career" — Austin Reaves on his desire to remain a Laker long-term** [00:14](https://www.youtube.com/watch?v=9TtnXr0t2CA&t=14s)
 
-Austin Reaves: "It's a very cool thing for someone to say. I've spoken about it a million times, I want to be here my whole career. I grew up a Lakers fan in the middle of Arkansas. I kind of got to pick my team because we don't have much there, but I grew up a Laker fan. Obviously, for the story to come full circle and just get an opportunity to play here is special, and I don't take that for granted. I love LA, love the weather, I'll have to play golf, and obviously the basketball is second to none. Just being able to put that Laker name across my chest and go out and compete every night is an honor."
+Austin Reaves: "That is a very cool thing for someone to say. I have spoken about it a million times, I want to be here my whole career. I grew up a Lakers fan in the middle of Arkansas, kind of got to pick my team because we do not have much there. To come full circle and get an opportunity to play here is special and I do not take that for granted. I love LA, love the weather, love to play golf, and obviously the basketball is second to none. Being able to put that Laker name across my chest and go out and compete every night is an honor."
 
-[https://www.youtube.com/watch?v=6HKcwys9oYI&t=767s](https://www.youtube.com/watch?v=6HKcwys9oYI&t=767s)
+[https://www.youtube.com/watch?v=9TtnXr0t2CA&t=14s](https://www.youtube.com/watch?v=9TtnXr0t2CA&t=14s)
 
-From: [Lakers vs Pacers \| Postgame Interviews x Highlights: December 21, 2026](https://www.youtube.com/watch?v=6HKcwys9oYI) · *Los Angeles Lakers*
+From: [Austin Reaves on the Mr. Laker stuff](https://www.youtube.com/watch?v=9TtnXr0t2CA) · *HoopsHype*
+
+<small>[Clip it](presserclips://clip?v=9TtnXr0t2CA&t=14&q=1) · [Send to Slack](presserclips://clip?v=9TtnXr0t2CA&t=14&q=1&slack=1)</small>
 
 **13. Coby White — "I knew I was playing bad and there was a lot of emotion bent up." — Coby White on his emotional reaction after hitting a big shot** [01:38](https://www.youtube.com/watch?v=9pIK0W7ssQk&t=98s)
 
@@ -159,6 +163,18 @@ Evan Mobley: "Everyone's been trying to stay positive. It's hard when you're los
 From: [Cavs vs Knicks \| Evan Mobley Post Game \| 12.21.2026](https://www.youtube.com/watch?v=izf-3F3BWY0) · *Cleveland Cavaliers*
 
 <small>[Clip it](presserclips://clip?v=izf-3F3BWY0&t=68&q=3) · [Send to Slack](presserclips://clip?v=izf-3F3BWY0&t=68&q=3&slack=1)</small>
+
+**17. Ousmane Dieng — "games like that where everybody compete, everybody play together, everybody like play hard, those game even though" — Ousmane Dieng on team competitiveness and process during losing streak** [01:10](https://www.youtube.com/watch?v=kr1Jipy3Do8&t=70s)
+
+**Unidentified speaker:** "I know you guys don't like losing. I know it's been eight in a row for this group, but when you talk about the process for this team, what has encouraged you about the way that you guys have competed the last couple of games and really all season?"
+
+**Ousmane Dieng:** "Games like that where everybody compete, everybody play together, everybody like play hard, those game even though we lose, those game are on the right path. Some of them were bad, like we were just getting blown out and the energy wasn't there. So if we can get every like every time like play like that, we going to get some win for sure."
+
+[https://www.youtube.com/watch?v=kr1Jipy3Do8&t=70s](https://www.youtube.com/watch?v=kr1Jipy3Do8&t=70s)
+
+From: [Ousmane Dieng Postgame Media Availability \| 12.21.26](https://www.youtube.com/watch?v=kr1Jipy3Do8) · *Milwaukee Bucks*
+
+<small>[Clip it](presserclips://clip?v=kr1Jipy3Do8&t=70&q=4) · [Send to Slack](presserclips://clip?v=kr1Jipy3Do8&t=70&q=4&slack=1)</small>
 
 ---
 
@@ -251,12 +267,6 @@ Walker Kessler: "I felt that after the first couple days of training camp. You a
 Walker Kessler: "Player development to me is not just can you develop a 21-year-old or a 19-year-old. That's certainly part of it, but at the end of my career when I was on my last legs, probably not a lot of room for improvement, right? But a lot of these guys are in that sweet spot where they are really good players. We want to make them better. Player development is also mindset growth. We really challenged him just with his mindset about playing with an edge and being relentless, and that is just steadily improved throughout the season."
 
 [https://www.youtube.com/watch?v=6HKcwys9oYI&t=370s](https://www.youtube.com/watch?v=6HKcwys9oYI&t=370s)
-
-**5. Austin Reaves — "I've spoken about it a million times, I want to be here my whole career." — Austin Reaves on his journey to playing for the Lakers** [12:47](https://www.youtube.com/watch?v=6HKcwys9oYI&t=767s)
-
-Austin Reaves: "It's a very cool thing for someone to say. I've spoken about it a million times, I want to be here my whole career. I grew up a Lakers fan in the middle of Arkansas. I kind of got to pick my team because we don't have much there, but I grew up a Laker fan. Obviously, for the story to come full circle and just get an opportunity to play here is special, and I don't take that for granted. I love LA, love the weather, I'll have to play golf, and obviously the basketball is second to none. Just being able to put that Laker name across my chest and go out and compete every night is an honor."
-
-[https://www.youtube.com/watch?v=6HKcwys9oYI&t=767s](https://www.youtube.com/watch?v=6HKcwys9oYI&t=767s)
 
 **6. Luka Doncic — "It's hard to get this chemistry together with such a new player so quickly." — Luka Doncic on the team's chemistry and room for improvement** [17:09](https://www.youtube.com/watch?v=6HKcwys9oYI&t=1029s)
 
@@ -373,6 +383,22 @@ AJ Green: "I think the past couple games we've had great fight, at times to resp
 [https://www.youtube.com/watch?v=9Kvemr9jzEE&t=98s](https://www.youtube.com/watch?v=9Kvemr9jzEE&t=98s)
 
 <small>[Clip it](presserclips://clip?v=9Kvemr9jzEE&t=98&q=4) · [Send to Slack](presserclips://clip?v=9Kvemr9jzEE&t=98&q=4&slack=1)</small>
+
+---
+
+## Austin Reaves on the Mr. Laker stuff — *HoopsHype*
+
+Source: [https://www.youtube.com/watch?v=9TtnXr0t2CA](https://www.youtube.com/watch?v=9TtnXr0t2CA)
+
+_Speakers identified: Austin Reaves_
+
+**1. Austin Reaves — "I want to be here my whole career" — Austin Reaves on his desire to remain a Laker long-term** [00:14](https://www.youtube.com/watch?v=9TtnXr0t2CA&t=14s)
+
+Austin Reaves: "That is a very cool thing for someone to say. I have spoken about it a million times, I want to be here my whole career. I grew up a Lakers fan in the middle of Arkansas, kind of got to pick my team because we do not have much there. To come full circle and get an opportunity to play here is special and I do not take that for granted. I love LA, love the weather, love to play golf, and obviously the basketball is second to none. Being able to put that Laker name across my chest and go out and compete every night is an honor."
+
+[https://www.youtube.com/watch?v=9TtnXr0t2CA&t=14s](https://www.youtube.com/watch?v=9TtnXr0t2CA&t=14s)
+
+<small>[Clip it](presserclips://clip?v=9TtnXr0t2CA&t=14&q=1) · [Send to Slack](presserclips://clip?v=9TtnXr0t2CA&t=14&q=1&slack=1)</small>
 
 ---
 
@@ -861,6 +887,22 @@ Micah Nori: "I thought **Hansen** was good. I'm not surprised by anything that *
 [https://www.youtube.com/watch?v=NQxFVVWSBxA&t=343s](https://www.youtube.com/watch?v=NQxFVVWSBxA&t=343s)
 
 <small>[Clip it](presserclips://clip?v=NQxFVVWSBxA&t=343&q=5) · [Send to Slack](presserclips://clip?v=NQxFVVWSBxA&t=343&q=5&slack=1)</small>
+
+---
+
+## YouTube title: Aaron Gordon on showing LA Clippers teammates how to win — *HoopsHype*
+
+Source: [https://www.youtube.com/watch?v=PUv2jOstCFc](https://www.youtube.com/watch?v=PUv2jOstCFc)
+
+_Speakers identified: Aaron Gordon_
+
+**1. Aaron Gordon — "The margin of talent in the NBA is very slim, from one to 450." — Aaron Gordon on the slim margin of talent in the NBA** [00:00](https://www.youtube.com/watch?v=PUv2jOstCFc&t=0s)
+
+Aaron Gordon: "I just want to show these guys how to win. When it comes down to it, what it takes to win, what it takes to win at the highest level. The margin of talent in the NBA is very slim, from one to 450. It is very slim. You have your top guys, and then the rest of the league is very, very close where it can be anybody's day. Anybody in the NBA that is playing on that given night, they can be the best player in the world. That is just how the NBA is. There is so much talent in this league. Coming into games, anybody can beat anybody on any given night, and that is where we need to start from, a belief that we can go out and we can compete with anybody and stay consistent in that."
+
+[https://www.youtube.com/watch?v=PUv2jOstCFc&t=0s](https://www.youtube.com/watch?v=PUv2jOstCFc&t=0s)
+
+<small>[Clip it](presserclips://clip?v=PUv2jOstCFc&t=0&q=1) · [Send to Slack](presserclips://clip?v=PUv2jOstCFc&t=0&q=1&slack=1)</small>
 
 ---
 

@@ -3214,5 +3214,38 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "9TtnXr0t2CA": {
+   "channel": "HoopsHype",
+   "clip_count": 1,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T14:18:18Z",
+   "run_id": "2026-12-22T1417Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-22",
+   "speaker": "Austin Reaves",
+   "title": "Austin Reaves on the Mr. Laker stuff",
+   "top_quote": "That is a very cool thing for someone to say. I have spoken about it a million times, I want to be here my whole career. I grew up a Lakers fan in the middle of Arkansas, kind of got to pick my team because we do not have much there. To come full circle and get an opportunity to play here is special and I do not take that for granted. I love LA, love the weather, love to play golf, and obviously the basketball is second to none. Being able to put that Laker name across my chest and go out and compete every night is an honor.",
+   "video_id": "9TtnXr0t2CA"
+  },
+  "PUv2jOstCFc": {
+   "channel": "HoopsHype",
+   "clip_count": 1,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T14:18:18Z",
+   "run_id": "2026-12-22T1417Z-14utc",
+   "run_slot": "14utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-22",
+   "speaker": "Aaron Gordon",
+   "title": "YouTube title: Aaron Gordon on showing LA Clippers teammates how to win",
+   "top_quote": "I just want to show these guys how to win. When it comes down to it, what it takes to win, what it takes to win at the highest level. The margin of talent in the NBA is very slim, from one to 450. It is very slim. You have your top guys, and then the rest of the league is very, very close where it can be anybody's day. Anybody in the NBA that is playing on that given night, they can be the best player in the world. That is just how the NBA is. There is so much talent in this league. Coming into games, anybody can beat anybody on any given night, and that is where we need to start from, a belief that we can go out and we can compete with anybody and stay consistent in that.",
+   "video_id": "PUv2jOstCFc"
+  }
+ }
 }

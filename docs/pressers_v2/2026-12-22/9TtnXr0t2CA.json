@@ -1,0 +1,51 @@
+{
+  "video_title": "Austin Reaves on the Mr. Laker stuff",
+  "speakers_seen": [
+    "Austin Reaves"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Austin Reaves",
+      "timestamp": "00:14",
+      "summary_phrase": "Austin Reaves on his desire to remain a Laker long-term",
+      "names_mentioned": [
+        "Scotty Brooks"
+      ],
+      "excerpt": "I want to be here my whole career",
+      "quote": "That is a very cool thing for someone to say. I have spoken about it a million times, I want to be here my whole career. I grew up a Lakers fan in the middle of Arkansas, kind of got to pick my team because we do not have much there. To come full circle and get an opportunity to play here is special and I do not take that for granted. I love LA, love the weather, love to play golf, and obviously the basketball is second to none. Being able to put that Laker name across my chest and go out and compete every night is an honor.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Austin Reaves on his future with the Lakers: I want to be here my whole career. To come full circle and get an opportunity to play here is special and I do not take that for granted.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves discusses his desire to remain with the Los Angeles Lakers for his entire career during a media availability session.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "9TtnXr0t2CA",
+  "url": "https://www.youtube.com/watch?v=9TtnXr0t2CA",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-22T13:03:34Z",
+  "duration_seconds": 60,
+  "processed_at": "2026-12-22T14:18:14Z",
+  "run_id": "2026-12-22T1417Z-14utc",
+  "is_one_off": false
+}
