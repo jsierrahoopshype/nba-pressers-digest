@@ -1,0 +1,273 @@
+{
+  "video_title": "Lakers vs Pacers | Postgame Interviews x Highlights: December 21, 2026",
+  "speakers_seen": [
+    "JJ Redick",
+    "Walker Kessler",
+    "Austin Reaves",
+    "Jake Laravia",
+    "Luka Doncic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "JJ Redick",
+      "timestamp": "00:00",
+      "summary_phrase": "JJ Redick on the Lakers' fourth-quarter adjustments against the Pacers",
+      "names_mentioned": [
+        "Walker"
+      ],
+      "excerpt": "We made some adjustments just with our spacing, getting Walker down the floor, giving our guys room.",
+      "quote": "We had a not great start to the fourth for us. There were a few adjustments along the way. We said before the game they were a heavy shift, heavy nail shift. We knew they were going to be in some shock. We generated a lot of great looks in that first half and didn't hit at a particularly high clip. We had our lowest paint touch rate for a half for the season. We were percentile one, which is not good. You want to be like 99th percentile. We made some adjustments just with our spacing, getting Walker down the floor, giving our guys room to operate. We did a much better job of touching the paint in the second half.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 47,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JJ Redick on the Lakers fourth quarter adjustments against the Pacers: We made some adjustments just with our spacing, getting Walker down the floor, giving our guys room to operate. We did a much better job of touching the paint in the second half.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAL",
+          "IND"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick explains the fourth-quarter adjustments made to improve spacing and paint touches against the Pacers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "JJ Redick",
+      "timestamp": "01:23",
+      "summary_phrase": "JJ Redick explains the defensive strategy against the Pacers' offense",
+      "names_mentioned": [
+        "Siakam",
+        "Zubac"
+      ],
+      "excerpt": "I thought we probably played too much zone, but that was in some ways by necessity.",
+      "quote": "I thought we probably played too much zone, but that was in some ways by necessity because of the three and four nights and because of their playstyle. I didn't want our guys basically running around chasing them and having to do a million squared reds and guard six different actions on every play. There was at least some thought and strategy to playing as much zone as we did because it wasn't as effective, and that's primarily because Siakam and Zubac just killed it any time they caught it at the free-throw line.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "JJ Redick admits the Lakers played too much zone against the Pacers: I did not want our guys basically running around chasing them and having to do a million squared reds and guard six different actions on every play.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Pascal Siakam",
+          "Ivica Zubac"
+        ],
+        "teams": [
+          "LAL",
+          "IND"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "JJ Redick discusses the defensive strategy of using zone coverage against the Pacers and the impact of Pascal Siakam and Ivica Zubac.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Walker Kessler",
+      "timestamp": "03:59",
+      "summary_phrase": "Walker Kessler on the Lakers' defensive potential this season",
+      "names_mentioned": [],
+      "excerpt": "I felt that after the first couple days of training camp.",
+      "quote": "I felt that after the first couple days of training camp. You are going to have stretches of the season because you are playing different types of teams where your defense is going to be a little up or a little down. I felt pretty confident. We had said with the two previous groups, can we be a top 15 defense and a really good offense? I think this year it was like, maybe top 15, we can even be better than that. We still got a lot of room to grow, but I was confident after two days.",
+      "text_blocks": [],
+      "start_seconds": 239,
+      "end_seconds": 277,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Walker Kessler on the Lakers defensive potential: We had said with the two previous groups, can we be a top 15 defense and a really good offense? I think this year it was like, maybe top 15, we can even be better than that.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Walker Kessler reflects on his early-season confidence regarding the Lakers' defensive potential.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Walker Kessler",
+      "timestamp": "06:10",
+      "summary_phrase": "Walker Kessler on his player development and mindset",
+      "names_mentioned": [],
+      "excerpt": "Player development to me is not just can you develop a 21-year-old or a 19-year-old.",
+      "quote": "Player development to me is not just can you develop a 21-year-old or a 19-year-old. That's certainly part of it, but at the end of my career when I was on my last legs, probably not a lot of room for improvement, right? But a lot of these guys are in that sweet spot where they are really good players. We want to make them better. Player development is also mindset growth. We really challenged him just with his mindset about playing with an edge and being relentless, and that is just steadily improved throughout the season.",
+      "text_blocks": [],
+      "start_seconds": 370,
+      "end_seconds": 407,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Walker Kessler on player development: Player development is also mindset growth. We really challenged him just with his mindset about playing with an edge and being relentless, and that is just steadily improved throughout the season.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Walker Kessler discusses his philosophy on player development and the importance of mindset growth.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Austin Reaves",
+      "timestamp": "12:47",
+      "summary_phrase": "Austin Reaves on his journey to playing for the Lakers",
+      "names_mentioned": [],
+      "excerpt": "I've spoken about it a million times, I want to be here my whole career.",
+      "quote": "It's a very cool thing for someone to say. I've spoken about it a million times, I want to be here my whole career. I grew up a Lakers fan in the middle of Arkansas. I kind of got to pick my team because we don't have much there, but I grew up a Laker fan. Obviously, for the story to come full circle and just get an opportunity to play here is special, and I don't take that for granted. I love LA, love the weather, I'll have to play golf, and obviously the basketball is second to none. Just being able to put that Laker name across my chest and go out and compete every night is an honor.",
+      "text_blocks": [],
+      "start_seconds": 767,
+      "end_seconds": 814,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Austin Reaves on his Lakers tenure: I want to be here my whole career. I grew up a Laker fan. Obviously, for the story to come full circle and just get an opportunity to play here is special, and I do not take that for granted.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Austin Reaves shares his appreciation for playing for the Lakers and his desire to remain with the team long-term.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Luka Doncic",
+      "timestamp": "17:09",
+      "summary_phrase": "Luka Doncic on the team's chemistry and room for improvement",
+      "names_mentioned": [],
+      "excerpt": "It's hard to get this chemistry together with such a new player so quickly.",
+      "quote": "I think we have a special team. It's hard to get this chemistry together with such a new player so quickly. I think we still have a lot of room for improvement.",
+      "text_blocks": [],
+      "start_seconds": 1029,
+      "end_seconds": 1041,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Luka Doncic on the Lakers chemistry: I think we have a special team. It is hard to get this chemistry together with such a new player so quickly. I think we still have a lot of room for improvement.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Luka Doncic comments on the team's chemistry and the need for continued improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Luka Doncic",
+      "timestamp": "17:20",
+      "summary_phrase": "Luka Doncic on Jake's development this season",
+      "names_mentioned": [
+        "Jake"
+      ],
+      "excerpt": "Obviously this summer I think he did a lot to improve a lot.",
+      "quote": "Obviously this summer I think he did a lot to improve a lot. Shooting, defense, everything he can improve. So this summer was I think really big for him and I think he is playing amazing basketball right now for us.",
+      "text_blocks": [],
+      "start_seconds": 1040,
+      "end_seconds": 1056,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Luka Doncic praises his teammate: Obviously this summer I think he did a lot to improve a lot. Shooting, defense, everything he can improve. So this summer was I think really big for him and I think he is playing amazing basketball right now.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jake Laravia"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Luka Doncic praises the offseason development and current performance of teammate Jake Laravia.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Luka Doncic",
+      "timestamp": "19:23",
+      "summary_phrase": "Luka Doncic on the pressure of playing for the Lakers",
+      "names_mentioned": [],
+      "excerpt": "Obviously there's some pressure being a Laker, but you just got to encourage it.",
+      "quote": "Obviously there's some pressure being a Laker, but you just got to encourage it. For me it's very fun. I think for Walker too. He's been improving a lot and the way if he plays like this, you know, it's going to be hard to beat us.",
+      "text_blocks": [],
+      "start_seconds": 1163,
+      "end_seconds": 1181,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Luka Doncic on the pressure of playing for the Lakers: Obviously there is some pressure being a Laker, but you just got to encourage it. For me it is very fun. If he plays like this, you know, it is going to be hard to beat us.",
+      "team": "Los Angeles Lakers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Walker Kessler"
+        ],
+        "teams": [
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Luka Doncic discusses the pressure of playing for the Lakers and commends the recent improvement of Walker Kessler.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "6HKcwys9oYI",
+  "url": "https://www.youtube.com/watch?v=6HKcwys9oYI",
+  "channel_team": "Los Angeles Lakers",
+  "published": "2026-12-22T07:30:00Z",
+  "duration_seconds": 1225,
+  "processed_at": "2026-12-22T08:12:36Z",
+  "run_id": "2026-12-22-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
