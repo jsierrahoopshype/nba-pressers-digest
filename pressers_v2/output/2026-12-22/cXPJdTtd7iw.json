@@ -1,0 +1,187 @@
+{
+  "video_title": "Kevin Durant Contract Terminated By Nike Over An Investment",
+  "speakers_seen": [
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Unidentified speaker",
+      "timestamp": "00:03",
+      "summary_phrase": "Nike terminates Kevin Durant's lifetime contract over competing basketball league investment",
+      "names_mentioned": [
+        "Kevin Durant"
+      ],
+      "excerpt": "Nike terminated its partnership with Kevin Durant on December 21st, effective immediately.",
+      "quote": "Nike terminated its partnership with Kevin Durant on December 21st, effective immediately. According to ESPN, the reason is Durant's investment in the Futures Basketball League, an under-18 circuit launching next year that competes directly with Nike's Elite Youth Basketball League, aka EYBL, an AAU circuit for basketball players under the age of 18.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 23,
+      "speaker_confidence": "inferred",
+      "news_score": 10,
+      "social_score": 7,
+      "social_post": "Nike has terminated Kevin Durant's lifetime contract. The move comes after Durant invested in the Futures Basketball League, which competes directly with Nike's EYBL circuit.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Kevin Durant"
+        ],
+        "teams": [],
+        "topics": [
+          "contracts"
+        ],
+        "context": "An unidentified speaker reports that Nike has terminated Kevin Durant's lifetime contract due to his investment in a competing basketball league.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Unidentified speaker",
+      "timestamp": "00:40",
+      "summary_phrase": "Kevin Durant expresses shock and sadness over Nike contract termination",
+      "names_mentioned": [
+        "Kevin Durant"
+      ],
+      "excerpt": "Durant said he was shocked and saddened. He said he had invested millions in his own team.",
+      "quote": "Durant said he was shocked and saddened. He said he had invested millions in his own team, Team Durant, to compete in EYBL, and that he planned to keep supporting it. He then added that the game does not stop and that he will see everyone Wednesday in Philadelphia.",
+      "text_blocks": [],
+      "start_seconds": 40,
+      "end_seconds": 59,
+      "speaker_confidence": "inferred",
+      "news_score": 7,
+      "social_score": 8,
+      "social_post": "Kevin Durant says he is shocked and saddened by Nike terminating his lifetime deal. Despite the news, Durant says the game does not stop and he will be ready to play in Philadelphia on Wednesday.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kevin Durant"
+        ],
+        "teams": [],
+        "topics": [],
+        "context": "An unidentified speaker describes Kevin Durant's reaction to the termination of his Nike contract.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Unidentified speaker",
+      "timestamp": "01:00",
+      "summary_phrase": "LeBron James remains with Nike despite investing in the same league",
+      "names_mentioned": [
+        "LeBron James",
+        "Kevin Durant",
+        "Paolo Banchero"
+      ],
+      "excerpt": "LeBron James is still a Nike athlete in good standing, and he's negotiating to dissolve his stake.",
+      "quote": "LeBron James is still a Nike athlete in good standing, and he's negotiating to dissolve his stake. Paolo Banchero is involved too, and Nike hasn't touched his contract. So, is this about the league or about the long-term value? CBS's Sam Quinn thinks Nike simply believes a lifetime deal with LeBron is a better investment than one with Durant. Durant lacks that single massive fan base that a Kobe or a Kyrie has.",
+      "text_blocks": [],
+      "start_seconds": 60,
+      "end_seconds": 88,
+      "speaker_confidence": "inferred",
+      "news_score": 8,
+      "social_score": 6,
+      "social_post": "LeBron James and Paolo Banchero also invested in the Futures Basketball League but remain with Nike. Analysts suggest Nike values LeBron's long-term brand power more than Durant's in this specific business decision.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "LeBron James",
+          "Kevin Durant",
+          "Paolo Banchero"
+        ],
+        "teams": [],
+        "topics": [
+          "contracts"
+        ],
+        "context": "An unidentified speaker discusses how other Nike athletes like LeBron James and Paolo Banchero are handling their investments in the same league.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Unidentified speaker",
+      "timestamp": "01:36",
+      "summary_phrase": "Kyle Kuzma criticizes Nike's recent sales performance and marketing strategy",
+      "names_mentioned": [
+        "Kyle Kuzma"
+      ],
+      "excerpt": "Kuz says sales have been flat or falling for 13 straight quarters.",
+      "quote": "Kuz says sales have been flat or falling for 13 straight quarters, and that Nike handed the FBL the biggest free commercial ever.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 105,
+      "speaker_confidence": "inferred",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Kyle Kuzma is weighing in on the Nike and Durant split, noting that Nike sales have been flat for 13 straight quarters and claiming the company just gave the FBL the biggest free commercial ever.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [],
+        "topics": [],
+        "context": "An unidentified speaker quotes Kyle Kuzma criticizing Nike's recent sales performance and marketing strategy.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Unidentified reporter",
+      "timestamp": "01:57",
+      "summary_phrase": "Kevin Durant's potential future sneaker partners after Nike departure",
+      "names_mentioned": [
+        "Kevin Durant",
+        "Anthony Edwards",
+        "James Harden",
+        "Damian Lillard",
+        "Cooper Flagg",
+        "Kyrie Irving",
+        "Klay Thompson",
+        "Stephen Curry"
+      ],
+      "excerpt": "So who is going to sign Kevin Durant? It's 2016 all over again.",
+      "quote": "So who is going to sign Kevin Durant? It's 2016 all over again. Is it a Chinese brand like Anta or Li-Ning? Or an outlier like Puma or a brand from his home state such as Under Armour?",
+      "text_blocks": [],
+      "reporter_question": true,
+      "speaker_confidence": "inferred",
+      "start_seconds": 117,
+      "end_seconds": 132,
+      "news_score": 5,
+      "social_score": 5,
+      "social_post": "With Kevin Durant now a sneaker free agent, the speculation begins on his next partner. Could he head to a brand like Anta, Li-Ning, Puma, or Under Armour?",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Kevin Durant"
+        ],
+        "teams": [],
+        "topics": [
+          "contracts"
+        ],
+        "context": "An unidentified reporter speculates on which footwear brands might sign Kevin Durant following his departure from Nike.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "cXPJdTtd7iw",
+  "url": "https://www.youtube.com/watch?v=cXPJdTtd7iw",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-22T20:13:02Z",
+  "duration_seconds": 157,
+  "processed_at": "2026-12-22T20:19:00Z",
+  "run_id": "2026-12-22T2018Z-20utc",
+  "is_one_off": false
+}

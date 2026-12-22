@@ -3226,5 +3226,102 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "8FxLg194K5c": {
+   "channel": "Boston Celtics",
+   "clip_count": 3,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T20:19:38Z",
+   "run_id": "2026-12-22T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-22",
+   "speaker": "Payton Pritchard",
+   "title": "Payton Pritchard KNEW Celtics Would Still Be Good After Trade | Practice Interview",
+   "top_quote": "I knew we were going to be good. We were good last year and we didn't even have JT last year, so having JT and then having Paul, I knew we were going to be really good. I don't really listen to what the media and them say, they make up their own stuff of what they think, but I knew we were going to be good.",
+   "video_id": "8FxLg194K5c"
+  },
+  "ADG0UvZKm78": {
+   "channel": "Dallas Mavericks",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T20:19:38Z",
+   "run_id": "2026-12-22T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-22",
+   "speaker": "Sergio De Larrea",
+   "title": "Sergio De Larrea & Dereck Lively II | Full Dallas Mavericks Shootaround Interviews",
+   "top_quote": "If I go in, I will try to help the team in as much as I can. The team right now is doing a really good job. I think the things are very good now. It has been a long two months. It has been great also to develop other areas of my body. We worked a lot on the gym. We worked a lot the strength for the knee, so I think also it was a great time to create other things.",
+   "video_id": "ADG0UvZKm78"
+  },
+  "GzQ_k7nPYhI": {
+   "channel": "LA Clippers",
+   "clip_count": 9,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T20:19:38Z",
+   "run_id": "2026-12-22T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-22",
+   "speaker": "Tyronn Lue",
+   "title": "Aaron Gordon speaks to media for first time as Clipper | Post Game vs. Nuggests",
+   "top_quote": "When you get beat like that it is deflating. When you are not making shots, you are not getting stops, and they run an offense with a lot of pace. If you are not talking, you are not communicating, they are a lot like Golden State and they stay there and embarrass you. I do not think we were physical enough, I do not think we talked enough defensively, and then offensively we just did not move the ball, we did not move bodies.",
+   "video_id": "GzQ_k7nPYhI"
+  },
+  "blYQWpVIxb8": {
+   "channel": "HoopsHype",
+   "clip_count": 10,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T20:19:38Z",
+   "run_id": "2026-12-22T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-22",
+   "speaker": "Ciro",
+   "title": "G League Showcase 2026: NBA Prospects, Rob Dillingham & NBA Europe | HoopsHype",
+   "top_quote": "The biggest problem with the G League is there isn't a lot of true big men, because if you're a big man who doesn't make the NBA, you can make more money just going overseas. I can tell you this was the weakest G League draft pool, like, in the whole league, and this is not just his opinion, but a lot of the people we've been hearing from have been saying the same thing.",
+   "video_id": "blYQWpVIxb8"
+  },
+  "cXPJdTtd7iw": {
+   "channel": "HoopsHype",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T20:19:38Z",
+   "run_id": "2026-12-22T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": false,
+   "slot_date": "2026-12-22",
+   "speaker": "",
+   "title": "Kevin Durant Contract Terminated By Nike Over An Investment",
+   "top_quote": "Nike terminated its partnership with Kevin Durant on December 21st, effective immediately. According to ESPN, the reason is Durant's investment in the Futures Basketball League, an under-18 circuit launching next year that competes directly with Nike's Elite Youth Basketball League, aka EYBL, an AAU circuit for basketball players under the age of 18.",
+   "video_id": "cXPJdTtd7iw"
+  },
+  "kWFHefzzrs4": {
+   "channel": "Oklahoma City Thunder",
+   "clip_count": 11,
+   "content_type": "presser",
+   "date": "2026-12-22",
+   "is_one_off": false,
+   "queued_at": "2026-12-22T20:19:38Z",
+   "run_id": "2026-12-22T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-22",
+   "speaker": "Josh Dix",
+   "title": "Shootaround Media Availability with Josh Dix | December 22, 2026 | OKC Thunder",
+   "top_quote": "You guys had that two-game road trip, tough night in Charlotte. Everything broke the Hornets' way it seemed, but then you guys bounce back and played one of the better games of the season in Atlanta. What did you feel inside of the team in terms of having that bounce-back mentality, the resilience, and then going out and performing? I feel like it was a team effort, we all kind of came together, especially after Charlotte and what happened with AJ. So we wanted to come out and play for him.",
+   "video_id": "kWFHefzzrs4"
+  }
+ }
 }

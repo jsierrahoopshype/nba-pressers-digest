@@ -1,0 +1,460 @@
+{
+  "video_title": "Shootaround Media Availability with Josh Dix | December 22, 2026 | OKC Thunder",
+  "speakers_seen": [
+    "Nick Gallo",
+    "Josh Dix"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Josh Dix",
+      "speakers": [
+        "Unidentified reporter",
+        "Josh Dix"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Josh Dix on the Thunder's resilient team effort against Atlanta",
+      "names_mentioned": [
+        "Josh Dix",
+        "AJ"
+      ],
+      "excerpt": "I feel like it was a team effort, we all kind of came together, especially after Charlotte.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You guys had that two-game road trip, tough night in Charlotte. Everything broke the Hornets' way it seemed, but then you guys bounce back and played one of the better games of the season in Atlanta. What did you feel inside of the team in terms of having that bounce-back mentality, the resilience, and then going out and performing?"
+        },
+        {
+          "speaker": "Josh Dix",
+          "text": "I feel like it was a team effort, we all kind of came together, especially after Charlotte and what happened with AJ. So we wanted to come out and play for him."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Josh Dix says the Thunder were motivated to bounce back against Atlanta after the tough loss in Charlotte and the injury to AJ: We wanted to come out and play for him.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "AJ"
+        ],
+        "teams": [
+          "OKC",
+          "CHA",
+          "ATL"
+        ],
+        "topics": [],
+        "context": "Josh Dix discusses the team's resilience and motivation to play for their injured teammate AJ following a loss in Charlotte.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Josh Dix",
+      "speakers": [
+        "Nick Gallo",
+        "Josh Dix"
+      ],
+      "timestamp": "00:37",
+      "summary_phrase": "Josh Dix on his defensive role and team trust",
+      "names_mentioned": [
+        "Josh Dix",
+        "AC",
+        "K-Rich"
+      ],
+      "excerpt": "Just continuing to rely on my teammates, get help from them, they do a lot.",
+      "text_blocks": [
+        {
+          "speaker": "Nick Gallo",
+          "text": "You were in some critical stretches of the game, particularly in the second half. The defense really popped. You had a block down low that really was a momentum turner. What did you feel out there on the floor in those moments in terms of your performance?"
+        },
+        {
+          "speaker": "Josh Dix",
+          "text": "Just trying to do whatever it takes to win, whether that's guarding, spacing the floor, all that. Just continuing to rely on my teammates, get help from them. They, like AC, K-Rich, they do a lot, talk to me where I need to be."
+        }
+      ],
+      "start_seconds": 37,
+      "end_seconds": 72,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Josh Dix on his defensive role for the Thunder: Just trying to do whatever it takes to win, whether that is guarding or spacing the floor. Relying on teammates like AC and K-Rich to tell me where I need to be.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Alex Caruso",
+          "Kenrich Williams"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Josh Dix explains how he relies on teammates like Alex Caruso and Kenrich Williams for defensive guidance during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Josh Dix",
+      "speakers": [
+        "Unidentified reporter",
+        "Josh Dix"
+      ],
+      "timestamp": "01:33",
+      "summary_phrase": "Josh Dix on his preparation and defensive positioning",
+      "names_mentioned": [
+        "Josh Dix",
+        "Shai Gilgeous-Alexander",
+        "Jalen Williams",
+        "Davis Bertans"
+      ],
+      "excerpt": "Finding windows for them and spacing for them, but also defensively just being in the right spots.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "When you work with assistant coaches in preparation for each game, what are some of the key things that you're preparing on and thinking about as you're reviewing film and talking through it?"
+        },
+        {
+          "speaker": "Josh Dix",
+          "text": "Just the right spots to be in, defensively and offensively. When Shai, or J-Dub, or Davis is driving, just finding windows for them and spacing for them, but also defensively just being in the right spots."
+        }
+      ],
+      "start_seconds": 93,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Josh Dix on his preparation: Just the right spots to be in, defensively and offensively. When Shai, or J-Dub, or Davis is driving, just finding windows for them and spacing for them.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander",
+          "Jalen Williams",
+          "Davis"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Josh Dix describes his process of preparing for games and finding offensive spacing for teammates like Shai Gilgeous-Alexander and Jalen Williams.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Josh Dix",
+      "speakers": [
+        "Unidentified reporter",
+        "Josh Dix"
+      ],
+      "timestamp": "01:55",
+      "summary_phrase": "Josh Dix on adjusting to the Thunder's guard-screening system",
+      "names_mentioned": [
+        "Josh Dix",
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "I feel like it's a lot harder to guard, especially when you got a guy like Shai.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You guys as a team, in this Thunder squad, has for years done a lot of guard-guard screening actions. Was that fairly new to you as you came up here and what's that been like adjusting to it?"
+        },
+        {
+          "speaker": "Josh Dix",
+          "text": "A little bit. I worked on it a little bit in college, but definitely knew it was more with the bigs. But yeah, it's been good. I feel like it's a lot harder to guard, especially when you got a guy like Shai who is getting hounded by the best defenders every night."
+        }
+      ],
+      "start_seconds": 115,
+      "end_seconds": 150,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Josh Dix on the Thunder guard-screening system: It is a lot harder to guard, especially when you have a guy like Shai who is getting hounded by the best defenders every night.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Josh Dix discusses the challenge of adjusting to the Thunder's guard-screening system and playing alongside Shai Gilgeous-Alexander.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Josh Dix",
+      "speakers": [
+        "Nick Gallo",
+        "Josh Dix"
+      ],
+      "timestamp": "02:37",
+      "summary_phrase": "Josh Dix on the physical nature of the Detroit Pistons",
+      "names_mentioned": [
+        "Josh Dix"
+      ],
+      "excerpt": "Very physical, they're going to crash the glass really hard and pressure defensively.",
+      "text_blocks": [
+        {
+          "speaker": "Nick Gallo",
+          "text": "Tell me about this Detroit squad. I know that they're down a couple guys, but obviously very talented and very physical team."
+        },
+        {
+          "speaker": "Josh Dix",
+          "text": "Very physical, they're going to crash the glass really hard and pressure defensively. So we just got to be ready and create advantages on offense."
+        }
+      ],
+      "start_seconds": 157,
+      "end_seconds": 175,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Josh Dix on the upcoming matchup with Detroit: They are a very physical team. They are going to crash the glass really hard and pressure defensively. We just have to be ready.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Josh Dix previews the upcoming game against the Detroit Pistons, noting their physical style of play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Josh Dix",
+      "speakers": [
+        "Unidentified reporter",
+        "Josh Dix"
+      ],
+      "timestamp": "03:13",
+      "summary_phrase": "Josh Dix on his transition to the NBA and roster depth",
+      "names_mentioned": [
+        "Josh Dix"
+      ],
+      "excerpt": "It's tough, but I think playing with the G League a little bit has helped.",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You come in here as a rookie, as a two-way player, and all of a sudden you're on a roster that's got like 11 healthy guys most nights. What's this been like for you just on a human level of digesting all of the opportunity that you've gotten so early?"
+        },
+        {
+          "speaker": "Josh Dix",
+          "text": "It's been crazy. Some stretches you won't play for a little bit, and then there'll be a couple injuries and now you're back in it. It's tough, but I think playing with the G League a little bit has helped, getting good minutes down there. It's been crazy, but just got to stay ready."
+        }
+      ],
+      "start_seconds": 193,
+      "end_seconds": 233,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Josh Dix on his rookie season as a two-way player: It has been crazy. Some stretches you won't play for a little bit, and then there will be a couple injuries and now you are back in it. You just have to stay ready.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Josh Dix reflects on his experience as a two-way player receiving unexpected opportunities due to teammate injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Josh Dix",
+      "timestamp": "04:03",
+      "summary_phrase": "Josh Dix on defensive team identity and growth",
+      "names_mentioned": [
+        "Josh Dix"
+      ],
+      "excerpt": "We got some of our best defenders out right now, so it's kind of got to be collective.",
+      "quote": "I think just playing team defense, being in help. We got some of our best defenders out right now, so it's kind of got to be collective group. I think just being more physical and chasing guys around and being in the right spots, I feel like that's where I've grown.",
+      "text_blocks": [],
+      "start_seconds": 243,
+      "end_seconds": 263,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Josh Dix on the Thunder defensive identity: We have some of our best defenders out right now, so it has to be a collective group. Being more physical and chasing guys around is where I have grown.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Josh Dix discusses the need for collective defensive effort while several of the team's best defenders are currently sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Josh Dix",
+      "timestamp": "04:31",
+      "summary_phrase": "Josh Dix on Jalen Williams' shooting and floor spacing",
+      "names_mentioned": [
+        "Jalen Williams"
+      ],
+      "excerpt": "It opens up the floor for everyone else too, but for him, it's easier because guys got to close.",
+      "quote": "It opens up the floor for everyone else too, but for him, it's easier because guys got to close out to him faster, out of control sometimes. So it allows him to get downhill and make plays for himself and others.",
+      "text_blocks": [],
+      "start_seconds": 271,
+      "end_seconds": 287,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Josh Dix on Jalen Williams: His shooting opens up the floor for everyone else. It allows him to get downhill and make plays for himself and others.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Williams"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Josh Dix explains how Jalen Williams' shooting ability creates spacing and driving opportunities for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Josh Dix",
+      "timestamp": "04:49",
+      "summary_phrase": "Josh Dix on Jalen Williams' personality and confidence",
+      "names_mentioned": [
+        "Jalen Williams"
+      ],
+      "excerpt": "It's good to see him warming up and he did a little three-point celebration in the last game.",
+      "quote": "It's good to see him warming up and he did a little three-point celebration in the last game. I told him that can't go away now. You hit it once, it can't just be a one-and-done thing, so he's got to keep it going.",
+      "text_blocks": [],
+      "start_seconds": 289,
+      "end_seconds": 306,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 6,
+      "social_post": "Josh Dix is holding Jalen Williams accountable for his new three-point celebration: I told him that can't go away now. You hit it once, it can't just be a one-and-done thing, so he has to keep it going.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Williams"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Josh Dix comments on Jalen Williams' growing confidence and his recent three-point celebration.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Josh Dix",
+      "timestamp": "05:18",
+      "summary_phrase": "Josh Dix on the value of his early NBA opportunities",
+      "names_mentioned": [
+        "Josh Dix"
+      ],
+      "excerpt": "Coming in as a two-way, you don't know how much opportunity you'll get, especially early in the year.",
+      "quote": "Coming in as a two-way, you don't know how much opportunity you'll get, especially early in the year. Unfortunately with guys going down, I've had more opportunity and it will be very valuable to me.",
+      "text_blocks": [],
+      "start_seconds": 318,
+      "end_seconds": 331,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Josh Dix on his early NBA opportunity: Coming in as a two-way, you don't know how much opportunity you will get. Unfortunately with guys going down, I have had more opportunity and it will be very valuable to me.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Josh Dix reflects on the value of the playing time he has received as a two-way player following injuries to other roster members.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Josh Dix",
+      "timestamp": "05:34",
+      "summary_phrase": "Josh Dix on his favorite NBA Christmas memories",
+      "names_mentioned": [
+        "LeBron James"
+      ],
+      "excerpt": "I watched a lot of NBA on Christmas, usually it was LeBron growing up.",
+      "quote": "I watched a lot of NBA on Christmas, usually it was LeBron growing up. I think he was on pretty much all the time, so I like the Christmas jerseys when they used to do that, so that was cool.",
+      "text_blocks": [],
+      "start_seconds": 334,
+      "end_seconds": 349,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 5,
+      "social_post": "Josh Dix on his NBA Christmas memories: I watched a lot of NBA on Christmas, usually it was LeBron growing up. I like the Christmas jerseys when they used to do that, so that was cool.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "LeBron James"
+        ],
+        "teams": [
+          "OKC",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Josh Dix shares his childhood memories of watching LeBron James play in NBA Christmas games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "kWFHefzzrs4",
+  "url": "https://www.youtube.com/watch?v=kWFHefzzrs4",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-22T18:17:32Z",
+  "duration_seconds": 361,
+  "processed_at": "2026-12-22T20:19:11Z",
+  "run_id": "2026-12-22T2018Z-20utc",
+  "is_one_off": false
+}

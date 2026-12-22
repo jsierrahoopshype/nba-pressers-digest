@@ -1,0 +1,302 @@
+{
+  "video_title": "Aaron Gordon speaks to media for first time as Clipper | Post Game vs. Nuggests",
+  "speakers_seen": [
+    "Tyronn Lue",
+    "Aaron Gordon"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Tyronn Lue",
+      "timestamp": "01:30",
+      "summary_phrase": "Tyronn Lue on the team's lack of physical play and communication",
+      "names_mentioned": [],
+      "excerpt": "I don't think we were physical enough, I don't think we talked enough defensively",
+      "quote": "When you get beat like that it is deflating. When you are not making shots, you are not getting stops, and they run an offense with a lot of pace. If you are not talking, you are not communicating, they are a lot like Golden State and they stay there and embarrass you. I do not think we were physical enough, I do not think we talked enough defensively, and then offensively we just did not move the ball, we did not move bodies.",
+      "verbatim_original_language": "",
+      "start_seconds": 90,
+      "end_seconds": 122,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tyronn Lue says the Clippers were embarrassed by the Nuggets because they lacked physicality and failed to communicate on defense.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "LAC",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue discusses the team's poor performance and lack of communication during a loss to the Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Tyronn Lue",
+      "timestamp": "03:10",
+      "summary_phrase": "Tyronn Lue on the challenge of defending a team like Denver",
+      "names_mentioned": [
+        "Rui Hachimura",
+        "Nikola Jokic",
+        "Kentavious Caldwell-Pope",
+        "Jamal Murray"
+      ],
+      "excerpt": "You get an elite shooter in Rui, you get two great defenders in KCP and Jamal Murray",
+      "quote": "They can do a lot. You get an elite shooter in Rui, you get two great defenders in KCP and Jamal Murray, and Jamal who is also shooting by 45, 46 percent from three. You get two elite defenders and you get an elite shooter added to the offense they already have that they are already so great at, and so it makes them really elite, a tough team to come out the West.",
+      "verbatim_original_language": "",
+      "start_seconds": 190,
+      "end_seconds": 218,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Tyronn Lue breaks down why the Nuggets are so difficult to defend, citing their elite shooting and defensive versatility.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Rui Hachimura",
+          "Kentavious Caldwell-Pope",
+          "Jamal Murray"
+        ],
+        "teams": [
+          "LAC",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue analyzes the strengths of the Denver Nuggets roster following a game against them.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Tyronn Lue",
+      "timestamp": "03:44",
+      "summary_phrase": "Tyronn Lue on the need for better conditioning for Bones Hyland",
+      "names_mentioned": [
+        "Bones Hyland"
+      ],
+      "excerpt": "He has to get in better shape. He has not played in a while",
+      "quote": "He has to get in better shape. He has not played in a while and it is different than riding a bike and being on a stairmaster. He has to get in basketball shape and it is taking some time. You can see he is getting tired a lot of moments throughout the game, so I think just time and getting him in better basketball shape and he will get better.",
+      "verbatim_original_language": "",
+      "start_seconds": 224,
+      "end_seconds": 251,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Tyronn Lue says Bones Hyland needs to get into better basketball shape as he works his way back into the rotation.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bones Hyland"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Tyronn Lue explains that Bones Hyland needs to improve his conditioning to get into better basketball shape.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Aaron Gordon",
+      "timestamp": "06:35",
+      "summary_phrase": "Aaron Gordon on being caught off guard by the trade",
+      "names_mentioned": [],
+      "excerpt": "I was caught off guard. I thought we were starting to figure it out",
+      "quote": "I was caught off guard. I thought we were starting to figure it out, but the organization went in a different direction. It is the business of the game, it is the nature of the game, and change is good. I am excited for a new opportunity and a bigger role and helping these young guys figure out how to win.",
+      "verbatim_original_language": "",
+      "start_seconds": 395,
+      "end_seconds": 418,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 5,
+      "social_post": "Aaron Gordon admits he was caught off guard by the trade to the Clippers but says he is excited for a bigger role and a new opportunity.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC",
+          "DEN"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Aaron Gordon reflects on being surprised by his recent trade from the Denver Nuggets to the LA Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Aaron Gordon",
+      "timestamp": "08:44",
+      "summary_phrase": "Aaron Gordon on the honor of wearing number 32",
+      "names_mentioned": [],
+      "excerpt": "It means a lot that the organization would allow me to wear 32 to honor my brother",
+      "quote": "It means a lot that the organization would allow me to wear 32 to honor my brother. It is a number that I hold near and dear to my family and growing up is what I played in and it means a lot. I appreciate the faith that this organization has in me and the responsibility to wear this jersey with pride and carry myself and conduct my way that makes this organization proud.",
+      "verbatim_original_language": "",
+      "start_seconds": 524,
+      "end_seconds": 552,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 8,
+      "social_post": "Aaron Gordon says it means a lot to wear number 32 for the Clippers to honor his brother.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Aaron Gordon expresses gratitude to the Clippers organization for allowing him to wear jersey number 32 to honor his brother.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Aaron Gordon",
+      "timestamp": "09:37",
+      "summary_phrase": "Aaron Gordon on his pride in the relationships built in Denver",
+      "names_mentioned": [],
+      "excerpt": "I am most proud of the relationships that I have developed over the years",
+      "quote": "I am most proud of the relationships that I have developed over the years. When it is all said and done, some of the guys that I have played with in passing in Denver, we have made lifelong relationships and things that will supersede basketball. So obviously going into Denver as kind of like a question mark and leaving Denver as a champion and bringing the first ever championship to the city along with everybody that contributed.",
+      "verbatim_original_language": "",
+      "start_seconds": 577,
+      "end_seconds": 607,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Aaron Gordon reflects on his time in Denver, saying he is most proud of the lifelong relationships he built while winning a championship.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC",
+          "DEN"
+        ],
+        "topics": [],
+        "context": "Aaron Gordon reflects on the relationships he built and the championship he won during his time with the Denver Nuggets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Aaron Gordon",
+      "timestamp": "12:02",
+      "summary_phrase": "Aaron Gordon on the slim margin of talent in the NBA",
+      "names_mentioned": [],
+      "excerpt": "The margin of talent in the NBA is very slim. From 1 to 450, it is very slim",
+      "quote": "The margin of talent in the NBA is very slim. From 1 to 450, it is very slim. You have your top guys and then the rest of the league, it is very, very close where it can be anybody's day and anybody in the NBA that is playing on that given night, they can be the best player in the world. And that is just how the NBA is, there is so much talent in this league.",
+      "verbatim_original_language": "",
+      "start_seconds": 722,
+      "end_seconds": 752,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Aaron Gordon on the parity in the league: The margin of talent in the NBA is very slim and on any given night anyone can be the best player in the world.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Aaron Gordon comments on the high level of talent and the slim margin between players across the NBA.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Aaron Gordon",
+      "timestamp": "13:12",
+      "summary_phrase": "Aaron Gordon on mentoring and playing alongside Boban Marjanovic",
+      "names_mentioned": [
+        "Boban Marjanovic"
+      ],
+      "excerpt": "Boban has all the tools and skills to be a great player in this league",
+      "quote": "Boban has all the tools and skills to be a great player in this league. I am looking forward to not only mentoring him, but playing alongside him. I think that we do not have to sub in and out for each other. I believe that we can play alongside each other and that is going to give us a different dynamic of length, athleticism, and intangibles on the floor that is going to be crucial for us to win.",
+      "verbatim_original_language": "",
+      "start_seconds": 792,
+      "end_seconds": 823,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Aaron Gordon believes he and Boban Marjanovic can play alongside each other to provide a unique dynamic of length and athleticism.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Boban Marjanovic"
+        ],
+        "teams": [
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Aaron Gordon discusses his excitement about mentoring and playing alongside his new teammate Boban Marjanovic.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Aaron Gordon",
+      "timestamp": "17:10",
+      "summary_phrase": "Aaron Gordon on the emotional toll of being traded",
+      "names_mentioned": [],
+      "excerpt": "Of course you take it personally. As much as you like to say that it is a business",
+      "quote": "Of course you take it personally. As much as you like to say that it is a business, we are people. Sometimes I get lost in translation as commodities and assets. There is emotion tied to it and that is unavoidable, and I will be looking to kill Denver every time we play.",
+      "verbatim_original_language": "",
+      "start_seconds": 1030,
+      "end_seconds": 1050,
+      "speaker_confidence": "named",
+      "news_score": 9,
+      "social_score": 10,
+      "social_post": "Aaron Gordon on being traded: You take it personally because we are people, not just commodities. I will be looking to kill Denver every time we play.",
+      "team": "LA Clippers",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "LAC",
+          "DEN"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Aaron Gordon shares his emotional reaction to being traded and his competitive mindset regarding his former team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "GzQ_k7nPYhI",
+  "url": "https://www.youtube.com/watch?v=GzQ_k7nPYhI",
+  "channel_team": "LA Clippers",
+  "published": "2026-12-22T16:51:45Z",
+  "duration_seconds": 1070,
+  "processed_at": "2026-12-22T20:19:18Z",
+  "run_id": "2026-12-22T2018Z-20utc",
+  "is_one_off": false
+}

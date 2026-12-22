@@ -1,0 +1,127 @@
+{
+  "video_title": "Payton Pritchard KNEW Celtics Would Still Be Good After Trade | Practice Interview",
+  "speakers_seen": [
+    "Payton Pritchard",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Payton Pritchard",
+      "timestamp": "01:23",
+      "summary_phrase": "Payton Pritchard on the Celtics' confidence after the Jrue Holiday trade",
+      "names_mentioned": [
+        "Jrue Holiday",
+        "Kristaps Porzingis"
+      ],
+      "excerpt": "I knew we were going to be good. We were good last year and we didn't have JT",
+      "quote": "I knew we were going to be good. We were good last year and we didn't even have JT last year, so having JT and then having Paul, I knew we were going to be really good. I don't really listen to what the media and them say, they make up their own stuff of what they think, but I knew we were going to be good.",
+      "text_blocks": [],
+      "start_seconds": 83,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Payton Pritchard says he never doubted the Celtics would be good after the Jrue Holiday trade. He says he does not listen to the media because they make up their own stuff.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jrue Holiday"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Payton Pritchard discusses his confidence in the Celtics roster following the acquisition of Jrue Holiday.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Payton Pritchard",
+      "timestamp": "01:53",
+      "summary_phrase": "Payton Pritchard on Kristaps Porzingis's health and impact",
+      "names_mentioned": [
+        "Kristaps Porzingis"
+      ],
+      "excerpt": "I know the type of player PG is and always has been. He's healthy right now",
+      "quote": "I know the type of player PG is and always has been. He's healthy right now, so I know he had like the last two years he hasn't been as healthy, so it's good to see, but I've always known the player he is.",
+      "text_blocks": [],
+      "start_seconds": 113,
+      "end_seconds": 130,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Payton Pritchard on Kristaps Porzingis. He says it is good to see him healthy because he has known the type of player he is for a long time.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kristaps Porzingis"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Payton Pritchard comments on Kristaps Porzingis's health and his assessment of him as a player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Payton Pritchard",
+      "timestamp": "02:14",
+      "summary_phrase": "Payton Pritchard on the impact of Jrue Holiday on his career",
+      "names_mentioned": [
+        "Jrue Holiday"
+      ],
+      "excerpt": "What a teammate he was, unbelievable player, unbelievable person, but yeah, just a tremendous impact",
+      "quote": "What a teammate he was, unbelievable player, unbelievable person, but yeah, just a tremendous impact. Somebody that, you know, is a real friend and a hell of a player.",
+      "text_blocks": [],
+      "start_seconds": 134,
+      "end_seconds": 145,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Payton Pritchard calls Jrue Holiday an unbelievable player and person. He says Holiday had a tremendous impact on him as a teammate and a friend.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jrue Holiday"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Payton Pritchard reflects on the positive impact Jrue Holiday has had on him as a teammate.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: practice",
+  "format": "ytq-1",
+  "video_id": "8FxLg194K5c",
+  "url": "https://www.youtube.com/watch?v=8FxLg194K5c",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-22T16:17:24Z",
+  "duration_seconds": 181,
+  "processed_at": "2026-12-22T20:19:20Z",
+  "run_id": "2026-12-22T2018Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

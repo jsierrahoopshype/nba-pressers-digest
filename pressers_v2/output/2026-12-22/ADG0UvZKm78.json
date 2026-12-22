@@ -1,0 +1,265 @@
+{
+  "video_title": "Sergio De Larrea & Dereck Lively II | Full Dallas Mavericks Shootaround Interviews",
+  "speakers_seen": [
+    "Sergio De Larrea",
+    "Dereck Lively II"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Sergio De Larrea",
+      "timestamp": "00:00",
+      "summary_phrase": "Sergio De Larrea on his recovery and role with the Mavericks",
+      "names_mentioned": [],
+      "excerpt": "I will try to help the team in as much as I can.",
+      "quote": "If I go in, I will try to help the team in as much as I can. The team right now is doing a really good job. I think the things are very good now. It has been a long two months. It has been great also to develop other areas of my body. We worked a lot on the gym. We worked a lot the strength for the knee, so I think also it was a great time to create other things.",
+      "verbatim_original_language": "",
+      "start_seconds": 0,
+      "end_seconds": 32,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Sergio De Larrea says he is ready to help the Mavericks after a long two month recovery process. He notes he has been working hard in the gym to strengthen his knee.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Sergio De Larrea discusses his recovery from a knee injury and his readiness to contribute to the Mavericks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Sergio De Larrea",
+      "timestamp": "00:42",
+      "summary_phrase": "Sergio De Larrea on the physical demands of the NBA",
+      "names_mentioned": [],
+      "excerpt": "the physicality here is way different than Europe.",
+      "quote": "The game is so quick, so at that point I was adapting. Now I have to adapt again to the game, to the physicality. I am here for the team, I am here for help everyone in the team to make their best performance possible and to help the team to win.",
+      "verbatim_original_language": "",
+      "start_seconds": 42,
+      "end_seconds": 62,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Sergio De Larrea on his return to the court: I am here for the team, I am here for help everyone in the team to make their best performance possible and to help the team to win.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Sergio De Larrea reflects on the physical challenges of adapting to the speed and physicality of the NBA game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dereck Lively II",
+      "timestamp": "03:40",
+      "summary_phrase": "Dereck Lively II on his recovery process and team support",
+      "names_mentioned": [
+        "Tyson"
+      ],
+      "excerpt": "I've been thankful for every high day and every low day.",
+      "quote": "I'm just kind of grateful for the time that I've had. I've been thankful for every high day and every low day. I've been a lot of time with my daughter, a lot of time with my family, and leaning on my teammates. It's been a long process, but I'm happy at the point I'm at. I'm just thankful for the time that I've had. I've been thankful for every high day and every low day.",
+      "verbatim_original_language": "",
+      "start_seconds": 220,
+      "end_seconds": 249,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Dereck Lively II says he is grateful for the time he has had during his recovery process, noting he has been thankful for every high day and every low day.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dereck Lively II shares his perspective on the recovery process and the support he received from his family and teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dereck Lively II",
+      "timestamp": "04:58",
+      "summary_phrase": "Dereck Lively II on his physical recovery and future outlook",
+      "names_mentioned": [],
+      "excerpt": "they made sure that my foot is at the point where I don't need to worry about it.",
+      "quote": "They made sure that my foot is at the point where I don't need to worry about it no more. I'm at a point where now I need to focus on making sure every other point on my body is good and I don't have to worry about being out ever again.",
+      "verbatim_original_language": "",
+      "start_seconds": 298,
+      "end_seconds": 318,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dereck Lively II says his foot is at a point where he does not need to worry about it anymore and he is now focused on ensuring the rest of his body is ready to avoid future time off.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dereck Lively II provides an update on his foot injury and his focus on maintaining overall physical health.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dereck Lively II",
+      "timestamp": "05:20",
+      "summary_phrase": "Dereck Lively II on his active role while injured",
+      "names_mentioned": [
+        "Coop",
+        "Larry",
+        "Rez",
+        "Tarik"
+      ],
+      "excerpt": "it's hard to keep me away from the court.",
+      "quote": "It's hard to keep me away from the court. Even whenever I was at a point where I couldn't walk, they had to tell me to get the hell off the court, but I just wanted to be on the court. No matter if it's me talking to Coop, me talking to my rooks, no matter if it's Larry, Rez, Tarik, just being able to be a post to them, be someone that can get them light, give them worth of encouragement or just give them advice.",
+      "verbatim_original_language": "",
+      "start_seconds": 320,
+      "end_seconds": 353,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 7,
+      "social_post": "Dereck Lively II on his recovery: It is hard to keep me away from the court. Even when I could not walk, they had to tell me to get the hell off the court because I just wanted to be there.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dereck Lively II describes his desire to remain involved with his teammates while sidelined by injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dereck Lively II",
+      "timestamp": "06:24",
+      "summary_phrase": "Dereck Lively II on his contributions to the team",
+      "names_mentioned": [],
+      "excerpt": "I can put myself in a lot of ways, no matter if it's being an offensive hub.",
+      "quote": "I can put myself in a lot of ways, no matter if it's being an offensive hub to make sure that I get my teammates open or being a defensive anchor, making sure that I have every one of my teammates' back so that they know no matter what mistake that they're going to make, I'm going to clean it up.",
+      "verbatim_original_language": "",
+      "start_seconds": 384,
+      "end_seconds": 407,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dereck Lively II on his role: I can be an offensive hub to get my teammates open or a defensive anchor making sure that no matter what mistake they make, I am going to clean it up.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dereck Lively II explains his role as a defensive anchor and offensive facilitator for the Mavericks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dereck Lively II",
+      "timestamp": "06:44",
+      "summary_phrase": "Dereck Lively II on his skill development during injury",
+      "names_mentioned": [],
+      "excerpt": "I've been working on my touch, definitely been working on the way that I view the game.",
+      "quote": "I've been working on my touch, definitely been working on the way that I view the game, different angles, different ways that I can use my touch. There was a point of time where I wasn't allowed to jump, so I used that time to focus on my free throw, focus on my shot, and focus on the way that I'm going to have the ball in my hand, no matter if it's my right hand or my left hand.",
+      "verbatim_original_language": "",
+      "start_seconds": 404,
+      "end_seconds": 435,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dereck Lively II says he used his time off the court to focus on his touch, free throws, and ball handling while he was unable to jump.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dereck Lively II details the specific basketball skills he worked on while he was unable to jump due to injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Dereck Lively II",
+      "timestamp": "07:55",
+      "summary_phrase": "Dereck Lively II on the Mavericks' team identity",
+      "names_mentioned": [],
+      "excerpt": "I think the identity of the team is definitely been from being a new team, a young team.",
+      "quote": "I think the identity of the team is definitely been from being a new team, a young team. But we're learning a lot, and I think we're just becoming a very good foundation of what we definitely can become, and I think I can add a lot to it.",
+      "verbatim_original_language": "",
+      "start_seconds": 475,
+      "end_seconds": 494,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dereck Lively II says the Mavericks are learning a lot as a young team and are building a foundation for what they can become.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dereck Lively II discusses the development of the Mavericks team identity and his potential impact upon returning.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: shootaround",
+  "format": "ytq-1",
+  "video_id": "ADG0UvZKm78",
+  "url": "https://www.youtube.com/watch?v=ADG0UvZKm78",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-22T19:45:37Z",
+  "duration_seconds": 506,
+  "processed_at": "2026-12-22T20:19:10Z",
+  "run_id": "2026-12-22T2018Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
