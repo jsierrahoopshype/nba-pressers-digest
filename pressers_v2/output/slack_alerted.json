@@ -911,6 +911,12 @@
    "run_id": "2026-12-17-overnight",
    "slot_date": "2026-12-17"
   },
+  "HYmRalN_b1o": {
+   "at": "2026-12-23T10:27:19Z",
+   "quote": "the first thing that actually went through my mind was how michael came back his rookie year from the broken foot that he had i remember they were talking about him sneaking into the north carolina fi",
+   "run_id": "2026-12-23-overnight",
+   "slot_date": "2026-12-23"
+  },
   "HtFFUXLpPIc": {
    "at": "2026-12-19T09:54:29Z",
    "quote": "part of it is he s played so well this season he s probably played better i think than was projected but it s also that contract he s on an expiring deal that s a shade under 10 million and that s why",
@@ -1821,6 +1827,12 @@
    "run_id": "2026-12-15T1124Z-14utc",
    "slot_date": "2026-12-14"
   },
+  "ZtB6SPT_6LQ": {
+   "at": "2026-12-23T10:27:19Z",
+   "quote": "you know back in the day the european players we had no respect it was taboo nobody wanted a european point guard and i m like man i m going to show all those teams who passed me that you made the rig",
+   "run_id": "2026-12-23-overnight",
+   "slot_date": "2026-12-23"
+  },
   "_6n1yqtrqSs": {
    "at": "2026-12-15T15:01:58Z",
    "quote": "his work ethic he just does a great job of not letting the last play impact the next play you go back to the brooklyn game he had a live ball turnover comes right back hits two shots gets a turnover f",
@@ -2073,6 +2085,12 @@
    "quote": "the sixers have gone from being one of the east s best teams to not they get beat in orlando they ve lost a back to back home and home with orlando now by a combined 51 points which is especially not ",
    "run_id": "2026-12-16T2210Z-14utc",
    "slot_date": "2026-12-16"
+  },
+  "eHNlzHTyAY0": {
+   "at": "2026-12-23T10:27:19Z",
+   "quote": "super tough initially the emotion of it and the responsibility we all felt but really enjoying it i love the challenge of it and excited about what we can do",
+   "run_id": "2026-12-23-overnight",
+   "slot_date": "2026-12-23"
   },
   "eTDY9s2_h84": {
    "at": "2026-12-11T09:48:35Z",
@@ -2423,6 +2441,12 @@
    "quote": "these team efforts all five need to be locked in and engaged you got to know what they like know their moves and what they are trying to get to and just stop it as best as you could",
    "run_id": "2026-12-19-overnight",
    "slot_date": "2026-12-19"
+  },
+  "kLq9r2p-FkE": {
+   "at": "2026-12-23T10:27:19Z",
+   "quote": "we had some interesting voicemails yesterday speculating on if it s time for the jazz to make a move zack lowe long time media member floated around there today that rival teams are interested in bryc",
+   "run_id": "2026-12-23-overnight",
+   "slot_date": "2026-12-23"
   },
   "kNSHVfb7oRo": {
    "at": "2026-12-20T09:08:13Z",
@@ -2901,6 +2925,12 @@
    "run_id": "2026-12-19-overnight",
    "slot_date": "2026-12-19"
   },
+  "u11es0RTkkE": {
+   "at": "2026-12-23T10:27:19Z",
+   "quote": "alpha diallo is a player very valued by general managers to build a winning team the general manager surveys that come out at the end of the first round placed him last season as one of the best playe",
+   "run_id": "2026-12-23-overnight",
+   "slot_date": "2026-12-23"
+  },
   "uBxPsknMMUo": {
    "at": "2026-12-15T11:27:50Z",
    "quote": "i feel like we were solid we were playing hard we were making stops too that s the team we need to be to fuel our offense too as well just being aggressive and having each other s back was a big part ",
@@ -3149,81 +3179,5 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {
-  "HYmRalN_b1o": {
-   "channel": "Andscape",
-   "clip_count": 7,
-   "content_type": "oneoff",
-   "date": "2026-12-22",
-   "is_one_off": true,
-   "queued_at": "2026-12-23T10:27:19Z",
-   "run_id": "2026-12-23-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-23",
-   "speaker": "Darryn Peterson",
-   "title": "Learning from Jordan's Comeback | The Diary: Darryn Peterson | Andscape",
-   "top_quote": "The first thing that actually went through my mind was how Michael came back his rookie year from the broken foot that he had. I remember they were talking about him sneaking into the North Carolina five-on-fives and stuff. I text my pops after I thought about that being in there like, I am going to try to come back like Michael did and just take my game to the level.",
-   "video_id": "HYmRalN_b1o"
-  },
-  "ZtB6SPT_6LQ": {
-   "channel": "SKWEEK",
-   "clip_count": 16,
-   "content_type": "oneoff",
-   "date": "2026-12-21",
-   "is_one_off": true,
-   "queued_at": "2026-12-23T10:27:19Z",
-   "run_id": "2026-12-23-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-23",
-   "speaker": "Tony Parker",
-   "title": "TONY PARKER: \"TIM DUNCAN DIDN'T SAY A WORD TO ME MY FIRST YEAR\" | FLIGHT CLUB x SKWEEK",
-   "top_quote": "You know, back in the day, the European players, we had no respect. It was taboo, nobody wanted a European point guard. And I'm like, man, I'm going to show all those teams who passed me that you made the right decision to draft me.",
-   "video_id": "ZtB6SPT_6LQ"
-  },
-  "eHNlzHTyAY0": {
-   "channel": "1067TheFan",
-   "clip_count": 7,
-   "content_type": "oneoff",
-   "date": "2026-12-22",
-   "is_one_off": true,
-   "queued_at": "2026-12-23T10:27:19Z",
-   "run_id": "2026-12-23-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-23",
-   "speaker": "Adam Caporn",
-   "title": "Interim head coach Adam Caporn’s jump from Australia to leading the Wizards | The Sports Junkies",
-   "top_quote": "super tough initially, the emotion of it and the responsibility we all felt, but really enjoying it. I love the challenge of it and excited about what we can do.",
-   "video_id": "eHNlzHTyAY0"
-  },
-  "kLq9r2p-FkE": {
-   "channel": "KSL Sports",
-   "clip_count": 3,
-   "content_type": "oneoff",
-   "date": "2026-12-22",
-   "is_one_off": true,
-   "queued_at": "2026-12-23T10:27:19Z",
-   "run_id": "2026-12-23-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-23",
-   "speaker": "Ben Anderson",
-   "title": "Top 3 Stories of the Day: Utah Jazz Trade Rumors | Nike & Kevin Durant are at Odds | Utah Mammoth...",
-   "top_quote": "We had some interesting voicemails yesterday, speculating on if it's time for the Jazz to make a move. Zack Lowe, long-time media member, floated around there today that rival teams are interested in Bryce Sensabaugh, the Jazz want at least a first round pick in return. If the Jazz could get a first round pick for Bryce Sensabaugh, that would be a pretty good get, especially with the new rules with the draft.",
-   "video_id": "kLq9r2p-FkE"
-  },
-  "u11es0RTkkE": {
-   "channel": "SergioBasket_vlogs",
-   "clip_count": 6,
-   "content_type": "oneoff",
-   "date": "2026-12-22",
-   "is_one_off": true,
-   "queued_at": "2026-12-23T10:27:19Z",
-   "run_id": "2026-12-23-overnight",
-   "run_slot": "overnight",
-   "slot_date": "2026-12-23",
-   "speaker": "Sergio Vegas",
-   "title": "🏀💣 ¿MARIO HEZONJA en el MERCADO EUROLIGA? ¿REAL MADRID, HAPOEL o DUBAI lo QUIEREN? ¿y ALPHA DIALLO?",
-   "top_quote": "Alpha Diallo is a player very valued by general managers to build a winning team. The general manager surveys that come out at the end of the first round placed him last season as one of the best players to build a winning team. A 3-4, defensive specialist with good percentages, little ball consumption. I am not too objective, although his numbers have always been what has defended him. He is playing nine games in the NBA, one point, one rebound. A player who Lonnie Walker decided to return earlier, who is playing in Besiktas, well, Diallo remains in these Denver Nuggets, the team of Nikola Jokic where he has barely had prominence.",
-   "video_id": "u11es0RTkkE"
-  }
- }
+ "pending": {}
 }
