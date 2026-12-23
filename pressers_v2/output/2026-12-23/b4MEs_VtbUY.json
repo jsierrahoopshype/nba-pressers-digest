@@ -1,0 +1,302 @@
+{
+  "video_title": "Full Mavericks Postgame: Dusty May & Morez Johnson Jr. vs. Warriors",
+  "speakers_seen": [
+    "Dusty May",
+    "Morez Johnson Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "speakers": [],
+      "timestamp": "00:33",
+      "summary_phrase": "Dusty May praises Morez Johnson Jr.'s defensive impact and decision-making",
+      "names_mentioned": [
+        "Morez Johnson Jr."
+      ],
+      "excerpt": "Morez Johnson Jr. was elite defensively and on the glass and with his decision making.",
+      "quote": "I thought Morez Johnson Jr. was elite defensively and on the glass and with his decision making. I cannot think of one possession where I did not feel like he made the right play. His one-on-one defense was a difference maker tonight for us. He was physical, he guarded his yard, and he was able to muck up some other drives. He was really, really good. I challenged him to be better on the glass and for him to get double-digit rebounds tonight was great.",
+      "verbatim_original_language": "",
+      "start_seconds": 33,
+      "end_seconds": 66,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Dusty May praised Morez Johnson Jr. for his defensive impact against the Warriors, noting he was elite on the glass and made the right play on every possession.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Morez Johnson Jr."
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Head coach Dusty May praises Morez Johnson Jr. for his defensive performance and rebounding after the game against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "gCnhk6yg9sc",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "speakers": [],
+      "timestamp": "01:13",
+      "summary_phrase": "Dusty May highlights the patience and playmaking of his team",
+      "names_mentioned": [],
+      "excerpt": "He showed a lot of patience. Didn't even take a shot the first seven minutes.",
+      "quote": "Obviously he shot it all over the place, but he showed a lot of patience. He didn't even take a shot the first seven minutes and the other guys really kind of made them pay. He screened well off the ball, he set some on-ball screens, he drew two and passed to the open guy, and they were banging in shots. They were rewarding him for his unselfishness. It was nice to see.",
+      "verbatim_original_language": "",
+      "start_seconds": 73,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May on his team's unselfishness: He did not take a shot for the first seven minutes, but he screened well and drew two defenders to open things up for his teammates.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the team's offensive patience and unselfish play during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "gCnhk6yg9sc",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "speakers": [],
+      "timestamp": "02:22",
+      "summary_phrase": "Dusty May discusses the growth and development of Morez Johnson Jr.",
+      "names_mentioned": [
+        "Morez Johnson Jr."
+      ],
+      "excerpt": "He's continued to work, he's had a great attitude and also moving him to the four has helped.",
+      "quote": "He's continued to work, he's had a great attitude and also moving him to the four has helped him. Facing the basket, being a cutter, being a connector, more like he played last year for us, and not banging against bigger, more physical, more experienced players every single possession has helped him as well. I thought his decisions in the short roll were as good as they've been.",
+      "verbatim_original_language": "",
+      "start_seconds": 142,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Dusty May says moving Morez Johnson Jr. to the four has been a key adjustment, allowing him to face the basket and act as a connector rather than banging against bigger players.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Morez Johnson Jr."
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dusty May explains how moving Morez Johnson Jr. to the power forward position has aided his development and performance.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "gCnhk6yg9sc",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "speakers": [],
+      "timestamp": "03:20",
+      "summary_phrase": "Dusty May notes the improvement in Morez Johnson Jr.'s ball handling",
+      "names_mentioned": [
+        "Morez Johnson Jr."
+      ],
+      "excerpt": "His ball handling, driving and decision making continue to improve.",
+      "quote": "His ball handling, driving and decision making continue to improve. You can see the game slowing down for him as he's developing and getting more comfortable. I thought tonight his drives and finishing were probably pivotal as us winning the game as anything else on the offensive end. It seemed like every time they made a run, he was able to answer the run by driving a favorable matchup or just getting in the space and making the right play.",
+      "verbatim_original_language": "",
+      "start_seconds": 200,
+      "end_seconds": 231,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Dusty May credits Morez Johnson Jr. for his late-game poise, noting that every time the opponent made a run, he answered by driving into space and making the right play.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Morez Johnson Jr."
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May highlights the improvement in Morez Johnson Jr.'s ball handling and decision making during the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "gCnhk6yg9sc",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "speakers": [],
+      "timestamp": "04:16",
+      "summary_phrase": "Dusty May on the team's resilience and trust in the process",
+      "names_mentioned": [],
+      "excerpt": "They come in every day and put the hard hat on and just work and trust the results.",
+      "quote": "They come in every day and put the hard hat on and just work and trust the results and they don't get too high or too low. That's another cool thing about this group. They just stay ready. They come in every day and put the hard hat on and just work and trust the results and they don't get too high or too low.",
+      "verbatim_original_language": "",
+      "start_seconds": 256,
+      "end_seconds": 281,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Dusty May on his team's mentality: They come in every day and put the hard hat on and just work and trust the results and they do not get too high or too low.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May comments on the team's work ethic and ability to stay focused throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Morez Johnson Jr.",
+      "speakers": [],
+      "timestamp": "07:27",
+      "summary_phrase": "Morez Johnson Jr. on the team's adjustment to box-and-one coverage",
+      "names_mentioned": [],
+      "excerpt": "At first we were struggling with it, but then we realized a lot more guys had to be more aggressive.",
+      "quote": "At first we were struggling with it, but then we realized a lot more guys had to be more aggressive and start setting more off-ball screens, and we made them pay.",
+      "verbatim_original_language": "",
+      "start_seconds": 447,
+      "end_seconds": 459,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr. on adjusting to a box and one defense: We were struggling at first, but we realized more guys had to be aggressive and set off ball screens to make them pay.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Morez Johnson Jr. explains how the team adjusted their offensive strategy to counter the opponent's box-and-one defense.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "YKuVqikM4Ek",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Morez Johnson Jr.",
+      "speakers": [],
+      "timestamp": "08:18",
+      "summary_phrase": "Morez Johnson Jr. explains the benefits of playing the four position",
+      "names_mentioned": [],
+      "excerpt": "I get to run the floor more, I get to just sprint in the corner and defend more.",
+      "quote": "I get to run the floor more, I get to just sprint in the corner and defend more, be more active on defense, be more involved. I like playing at the four because I can be active and I can be at the rim and get rebounds.",
+      "verbatim_original_language": "",
+      "start_seconds": 498,
+      "end_seconds": 516,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr. says he enjoys playing the four because it allows him to run the floor more, be active on defense, and stay involved at the rim.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Morez Johnson Jr. discusses his personal preference for playing the four position and how it impacts his activity level.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "YKuVqikM4Ek",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Morez Johnson Jr.",
+      "speakers": [],
+      "timestamp": "09:28",
+      "summary_phrase": "Morez Johnson Jr. on the team's collective mentality and work ethic",
+      "names_mentioned": [],
+      "excerpt": "We know every game will be a struggle, we just come in and make sure we do our jobs.",
+      "quote": "We know every game will be a struggle, we just come in and make sure we do our jobs and be there for each other when we make mistakes. I think it's more about being a good teammate, keeping everybody head high, and not letting it get too high or too low, and being able to give. It's a grind out here, so we just make sure we come out every night and play hard.",
+      "verbatim_original_language": "",
+      "start_seconds": 568,
+      "end_seconds": 597,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr. on the team's mindset: It is a grind out here, so we just make sure we come out every night and play hard and be there for each other when we make mistakes.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Morez Johnson Jr. reflects on the team's collective mentality and the importance of supporting each other during difficult games.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "YKuVqikM4Ek",
+        "rank": 5
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "b4MEs_VtbUY",
+  "url": "https://www.youtube.com/watch?v=b4MEs_VtbUY",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-23T06:33:12Z",
+  "duration_seconds": 645,
+  "processed_at": "2026-12-23T07:26:50Z",
+  "run_id": "2026-12-23-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

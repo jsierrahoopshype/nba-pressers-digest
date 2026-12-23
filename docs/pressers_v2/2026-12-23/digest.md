@@ -24,7 +24,15 @@ From: [Post Game Press Conference l Ausar Thompson l Pistons vs Thunder   12.22.
 
 <small>[Clip it](presserclips://clip?v=2DgrVocrv8g&t=108&q=5) · [Send to Slack](presserclips://clip?v=2DgrVocrv8g&t=108&q=5&slack=1)</small>
 
-**3. Immanuel Quickley — "He is huge, physically and I mean he is playing like at a, he is playing the five for us." — Quickley praises teammate's recent performance and impact** [01:29](https://www.youtube.com/watch?v=j5EL_J7f-Vc&t=89s)
+**3. Max Christie — "We were 1-4 without him to start the season when he wasn't playing." — Max Christie on the team's performance without Kyrie Irving** [01:11](https://www.youtube.com/watch?v=DCLVZnNC5bg&t=71s)
+
+Max Christie: "I think we were 1-4 without him to start the season when he wasn't playing, and we took it upon ourselves that we got to be able to still win games, obviously when someone is down, folks miss us out. No one is going to feel sorry for us because he's not playing. So we took it upon ourselves as a team to take pride in the fact that even though **Kyrie Irving** may be out, we still have a team that's capable of winning."
+
+[https://www.youtube.com/watch?v=DCLVZnNC5bg&t=71s](https://www.youtube.com/watch?v=DCLVZnNC5bg&t=71s)
+
+From: [Max Christie Postgame After Mavericks’ 128-118 Win vs. Warriors](https://www.youtube.com/watch?v=DCLVZnNC5bg) · *Dallas Mavericks*
+
+**4. Immanuel Quickley — "He is huge, physically and I mean he is playing like at a, he is playing the five for us." — Quickley praises teammate's recent performance and impact** [01:29](https://www.youtube.com/watch?v=j5EL_J7f-Vc&t=89s)
 
 Immanuel Quickley: "He is huge, physically and I mean he is playing like at a, he is playing the five for us, blocking shots, rebounding. When he gets to his left hand, nobody can stop him. He is like a little, a man-child. But what he does for us on both ends of the floor, his effort plays, he does a lot for us."
 
@@ -34,7 +42,15 @@ From: [Immanuel Quickley \| Post Game at Wizards \| December 22, 2026](https://w
 
 <small>[Clip it](presserclips://clip?v=j5EL_J7f-Vc&t=89&q=4) · [Send to Slack](presserclips://clip?v=j5EL_J7f-Vc&t=89&q=4&slack=1)</small>
 
-**4. Morez Johnson Jr. — "at first it was only with Kyrie was seeing double teams, and now he's starting to do a good job" — Morez Johnson Jr. on team growth against double teams** [00:39](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=39s)
+**5. Cooper Flagg — "getting organized and getting to the right spots" — Cooper Flagg on team growth in handling double teams** [01:32](https://www.youtube.com/watch?v=59iyDE4CGCg&t=92s)
+
+Cooper Flagg: "Just getting organized and getting to the right spots. I think obviously we saw that with **Kyle** a lot earlier in the season and I think he's seen it a lot and he handles it very well, so it wasn't a big of a deal. Obviously, it's a little bit new for me, so just finding ways to deal with it and the more I get comfortable in it, the more we get comfortable as a whole, I think we can get better and better."
+
+[https://www.youtube.com/watch?v=59iyDE4CGCg&t=92s](https://www.youtube.com/watch?v=59iyDE4CGCg&t=92s)
+
+From: [Cooper Flagg Postgame After Mavericks’ 128-118 Win vs. Warriors](https://www.youtube.com/watch?v=59iyDE4CGCg) · *Dallas Mavericks*
+
+**6. Morez Johnson Jr. — "it was only like Kyrie was seeing double teams, and now he's starting to do a good job" — Morez Johnson Jr. on the team's growth against double teams** [00:39](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=39s)
 
 Morez Johnson Jr.: "At the start of the year at first it was only with Kyrie was seeing double teams, and now he's starting to do a good job. I think it's just more reps and him being used to it and the team being used to double teams off the ball and just playing off them and being there for the guys so we have us in the pocket and we can put it to the rim."
 
@@ -42,7 +58,7 @@ Morez Johnson Jr.: "At the start of the year at first it was only with Kyrie was
 
 From: [Morez Johnson Jr. Postgame After Mavericks’ 128-118 Win vs. Warriors](https://www.youtube.com/watch?v=YKuVqikM4Ek) · *Dallas Mavericks*
 
-**5. Shai Gilgeous-Alexander — "He's a special skill and he does it at a high level and every team needs it." — Shai Gilgeous-Alexander on Isaiah Joe's performance and role in Detroit** [00:54](https://www.youtube.com/watch?v=dFFQs9HGFKk&t=54s)
+**7. Shai Gilgeous-Alexander — "He's a special skill and he does it at a high level and every team needs it." — Shai Gilgeous-Alexander on Isaiah Joe's performance and role in Detroit** [00:54](https://www.youtube.com/watch?v=dFFQs9HGFKk&t=54s)
 
 Shai Gilgeous-Alexander: "It's been really good. It's no surprise, I mean the basketball player he is. He'll fit in on any court in the world. He's a special skill and he does it at a high level and every team needs it. So it's no surprise, but I'm happy to see him flourishing, getting the opportunity he deserves."
 
@@ -52,7 +68,7 @@ From: [Postgame Media Availability with Coach Daigneault, KRich, and Shai \| OKC
 
 <small>[Clip it](presserclips://clip?v=dFFQs9HGFKk&t=54&q=3) · [Send to Slack](presserclips://clip?v=dFFQs9HGFKk&t=54&q=3&slack=1)</small>
 
-**6. AJ Dybantsa — "His trusting in us puts us in positions to succeed, but also puts us in positions to fail." — AJ Dybantsa on Coach Caporn's trust in the team** [16:11](https://www.youtube.com/watch?v=wBWsPIC99Yo&t=971s)
+**8. AJ Dybantsa — "His trusting in us puts us in positions to succeed, but also puts us in positions to fail." — AJ Dybantsa on Coach Caporn's trust in the team** [16:11](https://www.youtube.com/watch?v=wBWsPIC99Yo&t=971s)
 
 AJ Dybantsa: "His trusting in us puts us in positions to succeed, but also puts us in positions to fail on purpose, which is going to cause us to grow for the future. So he just has the ultimate trust in us and I admire that."
 
@@ -61,16 +77,6 @@ AJ Dybantsa: "His trusting in us puts us in positions to succeed, but also puts 
 From: [Media Availability: Coach Caporn, Kyshawn George, and AJ Dybantsa \| 12.22.26](https://www.youtube.com/watch?v=wBWsPIC99Yo) · *Washington Wizards*
 
 <small>[Clip it](presserclips://clip?v=wBWsPIC99Yo&t=971&q=6) · [Send to Slack](presserclips://clip?v=wBWsPIC99Yo&t=971&q=6&slack=1)</small>
-
-**7. Kyshawn George — "Honestly, it's just playing the game the right way, with the first, the second, the third, the fourth." — Kyshawn George on the team's fourth-quarter intensity** [09:19](https://www.youtube.com/watch?v=wBWsPIC99Yo&t=559s)
-
-Kyshawn George: "Honestly, it's just playing the game the right way, with the first, the second, the third, the fourth. We've been in a couple of close games, so knowing how much each possession matter, just being able to capitalize on every single opportunity that we get down the floor."
-
-[https://www.youtube.com/watch?v=wBWsPIC99Yo&t=559s](https://www.youtube.com/watch?v=wBWsPIC99Yo&t=559s)
-
-From: [Media Availability: Coach Caporn, Kyshawn George, and AJ Dybantsa \| 12.22.26](https://www.youtube.com/watch?v=wBWsPIC99Yo) · *Washington Wizards*
-
-<small>[Clip it](presserclips://clip?v=wBWsPIC99Yo&t=559&q=4) · [Send to Slack](presserclips://clip?v=wBWsPIC99Yo&t=559&q=4&slack=1)</small>
 
 ---
 
@@ -129,6 +135,88 @@ _Speakers identified: Unidentified speaker, Ausar Thompson_
 [https://www.youtube.com/watch?v=2DgrVocrv8g&t=108s](https://www.youtube.com/watch?v=2DgrVocrv8g&t=108s)
 
 <small>[Clip it](presserclips://clip?v=2DgrVocrv8g&t=108&q=5) · [Send to Slack](presserclips://clip?v=2DgrVocrv8g&t=108&q=5&slack=1)</small>
+
+---
+
+## Cooper Flagg Postgame After Mavericks’ 128-118 Win vs. Warriors — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=59iyDE4CGCg](https://www.youtube.com/watch?v=59iyDE4CGCg)
+
+_Speakers identified: Cooper Flagg_
+
+**1. Cooper Flagg — "he's one of the greatest of all time, so it's always a pleasure to go and compete against him" — Cooper Flagg on the challenge of competing against Stephen Curry** [00:04](https://www.youtube.com/watch?v=59iyDE4CGCg&t=4s)
+
+Cooper Flagg: "He's one of the greatest of all time, so it's always a pleasure to go and compete against him. But you know, he's out tonight, so we had to change the game plan and just handle business and come out and get a win."
+
+[https://www.youtube.com/watch?v=59iyDE4CGCg&t=4s](https://www.youtube.com/watch?v=59iyDE4CGCg&t=4s)
+
+**2. Cooper Flagg — "knocking down open shots, getting to their spots, and I was just trusting the guys to make shots" — Cooper Flagg on executing against box-and-one defensive coverage** [00:38](https://www.youtube.com/watch?v=59iyDE4CGCg&t=38s)
+
+Cooper Flagg: "Knocking down open shots, getting to their spots, and I was just trusting the guys to make shots and they did. So I thought we did a good job being organized in it and getting good looks."
+
+[https://www.youtube.com/watch?v=59iyDE4CGCg&t=38s](https://www.youtube.com/watch?v=59iyDE4CGCg&t=38s)
+
+**3. Cooper Flagg — "we've been adaptable and different guys fit into different roles and step up, make shots, make plays" — Cooper Flagg on team adaptability and stepping into new roles** [01:00](https://www.youtube.com/watch?v=59iyDE4CGCg&t=60s)
+
+Cooper Flagg: "We've been adaptable and different guys fit into different roles and step up, make shots, make plays. I thought we did a good job just adapting and like he said, we haven't had the chance to practice that, but we're being adaptable."
+
+[https://www.youtube.com/watch?v=59iyDE4CGCg&t=60s](https://www.youtube.com/watch?v=59iyDE4CGCg&t=60s)
+
+**4. Cooper Flagg — "getting the stops we needed down the stretch, taking care of the ball, and making the winning plays" — Cooper Flagg on closing out games against veteran teams** [01:18](https://www.youtube.com/watch?v=59iyDE4CGCg&t=78s)
+
+Cooper Flagg: "Getting the stops we needed down the stretch, taking care of the ball, and making the winning plays that we had to, to come out here and win."
+
+[https://www.youtube.com/watch?v=59iyDE4CGCg&t=78s](https://www.youtube.com/watch?v=59iyDE4CGCg&t=78s)
+
+**5. Cooper Flagg — "getting organized and getting to the right spots" — Cooper Flagg on team growth in handling double teams** [01:32](https://www.youtube.com/watch?v=59iyDE4CGCg&t=92s)
+
+Cooper Flagg: "Just getting organized and getting to the right spots. I think obviously we saw that with **Kyle** a lot earlier in the season and I think he's seen it a lot and he handles it very well, so it wasn't a big of a deal. Obviously, it's a little bit new for me, so just finding ways to deal with it and the more I get comfortable in it, the more we get comfortable as a whole, I think we can get better and better."
+
+[https://www.youtube.com/watch?v=59iyDE4CGCg&t=92s](https://www.youtube.com/watch?v=59iyDE4CGCg&t=92s)
+
+---
+
+## Max Christie Postgame After Mavericks’ 128-118 Win vs. Warriors — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=DCLVZnNC5bg](https://www.youtube.com/watch?v=DCLVZnNC5bg)
+
+_Speakers identified: Max Christie_
+
+**1. Max Christie — "I thought we did a good job as a team, and that's the first time a lot of us have seen that." — Max Christie on the team's response to box-and-one coverage** [00:02](https://www.youtube.com/watch?v=DCLVZnNC5bg&t=2s)
+
+Max Christie: "I thought we did a good job as a team, and that's the first time a lot of us have seen that at this level. **Cooper Flagg** did a good job, credit to him, in using his gravity. He was setting screens for us. Obviously, a lot of the perimeter was open and he was being covered a lot. So for us as a supporting cast, we decided to be aggressive and shoot with confidence, and that's what we did tonight."
+
+[https://www.youtube.com/watch?v=DCLVZnNC5bg&t=2s](https://www.youtube.com/watch?v=DCLVZnNC5bg&t=2s)
+
+**2. Max Christie — "We were 1-4 without him to start the season when he wasn't playing." — Max Christie on the team's performance without Kyrie Irving** [01:11](https://www.youtube.com/watch?v=DCLVZnNC5bg&t=71s)
+
+Max Christie: "I think we were 1-4 without him to start the season when he wasn't playing, and we took it upon ourselves that we got to be able to still win games, obviously when someone is down, folks miss us out. No one is going to feel sorry for us because he's not playing. So we took it upon ourselves as a team to take pride in the fact that even though **Kyrie Irving** may be out, we still have a team that's capable of winning."
+
+[https://www.youtube.com/watch?v=DCLVZnNC5bg&t=71s](https://www.youtube.com/watch?v=DCLVZnNC5bg&t=71s)
+
+**3. Max Christie — "Just continuing to be positive and stay ready, continuing to be confident in the work that I put in." — Max Christie on maintaining a positive mindset during the season** [02:42](https://www.youtube.com/watch?v=DCLVZnNC5bg&t=162s)
+
+Max Christie: "Just continuing to be positive and stay ready, continuing to be confident in the work that I put in, and just going out there with confidence each and every night, regardless of the opportunity or the situation or the circumstance of the game. Just going out there with confidence, being able to play my game, and tonight was a good night for me and I just want to continue to build on that."
+
+[https://www.youtube.com/watch?v=DCLVZnNC5bg&t=162s](https://www.youtube.com/watch?v=DCLVZnNC5bg&t=162s)
+
+**4. Max Christie — "We got a lot of smart basketball players and I think for us as a team we get along well." — Max Christie on team communication and in-game adjustments** [03:41](https://www.youtube.com/watch?v=DCLVZnNC5bg&t=221s)
+
+Max Christie: "We got a lot of smart basketball players and I think for us as a team we get along well first and foremost. So we're able to collaborate, communicate with each other, and understand each other on the fly like that. We've never practiced against a box-and-one, it's the first time that I've seen that in a little while at this level. We practiced a little bit about traps and double-teams because teams were starting to blitz **Cooper Flagg** a little bit. Obviously, it's a little bit different with the box-and-one, but the concept is still the same, trying to get the ball out of his hands, and so we were able to adjust to that."
+
+[https://www.youtube.com/watch?v=DCLVZnNC5bg&t=221s](https://www.youtube.com/watch?v=DCLVZnNC5bg&t=221s)
+
+**5. Max Christie — "We're going into Sacramento, that place is tough to win at." — Max Christie on the upcoming game against the Sacramento Kings** [04:34](https://www.youtube.com/watch?v=DCLVZnNC5bg&t=274s)
+
+Max Christie: "We're going into Sacramento, that place is tough to win at, even though obviously Sacramento's record doesn't show that they're a team that they're capable of, but they're still in the NBA, they're still a great team. We actually lost to them earlier in the season at home. So we got to have that mentality going into tomorrow, especially going into a back-to-back. I'm going to feel good about tonight, but tomorrow is a test for us for sure."
+
+[https://www.youtube.com/watch?v=DCLVZnNC5bg&t=274s](https://www.youtube.com/watch?v=DCLVZnNC5bg&t=274s)
+
+**6. Max Christie — "The biggest thing with him is just the new experience that he's been able to take in from last year." — Max Christie on Cooper Flagg's growth and ability to handle pressure** [05:11](https://www.youtube.com/watch?v=DCLVZnNC5bg&t=311s)
+
+Max Christie: "The biggest thing with him is just the new experience that he's been able to take in from last year. And obviously, teams are starting to blitz him a little bit, and you're starting to see that he's learning on the fly. He's learning relatively quickly. Obviously, I'm sure he watches film and sees ways that he can attack it better, but he has done a great job of assessing the blitz and being able to play out of it, get others involved, make the right play. And then obviously, he's still super aggressive with the ball out of his hands too. He's a great cutter, great rebounder, and so he's doing a really good job."
+
+[https://www.youtube.com/watch?v=DCLVZnNC5bg&t=311s](https://www.youtube.com/watch?v=DCLVZnNC5bg&t=311s)
 
 ---
 
@@ -291,6 +379,20 @@ Morez Johnson Jr.: "**Daniel Gafford** doing a good job shooting the ball, it ma
 Morez Johnson Jr.: "Throughout the game, Gaff always tackling me, grabbing me, pulling me to the side, telling me what he sees, taking in my brain. I think he's doing a good job of guiding me through my young career."
 
 [https://www.youtube.com/watch?v=YKuVqikM4Ek&t=178s](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=178s)
+
+---
+
+## Full Mavericks Postgame: Dusty May & Morez Johnson Jr. vs. Warriors — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=b4MEs_VtbUY](https://www.youtube.com/watch?v=b4MEs_VtbUY)
+
+_Speakers identified: Dusty May, Morez Johnson Jr._
+
+**5. Dusty May — "They come in every day and put the hard hat on and just work and trust the results." — Dusty May on the team's resilience and trust in the process** [04:16](https://www.youtube.com/watch?v=b4MEs_VtbUY&t=256s)
+
+Dusty May: "They come in every day and put the hard hat on and just work and trust the results and they don't get too high or too low. That's another cool thing about this group. They just stay ready. They come in every day and put the hard hat on and just work and trust the results and they don't get too high or too low."
+
+[https://www.youtube.com/watch?v=b4MEs_VtbUY&t=256s](https://www.youtube.com/watch?v=b4MEs_VtbUY&t=256s)
 
 ---
 

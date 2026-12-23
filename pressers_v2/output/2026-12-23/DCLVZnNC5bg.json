@@ -1,0 +1,216 @@
+{
+  "video_title": "Max Christie Postgame After Mavericks’ 128-118 Win vs. Warriors",
+  "speakers_seen": [
+    "Max Christie"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Max Christie",
+      "timestamp": "00:02",
+      "summary_phrase": "Max Christie on the team's response to box-and-one coverage",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "I thought we did a good job as a team, and that's the first time a lot of us have seen that.",
+      "quote": "I thought we did a good job as a team, and that's the first time a lot of us have seen that at this level. Cooper Flagg did a good job, credit to him, in using his gravity. He was setting screens for us. Obviously, a lot of the perimeter was open and he was being covered a lot. So for us as a supporting cast, we decided to be aggressive and shoot with confidence, and that's what we did tonight.",
+      "text_blocks": [],
+      "start_seconds": 2,
+      "end_seconds": 33,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Max Christie on facing a box and one defense for the first time this season: We decided to be aggressive and shoot with confidence and that is what we did tonight.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Max Christie discusses how the team adjusted to the opponent using a box-and-one defense against Cooper Flagg.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Max Christie",
+      "timestamp": "01:11",
+      "summary_phrase": "Max Christie on the team's performance without Kyrie Irving",
+      "names_mentioned": [
+        "Kyrie Irving"
+      ],
+      "excerpt": "We were 1-4 without him to start the season when he wasn't playing.",
+      "quote": "I think we were 1-4 without him to start the season when he wasn't playing, and we took it upon ourselves that we got to be able to still win games, obviously when someone is down, folks miss us out. No one is going to feel sorry for us because he's not playing. So we took it upon ourselves as a team to take pride in the fact that even though Kyrie Irving may be out, we still have a team that's capable of winning.",
+      "text_blocks": [],
+      "start_seconds": 71,
+      "end_seconds": 104,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Max Christie on playing without Kyrie Irving: No one is going to feel sorry for us because he is not playing. We took it upon ourselves as a team to take pride in the fact that we still have a team that is capable of winning.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Max Christie explains how the team maintains confidence and wins games while Kyrie Irving is sidelined.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Max Christie",
+      "timestamp": "02:42",
+      "summary_phrase": "Max Christie on maintaining a positive mindset during the season",
+      "names_mentioned": [],
+      "excerpt": "Just continuing to be positive and stay ready, continuing to be confident in the work that I put in.",
+      "quote": "Just continuing to be positive and stay ready, continuing to be confident in the work that I put in, and just going out there with confidence each and every night, regardless of the opportunity or the situation or the circumstance of the game. Just going out there with confidence, being able to play my game, and tonight was a good night for me and I just want to continue to build on that.",
+      "text_blocks": [],
+      "start_seconds": 162,
+      "end_seconds": 190,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Max Christie on his mindset: Just continuing to be positive and stay ready, continuing to be confident in the work that I put in, and just going out there with confidence each and every night.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Max Christie reflects on his personal mindset and the importance of staying ready throughout the season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Max Christie",
+      "timestamp": "03:41",
+      "summary_phrase": "Max Christie on team communication and in-game adjustments",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "We got a lot of smart basketball players and I think for us as a team we get along well.",
+      "quote": "We got a lot of smart basketball players and I think for us as a team we get along well first and foremost. So we're able to collaborate, communicate with each other, and understand each other on the fly like that. We've never practiced against a box-and-one, it's the first time that I've seen that in a little while at this level. We practiced a little bit about traps and double-teams because teams were starting to blitz Cooper Flagg a little bit. Obviously, it's a little bit different with the box-and-one, but the concept is still the same, trying to get the ball out of his hands, and so we were able to adjust to that.",
+      "text_blocks": [],
+      "start_seconds": 221,
+      "end_seconds": 266,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Max Christie on in game adjustments: We have a lot of smart basketball players and we get along well first and foremost. So we are able to collaborate, communicate with each other, and understand each other on the fly.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Max Christie describes how the team communicates and adjusts to defensive schemes like traps and double-teams.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Max Christie",
+      "timestamp": "04:34",
+      "summary_phrase": "Max Christie on the upcoming game against the Sacramento Kings",
+      "names_mentioned": [],
+      "excerpt": "We're going into Sacramento, that place is tough to win at.",
+      "quote": "We're going into Sacramento, that place is tough to win at, even though obviously Sacramento's record doesn't show that they're a team that they're capable of, but they're still in the NBA, they're still a great team. We actually lost to them earlier in the season at home. So we got to have that mentality going into tomorrow, especially going into a back-to-back. I'm going to feel good about tonight, but tomorrow is a test for us for sure.",
+      "text_blocks": [],
+      "start_seconds": 274,
+      "end_seconds": 304,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Max Christie on the upcoming back to back against Sacramento: We are going into Sacramento, that place is tough to win at. We actually lost to them earlier in the season at home. So we have to have that mentality going into tomorrow.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Max Christie discusses the upcoming game against the Sacramento Kings and the need to maintain focus during a back-to-back.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Max Christie",
+      "timestamp": "05:11",
+      "summary_phrase": "Max Christie on Cooper Flagg's growth and ability to handle pressure",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "The biggest thing with him is just the new experience that he's been able to take in from last year.",
+      "quote": "The biggest thing with him is just the new experience that he's been able to take in from last year. And obviously, teams are starting to blitz him a little bit, and you're starting to see that he's learning on the fly. He's learning relatively quickly. Obviously, I'm sure he watches film and sees ways that he can attack it better, but he has done a great job of assessing the blitz and being able to play out of it, get others involved, make the right play. And then obviously, he's still super aggressive with the ball out of his hands too. He's a great cutter, great rebounder, and so he's doing a really good job.",
+      "text_blocks": [],
+      "start_seconds": 311,
+      "end_seconds": 356,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Max Christie on Cooper Flagg handling defensive pressure: Teams are starting to blitz him a little bit, and you are starting to see that he is learning on the fly. He is doing a great job of assessing the blitz and making the right play.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Max Christie evaluates Cooper Flagg's development and his ability to handle defensive pressure and blitzes.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "DCLVZnNC5bg",
+  "url": "https://www.youtube.com/watch?v=DCLVZnNC5bg",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-23T07:18:26Z",
+  "duration_seconds": 360,
+  "processed_at": "2026-12-23T07:26:44Z",
+  "run_id": "2026-12-23-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
