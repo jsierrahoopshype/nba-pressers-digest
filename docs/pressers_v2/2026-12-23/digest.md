@@ -486,6 +486,20 @@ Mark Daigneault: "It's been very efficient this season so far, both in terms of 
 
 ---
 
+## Full Mavericks Postgame: Dusty May, Morez Johnson Jr., Cooper Flagg & Max Christie — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=fVtemTOel4Y](https://www.youtube.com/watch?v=fVtemTOel4Y)
+
+_Speakers identified: Dusty May, Morez Johnson Jr., Max Christie_
+
+**1. Dusty May — "very good road win for us, especially on a night when we give up 15 threes" — Dusty May praises the team's resilience after giving up 15 threes** [00:03](https://www.youtube.com/watch?v=fVtemTOel4Y&t=3s)
+
+Dusty May: "Very good road win for us, especially on a night when we give up 15 threes, 17 offensive rebounds. The Warriors were resilient tonight. We got in a good rhythm early. Our blue guys shot the ball well and we had good ball movement, we were sharing it. Overall, very pleased that we were able to get out of here with a win."
+
+[https://www.youtube.com/watch?v=fVtemTOel4Y&t=3s](https://www.youtube.com/watch?v=fVtemTOel4Y&t=3s)
+
+---
+
 ## Dusty May Postgame After Mavericks’ 128-118 Win vs. Warriors — *Dallas Mavericks*
 
 Source: [https://www.youtube.com/watch?v=gCnhk6yg9sc](https://www.youtube.com/watch?v=gCnhk6yg9sc)

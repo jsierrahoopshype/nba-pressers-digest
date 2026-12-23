@@ -1,0 +1,407 @@
+{
+  "video_title": "Full Mavericks Postgame: Dusty May, Morez Johnson Jr., Cooper Flagg & Max Christie",
+  "speakers_seen": [
+    "Dusty May",
+    "Morez Johnson Jr.",
+    "Max Christie"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:03",
+      "summary_phrase": "Dusty May praises the team's resilience after giving up 15 threes",
+      "names_mentioned": [],
+      "excerpt": "very good road win for us, especially on a night when we give up 15 threes",
+      "quote": "Very good road win for us, especially on a night when we give up 15 threes, 17 offensive rebounds. The Warriors were resilient tonight. We got in a good rhythm early. Our blue guys shot the ball well and we had good ball movement, we were sharing it. Overall, very pleased that we were able to get out of here with a win.",
+      "text_blocks": [],
+      "start_seconds": 3,
+      "end_seconds": 27,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on the Mavericks road win against the Warriors: Very good road win for us, especially on a night when we give up 15 threes and 17 offensive rebounds.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the team's performance following a road victory against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "00:34",
+      "summary_phrase": "Dusty May highlights the elite defensive performance of Morez Johnson Jr.",
+      "names_mentioned": [
+        "Morez Johnson Jr."
+      ],
+      "excerpt": "I thought Morez Johnson Jr. was elite defensively and on the glass and with his decision making",
+      "quote": "I thought Morez Johnson Jr. was elite defensively and on the glass and with his decision making. I cannot think of one possession where I did not feel like he made the right play. His one-on-one defense was a difference maker tonight for us. He was physical, he guarded, he jarred, and he was able to muck up some other drives. He was really, really good.",
+      "text_blocks": [],
+      "start_seconds": 34,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May on Morez Johnson Jr.: I thought Morez Johnson Jr. was elite defensively and on the glass and with his decision making. I cannot think of one possession where I did not feel like he made the right play.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Morez Johnson Jr."
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dusty May praises the defensive performance of Morez Johnson Jr. after the game.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "gCnhk6yg9sc",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "01:14",
+      "summary_phrase": "Dusty May praises Cooper Flagg's patience and playmaking against the Warriors",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "Cooper Flagg showed a lot of patience, didn't even take a shot the first seven minutes",
+      "quote": "Obviously Cooper Flagg was all over the place, but he showed a lot of patience. He did not even take a shot the first seven minutes and your other guys really made them pay. He screened well off the ball, he set some on-ball screens, he drew two and passed to the open guy and they were banging in shots. They were rewarding him for his unselfishness, that was nice to see.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 102,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May on Cooper Flagg: He did not even take a shot the first seven minutes and your other guys really made them pay. He screened well off the ball and they were rewarding him for his unselfishness.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL",
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dusty May comments on Cooper Flagg's unselfish play and patience during the game against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "gCnhk6yg9sc",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "01:50",
+      "summary_phrase": "Dusty May explains the strategy of moving Cooper Flagg to the four",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "moving him to the four has helped him facing the basket, being a cutter, being a connector",
+      "quote": "Moving him to the four has helped him facing the basket, being a cutter, being a connector, more like he played last year for us and not banging against bigger, more physical, more experienced players every single possession. It has helped him as well, but his passing out of it was equally as important as anything.",
+      "text_blocks": [],
+      "start_seconds": 110,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May on moving Cooper Flagg to the four: It has helped him facing the basket, being a cutter, being a connector, and not banging against bigger, more physical, more experienced players every single possession.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dusty May explains the strategic decision to move Cooper Flagg to the power forward position.",
+        "best": true,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "gCnhk6yg9sc",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "03:33",
+      "summary_phrase": "Dusty May notes Max Christie's improved ball handling and decision making",
+      "names_mentioned": [
+        "Max Christie"
+      ],
+      "excerpt": "his ball handling, driving and decision making continue to improve",
+      "quote": "His ball handling, driving and decision making continue to improve. You can see the game slowing down for him as he is developing and getting more comfortable. I thought tonight his drives and finishing were probably as pivotal as us winning the game as anything else on the offensive end. We needed it. It seemed like every time they made a run, he and Cooper Flagg were able to simply answer the run by driving a favorable matchup or just getting in the space and making the right play.",
+      "text_blocks": [],
+      "start_seconds": 213,
+      "end_seconds": 247,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May on Max Christie: His ball handling, driving and decision making continue to improve. You can see the game slowing down for him as he is developing and getting more comfortable.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Max Christie",
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Dusty May highlights the development and impact of Max Christie and Cooper Flagg on the offensive end.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "07:27",
+      "summary_phrase": "Morez Johnson Jr. discusses the team's adjustment to the box-and-one defense",
+      "names_mentioned": [],
+      "excerpt": "at first we were struggling with the box-and-one, but then we realized a lot more guys",
+      "quote": "At first we were struggling with the box-and-one, but then we realized a lot more guys have to be more aggressive and start setting more off-ball screens and we need it all.",
+      "text_blocks": [],
+      "start_seconds": 447,
+      "end_seconds": 459,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr. on the box-and-one defense: At first we were struggling with the box-and-one, but then we realized a lot more guys have to be more aggressive and start setting more off-ball screens.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Morez Johnson Jr. explains how the team adjusted to playing against a box-and-one defense.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "YKuVqikM4Ek",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "08:18",
+      "summary_phrase": "Morez Johnson Jr. explains the benefits of playing at the four",
+      "names_mentioned": [],
+      "excerpt": "I get to run the four more, I get to just sprint in the corner and defend more",
+      "quote": "I get to run the four more, I get to just sprint in the corner and defend more, be more active on defense, be more involved. I like playing the four because I get to be active. I get to be a defensive anchor, I get to just flash.",
+      "text_blocks": [],
+      "start_seconds": 498,
+      "end_seconds": 517,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr. on playing the four: I like playing the four because I get to be active. I get to be a defensive anchor, I get to just flash.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Morez Johnson Jr. discusses his personal preference for playing the power forward position.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "YKuVqikM4Ek",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "09:50",
+      "summary_phrase": "Morez Johnson Jr. on how Daniel Gafford's shooting helps the team spacing",
+      "names_mentioned": [
+        "Daniel Gafford"
+      ],
+      "excerpt": "Daniel Gafford has been doing a good job shooting the ball, I'll say it makes it a lot easier",
+      "quote": "Daniel Gafford has been doing a good job shooting the ball, I'll say it makes it a lot easier for that guy to put a hand up and then back up. It would be nice if I could make a shot right now, but oh well.",
+      "text_blocks": [],
+      "start_seconds": 590,
+      "end_seconds": 608,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Morez Johnson Jr. on his own shooting: Daniel Gafford has been doing a good job shooting the ball. It would be nice if I could make a shot right now, but oh well.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Daniel Gafford"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Morez Johnson Jr. describes how Daniel Gafford's perimeter shooting improves the team's offensive spacing.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "YKuVqikM4Ek",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Max Christie",
+      "timestamp": "10:48",
+      "summary_phrase": "Max Christie on the challenge of competing against Stephen Curry",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "he's one of the greatest of all time, so it's always a pleasure to go and compete",
+      "quote": "He is one of the greatest of all time, so it is always a pleasure to go and compete against him, but he is out tonight, so we had to change the game plan and just handle business and come out with a win.",
+      "text_blocks": [],
+      "start_seconds": 648,
+      "end_seconds": 665,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Max Christie on facing Stephen Curry: He is one of the greatest of all time, so it is always a pleasure to go and compete against him, but he is out tonight, so we had to change the game plan.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "DAL",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Max Christie reflects on the challenge of playing the Warriors without Stephen Curry.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "59iyDE4CGCg",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Max Christie",
+      "timestamp": "11:16",
+      "summary_phrase": "Max Christie on the team's execution against the box-and-one defense",
+      "names_mentioned": [],
+      "excerpt": "it's knocking down open shots, getting to their spots and just trusting our guys to make shots",
+      "quote": "It is knocking down open shots, getting to their spots and just trusting our guys to make shots and they did. So I thought we did a good job being organized in it and getting good looks.",
+      "text_blocks": [],
+      "start_seconds": 676,
+      "end_seconds": 690,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Max Christie on execution: It is knocking down open shots, getting to their spots and just trusting our guys to make shots and they did.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Max Christie explains the team's offensive execution against the box-and-one defense.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "59iyDE4CGCg",
+        "rank": 2
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Max Christie",
+      "timestamp": "12:12",
+      "summary_phrase": "Max Christie on the team's growth in handling double teams",
+      "names_mentioned": [],
+      "excerpt": "it's getting organized and getting to the right spots, I think obviously we saw that with Kai",
+      "quote": "It is getting organized and getting to the right spots. I think obviously we saw that with Kai a lot earlier in the season and I think he is seeing it a lot and he handled it very well. So it wasn't a big of a deal, but obviously I have a new commitment to finding ways to deal with it and the more I get comfortable in it and the more we get comfortable as a whole, I think we get better and better and it starts to look a little better I think.",
+      "text_blocks": [],
+      "start_seconds": 732,
+      "end_seconds": 769,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Max Christie on handling double teams: I have a new commitment to finding ways to deal with it and the more I get comfortable in it and the more we get comfortable as a whole, I think we get better and better.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Max Christie discusses the team's collective improvement in handling double-team defensive pressure.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "59iyDE4CGCg",
+        "rank": 5
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "fVtemTOel4Y",
+  "url": "https://www.youtube.com/watch?v=fVtemTOel4Y",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-23T07:33:08Z",
+  "duration_seconds": 1139,
+  "processed_at": "2026-12-23T08:19:02Z",
+  "run_id": "2026-12-23-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
