@@ -1,0 +1,326 @@
+{
+  "video_title": "Toronto Raptors Full Media Availability | Post Game at Wizards | December 22, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic",
+    "Immanuel Quickley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:05",
+      "summary_phrase": "Darko Rajakovic on Raptors' lack of edge and toughness",
+      "names_mentioned": [],
+      "excerpt": "we did not have the edge and toughness that you need to have when you go on the road",
+      "quote": "It came down to getting the ball. I thought that at the start of the game we did not have the edge and toughness that you need to have when you go on the road. We found that as the game started unraveling, especially in the second quarter I thought that we did a really good job. And then in the fourth quarter there were a couple of situations where we had breakdowns, where we did not stay in front of the ball. They were just able to touch the paint and score in the paint, score in transition, and to playmake from there.",
+      "verbatim_original_language": "",
+      "start_seconds": 5,
+      "end_seconds": 45,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic says the Raptors lacked the edge and toughness required to win on the road tonight. He noted the team struggled with defensive breakdowns and allowing paint touches throughout the game.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the team's lack of toughness and defensive breakdowns during their road loss to the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "TsyGJTgZknU",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:14",
+      "summary_phrase": "Darko Rajakovic praises Immanuel Quickley's aggressive play",
+      "names_mentioned": [
+        "Immanuel Quickley"
+      ],
+      "excerpt": "he did a really good job of commanding the floor and trying to take advantages of certain matchups",
+      "quote": "He was super aggressive tonight. He did a really good job of commanding the floor and trying to take advantages of certain matchups and he was on tonight. He was really, really aggressive in touching the paint, in scoring, and in getting shots off the dribble. I thought his offensive game tonight was good.",
+      "verbatim_original_language": "",
+      "start_seconds": 74,
+      "end_seconds": 95,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic praised Immanuel Quickley for being super aggressive and commanding the floor against the Wizards. He was pleased with Quickley's ability to touch the paint and create his own shots off the dribble.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Immanuel Quickley"
+        ],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic praises Immanuel Quickley for his aggressive offensive performance against the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "TsyGJTgZknU",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:41",
+      "summary_phrase": "Darko Rajakovic on Immanuel Quickley's defensive effort against Anthony Davis",
+      "names_mentioned": [
+        "Immanuel Quickley",
+        "Anthony Davis"
+      ],
+      "excerpt": "he did a really good job of guarding on defensive end staying in front of the ball",
+      "quote": "He is doing whatever it takes to win. He did a really good job of guarding on defensive end staying in front of the ball, changing shots, blocking shots. I thought he was really, really good on defensive side and he is still unraveling and opening up his offensive game with his roles, with his drives, with with force that play downhill.",
+      "verbatim_original_language": "",
+      "start_seconds": 101,
+      "end_seconds": 125,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic highlighted Immanuel Quickley's defensive growth, noting his effort in staying in front of the ball and changing shots while continuing to develop his offensive game.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Immanuel Quickley",
+          "Anthony Davis"
+        ],
+        "teams": [
+          "TOR",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic highlights Immanuel Quickley's defensive effort and versatility during the post-game media availability.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "TsyGJTgZknU",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:14",
+      "summary_phrase": "Darko Rajakovic on the importance of small details for consistency",
+      "names_mentioned": [],
+      "excerpt": "focusing on the small things that that mean so much",
+      "quote": "It is do what winning demands, focusing on the small things that that mean so much. Our execution of coverages, how we are guarding the ball, how we are finishing possessions. We got to be stronger with the ball and be able to make some open shots.",
+      "verbatim_original_language": "",
+      "start_seconds": 134,
+      "end_seconds": 152,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Darko Rajakovic emphasizes that the Raptors need to focus on the small things to find consistency, specifically citing the execution of defensive coverages and finishing possessions.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic emphasizes the importance of execution and attention to detail for the team to achieve consistency.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "TsyGJTgZknU",
+        "rank": 5
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:56",
+      "summary_phrase": "Darko Rajakovic on the NBA's global talent identification",
+      "names_mentioned": [],
+      "excerpt": "NBA for a long time they are doing a really good job of identifying players, coaches globally",
+      "quote": "NBA for a long time they are doing a really good job of identifying players, coaches globally and promoting the sport globally. I think that NBA is doing a really good job opening up and presenting the game and making it available for everybody to watch it, to participate. The pool of eight billion people becoming a pool to select the best of the best to come to this league and the same is happening with the coaches.",
+      "verbatim_original_language": "",
+      "start_seconds": 176,
+      "end_seconds": 206,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic shares his thoughts on the NBA's global growth, noting that the league is doing a great job of identifying talent and coaches from a global pool of eight billion people.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic shares his thoughts on the NBA's global efforts to identify and promote talent.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "TsyGJTgZknU",
+        "rank": 6
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "04:22",
+      "summary_phrase": "Immanuel Quickley on the need for better execution in crunch time",
+      "names_mentioned": [],
+      "excerpt": "I got to be better helping my teammates I feel like",
+      "quote": "I am going to have to go back and look at the film. It is very intense though. I felt like they were getting a lot of offensive rebounds, getting in the paint. The defense was getting in the paint a lot. I got to be better helping my teammates I feel like, but yeah, I am going to go back and look at it for sure to see what we can learn.",
+      "verbatim_original_language": "",
+      "start_seconds": 262,
+      "end_seconds": 290,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Immanuel Quickley says he needs to review the film after the Raptors struggled to contain the Wizards in the paint and on the glass, adding that he needs to be better at helping his teammates defensively.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Immanuel Quickley reflects on the team's defensive struggles and the need to review game film after the loss to the Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "j5EL_J7f-Vc",
+        "rank": 1
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "05:12",
+      "summary_phrase": "Immanuel Quickley on his mindset while orchestrating the offense",
+      "names_mentioned": [],
+      "excerpt": "I am literally just going out there and having fun",
+      "quote": "I feel like I am not pressing. I feel like I am literally just going out there and having fun. Play basketball as I was as a kid and honestly I am out there just competing. Defensively I am trying to compete, offensively I am trying to touch the paint as much as possible and if it is not me, try to get off it from my teammates to get a shot. But I am out there just playing.",
+      "verbatim_original_language": "",
+      "start_seconds": 312,
+      "end_seconds": 342,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Immanuel Quickley says he is not pressing on the floor, instead focusing on having fun and playing like he did as a kid. He says his main goal is to compete and touch the paint as much as possible.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Immanuel Quickley describes his mindset and approach to orchestrating the offense while competing on the floor.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "j5EL_J7f-Vc",
+        "rank": 3
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "05:42",
+      "summary_phrase": "Immanuel Quickley on the importance of his teammate's high-level play",
+      "names_mentioned": [],
+      "excerpt": "he is playing like at a he is playing the five for us",
+      "quote": "He is huge. Physically and I mean he is playing like at a he is playing the five for us, blocking shots, rebounding. When he gets to his left hand, nobody can stop him. He is like a a little a man-child. But what he does for us on both ends of the floor, his effort plays, he does a lot for us.",
+      "verbatim_original_language": "",
+      "start_seconds": 342,
+      "end_seconds": 366,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Immanuel Quickley describes a teammate as a man-child for his physical play, noting that when he gets to his left hand, nobody can stop him.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Immanuel Quickley praises a teammate's physical play and contributions as a rim protector and rebounder.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "j5EL_J7f-Vc",
+        "rank": 4
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "06:13",
+      "summary_phrase": "Immanuel Quickley on the team's mindset for the back-to-back",
+      "names_mentioned": [],
+      "excerpt": "nobody cares that we played today, it doesn't matter",
+      "quote": "Nobody cares that we played today, it doesn't matter. I am sure the other team Grizzlies don't care that we played tonight. So it is going to be all about mindset, fighting through fatigue, fighting through whatever you might be going through. We need to win.",
+      "verbatim_original_language": "",
+      "start_seconds": 373,
+      "end_seconds": 391,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Immanuel Quickley on the upcoming back to back against the Grizzlies: Nobody cares that we played today. It is going to be all about mindset, fighting through fatigue, and doing what we need to do to win.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Immanuel Quickley discusses the team's mental approach to playing a back-to-back game against the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      },
+      "duplicate_of": {
+        "video_id": "j5EL_J7f-Vc",
+        "rank": 5
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "JVRUTb4KWDM",
+  "url": "https://www.youtube.com/watch?v=JVRUTb4KWDM",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-23T04:14:30Z",
+  "duration_seconds": 400,
+  "processed_at": "2026-12-23T04:27:58Z",
+  "run_id": "2026-12-23-overnight",
+  "is_one_off": false
+}

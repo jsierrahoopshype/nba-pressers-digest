@@ -1,0 +1,227 @@
+{
+  "video_title": "Darko Rajakovic | Post Game at Wizards | December 22, 2026",
+  "speakers_seen": [
+    "Darko Rajakovic"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:05",
+      "summary_phrase": "Darko Rajakovic on Raptors' fourth quarter execution and defensive lapses",
+      "names_mentioned": [
+        "Coulibaly"
+      ],
+      "excerpt": "there were a couple of situations that we had the breakdowns that we did not stay in front of the ball",
+      "quote": "It came down to getting the ball. I thought that at the start of the game we did not have the edge and toughness that you need to have when you go on the road. We found that as the game started unraveling, especially in the second quarter I thought that we did a really good job. And then in the fourth quarter, there were a couple of situations that we had the breakdowns that we did not stay in front of the ball. They were just able to touch the paint and score in the paint, score in transition, and to playmake from there. That Coulibaly big three there at the end after the ball touched the paint.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 51,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on the Raptors loss to the Wizards: It came down to getting the ball. We did not have the edge and toughness that you need to have when you go on the road.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Bilal Coulibaly"
+        ],
+        "teams": [
+          "TOR",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the team's defensive breakdowns and late-game execution during the post-game press conference after a loss to the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "00:49",
+      "summary_phrase": "Darko Rajakovic on improving decision-making and transition play",
+      "names_mentioned": [],
+      "excerpt": "you got to be able to read the game and see who is open and just make the simple pass",
+      "quote": "You got to be able to read the game and see who is open and just make the simple pass. Definitely, we got to take a look at those possessions and then see if we need to sprint better or what we need to do to be better in those situations.",
+      "text_blocks": [],
+      "start_seconds": 49,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Darko Rajakovic says the Raptors need to improve their transition play and decision making: You got to be able to read the game and see who is open and just make the simple pass.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic explains the need for better decision-making and transition play following the game against the Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:14",
+      "summary_phrase": "Darko Rajakovic praises player's aggressive performance against Anthony Davis",
+      "names_mentioned": [
+        "Anthony Davis"
+      ],
+      "excerpt": "he did a really good job of commanding the floor and trying to take advantages of certain matchups",
+      "quote": "He was super aggressive tonight. He did a really good job of commanding the floor and trying to take advantages of certain matchups and he was on tonight. He was really, really aggressive in touching the paint, in scoring, and getting shots off the dribble. I thought that his offensive game tonight was good. He was doing a really good job of guarding on defensive end, staying in front of the ball, changing shots, blocking shots. I thought he was really, really good on defensive side and he is still unraveling and opening up his offensive game with his roles, with his drives, with force that play downhill.",
+      "text_blocks": [],
+      "start_seconds": 74,
+      "end_seconds": 116,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Darko Rajakovic praised a player for being super aggressive tonight: He did a really good job of commanding the floor and trying to take advantages of certain matchups.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Anthony Davis"
+        ],
+        "teams": [
+          "TOR",
+          "LAL"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic praises an unnamed player for their aggressive performance and defensive effort while facing Anthony Davis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "01:41",
+      "summary_phrase": "Darko Rajakovic on player's desire to win and defensive impact",
+      "names_mentioned": [],
+      "excerpt": "his desire to win, you know, he is doing whatever it takes to win",
+      "quote": "His desire to win, you know, he is doing whatever it takes to win. He did a really good job of guarding on defensive end, staying in front of the ball, changing shots, blocking shots. I thought he was really, really good on defensive side and he is still unraveling and opening up his offensive game with his roles, with his drives, with force that play downhill.",
+      "text_blocks": [],
+      "start_seconds": 101,
+      "end_seconds": 127,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on his player: His desire to win, you know, he is doing whatever it takes to win. He is still unraveling and opening up his offensive game with his roles and his drives.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic highlights an unnamed player's competitive desire and defensive impact during the post-game media availability.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:14",
+      "summary_phrase": "Darko Rajakovic emphasizes focus on small details for team consistency",
+      "names_mentioned": [],
+      "excerpt": "focusing on the small things that that that mean so much",
+      "quote": "It is do what winning demands, you know, focusing on the small things that that that mean so much. Our execution of coverages, how we are guarding the ball, how we are finishing possessions. You know, we got to be stronger with the ball and be able to make some open shots.",
+      "text_blocks": [],
+      "start_seconds": 134,
+      "end_seconds": 154,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 1,
+      "social_post": "Darko Rajakovic on team consistency: It is do what winning demands, focusing on the small things that mean so much. Our execution of coverages, how we are guarding the ball, how we are finishing possessions.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic emphasizes the importance of focusing on small details and execution to improve team consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "02:56",
+      "summary_phrase": "Darko Rajakovic on NBA's global approach to talent identification",
+      "names_mentioned": [],
+      "excerpt": "NBA for a long time they are doing a really good job of identifying players, coaches globally",
+      "quote": "NBA for a long time they are doing a really good job of identifying players, coaches globally and promoting the sport globally. I think that NBA is doing a really good job opening up and presenting the game and making it available for everybody to watch it, to participate. Players, you know, the pool of eight billion people becoming a pool to select the best of the best to come to this league and the same is happening with the coaches, you know, and so I think it is a great thing to open up the game for everybody.",
+      "text_blocks": [],
+      "start_seconds": 176,
+      "end_seconds": 214,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on the NBA global expansion: The pool of eight billion people is becoming a pool to select the best of the best to come to this league and the same is happening with the coaches.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic discusses the NBA's global approach to scouting and talent identification for players and coaches.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Darko Rajakovic",
+      "timestamp": "03:44",
+      "summary_phrase": "Darko Rajakovic on the blurring lines between FIBA and NBA basketball",
+      "names_mentioned": [],
+      "excerpt": "there are no secrets for people in in NBA because there is a lot of great coaches",
+      "quote": "I think the information and clinics and teaching and the film it is available for everybody. So there are no secrets for people in in NBA because there is a lot of great coaches in NBA that watch a lot of Europe European international game and the same thing goes for international coaches. They watch a lot of NBA and picking up things from NBA. So in that regard it is becoming more more close.",
+      "text_blocks": [],
+      "start_seconds": 224,
+      "end_seconds": 253,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Darko Rajakovic on the evolution of basketball: There are no secrets for people in the NBA because there is a lot of great coaches that watch a lot of European international game.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Darko Rajakovic shares his thoughts on the increasing tactical similarities between the NBA and international basketball.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "TsyGJTgZknU",
+  "url": "https://www.youtube.com/watch?v=TsyGJTgZknU",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-23T04:07:38Z",
+  "duration_seconds": 265,
+  "processed_at": "2026-12-23T04:28:06Z",
+  "run_id": "2026-12-23-overnight",
+  "is_one_off": false
+}

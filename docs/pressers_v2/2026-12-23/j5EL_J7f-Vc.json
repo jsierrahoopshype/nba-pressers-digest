@@ -1,0 +1,167 @@
+{
+  "video_title": "Immanuel Quickley | Post Game at Wizards | December 22, 2026",
+  "speakers_seen": [
+    "Immanuel Quickley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "00:07",
+      "summary_phrase": "Immanuel Quickley on Raptors' defensive struggles in crunch time",
+      "names_mentioned": [],
+      "excerpt": "I felt like they were getting a lot of offensive rebounds, getting in the paint.",
+      "quote": "I might have to go back and look at the film. It was very intense though. I felt like they were getting a lot of offensive rebounds, getting in the paint. Defensively, they were getting in the paint a lot. I have to be better helping my teammates. I feel like, but yeah, I'm going to go back and look at it for sure, see where we can learn.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 34,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Immanuel Quickley says the Raptors need to review the film after defensive struggles against the Wizards, noting that he needs to be better at helping his teammates in the paint.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "WAS"
+        ],
+        "topics": [],
+        "context": "Immanuel Quickley discusses the team's defensive performance and rebounding issues following a loss to the Washington Wizards.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "00:35",
+      "summary_phrase": "Quickley on the need for better execution during late-game situations",
+      "names_mentioned": [],
+      "excerpt": "Just got to execute down the stretch, be better, try to be connected, all five guys.",
+      "quote": "Just got to execute down the stretch, be better, try to be connected, all five guys.",
+      "text_blocks": [],
+      "start_seconds": 35,
+      "end_seconds": 41,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Immanuel Quickley on the Raptors late game execution: We just have to be better and try to be connected as all five guys on the floor.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Immanuel Quickley reflects on the need for better team execution during the final minutes of the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "00:56",
+      "summary_phrase": "Quickley on his approach to orchestrating the Raptors' offense",
+      "names_mentioned": [],
+      "excerpt": "I'm out there just competing. Defensively I'm trying to compete, offensively I'm trying to touch the paint.",
+      "quote": "I feel like I'm not pressing. I feel like I'm really just going out there and having fun. Play basketball as I was as a kid. And honestly, I'm out there just competing. Defensively I'm trying to compete, offensively I'm trying to touch the paint as much as possible, and if it's not me, try to get off it for my teammates to get a shot. But I'm out there just playing.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Immanuel Quickley on his offensive approach: I am not pressing. I am really just going out there and having fun, playing basketball like I was as a kid.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [],
+        "context": "Immanuel Quickley describes his personal approach to playing point guard and facilitating for his teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "01:29",
+      "summary_phrase": "Quickley praises teammate's impact and versatility on both ends",
+      "names_mentioned": [
+        "C.B."
+      ],
+      "excerpt": "He's playing the five for us, blocking shots, rebounding. When he gets to his left hand, nobody can stop him.",
+      "quote": "He's huge. Physically and I mean, he's playing the five for us, blocking shots, rebounding. When he gets to his left hand, nobody can stop him. He's like a little man-child. But what he does for us on both ends of the floor, his effort plays, he does a lot for us.",
+      "text_blocks": [],
+      "start_seconds": 89,
+      "end_seconds": 109,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 7,
+      "social_post": "Immanuel Quickley on his teammate playing the five: He is like a little man child. When he gets to his left hand nobody can stop him.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Immanuel Quickley praises an unnamed teammate for his versatility and impact while playing the center position.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Immanuel Quickley",
+      "timestamp": "01:57",
+      "summary_phrase": "Quickley on maintaining the right mindset for back-to-back games",
+      "names_mentioned": [],
+      "excerpt": "It's going to be all about mindset, fighting through fatigue, fighting through whatever you might be going through.",
+      "quote": "Nobody cares that we played today. It doesn't matter. I'm sure the other team, the Grizzlies, don't care that we played tonight. So it's going to be all about mindset, fighting through fatigue, fighting through whatever you might be going through. We need a win.",
+      "text_blocks": [],
+      "start_seconds": 117,
+      "end_seconds": 134,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Immanuel Quickley on the upcoming back to back: Nobody cares that we played today. It is going to be all about mindset, fighting through fatigue, and fighting through whatever you might be going through.",
+      "team": "Toronto Raptors",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "TOR",
+          "MEM"
+        ],
+        "topics": [],
+        "context": "Immanuel Quickley discusses the mental preparation required for the team's upcoming back-to-back game against the Memphis Grizzlies.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: post game",
+  "format": "ytq-1",
+  "video_id": "j5EL_J7f-Vc",
+  "url": "https://www.youtube.com/watch?v=j5EL_J7f-Vc",
+  "channel_team": "Toronto Raptors",
+  "published": "2026-12-23T04:08:35Z",
+  "duration_seconds": 137,
+  "processed_at": "2026-12-23T04:27:53Z",
+  "run_id": "2026-12-23-overnight",
+  "is_one_off": false
+}

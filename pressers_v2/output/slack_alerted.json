@@ -3148,6 +3148,54 @@
   }
  },
  "pending": {
+  "JVRUTb4KWDM": {
+   "channel": "Toronto Raptors",
+   "clip_count": 9,
+   "content_type": "presser",
+   "date": "2026-12-23",
+   "is_one_off": false,
+   "queued_at": "2026-12-23T04:28:07Z",
+   "run_id": "2026-12-23-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-23",
+   "speaker": "Darko Rajakovic",
+   "title": "Toronto Raptors Full Media Availability | Post Game at Wizards | December 22, 2026",
+   "top_quote": "It came down to getting the ball. I thought that at the start of the game we did not have the edge and toughness that you need to have when you go on the road. We found that as the game started unraveling, especially in the second quarter I thought that we did a really good job. And then in the fourth quarter there were a couple of situations where we had breakdowns, where we did not stay in front of the ball. They were just able to touch the paint and score in the paint, score in transition, and to playmake from there.",
+   "video_id": "JVRUTb4KWDM"
+  },
+  "TsyGJTgZknU": {
+   "channel": "Toronto Raptors",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-23",
+   "is_one_off": false,
+   "queued_at": "2026-12-23T04:28:07Z",
+   "run_id": "2026-12-23-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-23",
+   "speaker": "Darko Rajakovic",
+   "title": "Darko Rajakovic | Post Game at Wizards | December 22, 2026",
+   "top_quote": "It came down to getting the ball. I thought that at the start of the game we did not have the edge and toughness that you need to have when you go on the road. We found that as the game started unraveling, especially in the second quarter I thought that we did a really good job. And then in the fourth quarter, there were a couple of situations that we had the breakdowns that we did not stay in front of the ball. They were just able to touch the paint and score in the paint, score in transition, and to playmake from there. That Coulibaly big three there at the end after the ball touched the paint.",
+   "video_id": "TsyGJTgZknU"
+  },
+  "j5EL_J7f-Vc": {
+   "channel": "Toronto Raptors",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-23",
+   "is_one_off": false,
+   "queued_at": "2026-12-23T04:28:07Z",
+   "run_id": "2026-12-23-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-23",
+   "speaker": "Immanuel Quickley",
+   "title": "Immanuel Quickley | Post Game at Wizards | December 22, 2026",
+   "top_quote": "I might have to go back and look at the film. It was very intense though. I felt like they were getting a lot of offensive rebounds, getting in the paint. Defensively, they were getting in the paint a lot. I have to be better helping my teammates. I feel like, but yeah, I'm going to go back and look at it for sure, see where we can learn.",
+   "video_id": "j5EL_J7f-Vc"
+  },
   "pk9rAwROgf8": {
    "channel": "Dallas Mavericks",
    "clip_count": 8,
@@ -3163,6 +3211,22 @@
    "title": "Dusty May Pregame Press Conference | Dallas Mavericks vs. Golden State Warriors",
    "top_quote": "They're incredibly competent without those guys. They played well, really well in spurts and it's given guys like Yaxel and Santos even bigger role. Like any night in the NBA, you look at the bench and there's a lot of good players on both teams sitting there, so it's going to be more about how we play the game.",
    "video_id": "pk9rAwROgf8"
+  },
+  "wBWsPIC99Yo": {
+   "channel": "Washington Wizards",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-23",
+   "is_one_off": false,
+   "queued_at": "2026-12-23T04:28:07Z",
+   "run_id": "2026-12-23-overnight",
+   "run_slot": "overnight",
+   "single_speaker": false,
+   "slot_date": "2026-12-23",
+   "speaker": "Adam Caporn",
+   "title": "Media Availability: Coach Caporn, Kyshawn George, and AJ Dybantsa | 12.22.26",
+   "top_quote": "I think we have talked about the fact that these close games are maybe the most valuable thing in their development, the review of them, the learning, the experience. I love their confidence and belief. We have been in a few of them recently and we have made some mistakes, but stuck together. What I really appreciate from these young guys is they are really good learners. The outcome might be tough, but they study, we watch a lot of film together, inquisitive, learn, come back, and we will get better if we keep doing the work.",
+   "video_id": "wBWsPIC99Yo"
   }
  }
 }
