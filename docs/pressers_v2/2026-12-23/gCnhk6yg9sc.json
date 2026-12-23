@@ -1,0 +1,312 @@
+{
+  "video_title": "Dusty May Postgame After Mavericks’ 128-118 Win vs. Warriors",
+  "speakers_seen": [
+    "Dusty May"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:33",
+      "summary_phrase": "Praising the defensive performance and rebounding of Dereck Lively II",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "I thought Rez was elite defensively and on the glass and with his decision making.",
+      "quote": "I thought Rez was elite defensively and on the glass and with his decision making. I can't think of one possession where I didn't feel like he made the right play. And in his one-on-one defense, it was a difference maker tonight for us. He was physical, he guarded his yard, and he was able to muck up some other drives. He was really, really good.",
+      "text_blocks": [],
+      "start_seconds": 33,
+      "end_seconds": 58,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May praised Dereck Lively II for an elite performance against the Warriors, noting that he was a difference maker defensively and on the glass. May said he cannot think of one possession where Lively did not make the right play.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Head coach Dusty May praises the defensive performance and rebounding of Dereck Lively II following the win against the Warriors.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "00:56",
+      "summary_phrase": "Evaluating Daniel Gafford's double-digit rebounding and paint protection",
+      "names_mentioned": [
+        "Daniel Gafford"
+      ],
+      "excerpt": "I challenged him to be better on the glass and for him to get double digit rebounds.",
+      "quote": "Gaff, I challenged him to be better on the glass and for him to get double digit rebounds tonight. The control to the paint, I thought he passed it well. His decision making was great as well. So the Warriors forced our glue guys to be in decision makers and I thought our guys did a good job overall.",
+      "text_blocks": [],
+      "start_seconds": 56,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May challenged Daniel Gafford to be better on the glass tonight, and he delivered with a double digit rebounding performance that helped the Mavericks control the paint against the Warriors.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Daniel Gafford"
+        ],
+        "teams": [
+          "DAL",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses challenging Daniel Gafford to improve his rebounding and decision-making against the Warriors defense.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "01:13",
+      "summary_phrase": "Discussing the patience and playmaking of Stephen Curry",
+      "names_mentioned": [
+        "Stephen Curry"
+      ],
+      "excerpt": "Obviously they shadowed Cooper all over the place, but he showed a lot of patience.",
+      "quote": "Obviously they shadowed Cooper all over the place, but he showed a lot of patience. Didn't even take a shot the first seven minutes and your other guys really kind of made them pay. He screened well off the ball, he set some on-ball screens, he drew two and passed to the open guy and they were banging in shots and they were rewarding him for his unselfishness. That was nice to see.",
+      "text_blocks": [],
+      "start_seconds": 73,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May praised the patience of Cooper tonight, noting that even when the Warriors shadowed him all over the floor, he remained unselfish and found his teammates for open shots.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Stephen Curry"
+        ],
+        "teams": [
+          "DAL",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Dusty May comments on how the Mavericks handled the defensive attention placed on Stephen Curry during the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "01:42",
+      "summary_phrase": "Tactical adjustments for handling double-teams on Cooper",
+      "names_mentioned": [
+        "Cooper"
+      ],
+      "excerpt": "He took some possessions off in the corner when we thought they would be a zone defender.",
+      "quote": "He took some possessions off in the corner when we thought they would be a zone defender and his primary defender would be kind of covering him. So it would put two defenders in the proximity of the corner, so we did that a little bit. We just tried to move him around so they wouldn't feel comfortable with what exactly we were going to do. But his passing out of it was equally as important as anything.",
+      "text_blocks": [],
+      "start_seconds": 102,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May explained the tactical adjustments used to handle double teams on Cooper, noting that moving him around the floor helped keep the defense guessing and opened up passing lanes.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dusty May explains the tactical adjustments made to counter the defensive pressure applied to his players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "02:22",
+      "summary_phrase": "Dusty May on the recent surge and development of Dereck Lively II",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "He's continued to work, he's had a great attitude, and also moving him to the four.",
+      "quote": "Guys are going to play well, they're going to have off nights, they're going to have tough stretches. It's all part of the game. He's continued to work, he's had a great attitude, and also moving him to the four has helped him facing the basket, being a cutter, being a connector, more like he played last year for us, and not banging against bigger, more physical, more experienced players every single possession. It's helped him as well.",
+      "text_blocks": [],
+      "start_seconds": 142,
+      "end_seconds": 172,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Dusty May believes moving Dereck Lively II to the four has been a major help for his development, allowing him to face the basket and play more like he did last season instead of banging against physical centers every possession.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dusty May explains the decision to move Dereck Lively II to the power forward position to help his development.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dusty May",
+      "timestamp": "03:32",
+      "summary_phrase": "Analyzing the improved ball-handling and decision-making of Dereck Lively II",
+      "names_mentioned": [
+        "Dereck Lively II"
+      ],
+      "excerpt": "His ball handling, driving and decision making continue to improve.",
+      "quote": "His ball handling, driving and decision making continue to improve. You can see the game slowing down for him as he's developing and getting more comfortable. I thought tonight his drives and finishing were probably as pivotal as us winning the game as anything else on the offensive end. We needed it. It seemed like every time they made a run, multiple times between him and Coop, they were able to simply answer the run by driving a favorable matchup or just getting in the space and making the right play.",
+      "text_blocks": [],
+      "start_seconds": 212,
+      "end_seconds": 247,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dusty May says the game is slowing down for Dereck Lively II, highlighting his improved ball handling and decision making as pivotal factors in the win over the Warriors.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Dereck Lively II"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May analyzes the improvement in ball-handling and decision-making shown by Dereck Lively II.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dusty May",
+      "timestamp": "04:56",
+      "summary_phrase": "Max Christie's consistent scoring and readiness in the rotation",
+      "names_mentioned": [
+        "Max Christie"
+      ],
+      "excerpt": "That's another cool thing about Max, just staying ready for him to have 22 points.",
+      "quote": "That's another cool thing about Max, just staying ready for him to have 22 points and being in and out of the rotation as far as consistent minutes. But each night the game looks a little bit different, and so he was ready and he stepped up big.",
+      "text_blocks": [],
+      "start_seconds": 296,
+      "end_seconds": 314,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Dusty May praised Max Christie for staying ready despite inconsistent minutes, noting that his 22 point performance was a huge boost for the team tonight.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Max Christie"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May praises Max Christie for his readiness and scoring performance despite inconsistent minutes in the rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Dusty May",
+      "timestamp": "05:20",
+      "summary_phrase": "Offensive efficiency against double-teams and improved spacing",
+      "names_mentioned": [
+        "Cooper"
+      ],
+      "excerpt": "Our spacing around it has been better, the angles we're attacking it has improved.",
+      "quote": "Our spacing around it has been better, the angles we're attacking it has improved. Us making, getting off the screen quicker has helped. Just a number of things, but more than anything else, those guys come in and we'll work on it for five minutes or five or 10 reps, just to see different looks, different coverages, and just to get them more familiar and comfortable with each other.",
+      "text_blocks": [],
+      "start_seconds": 320,
+      "end_seconds": 347,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May credited improved spacing and better attack angles for the team's offensive efficiency against double teams, noting that consistent practice reps have helped the players get more comfortable with each other.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the team's improved offensive spacing and preparation against various defensive coverages.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Dusty May",
+      "timestamp": "06:25",
+      "summary_phrase": "Managing defensive spacing and gravity when Cooper is on the floor",
+      "names_mentioned": [
+        "Cooper"
+      ],
+      "excerpt": "We will change our spacing, we will change who's in the screening actions with him.",
+      "quote": "We will change our spacing, we will change who's in the screening actions with him. But his poise and the decision is going to be him. His poise in the in the pocket, you know, thinking like a quarterback where you're being you're being pursued by a couple guys. So the other players have to give him multiple outlets where if option A is not there, option B is there, and if option B is not there, then option C is presented itself.",
+      "text_blocks": [],
+      "start_seconds": 385,
+      "end_seconds": 417,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May compared Cooper to a quarterback when discussing his poise under pressure, noting that the team focuses on giving him multiple outlets so he can make the right decision when being pursued by defenders.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May explains the offensive strategy of providing multiple outlets for the primary playmaker when facing defensive pressure.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "gCnhk6yg9sc",
+  "url": "https://www.youtube.com/watch?v=gCnhk6yg9sc",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-23T06:32:41Z",
+  "duration_seconds": 442,
+  "processed_at": "2026-12-23T06:35:04Z",
+  "run_id": "2026-12-23-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

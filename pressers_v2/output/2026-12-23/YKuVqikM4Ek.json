@@ -1,0 +1,240 @@
+{
+  "video_title": "Morez Johnson Jr. Postgame After Mavericks’ 128-118 Win vs. Warriors",
+  "speakers_seen": [
+    "Morez Johnson Jr."
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "00:14",
+      "summary_phrase": "Morez Johnson Jr. on adjusting to box-and-one defensive schemes",
+      "names_mentioned": [],
+      "excerpt": "we realized a lot of more guys had to be more aggressive and start setting more off-ball screens",
+      "quote": "At first we were struggling with it with the box-and-one, but then we realized a lot of more guys had to be more aggressive and start setting more off-ball screens so we could get the ball.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr says the Mavericks struggled with the box and one defense early on but adjusted by having more guys be aggressive and setting off ball screens",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Morez Johnson Jr. discusses how the Mavericks adjusted to the Warriors' box-and-one defensive scheme during their game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "00:39",
+      "summary_phrase": "Morez Johnson Jr. on the team's growth against double teams",
+      "names_mentioned": [
+        "Kyrie Irving"
+      ],
+      "excerpt": "it was only like Kyrie was seeing double teams, and now he's starting to do a good job",
+      "quote": "Earlier in the year at first it was only like Kyrie was seeing double teams, and now he's starting to do a good job. I think it's just more reps, getting used to it every game, getting used to double teams off the ball, just playing off them, and being there for the guys so we have us in the pocket when they put two on the ball.",
+      "text_blocks": [],
+      "start_seconds": 39,
+      "end_seconds": 65,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr credits more reps for the team getting better at handling double teams on Kyrie Irving and playing off them effectively",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Kyrie Irving"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Morez Johnson Jr. explains how the team has improved at handling double teams directed at Kyrie Irving.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "01:03",
+      "summary_phrase": "Morez Johnson Jr. on his role playing the four position",
+      "names_mentioned": [],
+      "excerpt": "I get to run the four more, I say I get to just sprint to the corner",
+      "quote": "I get to run the four more, I say I get to just sprint to the corner, get more, I get to be more active on defense, be more involved. I like playing at the four because I get to be active at the same time, like being there to switch on the ball.",
+      "text_blocks": [],
+      "start_seconds": 63,
+      "end_seconds": 84,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr says he enjoys playing the four because it allows him to be more active on defense and switch on the ball",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Morez Johnson Jr. describes his personal experience and preference for playing the power forward position.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "01:36",
+      "summary_phrase": "Morez Johnson Jr. on the advantages of playing the four",
+      "names_mentioned": [],
+      "excerpt": "they hit guys in the pocket, I can just back door, I can just flash",
+      "quote": "Playing the four, I would say yeah, I say because they hit guys in the pocket, I can just back door, I can just flash. A lot of times guards fall asleep, so I'm just cutting to the ball, so that makes it a lot easier for me when they do fall asleep.",
+      "text_blocks": [],
+      "start_seconds": 96,
+      "end_seconds": 116,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr explains that playing the four makes it easier to find cutting lanes when guards fall asleep on defense",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Morez Johnson Jr. explains the tactical advantages of playing the four position in terms of cutting and offensive movement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "02:07",
+      "summary_phrase": "Morez Johnson Jr. on the team's collective mentality during the winning streak",
+      "names_mentioned": [],
+      "excerpt": "we know every game will be a struggle, we just come in and make sure we do our jobs",
+      "quote": "We know every game will be a struggle, we just come in and make sure we do our jobs, and be there for each other and pick each other up when we make mistakes. I think we are doing a good job of being a great teammate, keeping everybody head high, and not letting it be too high or too low and making you kill.",
+      "text_blocks": [],
+      "start_seconds": 127,
+      "end_seconds": 152,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr on the Mavericks winning streak mentality: We know every game will be a struggle and we just come in and make sure we do our jobs",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Morez Johnson Jr. reflects on the team's collective mentality and support system during their current winning streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "02:40",
+      "summary_phrase": "Morez Johnson Jr. on Daniel Gafford's impact on floor spacing",
+      "names_mentioned": [
+        "Daniel Gafford"
+      ],
+      "excerpt": "Gafford doing a good job shooting the ball, it makes it a lot easier",
+      "quote": "Gafford doing a good job shooting the ball, I say it makes it a lot easier that they got to put a hand up at least and then back up. Maybe nice if I can make a shot right now, not a lead, but yeah.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 177,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Morez Johnson Jr says Daniel Gafford shooting the ball well makes it easier for the offense because defenders have to put a hand up",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Daniel Gafford"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Morez Johnson Jr. discusses how Daniel Gafford's shooting ability helps create better floor spacing for the team.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Morez Johnson Jr.",
+      "timestamp": "03:08",
+      "summary_phrase": "Morez Johnson Jr. on learning from Daniel Gafford",
+      "names_mentioned": [
+        "Daniel Gafford"
+      ],
+      "excerpt": "throughout the game, Gafford always tagging me, grabbing me, pulling me to the side",
+      "quote": "Throughout the game, Gafford always tagging me, grabbing me, pulling me to the side, telling me what he sees, picking my brain. I think he's doing a good job of guiding me through my young career.",
+      "text_blocks": [],
+      "start_seconds": 188,
+      "end_seconds": 202,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Morez Johnson Jr says Daniel Gafford is doing a great job guiding him through his young career by pulling him to the side and picking his brain throughout games",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Daniel Gafford"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Morez Johnson Jr. explains how veteran teammate Daniel Gafford provides guidance and mentorship during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: postgame",
+  "format": "ytq-1",
+  "video_id": "YKuVqikM4Ek",
+  "url": "https://www.youtube.com/watch?v=YKuVqikM4Ek",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-23T06:29:53Z",
+  "duration_seconds": 203,
+  "processed_at": "2026-12-23T06:34:58Z",
+  "run_id": "2026-12-23-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

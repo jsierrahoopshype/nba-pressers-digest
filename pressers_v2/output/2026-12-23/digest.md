@@ -34,7 +34,15 @@ From: [Immanuel Quickley \| Post Game at Wizards \| December 22, 2026](https://w
 
 <small>[Clip it](presserclips://clip?v=j5EL_J7f-Vc&t=89&q=4) · [Send to Slack](presserclips://clip?v=j5EL_J7f-Vc&t=89&q=4&slack=1)</small>
 
-**4. Shai Gilgeous-Alexander — "He's a special skill and he does it at a high level and every team needs it." — Shai Gilgeous-Alexander on Isaiah Joe's performance and role in Detroit** [00:54](https://www.youtube.com/watch?v=dFFQs9HGFKk&t=54s)
+**4. Morez Johnson Jr. — "it was only like Kyrie was seeing double teams, and now he's starting to do a good job" — Morez Johnson Jr. on the team's growth against double teams** [00:39](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=39s)
+
+Morez Johnson Jr.: "Earlier in the year at first it was only like Kyrie was seeing double teams, and now he's starting to do a good job. I think it's just more reps, getting used to it every game, getting used to double teams off the ball, just playing off them, and being there for the guys so we have us in the pocket when they put two on the ball."
+
+[https://www.youtube.com/watch?v=YKuVqikM4Ek&t=39s](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=39s)
+
+From: [Morez Johnson Jr. Postgame After Mavericks’ 128-118 Win vs. Warriors](https://www.youtube.com/watch?v=YKuVqikM4Ek) · *Dallas Mavericks*
+
+**5. Shai Gilgeous-Alexander — "He's a special skill and he does it at a high level and every team needs it." — Shai Gilgeous-Alexander on Isaiah Joe's performance and role in Detroit** [00:54](https://www.youtube.com/watch?v=dFFQs9HGFKk&t=54s)
 
 Shai Gilgeous-Alexander: "It's been really good. It's no surprise, I mean the basketball player he is. He'll fit in on any court in the world. He's a special skill and he does it at a high level and every team needs it. So it's no surprise, but I'm happy to see him flourishing, getting the opportunity he deserves."
 
@@ -44,7 +52,7 @@ From: [Postgame Media Availability with Coach Daigneault, KRich, and Shai \| OKC
 
 <small>[Clip it](presserclips://clip?v=dFFQs9HGFKk&t=54&q=3) · [Send to Slack](presserclips://clip?v=dFFQs9HGFKk&t=54&q=3&slack=1)</small>
 
-**5. AJ Dybantsa — "His trusting in us puts us in positions to succeed, but also puts us in positions to fail." — AJ Dybantsa on Coach Caporn's trust in the team** [16:11](https://www.youtube.com/watch?v=wBWsPIC99Yo&t=971s)
+**6. AJ Dybantsa — "His trusting in us puts us in positions to succeed, but also puts us in positions to fail." — AJ Dybantsa on Coach Caporn's trust in the team** [16:11](https://www.youtube.com/watch?v=wBWsPIC99Yo&t=971s)
 
 AJ Dybantsa: "His trusting in us puts us in positions to succeed, but also puts us in positions to fail on purpose, which is going to cause us to grow for the future. So he just has the ultimate trust in us and I admire that."
 
@@ -53,6 +61,16 @@ AJ Dybantsa: "His trusting in us puts us in positions to succeed, but also puts 
 From: [Media Availability: Coach Caporn, Kyshawn George, and AJ Dybantsa \| 12.22.26](https://www.youtube.com/watch?v=wBWsPIC99Yo) · *Washington Wizards*
 
 <small>[Clip it](presserclips://clip?v=wBWsPIC99Yo&t=971&q=6) · [Send to Slack](presserclips://clip?v=wBWsPIC99Yo&t=971&q=6&slack=1)</small>
+
+**7. Kyshawn George — "Honestly, it's just playing the game the right way, with the first, the second, the third, the fourth." — Kyshawn George on the team's fourth-quarter intensity** [09:19](https://www.youtube.com/watch?v=wBWsPIC99Yo&t=559s)
+
+Kyshawn George: "Honestly, it's just playing the game the right way, with the first, the second, the third, the fourth. We've been in a couple of close games, so knowing how much each possession matter, just being able to capitalize on every single opportunity that we get down the floor."
+
+[https://www.youtube.com/watch?v=wBWsPIC99Yo&t=559s](https://www.youtube.com/watch?v=wBWsPIC99Yo&t=559s)
+
+From: [Media Availability: Coach Caporn, Kyshawn George, and AJ Dybantsa \| 12.22.26](https://www.youtube.com/watch?v=wBWsPIC99Yo) · *Washington Wizards*
+
+<small>[Clip it](presserclips://clip?v=wBWsPIC99Yo&t=559&q=4) · [Send to Slack](presserclips://clip?v=wBWsPIC99Yo&t=559&q=4&slack=1)</small>
 
 ---
 
@@ -226,6 +244,56 @@ Darko Rajakovic: "I think the information and clinics and teaching and the film,
 
 ---
 
+## Morez Johnson Jr. Postgame After Mavericks’ 128-118 Win vs. Warriors — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=YKuVqikM4Ek](https://www.youtube.com/watch?v=YKuVqikM4Ek)
+
+_Speakers identified: Morez Johnson Jr._
+
+**1. Morez Johnson Jr. — "we realized a lot of more guys had to be more aggressive and start setting more off-ball screens" — Morez Johnson Jr. on adjusting to box-and-one defensive schemes** [00:14](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=14s)
+
+Morez Johnson Jr.: "At first we were struggling with it with the box-and-one, but then we realized a lot of more guys had to be more aggressive and start setting more off-ball screens so we could get the ball."
+
+[https://www.youtube.com/watch?v=YKuVqikM4Ek&t=14s](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=14s)
+
+**2. Morez Johnson Jr. — "it was only like Kyrie was seeing double teams, and now he's starting to do a good job" — Morez Johnson Jr. on the team's growth against double teams** [00:39](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=39s)
+
+Morez Johnson Jr.: "Earlier in the year at first it was only like Kyrie was seeing double teams, and now he's starting to do a good job. I think it's just more reps, getting used to it every game, getting used to double teams off the ball, just playing off them, and being there for the guys so we have us in the pocket when they put two on the ball."
+
+[https://www.youtube.com/watch?v=YKuVqikM4Ek&t=39s](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=39s)
+
+**3. Morez Johnson Jr. — "I get to run the four more, I say I get to just sprint to the corner" — Morez Johnson Jr. on his role playing the four position** [01:03](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=63s)
+
+Morez Johnson Jr.: "I get to run the four more, I say I get to just sprint to the corner, get more, I get to be more active on defense, be more involved. I like playing at the four because I get to be active at the same time, like being there to switch on the ball."
+
+[https://www.youtube.com/watch?v=YKuVqikM4Ek&t=63s](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=63s)
+
+**4. Morez Johnson Jr. — "they hit guys in the pocket, I can just back door, I can just flash" — Morez Johnson Jr. on the advantages of playing the four** [01:36](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=96s)
+
+Morez Johnson Jr.: "Playing the four, I would say yeah, I say because they hit guys in the pocket, I can just back door, I can just flash. A lot of times guards fall asleep, so I'm just cutting to the ball, so that makes it a lot easier for me when they do fall asleep."
+
+[https://www.youtube.com/watch?v=YKuVqikM4Ek&t=96s](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=96s)
+
+**5. Morez Johnson Jr. — "we know every game will be a struggle, we just come in and make sure we do our jobs" — Morez Johnson Jr. on the team's collective mentality during the winning streak** [02:07](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=127s)
+
+Morez Johnson Jr.: "We know every game will be a struggle, we just come in and make sure we do our jobs, and be there for each other and pick each other up when we make mistakes. I think we are doing a good job of being a great teammate, keeping everybody head high, and not letting it be too high or too low and making you kill."
+
+[https://www.youtube.com/watch?v=YKuVqikM4Ek&t=127s](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=127s)
+
+**6. Morez Johnson Jr. — "Gafford doing a good job shooting the ball, it makes it a lot easier" — Morez Johnson Jr. on Daniel Gafford's impact on floor spacing** [02:40](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=160s)
+
+Morez Johnson Jr.: "Gafford doing a good job shooting the ball, I say it makes it a lot easier that they got to put a hand up at least and then back up. Maybe nice if I can make a shot right now, not a lead, but yeah."
+
+[https://www.youtube.com/watch?v=YKuVqikM4Ek&t=160s](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=160s)
+
+**7. Morez Johnson Jr. — "throughout the game, Gafford always tagging me, grabbing me, pulling me to the side" — Morez Johnson Jr. on learning from Daniel Gafford** [03:08](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=188s)
+
+Morez Johnson Jr.: "Throughout the game, Gafford always tagging me, grabbing me, pulling me to the side, telling me what he sees, picking my brain. I think he's doing a good job of guiding me through my young career."
+
+[https://www.youtube.com/watch?v=YKuVqikM4Ek&t=188s](https://www.youtube.com/watch?v=YKuVqikM4Ek&t=188s)
+
+---
+
 ## Postgame Media Availability with Coach Daigneault, KRich, and Shai | OKC Thunder | December 22, 2026 — *Oklahoma City Thunder*
 
 Source: [https://www.youtube.com/watch?v=dFFQs9HGFKk](https://www.youtube.com/watch?v=dFFQs9HGFKk)
@@ -319,6 +387,68 @@ Mark Daigneault: "It's been very efficient this season so far, both in terms of 
 [https://www.youtube.com/watch?v=dFFQs9HGFKk&t=688s](https://www.youtube.com/watch?v=dFFQs9HGFKk&t=688s)
 
 <small>[Clip it](presserclips://clip?v=dFFQs9HGFKk&t=688&q=11) · [Send to Slack](presserclips://clip?v=dFFQs9HGFKk&t=688&q=11&slack=1)</small>
+
+---
+
+## Dusty May Postgame After Mavericks’ 128-118 Win vs. Warriors — *Dallas Mavericks*
+
+Source: [https://www.youtube.com/watch?v=gCnhk6yg9sc](https://www.youtube.com/watch?v=gCnhk6yg9sc)
+
+_Speakers identified: Dusty May_
+
+**1. Dusty May — "I thought Rez was elite defensively and on the glass and with his decision making." — Praising the defensive performance and rebounding of Dereck Lively II** [00:33](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=33s)
+
+Dusty May: "I thought Rez was elite defensively and on the glass and with his decision making. I can't think of one possession where I didn't feel like he made the right play. And in his one-on-one defense, it was a difference maker tonight for us. He was physical, he guarded his yard, and he was able to muck up some other drives. He was really, really good."
+
+[https://www.youtube.com/watch?v=gCnhk6yg9sc&t=33s](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=33s)
+
+**2. Dusty May — "I challenged him to be better on the glass and for him to get double digit rebounds." — Evaluating Daniel Gafford's double-digit rebounding and paint protection** [00:56](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=56s)
+
+Dusty May: "Gaff, I challenged him to be better on the glass and for him to get double digit rebounds tonight. The control to the paint, I thought he passed it well. His decision making was great as well. So the Warriors forced our glue guys to be in decision makers and I thought our guys did a good job overall."
+
+[https://www.youtube.com/watch?v=gCnhk6yg9sc&t=56s](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=56s)
+
+**3. Dusty May — "Obviously they shadowed Cooper all over the place, but he showed a lot of patience." — Discussing the patience and playmaking of Stephen Curry** [01:13](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=73s)
+
+Dusty May: "Obviously they shadowed Cooper all over the place, but he showed a lot of patience. Didn't even take a shot the first seven minutes and your other guys really kind of made them pay. He screened well off the ball, he set some on-ball screens, he drew two and passed to the open guy and they were banging in shots and they were rewarding him for his unselfishness. That was nice to see."
+
+[https://www.youtube.com/watch?v=gCnhk6yg9sc&t=73s](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=73s)
+
+**4. Dusty May — "He took some possessions off in the corner when we thought they would be a zone defender." — Tactical adjustments for handling double-teams on Cooper** [01:42](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=102s)
+
+Dusty May: "He took some possessions off in the corner when we thought they would be a zone defender and his primary defender would be kind of covering him. So it would put two defenders in the proximity of the corner, so we did that a little bit. We just tried to move him around so they wouldn't feel comfortable with what exactly we were going to do. But his passing out of it was equally as important as anything."
+
+[https://www.youtube.com/watch?v=gCnhk6yg9sc&t=102s](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=102s)
+
+**5. Dusty May — "He's continued to work, he's had a great attitude, and also moving him to the four." — Dusty May on the recent surge and development of Dereck Lively II** [02:22](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=142s)
+
+Dusty May: "Guys are going to play well, they're going to have off nights, they're going to have tough stretches. It's all part of the game. He's continued to work, he's had a great attitude, and also moving him to the four has helped him facing the basket, being a cutter, being a connector, more like he played last year for us, and not banging against bigger, more physical, more experienced players every single possession. It's helped him as well."
+
+[https://www.youtube.com/watch?v=gCnhk6yg9sc&t=142s](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=142s)
+
+**6. Dusty May — "His ball handling, driving and decision making continue to improve." — Analyzing the improved ball-handling and decision-making of Dereck Lively II** [03:32](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=212s)
+
+Dusty May: "His ball handling, driving and decision making continue to improve. You can see the game slowing down for him as he's developing and getting more comfortable. I thought tonight his drives and finishing were probably as pivotal as us winning the game as anything else on the offensive end. We needed it. It seemed like every time they made a run, multiple times between him and Coop, they were able to simply answer the run by driving a favorable matchup or just getting in the space and making the right play."
+
+[https://www.youtube.com/watch?v=gCnhk6yg9sc&t=212s](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=212s)
+
+**7. Dusty May — "That's another cool thing about Max, just staying ready for him to have 22 points." — Max Christie's consistent scoring and readiness in the rotation** [04:56](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=296s)
+
+Dusty May: "That's another cool thing about Max, just staying ready for him to have 22 points and being in and out of the rotation as far as consistent minutes. But each night the game looks a little bit different, and so he was ready and he stepped up big."
+
+[https://www.youtube.com/watch?v=gCnhk6yg9sc&t=296s](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=296s)
+
+**8. Dusty May — "Our spacing around it has been better, the angles we're attacking it has improved." — Offensive efficiency against double-teams and improved spacing** [05:20](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=320s)
+
+Dusty May: "Our spacing around it has been better, the angles we're attacking it has improved. Us making, getting off the screen quicker has helped. Just a number of things, but more than anything else, those guys come in and we'll work on it for five minutes or five or 10 reps, just to see different looks, different coverages, and just to get them more familiar and comfortable with each other."
+
+[https://www.youtube.com/watch?v=gCnhk6yg9sc&t=320s](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=320s)
+
+**9. Dusty May — "We will change our spacing, we will change who's in the screening actions with him." — Managing defensive spacing and gravity when Cooper is on the floor** [06:25](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=385s)
+
+Dusty May: "We will change our spacing, we will change who's in the screening actions with him. But his poise and the decision is going to be him. His poise in the in the pocket, you know, thinking like a quarterback where you're being you're being pursued by a couple guys. So the other players have to give him multiple outlets where if option A is not there, option B is there, and if option B is not there, then option C is presented itself."
+
+[https://www.youtube.com/watch?v=gCnhk6yg9sc&t=385s](https://www.youtube.com/watch?v=gCnhk6yg9sc&t=385s)
 
 ---
 
