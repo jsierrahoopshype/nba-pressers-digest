@@ -1,0 +1,207 @@
+{
+  "video_title": "Post Game Press Conference l J.B. Bickerstaff l Pistons vs  Thunder   12.22.26 #NBA",
+  "speakers_seen": [
+    "J.B. Bickerstaff"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "00:41",
+      "summary_phrase": "Pistons offensive strategy focuses on diversity and player involvement",
+      "names_mentioned": [],
+      "excerpt": "our aim is to be as diverse offensively as we can be",
+      "quote": "Our aim is to be as diverse offensively as we can be so that you can't just hone in on one thing and try to slow that one thing down. Our guys have so many different unique talents that the more we involve them, the more difficult we become to guard. And then, it's the simplest thing in basketball: you just throw the ball to the open man and magic things happen.",
+      "text_blocks": [],
+      "start_seconds": 41,
+      "end_seconds": 69,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on the Pistons offensive philosophy: Our aim is to be as diverse as we can be so you cannot just hone in on one thing. It is the simplest thing in basketball: you just throw the ball to the open man and magic things happen.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff explains the offensive philosophy of the Detroit Pistons following their game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "01:20",
+      "summary_phrase": "Personnel and spacing improvements driving Pistons' three-point shooting success",
+      "names_mentioned": [
+        "Isaiah Joe",
+        "John Collins"
+      ],
+      "excerpt": "personnel helps that a lot, Isaiah Joe obviously coming, John Collins being here",
+      "quote": "Personnel helps that a lot. Isaiah Joe obviously coming, John Collins being here. Personnel is part of that, but we are deliberate in how we're trying to create more spacing with our cuts and those types of things. Coming out of the summer, that was our plan: one, to implement those movements and those cuts, force defenses to have to shrink to the paint, and then you've got those shooters on the perimeter that they've got to try to do two things. They've got to help on the cutters and then get back to the shooters, and then the ball is moving.",
+      "text_blocks": [],
+      "start_seconds": 80,
+      "end_seconds": 119,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff credits the Pistons improved spacing to deliberate movement and personnel additions like Isaiah Joe and John Collins: We are trying to create more spacing with our cuts and force defenses to have to shrink to the paint.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Isaiah Joe",
+          "John Collins"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff discusses how new personnel and spacing strategies have improved the team's three-point shooting.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "02:24",
+      "summary_phrase": "Pistons defensive discipline against high-volume scorers",
+      "names_mentioned": [],
+      "excerpt": "nothing that we do is a one-on-one proposition while we're out there",
+      "quote": "Nothing that we do is a one-on-one proposition while we're out there. Everything for our opponent is a one-versus-five. Everybody is a part of the chain defensively and part of the system. I thought our guys did a great job of defending him. He got to the free throw line some, but I thought our discipline was really, really good to not get him to the line a bunch.",
+      "text_blocks": [],
+      "start_seconds": 144,
+      "end_seconds": 171,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on the Pistons defensive approach: Nothing that we do is a one on one proposition. Everything for our opponent is a one versus five. Everybody is a part of the chain defensively and part of the system.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff praises the defensive discipline of his team against an opposing high-volume scorer.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "03:04",
+      "summary_phrase": "Cade Cunningham's growth in playmaking and reading defensive coverages",
+      "names_mentioned": [
+        "Cade Cunningham"
+      ],
+      "excerpt": "the recognition of when and how I think has been the most important thing",
+      "quote": "The recognition of when and how I think has been the most important thing. They put fives on him, so now he gets pick and roll, he gets the ball in the pocket, now he can make different sprays. He understands when he's attacking, where he draws help and outlet. So the different scenarios that he's seeing, I think he's doing a great job of reading them and continuing to get better at it.",
+      "text_blocks": [],
+      "start_seconds": 184,
+      "end_seconds": 212,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "JB Bickerstaff says Cade Cunningham is making major strides in reading defensive coverages: The recognition of when and how I think has been the most important thing. He understands when he is attacking where he draws help and outlet.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cade Cunningham"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff evaluates the progress of Cade Cunningham in reading defensive coverages and making plays.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "03:36",
+      "summary_phrase": "Impact of spacing on team offensive versatility",
+      "names_mentioned": [
+        "Cade Cunningham"
+      ],
+      "excerpt": "it just makes us that much more difficult to guard",
+      "quote": "It just makes us that much more difficult to guard. Especially tonight, I thought when they went to two bigs and Cade Cunningham has the ability to space, bigs' natural instinct is to go and protect the paint. A couple of times that happened and our guys found Cade wide open and knocked them down.",
+      "text_blocks": [],
+      "start_seconds": 216,
+      "end_seconds": 237,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "JB Bickerstaff on the impact of spacing: It just makes us that much more difficult to guard. When they went to two bigs and Cade Cunningham has the ability to space, bigs natural instinct is to go and protect the paint.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cade Cunningham"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff explains how spacing and Cade Cunningham's positioning created open shots against the opponent's defensive lineup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "J.B. Bickerstaff",
+      "timestamp": "03:54",
+      "summary_phrase": "Isaiah Joe's positive impact on team culture",
+      "names_mentioned": [
+        "Isaiah Joe"
+      ],
+      "excerpt": "he's a guy that fits what we believe in",
+      "quote": "I can't say enough positive things about him. He's just a stud all around. He's a great human. Every single day, he's the same person, same positive attitude, great spirit. And that's not even talking about the basketball stuff. He's a guy that fits what we believe in, and he carries it every single day. Just the way he treats people, the way he interacts with people, he's just so much fun to be around.",
+      "text_blocks": [],
+      "start_seconds": 234,
+      "end_seconds": 263,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "JB Bickerstaff on Isaiah Joe: I cannot say enough positive things about him. He is just a stud all around. He is a great human. Every single day he is the same person, same positive attitude, great spirit.",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Isaiah Joe"
+        ],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "J.B. Bickerstaff praises the character and positive impact of Isaiah Joe on the team culture.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "G_8ynDLGDHg",
+  "url": "https://www.youtube.com/watch?v=G_8ynDLGDHg",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-23T04:37:52Z",
+  "duration_seconds": 268,
+  "processed_at": "2026-12-23T04:51:49Z",
+  "run_id": "2026-12-23-overnight",
+  "is_one_off": false
+}

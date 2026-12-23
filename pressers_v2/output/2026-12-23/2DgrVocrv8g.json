@@ -1,0 +1,232 @@
+{
+  "video_title": "Post Game Press Conference l Ausar Thompson l Pistons vs Thunder   12.22.26 #NBA",
+  "speakers_seen": [
+    "Unidentified speaker",
+    "Ausar Thompson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ausar Thompson",
+      "speakers": [
+        "Unidentified reporter",
+        "Ausar Thompson"
+      ],
+      "timestamp": "00:00",
+      "summary_phrase": "Ausar Thompson on the importance of winning possession battles",
+      "names_mentioned": [],
+      "excerpt": "a goal of ours is to win the possession battle",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Before the game, the Pistons, they take the fight to the start of every possession. And if you don't attack it, they'll chew you up. Were you guys able to force 20 turnovers tonight and really dictate tempo? How important was that to setting the tone for how tonight was going to go?"
+        },
+        {
+          "speaker": "Ausar Thompson",
+          "text": "It was super important to, you know, a goal of ours is to win the possession battle. So I believe they had more turnovers than us. Actually, I'm looking, they did. So, you know, we go into the game trying to force more turnovers, get more rebounds, and we usually win when we do that."
+        }
+      ],
+      "start_seconds": 0,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ausar Thompson says the Pistons focus on winning the possession battle by forcing turnovers and crashing the glass to secure wins",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ausar Thompson explains the importance of winning the possession battle through turnovers and rebounding against the Thunder.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ausar Thompson",
+      "speakers": [
+        "Unidentified reporter",
+        "Ausar Thompson"
+      ],
+      "timestamp": "00:33",
+      "summary_phrase": "Ausar Thompson on the Pistons' improved three-point shooting",
+      "names_mentioned": [],
+      "excerpt": "just dudes getting open and sometimes when they're not open hitting tough shots",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "With you having a more prominent role as a facilitator this season, what are you seeing in terms of the team going from one of the worst three-point shooting teams in the league last year to one of the best this year?"
+        },
+        {
+          "speaker": "Ausar Thompson",
+          "text": "Just dudes getting open and sometimes when they're not open hitting tough shots. And you know, being willing to run around a lot throughout the game, make the defense tired, and for 24 seconds it's hard to do that."
+        }
+      ],
+      "start_seconds": 33,
+      "end_seconds": 64,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ausar Thompson credits the Pistons improved three point shooting to players moving constantly to tire out the defense for 24 seconds",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [],
+        "context": "Ausar Thompson discusses the improvement in the Pistons' three-point shooting performance this season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ausar Thompson",
+      "speakers": [
+        "Unidentified speaker",
+        "Ausar Thompson"
+      ],
+      "timestamp": "00:58",
+      "summary_phrase": "Ausar Thompson on building chemistry with teammates",
+      "names_mentioned": [],
+      "excerpt": "building connections with them, working together with each of them individually",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified speaker",
+          "text": "What goes into that behind the scenes? You seem to be prepared to be that active."
+        },
+        {
+          "speaker": "Ausar Thompson",
+          "text": "Just building connections with them, working together with each of them individually, and you know, seeing where they like the ball, and just communicating."
+        }
+      ],
+      "start_seconds": 58,
+      "end_seconds": 73,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Ausar Thompson on his playmaking growth and building chemistry with teammates by learning exactly where they like the ball",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ausar Thompson describes how he builds chemistry and connections with his teammates behind the scenes.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ausar Thompson",
+      "speakers": [
+        "Unidentified reporter",
+        "Ausar Thompson"
+      ],
+      "timestamp": "01:18",
+      "summary_phrase": "Ausar Thompson on playing with multiple 40% three-point shooters",
+      "names_mentioned": [],
+      "excerpt": "try to orchestrate traffic and, you know, if they can't get open then, you know, try to go at the guy in front of me",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "You've obviously had a bigger playmaking role this season. With the injuries, the starting lineup is you and four 40% three-point shooters. Just seeing how you guys are picking them apart tonight, how potent can that be and how have you kind of thrived in that type of setup?"
+        },
+        {
+          "speaker": "Ausar Thompson",
+          "text": "Just you know, just trying to find those guys. And when they try to deny them too much, you know, try to orchestrate traffic and, you know, if they can't get open then, you know, try to go at the guy in front of me."
+        }
+      ],
+      "start_seconds": 78,
+      "end_seconds": 114,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ausar Thompson on playing alongside four 40 percent shooters saying he tries to orchestrate traffic and find them or attack the rim if they are denied",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "DET"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Ausar Thompson discusses his playmaking role while playing alongside a lineup of high-percentage three-point shooters following team injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ausar Thompson",
+      "speakers": [
+        "Unidentified reporter",
+        "Ausar Thompson"
+      ],
+      "timestamp": "01:48",
+      "summary_phrase": "Ausar Thompson on the team's defensive effort against Shai Gilgeous-Alexander",
+      "names_mentioned": [
+        "Shai Gilgeous-Alexander"
+      ],
+      "excerpt": "us as a group, as the collective, you know, we had each other's backs",
+      "text_blocks": [
+        {
+          "speaker": "Unidentified reporter",
+          "text": "Shai Gilgeous-Alexander had 31 points tonight but took 27 shots to get there. What can you share about the defensive effort that you guys were able to do to contain him tonight?"
+        },
+        {
+          "speaker": "Ausar Thompson",
+          "text": "Us as a group, as the collective, you know, we had each other's backs. It was never one-on-one with him, you know, he's a great player. There was always somebody there to, you know, kind of show their presence, make him think twice about shooting the ball, and you know, those are the results you get when you do that."
+        }
+      ],
+      "start_seconds": 108,
+      "end_seconds": 135,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ausar Thompson on holding Shai Gilgeous Alexander to 31 points on 27 shots saying the team made a collective effort to always have someone there to make him think twice",
+      "team": "Detroit Pistons",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Shai Gilgeous-Alexander"
+        ],
+        "teams": [
+          "DET",
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Ausar Thompson reflects on the collective defensive effort the Pistons used to contain Shai Gilgeous-Alexander.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "2DgrVocrv8g",
+  "url": "https://www.youtube.com/watch?v=2DgrVocrv8g",
+  "channel_team": "Detroit Pistons",
+  "published": "2026-12-23T04:42:24Z",
+  "duration_seconds": 135,
+  "processed_at": "2026-12-23T04:51:47Z",
+  "run_id": "2026-12-23-overnight",
+  "is_one_off": false
+}

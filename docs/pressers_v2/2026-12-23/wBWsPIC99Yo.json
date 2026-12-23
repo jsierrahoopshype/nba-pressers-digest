@@ -10,20 +10,20 @@
       "rank": 1,
       "speaker": "Adam Caporn",
       "timestamp": "00:00",
-      "summary_phrase": "Adam Caporn on the development of young players through close games",
+      "summary_phrase": "Adam Caporn on the Wizards' young core development",
       "names_mentioned": [
         "Kyshawn George",
         "Will Riley"
       ],
-      "excerpt": "these close games are maybe the most valuable thing in their development",
-      "quote": "I think we have talked about the fact that these close games are maybe the most valuable thing in their development, the review of them, the learning, the experience. I love their confidence and belief. We have been in a few of them recently and we have made some mistakes, but stuck together. What I really appreciate from these young guys is they are really good learners. The outcome might be tough, but they study, we watch a lot of film together, inquisitive, learn, come back, and we will get better if we keep doing the work.",
-      "verbatim_original_language": "",
+      "excerpt": "These close games are maybe the most valuable thing in their development, the review of them, the learning.",
+      "quote": "I think we've talked about the fact that these close games are maybe the most valuable thing in their development, the review of them, the learning, the experience. I love their confidence and belief. We've been in a few of them recently and we've made some mistakes, but stuck together. What I really appreciate from these young guys is they're really good learners. The outcome might be tough, but they study. We watch a lot of film together, inquisitive, learn, come back, and we'll get better if we keep doing the work and doing that.",
+      "text_blocks": [],
       "start_seconds": 0,
       "end_seconds": 37,
       "speaker_confidence": "named",
       "news_score": 4,
       "social_score": 2,
-      "social_post": "Coach Adam Caporn says the Wizards are using close game losses as a valuable learning tool for their young core. He notes that while the outcomes are tough, the team is focused on film study and growth.",
+      "social_post": "Coach Adam Caporn says the Wizards young core is benefiting from recent close game experiences, noting that the team is focused on film study and learning from their mistakes to improve.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "coach",
@@ -32,7 +32,7 @@
           "WAS"
         ],
         "topics": [],
-        "context": "Coach Adam Caporn discusses the value of close games for the development of his young players.",
+        "context": "Head coach Adam Caporn discusses the developmental value of playing in close games for his young roster.",
         "best": false,
         "prompt": "47544341"
       }
@@ -41,20 +41,20 @@
       "rank": 2,
       "speaker": "Adam Caporn",
       "timestamp": "01:22",
-      "summary_phrase": "Adam Caporn on the growth of Kyshawn George and Will Riley",
+      "summary_phrase": "Adam Caporn on Kyshawn George and Will Riley's development",
       "names_mentioned": [
         "Kyshawn George",
         "Will Riley"
       ],
-      "excerpt": "the young core has been the driving force in the team's victory",
-      "quote": "This is the second home game in a row where the young core has been the driving force in the team's victory. I love their confidence and belief. We have been in a few of them recently and we have made some mistakes, but stuck together. What I really appreciate from these young guys is they are really good learners. The outcome might be tough, but they study, we watch a lot of film together, inquisitive, learn, come back, and we will get better if we keep doing the work.",
-      "verbatim_original_language": "",
+      "excerpt": "I love their confidence and belief. We've been in a few of them recently and we've made some mistakes.",
+      "quote": "I love their confidence and belief. We've been in a few of them recently and we've made some mistakes, but stuck together. What I really appreciate from these young guys is they're really good learners. The outcome might be tough, but they study. We watch a lot of film together, inquisitive, learn, come back, and we'll get better if we keep doing the work and doing that.",
+      "text_blocks": [],
       "start_seconds": 82,
-      "end_seconds": 117,
+      "end_seconds": 108,
       "speaker_confidence": "named",
-      "news_score": 5,
+      "news_score": 3,
       "social_score": 2,
-      "social_post": "Adam Caporn credits the young core for driving the team to recent victories, emphasizing their willingness to learn and study film together to improve after mistakes.",
+      "social_post": "Adam Caporn praises the growth of his young players, highlighting their willingness to study film and stay together despite tough outcomes in recent games.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "coach",
@@ -65,10 +65,8 @@
         "teams": [
           "WAS"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "Coach Adam Caporn reflects on the recent performance and growth of his young core players.",
+        "topics": [],
+        "context": "Adam Caporn praises the learning habits and confidence of his young players including Kyshawn George and Will Riley.",
         "best": false,
         "prompt": "47544341"
       }
@@ -76,117 +74,55 @@
     {
       "rank": 3,
       "speaker": "Adam Caporn",
-      "timestamp": "03:14",
-      "summary_phrase": "Adam Caporn on Kyshawn George's fourth quarter performance",
+      "timestamp": "04:23",
+      "summary_phrase": "Adam Caporn on AJ Dybantsa's versatile skill set",
       "names_mentioned": [
+        "AJ Dybantsa",
         "Kyshawn George"
       ],
-      "excerpt": "he had this great question for me between the games when we were watching film",
-      "quote": "He had this great question for me between the games when we were watching film and talking about it. He said, 'How do I play better in other quarters?' I said, 'If you can play really well in one, the fourth is a great place to start.' I love all the work ethic and professionalism across our roster and our young guys. I just love their inquisitive nature, the learning, and I love their confidence.",
-      "verbatim_original_language": "",
-      "start_seconds": 194,
-      "end_seconds": 223,
-      "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 3,
-      "social_post": "Kyshawn George asked Coach Caporn how to play better in the first three quarters. Caporn's response: If you can play really well in the fourth, that is a great place to start.",
-      "team": "Washington Wizards",
-      "structured": {
-        "speaker_role": "coach",
-        "subjects": [
-          "Kyshawn George"
-        ],
-        "teams": [
-          "WAS"
-        ],
-        "topics": [],
-        "context": "Coach Adam Caporn shares a conversation he had with Kyshawn George regarding his performance in different game quarters.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 4,
-      "speaker": "Adam Caporn",
-      "timestamp": "04:23",
-      "summary_phrase": "Adam Caporn on AJ Dybantsa's unique skill set",
-      "names_mentioned": [
-        "AJ Dybantsa"
-      ],
-      "excerpt": "he gets places that you don't think he's going to get",
-      "quote": "It's a superpower. He gets places that you don't think he's going to get, and he's got the full package like power, speed, shiftiness. His side-to-side and his full speed is incredible. What I love tonight is he also made some critical plays for others, like the kick-out to Alex Sarr for three, and that's just going to make him near impossible to guard.",
-      "verbatim_original_language": "",
+      "excerpt": "He gets places that you don't think he's going to get, and he's got the full package.",
+      "quote": "It's a superpower. He gets places that you don't think he's going to get, and he's got the full package like power, speed, shiftiness. His side-to-side and his full speeds are incredible. What I love tonight is he also made some critical plays for others like the kick-out to Alex Sarr for three, and that's just going to make him near impossible to guard. We went to him in the fourth, we were playing off him and Kyshawn George. We've added a few things to get the ball in his hands in the middle of the floor because he's just a handful touching the paint and making decisions.",
+      "text_blocks": [],
       "start_seconds": 263,
-      "end_seconds": 288,
+      "end_seconds": 305,
       "speaker_confidence": "named",
-      "news_score": 6,
-      "social_score": 4,
-      "social_post": "Adam Caporn calls AJ Dybantsa's ability to get to the rim a superpower. He notes that Dybantsa's growth as a playmaker, specifically his kick-out passes, is making him near impossible to guard.",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Coach Adam Caporn calls AJ Dybantsa's versatility a superpower, noting his ability to get to the paint and make plays for teammates like Alex Sarr. He says Dybantsa is becoming near impossible to guard.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
           "AJ Dybantsa",
-          "Alex Sarr"
-        ],
-        "teams": [
-          "WAS"
-        ],
-        "topics": [],
-        "context": "Coach Adam Caporn praises the unique skill set of AJ Dybantsa and his ability to create plays for teammates like Alex Sarr.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 5,
-      "speaker": "Kyshawn George",
-      "timestamp": "08:54",
-      "summary_phrase": "Kyshawn George on AJ Dybantsa's impact on the team",
-      "names_mentioned": [
-        "AJ Dybantsa"
-      ],
-      "excerpt": "he is a super athlete, super talented to just put a ton of pressure on the rim",
-      "quote": "It creates space for shooters because they are going to have to help because it's not going to be a dunk. It gives us confidence because defense are always on their toes to have to help, they have to pay attention. And after it's just, it's good to see because he does what he does, he is a super athlete, super talented to just put a ton of pressure on the rim.",
-      "verbatim_original_language": "",
-      "start_seconds": 534,
-      "end_seconds": 562,
-      "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 2,
-      "social_post": "Kyshawn George says AJ Dybantsa's rim pressure creates significant space for shooters because defenses are forced to collapse and pay attention to him.",
-      "team": "Washington Wizards",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [
-          "AJ Dybantsa"
+          "Alex Sarr",
+          "Kyshawn George"
         ],
         "teams": [
           "WAS"
         ],
         "topics": [
-          "teammates"
+          "coaching decisions"
         ],
-        "context": "Kyshawn George explains how AJ Dybantsa's athleticism creates offensive spacing for the rest of the team.",
-        "best": false,
+        "context": "Adam Caporn describes the versatile skill set of AJ Dybantsa and the team's decision to run the offense through him and Kyshawn George in the fourth quarter.",
+        "best": true,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 6,
-      "speaker": "AJ Dybantsa",
-      "timestamp": "14:21",
-      "summary_phrase": "AJ Dybantsa on his work ethic and consistency",
+      "rank": 4,
+      "speaker": "Kyshawn George",
+      "timestamp": "09:19",
+      "summary_phrase": "Kyshawn George on the team's fourth-quarter intensity",
       "names_mentioned": [],
-      "excerpt": "puts countless hours in the gym, always getting extra shots, always there early",
-      "quote": "I've seen it day in and day out since I first met him. Puts countless hours in the gym, always getting extra shots, always there early, so I try to learn from him in that aspect. But I mean, the work's going to show every single time, and I've seen him put in work day in and day out too.",
-      "verbatim_original_language": "",
-      "start_seconds": 861,
-      "end_seconds": 884,
+      "excerpt": "Honestly, it's just playing the game the right way, with the first, the second, the third, the fourth.",
+      "quote": "Honestly, it's just playing the game the right way, with the first, the second, the third, the fourth. We've been in a couple of close games, so knowing how much each possession matter, just being able to capitalize on every single opportunity that we get down the floor.",
+      "text_blocks": [],
+      "start_seconds": 559,
+      "end_seconds": 577,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 3,
       "social_score": 2,
-      "social_post": "AJ Dybantsa highlights the importance of consistency, noting that he puts in countless hours in the gym early and often to ensure his work shows up on the court.",
+      "social_post": "Kyshawn George on the Wizards late game approach: We are just playing the game the right way and knowing how much each possession matters down the stretch.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "player",
@@ -195,28 +131,58 @@
           "WAS"
         ],
         "topics": [],
-        "context": "AJ Dybantsa discusses the importance of work ethic and consistency in his preparation.",
+        "context": "Kyshawn George explains the importance of valuing every possession during close games.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 7,
+      "rank": 5,
+      "speaker": "AJ Dybantsa",
+      "timestamp": "14:21",
+      "summary_phrase": "AJ Dybantsa on his work ethic and consistency",
+      "names_mentioned": [],
+      "excerpt": "I've seen it day in and day out since I first met him. Puts countless hours in.",
+      "quote": "It's been great for us. I mean I've seen it day in and day out since I first met him. Puts countless hours in the gym, always getting extra shots, always there early. So I try to like learn from him in that aspect, but I mean the work's going to show every single time, and I've seen him put in work day in and day out.",
+      "text_blocks": [],
+      "start_seconds": 861,
+      "end_seconds": 887,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "AJ Dybantsa on his teammates work ethic: I have seen him put in work day in and day out since I first met him. He is always getting extra shots and always there early.",
+      "team": "Washington Wizards",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Will Riley"
+        ],
+        "teams": [
+          "WAS"
+        ],
+        "topics": [],
+        "context": "AJ Dybantsa comments on the work ethic and gym habits of his teammate Will Riley.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
       "speaker": "AJ Dybantsa",
       "timestamp": "16:11",
       "summary_phrase": "AJ Dybantsa on Coach Caporn's trust in the team",
       "names_mentioned": [
         "Adam Caporn"
       ],
-      "excerpt": "his trusting us puts us in positions to succeed, but also puts us in positions to fail",
-      "quote": "His trusting us puts us in positions to succeed, but also puts us in positions to fail on purpose, which is going to cause us to grow for the future. So he just has the ultimate trust in us and I admire that.",
-      "verbatim_original_language": "",
+      "excerpt": "His trusting in us puts us in positions to succeed, but also puts us in positions to fail.",
+      "quote": "His trusting in us puts us in positions to succeed, but also puts us in positions to fail on purpose, which is going to cause us to grow for the future. So he just has the ultimate trust in us and I admire that.",
+      "text_blocks": [],
       "start_seconds": 971,
       "end_seconds": 988,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 3,
-      "social_post": "AJ Dybantsa appreciates Coach Caporn's coaching style, saying he puts the team in positions to succeed but also in positions to fail on purpose to foster long-term growth.",
+      "social_score": 4,
+      "social_post": "AJ Dybantsa on Coach Caporn: His trusting in us puts us in positions to succeed, but also puts us in positions to fail on purpose, which is going to cause us to grow for the future.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "player",
@@ -229,28 +195,28 @@
         "topics": [
           "coaching decisions"
         ],
-        "context": "AJ Dybantsa comments on how Coach Adam Caporn uses trust and challenging situations to help the team grow.",
+        "context": "AJ Dybantsa discusses how coach Adam Caporn uses specific game situations to help the team grow.",
         "best": false,
         "prompt": "47544341"
       }
     },
     {
-      "rank": 8,
+      "rank": 7,
       "speaker": "AJ Dybantsa",
       "timestamp": "17:18",
-      "summary_phrase": "AJ Dybantsa on his impressions of Will Riley",
+      "summary_phrase": "AJ Dybantsa on Will Riley's growth and skill set",
       "names_mentioned": [
         "Will Riley"
       ],
-      "excerpt": "he's a dog, comes in, impacts winning consistently off the bench",
-      "quote": "He's a dog. I actually played with Will three years ago in the Hoop Summit. He was kind of shy and just like, I mean, he didn't really have a good game, so he didn't have a good game in the Hoop Summit game, but he was like super quiet, super shy. But you can kind of see like where the skill set was going to be at, and I watched him his whole college career, went to Illinois, watched that whole class, kind of I was playing with those guys. But I mean, he's a dog, comes in, impacts winning consistently off the bench, and I've seen his work day in and day out too, and he's been great for us.",
-      "verbatim_original_language": "",
+      "excerpt": "He's a dog. He comes in, impacts winning consistently off the bench.",
+      "quote": "He's a dog. He comes in, impacts winning consistently off the bench. I mean I've seen his work day in and day out too, and he's been great for us.",
+      "text_blocks": [],
       "start_seconds": 1038,
-      "end_seconds": 1085,
+      "end_seconds": 1050,
       "speaker_confidence": "named",
-      "news_score": 5,
-      "social_score": 4,
-      "social_post": "AJ Dybantsa on Will Riley: He is a dog. Dybantsa says he has watched Riley grow from a shy player at the Hoop Summit to a consistent impact player off the bench for the Wizards.",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "AJ Dybantsa on Will Riley: He is a dog. He comes in and impacts winning consistently off the bench.",
       "team": "Washington Wizards",
       "structured": {
         "speaker_role": "player",
@@ -260,10 +226,8 @@
         "teams": [
           "WAS"
         ],
-        "topics": [
-          "teammates"
-        ],
-        "context": "AJ Dybantsa shares his impressions of Will Riley and his development since they first played together.",
+        "topics": [],
+        "context": "AJ Dybantsa praises the consistent impact Will Riley provides for the team off the bench.",
         "best": false,
         "prompt": "47544341"
       }
@@ -279,7 +243,7 @@
   "channel_team": "Washington Wizards",
   "published": "2026-12-23T04:16:41Z",
   "duration_seconds": 1213,
-  "processed_at": "2026-12-23T04:28:02Z",
+  "processed_at": "2026-12-23T04:51:51Z",
   "run_id": "2026-12-23-overnight",
   "is_one_off": false
 }
