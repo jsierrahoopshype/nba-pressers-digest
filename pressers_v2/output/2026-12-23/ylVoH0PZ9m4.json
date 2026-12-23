@@ -1,0 +1,237 @@
+{
+  "video_title": "Ryan Dunn Shootaround Media Availability | 12-23-26",
+  "speakers_seen": [
+    "Ryan Dunn"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ryan Dunn",
+      "timestamp": "00:14",
+      "summary_phrase": "Ryan Dunn on his alley-oop dunk from Devin Booker",
+      "names_mentioned": [
+        "Devin Booker",
+        "Deandre Ayton"
+      ],
+      "excerpt": "I saw Booker and Deandre Ayton running out, so I was just trying to stay back of the outlet.",
+      "quote": "I was cheering on the play. I saw Booker and Deandre Ayton running out, so I was just trying to stay back of the outlet. Deandre Ayton got to the middle of the paint and they all swarmed in, and I was just at the three-point line. He gave it to me, and I wasn't expecting it by any means to be that quick. As soon as he gave it to me, I just took a dribble and everybody just parted, and he was in there, and I was like, I got to try dunking and then he was just over there.",
+      "start_seconds": 14,
+      "end_seconds": 53,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Ryan Dunn on his alley-oop dunk from Devin Booker: I was not expecting it by any means to be that quick. As soon as he gave it to me, I just took a dribble and everybody just parted.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker",
+          "Deandre Ayton"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ryan Dunn describes his alley-oop dunk during a recent game involving teammates Devin Booker and Deandre Ayton.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Ryan Dunn",
+      "timestamp": "00:56",
+      "summary_phrase": "Ryan Dunn on his dunking technique and landing safely",
+      "names_mentioned": [
+        "Deandre Ayton"
+      ],
+      "excerpt": "I thought I was going to clear him to be honest with you.",
+      "quote": "I thought I was going to clear him to be honest with you. But once I knew I couldn't, I was just trying to be safe and make sure I landed and had a good landing. I wish I kind of landed on two feet, but I think just making sure that I landed safe was the biggest part of it.",
+      "start_seconds": 56,
+      "end_seconds": 79,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Ryan Dunn on his dunking technique: I thought I was going to clear him to be honest with you. But once I knew I could not, I was just trying to be safe and make sure I landed and had a good landing.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Ryan Dunn discusses his thought process regarding his dunking technique and landing safely during a game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Ryan Dunn",
+      "timestamp": "01:17",
+      "summary_phrase": "Ryan Dunn on the Suns' defensive intensity during win streak",
+      "names_mentioned": [],
+      "excerpt": "They're a well-balanced team, good scorers, good defenders, they're athletic, they're tall.",
+      "quote": "Looking on paper, they're a really good team. They're a well-balanced team, good scorers, good defenders, they're athletic, they're tall. They have good vets and good athleticism. It's going to be interesting. I think for me, just trying to keep them in the half-court. They're a really great transition team, which is what they've always been known for. Even with Howard out, they're just able to get up the floor fast. So, trying to stop them in transition, keep them in the half-court, and just trying to make it tough on them all night.",
+      "start_seconds": 77,
+      "end_seconds": 113,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ryan Dunn on the Suns defensive game plan: Trying to stop them in transition, keep them in the half-court, and just trying to make it tough on them all night.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Ryan Dunn discusses the Phoenix Suns' defensive strategy for an upcoming opponent known for their transition play.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Ryan Dunn",
+      "timestamp": "02:01",
+      "summary_phrase": "Ryan Dunn on defending Pascal Siakam's length",
+      "names_mentioned": [
+        "Pascal Siakam"
+      ],
+      "excerpt": "Just trying to make it tough. You can't block every shot.",
+      "quote": "Just trying to make it tough. You can't block every shot. Like you said, he's long and an athletic guy, and he can get good shots over you. So, just trying to make the contest hard as much as I can. And when I'm able to have opportunities to try to tip the ball or get at his hands, be able to do that.",
+      "start_seconds": 121,
+      "end_seconds": 146,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ryan Dunn on defending Pascal Siakam: You cannot block every shot. He is long and an athletic guy, and he can get good shots over you. Just trying to make the contest hard as much as I can.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Pascal Siakam"
+        ],
+        "teams": [
+          "PHX",
+          "IND"
+        ],
+        "topics": [],
+        "context": "Ryan Dunn explains his defensive approach to guarding Pascal Siakam's length and athleticism.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ryan Dunn",
+      "timestamp": "02:30",
+      "summary_phrase": "Ryan Dunn on his role in Devin Booker's scoring streak",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "My job right now for him is just make sure he keeps going like that.",
+      "quote": "My job right now for him is just make sure he keeps going like that, get him in the rhythm of the game. And then once he feels good, to get him the ball and try to let him operate, make plays, and you're ready for the release.",
+      "start_seconds": 150,
+      "end_seconds": 168,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Ryan Dunn on his role with Devin Booker: My job right now for him is just make sure he keeps going like that, get him in the rhythm of the game. And then once he feels good, to get him the ball and try to let him operate.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Ryan Dunn describes his role in supporting Devin Booker during his current scoring streak.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Ryan Dunn",
+      "timestamp": "03:07",
+      "summary_phrase": "Ryan Dunn on prioritizing half-court defense over transition",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "It's better, you save energy from it. They have to take the ball out.",
+      "quote": "It's better, you save energy from it. They have to take the ball out and it's kind of demoralizing for the other team. And for me and for our other guards like Booker, Devin, picking up full and getting those guys tired, which is great. And then it just gets us in a good half-court set. I think the last five games, we've been good defensively in the half-court and we're just trying to keep that going.",
+      "start_seconds": 187,
+      "end_seconds": 217,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Ryan Dunn on the Suns defensive intensity: Picking up full and getting those guys tired, which is great. It is kind of demoralizing for the other team.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Devin Booker"
+        ],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Ryan Dunn discusses the benefits of the team's defensive intensity and half-court sets.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Ryan Dunn",
+      "timestamp": "03:41",
+      "summary_phrase": "Ryan Dunn on his personal development and decision-making",
+      "names_mentioned": [
+        "Devin Booker"
+      ],
+      "excerpt": "I think it's early, but I think the decision-making, just trying to make more plays.",
+      "quote": "I think it's early, but I think the decision-making, just trying to make more plays, either off the dribble or on the cuts, trying to get people open. I like to pass, trying to get people the ball like that. And just defensively, trying to be more solid, limiting my stupid fouls that I used to get when I was younger, or last year, a couple of years ago. I think just trying to get better every day. It's a process. My impact might not show up on the box score, but as long as I feel myself impacting the game in different ways, that's all I really care about.",
+      "start_seconds": 221,
+      "end_seconds": 263,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Ryan Dunn on his development: My impact might not show up on the box score, but as long as I feel myself impacting the game in different ways, that is all I really care about.",
+      "team": "Phoenix Suns",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "PHX"
+        ],
+        "topics": [],
+        "context": "Ryan Dunn reflects on his personal development, decision-making, and defensive growth early in his career.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "ylVoH0PZ9m4",
+  "url": "https://www.youtube.com/watch?v=ylVoH0PZ9m4",
+  "channel_team": "Phoenix Suns",
+  "published": "2026-12-23T19:29:35Z",
+  "duration_seconds": 269,
+  "processed_at": "2026-12-23T20:19:24Z",
+  "run_id": "2026-12-23T2018Z-20utc",
+  "is_one_off": false
+}

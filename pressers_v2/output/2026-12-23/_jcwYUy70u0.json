@@ -1,0 +1,292 @@
+{
+  "video_title": "Robert Williams Ready for Celtics S*** Talk | Blazers Pregame Interview",
+  "speakers_seen": [
+    "Robert Williams",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Robert Williams",
+      "timestamp": "00:06",
+      "summary_phrase": "Robert Williams on playing against his former Celtics teammates",
+      "names_mentioned": [
+        "Sam",
+        "JT",
+        "Payton"
+      ],
+      "excerpt": "I'm just ready to play against some of my old teammates. I think it's going to be fun.",
+      "quote": "I'm just ready to play against some of my old teammates. I think it's going to be fun. You know, Sam, JT, a couple of other guys I think. Payton, I think that's going to be a real good kick out of the night. But really, just trying to get a dub, man. You know, got to treat it like every other game.",
+      "text_blocks": [],
+      "start_seconds": 6,
+      "end_seconds": 30,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Robert Williams says he is looking forward to playing against his former Celtics teammates. He says it will be a good kick out of the night but his main focus is just trying to get a dub",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Sam Hauser",
+          "Jayson Tatum",
+          "Payton Pritchard"
+        ],
+        "teams": [
+          "BOS",
+          "POR"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Robert Williams discusses his excitement about playing against his former Boston Celtics teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Robert Williams",
+      "timestamp": "00:26",
+      "summary_phrase": "Robert Williams on upcoming team events and player connections",
+      "names_mentioned": [
+        "Sam",
+        "JT"
+      ],
+      "excerpt": "I think Landman is about to come back out. Big 1883, Yellowstone fest, so we talk about that a lot.",
+      "quote": "Me and Sam talking about, what is it? I think Landman is about to come back out. Big 1883, Yellowstone fest, so we talk about that a lot. Talk to JT a lot too.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 39,
+      "speaker_confidence": "named",
+      "news_score": 2,
+      "social_score": 3,
+      "social_post": "Robert Williams says he still talks to Sam Hauser and Jayson Tatum often about life off the court including their shared interest in Yellowstone",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Sam Hauser",
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Robert Williams mentions staying in touch with his former teammates Sam Hauser and Jayson Tatum.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Robert Williams",
+      "timestamp": "00:44",
+      "summary_phrase": "Robert Williams on Jason Tatum's recovery process",
+      "names_mentioned": [
+        "Jason"
+      ],
+      "excerpt": "Just take advantage of the stuff that we miss out on while we're playing.",
+      "quote": "I missed him when he first got hurt and I just told him it's unfortunate, but just take advantage of the stuff that we miss out on while we're playing. You know what I'm saying? When you get an injury like that, you sit down for a while and you realize like certain holidays, certain family events and stuff you always miss out on. So I just told him to take advantage of that. I wasn't really worried about him as far as putting in the work or the comeback, you know, I know he got that work ethic. Just glad to see him get back on the court.",
+      "text_blocks": [],
+      "start_seconds": 44,
+      "end_seconds": 86,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Robert Williams on Jayson Tatum dealing with an injury. He told him to take advantage of the time off to enjoy family events and holidays that players usually miss out on during the season",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS",
+          "POR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Robert Williams reflects on his conversation with Jayson Tatum regarding the recovery process during an injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Robert Williams",
+      "timestamp": "01:17",
+      "summary_phrase": "Robert Williams on Jason Tatum's growth as a passer",
+      "names_mentioned": [
+        "Jason"
+      ],
+      "excerpt": "It's all about growth, man. It's all about growth, picking your spots, finding your game.",
+      "quote": "It's all about growth, man. It's all about growth, picking your spots, finding your game. Like you said, finding that passing niche, timing, all of that. So I feel like he just matured all over.",
+      "text_blocks": [],
+      "start_seconds": 77,
+      "end_seconds": 90,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Robert Williams says Jayson Tatum has matured all over and really found his niche as a passer",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum"
+        ],
+        "teams": [
+          "BOS",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Robert Williams comments on the growth and maturity of Jayson Tatum as a player.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Robert Williams",
+      "timestamp": "01:38",
+      "summary_phrase": "Robert Williams on the competitive energy of facing former teammates",
+      "names_mentioned": [],
+      "excerpt": "You always joke about stuff like that with your teammates like if I was guarding you I'd block that.",
+      "quote": "You always joke about stuff like that with your teammates like if I was guarding you I'd block that, if I was this and this. So finally get to see the chance to stand on, you know it's all good energy. I feel like that's the best thing about competitive sports, but you know, good energy.",
+      "text_blocks": [],
+      "start_seconds": 98,
+      "end_seconds": 120,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 4,
+      "social_post": "Robert Williams on facing his former team. He says it is all good energy and that the best thing about competitive sports is finally getting the chance to back up the trash talk you joke about with teammates",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Robert Williams discusses the competitive energy involved in facing former teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Robert Williams",
+      "timestamp": "01:57",
+      "summary_phrase": "Robert Williams on his playful trash talk with former teammates",
+      "names_mentioned": [
+        "Juju",
+        "JT",
+        "Payton"
+      ],
+      "excerpt": "Probably me and Juju just fucking with JT to be honest. Just fucking with JT or Payton.",
+      "quote": "Probably me and Juju just fucking with JT to be honest. Just fucking with JT or Payton. Payton probably going to start talking a lot of shit too. Yeah, Payton probably going to talk a lot of shit.",
+      "text_blocks": [],
+      "start_seconds": 117,
+      "end_seconds": 132,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 8,
+      "social_post": "Robert Williams expects Payton Pritchard to talk a lot of trash when they face off. He says he and others have been messing with Jayson Tatum in anticipation of the game",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jayson Tatum",
+          "Payton Pritchard"
+        ],
+        "teams": [
+          "BOS",
+          "POR"
+        ],
+        "topics": [],
+        "context": "Robert Williams talks about the playful trash talk he expects from his former teammates.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Robert Williams",
+      "timestamp": "02:11",
+      "summary_phrase": "Robert Williams on his experience in Portland",
+      "names_mentioned": [],
+      "excerpt": "We trying to build something new over here. Trying to build something decent.",
+      "quote": "It's good, man. I like it. It's kind of, it's a little more quiet than Boston, lower market, you know what I'm saying? But, you know, I like it. Like I said, we trying to build something new over here. Trying to build something decent. Got some, got some great players, got some guys this summer. Hopefully we get everybody back healthy soon and keep rolling.",
+      "text_blocks": [],
+      "start_seconds": 131,
+      "end_seconds": 156,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 3,
+      "social_post": "Robert Williams says he likes the quiet of Portland compared to Boston and is focused on building something decent with the Blazers",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR",
+          "BOS"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Robert Williams shares his experience playing for the Portland Trail Blazers and his hopes for team health.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Robert Williams",
+      "timestamp": "02:30",
+      "summary_phrase": "Robert Williams on managing his health and career longevity",
+      "names_mentioned": [],
+      "excerpt": "The older you get, you know you can't just walk out the bed and windmill no more.",
+      "quote": "Just a little older, a couple more, a couple more injuries, like you said, but just managing, managing my body, bro. Finding the right PTs, finding staff. The older you get, you know you can't just walk out the bed and windmill no more. That shit, shit get different. So, you know, just finding what works for me. You know, I've been trusting the Portland staff, they put together a great plan. And like you said, I've been pretty healthy up until this point.",
+      "text_blocks": [],
+      "start_seconds": 150,
+      "end_seconds": 182,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Robert Williams on managing his health as he gets older. He says you realize you cannot just walk out of bed and windmill anymore and that he is trusting the Portland staff to keep him healthy",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "POR"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Robert Williams explains how he is managing his health and body as he gets older.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "_jcwYUy70u0",
+  "url": "https://www.youtube.com/watch?v=_jcwYUy70u0",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-23T16:54:04Z",
+  "duration_seconds": 188,
+  "processed_at": "2026-12-23T20:19:38Z",
+  "run_id": "2026-12-23T2018Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

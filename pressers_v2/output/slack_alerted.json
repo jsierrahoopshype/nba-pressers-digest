@@ -3179,5 +3179,54 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "-4jqFm546HQ": {
+   "channel": "Boston Celtics",
+   "clip_count": 5,
+   "content_type": "presser",
+   "date": "2026-12-23",
+   "is_one_off": false,
+   "queued_at": "2026-12-23T20:19:57Z",
+   "run_id": "2026-12-23T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-23",
+   "speaker": "Jrue Holiday",
+   "title": "Jrue Holiday on Celtics Changes: \"You Reminisce a Little\" | Blazers Pregame",
+   "top_quote": "There is a lot that happened. First I got traded for Damian Lillard, and now we are teammates, and then I got traded for Robert Williams III, and now we are teammates. So it's just been full circle moment, you know, but I understand why people love Robert Williams III and what he brings not only to a team, but what he is like as a person in the locker room. It's been great.",
+   "video_id": "-4jqFm546HQ"
+  },
+  "_jcwYUy70u0": {
+   "channel": "Boston Celtics",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-23",
+   "is_one_off": false,
+   "queued_at": "2026-12-23T20:19:57Z",
+   "run_id": "2026-12-23T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-23",
+   "speaker": "Robert Williams",
+   "title": "Robert Williams Ready for Celtics S*** Talk | Blazers Pregame Interview",
+   "top_quote": "I'm just ready to play against some of my old teammates. I think it's going to be fun. You know, Sam, JT, a couple of other guys I think. Payton, I think that's going to be a real good kick out of the night. But really, just trying to get a dub, man. You know, got to treat it like every other game.",
+   "video_id": "_jcwYUy70u0"
+  },
+  "ylVoH0PZ9m4": {
+   "channel": "Phoenix Suns",
+   "clip_count": 7,
+   "content_type": "presser",
+   "date": "2026-12-23",
+   "is_one_off": false,
+   "queued_at": "2026-12-23T20:19:57Z",
+   "run_id": "2026-12-23T2018Z-20utc",
+   "run_slot": "20utc",
+   "single_speaker": true,
+   "slot_date": "2026-12-23",
+   "speaker": "Ryan Dunn",
+   "title": "Ryan Dunn Shootaround Media Availability | 12-23-26",
+   "top_quote": "I was cheering on the play. I saw Booker and Deandre Ayton running out, so I was just trying to stay back of the outlet. Deandre Ayton got to the middle of the paint and they all swarmed in, and I was just at the three-point line. He gave it to me, and I wasn't expecting it by any means to be that quick. As soon as he gave it to me, I just took a dribble and everybody just parted, and he was in there, and I was like, I got to try dunking and then he was just over there.",
+   "video_id": "ylVoH0PZ9m4"
+  }
+ }
 }

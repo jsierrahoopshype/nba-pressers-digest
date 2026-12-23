@@ -1,0 +1,189 @@
+{
+  "video_title": "Jrue Holiday on Celtics Changes: \"You Reminisce a Little\" | Blazers Pregame",
+  "speakers_seen": [
+    "Jrue Holiday"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Jrue Holiday",
+      "timestamp": "00:07",
+      "summary_phrase": "Jrue Holiday on the circular nature of recent NBA trades",
+      "names_mentioned": [
+        "Jrue Holiday",
+        "Damian Lillard",
+        "Robert Williams III"
+      ],
+      "excerpt": "It's just been full circle moment, you know, but I understand why people love Rob and what he brings.",
+      "quote": "There is a lot that happened. First I got traded for Damian Lillard, and now we are teammates, and then I got traded for Robert Williams III, and now we are teammates. So it's just been full circle moment, you know, but I understand why people love Robert Williams III and what he brings not only to a team, but what he is like as a person in the locker room. It's been great.",
+      "text_blocks": [],
+      "start_seconds": 7,
+      "end_seconds": 35,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 5,
+      "social_post": "Jrue Holiday reflects on the full circle nature of his recent trades involving Damian Lillard and Robert Williams III. He says it has been a full circle moment to now be teammates with guys he was previously traded for.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Damian Lillard",
+          "Robert Williams III"
+        ],
+        "teams": [
+          "BOS",
+          "POR",
+          "MIL"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Jrue Holiday discusses his recent trades involving Damian Lillard and Robert Williams III during a media availability session.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Jrue Holiday",
+      "timestamp": "00:36",
+      "summary_phrase": "Jrue Holiday on the evolution of the current Celtics roster",
+      "names_mentioned": [
+        "Jayson Tatum"
+      ],
+      "excerpt": "I've been a part of a couple of those, so it's I don't know, I feel like you just kind of go through the season.",
+      "quote": "I've been a part of a couple of those, so it's I don't know, I feel like you just kind of go through the season and once you kind of get to the spot where you just were, you might reminisce a little bit, but at the end of the day, we still got to come here and battle.",
+      "text_blocks": [],
+      "start_seconds": 36,
+      "end_seconds": 59,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jrue Holiday on returning to face former teams: You might reminisce a little bit, but at the end of the day we still have to come here and battle.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [],
+        "context": "Jrue Holiday reflects on the experience of returning to a city where he previously played.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Jrue Holiday",
+      "timestamp": "00:58",
+      "summary_phrase": "Jrue Holiday on supporting Jaylen Brown through his transition",
+      "names_mentioned": [
+        "Jaylen Brown"
+      ],
+      "excerpt": "Jaylen Brown is Jaylen Brown. He is going to fight for sure, and he is going to give you his all.",
+      "quote": "Jaylen Brown is Jaylen Brown. He is going to fight for sure, and he is going to give you his all, if it's on or off the court. So, happy for him and his situation, happy for Boston and their situation. Now, I'm pretty happy with mine too.",
+      "text_blocks": [],
+      "start_seconds": 58,
+      "end_seconds": 76,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Jrue Holiday on Jaylen Brown: Jaylen Brown is going to fight for sure, and he is going to give you his all, if it is on or off the court.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jaylen Brown"
+        ],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jrue Holiday shares his thoughts on Jaylen Brown and his current situation with the Boston Celtics.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Jrue Holiday",
+      "timestamp": "01:20",
+      "summary_phrase": "Jrue Holiday on the Celtics' young talent and team chemistry",
+      "names_mentioned": [],
+      "excerpt": "We have young guys, but we have guys who are kind of in between where they are going to be in this breakout moment.",
+      "quote": "It's been fun. I wouldn't say we have young guys, but we have guys who are kind of in between where they are going to be in this breakout moment and it's cool to see. A lot of talent, a lot of athleticism, a lot of smart players, and beyond that, just good character guys. So it's been fun being here.",
+      "text_blocks": [],
+      "start_seconds": 80,
+      "end_seconds": 103,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 2,
+      "social_post": "Jrue Holiday on the current Celtics roster: We have guys who are kind of in between where they are going to be in this breakout moment. A lot of talent, a lot of athleticism, a lot of smart players.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "BOS"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Jrue Holiday comments on the talent and character of his current teammates on the Boston Celtics roster.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Jrue Holiday",
+      "timestamp": "01:57",
+      "summary_phrase": "Jrue Holiday on Damian Lillard's recovery and motivation",
+      "names_mentioned": [
+        "Damian Lillard"
+      ],
+      "excerpt": "Damian Lillard is just a fighter though. I think Damian Lillard knows his body really well.",
+      "quote": "Damian Lillard is just a fighter though. I think Damian Lillard knows his body really well, so I think for him to prepare and know what it's going to be like to come back and be a similar type player that he was before, I think he already knew what that took. And having him initiate has been great. We miss him a lot, but knowing Damian Lillard, I don't think he needed motivation from anybody. I think that he already had that motivation in himself to come back and be that Damian Lillard that we all knew.",
+      "text_blocks": [],
+      "start_seconds": 117,
+      "end_seconds": 155,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Jrue Holiday on Damian Lillard: I do not think he needed motivation from anybody. I think that he already had that motivation in himself to come back and be that Damian Lillard that we all knew.",
+      "team": "Boston Celtics",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Damian Lillard"
+        ],
+        "teams": [
+          "BOS",
+          "MIL"
+        ],
+        "topics": [],
+        "context": "Jrue Holiday discusses Damian Lillard's recovery process and internal motivation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: pregame",
+  "format": "ytq-1",
+  "video_id": "-4jqFm546HQ",
+  "url": "https://www.youtube.com/watch?v=-4jqFm546HQ",
+  "channel_team": "Boston Celtics",
+  "published": "2026-12-23T17:06:06Z",
+  "duration_seconds": 191,
+  "processed_at": "2026-12-23T20:19:24Z",
+  "run_id": "2026-12-23T2018Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

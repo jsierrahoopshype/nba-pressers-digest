@@ -1,0 +1,469 @@
+{
+  "video_title": "Knicks’ championship hangover, KAT drama, trade buzz with Danny Green | The Putback with Ian Begley",
+  "speakers_seen": [
+    "Ian Begley",
+    "Danny Green",
+    "Matt Spendley"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Danny Green",
+      "timestamp": "01:20",
+      "summary_phrase": "Danny Green on Jalen Brunson's wrist injury and team chemistry",
+      "names_mentioned": [
+        "Jalen Brunson"
+      ],
+      "excerpt": "Unless it's something new or different, it's just to help speed the process of healing.",
+      "quote": "From my understanding, when I've gotten one or heard about them, cortisone shots, unless it's something new or different, it's just to help speed the process of healing or give you some more strength back. I think he should be fine. I wouldn't panic. The only thing I would be concerned about is their team chemistry right now. They're very up and down, which they kind of were last year. There are some things to figure out, but this is still a good ball club. Right now, it just seems like they don't really have an identity.",
+      "text_blocks": [],
+      "start_seconds": 80,
+      "end_seconds": 117,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Danny Green on the Knicks struggles: Right now it just seems like they do not really have an identity. He adds that while Jalen Brunson is dealing with a wrist issue, the bigger concern for the team is their chemistry.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Danny Green discusses Jalen Brunson's wrist injury and the current lack of team chemistry for the Knicks.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Danny Green",
+      "timestamp": "03:24",
+      "summary_phrase": "Danny Green on the challenges of defending an NBA title",
+      "names_mentioned": [],
+      "excerpt": "The target is so much bigger on your back now that you won a championship.",
+      "quote": "It's a combination of a lot of things. One of them is a little bit of the hangover. But in San Antonio, we weren't allowed to have a hangover. Guys got to business. We partied some, but we got right back to it. You have to give Pop and staff a lot of credit for keeping us locked in. The biggest thing was also our guys. We had so many guys that played for their respective countries. The target is so much bigger on your back now that you won a championship. Everybody is coming in to beat you. You're the defending champions, so every night is a team's championship game in the regular season. It's that much harder to win a championship, that much harder to have a great regular season record.",
+      "text_blocks": [],
+      "start_seconds": 204,
+      "end_seconds": 255,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Danny Green on the difficulty of defending a title: The target is so much bigger on your back now that you won a championship. Everybody is coming in to beat you. Every night is a team's championship game in the regular season.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "NYK",
+          "SAS"
+        ],
+        "topics": [],
+        "context": "Danny Green explains the difficulty of defending an NBA title by comparing the current Knicks to his past championship experience with the Spurs.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Danny Green",
+      "timestamp": "06:22",
+      "summary_phrase": "Danny Green on OG Anunoby's slow start and team adjustments",
+      "names_mentioned": [
+        "OG Anunoby",
+        "Jalen Brunson",
+        "Mitchell Robinson",
+        "Andre Drummond",
+        "Mike Budenholzer"
+      ],
+      "excerpt": "OG Anunoby, I'm sure he'll find his footing. I'm sure all those guys will find their footing.",
+      "quote": "I think it's a combination of things. I think the biggest thing is the target, the hangover, them not really having a long summer to really recalibrate or reset. Some of these guys are young players and it's their first time being to the finals. It's a short summer. It's not an easy adjustment. I was lucky enough to go to the finals back-to-back years, which again was not easy. So for him, I'm sure he'll find his footing. I'm sure all those guys will find their footing at the right time. That's what Knicks fans are hoping for anyway. We'll see what they look like by the deadline, if they make any moves. It seemed like something clicked for them miraculously in that Atlanta series where they just started balling. I know they lost Mitchell Robinson, which was tough, and Andre Drummond is one of the best backup bigs you can find. He hadn't played the last game, so that was interesting to me. We'll see what kind of lineups and things they cook up to figure out how to replicate what they did last year.",
+      "text_blocks": [],
+      "start_seconds": 382,
+      "end_seconds": 454,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Danny Green on the Knicks slow start: It is a combination of the target and the hangover. Some of these guys are young players and it is their first time being to the finals. It is a short summer. It is not an easy adjustment.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "OG Anunoby",
+          "Mitchell Robinson",
+          "Andre Drummond"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "injuries",
+          "coaching decisions"
+        ],
+        "context": "Danny Green analyzes the Knicks' slow start and roster adjustments following the injury to Mitchell Robinson.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Danny Green",
+      "timestamp": "11:02",
+      "summary_phrase": "Danny Green on the impact of contract extensions on team performance",
+      "names_mentioned": [
+        "Karl-Anthony Towns",
+        "Josh Hart",
+        "Miles McBride"
+      ],
+      "excerpt": "I love that guys get extensions and are able to solidify themselves and be more comfortable.",
+      "quote": "I feel like anything can be a distraction in today's world, but as an adult, as a professional, you have to block out the noise. Today, from a business side, I love that guys get extensions and are able to solidify themselves and be more comfortable in the space that they're in. From a fan standpoint, it's like, damn, free agency kind of sucks. From a business standpoint, as a GM, they're probably thinking we're giving these guys extensions way too early because some of these extensions have not panned out. And as well as KAT is playing, I think he definitely deserves the extension, but it's hard to say we're not doing extensions, then turn around and give one guy the extension but not the other two. You have to stand on what you're doing in your business, and you can't just make an exception. There are exceptions to every rule, but especially given the fact that they're not winning games right now. You're not playing winning basketball, you're not winning a bunch of games, so nobody is going to get an extension.",
+      "text_blocks": [],
+      "start_seconds": 662,
+      "end_seconds": 733,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 4,
+      "social_post": "Danny Green on NBA contract extensions: You have to stand on what you are doing in your business. You cannot just make an exception. Especially given the fact that they are not winning games right now, nobody is going to get an extension.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Karl-Anthony Towns"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Danny Green shares his perspective on the business side of NBA contract extensions and the specific situation surrounding Karl-Anthony Towns.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Ian Begley",
+      "speakers": [
+        "Ian Begley",
+        "Matt Spendley"
+      ],
+      "timestamp": "23:40",
+      "summary_phrase": "Ian Begley on the Knicks' roster construction and bench concerns",
+      "names_mentioned": [
+        "Mitchell Robinson",
+        "Andre Drummond"
+      ],
+      "excerpt": "I'm not sure it's more so about the core than it is the bench.",
+      "quote": "text_blocks: [\n  {\"speaker\": \"Ian Begley\", \"text\": \"I'm not sure it's more so about the core than it is the bench. I think the bench hasn't been there enough for this team, and so the roster construction on the back end, outside of the starters, I think that's where some of the concern is. There's been a lot of talk about trading a starter. I'm sure we'll get into that later in this segment. Happy to share what I know and my thoughts there, but I do think the concern is more so about the guys backing up the starters. Obviously, there's been injuries here and there. That's been an impact. You lost Mitchell Robinson, Andre Drummond has been the replacement, hasn't been the same there.\"}, \n  {\"speaker\": \"Matt Spendley\", \"text\": \"So I think that's partially where the concern is. I don't think anybody's hitting the panic button in terms of ready to completely blow this thing up. The starter trade stuff, I think, comes from somewhere else, but yeah, that's kind of how I see it right now.\"}\n]",
+      "text_blocks": [
+        {
+          "speaker": "Ian Begley",
+          "text": "I'm not sure it's more so about the core than it is the bench. I think the bench hasn't been there enough for this team, and so the roster construction on the back end, outside of the starters, I think that's where some of the concern is. There's been a lot of talk about trading a starter. I'm sure we'll get into that later in this segment. Happy to share what I know and my thoughts there, but I do think the concern is more so about the guys backing up the starters. Obviously, there's been injuries here and there. That's been an impact. You lost Mitchell Robinson, Andre Drummond has been the replacement, hasn't been the same there."
+        },
+        {
+          "speaker": "Matt Spendley",
+          "text": "So I think that's partially where the concern is. I don't think anybody's hitting the panic button in terms of ready to completely blow this thing up. The starter trade stuff, I think, comes from somewhere else, but yeah, that's kind of how I see it right now."
+        }
+      ],
+      "start_seconds": 1420,
+      "end_seconds": 1484,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Ian Begley on the Knicks roster: I am not sure it is more so about the core than it is the bench. The roster construction on the back end, outside of the starters, I think that is where some of the concern is.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Mitchell Robinson",
+          "Andre Drummond"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "trades",
+          "injuries"
+        ],
+        "context": "Ian Begley discusses the Knicks' roster construction concerns, specifically regarding the bench and the impact of injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "speaker": "Ian Begley",
+      "timestamp": "25:06",
+      "summary_phrase": "Karl-Anthony Towns extension negotiations and Knicks financial constraints",
+      "names_mentioned": [
+        "Karl-Anthony Towns",
+        "Josh Hart",
+        "Mikal Bridges",
+        "Jalen Brunson",
+        "OG Anunoby",
+        "James Dolan"
+      ],
+      "excerpt": "The gap between the Knicks and Towns is not significant.",
+      "quote": "I think that when you're looking ahead, let's take a step back. Karl-Anthony Towns is up for an extension. Extension has not been agreed upon yet. I don't think they're far apart. I think the gap between the Knicks and Towns is not significant. Credit to Towns there for being willing to take less, but the idea of future money on your books and how difficult it is from a financial perspective, second apron perspective, to add Towns' extension and then also to have a big Josh Hart extension, a Mikal Bridges extension, a Jalen Brunson extension, and then OG Anunoby, who's extension eligible. The way to close the gap in my mind on this Towns negotiations is to get off some future money. I think it's more so about finances, more so about Karl-Anthony Towns' extension getting to a number he's comfortable with without going over the second apron, which is a mandate from Knicks owner James Dolan. It takes some tools out of your toolbox from a team building perspective.",
+      "rank": 6,
+      "start_seconds": 1506,
+      "end_seconds": 1572,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Ian Begley on the KAT extension: The way to close the gap in my mind on this Towns negotiation is to get off some future money. It is more so about finances and not going over the second apron, which is a mandate from James Dolan.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns",
+          "Josh Hart",
+          "Mikal Bridges",
+          "Jalen Brunson",
+          "OG Anunoby",
+          "James Dolan"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Ian Begley explains the financial complexities and second apron constraints impacting the Knicks' contract extension negotiations with Karl-Anthony Towns.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "speaker": "Matt Spendley",
+      "timestamp": "25:06",
+      "summary_phrase": "Financial constraints remain a factor regardless of Knicks team performance",
+      "names_mentioned": [
+        "Karl-Anthony Towns"
+      ],
+      "excerpt": "We've known the finances been looming over this team with the second apron and the mandate.",
+      "quote": "Which would be a factor even if they weren't playing this poorly. If they were playing great basketball, we've known the finances been looming over this team with the second apron and the mandate.",
+      "rank": 7,
+      "start_seconds": 1506,
+      "end_seconds": 1519,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Matt Spendley on Knicks finances: The second apron and the mandate have been looming over this team regardless of how they were playing.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [],
+        "context": "Matt Spendley notes that the Knicks' financial constraints are a persistent factor regardless of the team's on-court performance.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "speaker": "Ian Begley",
+      "timestamp": "29:24",
+      "summary_phrase": "Ian Begley suggests Knicks need backup big and secondary playmaker",
+      "names_mentioned": [
+        "Jalen Brunson"
+      ],
+      "excerpt": "If you can solidify the bench with a backup big, you're a better team.",
+      "quote": "I think if you can solidify the bench with a backup big, maybe with some size, somebody who could also handle the ball and be in lineups with Jalen Brunson, taking the ball out of his hands and letting him play off the ball, I think if you can bolster those two areas, you're a better team.",
+      "rank": 8,
+      "start_seconds": 1764,
+      "end_seconds": 1786,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Ian Begley on Knicks needs: If you can solidify the bench with a backup big and somebody who could handle the ball and let Jalen Brunson play off the ball, I think if you can bolster those two areas, you are a better team.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Ian Begley suggests the Knicks need to improve their bench depth by adding a backup big and a secondary playmaker.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "speaker": "Ian Begley",
+      "timestamp": "29:24",
+      "summary_phrase": "Contract extension uncertainty impacting Knicks performance on the court",
+      "names_mentioned": [
+        "Karl-Anthony Towns",
+        "Josh Hart",
+        "Miles McBride"
+      ],
+      "excerpt": "I think that has to be impacting to a degree what you're seeing on the court.",
+      "quote": "I think it's human nature for these extensions kind of hanging out there with Karl-Anthony Towns, with Josh Hart, with Miles McBride. I think that has to be impacting to a degree what you're seeing on the court. I do think that those extensions and that uncertainty is a factor to a certain degree into what we're seeing out there with the Knicks right now.",
+      "rank": 9,
+      "start_seconds": 1764,
+      "end_seconds": 1789,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Ian Begley on the Knicks: I think it is human nature for these extensions hanging out there to be impacting to a degree what you are seeing on the court. That uncertainty is a factor into what we are seeing with the Knicks right now.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Karl-Anthony Towns",
+          "Josh Hart",
+          "Miles McBride"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts"
+        ],
+        "context": "Ian Begley suggests that uncertainty surrounding pending contract extensions may be negatively impacting the Knicks' performance on the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "speaker": "Matt Spendley",
+      "timestamp": "29:24",
+      "summary_phrase": "Matt Spendley questions if Knicks will pursue minor trades or seismic shakeup",
+      "names_mentioned": [
+        "Leon Rose"
+      ],
+      "excerpt": "Do you think the Knicks make multiple trades or will Leon Rose push his chips into one?",
+      "quote": "Do you think the Knicks make multiple trades to address areas of issue, or do you think this is a situation where Leon Rose will push his chips into one trade and see what happens? Do you anticipate that the Knicks will focus on targeting areas to supplement the bench, or do you think there could be the sort of seismic shakeup?",
+      "rank": 10,
+      "start_seconds": 1764,
+      "end_seconds": 1788,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Matt Spendley asks: Do you think the Knicks make multiple trades to address issues, or do you think this is a situation where Leon Rose will push his chips into one trade and see what happens?",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Leon Rose"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Matt Spendley asks Ian Begley whether the Knicks will pursue minor roster upgrades or a major trade shakeup.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Ian Begley",
+      "timestamp": "34:44",
+      "summary_phrase": "Ian Begley on the Knicks' potential for seismic roster changes",
+      "names_mentioned": [
+        "Leon Rose",
+        "OG Anunoby",
+        "Dylan Brooks",
+        "Herb Jones"
+      ],
+      "excerpt": "I think that the trade of a starter, yes, there's basketball reasons based on the play this year.",
+      "quote": "It's hard for me to commit to one or the other because what's happening now is, as teams get closer to the deadline, these conversations are continuing. And I think the Knicks, like most other teams, are keeping all of their options open. And so in these conversations, you're going to be talking about, hey, what do you think about player X, player Y, and player X, player Y could be a starter, just to kind of gauge the value of that player. And so I think that's why you're seeing some reports about, you know, Knicks looking at trade a starter. I think it's more so due diligence, but the factors are there and they're not going to change with regards to the financial situation. And so I think that's where it's hard to commit to, oh, they're definitely going to make a trade for a backup big or or a guy who can handle the ball and they're definitely not going to trade a starter or commit the other way, just because the conversations, the valuations of players, um, is ongoing and I think they're open to they're having conversations about both routes. And Leon Rose has gotten, when he's done a significant trade, OG Anunoby deal, he's done his work early. So, um, keep an eye out for that, but I do think just it's hard to say definitively, yes, they're going this way or yes, they're going this way just because I think they're considering all angles.",
+      "text_blocks": [],
+      "start_seconds": 2084,
+      "end_seconds": 2181,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Ian Begley on potential Knicks trades: The Knicks are keeping all of their options open. They are having conversations about both routes, whether it is a backup big or trading a starter. Leon Rose has done his work early in the past.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Leon Rose",
+          "OG Anunoby"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "trades"
+        ],
+        "context": "Ian Begley discusses the Knicks' ongoing trade evaluations and the team's openness to various roster moves as the deadline approaches.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 12,
+      "speaker": "Ian Begley",
+      "timestamp": "39:50",
+      "summary_phrase": "Ian Begley on the relationship between James Dolan and Leon Rose",
+      "names_mentioned": [
+        "Tom Thibodeau",
+        "Leon Rose",
+        "James Dolan"
+      ],
+      "excerpt": "I think that, you know, going back to Tom Thibodeau firing, and even there Leon Rose had opportunities.",
+      "quote": "I think that, you know, going back to Tom Thibodeau firing, and even there Leon Rose had opportunities, green light to fire Tom Thibodeau a couple times earlier in his Knicks tenure and Leon Rose didn't do that. He's stuck by Tom Thibodeau. And then there came a point where, um, they felt like they needed to make a move. And I think Dolan and Leon Rose, in that sense, were connected, and I think by and large they have been connected. And so, uh, the history indicates that they're still connected and and I would assume that they are in constant consistent communication about the direction of the team. Um, the the wrinkle here though is the second apron and going not going above it, that's an edict from owner James Dolan. I don't think they've come off that and that's where some of this stuff has gotten hamstrung with regards to the extensions, the Towns extension, um, second apron down the line, the the amount that these extensions will will cost as they pile up down the line, OG extension eligible, you know Jalen Brunson is going to get his. And so I don't know if if Leon Rose says is also fully on board with like, hey, I don't want to go above the second apron, I don't want to get into the significant tax. Um, I I can't say that because I I haven't heard it one way or the other, but just based on the history of the relationship, these guys by and large have been on the same page.",
+      "text_blocks": [],
+      "start_seconds": 2390,
+      "end_seconds": 2492,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 4,
+      "social_post": "Ian Begley on the Knicks front office: Dolan and Leon Rose have been connected. The wrinkle here is the second apron and not going above it. That is an edict from James Dolan. I do not think they have come off that.",
+      "team": "New York Knicks",
+      "structured": {
+        "speaker_role": "exec",
+        "subjects": [
+          "Tom Thibodeau",
+          "Leon Rose",
+          "James Dolan",
+          "Karl-Anthony Towns",
+          "OG Anunoby",
+          "Jalen Brunson"
+        ],
+        "teams": [
+          "NYK"
+        ],
+        "topics": [
+          "contracts",
+          "coaching decisions"
+        ],
+        "context": "Ian Begley details the relationship between James Dolan and Leon Rose, emphasizing the impact of the second apron on team management.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "content_type": "podcast",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "5oCDwE07720",
+  "url": "https://www.youtube.com/watch?v=5oCDwE07720",
+  "channel_team": "New York Knicks",
+  "published": "2026-12-23T18:56:08Z",
+  "duration_seconds": 2662,
+  "processed_at": "2026-12-23T20:19:56Z",
+  "run_id": "2026-12-23T2018Z-20utc",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
