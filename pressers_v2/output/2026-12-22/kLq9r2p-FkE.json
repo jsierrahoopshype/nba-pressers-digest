@@ -1,0 +1,121 @@
+{
+  "video_title": "Top 3 Stories of the Day: Utah Jazz Trade Rumors | Nike & Kevin Durant are at Odds | Utah Mammoth...",
+  "speakers_seen": [
+    "Jake Scott",
+    "Ben Anderson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Ben Anderson",
+      "speakers": [
+        "Jake Scott",
+        "Ben Anderson"
+      ],
+      "timestamp": "03:00",
+      "summary_phrase": "Utah Jazz trade rumors regarding Bryce Sensabaugh",
+      "names_mentioned": [
+        "Bryce Sensabaugh",
+        "Zack Lowe"
+      ],
+      "excerpt": "rival teams are interested in Bryce Sensabaugh, the Jazz want at least a first round pick",
+      "text_blocks": [
+        {
+          "speaker": "Ben Anderson",
+          "text": "We had some interesting voicemails yesterday, speculating on if it's time for the Jazz to make a move. Zack Lowe, long-time media member, floated around there today that rival teams are interested in Bryce Sensabaugh, the Jazz want at least a first round pick in return."
+        },
+        {
+          "speaker": "Jake Scott",
+          "text": "If the Jazz could get a first round pick for Bryce Sensabaugh, that would be a pretty good get, especially with the new rules with the draft."
+        }
+      ],
+      "start_seconds": 180,
+      "end_seconds": 208,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Rival teams are showing interest in Bryce Sensabaugh and the Jazz are reportedly seeking at least a first round pick in return for the young wing.",
+      "team": "KSL Sports"
+    },
+    {
+      "rank": 2,
+      "speaker": "Jake Scott",
+      "speakers": [
+        "Jake Scott",
+        "Ben Anderson"
+      ],
+      "timestamp": "06:06",
+      "summary_phrase": "Nike terminates lifetime contract with Kevin Durant",
+      "names_mentioned": [
+        "Kevin Durant",
+        "Michael Jordan",
+        "LeBron James",
+        "Tiger Woods"
+      ],
+      "excerpt": "Nike announced that they were terminating their contract with Kevin Durant, I believe it was a lifetime contract",
+      "text_blocks": [
+        {
+          "speaker": "Jake Scott",
+          "text": "Out of nowhere, Nike announced that they were terminating their contract with Kevin Durant, I believe it was a lifetime contract. That is over."
+        },
+        {
+          "speaker": "Ben Anderson",
+          "text": "I find this story pretty funny. We didn't have a ton of time to get to it yesterday. It's pretty crazy that a shoe company would terminate a player, to begin with. We've seen Steph leave Nike and go to Under Armour. Rarely do you see the shoe companies say we're done with you if it's a major player like Kevin Durant."
+        }
+      ],
+      "start_seconds": 366,
+      "end_seconds": 399,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 7,
+      "social_post": "Nike has reportedly terminated its lifetime contract with Kevin Durant. It is rare to see a major shoe company cut ties with a superstar player like this.",
+      "team": "KSL Sports"
+    },
+    {
+      "rank": 3,
+      "speaker": "Jake Scott",
+      "speakers": [
+        "Jake Scott",
+        "Ben Anderson"
+      ],
+      "timestamp": "07:30",
+      "summary_phrase": "Kevin Durant's involvement in the Futures League",
+      "names_mentioned": [
+        "Kevin Durant",
+        "LeBron James",
+        "Tiger Woods",
+        "Michael Jordan"
+      ],
+      "excerpt": "Kevin owns interest in a youth basketball league called Futures League",
+      "text_blocks": [
+        {
+          "speaker": "Jake Scott",
+          "text": "The explanation that is being reported is that Kevin owns interest in a youth basketball league called Futures League. There are other players and former players that have interest in it as well, including LeBron James, which is a wrinkle we found out more about today."
+        },
+        {
+          "speaker": "Ben Anderson",
+          "text": "Futures League competes with several Nike youth leagues, but particularly the famous one is Elite Youth Basketball League."
+        }
+      ],
+      "start_seconds": 450,
+      "end_seconds": 475,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "The reported reason for the Nike and Kevin Durant split involves his ownership in the Futures League, which competes with Nike youth basketball programs.",
+      "team": "KSL Sports"
+    }
+  ],
+  "content_type": "oneoff",
+  "content_type_source": "yt-quotes one-off",
+  "source": "hoopshype-yt-quotes",
+  "format": "ytq-1",
+  "video_id": "kLq9r2p-FkE",
+  "url": "https://www.youtube.com/watch?v=kLq9r2p-FkE",
+  "channel_team": "KSL Sports",
+  "published": "2026-12-22T23:43:41Z",
+  "duration_seconds": 892,
+  "processed_at": "2026-12-23T10:27:02Z",
+  "run_id": "2026-12-23-overnight",
+  "is_one_off": true
+}

@@ -1,22 +1,10 @@
 # NBA Podcasts & Shows — 2026-12-22
 
-[Press conferences](digest.md)
+[Press conferences](digest.md) · [One-offs](oneoffs.md)
 
 # Best of the best
 
-**1. Shams Charania — "Nike has terminated its partnership with Kevin Durant, effective immediately." — Nike terminates partnership with Kevin Durant over youth basketball conflict** [00:46](https://www.youtube.com/watch?v=2MyFpRwBy1I&t=46s)
-
-**Pat McAfee:** "When this starts brewing and starts cooking and pops up seemingly out of nowhere, what is your first direction question? Do you go directly to Nike? Do you go to **Kevin Durant**? Do you go to **LeBron James** because he is the next decision-maker? How do you kind of piece this together and how do we get here? This came out of nowhere, dude just signed a lifetime deal here."
-
-**Shams Charania:** "The company, Nike, told me this news. The moment I get wind of it and I hear it, it is jarring. It is stunning. The first question is why. Getting someone to tell you why and getting to the bottom of the why becomes the question. The news of Nike terminating **Kevin Durant**, effective immediately, it was jarring. It was stunning. I had an idea that it was likely related to the Futures League, which is a youth circuit that is basically in direct competition with EYBL, which is Nike's youth program. **LeBron James**, **Kevin Durant**, **Paolo Banchero**, all Nike-signed athletes that are investors and partners in this Futures League. Initially, I had heard that it was likely related to the Futures League. I didn't have it nailed in, so about 10 minutes went by, and I got wind that another entity might go with it, that this statement might be moving. I had to get the news out obviously."
-
-[https://www.youtube.com/watch?v=2MyFpRwBy1I&t=46s](https://www.youtube.com/watch?v=2MyFpRwBy1I&t=46s)
-
-From: [Shams Charania reports the latest on Kevin Durant's fallout with Nike ✍️ \| The Pat McAfee Show](https://www.youtube.com/watch?v=2MyFpRwBy1I) · *NBA on ESPN*
-
-<small>[Clip it](presserclips://clip?v=2MyFpRwBy1I&t=46&q=1) · [Send to Slack](presserclips://clip?v=2MyFpRwBy1I&t=46&q=1&slack=1)</small>
-
-**2. Chris Mannix — "The NBA has docked the Bucks two first-round draft picks, which means, when coupled with other trades" — NBA penalizes Milwaukee Bucks for cap circumvention scandal** [01:15](https://www.youtube.com/watch?v=zRBBLRrrFNE&t=75s)
+**1. Chris Mannix — "The NBA has docked the Bucks two first-round draft picks, which means, when coupled with other trades" — NBA penalizes Milwaukee Bucks for cap circumvention scandal** [01:15](https://www.youtube.com/watch?v=zRBBLRrrFNE&t=75s)
 
 Chris Mannix: "The NBA has docked the Bucks two first-round draft picks, which means, when coupled with other trades the Bucks have made, they will be without a first-round pick in four of the next six years. They will have nearly $38 million in dead money on the books, that comes from **Damian Lillard**'s stretching wave contract, and of course **Gary Trent Jr.** there. **John Horst** is suspended through the end of August. I have talked to a lot of people around the league that are very skeptical **John Horst** ever comes back to Milwaukee."
 
@@ -26,7 +14,7 @@ From: [The Bucks' Decade-Long Setback & the Celtics Right the Ship \| Rachel Nic
 
 <small>[Clip it](presserclips://clip?v=zRBBLRrrFNE&t=75&q=1) · [Send to Slack](presserclips://clip?v=zRBBLRrrFNE&t=75&q=1&slack=1)</small>
 
-**3. Chandler Parsons — "He is a little more inefficient this year just because I think it is truly because how they play." — Chandler Parsons evaluates Jalen Brunson's performance and the New York Knicks' offensive inefficiency** [06:54](https://www.youtube.com/watch?v=IAtR3eEotUw&t=414s)
+**2. Chandler Parsons — "He is a little more inefficient this year just because I think it is truly because how they play." — Chandler Parsons evaluates Jalen Brunson's performance and the New York Knicks' offensive inefficiency** [06:54](https://www.youtube.com/watch?v=IAtR3eEotUw&t=414s)
 
 Chandler Parsons: "I think **Jalen Brunson** is their franchise piece. He is having a down-ish year compared to the last couple years, but he is still averaging 25. He is still super effective. He is a little more inefficient this year just because I think it is truly because how they play is the same exact style. And that is probably not going to work with the same exact group, same exact predictable offense. But I wouldn't be surprised if they are taking calls on Karl-Anthony Towns, but they are saying the right things to the media because you can't have any more of a distraction right now, especially with them losing games."
 
@@ -36,7 +24,7 @@ From: [Knicks BLOW It Up & TRADE Karl-Anthony Towns??? Chandler Believes so!](ht
 
 <small>[Clip it](presserclips://clip?v=IAtR3eEotUw&t=414&q=5) · [Send to Slack](presserclips://clip?v=IAtR3eEotUw&t=414&q=5&slack=1)</small>
 
-**4. Iman Shumpert — "The Bucks have been punished for their under-the-table deal. Gary Trent Jr. was promised what he's promised." — Bucks punished for Gary Trent Jr.'s under-the-table contract deal** [00:05](https://www.youtube.com/watch?v=ORNoWC2heO8&t=5s)
+**3. Iman Shumpert — "The Bucks have been punished for their under-the-table deal. Gary Trent Jr. was promised what he's promised." — Bucks punished for Gary Trent Jr.'s under-the-table contract deal** [00:05](https://www.youtube.com/watch?v=ORNoWC2heO8&t=5s)
 
 **Iman Shumpert:** "The Bucks have been punished for their under-the-table deal. **Gary Trent Jr.** was promised what he's promised. It's amazing he can get his money and the cat can't get his."
 
@@ -48,7 +36,7 @@ From: [NBA Punishes the Milwaukee Bucks, Klutch, and Gary Trent Jr.](https://www
 
 <small>[Clip it](presserclips://clip?v=ORNoWC2heO8&t=5&q=1) · [Send to Slack](presserclips://clip?v=ORNoWC2heO8&t=5&q=1&slack=1)</small>
 
-**5. Michelle Beadle — "The Knicks have let it be known that everyone is up for grabs with the exception of Brunson and KAT." — Knicks reportedly open to trading everyone except Brunson and KAT** [05:43](https://www.youtube.com/watch?v=iyi3LdyVjcg&t=343s)
+**4. Michelle Beadle — "The Knicks have let it be known that everyone is up for grabs with the exception of Brunson and KAT." — Knicks reportedly open to trading everyone except Brunson and KAT** [05:43](https://www.youtube.com/watch?v=iyi3LdyVjcg&t=343s)
 
 **Michelle Beadle:** "Chris Haynes is reporting that the Knicks have let it be known that everyone is up for grabs with the exception of **Jalen Brunson** and **Karl-Anthony Towns**. Are you guys buying that the Knicks will, or even if they should, trade one of their top players before the deadline?"
 
@@ -62,7 +50,7 @@ From: [Should Knicks BLOW IT UP?!? + Dwight Howard Joins!](https://www.youtube.c
 
 <small>[Clip it](presserclips://clip?v=iyi3LdyVjcg&t=343&q=4) · [Send to Slack](presserclips://clip?v=iyi3LdyVjcg&t=343&q=4&slack=1)</small>
 
-**6. Dwight Howard — "Is LeBron statue worthy for the Lakers? Oh my god. I think he deserves more." — Dwight Howard discusses whether LeBron James deserves a statue** [50:09](https://www.youtube.com/watch?v=iyi3LdyVjcg&t=3009s)
+**5. Dwight Howard — "Is LeBron statue worthy for the Lakers? Oh my god. I think he deserves more." — Dwight Howard discusses whether LeBron James deserves a statue** [50:09](https://www.youtube.com/watch?v=iyi3LdyVjcg&t=3009s)
 
 Dwight Howard: "Is LeBron statue worthy for the Lakers? Oh my god. I think he deserves more. I think he should definitely get one in Miami and Cleveland. LA is kind of like, you know what I'm saying, but that's tough, man. LeBron did his thing out there in LA, man, you can't front. It's just for whatever reason I feel like Laker Nation didn't really embrace him as much as they're embracing like a Luka now. But I can understand that. He was he was Kobe's he was Kobe's rival, you know what I'm saying? So they were trying to beat Kobe and LA, Kobe is everything, you know what I'm saying? So I could see why he's not on that same level as as a **Kobe Bryant**, but that boy Luka bad, man, huh?"
 
@@ -71,6 +59,18 @@ Dwight Howard: "Is LeBron statue worthy for the Lakers? Oh my god. I think he de
 From: [Should Knicks BLOW IT UP?!? + Dwight Howard Joins!](https://www.youtube.com/watch?v=iyi3LdyVjcg) · *Run It Back*
 
 <small>[Clip it](presserclips://clip?v=iyi3LdyVjcg&t=3009&q=9) · [Send to Slack](presserclips://clip?v=iyi3LdyVjcg&t=3009&q=9&slack=1)</small>
+
+**6. Shams Charania — "Nike would drop Kevin Durant and essentially make an example out of him over youth basketball" — Nike terminates Kevin Durant's 20-year partnership over youth basketball circuit** [02:46](https://www.youtube.com/watch?v=nPPOiFG-tf8&t=166s)
+
+**Vanessa Richardson:** "What more can you add to this very strange story? Kevin has been a part of Nike for a very long time."
+
+**Shams Charania:** "This was jarring for everyone involved in basketball and sneaker culture that Nike would drop **Kevin Durant** and essentially make an example out of him over youth basketball in these leagues and these circuits that are run. This is EYBL, which is Nike's youth basketball program, versus this up-and-coming startup Futures League that **Kevin Durant** made an investment in. My understanding is Nike gave **Kevin Durant** an ultimatum over the last few weeks to remove his name and his backing from that Futures League. So either you do that and you stay at Nike, or you stay in it and we terminate you. The choice was either to stay at Nike and remove himself, and **Kevin Durant** chose to stay in that investment, not back away from that, and Nike ends up dropping him. Why would a company that has a lifetime deal, it's $20 million per year, he's made hundreds of millions of dollars from Nike, the contract still is obviously very lucrative moving forward, why would they do that? And of course for them, for Nike, it's about the control of youth basketball and that's exactly what they followed through on and they are making him an example of it. **LeBron James** and **Palo Bank** meanwhile will be removing their interest in Futures basketball and staying with Nike."
+
+[https://www.youtube.com/watch?v=nPPOiFG-tf8&t=166s](https://www.youtube.com/watch?v=nPPOiFG-tf8&t=166s)
+
+From: ['A declaration of war on this new burgeoning Future's League' - Windy on Nike/KD split 😳 \| NBA Today](https://www.youtube.com/watch?v=nPPOiFG-tf8) · *NBA on ESPN*
+
+<small>[Clip it](presserclips://clip?v=nPPOiFG-tf8&t=166&q=1) · [Send to Slack](presserclips://clip?v=nPPOiFG-tf8&t=166&q=1&slack=1)</small>
 
 **7. LeBron James — "If it wasn't a Wemby in our league right now, Luka would be that MVP guy." — Luka Doncic as an MVP candidate** [35:26](https://www.youtube.com/watch?v=C3Xz7vCvVDU&t=2126s)
 
@@ -123,16 +123,6 @@ Kendrick Perkins: "And you know who does have that it factor, too? Your teammate
 From: [Nike Ends Kevin Durant’s Lifetime Deal + Daniss Jenkins](https://www.youtube.com/watch?v=AYE8O5YK48A) · *Road Trippin*
 
 <small>[Clip it](presserclips://clip?v=AYE8O5YK48A&t=950&q=4) · [Send to Slack](presserclips://clip?v=AYE8O5YK48A&t=950&q=4&slack=1)</small>
-
-**12. Richard Jefferson — "It makes more financial sense for him to leave Nike than it does to protect a legacy." — Financial incentives for players leaving Nike for international shoe deals** [13:05](https://www.youtube.com/watch?v=AYE8O5YK48A&t=785s)
-
-Richard Jefferson: "He's most likely going to get hundreds of millions of dollars from possibly a Chinese shoe company, great shoes, and then he's going to already go over there to promote. Now if he also has equity in a futures project, then now you understand why it makes more sense. It makes more financial sense for him to leave Nike than it does to protect a legacy and I've been a lifetime athlete even if it costs me a few hundred million dollars."
-
-[https://www.youtube.com/watch?v=AYE8O5YK48A&t=785s](https://www.youtube.com/watch?v=AYE8O5YK48A&t=785s)
-
-From: [Nike Ends Kevin Durant’s Lifetime Deal + Daniss Jenkins](https://www.youtube.com/watch?v=AYE8O5YK48A) · *Road Trippin*
-
-<small>[Clip it](presserclips://clip?v=AYE8O5YK48A&t=785&q=7) · [Send to Slack](presserclips://clip?v=AYE8O5YK48A&t=785&q=7&slack=1)</small>
 
 ---
 
@@ -207,54 +197,6 @@ Stephen A. Smith: "If you have a deal, there is integrity that comes along with 
 [https://www.youtube.com/watch?v=0fisoLRZ3bs&t=728s](https://www.youtube.com/watch?v=0fisoLRZ3bs&t=728s)
 
 <small>[Clip it](presserclips://clip?v=0fisoLRZ3bs&t=728&q=8) · [Send to Slack](presserclips://clip?v=0fisoLRZ3bs&t=728&q=8&slack=1)</small>
-
----
-
-## Shams Charania reports the latest on Kevin Durant's fallout with Nike ✍️ | The Pat McAfee Show — *NBA on ESPN*
-
-Source: [https://www.youtube.com/watch?v=2MyFpRwBy1I](https://www.youtube.com/watch?v=2MyFpRwBy1I)
-
-_Speakers identified: Pat McAfee, Shams Charania, A.J. Hawk, Boston Connor_
-
-**1. Shams Charania — "Nike has terminated its partnership with Kevin Durant, effective immediately." — Nike terminates partnership with Kevin Durant over youth basketball conflict** [00:46](https://www.youtube.com/watch?v=2MyFpRwBy1I&t=46s)
-
-**Pat McAfee:** "When this starts brewing and starts cooking and pops up seemingly out of nowhere, what is your first direction question? Do you go directly to Nike? Do you go to **Kevin Durant**? Do you go to **LeBron James** because he is the next decision-maker? How do you kind of piece this together and how do we get here? This came out of nowhere, dude just signed a lifetime deal here."
-
-**Shams Charania:** "The company, Nike, told me this news. The moment I get wind of it and I hear it, it is jarring. It is stunning. The first question is why. Getting someone to tell you why and getting to the bottom of the why becomes the question. The news of Nike terminating **Kevin Durant**, effective immediately, it was jarring. It was stunning. I had an idea that it was likely related to the Futures League, which is a youth circuit that is basically in direct competition with EYBL, which is Nike's youth program. **LeBron James**, **Kevin Durant**, **Paolo Banchero**, all Nike-signed athletes that are investors and partners in this Futures League. Initially, I had heard that it was likely related to the Futures League. I didn't have it nailed in, so about 10 minutes went by, and I got wind that another entity might go with it, that this statement might be moving. I had to get the news out obviously."
-
-[https://www.youtube.com/watch?v=2MyFpRwBy1I&t=46s](https://www.youtube.com/watch?v=2MyFpRwBy1I&t=46s)
-
-<small>[Clip it](presserclips://clip?v=2MyFpRwBy1I&t=46&q=1) · [Send to Slack](presserclips://clip?v=2MyFpRwBy1I&t=46&q=1&slack=1)</small>
-
-**2. Shams Charania — "You have to pick between either partnering and backing this Futures basketball league and losing your Nike deal." — Nike ultimatum forced Kevin Durant to choose between partnership and youth league** [02:20](https://www.youtube.com/watch?v=2MyFpRwBy1I&t=140s)
-
-**Pat McAfee:** "Was it very understood? You said a couple months ago, Nike came up to **Kevin Durant** and **LeBron James** and **Paolo Banchero** and says, 'Hey, you got to stop with this Futures League.' Would they have known that before a couple months ago? Was this something that was understood like Nike was expecting them to be a part of their future or youth leagues that they are trying to develop that is directly in competition with this new league they were trying to start?"
-
-**Shams Charania:** "They all got approached by Nike about a month ago, months ago, basically given the news that you have to pick between either partnering and backing this Futures basketball league and losing your Nike deal potentially, or you are going to divest or you are going to remove your backing from this league that is a competitor of ours, that is a conflict of business, conflict of interest for us, and you can keep your Nike deal, you can keep our partnership. Remember, LeBron and **Kevin Durant** are signed to a lifetime contract. My understanding is LeBron is making 40, 50 million a year plus incentives plus royalties plus all that plus plus plus with his Nike deal."
-
-[https://www.youtube.com/watch?v=2MyFpRwBy1I&t=140s](https://www.youtube.com/watch?v=2MyFpRwBy1I&t=140s)
-
-<small>[Clip it](presserclips://clip?v=2MyFpRwBy1I&t=140&q=2) · [Send to Slack](presserclips://clip?v=2MyFpRwBy1I&t=140&q=2&slack=1)</small>
-
-**3. Shams Charania — "I am told at one point Futures Basketball said, 'Let's do this 50-50.' Nike at the end said no." — Nike rejected 50-50 partnership proposal with Futures League** [07:36](https://www.youtube.com/watch?v=2MyFpRwBy1I&t=456s)
-
-**Pat McAfee:** "If this was a conflict of interest and in the contract from the beginning, I do wonder if this was **Kevin Durant** and LeBron and Paolo going, 'We still feel like we could do this in some grounds.' Or was this something that maybe they didn't know about? I would like to know that part. How much did they know of what they were allowed to do, what they weren't allowed to do before a month ago or a couple months ago whenever they come out and say, 'Hey, you can't do this'?"
-
-**Shams Charania:** "There were conversations between Nike and Futures Basketball to potentially have an equity or potentially partner. I am told at one point Futures Basketball said, 'Let's do this 50-50.' Nike at the end said no. We are not doing that. We are keeping our players. Our players are bound by EYBL. They are supporting EYBL. That is where the friction comes into play. So there were some initial talks, there were some conversations, there were some gray area, potentially these sides could partner. That partnership did not happen. Nike said no, we are not partnering with you. We are staying on our own."
-
-[https://www.youtube.com/watch?v=2MyFpRwBy1I&t=456s](https://www.youtube.com/watch?v=2MyFpRwBy1I&t=456s)
-
-<small>[Clip it](presserclips://clip?v=2MyFpRwBy1I&t=456&q=3) · [Send to Slack](presserclips://clip?v=2MyFpRwBy1I&t=456&q=3&slack=1)</small>
-
-**4. Shams Charania — "LeBron, by all expectations, he is going to remove himself from this Futures League." — LeBron James expected to remain with Nike, divesting from Futures League** [11:45](https://www.youtube.com/watch?v=2MyFpRwBy1I&t=705s)
-
-**Pat McAfee:** "Can you please tell us what is going to happen with LeBron in Nike and these other athletes in Nike as we have a legend waiting to chitchat about what he is accomplishing in Detroit?"
-
-**Shams Charania:** "LeBron, by all expectations, he is going to remove himself from this Futures League and keep his endorsement, keep his agreement with Nike. That is a hundreds and hundreds of billion dollars that is generated. I believe LeBron even has a building at Nike headquarters that they spent millions of dollars building."
-
-[https://www.youtube.com/watch?v=2MyFpRwBy1I&t=705s](https://www.youtube.com/watch?v=2MyFpRwBy1I&t=705s)
-
-<small>[Clip it](presserclips://clip?v=2MyFpRwBy1I&t=705&q=4) · [Send to Slack](presserclips://clip?v=2MyFpRwBy1I&t=705&q=4&slack=1)</small>
 
 ---
 

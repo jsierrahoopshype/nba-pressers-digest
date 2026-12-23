@@ -3149,5 +3149,81 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "HYmRalN_b1o": {
+   "channel": "Andscape",
+   "clip_count": 7,
+   "content_type": "oneoff",
+   "date": "2026-12-22",
+   "is_one_off": true,
+   "queued_at": "2026-12-23T10:27:19Z",
+   "run_id": "2026-12-23-overnight",
+   "run_slot": "overnight",
+   "slot_date": "2026-12-23",
+   "speaker": "Darryn Peterson",
+   "title": "Learning from Jordan's Comeback | The Diary: Darryn Peterson | Andscape",
+   "top_quote": "The first thing that actually went through my mind was how Michael came back his rookie year from the broken foot that he had. I remember they were talking about him sneaking into the North Carolina five-on-fives and stuff. I text my pops after I thought about that being in there like, I am going to try to come back like Michael did and just take my game to the level.",
+   "video_id": "HYmRalN_b1o"
+  },
+  "ZtB6SPT_6LQ": {
+   "channel": "SKWEEK",
+   "clip_count": 16,
+   "content_type": "oneoff",
+   "date": "2026-12-21",
+   "is_one_off": true,
+   "queued_at": "2026-12-23T10:27:19Z",
+   "run_id": "2026-12-23-overnight",
+   "run_slot": "overnight",
+   "slot_date": "2026-12-23",
+   "speaker": "Tony Parker",
+   "title": "TONY PARKER: \"TIM DUNCAN DIDN'T SAY A WORD TO ME MY FIRST YEAR\" | FLIGHT CLUB x SKWEEK",
+   "top_quote": "You know, back in the day, the European players, we had no respect. It was taboo, nobody wanted a European point guard. And I'm like, man, I'm going to show all those teams who passed me that you made the right decision to draft me.",
+   "video_id": "ZtB6SPT_6LQ"
+  },
+  "eHNlzHTyAY0": {
+   "channel": "1067TheFan",
+   "clip_count": 7,
+   "content_type": "oneoff",
+   "date": "2026-12-22",
+   "is_one_off": true,
+   "queued_at": "2026-12-23T10:27:19Z",
+   "run_id": "2026-12-23-overnight",
+   "run_slot": "overnight",
+   "slot_date": "2026-12-23",
+   "speaker": "Adam Caporn",
+   "title": "Interim head coach Adam Caporn’s jump from Australia to leading the Wizards | The Sports Junkies",
+   "top_quote": "super tough initially, the emotion of it and the responsibility we all felt, but really enjoying it. I love the challenge of it and excited about what we can do.",
+   "video_id": "eHNlzHTyAY0"
+  },
+  "kLq9r2p-FkE": {
+   "channel": "KSL Sports",
+   "clip_count": 3,
+   "content_type": "oneoff",
+   "date": "2026-12-22",
+   "is_one_off": true,
+   "queued_at": "2026-12-23T10:27:19Z",
+   "run_id": "2026-12-23-overnight",
+   "run_slot": "overnight",
+   "slot_date": "2026-12-23",
+   "speaker": "Ben Anderson",
+   "title": "Top 3 Stories of the Day: Utah Jazz Trade Rumors | Nike & Kevin Durant are at Odds | Utah Mammoth...",
+   "top_quote": "We had some interesting voicemails yesterday, speculating on if it's time for the Jazz to make a move. Zack Lowe, long-time media member, floated around there today that rival teams are interested in Bryce Sensabaugh, the Jazz want at least a first round pick in return. If the Jazz could get a first round pick for Bryce Sensabaugh, that would be a pretty good get, especially with the new rules with the draft.",
+   "video_id": "kLq9r2p-FkE"
+  },
+  "u11es0RTkkE": {
+   "channel": "SergioBasket_vlogs",
+   "clip_count": 6,
+   "content_type": "oneoff",
+   "date": "2026-12-22",
+   "is_one_off": true,
+   "queued_at": "2026-12-23T10:27:19Z",
+   "run_id": "2026-12-23-overnight",
+   "run_slot": "overnight",
+   "slot_date": "2026-12-23",
+   "speaker": "Sergio Vegas",
+   "title": "🏀💣 ¿MARIO HEZONJA en el MERCADO EUROLIGA? ¿REAL MADRID, HAPOEL o DUBAI lo QUIEREN? ¿y ALPHA DIALLO?",
+   "top_quote": "Alpha Diallo is a player very valued by general managers to build a winning team. The general manager surveys that come out at the end of the first round placed him last season as one of the best players to build a winning team. A 3-4, defensive specialist with good percentages, little ball consumption. I am not too objective, although his numbers have always been what has defended him. He is playing nine games in the NBA, one point, one rebound. A player who Lonnie Walker decided to return earlier, who is playing in Besiktas, well, Diallo remains in these Denver Nuggets, the team of Nikola Jokic where he has barely had prominence.",
+   "video_id": "u11es0RTkkE"
+  }
+ }
 }
