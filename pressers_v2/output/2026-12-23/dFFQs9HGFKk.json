@@ -1,0 +1,328 @@
+{
+  "video_title": "Postgame Media Availability with Coach Daigneault, KRich, and Shai | OKC Thunder | December 22, 2026",
+  "speakers_seen": [
+    "Shai Gilgeous-Alexander",
+    "Kenrich Williams",
+    "Mark Daigneault"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "00:14",
+      "summary_phrase": "Shai Gilgeous-Alexander on the team's defensive struggles against Detroit",
+      "names_mentioned": [],
+      "excerpt": "It's hard to win in the NBA when you give up that many points.",
+      "quote": "We just feel like we need to stop. I don't know how many points they had, but they had too many points. It's hard to win in the NBA when you give up that many points.",
+      "text_blocks": [],
+      "start_seconds": 14,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Shai Gilgeous-Alexander on the Thunder defensive effort against Detroit: It is hard to win in the NBA when you give up that many points.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander discusses the team defensive performance following a loss to the Detroit Pistons.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "00:37",
+      "summary_phrase": "Shai Gilgeous-Alexander on building team consistency through game experience",
+      "names_mentioned": [],
+      "excerpt": "Just got to learn from every game, every experience. Keep pushing forward.",
+      "quote": "Just reps. Just got to learn from every game, every experience. Keep pushing forward.",
+      "text_blocks": [],
+      "start_seconds": 37,
+      "end_seconds": 42,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 1,
+      "social_post": "Shai Gilgeous-Alexander says the Thunder are focused on learning from every game and getting more reps to build consistency.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Shai Gilgeous-Alexander comments on the importance of game experience for team consistency.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Shai Gilgeous-Alexander",
+      "timestamp": "00:54",
+      "summary_phrase": "Shai Gilgeous-Alexander praises Isaiah Joe's performance and fit",
+      "names_mentioned": [
+        "Isaiah Joe"
+      ],
+      "excerpt": "He's a special skill and he does it at a high level and every team needs it.",
+      "quote": "It's been really good. There's no surprise. He's the basketball player he is. He'll fit in on any court in the world. He's a special skill and he does it at a high level and every team needs it. So it's no surprise, but I'm happy to see him flourishing, getting the opportunity he deserves.",
+      "text_blocks": [],
+      "start_seconds": 54,
+      "end_seconds": 75,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 5,
+      "social_post": "Shai Gilgeous-Alexander on Isaiah Joe: He is a special skill and he does it at a high level and every team needs it. I am happy to see him flourishing.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Isaiah Joe"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Shai Gilgeous-Alexander praises Isaiah Joe for his skill and performance level.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Kenrich Williams",
+      "timestamp": "02:01",
+      "summary_phrase": "Kenrich Williams on Isaiah Joe's impact and character",
+      "names_mentioned": [
+        "Isaiah Joe"
+      ],
+      "excerpt": "Isaiah Joe is a special player, but he's even more a special person.",
+      "quote": "It's been great. Great to see all the guys, former guys, have success. Isaiah Joe is a special player, but he's even more a special person, so I'm happy that it's happening for him.",
+      "text_blocks": [],
+      "start_seconds": 121,
+      "end_seconds": 134,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 3,
+      "social_post": "Kenrich Williams on Isaiah Joe: He is a special player, but he is even more a special person.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Isaiah Joe"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Kenrich Williams shares his thoughts on Isaiah Joe's character and success.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Kenrich Williams",
+      "timestamp": "02:57",
+      "summary_phrase": "Kenrich Williams on the need for increased team physicality",
+      "names_mentioned": [],
+      "excerpt": "We just got to kind of amp that up, that physicality, and it starts with the vets.",
+      "quote": "They're known to be a real physical team. It's good for us, especially moving forward. This is kind of the group that we're going to have, and you add a few players later on, but as of right now, we just got to kind of amp that up, that physicality, and it starts with the vets like myself, so got to make sure we stay on top of that.",
+      "text_blocks": [],
+      "start_seconds": 177,
+      "end_seconds": 204,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Kenrich Williams says the Thunder need to amp up their physicality and it starts with the veterans.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Kenrich Williams discusses the need for the team to increase their physicality after playing against Detroit.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Kenrich Williams",
+      "timestamp": "04:23",
+      "summary_phrase": "Kenrich Williams on the challenges of leadership during injuries",
+      "names_mentioned": [],
+      "excerpt": "This year is probably the most challenging as far as being a leader.",
+      "quote": "This year is probably the most challenging as far as being a leader, because when injuries like this happen and stuff like this happens to the team, sometimes you don't have the words to say. I really don't know what to say, but I learned as I got older that just being present with the team and being able for them to see myself by their side, that goes a long way.",
+      "text_blocks": [],
+      "start_seconds": 263,
+      "end_seconds": 291,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Kenrich Williams on leading through injuries: Sometimes you do not have the words to say, but I learned that just being present with the team goes a long way.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Kenrich Williams reflects on the challenges of leadership while the team deals with various injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Mark Daigneault",
+      "timestamp": "06:11",
+      "summary_phrase": "Mark Daigneault credits Detroit's physical offense for the loss",
+      "names_mentioned": [],
+      "excerpt": "I thought their force on offense was just greater than our physicality.",
+      "quote": "Credit them. I thought they came and took the game from us tonight. I thought their force on offense was just greater than our physicality. I thought we just ended up behind a lot of plays, and to their credit, they got the ball ahead of us when we were, and then their physicality was better than our force on the other end of the floor.",
+      "text_blocks": [],
+      "start_seconds": 371,
+      "end_seconds": 396,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mark Daigneault credits Detroit for their performance: I thought they came and took the game from us tonight. Their force on offense was just greater than our physicality.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC",
+          "DET"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault credits the Detroit Pistons for their physical play during the postgame press conference.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Mark Daigneault",
+      "timestamp": "07:47",
+      "summary_phrase": "Mark Daigneault on Isaiah Joe's role and versatility",
+      "names_mentioned": [
+        "Isaiah Joe"
+      ],
+      "excerpt": "He's a great role player, and he'll sacrifice for the team if his role gets narrowed.",
+      "quote": "He's a great role player, and he'll sacrifice for the team if his role gets narrowed, and he also can step in and fill big shoes if his role gets expanded, and he obviously did that tonight. He's done that for them all season.",
+      "text_blocks": [],
+      "start_seconds": 467,
+      "end_seconds": 484,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Mark Daigneault on Isaiah Joe: He is a great role player, and he will sacrifice for the team if his role gets narrowed, and he also can step in and fill big shoes.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Isaiah Joe"
+        ],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mark Daigneault discusses Isaiah Joe's versatility and his role within the team rotation.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Mark Daigneault",
+      "timestamp": "08:30",
+      "summary_phrase": "Mark Daigneault on the physical nature of playoff-style games",
+      "names_mentioned": [],
+      "excerpt": "The playoff games are physical. It's deep waters physically, and if you beg for calls in the playoffs, then you're golfing.",
+      "quote": "The playoff games are physical. It's deep waters physically, and if you beg for calls in the playoffs, then you're golfing. So you got to learn how to play through it, and I think it's a good experience for us to play against a team that imposes that sort of physicality on us.",
+      "text_blocks": [],
+      "start_seconds": 510,
+      "end_seconds": 530,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Mark Daigneault on playoff physicality: If you beg for calls in the playoffs, then you are golfing. You have to learn how to play through it.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [],
+        "context": "Mark Daigneault explains the importance of learning to play through physical contact in high-stakes games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Mark Daigneault",
+      "timestamp": "11:28",
+      "summary_phrase": "Mark Daigneault on the efficiency of big lineups",
+      "names_mentioned": [],
+      "excerpt": "It's been very efficient this season so far, both in terms of our net rating.",
+      "quote": "It's been very efficient this season so far, both in terms of our net rating within on the court and then what's expected, which we look at closer. And so it's been efficient to begin with. They're two of our best players, and in order to get them the type of minutes that you want to get them, they're going to need to crossover and play together sometimes.",
+      "text_blocks": [],
+      "start_seconds": 688,
+      "end_seconds": 714,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mark Daigneault on the Thunder big lineups: They are two of our best players, and in order to get them the type of minutes that you want to get them, they are going to need to crossover and play together.",
+      "team": "Oklahoma City Thunder",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "OKC"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Mark Daigneault explains the logic behind using big lineups and managing minutes for key players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: media availability",
+  "format": "ytq-1",
+  "video_id": "dFFQs9HGFKk",
+  "url": "https://www.youtube.com/watch?v=dFFQs9HGFKk",
+  "channel_team": "Oklahoma City Thunder",
+  "published": "2026-12-23T04:55:28Z",
+  "duration_seconds": 773,
+  "processed_at": "2026-12-23T05:26:02Z",
+  "run_id": "2026-12-23-overnight",
+  "is_one_off": false
+}
