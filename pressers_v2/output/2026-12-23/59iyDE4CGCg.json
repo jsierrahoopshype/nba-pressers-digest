@@ -12,15 +12,15 @@
       "names_mentioned": [
         "Stephen Curry"
       ],
-      "excerpt": "he's one of the greatest of all time, so it's always a pleasure to go and compete against him",
-      "quote": "He's one of the greatest of all time, so it's always a pleasure to go and compete against him. But you know, he's out tonight, so we had to change the game plan and just handle business and come out and get a win.",
-      "text_blocks": [],
+      "excerpt": "he's one of the greatest of all time, so it's always a pleasure to go and compete",
+      "quote": "He's one of the greatest of all time, so it's always a pleasure to go and compete against him, but you know, he's out tonight, so we had to change the game plan and just handle business and come out and get a win.",
+      "verbatim_original_language": "",
       "start_seconds": 4,
       "end_seconds": 21,
       "speaker_confidence": "named",
       "news_score": 4,
-      "social_score": 3,
-      "social_post": "Cooper Flagg on facing Stephen Curry even when he is out: He is one of the greatest of all time so it is always a pleasure to compete against him but we had to change the game plan and handle business.",
+      "social_score": 5,
+      "social_post": "Cooper Flagg on facing Stephen Curry: He is one of the greatest of all time so it is always a pleasure to compete against him but we had to change the game plan once we knew he was out tonight.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
@@ -41,26 +41,27 @@
       "rank": 2,
       "speaker": "Cooper Flagg",
       "timestamp": "00:38",
-      "summary_phrase": "Cooper Flagg on executing against box-and-one defensive coverage",
+      "summary_phrase": "Cooper Flagg on executing against the Warriors' box-and-one defense",
       "names_mentioned": [],
-      "excerpt": "knocking down open shots, getting to their spots, and I was just trusting the guys to make shots",
-      "quote": "Knocking down open shots, getting to their spots, and I was just trusting the guys to make shots and they did. So I thought we did a good job being organized in it and getting good looks.",
-      "text_blocks": [],
+      "excerpt": "knocking down open shots, getting to their spots, and I was just trusting the guys",
+      "quote": "Knocking down open shots, getting to their spots, and I was just trusting the guys to make shots and they did. So, I thought we did a good job being organized in it and getting good looks.",
+      "verbatim_original_language": "",
       "start_seconds": 38,
       "end_seconds": 52,
       "speaker_confidence": "named",
       "news_score": 3,
-      "social_score": 1,
-      "social_post": "Cooper Flagg on beating the box and one defense: We were knocking down open shots and getting to our spots. I was just trusting the guys to make shots and they did.",
+      "social_score": 2,
+      "social_post": "Cooper Flagg on beating the Warriors box and one defense: We were knocking down open shots and getting to our spots and I was just trusting the guys to make shots and they did.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
         "subjects": [],
         "teams": [
-          "DAL"
+          "DAL",
+          "GSW"
         ],
         "topics": [],
-        "context": "Cooper Flagg explains how the team executed their offense against the Warriors' box-and-one defensive coverage.",
+        "context": "Cooper Flagg explains how the Mavericks executed their offense against the Warriors' box-and-one defense.",
         "best": false,
         "prompt": "47544341"
       }
@@ -68,81 +69,25 @@
     {
       "rank": 3,
       "speaker": "Cooper Flagg",
-      "timestamp": "01:00",
-      "summary_phrase": "Cooper Flagg on team adaptability and stepping into new roles",
-      "names_mentioned": [],
-      "excerpt": "we've been adaptable and different guys fit into different roles and step up, make shots, make plays",
-      "quote": "We've been adaptable and different guys fit into different roles and step up, make shots, make plays. I thought we did a good job just adapting and like he said, we haven't had the chance to practice that, but we're being adaptable.",
-      "text_blocks": [],
-      "start_seconds": 60,
-      "end_seconds": 76,
-      "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 1,
-      "social_post": "Cooper Flagg on the team finding ways to win: We have been adaptable and different guys fit into different roles and step up to make shots and make plays.",
-      "team": "Dallas Mavericks",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "DAL"
-        ],
-        "topics": [],
-        "context": "Cooper Flagg reflects on the team's ability to adapt to new roles and situations during the game.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 4,
-      "speaker": "Cooper Flagg",
-      "timestamp": "01:18",
-      "summary_phrase": "Cooper Flagg on closing out games against veteran teams",
-      "names_mentioned": [],
-      "excerpt": "getting the stops we needed down the stretch, taking care of the ball, and making the winning plays",
-      "quote": "Getting the stops we needed down the stretch, taking care of the ball, and making the winning plays that we had to, to come out here and win.",
-      "text_blocks": [],
-      "start_seconds": 78,
-      "end_seconds": 89,
-      "speaker_confidence": "named",
-      "news_score": 3,
-      "social_score": 1,
-      "social_post": "Cooper Flagg on closing out the win: It was about getting the stops we needed down the stretch and taking care of the ball to make the winning plays.",
-      "team": "Dallas Mavericks",
-      "structured": {
-        "speaker_role": "player",
-        "subjects": [],
-        "teams": [
-          "DAL"
-        ],
-        "topics": [],
-        "context": "Cooper Flagg describes the keys to the team's success in closing out the game against the Warriors.",
-        "best": false,
-        "prompt": "47544341"
-      }
-    },
-    {
-      "rank": 5,
-      "speaker": "Cooper Flagg",
       "timestamp": "01:32",
-      "summary_phrase": "Cooper Flagg on team growth in handling double teams",
+      "summary_phrase": "Cooper Flagg on the team's growth against double teams",
       "names_mentioned": [
-        "Kyle"
+        "Kyrie Irving"
       ],
       "excerpt": "getting organized and getting to the right spots",
-      "quote": "Just getting organized and getting to the right spots. I think obviously we saw that with Kyle a lot earlier in the season and I think he's seen it a lot and he handles it very well, so it wasn't a big of a deal. Obviously, it's a little bit new for me, so just finding ways to deal with it and the more I get comfortable in it, the more we get comfortable as a whole, I think we can get better and better.",
-      "text_blocks": [],
+      "quote": "Just getting organized and getting to the right spots. I think obviously we saw that with Kyrie a lot earlier in the season and I think he's seen it a lot and he handles it very well, so it wasn't a big of a deal. But obviously, it's a little bit new for me, so just finding ways to deal with it and the more I get comfortable in it, the more we get comfortable as a whole, I think we can get better and better and it's starting to look a little better I think.",
+      "verbatim_original_language": "",
       "start_seconds": 92,
-      "end_seconds": 125,
+      "end_seconds": 129,
       "speaker_confidence": "named",
       "news_score": 5,
-      "social_score": 2,
+      "social_score": 3,
       "social_post": "Cooper Flagg on handling double teams: It is a little bit new for me so just finding ways to deal with it and the more I get comfortable in it the more we get comfortable as a whole.",
       "team": "Dallas Mavericks",
       "structured": {
         "speaker_role": "player",
         "subjects": [
-          "Kyle Anderson"
+          "Kyrie Irving"
         ],
         "teams": [
           "DAL"
@@ -150,7 +95,7 @@
         "topics": [
           "teammates"
         ],
-        "context": "Cooper Flagg discusses the team's growth in handling defensive double teams and mentions Kyle Anderson's experience with them.",
+        "context": "Cooper Flagg discusses his and Kyrie Irving's growth in handling double teams during the postgame press conference.",
         "best": false,
         "prompt": "47544341"
       }
@@ -166,7 +111,7 @@
   "channel_team": "Dallas Mavericks",
   "published": "2026-12-23T07:16:56Z",
   "duration_seconds": 135,
-  "processed_at": "2026-12-23T07:26:41Z",
+  "processed_at": "2026-12-23T07:27:49Z",
   "run_id": "2026-12-23-overnight",
   "is_one_off": false,
   "no_clips": true,
