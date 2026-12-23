@@ -1,5 +1,7 @@
 # NBA Pressers — 2026-12-23
 
+[Podcasts & shows](podcasts.md)
+
 # Best of the best
 
 **1. Max Christie — "The biggest thing with him is just the new experience that he's been able to take in from last year." — Max Christie on Cooper Flagg's growth and ability to manage defensive pressure** [05:12](https://www.youtube.com/watch?v=DCLVZnNC5bg&t=312s)
