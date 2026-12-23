@@ -3147,5 +3147,22 @@
    "slot_date": "2026-12-13"
   }
  },
- "pending": {}
+ "pending": {
+  "pk9rAwROgf8": {
+   "channel": "Dallas Mavericks",
+   "clip_count": 8,
+   "content_type": "presser",
+   "date": "2026-12-23",
+   "is_one_off": false,
+   "queued_at": "2026-12-23T03:08:14Z",
+   "run_id": "2026-12-23-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-23",
+   "speaker": "Dusty May",
+   "title": "Dusty May Pregame Press Conference | Dallas Mavericks vs. Golden State Warriors",
+   "top_quote": "They're incredibly competent without those guys. They played well, really well in spurts and it's given guys like Yaxel and Santos even bigger role. Like any night in the NBA, you look at the bench and there's a lot of good players on both teams sitting there, so it's going to be more about how we play the game.",
+   "video_id": "pk9rAwROgf8"
+  }
+ }
 }

@@ -1,0 +1,290 @@
+{
+  "video_title": "Dusty May Pregame Press Conference | Dallas Mavericks vs. Golden State Warriors",
+  "speakers_seen": [
+    "Dusty May"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Dusty May",
+      "timestamp": "00:05",
+      "summary_phrase": "Dusty May on facing a depleted Golden State Warriors team",
+      "names_mentioned": [
+        "Steph",
+        "Draymond",
+        "Yaxel",
+        "Santos"
+      ],
+      "excerpt": "they're incredibly competent without those guys. They played well, really well in spurts",
+      "quote": "They're incredibly competent without those guys. They played well, really well in spurts and it's given guys like Yaxel and Santos even bigger role. Like any night in the NBA, you look at the bench and there's a lot of good players on both teams sitting there, so it's going to be more about how we play the game.",
+      "text_blocks": [],
+      "start_seconds": 5,
+      "end_seconds": 28,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on facing a depleted Warriors team: They are incredibly competent without those guys. It is going to be more about how we play the game.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the challenge of facing a Golden State Warriors team that is missing several players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Dusty May",
+      "timestamp": "00:34",
+      "summary_phrase": "Dusty May on Sergio's return from injury and his impact",
+      "names_mentioned": [
+        "Sergio"
+      ],
+      "excerpt": "he's consumed with doing whatever the game needs, so it's nice to have him back",
+      "quote": "It will be a game-time decision. We'll decide based on the flow of the game. We're working him back in slowly, but he obviously played really well early in the year before his injury in Miami. He's someone that impacts the game because he knows how to play at a high level and he's consumed with doing whatever the game needs, so it's nice to have him back.",
+      "text_blocks": [],
+      "start_seconds": 34,
+      "end_seconds": 60,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 2,
+      "social_post": "Dusty May says Sergio is a game time decision tonight. The team is working him back in slowly after his injury.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Sergio"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Dusty May provides an update on the injury status of Sergio ahead of the game.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Dusty May",
+      "timestamp": "01:03",
+      "summary_phrase": "Dusty May on the speed and impact of B-Will",
+      "names_mentioned": [
+        "B-Will",
+        "Jones"
+      ],
+      "excerpt": "he's got great speed, a lot like Jones for Chicago did for them",
+      "quote": "He's got great speed, a lot like Jones for Chicago did for them. His ability to impact the game just by speeding it up, he can get anywhere he wants to on the floor. He gets to the free throw line, he's improving as a shooter. The speed and energy that he plays with leaves a mark.",
+      "text_blocks": [],
+      "start_seconds": 63,
+      "end_seconds": 85,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Dusty May on B-Will: His ability to impact the game just by speeding it up, he can get anywhere he wants to on the floor.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "B-Will"
+        ],
+        "teams": [
+          "DAL",
+          "CHI"
+        ],
+        "topics": [],
+        "context": "Dusty May evaluates the playing style and speed of B-Will compared to other players.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Dusty May",
+      "timestamp": "01:34",
+      "summary_phrase": "Dusty May on Murez's role and rotation adjustments",
+      "names_mentioned": [
+        "Murez",
+        "PJ",
+        "D-Live",
+        "Derek"
+      ],
+      "excerpt": "when you project a four-roster, him playing the four was always a part of the equation",
+      "quote": "When you project a four-roster, him playing the four was always a part of the equation. With D-Live being out, you know, we had to pivot and play lineups we felt like would give us the best chance to win, especially early in the season. But Murez is going to be someone that needs to be able to play a number of positions and typically that begins on the defensive end.",
+      "text_blocks": [],
+      "start_seconds": 94,
+      "end_seconds": 121,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Dusty May on Murez playing the four: With D-Live being out we had to pivot and play lineups we felt like would give us the best chance to win.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Murez",
+          "D-Live"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [
+          "coaching decisions"
+        ],
+        "context": "Dusty May explains the rotation adjustments made to the roster due to the absence of D-Live.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Dusty May",
+      "timestamp": "02:40",
+      "summary_phrase": "Dusty May on Yaxel's growth and increased role this season",
+      "names_mentioned": [
+        "Yaxel"
+      ],
+      "excerpt": "he's had a larger usage rate and had more of an impact",
+      "quote": "I probably lied to him most of the year because I told him he was going to be playing a very similar role for us that he would be playing the following year in the NBA. He's had a larger usage rate and had more of an impact. I'm not surprised because he was just scratching the surface for us, and when you look at the last five or six years of his career trajectory, he continues to improve every year.",
+      "text_blocks": [],
+      "start_seconds": 160,
+      "end_seconds": 191,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dusty May on Yaxel: I probably lied to him most of the year because I told him he was going to be playing a very similar role for us that he would be playing the following year in the NBA.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Yaxel"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May discusses the growth and increased usage of Yaxel throughout the current season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Dusty May",
+      "timestamp": "03:30",
+      "summary_phrase": "Dusty May on learning from past losses and team effort",
+      "names_mentioned": [],
+      "excerpt": "we refer back to numerous lessons that we've learned throughout the season",
+      "quote": "We refer back to numerous lessons that we've learned throughout the season and that game, that trip was a low point for us. We responded well immediately after, but without a doubt, we need to learn from past failure, from past learning lessons and we've been pretty consistent with our effort and our intensity playing the game and that night in Cleveland we didn't bring it like we needed to and tonight we expect to play much harder than we did then.",
+      "text_blocks": [],
+      "start_seconds": 210,
+      "end_seconds": 242,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May says the team needs to learn from past failures like the loss in Cleveland: We expect to play much harder than we did then.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "DAL",
+          "CLE"
+        ],
+        "topics": [],
+        "context": "Dusty May reflects on the team's past performance and the need to maintain consistent effort.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Dusty May",
+      "timestamp": "04:16",
+      "summary_phrase": "Dusty May on the leadership of Patrick Dumont and Masai",
+      "names_mentioned": [
+        "Patrick Dumont",
+        "Masai"
+      ],
+      "excerpt": "we take a lot of pride in the environment that's been created in our building",
+      "quote": "We take a lot of pride in the environment that's been created in our building led by Patrick Dumont and Masai and their leadership. The thing I really appreciate about Masai is how involved he is in every facet of the organization and also everything comes down to what impacts winning and contributes to winning and I've learned a lot from him. He's very direct with his communication, which we certainly prefer that, and he's just a winner.",
+      "text_blocks": [],
+      "start_seconds": 256,
+      "end_seconds": 286,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Dusty May on Masai Ujiri: The thing I really appreciate about Masai is how involved he is in every facet of the organization and also everything comes down to what impacts winning.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Patrick Dumont",
+          "Masai"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May praises the leadership and organizational culture established by Patrick Dumont and Masai.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Dusty May",
+      "timestamp": "05:24",
+      "summary_phrase": "Dusty May on Zach's work ethic and continuous improvement",
+      "names_mentioned": [
+        "Zach"
+      ],
+      "excerpt": "Zach continues to improve just about every day in practice, every game because of his work ethic",
+      "quote": "Well, Zach continues to improve just about every day in practice, every game because of his work ethic, because of the energy that he brings every practice, every game, every workout. He has a strong desire to improve and when you have a guy like that that every day it's about how can I get better and he doesn't get too high, too low, he just brings a great attitude.",
+      "text_blocks": [],
+      "start_seconds": 324,
+      "end_seconds": 351,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Dusty May on Zach: He continues to improve just about every day in practice because of his work ethic and the energy that he brings.",
+      "team": "Dallas Mavericks",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Zach"
+        ],
+        "teams": [
+          "DAL"
+        ],
+        "topics": [],
+        "context": "Dusty May comments on the work ethic and daily improvement shown by Zach in practice.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "keyword: press conference",
+  "format": "ytq-1",
+  "video_id": "pk9rAwROgf8",
+  "url": "https://www.youtube.com/watch?v=pk9rAwROgf8",
+  "channel_team": "Dallas Mavericks",
+  "published": "2026-12-23T02:41:27Z",
+  "duration_seconds": 406,
+  "processed_at": "2026-12-23T03:08:14Z",
+  "run_id": "2026-12-23-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}
