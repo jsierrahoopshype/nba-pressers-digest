@@ -1,0 +1,210 @@
+{
+  "video_title": "Yaxel Lendeborg 12/23/26 Postgame - Warriors vs Clippers, 'I can't say I watched a Xmas game before'",
+  "speakers_seen": [
+    "Yaxel Lendeborg"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "00:00",
+      "summary_phrase": "Yaxel Lendeborg on physical toll of heavy minutes and treatment",
+      "names_mentioned": [],
+      "excerpt": "I feel like my body is not used to this kind of random season.",
+      "quote": "My legs are super massive and heavy. I do all the treatment stuff, but I feel like my body is not used to this kind of random season. I never really played in a situation where I played this much basketball, so I feel like I just got to adjust to that. Today I was pretty miserable with it, but I got on the bike a little bit more, so I'm going to keep trying out different solutions to see.",
+      "text_blocks": [],
+      "start_seconds": 0,
+      "end_seconds": 31,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Yaxel Lendeborg admits he is struggling with the physical toll of his heavy workload this season saying his legs feel massive and heavy as he adjusts to the demands of the NBA schedule",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg discusses the physical toll and fatigue he is experiencing due to his increased playing time.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "00:26",
+      "summary_phrase": "Yaxel Lendeborg on rebounding fatigue and physical impact",
+      "names_mentioned": [],
+      "excerpt": "I should be a guy that's averaging 10, 10 and nine rebounds a game.",
+      "quote": "I definitely feel like crashing, because I should be a guy that's averaging 10, 10 and nine rebounds a game. It definitely goes into the factor there, and especially me being as big as I am, I bump a lot. I feel like that kind of causes a lot of fatigue as well. So I just got to do the little things to make my body feel a lot better, get my wind up, and just push through.",
+      "text_blocks": [],
+      "start_seconds": 26,
+      "end_seconds": 56,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Yaxel Lendeborg says he is feeling the fatigue of crashing the boards and playing physical basketball as he looks to improve his conditioning",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg explains how his physical style of play and rebounding duties contribute to his overall fatigue.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "00:59",
+      "summary_phrase": "Yaxel Lendeborg on Steph Curry's leadership and injury recovery",
+      "names_mentioned": [
+        "Steph Curry",
+        "Draymond Green"
+      ],
+      "excerpt": "He's doing the best he can to be out there and play with us.",
+      "quote": "He's doing the best he can to be out there and play with us. He's obviously a lot older, he's been in the league for a very long time. It's motivational to see that, because he doesn't have to. He could easily sit out for a week or two, maybe a month, but again, just to try to get a break, make sure that he's 100% before he gets back out there. Him and Draymond Green, they're both not 100% and they're nagging injuries, but it's amazing to see. That should be motivational, just to be better, play better for them, and try a little harder for them as well.",
+      "text_blocks": [],
+      "start_seconds": 59,
+      "end_seconds": 101,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 5,
+      "social_post": "Yaxel Lendeborg says it is motivational to see Steph Curry and Draymond Green playing through nagging injuries when they could easily sit out to get healthy",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Stephen Curry",
+          "Draymond Green"
+        ],
+        "teams": [
+          "GSW",
+          "LAC"
+        ],
+        "topics": [
+          "injuries",
+          "teammates"
+        ],
+        "context": "Yaxel Lendeborg discusses the leadership and dedication shown by Stephen Curry and Draymond Green while playing through nagging injuries.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "01:45",
+      "summary_phrase": "Yaxel Lendeborg on frustration with recent shooting performance",
+      "names_mentioned": [],
+      "excerpt": "I've had two or three games in a row where I've been like three for 20, and that's something that really, really bothers me.",
+      "quote": "I've had two or three games in a row where I've been like three for 20, and that's something that really, really bothers me. If I was three for five, I'd be great, but three for 20 is something that I can't stand by. I'm getting to my shots, I'm getting to my spots, and it's just not falling. I'm trying not to let that be the end-all be-all, because I've never been a guy that cared that much about it, but in this particular setting, it's like I really need to be making shots for the team, so I'm frustrated.",
+      "text_blocks": [],
+      "start_seconds": 105,
+      "end_seconds": 144,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 3,
+      "social_post": "Yaxel Lendeborg admits he is frustrated by his recent shooting slump saying three for 20 is something he cannot stand by",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg expresses frustration regarding his recent poor shooting performance and his need to contribute more effectively.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "02:38",
+      "summary_phrase": "Yaxel Lendeborg on Chris Paul's mentorship and leadership",
+      "names_mentioned": [
+        "Chris Paul"
+      ],
+      "excerpt": "He's always somebody who is trying to get me to go to the chapel and pray a little bit more.",
+      "quote": "He's always somebody who is trying to get me to go to the chapel and pray a little bit more, but I'm always lifting at the time, so that's just one little piece. Another piece is on the court, he's always doing a very good job about rotations, where to be at this spot, whenever we call a play, telling everybody where to go. Little stuff like that means a lot. He's always leading our huddles as well, just to try to let everybody know that he's here to help and he's not going to think he's over anybody, but he wants to show that he's here to be a leader.",
+      "text_blocks": [],
+      "start_seconds": 158,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 4,
+      "social_post": "Yaxel Lendeborg shares how Chris Paul is mentoring him on and off the court including encouraging him to attend chapel",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [
+          "Chris Paul"
+        ],
+        "teams": [
+          "GSW",
+          "LAC"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Yaxel Lendeborg describes the mentorship and leadership qualities Chris Paul provides to the team on and off the court.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Yaxel Lendeborg",
+      "timestamp": "03:12",
+      "summary_phrase": "Yaxel Lendeborg on playing in his first Christmas game",
+      "names_mentioned": [],
+      "excerpt": "I can't say I've ever watched a Christmas game before, but it's going to be great to be the guy playing on Christmas now.",
+      "quote": "I can't say I've ever watched a Christmas game before, but it's going to be great to be the guy playing on Christmas now. It's going to be very exciting. I know a lot of people talked about how exciting it is to be on the court that day and that motivation, so I'm excited.",
+      "text_blocks": [],
+      "start_seconds": 192,
+      "end_seconds": 213,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Yaxel Lendeborg admits he has never actually watched a Christmas game before but is excited to play in one for the first time",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "LAC"
+        ],
+        "topics": [],
+        "context": "Yaxel Lendeborg shares his excitement about participating in his first NBA Christmas game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "1xRq-JMu3t0",
+  "url": "https://www.youtube.com/watch?v=1xRq-JMu3t0",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-24T09:38:04Z",
+  "duration_seconds": 259,
+  "processed_at": "2026-12-24T10:29:12Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}

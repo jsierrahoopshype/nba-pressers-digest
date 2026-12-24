@@ -1,0 +1,348 @@
+{
+  "video_title": "Stephen Curry 12/23/26 Postgame - Warriors vs Clippers, 'I thought rest would help, but it doesn't'",
+  "speakers_seen": [
+    "Stephen Curry",
+    "Unidentified speaker"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Stephen Curry",
+      "timestamp": "00:02",
+      "summary_phrase": "Stephen Curry on managing his right arm shooting injury",
+      "names_mentioned": [],
+      "excerpt": "It's just something to deal with every here and there through a season.",
+      "quote": "It's cold right now, I have to deal with some ice. It's all right, just something to deal with every here and there through a season. It sucks that it is the shooting on the right arm, but I'll be all right.",
+      "text_blocks": [],
+      "start_seconds": 2,
+      "end_seconds": 18,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Stephen Curry says his shooting arm injury is just a nuisance he has to deal with. He remains optimistic about playing through the discomfort.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry discusses managing his right arm shooting injury after the game against the Clippers.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Stephen Curry",
+      "timestamp": "00:24",
+      "summary_phrase": "Stephen Curry on his injury's impact on his shooting",
+      "names_mentioned": [],
+      "excerpt": "I'm still able to shoot and do what I want. It's just a nuisance.",
+      "quote": "It's on your mind, but it doesn't necessarily mean I can't play. I still got 17 of them up, so I'm still able to shoot and do what I want. It's just a nuisance, but hopefully it'll be behind me soon.",
+      "text_blocks": [],
+      "start_seconds": 24,
+      "end_seconds": 40,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Stephen Curry on his shooting arm injury: It is on my mind but it does not mean I cannot play. I am still able to shoot and do what I want.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry explains how his arm injury affects his shooting mindset during games.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Stephen Curry",
+      "timestamp": "00:47",
+      "summary_phrase": "Stephen Curry on the unpredictable nature of his injury",
+      "names_mentioned": [],
+      "excerpt": "It doesn't have really a distinct pattern to it. I played through it in Toronto and Milwaukee.",
+      "quote": "It doesn't have really a distinct pattern to it. I played through it in Toronto and Milwaukee and then it got worse. Then it's slowly getting better, and let's see how it responds after tonight. I don't think it'll be something long-term, but I'm just trying to get to where you want to be 100%, especially with your shooting arm, as fast as possible.",
+      "text_blocks": [],
+      "start_seconds": 47,
+      "end_seconds": 72,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Stephen Curry says his elbow injury does not have a distinct pattern. He is hoping to get back to 100 percent as fast as possible.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry describes the unpredictable recovery process of his current arm injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Stephen Curry",
+      "timestamp": "01:28",
+      "summary_phrase": "Stephen Curry on the mutual respect among veteran NBA players",
+      "names_mentioned": [],
+      "excerpt": "When you hear colleagues who you've battled with, that appreciation goes a long way for sure.",
+      "quote": "When you're around this league long enough, you understand you guys all have jobs to report and share what we do and commentate and give opinions. But when you hear colleagues who you've battled with, had back and forths with, the competition at the highest level, that appreciation goes a long way for sure. I have the same for guys that I got to be able to play with.",
+      "text_blocks": [],
+      "start_seconds": 88,
+      "end_seconds": 115,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 5,
+      "social_post": "Stephen Curry on the mutual respect among veteran players: When you hear colleagues who you have battled with, that appreciation goes a long way.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Stephen Curry reflects on the mutual respect shared among veteran NBA players and media members.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Stephen Curry",
+      "timestamp": "02:23",
+      "summary_phrase": "Stephen Curry on the ineffectiveness of resting his injury",
+      "names_mentioned": [],
+      "excerpt": "I actually thought rest was going to help, but it actually turns out it doesn't.",
+      "quote": "I actually thought rest was going to help, but it actually turns out it doesn't. The more you move it safely, move the swelling around, that helps. I tried to literally do nothing for a whole day and it got worse. I don't know, just because you sit out for a week, does it mean it's going to automatically get better? I don't think that's what I've been told.",
+      "text_blocks": [],
+      "start_seconds": 143,
+      "end_seconds": 170,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 6,
+      "social_post": "Stephen Curry reveals that resting his injured arm actually made it worse. I tried to literally do nothing for a whole day and it got worse.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry explains that resting his arm injury did not lead to the expected improvement.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Stephen Curry",
+      "timestamp": "03:04",
+      "summary_phrase": "Stephen Curry on the origin of his elbow injury",
+      "names_mentioned": [],
+      "excerpt": "Something happened in the Memphis game where you either take a bump or something.",
+      "quote": "Something happened in the Memphis game where you either take a bump or something, you don't really feel it during the game, the adrenaline wears off, and then the swelling came overnight to that next morning, and then you just been dealing with it.",
+      "text_blocks": [],
+      "start_seconds": 184,
+      "end_seconds": 201,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Stephen Curry explains the origin of his elbow issue: Something happened in the Memphis game where you take a bump and the swelling came overnight.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW",
+          "MEM"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry recounts how he initially sustained his elbow injury during a game against Memphis.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 7,
+      "speaker": "Stephen Curry",
+      "timestamp": "03:24",
+      "summary_phrase": "Stephen Curry on removing his sleeve during the game",
+      "names_mentioned": [],
+      "excerpt": "I just wanted to get rid of the reminder that my elbow was hurting.",
+      "quote": "I think tonight it was more I just wanted to get rid of the reminder that my elbow was hurting. So it was just kind of tricking your brain. I made my first two and then I went crazy cold and I just wanted to kind of shed that off and act like I was normal and healthy, and it kind of worked.",
+      "text_blocks": [],
+      "start_seconds": 204,
+      "end_seconds": 228,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 8,
+      "social_post": "Stephen Curry on why he ditched his shooting sleeve mid-game: I just wanted to get rid of the reminder that my elbow was hurting. It was just kind of tricking your brain.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Stephen Curry explains his decision to remove his protective sleeve during the game to mentally move past his injury.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 8,
+      "speaker": "Stephen Curry",
+      "timestamp": "04:11",
+      "summary_phrase": "Stephen Curry on the team's need for better starts",
+      "names_mentioned": [],
+      "excerpt": "We want to start the game better, especially as a team that's trying to find themselves.",
+      "quote": "I was trying to be aggressive the whole game and I didn't have a lot going the second and third quarter. But our guys, especially off the bench, came in and helped us get back in the game. The thought is we want to start the game better, especially as a team that's trying to find themselves, to give our a better momentum and better presence early in the game to make the game a little bit easier.",
+      "text_blocks": [],
+      "start_seconds": 251,
+      "end_seconds": 281,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Stephen Curry says the Warriors need to start games better to give themselves momentum and make things easier.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Stephen Curry discusses the team's need to improve their early game performance and momentum.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 9,
+      "speaker": "Stephen Curry",
+      "timestamp": "05:15",
+      "summary_phrase": "Stephen Curry on his continued motivation to play",
+      "names_mentioned": [],
+      "excerpt": "I still love to play this game, so I'm going to play the same way until I can't.",
+      "quote": "I still love to play this game, so I'm going to play the same way until I can't.",
+      "text_blocks": [],
+      "start_seconds": 315,
+      "end_seconds": 322,
+      "speaker_confidence": "named",
+      "news_score": 3,
+      "social_score": 7,
+      "social_post": "Stephen Curry on his motivation: I still love to play this game, so I am going to play the same way until I cannot.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [],
+        "context": "Stephen Curry reaffirms his ongoing passion and commitment to playing the game.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 10,
+      "speaker": "Stephen Curry",
+      "timestamp": "05:41",
+      "summary_phrase": "Stephen Curry on mentoring younger teammates through struggles",
+      "names_mentioned": [],
+      "excerpt": "You encourage the personality and the way he's approaching things, but you kind of normalize the ups and downs.",
+      "quote": "You encourage the personality and the way he's approaching things, but you kind of normalize the ups and downs of a rookie year. If you knew how many pep talks I got throughout my career, especially early on, if you knew how many times I got on the emotional rollercoaster ride and you feel like the world's caving in on you at times, and then you feel like the best player in the world at times, it's part of the growth and the process.",
+      "text_blocks": [],
+      "start_seconds": 341,
+      "end_seconds": 373,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 6,
+      "social_post": "Stephen Curry on mentoring rookies: If you knew how many pep talks I got early on, you would know the emotional rollercoaster is just part of the growth.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "teammates"
+        ],
+        "context": "Stephen Curry shares his approach to mentoring rookies through the emotional ups and downs of their first season.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 11,
+      "speaker": "Stephen Curry",
+      "timestamp": "07:12",
+      "summary_phrase": "Stephen Curry on the team's focus despite looming trade deadlines",
+      "names_mentioned": [],
+      "excerpt": "We got to win as many games as possible to give ourselves a life and cushion.",
+      "quote": "I'm not thinking about deadline or anything. We don't really know when those two guys will be back, so it's still the same mission for the guys in uniform. We got to win as many games as possible to give ourselves a life and cushion on the standings, and that's all we can control. I know it's probably going to be at least a month until you see one of those guys. Maybe sooner, maybe later, I don't know.",
+      "text_blocks": [],
+      "start_seconds": 432,
+      "end_seconds": 462,
+      "speaker_confidence": "named",
+      "news_score": 8,
+      "social_score": 3,
+      "social_post": "Stephen Curry says he is not thinking about the trade deadline. The mission remains the same for the guys in uniform.",
+      "team": "HoopsHype",
+      "structured": {
+        "speaker_role": "player",
+        "subjects": [],
+        "teams": [
+          "GSW"
+        ],
+        "topics": [
+          "trades",
+          "injuries"
+        ],
+        "context": "Stephen Curry addresses the team's focus on winning games despite trade deadline speculation and ongoing teammate injuries.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "channel",
+  "format": "ytq-1",
+  "video_id": "eVH_vTErM00",
+  "url": "https://www.youtube.com/watch?v=eVH_vTErM00",
+  "channel_team": "HoopsHype",
+  "published": "2026-12-24T09:49:47Z",
+  "duration_seconds": 482,
+  "processed_at": "2026-12-24T10:29:26Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false
+}
