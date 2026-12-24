@@ -13,7 +13,7 @@
         "Mike Woodson"
       ],
       "timestamp": "00:00",
-      "summary_phrase": "Mike Woodson addresses Mavericks' free throw advantage in loss",
+      "summary_phrase": "Mike Woodson addresses the high free throw count in Kings loss",
       "names_mentioned": [
         "Mike Woodson"
       ],
@@ -21,7 +21,7 @@
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
-          "text": "I know you talked about it in pregame that you don't want to get fined for the officiating, but tonight 38 free throws for the Mavericks and 16 for your team. Is that on you guys, is it just the way the game was played?"
+          "text": "I know you talked about it in pregame that you don't want to get fined for the officiating, but tonight 38 free throws for the Mavs and 16 for your team. Is that on you guys, is it just the way the game was played?"
         },
         {
           "speaker": "Mike Woodson",
@@ -32,20 +32,18 @@
       "end_seconds": 40,
       "speaker_confidence": "named",
       "news_score": 6,
-      "social_score": 2,
-      "social_post": "Mike Woodson on the 38 to 16 free throw disparity against the Mavericks: I cannot even comment on it. You watched the game, you saw exactly what I saw.",
+      "social_score": 3,
+      "social_post": "Mike Woodson on the officiating disparity in the loss to the Mavs: You watched the game, you saw exactly what I saw. I just got to get our team understanding it is okay to win.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
-        "subjects": [
-          "Dusty May"
-        ],
+        "subjects": [],
         "teams": [
           "SAC",
           "DAL"
         ],
         "topics": [],
-        "context": "Mike Woodson responds to a question about the free throw disparity between the Kings and the Mavericks.",
+        "context": "Mike Woodson addresses the officiating discrepancy in the Kings loss to the Mavericks.",
         "best": false,
         "prompt": "47544341"
       }
@@ -58,7 +56,7 @@
         "Mike Woodson"
       ],
       "timestamp": "00:40",
-      "summary_phrase": "Mike Woodson discusses team effort and missing key players",
+      "summary_phrase": "Mike Woodson discusses team effort and bench contributions in loss",
       "names_mentioned": [
         "Mike Woodson",
         "Leaky",
@@ -68,7 +66,7 @@
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
-          "text": "It was a valiant effort by you guys. Domantas was just talking about how you guys have been playing 48 minutes more over the last several games. What did you see from your guys tonight out there especially down the stretch and even though this is a loss, is there anything encouraging that you can take away from this game?"
+          "text": "It was a valiant effort by you guys. What did you see from your guys tonight out there especially down the stretch and even though this is a loss, is there anything encouraging that you can take away from this game?"
         },
         {
           "speaker": "Mike Woodson",
@@ -76,26 +74,27 @@
         }
       ],
       "start_seconds": 40,
-      "end_seconds": 97,
+      "end_seconds": 90,
       "speaker_confidence": "named",
-      "news_score": 4,
+      "news_score": 5,
       "social_score": 2,
-      "social_post": "Mike Woodson on the team effort in the loss: I cannot fault effort, man. We competed tonight, but we just could not overcome the fouls and the rebounding.",
+      "social_post": "Mike Woodson on the team effort against Dallas: I cannot fault effort, man. I thought tonight we gave effort after coming off that Orlando game because we were stuck in mud there and we competed tonight.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
-          "Leaky Black",
-          "Kegan Murray"
+          "Leaky",
+          "Kegan"
         ],
         "teams": [
-          "SAC"
+          "SAC",
+          "ORL"
         ],
         "topics": [
           "injuries"
         ],
-        "context": "Mike Woodson discusses the team's effort and the impact of missing key players Leaky and Kegan.",
-        "best": true,
+        "context": "Mike Woodson discusses the team effort and the impact of missing injured players Leaky and Kegan.",
+        "best": false,
         "prompt": "47544341"
       }
     },
@@ -115,10 +114,10 @@
         "Leaky",
         "Dylan",
         "Max",
-        "Domantas",
+        "Domos",
         "Precious"
       ],
-      "excerpt": "Hopefully we'll get Kegan and Leaky back soon because that gives us at the perimeter spots a little more length.",
+      "excerpt": "Hopefully we'll get Kegan and Leaky back soon because that gives us, at the perimeter spots, a little more length.",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
@@ -126,25 +125,25 @@
         },
         {
           "speaker": "Mike Woodson",
-          "text": "Hopefully we'll get Kegan and Leaky back soon because that gives us at the perimeter spots a little more length. I didn't play Dylan tonight, but we're slowly trying to get Max back in the groove. His layoff I thought set him back a little bit in terms of his conditioning and so that's been work in progress because we can use him when he's truly right. I thought he had a good rookie year and got hurt and so he's battling and coming back. But Domantas and Precious, they battled tonight, but it just wasn't good enough and I got to somehow convince them it's okay to be good enough and figure out how to win here at home."
+          "text": "Hopefully we'll get Kegan and Leaky back soon because that gives us, at the perimeter spots, a little more length. I didn't play Dylan tonight, but we're slowly trying to get Max back in the groove. His layoff I thought set him back a little bit in terms of his conditioning and so that's been work in progress because we can use him when he's truly right and I thought he had a good rookie year and got hurt and so he's battling and coming back. But Domos and Precious, they battled tonight but it just wasn't good enough and I got to somehow convince them it's okay to be good enough and figure out how to win here at home."
         }
       ],
       "start_seconds": 107,
-      "end_seconds": 174,
+      "end_seconds": 175,
       "speaker_confidence": "named",
-      "news_score": 5,
+      "news_score": 4,
       "social_score": 2,
-      "social_post": "Mike Woodson on the team's ongoing injury issues: Hopefully we will get Kegan and Leaky back soon because that gives us at the perimeter spots a little more length.",
+      "social_post": "Mike Woodson on the team's conditioning and roster health: We are slowly trying to get Max back in the groove. His layoff I thought set him back a little bit in terms of his conditioning and so that has been work in progress.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
-          "Kegan Murray",
-          "Leaky Black",
-          "Dylan Harper",
-          "Max Christie",
-          "Domantas Sabonis",
-          "Precious Achiuwa"
+          "Kegan",
+          "Leaky",
+          "Dylan",
+          "Max",
+          "Domos",
+          "Precious"
         ],
         "teams": [
           "SAC"
@@ -152,7 +151,7 @@
         "topics": [
           "injuries"
         ],
-        "context": "Mike Woodson explains the roster's physical limitations and provides status updates on several injured players.",
+        "context": "Mike Woodson explains the roster challenges and the status of several players while discussing team physicality.",
         "best": false,
         "prompt": "47544341"
       }
@@ -165,33 +164,33 @@
         "Mike Woodson"
       ],
       "timestamp": "02:55",
-      "summary_phrase": "Mike Woodson evaluates Caleb Martin's fourth quarter performance",
+      "summary_phrase": "Mike Woodson evaluates Caleb Martin's performance in loss",
       "names_mentioned": [
         "Cooper",
         "Caleb Martin"
       ],
-      "excerpt": "He had two big buckets down the stretch because we had defensive lapses, our coverage failed down the stretch.",
+      "excerpt": "He had two big buckets down the stretch because we had defensive lapses.",
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
-          "text": "Of course Cooper had his moments, but Caleb Martin who was in foul trouble in the first half, he caught fire in that fourth quarter. What did you see that he was doing to cause all that damage?"
+          "text": "Of course Cooper had his moments, but Caleb Martin, who was in foul trouble in the first half, he caught fire in that fourth quarter. What did you see that he was doing to cause all that damage?"
         },
         {
           "speaker": "Mike Woodson",
-          "text": "He had two big buckets down the stretch because we had defensive lapses, our coverage failed down the stretch where we just didn't communicate our switches and they burned us on them, he did in particularly. But that's just two plays. There are a number of plays, I mean when we took the lead, we didn't execute two or three possessions down the floor then they were able to come back and take the lead and we could never get it back."
+          "text": "He had two big buckets down the stretch because we had defensive lapses. Our coverage failed down the stretch where we just didn't communicate our switches and they burn us on them, he did in particularly. But that's just two plays. I mean there are a number of plays. I mean when we took the lead, we didn't execute, two or three possessions down the floor then they were able to come back and take the lead and we could never get it back."
         }
       ],
       "start_seconds": 175,
-      "end_seconds": 221,
+      "end_seconds": 222,
       "speaker_confidence": "named",
       "news_score": 5,
       "social_score": 2,
-      "social_post": "Mike Woodson on the defensive lapses late in the game: Our coverage failed down the stretch where we just did not communicate our switches and they burned us on them.",
+      "social_post": "Mike Woodson on defensive lapses down the stretch: Our coverage failed down the stretch where we just did not communicate our switches and they burn us on them.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
-          "Cooper Flagg",
+          "Cooper",
           "Caleb Martin"
         ],
         "teams": [
@@ -200,7 +199,7 @@
         "topics": [
           "coaching decisions"
         ],
-        "context": "Mike Woodson analyzes defensive lapses that allowed Caleb Martin to score during the fourth quarter.",
+        "context": "Mike Woodson evaluates the defensive lapses and Caleb Martin's performance in the fourth quarter.",
         "best": false,
         "prompt": "47544341"
       }
@@ -213,7 +212,7 @@
         "Mike Woodson"
       ],
       "timestamp": "03:40",
-      "summary_phrase": "Mike Woodson on the team's struggle to close out games",
+      "summary_phrase": "Mike Woodson on teaching the team how to win",
       "names_mentioned": [
         "Mike Woodson"
       ],
@@ -225,7 +224,7 @@
         },
         {
           "speaker": "Mike Woodson",
-          "text": "When you look at our record at 4 and 24, guys are searching, they're looking over their shoulders and where you might have a layup, you smoke a layup and key rebounds, you're right there and you don't come up with it. Those are things that are correctable that you got to fix. You got to almost play a perfect game to win and when I say I got to get them to understand it's okay to win, that means you got to do all those things and we're not doing them in a 48-minute ball game, we're doing them in spurts and that's what's beating us, I think."
+          "text": "When you look at our record at 4 and 24, guys are searching, they're looking over their shoulders and where you might have a layup, you smoke a layup and key rebounds, you're right there and you don't come up with it. Those are things that are correctable that you got to fix. You got to almost play a perfect game to win and when I say I got to get them to understand it's okay to win, that means you got to do all those things and we're not doing them in a 48-minute ball game. We're doing them in spurts and that's what's beating us, I think."
         }
       ],
       "start_seconds": 220,
@@ -233,7 +232,7 @@
       "speaker_confidence": "named",
       "news_score": 7,
       "social_score": 3,
-      "social_post": "Mike Woodson on the team's 4 and 24 record: Guys are searching, they are looking over their shoulders. I have to get them to understand it is okay to win.",
+      "social_post": "Mike Woodson on the team's 4 and 24 record: You have to almost play a perfect game to win and when I say I have to get them to understand it is okay to win, that means you have to do all those things and we are not doing them.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
@@ -242,7 +241,7 @@
           "SAC"
         ],
         "topics": [],
-        "context": "Mike Woodson explains his comments about the team needing to learn how to win games despite their poor record.",
+        "context": "Mike Woodson explains his comments about teaching the team how to win given their current record.",
         "best": false,
         "prompt": "47544341"
       }
@@ -254,33 +253,33 @@
         "Unidentified speaker",
         "Mike Woodson"
       ],
-      "timestamp": "04:44",
-      "summary_phrase": "Mike Woodson explains the final play decision with Zach",
+      "timestamp": "04:47",
+      "summary_phrase": "Mike Woodson clarifies final play decision",
       "names_mentioned": [
-        "Zach"
+        "Zack"
       ],
-      "excerpt": "I told Zach during that moment and I told him after the game, it was a five-point game.",
+      "excerpt": "I told Zack during that moment and I told him after the game, it was a five-point game.",
       "text_blocks": [
         {
           "speaker": "Unidentified speaker",
-          "text": "Towards the end of the game, the last play there, it looks like there was some kind of miscommunication on that last play. Looks like you and Zach kind of might have had an interaction."
+          "text": "Towards the end of the game, the last play there, it looks like there was some kind of miscommunication on that last play. Looks like you and Zack kind of might have had an interaction?"
         },
         {
           "speaker": "Mike Woodson",
-          "text": "I told Zach during that moment and I told him after the game, it was a five-point game and he pulls up from three and to me that's a home run play. You either going to make it or miss and I'm saying take the ball to the bucket, a two is just as good or a foul, it stops the clock and then you come back and reset your defense and that's to me that's how you win and he went for the home run, short, the ball hit the front of the rim, they got the rebound, pretty much that's the game. Somehow you got to prolong it by taking it to the hole and perhaps getting fouled or three-point play or just a layup, then we can set our defense and probably trap again and possibly get a steal and do it that way but not just play it out like that and go for the home run. I didn't like that and he knows that, I talked about it after the game as well."
+          "text": "No, I just told Zack during that moment and I told him after the game, it was a five-point game and he pulls up from three and to me that's a home run play. You either going to make it or miss and I'm saying take the ball to the bucket, a two is just as good or a foul, it stops the clock and then you come back and reset your defense and that's to me that's how you win and he went for the home run. Short, the ball hit the front of the rim, they got the rebound, pretty much that's the game. Somehow you got to prolong it by taking it to the hole and perhaps getting fouled or three-point play or just a layup, then we can set our defense and probably trap again and possibly get a steal and do it that way, but not just play it out like that and go for the home run. I didn't like that and he knows that."
         }
       ],
-      "start_seconds": 284,
+      "start_seconds": 287,
       "end_seconds": 366,
       "speaker_confidence": "named",
       "news_score": 8,
       "social_score": 7,
-      "social_post": "Mike Woodson was not happy with Zach's late game shot selection: He pulls up from three and to me that is a home run play. You either going to make it or miss. I told him I did not like that.",
+      "social_post": "Mike Woodson was not happy with the late game decision making: Zack pulls up from three and to me that is a home run play. I am saying take the ball to the bucket, a two is just as good or a foul. He went for the home run.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
         "subjects": [
-          "Zach Edey"
+          "Zack"
         ],
         "teams": [
           "SAC"
@@ -288,8 +287,8 @@
         "topics": [
           "coaching decisions"
         ],
-        "context": "Mike Woodson criticizes a late-game shot selection by Zach Edey during a loss.",
-        "best": false,
+        "context": "Mike Woodson criticizes Zack for taking a three-point shot instead of driving to the basket on the final play.",
+        "best": true,
         "prompt": "47544341"
       }
     },
@@ -300,7 +299,7 @@
         "Unidentified reporter",
         "Mike Woodson"
       ],
-      "timestamp": "06:01",
+      "timestamp": "06:02",
       "summary_phrase": "Mike Woodson on the challenges of coaching and team development",
       "names_mentioned": [
         "Mike Woodson"
@@ -309,19 +308,19 @@
       "text_blocks": [
         {
           "speaker": "Unidentified reporter",
-          "text": "To follow that up, with the takeover and everything, the change of the guard and everything, what's the most difficult part for you in all of this? Can you put that into words?"
+          "text": "To follow that up, what's coming in with the takeover and everything, the change of the guard and everything, what's the most difficult part for you in all of this? Can you put that into words?"
         },
         {
           "speaker": "Mike Woodson",
-          "text": "It's not difficult. This is something I've been doing a long time, man, and I still love teaching. I live my fantasies through these players in terms of trying to put a game plan together with my staff and hope like hell it works and the downside is when it don't work and you lose, you're always searching and that's kind of where I am as a coach. I go home and I watch film and I come to work early, I leave late. This is all I know, this is what I do, so I'm not going to quit, I'm going to keep pushing and scrapping and trying to get these guys to scrape and scrap to see if we can get this thing turned around and start winning."
+          "text": "It's not difficult. This is something I've been doing a long time, man and I still love teaching. I live my fantasies through these players in terms of trying to put a game plan together with my staff and hope like hell it works and the downside is when it don't work and you lose, you're always searching and that's kind of where I am as a coach. I go home and I watch film and I come to work early, I leave late. This is all I know, this is what I do, so I'm not going to quit. I'm going to keep pushing and scrapping and trying to get these guys to scrape and scrap to see if we can get this thing turned around and start winning."
         }
       ],
-      "start_seconds": 361,
-      "end_seconds": 424,
+      "start_seconds": 362,
+      "end_seconds": 425,
       "speaker_confidence": "named",
-      "news_score": 4,
-      "social_score": 5,
-      "social_post": "Mike Woodson on his coaching mindset: I go home and I watch film and I come to work early, I leave late. This is all I know, this is what I do, so I am not going to quit.",
+      "news_score": 5,
+      "social_score": 6,
+      "social_post": "Mike Woodson on the grind of coaching a struggling team: I live my fantasies through these players in terms of trying to put a game plan together. This is all I know, this is what I do, so I am not going to quit.",
       "team": "Sacramento Kings",
       "structured": {
         "speaker_role": "coach",
@@ -330,7 +329,7 @@
           "SAC"
         ],
         "topics": [],
-        "context": "Mike Woodson reflects on his commitment to coaching and his process for trying to turn the team's performance around.",
+        "context": "Mike Woodson reflects on his commitment to coaching and the challenges of turning the team around.",
         "best": false,
         "prompt": "47544341"
       }
@@ -346,7 +345,7 @@
   "channel_team": "Sacramento Kings",
   "published": "2026-12-24T06:55:38Z",
   "duration_seconds": 425,
-  "processed_at": "2026-12-24T07:26:19Z",
+  "processed_at": "2026-12-24T07:32:26Z",
   "run_id": "2026-12-24-overnight",
   "is_one_off": false,
   "no_clips": true,
