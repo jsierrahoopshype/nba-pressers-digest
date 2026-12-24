@@ -1,0 +1,203 @@
+{
+  "video_title": "Mike Woodson shares empathy for Kings forward Keegan Murray | NBC Sports California",
+  "speakers_seen": [
+    "Mike Woodson"
+  ],
+  "quotes": [
+    {
+      "rank": 1,
+      "speaker": "Mike Woodson",
+      "timestamp": "00:36",
+      "summary_phrase": "Mike Woodson on Keegan Murray's injury recovery process",
+      "names_mentioned": [
+        "Keegan Murray"
+      ],
+      "excerpt": "Keegan is a big piece to the puzzle and my theme has always been as a coach, when key guys go down is the next man up.",
+      "quote": "Keegan is a big piece to the puzzle and my theme has always been as a coach, when key guys go down is the next man up. Keegan has had his struggles with injuries here in the last year or so and we just got to be patient. He has got to nurse himself back along with the trainers and get him back to us. It is all we can do is wait until he gets back, but until then, someone else has got to step up and play.",
+      "text_blocks": [],
+      "start_seconds": 36,
+      "end_seconds": 70,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 3,
+      "social_post": "Mike Woodson on Keegan Murray's injury recovery: Keegan is a big piece to the puzzle and my theme has always been as a coach, when key guys go down is the next man up. We just have to be patient.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Keegan Murray"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [
+          "injuries"
+        ],
+        "context": "Mike Woodson discusses the recovery process for Keegan Murray and the team's need for other players to step up in his absence.",
+        "best": true,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 2,
+      "speaker": "Mike Woodson",
+      "timestamp": "01:33",
+      "summary_phrase": "Mike Woodson on the importance of home games for team development",
+      "names_mentioned": [],
+      "excerpt": "The fact that we are home, we play eight of our next ten here at home, it is a way that we can start establishing something as a team.",
+      "quote": "The fact that we are home, we play eight of our next ten here at home, it is a way that we can start establishing something as a team. That is kind of how I look at it. I know we have the holidays coming up, but it is good to be around family and friends, but I am still just thinking basketball. That is all I think and I have got to get this team thinking the same way and trying to win games.",
+      "text_blocks": [],
+      "start_seconds": 93,
+      "end_seconds": 126,
+      "speaker_confidence": "named",
+      "news_score": 4,
+      "social_score": 2,
+      "social_post": "Mike Woodson on the upcoming home stretch: The fact that we are home, we play eight of our next ten here at home, it is a way that we can start establishing something as a team.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson explains the importance of the team playing eight of their next ten games at home to build momentum.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 3,
+      "speaker": "Mike Woodson",
+      "timestamp": "02:30",
+      "summary_phrase": "Mike Woodson on the development of Cooper Flagg",
+      "names_mentioned": [
+        "Cooper Flagg"
+      ],
+      "excerpt": "That young man, I have watched him since high school, he is starting to really develop into a hell of a player.",
+      "quote": "That young man, I have watched him since high school, he is starting to really develop into a hell of a player. He is really good. If you watched his game last night, they boxed and one him and he still had damn near 30 points. So, we just have to come committed across the board. I thought we played extremely well there, especially our perimeter guys, and we will be tested again tonight because the ball is going to be in his hands a lot, so we are going to have to buckle down and defend across the board.",
+      "text_blocks": [],
+      "start_seconds": 150,
+      "end_seconds": 188,
+      "speaker_confidence": "named",
+      "news_score": 7,
+      "social_score": 6,
+      "social_post": "Mike Woodson on Cooper Flagg: That young man is starting to really develop into a hell of a player. If you watched his game last night, they boxed and one him and he still had damn near 30 points.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [
+          "Cooper Flagg"
+        ],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson praises the development of Cooper Flagg and discusses the defensive plan to contain him.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 4,
+      "speaker": "Mike Woodson",
+      "timestamp": "03:40",
+      "summary_phrase": "Mike Woodson on the team's need to establish home court identity",
+      "names_mentioned": [],
+      "excerpt": "Now that we are back home, we have to start thinking about establishing something here in front of our fans.",
+      "quote": "Prior to that game, we had really been competing well. I made a point going into the Orlando game, boy, if we could come in here and really play well on a back-to-back and win and come off this road trip 500, that is a very successful trip. We were not able to do that. Anytime you can split out on the road, get a couple games, it is tough out there to win on the road. But now that we are back home, we have to start thinking about establishing something here in front of our fans. That is what it is all about. You stack up wins at home and you figure out the road when you get out there, and we have not been able to do either, so that is kind of what I am looking forward to seeing how we come out and establish ourselves here at home.",
+      "text_blocks": [],
+      "start_seconds": 220,
+      "end_seconds": 279,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 2,
+      "social_post": "Mike Woodson on the team's home court identity: You stack up wins at home and you figure out the road when you get out there, and we have not been able to do either.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "ORL"
+        ],
+        "topics": [],
+        "context": "Mike Woodson reflects on the team's recent road trip and the necessity of establishing a winning identity at home.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 5,
+      "speaker": "Mike Woodson",
+      "timestamp": "04:47",
+      "summary_phrase": "Mike Woodson on defensive discipline and avoiding fouls",
+      "names_mentioned": [],
+      "excerpt": "Moving your feet and without reaching and and and fouling, I can't sit here and complain about officiating.",
+      "quote": "Moving your feet and without reaching and and and fouling, I can't sit here and complain about officiating because I will get in trouble doing that. But we have committed some fouls here of late and that is not good when you are trying to win basketball games, especially on the road. But that is correctable. You just have to move your feet, be in position in gaps where you are not reaching and grabbing, and that has kind of been a problem all year for us, really. But prior to our last two games, we had been pretty good defensively, not fouling and reaching, so we have got to bottle up that New Orleans game because that was fun.",
+      "text_blocks": [],
+      "start_seconds": 287,
+      "end_seconds": 333,
+      "speaker_confidence": "named",
+      "news_score": 6,
+      "social_score": 2,
+      "social_post": "Mike Woodson on defensive discipline: We have committed some fouls here of late and that is not good when you are trying to win basketball games. You just have to move your feet, be in position in gaps where you are not reaching and grabbing.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC",
+          "NOP"
+        ],
+        "topics": [],
+        "context": "Mike Woodson addresses the team's recent issues with defensive fouling and the need to return to better habits.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    },
+    {
+      "rank": 6,
+      "speaker": "Mike Woodson",
+      "timestamp": "06:00",
+      "summary_phrase": "Mike Woodson on the challenges of a rookie season",
+      "names_mentioned": [],
+      "excerpt": "The NBA is kind of a wake-up call. When you make it at this level, every night he is going to be challenged.",
+      "quote": "I think he has held his own. I think the NBA is kind of a wake-up call. When you make it at this level and the position that he plays, every night he is going to be challenged. The way teams and the way we play when we switch in defensively, so he is going to be on a little bit of everybody. It just happens you get caught in the wrong place in transition sometimes as well, but that is the part of his game that we have got to get him up to speed. He is young, got a long way to go, managing the game, getting his teammates more involved. These are things that that position will demand on him as he grows as a player and I just can't help but think if he continues to work and he is very coachable, so I don't see that ever being a problem. He will learn those things and get better.",
+      "text_blocks": [],
+      "start_seconds": 360,
+      "end_seconds": 418,
+      "speaker_confidence": "named",
+      "news_score": 5,
+      "social_score": 3,
+      "social_post": "Mike Woodson on the challenges of a rookie season: I think the NBA is kind of a wake up call. When you make it at this level, every night he is going to be challenged.",
+      "team": "Sacramento Kings",
+      "structured": {
+        "speaker_role": "coach",
+        "subjects": [],
+        "teams": [
+          "SAC"
+        ],
+        "topics": [],
+        "context": "Mike Woodson evaluates the challenges a rookie faces in the NBA and the areas where he needs to continue developing.",
+        "best": false,
+        "prompt": "47544341"
+      }
+    }
+  ],
+  "reporter_check": 2,
+  "reporter_check_source": "gemini",
+  "content_type": "presser",
+  "content_type_source": "gemini",
+  "format": "ytq-1",
+  "video_id": "58KzxJ-nbFY",
+  "url": "https://www.youtube.com/watch?v=58KzxJ-nbFY",
+  "channel_team": "Sacramento Kings",
+  "published": "2026-12-24T02:11:39Z",
+  "duration_seconds": 418,
+  "processed_at": "2026-12-24T02:19:52Z",
+  "run_id": "2026-12-24-overnight",
+  "is_one_off": false,
+  "no_clips": true,
+  "third_party": true
+}

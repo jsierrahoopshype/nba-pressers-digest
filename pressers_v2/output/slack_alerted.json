@@ -3198,6 +3198,22 @@
   }
  },
  "pending": {
+  "58KzxJ-nbFY": {
+   "channel": "Sacramento Kings",
+   "clip_count": 6,
+   "content_type": "presser",
+   "date": "2026-12-24",
+   "is_one_off": false,
+   "queued_at": "2026-12-24T02:19:53Z",
+   "run_id": "2026-12-24-overnight",
+   "run_slot": "overnight",
+   "single_speaker": true,
+   "slot_date": "2026-12-24",
+   "speaker": "Mike Woodson",
+   "title": "Mike Woodson shares empathy for Kings forward Keegan Murray | NBC Sports California",
+   "top_quote": "Keegan is a big piece to the puzzle and my theme has always been as a coach, when key guys go down is the next man up. Keegan has had his struggles with injuries here in the last year or so and we just got to be patient. He has got to nurse himself back along with the trainers and get him back to us. It is all we can do is wait until he gets back, but until then, someone else has got to step up and play.",
+   "video_id": "58KzxJ-nbFY"
+  },
   "EH7-Gc0IIbk": {
    "channel": "San Antonio Spurs",
    "clip_count": 8,
