@@ -1,5 +1,7 @@
 # NBA Pressers — 2026-12-24
 
+[Podcasts & shows](podcasts.md)
+
 # Best of the best
 
 **1. Austin Reaves — "We're always concerned when you see anybody on the team go down in pain." — Austin Reaves on Luka Doncic's injury status** [09:06](https://www.youtube.com/watch?v=_Cgl-pQWYpU&t=546s)
