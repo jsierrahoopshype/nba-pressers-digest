@@ -1,5 +1,7 @@
 # NBA Pressers — 2026-12-23
 
+[Podcasts & shows](podcasts-overnight.md)
+
 # Best of the best
 
 **1. Sam — "Will the team still be the same after the deadline though? That's the only thing" — Potential roster changes for the Mavericks at the trade deadline** [06:15](https://www.youtube.com/watch?v=X50bCW5X7Eo&t=375s)
